@@ -1,0 +1,496 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cf73f9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "08105"
+titol: "Relació de contractes menors i comandes. 2n trimestre 2018"
+url: "https://www.seu-e.cat/documents/29295/8067431/Contractes+menors+2T+2018.pdf/7d84e0c4-6d16-46a9-b38e-f98d569081df"
+data: "2018"
+pdf: "https://www.seu-e.cat/documents/29295/8067431/Contractes+menors+2T+2018.pdf/7d84e0c4-6d16-46a9-b38e-f98d569081df"
+pagines: 20
+paraules: 6521
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|**ADJUDICATARI: NIF**|**ADJUDICATARI: NOM**|**ADJUDICATARI:**<br>**PAÍS**|**ADJUDICATARI:**<br>**PROVÍNCIA**|**ADJUDICATARI:**<br>**MUNICIPI**|**DATA**<br>**ADJUDICACIÓ**|**IMPORT ADJUDICACIÓ**<br>**(SENSE IVA)**|**TIPUS IVA**|**IMPORT**<br>**amb IVA**|
+|---|---|---|---|---|---|---|---|---|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|03/04/2018|367,53 €|21|444,71 €|
+|J62236203|BAÑOS Y COCINAS CAME-3|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/04/2018|102,90 €|21|124,51 €|
+|A43132422|ICOT (Informatica i<br>comunicacions de Tarragona)|ES - SPAIN<br>(España)|43 - Tarragona|43006|04/04/2018|23,00 €|21|27,83 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/04/2018|17,28 €|21|20,91 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|04/04/2018|27,82 €|21|33,66 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|04/04/2018|94,97 €|21|114,91 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|04/04/2018|73,93 €|21|89,46 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|04/04/2018|46,22 €|21|55,93 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|04/04/2018|159,47 €|21|192,96 €|
+|B64053697|OFFICAT|ES - SPAIN<br>(España)|08 - Barcelona|08187|04/04/2018|21,55 €|21|26,08 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|04/04/2018|2,76 €|21|3,34 €|
+|A59882290|PNEUMATICS REIXAC|ES - SPAIN<br>(España)|08 - Barcelona|08110|05/04/2018|18,60 €|21|22,51 €|
+|A58907726|MAQUINÁRIA AGRÍCOLA<br>RUSIÑOL|ES - SPAIN<br>(España)|08 - Barcelona|08260|05/04/2018|24,80 €|21|30,01 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|05/04/2018|233,43 €|21|282,45 €|
+|B61015012|SERRAT BUS|ES - SPAIN<br>(España)|08 - Barcelona|08252|05/04/2018|327,27 €|10|360,00 €|
+
+
+1
+
+<!-- pàgina 2 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|06/04/2018|223,46 €|21|270,39 €|
+|---|---|---|---|---|---|---|---|---|
+|F08226714|ABACUS|ES - SPAIN<br>(España)|08 - Barcelona|08124|06/04/2018|14,71 €|4|15,30 €|
+|B64802879|SOTAPREU|ES - SPAIN<br>(España)|08 - Barcelona|08105|06/04/2018|48,76 €|21|59,00 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|06/04/2018|130,90 €|21|158,39 €|
+|A58907726|MAQUINÁRIA AGRÍCOLA<br>RUSIÑOL|ES - SPAIN<br>(España)|08 - Barcelona|08260|08/04/2018|199,70 €|21|241,64 €|
+|A28141307|LOGISTA, SA|ES - SPAIN<br>(España)|28 - Madrid|28079|09/04/2018|2.855,34 €|0|2.855,34 €|
+|B64612419|ATRIHOST, SL|ES - SPAIN<br>(España)|08 - Barcelona|08210|09/04/2018|322,39 €|21|390,09 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|09/04/2018|97,52 €|21|118,00 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|09/04/2018|13,51 €|21|16,35 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|09/04/2018|5,50 €|21|6,66 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|10/04/2018|56,58 €|21|68,46 €|
+|37321910V|ISABEL CARABALLO SOBRINO (BB<br>GRAPHICS)|ES - SPAIN<br>(España)|08 - Barcelona|08184|10/04/2018|229,07 €|21|277,17 €|
+|A43083831|RUZAFA|ES - SPAIN<br>(España)|08 - Barcelona|08159|10/04/2018|225,00 €|21|272,25 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|10/04/2018|4,56 €|21|5,52 €|
+|B60215373|CARPINTERIA J.MORALES|ES - SPAIN<br>(España)|08 - Barcelona|08105|11/04/2018|692,75 €|21|838,23 €|
+|35070220G|OSCAR BELMONTE VIDAL<br>(BOREAL)|ES - SPAIN<br>(España)|08 - Barcelona|08105|11/04/2018|82,64 €|21|99,99 €|
+
+
+2
+
+<!-- pàgina 3 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|A59765289|FORN RIBAS, SA|ES - SPAIN<br>(España)|08 - Barcelona|08410|11/04/2018|140,00 €|10|154,00 €|
+|---|---|---|---|---|---|---|---|---|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|11/04/2018|13,58 €|21|16,43 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|12/04/2018|91,06 €|21|110,18 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|12/04/2018|9,50 €|21|11,50 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|13/04/2018|54,53 €|21|65,98 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|13/04/2018|77,76 €|21|94,09 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|13/04/2018|4,42 €|21|5,35 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|17/04/2018|6,01 €|21|7,27 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|17/04/2018|73,85 €|21|89,36 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|17/04/2018|132,52 €|21|160,35 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|18/04/2018|50,40 €|21|60,98 €|
+|B85527844|PLATAFORMA DE LA<br>CONSTRUCCIÓN|ES - SPAIN<br>(España)|08 - Barcelona|08150|18/04/2018|439,60 €|21|531,92 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|18/04/2018|92,82 €|21|112,31 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|18/04/2018|16,50 €|21|19,97 €|
+|B59549071|CATALANA DE CLIMA|ES - SPAIN<br>(España)|08 - Barcelona|08260|18/04/2018|1.595,29 €|21|1.930,30 €|
+|A58907726|MAQUINÁRIA AGRÍCOLA<br>RUSIÑOL|ES - SPAIN<br>(España)|08 - Barcelona|08260|18/04/2018|103,00 €|21|124,63 €|
+
+
+3
+
+<!-- pàgina 4 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B59549071|CATALANA DE CLIMA|ES - SPAIN<br>(España)|08 - Barcelona|08260|18/04/2018|805,52 €|21|974,68 €|
+|---|---|---|---|---|---|---|---|---|
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|18/04/2018|245,06 €|21|296,52 €|
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|18/04/2018|69,30 €|21|83,85 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|18/04/2018|48,00 €|21|58,08 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|18/04/2018|6,00 €|21|7,26 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|18/04/2018|33,02 €|21|39,95 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|19/04/2018|287,60 €|21|348,00 €|
+|B31739311|SALTOKI|ES - SPAIN<br>(España)|08 - Barcelona|08940|19/04/2018|67,49 €|21|81,66 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|19/04/2018|80,52 €|21|97,43 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|19/04/2018|128,32 €|4|133,45 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|20/04/2018|114,35 €|21|138,36 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|20/04/2018|12,60 €|21|15,25 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|20/04/2018|49,07 €|21|59,37 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|20/04/2018|94,74 €|21|114,64 €|
+|A43132422|ICOT (Informatica i<br>comunicacions de Tarragona)|ES - SPAIN<br>(España)|43 - Tarragona|43006|20/04/2018|560,00 €|21|677,60 €|
+|F08226714|ABACUS|ES - SPAIN<br>(España)|08 - Barcelona|08124|20/04/2018|43,27 €|4|45,00 €|
+
+
+4
+
+<!-- pàgina 5 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|20/04/2018|21,63 €|4|22,50 €|
+|---|---|---|---|---|---|---|---|---|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|20/04/2018|234,97 €|21|284,31 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|23/04/2018|72,86 €|21|88,17 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|23/04/2018|232,11 €|21|280,85 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|23/04/2018|1,60 €|21|1,94 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|23/04/2018|134,50 €|21|162,75 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|24/04/2018|112,52 €|21|136,15 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|24/04/2018|157,55 €|21|190,64 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|24/04/2018|53,91 €|21|65,23 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|24/04/2018|80,73 €|21|97,68 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|24/04/2018|93,27 €|21|112,86 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|24/04/2018|49,65 €|21|60,08 €|
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|24/04/2018|2.453,50 €|21|2.968,74 €|
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|24/04/2018|906,13 €|21|1.096,42 €|
+|B62759519|FERSIX|ES - SPAIN<br>(España)|08 - Barcelona|08420|24/04/2018|126,00 €|21|152,46 €|
+|B60838216|MERCURY BARCELONA|ES - SPAIN<br>(España)|08 - Barcelona|08005|24/04/2018|1.063,20 €|21|1.286,47 €|
+
+
+5
+
+<!-- pàgina 6 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|25/04/2018|137,02 €|21|165,79 €|
+|---|---|---|---|---|---|---|---|---|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|25/04/2018|14,68 €|21|17,76 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|25/04/2018|4,27 €|21|5,17 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|25/04/2018|685,88 €|21|829,91 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|26/04/2018|86,00 €|21|104,06 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|26/04/2018|1,60 €|21|1,94 €|
+|B60215373|CARPINTERIA J.MORALES|ES - SPAIN<br>(España)|08 - Barcelona|08105|26/04/2018|2.450,00 €|21|2.964,50 €|
+|B63677629|FOTO DAMIAN|ES - SPAIN<br>(España)|08 - Barcelona|08105|26/04/2018|8,06 €|21|9,75 €|
+|P58123011|~~TALLER ALBORADA (INSTITUS~~<br>MUNICIPAL DE SERVEIS ALS<br>DISCAPACITATS)|ES - SPAIN<br>(España)|08 - Barcelona|08124|26/04/2018|493,92 €|21|597,64 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|27/04/2018|3,51 €|21|4,25 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|27/04/2018|36,38 €|21|44,02 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|27/04/2018|12,94 €|21|15,66 €|
+|A08462517|TRANSCOTO, S.A.|ES - SPAIN<br>(España)|08 - Barcelona|08238|27/04/2018|254,19 €|21|307,57 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|27/04/2018|60,08 €|21|72,70 €|
+|B08903486|METAL-3|ES - SPAIN<br>(España)|08 - Barcelona|08105|27/04/2018|290,20 €|21|351,14 €|
+|B08903486|METAL-3|ES - SPAIN<br>(España)|08 - Barcelona|08105|02/05/2018|108,00 €|21|130,68 €|
+
+
+6
+
+<!-- pàgina 7 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|A43083831|RUZAFA|ES - SPAIN<br>(España)|08 - Barcelona|08159|02/05/2018|217,72 €|21|263,44 €|
+|---|---|---|---|---|---|---|---|---|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|02/05/2018|12,76 €|21|15,44 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|03/05/2018|111,47 €|21|134,88 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|03/05/2018|583,84 €|21|706,45 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|03/05/2018|512,64 €|21|620,29 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|03/05/2018|78,14 €|21|94,55 €|
+|B97208219|OFIFAST – CASTEVILA|ES - SPAIN<br>(España)|46 - València|46228|03/05/2018|125,06 €|21|151,32 €|
+|A58093816|PMC GRUP 1985, SA|ES - SPAIN<br>(España)|08 - Barcelona|08192|03/05/2018|51,09 €|21|61,82 €|
+|B63778278|GRUPO SANTA OSORIO|ES - SPAIN<br>(España)|08 - Barcelona|08105|03/05/2018|31,08 €|21|37,61 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/05/2018|45,00 €|21|54,45 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/05/2018|130,90 €|21|158,39 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|07/05/2018|1,40 €|21|1,69 €|
+|B61015012|SERRAT BUS|ES - SPAIN<br>(España)|08 - Barcelona|08252|08/05/2018|280,00 €|10|308,00 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|08/05/2018|111,33 €|21|134,71 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|08/05/2018|59,00 €|21|71,39 €|
+|B64802879|SOTAPREU|ES - SPAIN<br>(España)|08 - Barcelona|08105|09/05/2018|205,79 €|21|249,01 €|
+
+
+7
+
+<!-- pàgina 8 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|10/05/2018|67,58 €|21|81,77 €|
+|---|---|---|---|---|---|---|---|---|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|11/05/2018|40,62 €|21|49,15 €|
+|B55068647|~~RENOTEC ESPORT~~<br>(RENOVACIONS TECNOLOGIQUES<br>ESPORTIVES, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08225|11/05/2018|451,00 €|21|545,71 €|
+|B55068647|~~RENOTEC ESPORT~~<br>(RENOVACIONS TECNOLOGIQUES<br>ESPORTIVES, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08225|11/05/2018|1.725,00 €|21|2.087,25 €|
+|A59882290|PNEUMATICS REIXAC|ES - SPAIN<br>(España)|08 - Barcelona|08110|11/05/2018|18,60 €|21|22,51 €|
+|B63434864|CEMET, SL|ES - SPAIN<br>(España)|08 - Barcelona|08038|11/05/2018|925,00 €|21|1.119,25 €|
+|A08428658|TALLERES VELILLA|ES - SPAIN<br>(España)|08 - Barcelona|08420|11/05/2018|340,00 €|21|411,40 €|
+|B60838216|MERCURY BARCELONA|ES - SPAIN<br>(España)|08 - Barcelona|08005|11/05/2018|275,00 €|21|332,75 €|
+|A55078174|AGRO BOSCH LOGISTIC|ES - SPAIN<br>(España)|17 - Girona|17079|14/05/2018|900,00 €|10|990,00 €|
+|A58907726|MAQUINÁRIA AGRÍCOLA<br>RUSIÑOL|ES - SPAIN<br>(España)|08 - Barcelona|08260|14/05/2018|130,74 €|21|158,20 €|
+|A08586539|SORLI DISCAU (SUPERFICIES DE<br>ALIMENTACION SA)|ES - SPAIN<br>(España)|08 - Barcelona|08105|14/05/2018|3,98 €|21|4,82 €|
+|B59823039|CREALFA|ES - SPAIN<br>(España)|08 - Barcelona|08202|14/05/2018|990,00 €|21|1.197,90 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|14/05/2018|27,82 €|21|33,66 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|14/05/2018|25,00 €|21|30,25 €|
+|B60447638|SL DE VIVENDES I PARKINGS|ES - SPAIN<br>(España)|08 - Barcelona|08105|14/05/2018|40,91 €|21|49,50 €|
+|A43083831|RUZAFA|ES - SPAIN<br>(España)|08 - Barcelona|08159|14/05/2018|217,72 €|21|263,44 €|
+
+
+8
+
+<!-- pàgina 9 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B58915950|SOFITEC|ES - SPAIN<br>(España)|08 - Barcelona|08014|15/05/2018|117,00 €|21|141,57 €|
+|---|---|---|---|---|---|---|---|---|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|15/05/2018|66,52 €|21|80,49 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|15/05/2018|20,45 €|21|24,75 €|
+|A58093816|PMC GRUP 1985, SA|ES - SPAIN<br>(España)|08 - Barcelona|08192|16/05/2018|31,49 €|21|38,10 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|16/05/2018|225,00 €|21|272,25 €|
+|A58907726|MAQUINÁRIA AGRÍCOLA<br>RUSIÑOL|ES - SPAIN<br>(España)|08 - Barcelona|08260|16/05/2018|203,33 €|21|246,03 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|16/05/2018|92,32 €|21|111,71 €|
+|A58494253|MAUSA RENT, SAU|ES - SPAIN<br>(España)|08 - Barcelona|08073|16/05/2018|22,95 €|21|27,77 €|
+|B60838216|MERCURY BARCELONA|ES - SPAIN<br>(España)|08 - Barcelona|08005|17/05/2018|495,00 €|21|598,95 €|
+|B97208219|OFIFAST – CASTEVILA|ES - SPAIN<br>(España)|46 - València|46228|17/05/2018|135,88 €|21|164,41 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|17/05/2018|13,02 €|21|15,75 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|17/05/2018|139,02 €|21|168,21 €|
+|B66365214|ARCO MUNTATGES|ES - SPAIN<br>(España)|08 - Barcelona|08301|17/05/2018|991,00 €|21|1.199,11 €|
+|B61112652|PARCS I JARDINS CATALUNYA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08184|18/05/2018|825,00 €|21|998,25 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|18/05/2018|360,19 €|21|435,83 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|18/05/2018|357,84 €|21|432,99 €|
+
+
+9
+
+<!-- pàgina 10 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|21/05/2018|41,94 €|21|50,75 €|
+|---|---|---|---|---|---|---|---|---|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|21/05/2018|116,37 €|21|140,81 €|
+|37737567H|MARIA ARACELI DE LUNA|ES - SPAIN<br>(España)|08 - Barcelona|08186|22/05/2018|28,84 €|21|34,90 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|22/05/2018|105,00 €|21|127,05 €|
+|A08586539|SORLI DISCAU (SUPERFICIES DE<br>ALIMENTACION SA)|ES - SPAIN<br>(España)|08 - Barcelona|08105|22/05/2018|100,00 €|21|121,00 €|
+|27903001E|TEJIDOS MONTORNES (Salvador<br>Alfaro Vela)|ES - SPAIN<br>(España)|08 - Barcelona|08105|22/05/2018|650,85 €|21|787,53 €|
+|B59823039|CREALFA|ES - SPAIN<br>(España)|08 - Barcelona|08203|22/05/2018|270,00 €|21|326,70 €|
+|A43083831|RUZAFA|ES - SPAIN<br>(España)|08 - Barcelona|08159|23/05/2018|450,67 €|21|545,31 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|23/05/2018|4,16 €|21|5,03 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|23/05/2018|24,02 €|21|29,06 €|
+|B59144824|PLANNING GENERAL<br>D'ESPECTACLES|ES - SPAIN<br>(España)|08 - Barcelona|08012|23/05/2018|1.600,00 €|21|1.936,00 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|24/05/2018|113,22 €|21|137,00 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|24/05/2018|16,61 €|21|20,10 €|
+|F08226714|ABACUS|ES - SPAIN<br>(España)|08 - Barcelona|08124|24/05/2018|187,31 €|4|194,80 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|24/05/2018|72,00 €|21|87,12 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|24/05/2018|37,60 €|21|45,50 €|
+
+
+10
+
+<!-- pàgina 11 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|25/05/2018|51,84 €|21|62,73 €|
+|---|---|---|---|---|---|---|---|---|
+|B66792615|ABC MOLLET (MOLLET<br>SUBMINISTRAMENTS, SL)|ES - SPAIN<br>(España)|08 - Barcelona|08124|25/05/2018|126,31 €|21|152,84 €|
+|J08967358|TALLERES LEMANS|ES - SPAIN<br>(España)|08 - Barcelona|08105|25/05/2018|308,65 €|21|373,47 €|
+|F60885753|COPISTERIA EL PUNT, SCCL|ES - SPAIN<br>(España)|08 - Barcelona|08124|25/05/2018|6,21 €|21|7,51 €|
+|A08472276|WÜRTH ESPAÑA|ES - SPAIN<br>(España)|08 - Barcelona|08184|25/05/2018|336,09 €|21|406,67 €|
+|B86212412|VESTUARIO DESECHABLE SLU|ES - SPAIN<br>(España)|28 - Madrid|28079|25/05/2018|259,20 €|21|313,63 €|
+|A43049501|SERVEIS REUNITS, SA|ES - SPAIN<br>(España)|08 - Barcelona|08105|25/05/2018|58,29 €|21|70,53 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|28/05/2018|80,46 €|21|97,36 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|28/05/2018|25,50 €|21|30,86 €|
+|F17849290|GARBET, Neteja i Manteniment<br>integral, EI, SCCL|ES - SPAIN<br>(España)|08 - Barcelona|08027|28/05/2018|241,50 €|21|292,22 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|29/05/2018|152,28 €|21|184,26 €|
+|B97208219|OFIFAST – CASTEVILA|ES - SPAIN<br>(España)|46 - València|46228|29/05/2018|148,94 €|21|180,22 €|
+|A58907726|MAQUINÁRIA AGRÍCOLA<br>RUSIÑOL|ES - SPAIN<br>(España)|08 - Barcelona|08260|30/05/2018|86,94 €|21|105,20 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|30/05/2018|143,78 €|21|173,97 €|
+|A08586539|SORLI DISCAU (SUPERFICIES DE<br>ALIMENTACION SA)|ES - SPAIN<br>(España)|08 - Barcelona|08105|30/05/2018|30,35 €|21|36,72 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|30/05/2018|55,64 €|21|67,32 €|
+
+
+11
+
+<!-- pàgina 12 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|A08586539|SORLI DISCAU (SUPERFICIES DE<br>ALIMENTACION SA)|ES - SPAIN<br>(España)|08 - Barcelona|08105|30/05/2018|5,99 €|21|7,25 €|
+|---|---|---|---|---|---|---|---|---|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|30/05/2018|9,90 €|21|11,98 €|
+|B60163052|WATER FIRE, SL|ES - SPAIN<br>(España)|08 - Barcelona|08252|30/05/2018|52,20 €|21|63,16 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|30/05/2018|40,62 €|21|49,15 €|
+|B60781168|ARTISORRA|ES - SPAIN<br>(España)|08 - Barcelona|08209|30/05/2018|509,98 €|21|617,08 €|
+|B60163052|WATER FIRE, SL|ES - SPAIN<br>(España)|08 - Barcelona|08252|30/05/2018|13,06 €|21|15,80 €|
+|B64053697|OFFICAT|ES - SPAIN<br>(España)|08 - Barcelona|08187|30/05/2018|76,51 €|21|92,58 €|
+|B63590913|BLUECITY SMART ELEMENTS<br>(INFINIT VALUENGINEERING, SL)|ES - SPAIN<br>(España)|08 - Barcelona|08192|30/05/2018|143,00 €|21|173,03 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|30/05/2018|40,62 €|21|49,15 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|31/05/2018|123,50 €|21|149,44 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|31/05/2018|48,42 €|21|58,59 €|
+|B61515474|USIS GUIRAO, SL|ES - SPAIN<br>(España)|08 - Barcelona|08115|31/05/2018|146,39 €|21|177,13 €|
+|B60215373|CARPINTERIA J.MORALES|ES - SPAIN<br>(España)|08 - Barcelona|08105|31/05/2018|295,00 €|21|356,95 €|
+|A08146367|SOREA|ES - SPAIN<br>(España)|08 - Barcelona|08105|31/05/2018|1.816,42 €|21|2.197,87 €|
+|A46057345|INDUSTRIAS SALUDES|ES - SPAIN<br>(España)|08 - Barcelona|08110|01/06/2018|496,90 €|21|601,25 €|
+|A58907726|MAQUINÁRIA AGRÍCOLA<br>RUSIÑOL|ES - SPAIN<br>(España)|08 - Barcelona|08260|01/06/2018|8,62 €|21|10,43 €|
+
+
+12
+
+<!-- pàgina 13 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|01/06/2018|168,35 €|21|203,70 €|
+|---|---|---|---|---|---|---|---|---|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|01/06/2018|130,90 €|21|158,39 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|01/06/2018|108,81 €|21|131,66 €|
+|B08903486|METAL-3|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/06/2018|224,89 €|21|272,12 €|
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|04/06/2018|123,60 €|21|149,56 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/06/2018|16,61 €|21|20,10 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/06/2018|74,18 €|21|89,76 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|04/06/2018|24,75 €|21|29,95 €|
+|B59987529|BENITO URBAN, SLU|ES - SPAIN<br>(España)|08 - Barcelona|08500|04/06/2018|897,92 €|21|1.086,48 €|
+|F58143512|COOPERATIVA LA PERPETUENCA,<br>SCCL|ES - SPAIN<br>(España)|08 - Barcelona|08130|04/06/2018|52,00 €|21|62,92 €|
+|F58143512|COOPERATIVA LA PERPETUENCA,<br>SCCL|ES - SPAIN<br>(España)|08 - Barcelona|08130|04/06/2018|24,00 €|21|29,04 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|05/06/2018|128,23 €|21|155,16 €|
+|B63036107|HELP SPORT, SL|ES - SPAIN<br>(España)|08 - Barcelona|08025|05/06/2018|25,85 €|21|31,28 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|05/06/2018|123,65 €|21|149,62 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|05/06/2018|72,39 €|21|87,59 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|05/06/2018|298,08 €|21|360,68 €|
+
+
+13
+
+<!-- pàgina 14 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|05/06/2018|147,61 €|21|178,61 €|
+|---|---|---|---|---|---|---|---|---|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|05/06/2018|118,44 €|21|143,31 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|06/06/2018|119,86 €|21|145,03 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|06/06/2018|99,67 €|21|120,60 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|06/06/2018|56,03 €|21|67,80 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|07/06/2018|87,84 €|21|106,29 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|07/06/2018|139,00 €|21|168,19 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|08/06/2018|133,76 €|21|161,85 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|11/06/2018|106,18 €|21|128,48 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|12/06/2018|21,00 €|21|25,41 €|
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|12/06/2018|127,88 €|21|154,73 €|
+|B60754850|AUTOCARES ALEJANDRO|ES - SPAIN<br>(España)|08 - Barcelona|08124|12/06/2018|472,73 €|10|520,00 €|
+|B60915279|URBE SBD|ES - SPAIN<br>(España)|08 - Barcelona|08019|12/06/2018|794,00 €|21|960,74 €|
+|B63377238|SALTOKI|ES - SPAIN<br>(España)|08 - Barcelona|08402|13/06/2018|760,57 €|21|920,29 €|
+|J08967358|TALLERES LEMANS|ES - SPAIN<br>(España)|08 - Barcelona|08105|13/06/2018|346,79 €|21|419,62 €|
+|B82080177|RICOH ESPAÑA, SLU|ES - SPAIN<br>(España)|08 - Barcelona|08205|13/06/2018|1.204,29 €|21|1.457,19 €|
+
+
+14
+
+<!-- pàgina 15 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|13/06/2018|24,75 €|21|29,95 €|
+|---|---|---|---|---|---|---|---|---|
+|39166009E|Jaume Reig i Sellares (VIVER<br>TORRE LLOSELLAS)|ES - SPAIN<br>(España)|08 - Barcelona|08790|14/06/2018|688,50 €|10|757,35 €|
+|77675965C|ESPORTS AGUILA (Antoni Aguilà)|ES - SPAIN<br>(España)|08 - Barcelona|08130|14/06/2018|127,65 €|21|154,46 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|15/06/2018|331,99 €|21|401,71 €|
+|Q5855028F|COL·LEGI OFICIAL DE PSICOLOGIA<br>DE CATALUNYA|ES - SPAIN<br>(España)|08 - Barcelona|08015|15/06/2018|405,00 €|21|490,05 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|15/06/2018|0,99 €|21|1,20 €|
+|39184774L|TUCCI-IMPORT|ES - SPAIN<br>(España)|08 - Barcelona|08224|15/06/2018|62,80 €|21|75,99 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|18/06/2018|149,87 €|21|181,34 €|
+|B08903486|METAL-3|ES - SPAIN<br>(España)|08 - Barcelona|08105|18/06/2018|240,00 €|21|290,40 €|
+|B08903486|METAL-3|ES - SPAIN<br>(España)|08 - Barcelona|08105|18/06/2018|55,00 €|21|66,55 €|
+|A59091702|COMERCIAL TRULLAS, SA|ES - SPAIN<br>(España)|08 - Barcelona|08401|18/06/2018|19,25 €|21|23,29 €|
+|B64053697|OFFICAT|ES - SPAIN<br>(España)|08 - Barcelona|08187|19/06/2018|105,34 €|21|127,46 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|19/06/2018|74,17 €|21|89,75 €|
+|B66792615|ABC MOLLET (MOLLET<br>SUBMINISTRAMENTS, SL)|ES - SPAIN<br>(España)|08 - Barcelona|08124|21/06/2018|446,23 €|21|539,94 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|21/06/2018|5,00 €|21|6,05 €|
+|A28122125|CANON|ES - SPAIN<br>(España)|08 - Barcelona|08820|21/06/2018|548,25 €|21|663,38 €|
+
+
+15
+
+<!-- pàgina 16 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|21/06/2018|111,38 €|21|134,77 €|
+|---|---|---|---|---|---|---|---|---|
+|B66792615|ABC MOLLET (MOLLET<br>SUBMINISTRAMENTS, SL)|ES - SPAIN<br>(España)|08 - Barcelona|08124|21/06/2018|126,00 €|21|152,46 €|
+|B61740742|LOMAR|ES - SPAIN<br>(España)|08 - Barcelona|08400|21/06/2018|520,60 €|21|629,93 €|
+|37321910V|ISABEL CARABALLO SOBRINO (BB<br>GRAPHICS)|ES - SPAIN<br>(España)|08 - Barcelona|08184|21/06/2018|378,24 €|21|457,67 €|
+|B61225520|VOLTA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08291|21/06/2018|532,50 €|21|644,33 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|21/06/2018|93,18 €|21|112,75 €|
+|46119951Y|LLIBRERIA CASAS (Montserrat<br>Blanch Casas)|ES - SPAIN<br>(España)|08 - Barcelona|08105|22/06/2018|1.392,40 €|4|1.448,10 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|22/06/2018|57,40 €|21|69,45 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|25/06/2018|109,52 €|21|132,52 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|25/06/2018|105,18 €|21|127,27 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|26/06/2018|50,00 €|21|60,50 €|
+|B64156698|CELULOSAS ESTEVE|ES - SPAIN<br>(España)|08 - Barcelona|08143|26/06/2018|109,16 €|21|132,08 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|26/06/2018|1.106,40 €|21|1.338,74 €|
+|27903001E|TEJIDOS MONTORNES (Salvador<br>Alfaro Vela)|ES - SPAIN<br>(España)|08 - Barcelona|08105|26/06/2018|47,60 €|21|57,60 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|26/06/2018|5,66 €|21|6,85 €|
+|B64682115|FERRETERIA PEDROLA|ES - SPAIN<br>(España)|08 - Barcelona|08105|27/06/2018|21,86 €|21|26,45 €|
+
+
+16
+
+<!-- pàgina 17 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|27/06/2018|36,19 €|21|43,79 €|
+|---|---|---|---|---|---|---|---|---|
+|A08586539|SORLI DISCAU (SUPERFICIES DE<br>ALIMENTACION SA)|ES - SPAIN<br>(España)|08 - Barcelona|08105|27/06/2018|10,16 €|21|12,29 €|
+|75353054V|GRUPO LOBER (Jose Gutierrez<br>Sánchez)|ES - SPAIN<br>(España)|08 - Barcelona|08105|27/06/2018|49,08 €|21|59,39 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|28/06/2018|75,32 €|21|91,14 €|
+|74312067X|COMERCIAL MUÑOZ|ES - SPAIN<br>(España)|08 - Barcelona|03150|28/06/2018|380,10 €|4|395,30 €|
+|B46278537|ABBE GLOBAL, SL|ES - SPAIN<br>(España)|46 - València|46190|28/06/2018|252,30 €|21|305,28 €|
+|A58093816|PMC GRUP 1985, SA|ES - SPAIN<br>(España)|08 - Barcelona|08192|28/06/2018|55,46 €|21|67,11 €|
+|B97208219|OFIFAST – CASTEVILA|ES - SPAIN<br>(España)|46 - València|46228|28/06/2018|69,99 €|21|84,69 €|
+|B80487994|GE POWER CONTROLS IBERICA|ES - SPAIN<br>(España)|08 - Barcelona|08223|28/06/2018|1.108,14 €|21|1.340,85 €|
+|ESN2760245G|THOMANN GMBH|DE - GERMANY<br>(Deutschland)|99 - Província estrangera|99999|28/06/2018|194,21 €|21|235,00 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|28/06/2018|877,18 €|21|1.061,39 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|28/06/2018|492,20 €|21|595,56 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|28/06/2018|55,00 €|21|66,55 €|
+|ESN2760245G|THOMANN GMBH|DE - GERMANY<br>(Deutschland)|99 - Província estrangera|99999|28/06/2018|1.792,00 €|21|1.792,00 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|29/06/2018|23,36 €|21|28,27 €|
+|B61952016|PUBLICIDAD MATEO Y JURADO,<br>SL|ES - SPAIN<br>(España)|08 - Barcelona|08105|29/06/2018|30,00 €|21|36,30 €|
+
+
+17
+
+<!-- pàgina 18 -->
+
+# **COMANDES I CONTRACTES MENORS 2T 2018** 
+
+|F08226714|ABACUS|ES - SPAIN<br>(España)|08 - Barcelona|08124|29/06/2018|56,26 €|21|68,07 €|
+|---|---|---|---|---|---|---|---|---|
+|A08586539|SORLI DISCAU (SUPERFICIES DE<br>ALIMENTACION SA)|ES - SPAIN<br>(España)|08 - Barcelona|08105|29/06/2018|62,58 €|21|75,72 €|
+|A08132656|MAUSA (MADERAS DEL ALTO<br>URGELL, SA)|ES - SPAIN<br>(España)|08 - Barcelona|08073|29/06/2018|15,30 €|21|18,51 €|
+|B62175575|SERVEIS VIALS DEL VALLÈS|ES - SPAIN<br>(España)|08 - Barcelona|08480|29/06/2018|118,97 €|21|143,95 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|29/06/2018|107,44 €|21|130,00 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|29/06/2018|18,46 €|21|22,34 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|29/06/2018|44,56 €|21|53,92 €|
+|B66209966|SUMINISTRADORA RENOVA, SL|ES - SPAIN<br>(España)|08 - Barcelona|08124|30/06/2018|78,98 €|21|95,57 €|
+
+
+18
+
+<!-- pàgina 19 -->
+
+# **CONTRACTES MENORS 2T 2018** 
+
+|**EXPEDIENT**|**TÍTOL**|**TIPUS DE**<br>**CONTRACTE**|**Data**<br>**adjudicació**|**IMPORT ADJUDICAT**<br>**(IVA exclòs)**|**ADJUDICATARI**|
+|---|---|---|---|---|---|
+|**1112/2018**|**MANTENIMENT PROGRAMA CONFECCIÓ DE NÒMINES**|SERVEIS|05/04/2018|**1.685,00 €**|**A3 SOFTWARE, Grupo Wolters**<br>**Kluwer**|
+|**1326/2018**|**SUBMINISTRAMENT DE JARDINERES PER A LA INSTAL·LACIÓ A LA VIA PÚBLICA**|SUBMINISTRAMENT|12/04/2018|**3.442,20 €**|**Gitma - Asua BG, 96, SL**|
+|**1373/2018**|**Eliminació de 9 pollancres a la zona del Carrer Estació**|SERVEIS|12/04/2018|**3.420,00 €**|**Parcs i Jardins Catalunya, SL**|
+|**1450/2018**|**ASSEGURANÇA PER A LA COBERTURA DE LA RESPONSABILITAT CIVIL OBLIGATÒRIA**<br>**DELS VEHICLES DE L'AJUNTAMENT**|SERVEIS|12/04/2018|**3.965,00 €**|**FIATC MUTUA DE SEGUROS**<br>(mediació: FERRER Y OJEDA<br>CORREDURÍA DE SEGUROS)|
+|**2626/2017**|**Representació de l'Ajuntament i exercir la direcció jurídic en la seva defensa en el contenciós**<br>**administratiu contra l'acord del Govern de la Generalitat de Catalunya, de 4 d'agost de 2016,**<br>**d'aprovació definitiva de la modificació puntual del pla general metropolità a l'àmbit de**<br>**Montcada Nord - Parc de la Riera Seca -MODFICACIÓ de l'encàrrec efectuat al despatx Roca**<br>**Junyent, SL, aprovat  per JGL 26/01/17, per tal d'encarregar-li al despatx Tornos Abogados,**<br>**SL mantenint la continuïtat en la defensa per part de l'advocat**|PRIVAT|12/04/2018|**12.100,00 €**|**Tornos Abogados, SL,**|
+|**1154/2018**|**MANTENIMENT D'UN SERVIDOR INFORMÀTIC (HP Proliant ML370)**|SERVEIS|19/04/2018|**430,00 €**|**ICOT**|
+|**1359/2018**|**MANTENIMENT DEL SOFTWARE I HARDWARE DEL PROGRAMA DEL CONTROL HORARI**|SERVEIS|19/04/2018|**1.265,00 €**|**SPEC (A08537300)**|
+|**1466/2018**|**TRACTAMENT FITOSANITARI DELS ARBRES:Plaga processionària del pi,Tractament de les**<br>**plagues de les palmeres I Tractament de la resta d'arbrat públic del municipi.**|SERVEIS|19/04/2018|**7.485,00 €**|**ALEMANY FITOSANITARIS,**<br>**SLU**|
+|**2453/2017**|**SUBMINISTRAMENT, EN RÈGIM D'ARRENDAMENT FINANCER (6 mesos), D'UN VEHICLE**<br>**POLICIAL - Ford Focus –**PRÒRROGA PER 1 MES|SUBMINISTRAMENT|19/04/2018|**864,90 €**|**Vehículos de Intervenció**<br>**Rápida, SL**|
+|**260/2018**|**Subministrament d’uniformitat d’hivern de la Policia Local**|SERVEIS|19/04/2018|**5.480,10 €**|**SASTRERIA TARRÉS**|
+|**1601/2018**|**Prestació del servei de tramitació de la reclamació prèvia davant la Generalitat de Catalunya,**<br>**de les quantitats derivades de l'obligació de sosteniment de les llars d'infants municipals**|SERVEIS|26/04/2018|**1.500,00 €**|**Acordia ACR, SL**|
+|**1652/2018**|**Contracte per a l'elaboració d'un estudi tècnic i econòmic sobre la gestió del servei de**<br>**subministrament municipal d'aigua potable – 3 mesos de termini d’execució**|SERVEIS|26/04/2018|**3.000,00 €**|**Gestió Integral d'Aigües de**<br>**Catalunya, SA – GIACSA**|
+|**774/2017**|**Contracte per a la redacció del projecte**<br> **d'execució, direcció tècnica de l'obra i elaboració de**<br>**l'estudi bàsic de seguretat i salut i coordinació de l'obra de rehabilitació de la nau del C. Sant**<br>**Llorenç, 17**|SERVEIS|03/05/2018|**11.701,59 €**|**Click ARQ Estudio de**<br>**Arquitectura, SL**|
+
+
+19
+
+<!-- pàgina 20 -->
+
+# **CONTRACTES MENORS 2T 2018** 
+
+|**1759/2018**|**PREVENCIÓ DE RISCOS LABORALS -PRÒRROGA**|SERVEIS|17/05/2018|**8.157,50 €**|**Serviprein Sociedad de**<br>**Prevención, SL (PREVINT)**|
+|---|---|---|---|---|---|
+|**1827/2018**|**Aprovar el contracte per al subministrament i instal·lació d'un gronxador adaptat inclusiu a la**<br>**Pl. de la Sardana**|SUBMINISTRAMENT|17/05/2018|**4.192,00 €**|**Urbe SBD, SL(B60915279)**|
+|**1985/2018**|**Subministrament de combustible per als vehicles de l’Ajuntament de la Llagosta**|SUBMINISTRAMENT|24/05/2018|**10.000,00 €**|**PETRO LOW COST**|
+|**1985/2018**|**Subministrament de combustible per als vehicles de l’Ajuntament de la Llagosta -**<br>**AMPLIACIÓ DE LA DESPESA EN 3200€**|SUBMINISTRAMENT|24/05/2018|**3.200,00 €**|**PETRO LOW COST**|
+|**2194/2018**|**Obra de construcció d'un col·lector de 35 metres al Ptge. Pedrosa**- (Aprovats 7.381,25€ sense<br>IVA, despesa final 8.477,25€ sense IVA)|OBRA|31/05/2018|**7.381,25 €**|**GONZALO GARCIA, SA**<br>**(A58488065)**|
+|**2459/2018**|**Prestació de l'obra de reparació de les filtracions al Ptge. Pablo Picasso**(1a certificació de<br>2.559,57€ sense IVA, 2a certificació de 5.590,00€ i  falta 3a.....)|OBRA|14/06/2018|**11.862,99 €**|**GONZALO GARCIA, SA**<br>**(A58488065)**|
+|**2377/2018**|**Subministrament de divers material per a l'emissora municipal (2 auriculars AKG model K-**<br>**240 MKII + 2 micròfons Sennherisser MD441-U + 2 protectors antivent pels micròfons**<br>**Sennheisser MZW441A) – PREU FINAL 1,792,00€**|SERVEIS|21/06/2018|**1.638,02 €**|**THOMANN GmbH**|
+
+
+20
+

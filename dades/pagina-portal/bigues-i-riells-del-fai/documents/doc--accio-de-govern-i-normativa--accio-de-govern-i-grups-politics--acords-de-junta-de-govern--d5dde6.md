@@ -1,0 +1,84 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d5dde6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08023"
+titol: "Descarrega els Acords de Junta de Govern Local 18072025"
+url: "https://seu-e.cat/documents/27966/9121798/Descarrega+els+Acords+de+Junta+de+Govern+Local+18072025/e4b8129a-d071-46f1-99d9-e228f9bcb826"
+data: "2025-07-18"
+pdf: "https://seu-e.cat/documents/27966/9121798/Descarrega+els+Acords+de+Junta+de+Govern+Local+18072025/e4b8129a-d071-46f1-99d9-e228f9bcb826"
+pagines: 2
+paraules: 470
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ADVERTIMENT: La versió dels textos de les actes de les sessions realitzades per la Junta de Govern Local que es penja a la seu electrònica té finalitats exclusivament informatives. Les actes es troben transcrites en els llibres habilitats legalment, protocol·litzats amb la rúbrica del president i el segell de la corporació, que en tot cas prevalen en cas de divergència amb la versió electrònica que trobeu penjada. El present document és una versió de l’acta de la reunió realitzada per la Junta de Govern Local en la data que s’indica, de la qual només se n’ha mantingut l’ordre del <u>dia.</u> 
+
+# **Secretaria general** 
+
+# **ACTA DE SESSIÓ DE LA JUNTA DE GOVERN LOCAL DE L’AJUNTAMENT DE BIGUES I RIELLS DEL FAI** 
+
+# **Identificació de la sessió** 
+
+Sessió núm.: 26 Núm. d’exp.: SCR/2025/165 Caràcter: Ordinari Data: 18 de juliol de 2025 Hora: 14:00 Lloc: Alcaldia 
+
+# **<u><mark>Hi assisteixen</mark></u>** 
+
+Alcalde President - GALIANO PERALTA, JOAN JOSEP Grup d'ERC-AM - ESCOBAR GOMERA, MAITE Grup d'ERC-AM - MARTINEZ OLOMBRADA, EVA Grup del PSC-CP - MORENO LEON, JUAN 
+
+Secretari interventor - HIERRO MEDINA, ANTONIO JOSÉ 
+
+# **<mark>S’han excusat d’assistir-hi:</mark>** 
+
+Grup d'ERC-AM - TRIPIANA RIVAS, JOSEP ANTONI Grup d'ERC-AM - VERDUGO PEREZ, ANTONI (convidat) 
+
+# **ORDRE DEL DIA** 
+
+1. Lectura i aprovació de l'acta de la sessió anterior 
+
+2. Proposta d'aprovació pagament relació de factures O/2025/43 (SSE/2025/162) 
+
+3. Proposta de denegació ajut d'urgència social per despeses de l'habitatge (SSS/2024/1198) 
+
+4. Proposta de denegació ajut d'urgència social per despeses de logopeda (SSS/2025/310) 
+
+5. Proposta d'aprovació ajut d'urgència social pel servei de teleassistència (SSS/2025/340) 
+
+6. Proposta d'aprovació ajut d'urgència social per manutenció (SSS/2025/345) 
+
+1/2
+
+<!-- pàgina 2 -->
+
+4 Av. Prat de la Riba, 167
+
+i 08415 Bi i Riells del Fai
+ct ME pic EC ell
+Bigues I Riells del Fal vvvvvv.biguesiriells.cat
+
+7.Proposta d'aprovació ajut d'urgència social per manutenció (SSS/2025/346)
+8. Proposta d'aprovació ajut d'urgència social pel servei de teleassistència (SSS/2025/351)
+9. Proposta d'aprovació ajut d'urgència social per manutenció (SSS/2025/474)
+
+La Junta de Govern Local, ho aprova tot per unanimitat.
+
+l no havent-hi cap més punt en l'ordre dia, essent les 14:20h, l'alcalde president aixeca la
+sessió, de la qual, com a secretari, estenc aquesta acta.
+
+Signat electrònicament, a Bigues i Riells del Fai, a la data que figura a la signatura.
+
+Vist i plau
+
+ae
+ES fa GALIANO
+ANTONIO JOSE I fi BENS
+— Es, Secretari I L. Alecide
+el interventor 5
+
+21/07/2025 Ajuntament de 29/07/2025
+
+14:32 Bigues i Riells del Fai US MD
+

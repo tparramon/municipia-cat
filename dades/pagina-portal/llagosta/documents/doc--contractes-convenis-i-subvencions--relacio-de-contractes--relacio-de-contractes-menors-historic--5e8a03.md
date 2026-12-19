@@ -1,0 +1,5826 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--5e8a03"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "08105"
+titol: "Relació de contractes menors i comandes. 3r trimestre 2019"
+url: "https://seu-e.cat/documents/29295/9589333/Contractes+menors+3er+trimestre+2019.ods/a041fece-0d51-4bb0-882f-f420d4840e77"
+data: "2019"
+pdf: "https://seu-e.cat/documents/29295/9589333/Contractes+menors+3er+trimestre+2019.ods/a041fece-0d51-4bb0-882f-f420d4840e77"
+pagines: 1
+paraules: 7533
+extraccio: "odt"
+motor: "6"
+---
+La mida màxima permesa és de 43 caràcters.
+
+El valor induït no coincideix amb les restriccions definides:
+
+-Numèric sencer de 4 caràcters.
+
+-Valor comprés entre 2000 i 2030, ambdós inclosos.
+
+La mida màxima permesa és de 2000 caràcters.
+
+El valor introduït no coincideix amb les restriccions definides:
+
+-Números separats per / per indicar el dia, mes i any, dd/mm/aaa
+
+-Valor comprés entre 2000 i 2030, ambdós inclosos.
+
+La mida màxima permesa és de 700 caràcters
+
+La mida màxima permesa és de 15 caràcters.
+
+El valor introduït no coincideix amb les restriccions definides:
+
+-Només pot ser un valor de la llista
+
+Núm. de l'expedient
+
+Exercici de l'expedient
+
+Objecte del contracte
+
+Import d'adjudicació amb IVA
+
+Data inici d'execució
+
+Data fi d'execució
+
+Denominació empresa adjudicatària
+
+NIF empresa adjudicatària
+
+Informe justificatiu (art.159 Llei 5/2017)
+
+TIPUS
+
+REGIDORIA
+
+DESTINACIÓ
+
+N.º PEDIDO
+
+N.º FACTURA
+
+DATA FACT
+
+EXP.FACTURA
+
+148/2019
+
+2019
+
+Portada contenidor 12m3 al viver mpal
+
+38,74 €
+
+01/07/2019
+
+-
+
+TRANSCOTO
+
+A08462517
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+VIA PÚBLICA
+
+06.27.19.10.41
+
+19006598
+
+30/06/2019
+
+FACT-2019-1620
+
+2258/2019
+
+2019
+
+Pintura ecol algodon 4l i rotlle plàstic cubretodo
+
+24,10 €
+
+01/07/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+EDIFICI CONSISTORIAL
+
+06.28.19.12.34
+
+21
+
+06/06/2019
+
+FACT-2019-1192
+
+2258/2019
+
+2019
+
+Pintura ecol algodon 4l i rodet maxima d-50
+
+31,90 €
+
+01/07/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+EDIFICI CONSISTORIAL
+
+06.28.19.12.37
+
+24
+
+11/06/2019
+
+FACT-2019-1194
+
+131/2019
+
+2019
+
+Pot pintura terra gris 4l, rodets i brotxes
+
+66,25 €
+
+01/07/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+PETANCA
+
+06.28.19.12.41
+
+25
+
+12/06/2019
+
+FACT-2019-1196
+
+351/2019
+
+2019
+
+Material de ferreteria MAIG
+
+354,03 €
+
+01/07/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VARIS
+
+06.30.19.18.25
+
+16992-10
+
+31/05/2019
+
+FACT-2019-1129
+
+2074/2019
+
+2019
+
+Trofeus torneig futbol sala Estiu 2019
+
+166,56 €
+
+03/07/2019
+
+-
+
+VICENÇ AGUILÀ BARNOLA
+
+33900170X
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+ESPORTS
+
+Activitat d’estiu
+
+06.14.19.13.46
+
+34/2019
+
+01/07/2019
+
+FACT-2019-1464
+
+124/2019
+
+2019
+
+Material de neteja per Can Pelegrí
+
+88,80 €
+
+04/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+CAN PELEGRÍ
+
+07.02.19.14.04
+
+612403
+
+05/09/2019
+
+FACT-2019-1799
+
+246/2019
+
+2019
+
+Material papereria
+
+90,34 €
+
+04/07/2019
+
+-
+
+LA PAPERERIA DE MOLLET - Manuel Romero Silvestre
+
+77297863S
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+BIBLIOTECA
+
+07.03.19.08.27
+
+G 077290
+
+25/07/2019
+
+FACT-2019-1586
+
+217/2019
+
+2019
+
+Reparació Desbrossadora
+
+47,99 €
+
+04/07/2019
+
+-
+
+MAQUINÁRIA AGRÍCOLA RUSIÑOL
+
+A58907726
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.03.19.10.43
+
+2019A190768
+
+10/07/2019
+
+FACT-2019-1544
+
+124/2019
+
+2019
+
+Limpiatechos con palo extensible
+
+16,89 €
+
+04/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+ESCOLA JOAN MARAGALL
+
+07.03.19.13.31
+
+612403
+
+05/09/2019
+
+FACT-2019-1799
+
+351/2019
+
+2019
+
+Eines i recanvis brigada (serra multifulla, rosques,volanderes,…)
+
+96,55 €
+
+04/07/2019
+
+-
+
+SUMINISTROS HERCAL
+
+B66348855
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+07.03.19.13.36
+
+2496
+
+30/06/2019
+
+FACT-2019-1556
+
+143/2019
+
+2019
+
+Eines i recanvis brigada (serra multifulla, rosques,volanderes,…)
+
+23,03 €
+
+04/07/2019
+
+-
+
+SUMINISTROS HERCAL
+
+B66348855
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CENTRE CULTURAL
+
+07.03.19.14.09
+
+2496
+
+30/06/2019
+
+FACT-2019-1556
+
+493/2019
+
+2019
+
+Recanvis brigada (malla, PYL F-47, resina, varilles,…)
+
+213,70 €
+
+05/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CAMP FUTBOL
+
+06.10.19.10.23
+
+19F0026639
+
+30/06/2019
+
+FACT-2019-1384
+
+131/2019
+
+2019
+
+Sika Fastfix-138 (25kg.)
+
+183,59 €
+
+05/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+06.21.19.08.17
+
+19F0026639
+
+30/06/2019
+
+FACT-2019-1384
+
+147/2019
+
+2019
+
+60 plantes de flor de cada: Begonia, Gazania hibrida, Gazania fulla verda, Impatiens, Lobularia, Petunia, Salvia, Campanuda, Drosanthemum, Verbena i Salvia
+
+413,16 €
+
+05/07/2019
+
+-
+
+Jaume Reig i Sellares (VIVER TORRE LLOSELLAS)
+
+39166009E
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.02.19.12.29
+
+Emit- 38
+
+12/07/2019
+
+FACT-2019-1476
+
+147/2019
+
+2019
+
+Plantes i flors
+
+602,33 €
+
+05/07/2019
+
+-
+
+MERCAT DE FLOR I PLANTA ORN. CATALUNYA
+
+V08834830
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.02.19.13.29
+
+16C0155
+
+08/07/2019
+
+FACT-2019-1821
+
+205/2019
+
+2019
+
+Material oficina
+
+70,56 €
+
+05/07/2019
+
+-
+
+OFIFAST – CASTEVILA
+
+B97208219
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+SERVEIS GENERALS
+
+07.02.19.14.56
+
+VF190 5843
+
+15/07/2019
+
+FACT-2019-1543
+
+2074/2019
+
+2019
+
+Impressió i maquetació de 3000 llibrets d’activitats d’estiu
+
+692,65 €
+
+05/07/2019
+
+-
+
+DBCOOP SCCL
+
+F66096348
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SOCIETAT DEL CONEIXEMENT
+
+INFORMACIÓ MUNICIPAL
+
+07.03.19.12.23
+
+19000302
+
+26/06/2019
+
+FACT-2019-1356
+
+131/2019
+
+2019
+
+Cinta d’abalisament 2 tintes
+
+1.281,83 €
+
+05/07/2019
+
+-
+
+SERVEIS VIALS DEL VALLÈS
+
+B62175575
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.03.19.13.28
+
+2019//192007
+
+31/07/2019
+
+FACT-2019-1618
+
+91/2019
+
+2019
+
+Recanvis brigada (tub aïllant, grapa metal, caixa 3 elem.…)
+
+53,45 €
+
+05/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209968
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CASAL D'AVIS
+
+07.04.19.10.05
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+95/2019
+
+2019
+
+6 Led Disco ajustable 20w 6000k
+
+91,98 €
+
+05/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209967
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+POLICIA LOCAL
+
+07.04.19.10.27
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+410/2019
+
+2019
+
+Blister 3 bombetes E-27- Led 12w 6500K
+
+209,67 €
+
+05/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209969
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ENLLUMENAT PÚBLIC
+
+07.04.19.10.39
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+141/2019
+
+2019
+
+Recanvis brigada (commutador, caixa i marc 1 elem..…)
+
+58,15 €
+
+05/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209969
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ESCOLA LES PLANES
+
+07.04.19.10.50
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+351/2019
+
+2019
+
+Recanvis brigada (collarín, racor.…)
+
+143,38 €
+
+05/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209969
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+07.04.19.10.56
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+246/2019
+
+2019
+
+Ventilador peu 130W 65mm
+
+43,87 €
+
+05/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BIBLIOTECA
+
+07.04.19.12.23
+
+2019/A/1900821
+
+31/07/2019
+
+FACT-2019-1608
+
+95/2019
+
+2019
+
+Brida Nylon blanca 450x7,8 100p.
+
+25,44 €
+
+05/07/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SEGURETAT CIUTADANA
+
+POLICIA LOCAL
+
+07.04.19.12.45
+
+433/2019
+
+2019
+
+Reparació mans lliures 0515FMF
+
+130,26 €
+
+05/07/2019
+
+-
+
+PNEUMATICS REIXAC
+
+A59882290
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+07.05.19.13.10
+
+FV-CR-01-2019-000876
+
+15/07/2019
+
+FACT-2019-1481
+
+131/2019
+
+2019
+
+20 totxanes
+
+9,14 €
+
+09/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.05.19.14.54
+
+19F0031534
+
+31/07/2019
+
+FACT-2019-1628
+
+157/2019
+
+2019
+
+Lloguer autocar 15 places – colònies a Cabrera de Mar
+
+726,00 €
+
+09/07/2019
+
+-
+
+SERRAT BUS
+
+B61015012
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS SOCIALS
+
+FAMILIES DESFAVORIDES
+
+07.08.19.13.47
+
+982
+
+25/07/2019
+
+FACT-2019-1566
+
+157/2019
+
+2019
+
+10 bitllets T-10 de 2 zones
+
+201,00 €
+
+11/07/2019
+
+-
+
+LLIBRERIA CASAS (Montserrat Blanch Casas)
+
+46119951Y
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+07.05.19.15.06
+
+2019063
+
+08/07/2019
+
+FACT-2019-1442
+
+131/2019
+
+2019
+
+10 sacs de ciment ràpid
+
+33,28 €
+
+12/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.10.19.08.31
+
+19F0031534
+
+31/07/2019
+
+FACT-2019-1628
+
+2462/2019
+
+2019
+
+Actualització programa Arquímedes i Generador de preus de la construcció, rehabilitació i espais urbans – versió 2019 i versió 2020 – SS.TT.
+
+81,68 €
+
+12/07/2019
+
+27/07/2021
+
+SOFTWARE TÈCNIC
+
+D’ARQUITECTURA I
+
+ENGINYERIA, SL (CYPE
+
+INGENIEROS)
+
+B61828786
+
+NO
+
+SE - 5. SERVEIS
+
+SOCIETAT DEL CONEIXEMENT
+
+SERVEIS TÈCNICS
+
+07.10.19.11.14
+
+Emit- 99
+
+10/07/2019
+
+FACT-2019-1479
+
+232/2019
+
+2019
+
+Treballs de subministrament i col·locació de vidre al poliesportiu AGR
+
+384,45 €
+
+12/07/2019
+
+-
+
+METAL-3
+
+B08903486
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+POLIESPORTIU AGR
+
+07.10.19.11.49
+
+351/2019
+
+2019
+
+Remachadora RIT950
+
+97,71 €
+
+12/07/2019
+
+-
+
+SUMINISTROS HERCAL
+
+B66348855
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+EINES BRIGADA
+
+07.10.19.13.51
+
+1118
+
+13/09/2019
+
+FACT-2019-1890
+
+410/2019
+
+2019
+
+40 m de cable flesx 3x6
+
+106,72 €
+
+15/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ENLLUMENAT PÚBLIC
+
+06.06.19.17.46
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+2258/2019
+
+2019
+
+Aros, leds i portalàmpares
+
+83,01 €
+
+15/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+EDIFICI CONSISTORIAL
+
+06.06.19.17.50
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+351/2019
+
+2019
+
+Cables 1.5 flex afumex groc/verd, blau i negre i regletes
+
+145,27 €
+
+15/07/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+EINES BRIGADA
+
+06.07.19.16.09
+
+2019/A/1900699
+
+30/06/2019
+
+FACT-2019-1377
+
+2258/2019
+
+2019
+
+Pintura isolfix 750ml, brotxes, recanvis i varilles
+
+22,62 €
+
+15/07/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+DESPATX SSTT
+
+06.13.19.19.19
+
+23
+
+13/06/2019
+
+FACT-2019-1336
+
+2258/2019
+
+2019
+
+Esprai vermell i tinte negre
+
+13,55 €
+
+15/07/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+DESPATX SSTT
+
+06.18.19.22.32
+
+27
+
+18/06/2019
+
+FACT-2019-1337
+
+148/2019
+
+2019
+
+Portada contenidor 12m3 al viver mpal
+
+36,74 €
+
+15/07/2019
+
+-
+
+TRANSCOTO
+
+A08462517
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.15.19.11.03
+
+19007690
+
+31/07/2019
+
+FACT-2019-1631
+
+217/2019
+
+2019
+
+Reparació desbrossadora - posar cargols al protector
+
+10,83 €
+
+15/07/2019
+
+-
+
+MAQUINÁRIA AGRÍCOLA RUSIÑOL
+
+A58907726
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.15.19.11.47
+
+2019A190978
+
+20/09/2019
+
+FACT-2019-1930
+
+712/2019
+
+2019
+
+Servei de transport vestits de reis
+
+60,00 €
+
+16/07/2019
+
+-
+
+TINTORERIA GOMIS - XAVIER BRUGADA MIQUEL
+
+36964216L
+
+NO
+
+SE - 5. SERVEIS
+
+CULTURA
+
+NADAL
+
+03.29.19.8.53
+
+41368
+
+02/07/2019
+
+FACT-2019-1417
+
+147/2019
+
+2019
+
+Accessoris jardineria: manguitos (abonament electrovàlvula)
+
+74,30 €
+
+16/07/2019
+
+-
+
+SALTOKI
+
+B63377238
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.04.19.10.17
+
+66335
+
+06/07/2019
+
+FACT-2019-1447
+
+147/2019
+
+2019
+
+Accessoris jardineria: tissores, protector oïdes, mànec,...
+
+488,88 €
+
+16/07/2019
+
+-
+
+CODINA
+
+B63421937
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.12.19.08.13
+
+GR2019 4892
+
+30/07/2019
+
+FACT-2019-1606
+
+311/2019
+
+2019
+
+2 polos m/c i 2 pantalons estiu t.46
+
+70,37 €
+
+16/07/2019
+
+-
+
+WATER FIRE, SL
+
+B60163052
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+VESTUARI PLANS D'OCUPACIÓ
+
+07.15.19.12.59
+
+3447
+
+31/07/2019
+
+FACT-2019-1621
+
+311/2019
+
+2019
+
+2 pantalons estiu blancs
+
+21,20 €
+
+16/07/2019
+
+-
+
+WATER FIRE, SL
+
+B60163052
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+VESTUARI NETEJA
+
+07.15.19.13.28
+
+3450
+
+31/07/19
+
+FACT-2019-1624
+
+311/2019
+
+2019
+
+2 casaques m/c
+
+46,66 €
+
+16/07/2019
+
+-
+
+SUMINISTROS A.TRULLAS
+
+A08331654
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+VESTUARI NETEJA
+
+07.15.19.13.33
+
+157/2019
+
+2019
+
+2 billets T-16 Zona 2D
+
+70,00 €
+
+18/07/2019
+
+-
+
+PAPELERIA RAMBLA – M.Angeles Toribio Toribio
+
+52172462K
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+07.11.19.11.39
+
+85
+
+08/08/2019
+
+FACT-2019-1654
+
+205/2019
+
+2019
+
+Material d'oficina
+
+90,28 €
+
+18/07/2019
+
+-
+
+LA PAPERERIA DE MOLLET - Manuel Romero Silvestre
+
+77297863S
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+SERVEIS GENERALS
+
+07.17.19.10.34
+
+G 077290
+
+25/07/2019
+
+FACT-2019-1586
+
+124/2019
+
+2019
+
+Material de neteja per l'edifici administratiu
+
+196,90 €
+
+18/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+EDIFICI ADMINISTRATIU
+
+07.17.19.12.37
+
+612403
+
+05/09/2019
+
+FACT-2019-1799
+
+124/2019
+
+2019
+
+Material neteja pel Centre Cultural
+
+114,88 €
+
+18/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+CENTRE CULTURAL
+
+07.17.19.12.43
+
+612403
+
+05/09/2019
+
+FACT-2019-1799
+
+124/2019
+
+2019
+
+Material de neteja per l'escola Joan Maragall
+
+251,76 €
+
+18/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+ESCOLA JOAN MARAGALL
+
+07.17.19.12.48
+
+612403
+
+05/09/2019
+
+FACT-2019-1799
+
+124/2019
+
+2019
+
+Material Neteja per Sorea
+
+129,49 €
+
+18/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+SOREA
+
+07.17.19.12.55
+
+612403
+
+05/09/2019
+
+FACT-2019-1799
+
+124/2019
+
+2019
+
+Material de neteja per l'escola Les Planes
+
+171,60 €
+
+18/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+ESCOLA LES PLANES
+
+07.17.19.13.07
+
+612403
+
+05/09/2019
+
+FACT-2019-1799
+
+306/2019
+
+2019
+
+Cadira ergonòmica color negre – Conserge (recepció)
+
+177,63 €
+
+18/07/2019
+
+-
+
+OFFICAT
+
+B64053697
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+CAN PELEGRÍ
+
+07.17.19.13.54
+
+19 190981
+
+18/07/2019
+
+FACT-2019-1569
+
+157/2019
+
+2019
+
+250 targetes autobús 1 zona – S1
+
+2.012,59 €
+
+19/07/2019
+
+-
+
+LOGISTA, SA
+
+A28141307
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+ACCIÓ SOCIAL
+
+TRANSPORT PER A JUBILATS I PENSIONISTES
+
+07.11.19.13.03
+
+5130640035
+
+18/07/2019
+
+FACT-2019-1542
+
+129/2019
+
+2019
+
+8 guants nitrilo t.8 i 12 guants nitrilo t.9
+
+81,24 €
+
+19/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+PROTECCIÓ LABORAL
+
+07.19.19.08.46
+
+19F0031534
+
+31/07/2019
+
+FACT-2019-1628
+
+758/2019
+
+2019
+
+Mocadors vermells Festa Major
+
+968,00 €
+
+19/07/2019
+
+-
+
+EKO’S RECLAM
+
+B63146096
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.19.19.13.51
+
+758/2019
+
+2019
+
+Material exposició “Intergeneracional” - festa major
+
+133,11 €
+
+19/07/2019
+
+-
+
+ABACUS
+
+F08226714
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.19.19.15.15
+
+9030280996
+
+31/07/2019
+
+FACT-2019-1613
+
+758/2019
+
+2019
+
+JOGUINES DE REGAL ACTE «PUBILLETA/HEREU» – festa major
+
+373,35 €
+
+19/07/2019
+
+-
+
+ABACUS
+
+F08226714
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.19.19.15.23
+
+9030280997
+
+31/07/2019
+
+FACT-2019-1614
+
+758/2019
+
+2019
+
+BANDES I RAMS PUBILLETA/HEREU – festa major
+
+154,00 €
+
+19/07/2019
+
+-
+
+ANTONIO TORRES DURAN (DE FLOR EN FLOR)
+
+33884501G
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.19.19.16.33
+
+758/2019
+
+2019
+
+RON PUJOL HAVANERES – festa major
+
+641,30 €
+
+19/07/2019
+
+-
+
+BARDINET
+
+A08016545
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.19.19.16.43
+
+1150399-C
+
+26/07/2019
+
+FACT-2019-1571
+
+157/2019
+
+2019
+
+Productes bàsics alimentació
+
+24,89 €
+
+22/07/2019
+
+-
+
+SUPERFICIES DE ALIMENTACIÓN SA (Sorli Discau)
+
+A08586539
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+06.07.19.18.25
+
+NFD/9448
+
+30/06/2019
+
+FACT-2019-1574
+
+131/2019
+
+2019
+
+Sika Fastfix-138 (25kg.) + sikatop-50 resina
+
+306,75 €
+
+22/07/2019
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.03.19.09.45
+
+19f0031534
+
+31/07/2019
+
+FACT-2019-1628
+
+2869/2019
+
+2019
+
+4 cadires apilables model GORKA BASIC sense braços + estruct.alumini + topalls de fieltre
+
+975,74 €
+
+22/07/2019
+
+-
+
+INADHOC HABITAT, SL
+
+B66579392
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BIBLIOTECA
+
+07.17.19.12.05
+
+1054/2019
+
+2019
+
+Reparació tirolina – telefèric J512
+
+281,19 €
+
+22/07/2019
+
+-
+
+HPC IBERICA SA
+
+A58620808
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+PARC POPULAR
+
+07.18.19.13.10
+
+351/2019
+
+2019
+
+AEROSOL “FIN VOLADORES”
+
+210,98 €
+
+22/07/2019
+
+-
+
+SOCOMOR, SA (7 d'armor)
+
+A58635848
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+07.19.19.11.20
+
+19-003142
+
+24/07/2019
+
+FACT-2019-1598
+
+758/2019
+
+2019
+
+LLOGUER FUTBOLINS – festa major
+
+423,50 €
+
+22/07/2019
+
+-
+
+GEMA SANCHEZ SANCHEZ (RECREATIVOS BCN)
+
+46038374X
+
+NO
+
+SE - 5. SERVEIS
+
+CULTURA
+
+FESTA MAJOR
+
+07.19.19.12.21
+
+R14583
+
+15/09/2019
+
+FACT-2019-1879
+
+351/2019
+
+2019
+
+SEGELL TRODAT NEGRE per a plàstic (marcatge cadires i taules)
+
+71,39 €
+
+22/07/2019
+
+-
+
+DOUBLET IBERICA
+
+A58890682
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+07.19.19.12.25
+
+96290
+
+02/08/2019
+
+FACT-2019-1619
+
+758/2019
+
+2019
+
+TRANSPORT PAELLERA AMB CAMIÓ GRÚA a Cayvol per reparar– festa major
+
+302,50 €
+
+22/07/2019
+
+-
+
+TRANSPORTE UNION GRUAS 2001
+
+B62475785
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+FESTA MAJOR
+
+07.19.19.13.42
+
+1-019251
+
+25/07/2019
+
+FACT-2019-1591
+
+758/2019
+
+2019
+
+LLAMINADURES DE REGAL ACTE «PUBILLETA/HEREU» – festa major
+
+300,00 €
+
+22/07/2019
+
+-
+
+MARIA MERCEDES PI MARTINEZ – Pastisseria Pi
+
+33885382B
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.19.19.16.56
+
+758/2019
+
+2019
+
+MATERIAL CASTELL DE FOCS – festa major – CARTRÓ
+
+75,14 €
+
+22/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.09.58
+
+19F0037747
+
+30/09/2019
+
+FACT-2019-1975
+
+758/2019
+
+2019
+
+MATERIAL CASTELL DE FOCS – festa major – 96 sacs de SORRA
+
+163,42 €
+
+22/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.09.58
+
+19F0037218
+
+30/09/2019
+
+FACT-2019-1972
+
+758/2019
+
+2019
+
+BUTLLETINS ELÈCTRICS PER FESTA MAJOR
+
+363,00 €
+
+22/07/2019
+
+-
+
+ELECTRO RICART
+
+B64997125
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+FESTA MAJOR
+
+07.22.19.10.50
+
+758/2019
+
+2019
+
+PERNIL REGAL CONCURS FUTBOLI – festa major
+
+60,00 €
+
+22/07/2019
+
+-
+
+SUPERFICIES DE ALIMENTACIÓN SA (Sorli Discau)
+
+A08586539
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.11.13
+
+758/2019
+
+2019
+
+BEGUDES PAELLA – Festa major
+
+350,40 €
+
+22/07/2019
+
+-
+
+SUPERFICIES DE ALIMENTACIÓN SA (Sorli Discau)
+
+A08586539
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.12.14
+
+758/2019
+
+2019
+
+OBSEQUIS JURAT ACTE «PUBILLETA/HEREU» – festa major
+
+45,00 €
+
+22/07/2019
+
+-
+
+LLIBRERIA CASAS (Montserrat Blanch Casas)
+
+46119951Y
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.12.21
+
+2019071
+
+22/08/2019
+
+FACT-2019-1719
+
+758/2019
+
+2019
+
+LLOGUER GRUP ELECTROGEN I ACCESSORIS – Festa major – 1573€ de lloguer i 472,60€ de combustible
+
+2.045,60 €
+
+22/07/2019
+
+-
+
+HUNE RENTAL
+
+B84736354
+
+NO
+
+SE - 5. SERVEIS
+
+JOVENTUT
+
+FESTA MAJOR
+
+07.22.19.12.51
+
+FPRAL0919/02500
+
+17/09/2019
+
+FACT-2019-1940
+
+758/2019
+
+2019
+
+AIGÜES – festa major
+
+129,60 €
+
+22/07/2019
+
+-
+
+SUPERFICIES DE ALIMENTACIÓN SA (Sorli Discau)
+
+A08586539
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.12.58
+
+131/2019
+
+2019
+
+3 palets de panots 4 pastilles i 2 palets de panots 9 pastilles
+
+820,68 €
+
+23/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.16.19.16.14
+
+19F0029321
+
+31/07/2019
+
+FACT-2019-1629
+
+870/2019
+
+2019
+
+Processador ORBAN 8200 de segona mà (a canvi de ORBAN 200)
+
+786,50 €
+
+23/07/2019
+
+-
+
+IBERTEL TOWERTS, SL
+
+B76750579
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+COMUNICACIÓ I TRANSP.
+
+EMISSORA MUNICIPAL
+
+07.17.19.11.55
+
+758/2019
+
+2019
+
+Menús per dinar i sopar + 3 nits d’allotjament – tècnic de cultura
+
+256,50 €
+
+23/07/2019
+
+-
+
+SL DE VIVENDES I PARKINGS
+
+B60447638
+
+NO
+
+SE - 5. SERVEIS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.11.05
+
+15151517
+
+10/09/2019
+
+FACT-2019-1875
+
+758/2019
+
+2019
+
+Menú per dinar i sopar – tècnic de cultura
+
+30,00 €
+
+23/07/2019
+
+-
+
+MEDIA CARS & PRODUCTS SL (Rest.La Familia)
+
+B66638388
+
+NO
+
+SE - 5. SERVEIS
+
+CULTURA
+
+FESTA MAJOR
+
+07.22.19.11.09
+
+143/2019
+
+2019
+
+Mirall interior 30cm
+
+76,11 €
+
+23/07/2019
+
+-
+
+ADO URBAN FURNITURE, SL
+
+B65916223
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+CENTRE CULTURAL
+
+07.23.19.12.57
+
+URBAN219 1463
+
+31/07/2019
+
+FACT-2019-1626
+
+2462/2019
+
+2019
+
+Manteniment preventiu anual del SAI model sitePRO 60 KVA
+
+1.356,94 €
+
+24/07/2019
+
+23/07/2020
+
+ABB ELECTRIFICATION SOLUTIONS, SLU
+
+B80487994
+
+NO
+
+SE - 5. SERVEIS
+
+SOCIETAT DEL CONEIXEMENT
+
+INFORMÀTICA
+
+05.27.19.13.38
+
+Es facturarà a l’any 2020
+
+1650/2019
+
+2019
+
+Aperitiu aniversari biblioteca
+
+50,25 €
+
+24/07/2019
+
+-
+
+SUPERFICIES DE ALIMENTACIÓN SA (Sorli Discau)
+
+A08586539
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+BIBLIOTECA
+
+06.05.19.14.14
+
+NFD/9448
+
+30/06/2019
+
+FACT-2019-1574
+
+131/2019
+
+2019
+
+Flexómetre 8m, sika fastfix i sika làtex
+
+227,40 €
+
+24/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.16.19.08.27
+
+19F0031534
+
+31/07/2019
+
+FACT-2019-1628
+
+246/2019
+
+2019
+
+Taula estructura metàl·lica mentor 180X60
+
+207,52 €
+
+24/07/2019
+
+-
+
+OFFICAT
+
+B64053697
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+BIBLIOTECA
+
+07.19.19.16.21
+
+19191136
+
+12/09/2019
+
+FACT-2019-1909
+
+758/2019
+
+2019
+
+Soporte Teledcópico XL+bolsa
+
+Lona pvc 150x200cm impresa 2 capas
+
+269,71 €
+
+24/07/2019
+
+-
+
+DOUBLET IBERICA
+
+A58890682
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+IGUALTAT
+
+FESTA MAJOR
+
+07.23.19.08.57
+
+96325
+
+23/08/2019
+
+FACT-2019-1749
+
+306/2019
+
+2019
+
+Cadira ergonòmica color negre – dep. Salut pública
+
+177,63 €
+
+24/07/2019
+
+-
+
+OFFICAT
+
+B64053697
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+EDIFICI ADMINISTRATIU
+
+07.23.19.13.05
+
+19 190994
+
+29/07/2019
+
+FACT-2019-1601
+
+157/2019
+
+2019
+
+10 targetes T10 2 zones
+
+201,00 €
+
+24/07/2019
+
+-
+
+LLIBRERIA CASAS (Montserrat Blanch Casas)
+
+46119951Y
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+07.24.19.09.41
+
+2019070
+
+24/07/2019
+
+FACT-2019-1557
+
+124/2019
+
+2019
+
+Material de neteja per l’escola Les Planes
+
+29,67 €
+
+24/07/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+ESCOLA LES PLANES
+
+07.24.19.13.18
+
+131/2019
+
+2019
+
+30 sacs per a runa «rafia»
+
+21,42 €
+
+25/07/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.23.19.08.09
+
+19F0031534
+
+31/07/2019
+
+FACT-2019-1628
+
+365/2019
+
+2019
+
+Penjar 50 cartells «tractament fitosanitari el 24/07/19»
+
+30,25 €
+
+25/07/2019
+
+-
+
+PUBLICIDAD MATEO Y JURADO, SL
+
+B61952016
+
+NO
+
+SE - 5. SERVEIS
+
+COMUNICACIÓ I TRANSP.
+
+INFORMACIÓ MUNICIPAL
+
+07.24.19.11.55
+
+53
+
+16/09/2019
+
+FACT-2019-1884
+
+2904/2019
+
+2019
+
+Subministrament d’uniformitat de la Policia Local
+
+8.302,96 €
+
+25/07/2019
+
+-
+
+INSIGNA UNIFORMES, S.L.
+
+B97611164
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SEGURETAT CIUTADANA
+
+POLICIA LOCAL
+
+JGL
+
+3336/2019
+
+2019
+
+Contracte Prestació de serveis de vigilància i control de seguretat Mercat Setmanal ambulant (Import 2019:2017,80/2020:6557,85)
+
+10.376,54 €
+
+25/07/2019
+
+30/09/2020
+
+ON EN MACHA SEGURIDAD Y VIGILANCIA, S.L.
+
+B64345150
+
+SI
+
+SE - 5. SERVEIS
+
+JGL
+
+2904/2019
+
+2019
+
+Subministrament d’uniformitat de la Policia Local
+
+8.302,96 €
+
+25/07/2019
+
+-
+
+INSIGNA UNIFORMES, S.L.
+
+B97611164
+
+SI
+
+SE - 5. SERVEIS
+
+JGL
+
+246/2019
+
+2019
+
+Diferents llibres
+
+1.459,38 €
+
+26/07/2019
+
+-
+
+LLIBRERIA CASAS (Montserrat Blanch Casas)
+
+46119951Y
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+BIBLIOTECA
+
+07.19.19.20.12
+
+2019064
+
+16/07/2019
+
+FACT-2019-1545
+
+365/2019
+
+2019
+
+2 DISC DUR 4TB
+
+210,00 €
+
+26/07/2019
+
+MEDIA MARKT
+
+A65739666
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+COMUNICACIÓ I TRANSP.
+
+COMUNICACIÓ
+
+07.22.19.08.45
+
+E2912019 60253866
+
+26/07/2018
+
+FACT-2019-1650
+
+758/2019
+
+2019
+
+14 trofeus per Festa Major
+
+440,44 €
+
+26/07/2019
+
+-
+
+VICENÇ AGUILÀ BARNOLA
+
+33900170X
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+ESPORTS
+
+FESTA MAJOR
+
+07.22.19.09.42
+
+39/2019
+
+14/08/2019
+
+FACT-2019-1725
+
+157/2019
+
+2019
+
+Productes d’alimentació e higiene per a famílies
+
+23,57 €
+
+01/08/2019
+
+-
+
+SUPERFICIES DE ALIMENTACIÓN SA (Sorli Discau)
+
+A08586539
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+08.01.19.11.34
+
+NFD/11192
+
+31/08/2019
+
+FACT-2019-1910
+
+758/2019
+
+2019
+
+Distribució de cartells i programes per la Festa Major
+
+265,47 €
+
+05/08/2019
+
+-
+
+PUBLICIDAD MATEO Y JURADO, SL
+
+B61952016
+
+NO
+
+SE - 5. SERVEIS
+
+SOCIETAT DEL CONEIXEMENT
+
+FESTA MAJOR
+
+07.22.19.12.41
+
+141/2019
+
+2019
+
+PAVIMENT TOWN TAUPE CLASE 2 + RODAPIE 61cm TOWN TAUPE +
+
+BORADA PORCELANICA (0-4) 5kg SAHARA +
+
+CEMENTO COLA FLEXIBLE GRIS 25kg
+
+1.589,42 €
+
+05/08/2019
+
+-
+
+BAÑOS Y COCINAS CAME 3
+
+J62236203
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ESCOLA SAGRADA FAMILIA
+
+07.25.19.08.21
+
+001 22670
+
+09/08/2019
+
+FACT-2019-1796
+
+351/2019
+
+2019
+
+Material de ferreteria JUNY
+
+600,59 €
+
+05/08/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VARIS
+
+07.25.19.11.57
+
+17020 12
+
+30/06/2019
+
+FACT-2019-1645
+
+141/2019
+
+2019
+
+16 sacas «ojo de perdiz de rio 2/6»
+
+588,06 €
+
+05/08/2019
+
+-
+
+ARTISORRA
+
+B60781168
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ESCOLA SAGRADA FAMILIA
+
+07.25.19.17.03
+
+1714
+
+31/07/2019
+
+FACT-2019-1611
+
+758/2019
+
+2019
+
+Impressió 6 lones de la programació de Festa Major
+
+884,51 €
+
+05/08/2019
+
+-
+
+GESTIÓ DE PUBLICACIONS LOCALS
+
+F66096355
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+COMUNICACIÓ I TRANSP.
+
+FESTA MAJOR
+
+07.25.19.17.20
+
+F66096355
+
+06/09/2019
+
+FACT-2019-1805
+
+4995/2018
+
+2019
+
+Contracte d'obres per a la reparació de la pista esportiva del CEM El TURÓ
+
+6.842,55 €
+
+05/08/2019
+
+-
+
+RENOVACIONS TECNOLÒGIQUES ESPORTIVES, S.l.
+
+B55068647
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CEM EL TURÓ
+
+JGL
+
+4995/2018
+
+2019
+
+Contracte per a la reparació de la pista poliesportiva del Centre Esportiu Municipal El Turó
+
+6.842,55 €
+
+05/08/2019
+
+-
+
+Renovacions Tecnològiques Esportives, SL.,
+
+B55068647
+
+SI
+
+OB - 1. OBRES
+
+JGL
+
+148/2019
+
+2019
+
+TREBALLS DE NETEJA DEL SOLAR AL COSTAT DEL CEMENTIRI
+
+2.586,98 €
+
+06/08/2019
+
+-
+
+Gonzalo García, SA
+
+A58488065
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+CEMENTIRI MUNICIPAL
+
+07.23.19.13.55
+
+1900263
+
+30/07/2019
+
+FACT-2019-1754
+
+665/2019
+
+2019
+
+NETEJA I TANCAMENT amb New Jersey al c.Lleida – c.Vic
+
+2.709,19 €
+
+06/08/2019
+
+-
+
+Gonzalo García, SA
+
+A58488065
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+VIA PÚBLICA
+
+07.24.19.11.38
+
+1900262
+
+30/07/2019
+
+FACT-2019-1753
+
+758/2019
+
+2019
+
+Col·locació i retirada de 18 new jerseys
+
+1.016,40 €
+
+06/08/2019
+
+-
+
+Gonzalo García, SA
+
+A58488065
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+FESTA MAJOR
+
+07.18.19.14.16
+
+306/2019
+
+2019
+
+Cadira entapissada pell sint. I potes fusta
+
+420,00 €
+
+06/08/2019
+
+MACMOBLES-FLORIMUEBLE
+
+J65255986
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+ALCALDIA
+
+ALCALDIA
+
+07.25.19.10.36
+
+157/2019
+
+2019
+
+Productes d’alimentació e higiene per a famílies
+
+26,11 €
+
+14/08/2019
+
+-
+
+SUPERFICIES DE ALIMENTACIÓN SA (Sorli Discau)
+
+A08586539
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+08.14.19.09.59
+
+NFD/11192
+
+31/08/2019
+
+FACT-2019-1910
+
+758/2019
+
+2019
+
+Material elèctric + sorra
+
+478,90 €
+
+02/09/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A8132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+FESTA MAJOR
+
+09.02.19.08.53
+
+19F0037747
+
+30/09/2019
+
+FACT-2019-1975
+
+758/2019
+
+2019
+
+Entrepans i begudes per a 37 persones – espectacle adifolk
+
+222,00 €
+
+04/09/2019
+
+-
+
+MEDIA CARS & PRODUCTS SL (Rest.La Familia)
+
+B66638388
+
+NO
+
+SE - 5. SERVEIS
+
+CULTURA
+
+FESTA MAJOR
+
+09.03.19.12.51
+
+205/2019
+
+2019
+
+15000 cartes segones (paper oficial ajuntament sense direcció)
+
+516,66 €
+
+05/09/2019
+
+-
+
+ISABEL CARABALLO (BB GRAPHICS)
+
+37321910V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+SERVEIS GENERALS
+
+07.25.19.17.33
+
+29509
+
+26/09/2019
+
+FACT-2019-1943
+
+3314/2019
+
+2019
+
+Dinamització del Punt Lila de la Festa Major
+
+1.844,04 €
+
+05/09/2019
+
+-
+
+ASSOCIACIÓ COL·LECTIU INDRETS
+
+G66965450
+
+NO
+
+SE - 5. SERVEIS
+
+IGUALTAT
+
+FESTA MAJOR
+
+07.26.19.11.36
+
+19 08
+
+26/09/2019
+
+FACT-2019-1941
+
+205/2019
+
+2019
+
+3 fundes mòbil samsung galaxy A20e i 3 memòmires USB 16 Gb
+
+53,94 €
+
+05/09/2019
+
+-
+
+MEDIA MARKT
+
+A65739666
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+SERVEIS GENERALS
+
+09.03.19.12.14
+
+3427/2019
+
+2019
+
+Contracte de serveis per a la prestació del servei de consergeria per al Centre Cultural de la Llagosta (Imports any 2019 – 3.993€ / 2020 – 11.979€)
+
+15.972,00 €
+
+05/09/2019
+
+31/08/2020
+
+GRUPO EMINSER
+
+B63039705
+
+SI
+
+SE - 5. SERVEIS
+
+JGL
+
+306/2019
+
+2019
+
+Cadira ergonòmica color negre – tècnica ROL
+
+177,63 €
+
+06/09/2019
+
+-
+
+OFFICAT
+
+B64053697
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+PROMOCIÓ ECONÒMICA
+
+07.25.19.16.48
+
+19 191114
+
+30/08/2019
+
+FACT-2019-1783
+
+131/2019
+
+2019
+
+Dumper de sorra fina, sauló i barretxa
+
+446,73 €
+
+06/09/2019
+
+-
+
+ARTISORRA
+
+B60781168
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.02.19.12.34
+
+758/2019
+
+2019
+
+TRANSPORT PAELLERA AMB CAMIÓ GRÚA un cop reparada al magatzem de la brigada – festa major
+
+302,50 €
+
+06/09/2019
+
+-
+
+TRANSPORTE UNION GRUAS 2001
+
+B62475785
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+FESTA MAJOR
+
+09.02.19.13.17
+
+1-019323
+
+31/08/2019
+
+FACT-2019-1784
+
+205/2019
+
+2019
+
+Material d'oficina
+
+28,59 €
+
+06/09/2019
+
+-
+
+LA PAPERERIA DE MOLLET - Manuel Romero Silvestre
+
+77297863S
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+SERVEIS GENERALS
+
+09.04.19.13.49
+
+311/2019
+
+2019
+
+Sabata skarppa mod.lince t.36
+
+42,80 €
+
+06/09/2019
+
+-
+
+WATER FIRE, SL
+
+B60163052
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+VESTUARI
+
+09.06.19.09.36
+
+462/2019
+
+2019
+
+Base endoll mult. Amb interruptor 4 preses
+
+8,68 €
+
+06/09/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+HISENDA
+
+EDIFICI ADMINISTRATIU
+
+09.06.19.11.15
+
+147/2019
+
+2019
+
+2 tissores i 2 fundes pell
+
+132,28 €
+
+06/09/2019
+
+-
+
+MAQUINÁRIA AGRÍCOLA RUSIÑOL
+
+A58907726
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+09.09.19.10.54
+
+2019A190979
+
+20/09/2019
+
+FACT-2019-1931
+
+147/2019
+
+2019
+
+2 cabas-capazo 60l i 2 fundes de pell
+
+175,55 €
+
+12/09/2019
+
+-
+
+CODINA
+
+B63421937
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.26.19.12.52
+
+GR2019 4892
+
+30/07/2019
+
+FACT-2019-1606
+
+147/2019
+
+2019
+
+Arnes, protector auditiu, aixades
+
+176,47 €
+
+12/09/2019
+
+-
+
+CODINA
+
+B63421937
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+09.04.19.11.37
+
+2462/2019
+
+2019
+
+Reparació de pany porta principal armari key watcher ed.consistorial
+
+102,85 €
+
+12/09/2019
+
+-
+
+DAVID HUMET GARCIA (KEY CONTROL)
+
+37734828K
+
+NO
+
+SE - 5. SERVEIS
+
+SOCIETAT DEL CONEIXEMENT
+
+INFORMÀTICA
+
+09.05.19.13.32
+
+19-0060
+
+17/09/2019
+
+FACT-2019-1897
+
+95/2019
+
+2019
+
+10 rotlles de cinta d’abalisament «policia»
+
+217,80 €
+
+12/09/2019
+
+-
+
+USIS GUIRAO, SL
+
+B61515474
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SEGURETAT CIUTADANA
+
+POLICIA LOCAL
+
+09.06.19.13.46
+
+124/2019
+
+2019
+
+Material de neteja per l’escola Joan Maragall
+
+76,46 €
+
+12/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+ESCOLA JOAN MARAGALL
+
+09.12.19.11.02
+
+3281/2019
+
+2019
+
+Contracte d’obres per adequar la pista esportiva per millorar la practica de l’esport ocasional a la Pl. Anne Frank.
+
+11.717,85 €
+
+12/09/2019
+
+-
+
+Urbe SBD, SL
+
+B60915279
+
+SI
+
+OB - 1. OBRES
+
+JGL
+
+3928/2018
+
+2018
+
+Ampliació contracte Construcció d'una pista poliesportiva a la Plaça d'Anne Frank de la Llagosta
+
+8.656,33 €
+
+12/09/2019
+
+-
+
+Juegos Kompan, SA
+
+A58178161
+
+SI
+
+OB - 1. OBRES
+
+JGL
+
+217/2019
+
+2019
+
+Reparació tallagespa
+
+111,17 €
+
+13/09/2019
+
+-
+
+CODINA
+
+B63421937
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+Tallagespa Honda HRH 536 2
+
+09.13.19.10.32
+
+351/2019
+
+2019
+
+Tacs, cargols i broques
+
+28,13 €
+
+17/09/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+07.01.19.22.22
+
+17020 12
+
+30/06/2019
+
+FACT-2019-1645
+
+232/2019
+
+2019
+
+Material de neteja per l’AGR 10/05/19
+
+885,84 €
+
+17/09/2019
+
+-
+
+NETEJA I MANTENIMENT D’EDIFICIS I INSTAL·LACIONS
+
+B65727190
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+AGR
+
+07.10.19.19.15
+
+V0 71
+
+31/05/2019
+
+FACT-2019-1147
+
+232/2019
+
+2019
+
+Material de neteja per l’AGR 06/05/19
+
+885,84 €
+
+17/09/2019
+
+-
+
+NETEJA I MANTENIMENT D’EDIFICIS I INSTAL·LACIONS
+
+B65727190
+
+NO
+
+SE - 5. SERVEIS
+
+SERVEIS MUNICIPALS
+
+AGR
+
+07.10.19.19.20
+
+V0 81
+
+30/06/2019
+
+FACT-2019-1453
+
+147/2019
+
+2019
+
+4 escombres i 4 pals alumini 1,50
+
+39,76 €
+
+17/09/2019
+
+-
+
+DROGUERIA LOS BLOQUES – Perfumeria LYS, SL
+
+B66389057
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.30.19.23.00
+
+53/1
+
+10/08/2019
+
+FACT-2019-1633
+
+758/2019
+
+2019
+
+Material papereria acte pubilleta/hereu
+
+50,00 €
+
+17/09/2019
+
+-
+
+LLIBRERIA CASAS (Montserrat Blanch Casas)
+
+46119951y
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+09.04.19.09.49
+
+2019079
+
+10/09/2019
+
+FACT-2019-1817
+
+758/2019
+
+2019
+
+6 rotlles de precinte marró
+
+15,55 €
+
+17/09/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+FESTA MAJOR
+
+09.04.19.09.50
+
+131/2019
+
+2019
+
+Portland sacs de 35kg
+
+208,18 €
+
+17/09/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.12.19.08.21
+
+19F0037130
+
+30/09/2019
+
+FACT-2019-1974
+
+3253/2019
+
+2019
+
+Feines i tasques complementàries al pressupost 20190627 – Avant-projecte
+
+605,00 €
+
+17/09/2019
+
+-
+
+DELTA ENGINYERS
+
+B61285805
+
+NO
+
+SE - 5. SERVEIS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CEM EL TURÓ
+
+09.12.19.12.21
+
+1384
+
+23/09/2019
+
+FACT-2019-1926
+
+147/2019
+
+2019
+
+Caja conexión Tbos-II 2
+
+149,74 €
+
+18/09/2019
+
+-
+
+SALTOKI
+
+B63377238
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+07.18.19.9.44
+
+71384
+
+20/07/2019
+
+FACT-2019-1564
+
+131/2019
+
+2019
+
+Escuadra Stanley, espátula Bellota, Gecol juntas, yeso, saco escombros
+
+113,30 €
+
+18/09/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+08.12.19.12.46
+
+(08.20.19.12.46)
+
+19F0035078
+
+31/08/2019
+
+FACT-2019-1769
+
+131/2019
+
+2019
+
+Masilla poliuretano, sika fastfix-138, rápido saco 20kg
+
+225,76 €
+
+18/09/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+08.22.19.11.54
+
+19F0035078
+
+31/08/2019
+
+FACT-2019-1769
+
+758/2019
+
+2019
+
+Estampació samarretes Punt Lila
+
+72,60 €
+
+18/09/2019
+
+-
+
+VINILA2 HDJ GRÀFICS, SCP
+
+J67352575
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+IGUALTAT
+
+FESTA MAJOR
+
+09.16.19.13.45
+
+1 000572
+
+30/09/2019
+
+FACT-2019-1968
+
+351/2019
+
+2019
+
+Aceite 6en1, remaches flor, broca 5,1mm
+
+53,98 €
+
+18/09/2019
+
+-
+
+SUMINISTROS HERCAL
+
+B66348855
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.16.19.14.05
+
+1118
+
+13/09/2019
+
+FACT-2019-1890
+
+124/2019
+
+2019
+
+Material de neteja per l’edifici administratiu
+
+228,38 €
+
+18/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+EDIFICI ADMINISTRATIU
+
+09.17.19.12.02
+
+124/2019
+
+2019
+
+Material de neteja pel Casal Infantil
+
+192,41 €
+
+18/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+CASAL INFANTIL
+
+09.17.19.12.06
+
+124/2019
+
+2019
+
+Material de neteja per la Brigada
+
+170,68 €
+
+18/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+BRIGADA
+
+09.17.19.12.24
+
+124/2019
+
+2019
+
+Material de neteja per l’AGR
+
+177,34 €
+
+18/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+AGR
+
+09.17.19.12.30
+
+124/2019
+
+2019
+
+Material de neteja pel Centre Cultural
+
+131,42 €
+
+18/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+CENTRE CULTURAL
+
+09.17.19.12.32d
+
+351/2019
+
+2019
+
+Eines: Hexagonal 11/2 1’’-11/4 i 11/4 1’’
+
+41,90 €
+
+18/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+09.18.19.08.15
+
+A 2019/A/1900821
+
+31/07/2019
+
+FACT-2019-1608
+
+462/2019
+
+2019
+
+Material eléctric ROL
+
+44,41 €
+
+18/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+EDIFICI ADMINISTRATIU
+
+09.18.19.08.27
+
+A 2019/A/1900821
+
+31/07/2019
+
+FACT-2019-1608
+
+580/2019
+
+2019
+
+Material eléctric, disco led i silicona
+
+107,02 €
+
+18/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CAN PELEGRÍ
+
+09.18.19.13.08
+
+A 2019/A/1900821
+
+31/07/2019
+
+FACT-2019-1608
+
+414/2019
+
+2019
+
+secamans i temporitzador
+
+131,36 €
+
+18/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CENTRE CULTURAL
+
+09.18.19.13.14
+
+A 2019/A/1900821
+
+31/07/2019
+
+FACT-2019-1608
+
+91/2019
+
+2019
+
+Cable 10x16 b.nieve i UTP 6L/H
+
+97,24 €
+
+18/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+CASAL D'AVIS
+
+09.18.19.13.17
+
+A 2019/A/1900821
+
+31/07/2019
+
+FACT-2019-1608
+
+141/2019
+
+2019
+
+Portalampares florescents i leds
+
+727,97 €
+
+20/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ESCOLA LES PLANES
+
+09.19.19.08.52
+
+A 2019/A/1900821
+
+31/07/2019
+
+FACT-2019-1608
+
+141/2019
+
+2019
+
+Portalampares florescents i leds
+
+426,55 €
+
+23/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ESCOLA LES PLANES
+
+08.01.19.13.53
+
+A 2019/A/1900879
+
+31/08/2019
+
+FACT-2019-1763
+
+758/2019
+
+2019
+
+Brides i cablejat per Festa major
+
+881,96 €
+
+23/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+FESTA MAJOR
+
+08.08.19.18.45
+
+A 2019/A/1900879
+
+31/08/2019
+
+FACT-2019-1763
+
+410/2019
+
+2019
+
+Maneta
+
+60,97 €
+
+23/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+ENLLUMENAT PÚBLIC
+
+08.28.19.13.53
+
+A 2019/A/1900879
+
+31/08/2019
+
+FACT-2019-1763
+
+131/2019
+
+2019
+
+Empalme, grapes cablejat i tacs
+
+244,00 €
+
+23/09/2019
+
+-
+
+SUMINISTRADORA RENOVA, SL
+
+B66209966
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+08.29.19.13.45
+
+A 2019/A/1900879
+
+31/08/2019
+
+FACT-2019-1763
+
+2869/2019
+
+2019
+
+Subministrament i instal·lació de cortines
+
+3.538,80 €
+
+23/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BIBLIOTECA
+
+09.18.19.12.54
+
+2869/2019
+
+2019
+
+2 bucs, 2 mobles i 2 seients
+
+1.476,68 €
+
+23/09/2019
+
+-
+
+HERMEX IBÉRICA SL
+
+B66629494
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BIBLIOTECA
+
+09.20.19.12.41
+
+91/2019
+
+2019
+
+10 baralles de cartes
+
+52,50 €
+
+23/09/2019
+
+-
+
+ABACUS
+
+F08226714
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+GENT GRAN
+
+CASAL D'AVIS
+
+09.20.19.12.45
+
+2869/2019
+
+2019
+
+Bústia de devolució de llibres rotulada
+
+1.802,90 €
+
+23/09/2019
+
+-
+
+ABDUL CREATIVOS SL
+
+B63151757
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BIBLIOTECA
+
+09.20.19.13.45
+
+2869/2019
+
+2019
+
+2 carros porta llibres vertical
+
+907,50 €
+
+23/09/2019
+
+-
+
+ABDUL CREATIVOS SL
+
+B63151757
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BIBLIOTECA
+
+09.20.19.20.05
+
+147/2019
+
+2019
+
+Broca Bosch 10x87x600mm, Silkaflex 11FC (Cartucho 300cm)
+
+24,73 €
+
+24/09/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+08.08.19.21.11
+
+19F0033389
+
+31/08/2019
+
+FACT-2019-1770
+
+124/2019
+
+2019
+
+Material de neteja per l’escola Joan Maragall
+
+51,96 €
+
+24/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+EDIFICI CONSISTORIAL
+
+09.17.19.12.32b
+
+124/2019
+
+2019
+
+Material de neteja pel edifici consistorial – oac
+
+266,31 €
+
+24/09/2019
+
+-
+
+CELULOSAS ESTEVE
+
+B64156698
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+EDIFICI CONSISTORIAL
+
+09.17.19.12.32c
+
+131/2019
+
+2019
+
+Brotxes, dissolvent, esprais i pintura senyalització groga i blanca
+
+49,45 €
+
+24/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.18.19.10.40b
+
+31
+
+10/07/2019
+
+FACT-2019-1462
+
+131/2019
+
+2019
+
+Brotxes, dissolvent, esprais i pintura senyalització groga i blanca
+
+15,95 €
+
+24/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.18.19.10.40b
+
+34
+
+12/07/2019
+
+FACT-2019-1480
+
+131/2019
+
+2019
+
+Brotxes, dissolvent, esprais i pintura senyalització groga i blanca
+
+82,50 €
+
+24/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.18.19.10.40b
+
+32
+
+10/07/2019
+
+FACT-2019-1463
+
+141/2019
+
+2019
+
+Brotxes, dissolvent, fijador, paletines, rodets, protectors,...
+
+89,20 €
+
+24/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.18.19.11.40c
+
+43
+
+23/08/2019
+
+FACT-2019-1750
+
+141/2019
+
+2019
+
+Brotxes, dissolvent, fijador, paletines, rodets, protectors,...
+
+38,90 €
+
+24/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.18.19.11.40c
+
+40
+
+02/08/2019
+
+FACT-2019-1647
+
+141/2019
+
+2019
+
+Brotxes, dissolvent, fijador, paletines, rodets, protectors,...
+
+40,45 €
+
+24/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+09.18.19.11.40c
+
+39
+
+31/07/2019
+
+FACT-2019-1646
+
+3850/2019
+
+2019
+
+1 ulleres de nena
+
+82,00 €
+
+24/09/2019
+
+-
+
+OPTICA BOTET PIRÓ – Carlos Ramon Botet Piro
+
+40965541B
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+FAMILIES DESFAVORIDES
+
+09.19.19.10.19
+
+143/2019
+
+2019
+
+Cubeta, rodet i masilla
+
+21,10 €
+
+25/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+CULTURA
+
+CENTRE CULTURAL
+
+07.19.19.09.41
+
+37
+
+25/07/2019
+
+FACT-2019-1568
+
+91/2019
+
+2019
+
+Serveis de neteja de cortines
+
+116,16 €
+
+25/09/2019
+
+-
+
+GRUPO SANTA OSORIO, SL
+
+B63778278
+
+NO
+
+SE - 5. SERVEIS
+
+GENT GRAN
+
+CASAL D'AVIS
+
+07.19.19.10.54
+
+Emit – 1
+
+12/09/2019
+
+FACT-2019-1867
+
+131/2019
+
+2019
+
+Pintura senyalització vial blanca i cinta krepp
+
+64,25 €
+
+25/09/2019
+
+-
+
+GRUPO LOBER 5 (José Gutierrez)
+
+75353054V
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VIA PÚBLICA
+
+07.25.19.15.33
+
+36
+
+25/07/2019
+
+FACT-2019-1567
+
+157/2019
+
+2019
+
+2 bitllets T50/30 1 zona
+
+87,00 €
+
+25/09/2019
+
+-
+
+PAPELERIA RAMBLA – M.Angeles Toribio Toribio
+
+52172462K
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+08.08.19.23.33
+
+85
+
+08/08/2019
+
+FACT-2019-1654
+
+157/2019
+
+2019
+
+6 targetes T-10 integrades 2 zones
+
+120,60 €
+
+25/09/2019
+
+-
+
+LLIBRERIA CASAS (Montserrat Blanch Casas)
+
+46119951Y
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS SOCIALS
+
+AJUDA A FAMILIES
+
+08.21.19.12.33
+
+2019072
+
+22/08/2019
+
+FACT-2019-1720
+
+311/2019
+
+2019
+
+Sabata panter grafito plus t.47
+
+35,10 €
+
+26/09/2019
+
+-
+
+MAUSA (MADERAS DEL ALTO URGELL, SA)
+
+A08132656
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+BRIGADA
+
+08.02.19.22.22
+
+19F0035078
+
+31/08/2019
+
+FACT-2019-1769
+
+351/2019
+
+2019
+
+Material de ferreteria JULIOL
+
+493,78 €
+
+27/09/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+VARIS
+
+08.30.19.19.33
+
+129/2019
+
+2019
+
+Ulleres protecció ocular
+
+12,49 €
+
+27/09/2019
+
+-
+
+FERRETERIA PEDROLA
+
+B64682115
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+PROTECCIÓ LABORAL
+
+09.04.19.09.51
+
+2462/2019
+
+2019
+
+Llicència OfficeStd 2019 OPL NL Gov
+
+793,76 €
+
+27/09/2019
+
+-
+
+ICOT (Informatica i comunicacions de Tarragona)
+
+A43132422
+
+NO
+
+SE - 5. SERVEIS
+
+SOCIETAT DEL CONEIXEMENT
+
+INFORMÀTICA
+
+09.17.19.14.12
+
+2462/2019
+
+2019
+
+Software Ref. ACTXT-V5X
+
+2.794,50 €
+
+27/09/2019
+
+-
+
+GRUPO SPEC
+
+A08537300
+
+NO
+
+SE - 5. SERVEIS
+
+SOCIETAT DEL CONEIXEMENT
+
+INFORMÀTICA
+
+09.18.19.13.41
+
+2019//42620
+
+30/09/2019
+
+FACT-2019-1977
+
+147/2019
+
+2019
+
+10 agapanthus i 5 fosythias
+
+61,60 €
+
+27/09/2019
+
+-
+
+MERCAT DE FLOR I PLANTA ORN. CATALUNYA
+
+V08834830
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+SERVEIS MUNICIPALS
+
+JARDINERIA
+
+09.26.19.12.27
+
+148/2019
+
+2019
+
+Portada contenidor 12m3 al C.Sant Llorenç
+
+40,49 €
+
+27/09/2019
+
+-
+
+TRANSCOTO
+
+A08462517
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+VIA PÚBLICA I EQUIPAMENT
+
+BRIGADA
+
+09.27.19.09.53
+
+311/2019
+
+2019
+
+Sabates seguretat Cofra New Red Sea T.43
+
+39,91 €
+
+30/09/2019
+
+-
+
+CODINA
+
+B63421937
+
+NO
+
+SU - 3. SUBMINISTRAMENTS
+
+RECURSOS HUMANS
+
+JARDINERIA
+
+09.18.19.23.32
+
+2197/2019
+
+2019
+
+Lloguer autocar 25 places – jornada hípica adaptada a Can Taió
+
+176,00 €
+
+30/09/2019
+
+-
+
+SERRAT BUS
+
+B61015012
+
+NO
+
+SE - 5. SERVEIS
+
+ESPORTS
+
+JORNADA HÍPICA ADAPTADA
+
+09.26.19.12.33
+
+992
+
+30/09/2019
+
+FACT-2019-1971

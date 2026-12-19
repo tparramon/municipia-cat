@@ -1,0 +1,83 @@
+{
+ "municipi": {
+  "ine": "08136",
+  "nom": "Montornès del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.montornes.cat",
+  "slug_portal": "montornesdelvalles"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "auto",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+    "url": "https://www.montornes.cat/actualitat/avisos-i-convocatories"
+   }
+  ]
+ },
+ "revisat": "2026-12-19",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 7741,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 14
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--89ec33",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08136",
+   "titol": "Comunicat de desactivació de la fase d'alerta categoria 1 important del pla PlaseqCat",
+   "url": "https://www.montornes.cat/media/repository/Avisos/20201028_-_I-128487_FI-_-_NOACTIVAT_PLASEQCAT_202610281104.pdf",
+   "data": null,
+   "pdf": "https://www.montornes.cat/media/repository/Avisos/20201028_-_I-128487_FI-_-_NOACTIVAT_PLASEQCAT_202610281104.pdf",
+   "dins_de": "https://www.montornes.cat/actualitat/avisos-i-convocatories/desactivacio-de-la-fase-dalerta-del-pla-plaseqcat-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 212,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d03a1e726954872b9d61e37818b29dbcf4a08a97027911b77e91ab4519336b7c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--89ec33.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6c113",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08136",
+   "titol": "Bases per a l’adjudicació de 40 habitatges de protecció oficial de lloguer assequible a Montornès del Vallès",
+   "url": "https://www.montornes.cat/media/repository/Avisos/_Bases_Adjudicacio_Montornes_v12_QD_ok.pdf",
+   "data": null,
+   "pdf": "https://www.montornes.cat/media/repository/Avisos/_Bases_Adjudicacio_Montornes_v12_QD_ok.pdf",
+   "dins_de": "https://www.montornes.cat/actualitat/avisos-i-convocatories/publicades-les-bases-per-a-ladjudicacio-de-40-habitatges-de-proteccio-oficial-de-lloguer-assequible-a-montornes.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7529,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "40c8370d04ae3f8cb8e15c06ddb1df52e8757fce105c067a36b730a6aa99d650",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6c113.md"
+  }
+ ],
+ "pendents": 0
+}
