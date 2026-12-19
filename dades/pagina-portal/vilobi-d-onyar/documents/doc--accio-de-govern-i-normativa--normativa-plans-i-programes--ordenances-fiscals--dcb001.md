@@ -1,0 +1,218 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcb001"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "17233"
+titol: "12. Taxa per aprofitament especial del domini públic local, a favor d’empreses explotadores de serveis de subministraments d’interès general"
+url: "https://www.seu-e.cat/documents/2782002/7959348/OF12.pdf/2fad0cc6-f16f-4841-a977-2b64f0a82e9c"
+pdf: "https://www.seu-e.cat/documents/2782002/7959348/OF12.pdf/2fad0cc6-f16f-4841-a977-2b64f0a82e9c"
+pagines: 5
+paraules: 2820
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 68** 
+
+**Núm. 189 – 30 de setembre de 2015** 
+
+# Núm. 9191 
+
+## **AJUntAment de ViLOBÍ d’OnYAr** 
+
+_Edicte sobre l’aprovació definitiva de la modificació de l’Ordenança fiscal núm.12 reguladora de la taxa per aprofitaments especials a favor d’empreses explotadores de subministraments que afectin la generalitat del veïnat_ 
+
+El Ple de l’Ajuntament de Vilobí d’Onyar, en sessió de 23 d’abril de 2015 va acordar aprovar provisionalment la modificació de l’ordenança fiscal número 12 reguladora de la taxa per aprofitaments especials a favor d’empreses explotadores de subministraments que afectin la generalitat del veïnat. 
+
+L’expedient de modificació de l’ordenança fiscal número 12 ha estat exposat al públic mitjançant la inserció d’anunci al Butlletí Oficial de la Província de Girona número 91 de 13 de maig  de 2015 per espai de trenta dies hàbils compresos des del 14 de maig de 2015 al 17 de juny de 2015. 
+
+En no tenir constància d’haver-se presentat reclamacions ni al·legacions de cap mena respecte a aquest expedient, 
+
+D’acord amb el què preveu l’article 17 del Real Decret Legislatiu 2/2004 de 5 de març, pel què s’aprova el text refós de la Llei Reguladora de les Hisendes Locals, aquesta alcaldia: 
+
+## RESOL: 
+
+Primer. – APROVAR definitivament l’acord de la modificació de l’ordenança número 12 reguladora de la taxa per aprofitaments especials a favor d’empreses explotadores de subministraments que afectin la generalitat del veïnat. 
+
+Segon. – PUBLICAR al BOP el text íntegre de l’ordenança fiscal número 12. 
+
+Vilobí d’Onyar, 7 de setembre de 2015 
+
+## Cristina Mundet i Benito 
+
+Alcaldessa 
+
+## ANNEX 
+
+## ORDENANÇA FISCAL NÚM. 12 
+
+TAXA PER APROFITAMENTS ESPECIALS A FAVOR D’EMPRESES EXPLOTADORES DE SUBMINISTRAMENTS QUE AFECTIN LA GENERALITAT DEL VEÏNAT 
+
+## Article 1.- Fonament i naturalesa 
+
+A l’empara del previst als articles 57, 20 i 24.1 del text refós de la Llei reguladora de les hisendes locals, aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març, es regula la taxa per utilització privativa o aprofitaments especials constituïts en el sòl, subsòl o volada de les vies públiques municipals, a favor d’empreses explotadores de serveis de subministraments que resultin d’interès general o afectin a la generalitat o a una part important del veïnat, que es regirà per la present Ordenança fiscal 
+
+## Article 2.- Fet imposable i supòsits de no subjecció 
+
+1.- Constitueix el fet imposable de la taxa el gaudiment de la utilització privativa, o els aprofitaments especials constituïts en el sòl, subsòl o volada de les vies públiques municipals, a favor d’empreses o entitats que utilitzen el domini públic per a prestar els serveis de subministraments que resultin d’interès general o afectin la generalitat o una part important del veïnat. 
+
+2.- L’aprofitament especial del domini públic es produirà sempre que per a la prestació del servei de subministrament calgui utilitzar antenes, instal.lacions o xarxes que materialment ocupen el sòl, subsòl o volada de les vies públiques municipals, amb independència de qui sigui el titular de les xarxes. 
+
+**Administració Local** Ajuntaments
+
+<!-- pàgina 2 -->
+
+**Pàg. 69** 
+
+**Núm. 189 – 30 de setembre de 2015** 
+
+3.- En particular, es comprendran entre els serveis referits als apartats anteriors, els subministraments d’aigua, gas, electricitat, telefonia fixa i altres mitjans de comunicació que es prestin, total o parcialment, a través de xarxes i antenes que ocupen el domini públic municipal. 
+
+4.- El pagament de la taxa regulada en aquesta Ordenança suposa l’exclusió expressa de l’exacció d’altres taxes derivades de la utilització privativa o l’aprofitament especial constituït en el sòl, subsòl o vol de les vies públiques municipals, necessàries per a la prestació dels serveis de subministraments d’interès general. 
+
+5.- L’Empresa « Telefónica de España S.A.U » a la qual va cedir Telefònica SA els diferents títols habilitants relatius a serveis de telecomunicacions bàsiques a Espanya, no haurà de satisfer la taxa perquè el seu import queda englobat en la compensació de l’1,9% dels seus ingressos bruts que satisfà a aquest Ajuntament. Les restants empreses del « Grup Telefònica » estan subjectes al pagament de la taxa regulada en aquesta ordenança. 
+
+6.- No estaran subjectes a la taxa regulada per la present Ordenança les empreses o entitats que utilitzen el domini públic per a prestar els serveis de telefonia mòbil. 
+
+## Article 3.- Subjectes passius. 
+
+1.- Són subjectes passius les empreses o entitats explotadores de serveis de subministrament que resultin d’interès general o afectin a la generalitat o a una part important del veïnat tals com les de proveïment d’aigua, subministrament de gas, electricitat, telefonia fixa i altres d’anàlogues, així com també les empreses que exploten xarxes de comunicació mitjançant sistemes de fibra òptica, televisió per cable o qualsevol altra tècnica, independentment del seu caràcter públic o privat. A aquests efectes, s’inclouen entre les empreses explotadores dels dits serveis les empreses distribuïdores i comercialitzadores dels mateixos. 
+
+2.- Als efectes de la taxa aquí regulada, tenen la consideració de subjectes passius les empreses o entitats explotadores de serveis a què es refereix l’apartat anterior que són titulars de les corresponents xarxes a través de les quals s’efectuïn els subministraments. 
+
+3.- També són subjectes passius de la taxa les empreses i entitats, publiques o privades, que prestin serveis, o explotin una xarxa de comunicació electrònica en el mercat, conforme al previst als articles 6 i concordants de la Llei 32/2003, de 3 de novembre, General de Telecomunicacions. 
+
+4.- Les empreses titulars de les xarxes físiques, a les quals no els resulti aplicable el que es preveu als apartats anteriors, estan subjectes a la taxa per ocupacions del sòl, el subsòl i la volada de la via pública, regulada en l’Ordenança fiscal corresponent. 
+
+## Article 4. Successors i responsables 
+
+1.- Les obligacions tributàries pendents de les societats i entitats amb personalitat jurídica dissoltes i liquidades es transmetran als socis, copartícips o cotitulars, que quedaran obligats solidàriament fins els límits següents: a) Quan no existeixi limitació de responsabilitat patrimonial, la quantia íntegra dels deutes pendents. 
+
+b) Quan legalment s’hagi limitat la responsabilitat, el valor de la quota de liquidació que els correspongui. Podran transmetre’s els deutes acreditats en la data d’extinció de la personalitat jurídica de la societat o entitat, encara que estiguin liquidats. 
+
+2.- Les obligacions tributàries pendents de les societats mercantils, en supòsits d’extinció o dissolució sense liquidació, es transmetran a les persones o entitats que succeeixin, o siguin beneficiàries de l’operació 
+
+3.- Les obligacions tributàries pendents de les fundacions, o entitats a què es refereix l’article 35.4 de la Llei General Tributària, en cas de dissolució de les mateixes, es transmetran als destinataris dels béns i drets de les fundacions, o als partícips o cotitulars de dites entitats. 
+
+4.- Les sancions que procedeixin per les infraccions comeses per les societats i entitats a les quals es refereixen els apartats anteriors s’exigiran als successors d’aquelles, fins el límit del valor de la quota de liquidació que els correspongui. 
+
+5.- Respondran solidàriament del deute tributari les persones següents o entitats: 
+
+- a) Les que siguin causants o col·laborin activament en la realització d’una infracció tributària. La seva responsabilitat s’estén a la sanció. 
+
+b) Els partícips o cotitulars de les entitats a què es refereix l’article 35.4 de la Llei General Tributària, en proporció a les seves 
+
+**Administració Local** Ajuntaments
+
+<!-- pàgina 3 -->
+
+**Pàg. 70** 
+
+**Núm. 189 – 30 de setembre de 2015** 
+
+## respectives participacions. 
+
+c) Els que succeeixin per qualsevol concepte en la titularitat d’explotacions econòmiques, per les obligacions tributàries contretes per l’anterior titular i derivades del seu exercici. 
+
+S’exceptuen de responsabilitat les adquisicions efectuades en un procediment concursal. 
+
+6. Respondran subsidiàriament del deute tributari: 
+
+Els administradors de fet o de dret de les persones jurídiques que no haguessin realitzat els actes necessaris de la seva incumbència per al compliment de les obligacions tributàries fins els límits següents: 
+
+- Quan s’ha comès infraccions tributàries respondran del deute tributari pendent i de les sancions. 
+
+- En supòsits de cessament de les activitats, per les obligacions tributàries devengades, que es trobin pendents en la data de cessament, sempre que no haguessin fet el necessari per al seu pagament o haguessin pres mesures causants de la manca de pagament. 
+
+7. La responsabilitat s’exigirà en tot cas en els termes i d’acord amb el procediment previst a la Llei general tributària. 
+
+## Article 5. Base imposable i quota tributària 
+
+1.- Quan el subjecte passiu sigui titular de la xarxa que ocupa el sòl, subsòl o volada de les vies públiques, mitjançant la qual es produeix el gaudiment de l’aprofitament especial del domini públic local, la base imposable està constituïda per la xifra d’ingressos bruts procedents de la facturació que obtinguin anualment en el terme municipal les empreses o entitats assenyalades en l’article 3 d’aquesta Ordenança. 
+
+2.-Quan per al gaudiment de l’aprofitament especial a què es refereix l’apartat anterior, el subjecte passiu hagi utilitzat xarxes alienes, la base imposable de la taxa està constituïda per la xifra d’ingressos bruts obtinguts anualment en el terme municipal minorada en les quantitats que hagi d’abonar al propietari de la xarxa, per l’ús de la mateixa. 
+
+3.-Als efectes dels apartats anteriors, tenen la consideració d’ingressos bruts procedents de la facturació aquells que , essent imputables a cada entitat, hagin estat obtinguts per a la mateixa com a contraprestació pels serveis prestats en aquest terme municipal, en desenvolupament de l’activitat ordinària; només s’exclouran els ingressos originats per fets o activitats extraordinàries. . No s’inclouran entre els ingressos bruts, a aquests efectes, els impostos indirectes que gravin els serveis prestats ni les partides o quantitats cobrades per compte de tercers que no constitueixin un ingrés propi de l’entitat a la qual s’apliqui aquest règim especial de quantificació de la Taxa. Les empreses que utilitzin xarxes alienes per efectuar els subministraments deduiran dels seus ingressos bruts de facturació les quantitats satisfetes a altres empreses en concepte d’accés o interconnexió a les xarxes de les mateixes. Les empreses titulars d’aquestes xarxes hauran de computar les quantitats percebudes per tal concepte entre els seus ingressos bruts de facturació. L’import derivat de l’aplicació d’aquest règim especial no podrà ser repercutit als usuaris dels serveis de subministrament a què es refereix aquest article. 
+
+4.- L’Ajuntament de Vilobí d’Onyar podrà requerir a les empreses explotadores dels serveis el desglossament del seu compte d’explotació per a determinar quins ingressos bruts s’han d’imputar. En tot cas, s’aplicarà en el càlcul de la liquidació els criteris jurisprudencials existents. 
+
+5.- Les taxes regulades en aquesta Ordenança exigibles a les empreses o entitats assenyalades en l’article 3, són compatibles amb altres taxes establertes, o que pugui establir l’Ajuntament, per la prestació de serveis o realització d’activitats de competència local, de les quals les esmentades empreses hagin de ser subjectes passius. 
+
+6.-La quantia de la taxa es determina aplicant l’1,5 per 100 a la base imposable definida en aquest article. 
+
+## Article 6. Període impositiu i meritament de la taxa 
+
+1.-El període impositiu coincideix amb l’any natural llevat dels supòsits d’inici o cessament en la utilització o aprofitament especial del domini públic local necessari per a la prestació del subministrament o servei, casos en què procedirà aplicar el prorrateig trimestral, conforme a les regles següents: 
+
+- a) En els supòsits d’altes per inici d’activitat, es liquidarà la quota corresponent als trimestres que resten per finalitzar l’exercici, inclòs el trimestre en què té lloc l’alta 
+
+- b) En cas de baixes per cessament d’activitat, es liquidarà la quota que correspondrà als trimestres transcorreguts des de l’inici de l’exercici, incloent-hi aquell en què s’origina el cessament. 
+
+2.-L’obligació de pagament de la taxa regulada en aquesta Ordenança neix en els moments següents: 
+
+**Administració Local** Ajuntaments
+
+<!-- pàgina 4 -->
+
+**Pàg. 71** 
+
+**Núm. 189 – 30 de setembre de 2015** 
+
+- a) Quan es tracta de concessions o autoritzacions de nous aprofitaments, en el moment de sol.licitar la llicència corresponent b) Quan el gaudiment de l’aprofitament especial a què es refereix l’article 1 d’aquesta ordenança no requereix llicència o autorització, des del moment en què s’ha iniciat l’esmentat aprofitament. A aquest efecte, s’entén que ha començat l’aprofitament especial quan s’inicia la prestació de serveis als usuaris que ho sol.liciten. 
+
+3.-Quan el aprofitaments especials del sòl, subsòl o vol de les vies públiques es perllonguen durant varis exercicis, la meritació de la taxa tindrà lloc l’1 de gener de cada any i el període voluntari impositiu comprendrà l’any natural. 
+
+## Article 7. Règim de declaració i d’ingrés. 
+
+1. La taxa s’exigirà en règim d’autoliquidació. Tindrà periodicitat trimestral i comprendrà la totalitat dels ingressos bruts facturats en el trimestre natural al què es refereixi. El cessament en la prestació de qualsevol subministrament o servei d’interès general, comporta l’obligació de fer constar aquesta circumstància a l’autoliquidació del trimestre corresponent així com la data de finalització. 
+
+2. Les companyies subministradores hauran de presentar a l’Ajuntament la declaració corresponent a l’import dels ingressos bruts facturats als efectes de que l’Ajuntament pugui girar les liquidacions. 
+
+3. L’Ajuntament practicarà la liquidació aplicant l’1,5 per cent sobre l’import dels ingressos bruts declarats com a facturació realitzada dins el terme municipal. 
+
+## Article 8. Protecció del domini públic 
+
+1.- En cas que l’aprofitament especial comporti la destrucció o el deteriorament del domini públic local, el beneficiari, la persona o l’entitat en qüestió obligat, independentment del pagament de la taxa que escaigui, a reintegrar el cost total de les despeses de reconstrucció o reparació respectives i a dipositar-ne prèviament l’import. 
+
+2.- Si els danys són de caràcter irreparable, cal indemnitzar a l’Ajuntament amb la mateixa quantitat que el valor dels béns destruïts o que l’import del deteriorament efectivament produït. 
+
+3.- Correspondrà als serveis tècnics municipals la valoració dels danys produïts. 
+
+## Article 9. Gestió per delegació 
+
+1.- Si la gestió, la inspecció i la recaptació del tribut han estat delegades total o parcialment en el consell Comarcal de la Selva, les normes contingudes als articles anteriors seran aplicables a les actuacions que ha de fer l’Administració delegada. 
+
+2.- El Consell Comarcal de la Selva establirà els circuits administratius més adients per aconseguir la col.laboració de les organitzacions representatives dels subjectes passius amb el fi de simplificar el compliment de les obligacions formals i materials derivades d’aquelles, o els procediments de liquidació o recaptació. 
+
+3.- Totes les actuacions de gestió, inspecció i recaptació que dugui a terme el Consell comarcal de la Selva s’ajustaran al que preveu la normativa vigent i la seva Ordenança General de Gestió, Inspecció i Recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als Municipis de la comarca de la Selva que han delegat les seves facultats en el Consell Comarcal. 
+
+## Article 10. Infraccions i sancions 
+
+1. La manca d’ingrés del deute tributari que resulta de l’autoliquidació correcta de la taxa dins els terminis establerts en aquesta ordenança, constitueix infracció tributària tipificada a l’article 191 de la Llei general tributària, que es qualificarà i sancionarà segons disposa l’esmentat article. 
+
+2. La resta d’infraccions tributaries que es puguin cometre en els procediments de gestió, inspecció i recaptació d’aquesta taxa es tipificaran i sancionaran d’acord amb el que es preveu a la Llei general tributària i a l’Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals. 
+
+3. La manca de presentació de forma completa i correcta de les declaracions i documents necessaris perquè es pugui practicar la liquidació d’aquesta taxa constitueix una infracció tributària tipificada a l’article 192 de la Llei general tributaria, que es qualificarà i sancionarà segons disposa l’esmentat article. 
+
+**Administració Local** Ajuntaments
+
+<!-- pàgina 5 -->
+
+**Pàg. 72** 
+
+**Núm. 189 – 30 de setembre de 2015** 
+
+Disposició addicional. Primera 
+
+Modificació dels preceptes de l’ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors 
+
+Els preceptes d’aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d’aquesta, s’entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+## Disposició final 
+
+La vigència d’aquesta ordenança es farà efectiva el mateix dia de la seva publicació en el BOP. El seu període de vigència es mantindrà fins que s’esdevingui la seva modificació o la seva derogació expressa. 
+
+**Administració Local** Ajuntaments
+
