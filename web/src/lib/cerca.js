@@ -11,6 +11,7 @@ import { descarregaText } from './text-fetch.js'
 
 const cacheIndexos = new Map()
 const cachePorcions = new Map()
+const cachePaquets = new Map()
 let promesaGlobal = null
 
 // Mateixa normalització que scripts/indexa-cerca.mjs.
@@ -703,10 +704,35 @@ export async function docsDelIndexGlobal(index, indexos) {
     .filter(Boolean)
 }
 
-function carregaPorcio(prefix) {
+// Les porcions viuen dins de `paquet-<n>.bin` (format 2 de l'índex global): cada
+// una és un tros comprimit amb gzip i se'n demana només aquest tros amb `Range`.
+// Si el servidor torna el paquet sencer (un 200 en lloc d'un 206), es talla aquí
+// i es guarda per a les porcions següents del mateix paquet.
+async function bytesDePorcio(index, [n, inici, llargada]) {
+  if (cachePaquets.has(n)) return (await cachePaquets.get(n)).slice(inici, inici + llargada)
+  const r = await fetch(`/text/tothom/paquet-${n}.bin?v=${index.versio ?? ''}`, {
+    headers: { Range: `bytes=${inici}-${inici + llargada - 1}` },
+  })
+  if (!r.ok) throw new Error(`paquet-${n}.bin: ${r.status}`)
+  const bytes = await r.arrayBuffer()
+  if (r.status === 206) return bytes
+  cachePaquets.set(n, Promise.resolve(bytes))
+  return bytes.slice(inici, inici + llargada)
+}
+
+async function desfesGzip(bytes) {
+  const flux = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
+  return JSON.parse(await new Response(flux).text())
+}
+
+function carregaPorcio(index, prefix) {
   if (cachePorcions.has(prefix)) return cachePorcions.get(prefix)
-  const promesa = fetch(`/text/tothom/${prefix}.json`)
-    .then((r) => (r.ok ? r.json() : null))
+  // Sense `paquets` és un índex del format 1, amb un fitxer per porció.
+  const lloc = index.paquets?.[prefix]
+  const dadesPorcio = lloc
+    ? bytesDePorcio(index, lloc).then(desfesGzip)
+    : fetch(`/text/tothom/${prefix}.json`).then((r) => (r.ok ? r.json() : null))
+  const promesa = dadesPorcio
     .then((dades) => {
       if (!dades) return null
       const termes = dades.termes ?? {}
@@ -727,7 +753,7 @@ function carregaPorcio(prefix) {
 // morfològiques que la cerca dins d'un municipi. Baixa només la porció de la
 // paraula (i la de les variants, que comparteixen prefix).
 async function documentsDeParaulaGlobal(index, paraula) {
-  const porcio = await carregaPorcio(porcioGlobal(index, paraula))
+  const porcio = await carregaPorcio(index, porcioGlobal(index, paraula))
   if (!porcio) return null
   return documentsDeParaula({ termes: porcio.termes }, paraula, porcio)
 }
@@ -761,7 +787,7 @@ async function docsDeParellesGlobal(perParella, index) {
     }
     const unio = new Set()
     for (const [prefix, clausPorcio] of perPrefix) {
-      const porcio = await carregaPorcio(prefix)
+      const porcio = await carregaPorcio(index, prefix)
       if (!porcio) continue
       for (const clau of clausPorcio) {
         if (!porcio.conjunt.has(clau)) continue

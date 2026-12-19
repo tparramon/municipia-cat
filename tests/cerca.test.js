@@ -13,6 +13,8 @@ import {
   variantsDe,
 } from '../web/src/lib/cerca.js'
 import { parellesDe, varints } from '../scripts/lib/termes.mjs'
+import { llegeixPorcio } from '../scripts/lib/porcions.mjs'
+import { fileURLToPath } from 'node:url'
 
 // L'índex de cerca es genera amb `npm run cerca` després de `npm run publica`.
 // Si encara no s'ha generat, aquests tests no diuen res.
@@ -113,11 +115,24 @@ test('cap fitxer publicat passa del topall de 25 MiB de Cloudflare Pages', sense
   }
 })
 
-test('cada porció del manifest existeix', senseGlobal, () => {
+test('cada porció del manifest és dins d\'un paquet que existeix', senseGlobal, () => {
+  // Les porcions van en paquets (issue #60): una per fitxer feien caure el
+  // desplegament pel topall de 20.000 fitxers de Cloudflare Pages.
   const manifest = JSON.parse(readFileSync(GLOBAL, 'utf8'))
+  assert.equal(manifest.format, 2)
+  const mides = new Map()
   for (const prefix of manifest.porcions) {
-    assert.ok(existsSync(new URL(`tothom/${prefix}.json`, TEXT)), `falta la porció ${prefix}`)
+    const lloc = manifest.paquets[prefix]
+    assert.ok(lloc, `la porció ${prefix} no és a cap paquet`)
+    const [n, inici, llargada] = lloc
+    if (!mides.has(n)) {
+      const fitxer = new URL(`tothom/paquet-${n}.bin`, TEXT)
+      assert.ok(existsSync(fitxer), `falta paquet-${n}.bin`)
+      mides.set(n, statSync(fitxer).size)
+    }
+    assert.ok(inici + llargada <= mides.get(n), `la porció ${prefix} surt de paquet-${n}.bin`)
   }
+  assert.equal(readdirSync(new URL('tothom/', TEXT)).filter((f) => /^[^.]+\.json$/.test(f) && !/^(index|docs-\d+)\.json$/.test(f)).length, 0, 'queden porcions soltes')
 })
 
 test('porcioDe agrupa pels dos primers caràcters', () => {
@@ -131,7 +146,7 @@ test('una porció partida per la tercera lletra es troba abans que la de dos', s
   const partides = manifest.porcions.filter((p) => p.length === 3)
   assert.ok(partides.length > 0, 'el corpus ha de tenir porcions partides')
   for (const clau of partides.slice(0, 20)) {
-    const dades = JSON.parse(readFileSync(new URL(`tothom/${clau}.json`, TEXT), 'utf8'))
+    const dades = llegeixPorcio(fileURLToPath(new URL('tothom/', TEXT)), manifest, clau)
     const terme = Object.keys(dades.termes)[0]
     assert.equal(porcioGlobal(manifest, terme), clau, `«${terme}» ha de resoldre a ${clau}`)
     // I la clau curta ja no ha d'existir: si hi fos, el client baixaria el
