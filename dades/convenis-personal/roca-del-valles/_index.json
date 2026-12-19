@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08181",
+  "nom": "Roca del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "http://www.laroca.cat",
+  "slug_portal": "larocadelvalles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 20,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-e8854a",
+   "titol": "Ajuntament de la Roca del Vallès, personal laboral",
+   "data": "2023-05-29",
+   "url": "https://cido.diba.cat/convenis_collectius/7426",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_09_20010926_DOGC_20010926_020_029.pdf",
+   "fitxer": "documents/CV-2023-e8854a.md",
+   "pagines": 10,
+   "paraules": 14173,
+   "sha256": "4adcb76a02bd6ce5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2023-b9f4f4",
+   "titol": "Ajuntament de la Roca del Vallès, personal funcionari",
+   "data": "2023-05-29",
+   "url": "https://cido.diba.cat/convenis_collectius/1601",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_10_20011026_DOGC_20011026_022_031.pdf",
+   "fitxer": "documents/CV-2023-b9f4f4.md",
+   "pagines": 10,
+   "paraules": 14306,
+   "sha256": "75be426a5b9f6d82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
