@@ -4,30 +4,30 @@
   "nom": "Pobla de Massaluca",
   "comarca": "Terra Alta",
   "provincia": "Tarragona",
-  "web": "http://www.poblamassaluca.altanet.org",
+  "web": "https://poblamassaluca.altanet.org",
   "slug_portal": "lapoblademassaluca"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-13",
- "motor": "3",
+ "revisat": "2026-12-19",
+ "motor": "6",
  "resum": {
   "total": 161,
   "pagines": 135,
-  "pagines_text": 13,
+  "pagines_text": 41,
   "documents": 26,
   "documents_text": 25,
-  "sense_text": 122,
+  "sense_text": 94,
   "errors": 1,
-  "paraules": 140588,
-  "actualitzat": "2026-12-11",
-  "seccions_amb_data": 13,
-  "seccions_antigues": 3,
+  "paraules": 226184,
+  "actualitzat": "2026-12-19",
+  "seccions_amb_data": 38,
+  "seccions_antigues": 5,
   "actualitzat_propi": "2023-09-14",
-  "seccions_propies_amb_data": 12,
-  "actualitzat_extern": "2026-12-11",
+  "seccions_propies_amb_data": 10,
+  "actualitzat_extern": "2026-12-19",
   "pagines_pdf": 399
  },
  "documents": [
@@ -45,7 +45,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -70,14 +70,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "titol": "Actes de Ple",
-   "data": "2026-12-13",
+   "data": "2026-12-18",
    "font_ens": "https://presidencia.gencat.cat",
-   "paraules": 0,
+   "paraules": 1251,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
   },
   {
    "classe": "pagina",
@@ -109,7 +109,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -125,7 +125,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -141,7 +141,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -168,7 +168,7 @@
    "titol": "Resolucions administratives i judicials rellevants",
    "data": "2022-06-14",
    "font_ens": "Propi ens",
-   "paraules": 31,
+   "paraules": 28,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -205,7 +205,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -221,7 +221,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -248,7 +248,7 @@
    "titol": "Quadre de classificació documental",
    "data": "2022-06-14",
    "font_ens": "Propi ens",
-   "paraules": 55,
+   "paraules": 205,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -264,12 +264,12 @@
    "titol": "Registre d'eliminació de documents",
    "data": "2026-09-16",
    "font_ens": "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document",
-   "paraules": 0,
+   "paraules": 84,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--registre-d-eliminacio-de-documents.md"
   },
   {
    "classe": "pagina",
@@ -285,7 +285,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -294,14 +294,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "titol": "Calendari i padrons fiscals",
-   "data": "2026-12-11",
+   "data": "2026-12-18",
    "font_ens": "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu",
-   "paraules": 0,
+   "paraules": 418,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals.md"
   },
   {
    "classe": "pagina",
@@ -312,7 +312,7 @@
    "titol": "Directives, instruccions, circulars i respostes a consultes sobre les normes",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 32,
+   "paraules": 29,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -349,7 +349,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -358,14 +358,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "titol": "Ordenances fiscals",
-   "data": "2026-12-11",
+   "data": "2026-12-18",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 37,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals.md"
   },
   {
    "classe": "pagina",
@@ -374,14 +374,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "titol": "Ordenances reguladores i reglaments",
-   "data": "2026-12-11",
+   "data": "2026-12-19",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 201,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
   },
   {
    "classe": "pagina",
@@ -392,12 +392,12 @@
    "titol": "Plans i programes destacats sobre les polítiques públiques",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 25,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -413,7 +413,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -422,14 +422,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius",
    "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius",
    "titol": "Tipus impositius",
-   "data": "2026-11-06",
+   "data": "2026-12-16",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 3178,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--tipus-impositius.md"
   },
   {
    "classe": "pagina",
@@ -461,7 +461,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -477,7 +477,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -493,7 +493,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -504,12 +504,12 @@
    "titol": "Plans territorials d'urbanisme",
    "data": "2015-11-26",
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 26,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--urbanisme--plans-territorials-d-urbanisme.md"
   },
   {
    "classe": "pagina",
@@ -525,7 +525,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -536,12 +536,12 @@
    "titol": "Convenis de col·laboració",
    "data": null,
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 213,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio.md"
   },
   {
    "classe": "pagina",
@@ -557,7 +557,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -566,14 +566,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
    "titol": "Convocatòries de subvencions i ajuts",
-   "data": "2026-12-12",
+   "data": "2026-12-19",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 42,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts.md"
   },
   {
    "classe": "pagina",
@@ -589,7 +589,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -605,7 +605,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -621,7 +621,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -637,7 +637,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -653,7 +653,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -680,12 +680,12 @@
    "titol": "Òrgans de contractació",
    "data": "2016-09-14",
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 71,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio.md"
   },
   {
    "classe": "pagina",
@@ -701,7 +701,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -717,7 +717,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -733,7 +733,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -749,7 +749,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -765,7 +765,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -797,7 +797,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -813,7 +813,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -829,7 +829,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -845,7 +845,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -856,7 +856,7 @@
    "titol": "Relació de proveïdors, adjudicataris i/o contractistes",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 37,
+   "paraules": 68,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -877,7 +877,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -904,12 +904,12 @@
    "titol": "Endeutament",
    "data": "2026-09-16",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 0,
+   "paraules": 243,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--gestio-economica--endeutament.md"
   },
   {
    "classe": "pagina",
@@ -925,7 +925,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -941,7 +941,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1016,12 +1016,12 @@
    "titol": "Compliment dels objectius d’estabilitat pressupostària",
    "data": "2026-11-05",
    "font_ens": "https://www.hacienda.gob.es",
-   "paraules": 0,
+   "paraules": 151,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria.md"
   },
   {
    "classe": "pagina",
@@ -1037,7 +1037,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1069,7 +1069,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1085,7 +1085,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1094,14 +1094,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
-   "data": "2026-11-05",
+   "data": "2026-12-16",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 13704,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1110,14 +1110,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
-   "data": "2026-11-05",
+   "data": "2026-12-16",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 13704,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--despeses-per-programa.md"
   },
   {
    "classe": "pagina",
@@ -1126,14 +1126,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
-   "data": "2026-11-05",
+   "data": "2026-12-16",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 13704,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--liquidacio-del-pressupost--ingressos-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1142,14 +1142,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos",
    "id": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "titol": "Modificació de pressupostos",
-   "data": "2026-12-11",
+   "data": "2026-12-18",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 393,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--modificacio-de-pressupostos.md"
   },
   {
    "classe": "pagina",
@@ -1160,7 +1160,7 @@
    "titol": "Pressupost",
    "data": "2016-09-16",
    "font_ens": "Propi ens",
-   "paraules": 36,
+   "paraules": 33,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1174,14 +1174,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica",
    "titol": "Despeses: classificació econòmica",
-   "data": "2026-11-06",
+   "data": "2026-12-15",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 11700,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--despeses-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1190,14 +1190,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa",
    "id": "pagina--gestio-economica--pressupost--pressupost--despeses-per-programa",
    "titol": "Despeses per programa",
-   "data": "2026-11-06",
+   "data": "2026-12-15",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 11700,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--despeses-per-programa.md"
   },
   {
    "classe": "pagina",
@@ -1206,14 +1206,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
    "id": "pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica",
    "titol": "Ingressos: classificació econòmica",
-   "data": "2026-11-06",
+   "data": "2026-12-15",
    "font_ens": "https://presidencia.gencat.cat/",
-   "paraules": 0,
+   "paraules": 11700,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--pressupost--ingressos-classificacio-economica.md"
   },
   {
    "classe": "pagina",
@@ -1229,7 +1229,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1245,7 +1245,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1261,7 +1261,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1270,14 +1270,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
    "titol": "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical",
-   "data": "2026-12-04",
+   "data": "2026-12-18",
    "font_ens": "https://treball.gencat.cat",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1286,14 +1286,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "titol": "Convocatòries de personal",
-   "data": "2026-12-12",
+   "data": "2026-12-18",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md"
   },
   {
    "classe": "pagina",
@@ -1318,14 +1318,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
    "titol": "Plantilla d'empleats públics",
-   "data": "2026-12-11",
+   "data": "2026-12-18",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 396,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics.md"
   },
   {
    "classe": "pagina",
@@ -1341,7 +1341,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1350,9 +1350,9 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
    "titol": "Relació de llocs de treball (RLT)",
-   "data": "2026-12-11",
+   "data": "2026-12-18",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 30,
+   "paraules": 420,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1373,7 +1373,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1398,14 +1398,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
    "titol": "Resultats de les convocatòries de personal",
-   "data": "2026-12-12",
+   "data": "2026-12-18",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 50,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal.md"
   },
   {
    "classe": "pagina",
@@ -1432,12 +1432,12 @@
    "titol": "Tècnics/es de l'ens",
    "data": "2022-05-16",
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 40,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--tecnics-de-l-ens.md"
   },
   {
    "classe": "pagina",
@@ -1453,7 +1453,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1469,7 +1469,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1480,7 +1480,7 @@
    "titol": "Competències i funcions",
    "data": "2022-05-09",
    "font_ens": "Propi ens",
-   "paraules": 35,
+   "paraules": 350,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1501,7 +1501,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1510,14 +1510,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-generals-de-l-ens",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens",
    "titol": "Dades generals de l'ens",
-   "data": "2026-12-13",
+   "data": "2026-12-15",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 424,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--dades-generals-de-l-ens.md"
   },
   {
    "classe": "pagina",
@@ -1526,14 +1526,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal",
    "titol": "Informació del terme municipal",
-   "data": "2026-12-13",
+   "data": "2026-12-15",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 286,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal.md"
   },
   {
    "classe": "pagina",
@@ -1549,7 +1549,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1574,14 +1574,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part",
    "titol": "Organismes dels que forma part",
-   "data": "2026-11-17",
+   "data": "2026-12-18",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 92,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part.md"
   },
   {
    "classe": "pagina",
@@ -1597,7 +1597,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1622,14 +1622,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats",
    "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--registre-de-funcionaris-habilitats",
    "titol": "Registre de funcionaris habilitats",
-   "data": "2026-12-11",
+   "data": "2026-12-19",
    "font_ens": "https://www.aoc.cat/",
    "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1656,12 +1656,12 @@
    "titol": "Càrrecs electes",
    "data": "2026-12-05",
    "font_ens": "https://municat.gencat.cat",
-   "paraules": 0,
+   "paraules": 207,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes.md"
   },
   {
    "classe": "pagina",
@@ -1670,14 +1670,14 @@
    "url": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "titol": "Cartipàs: organització política",
-   "data": "2026-12-11",
+   "data": "2026-12-18",
    "font_ens": "https://cido.diba.cat/",
-   "paraules": 0,
+   "paraules": 63,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica.md"
   },
   {
    "classe": "pagina",
@@ -1688,12 +1688,12 @@
    "titol": "Grups polítics/municipals",
    "data": null,
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 60,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals.md"
   },
   {
    "classe": "pagina",
@@ -1720,7 +1720,7 @@
    "titol": "Resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 31,
+   "paraules": 28,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -1741,7 +1741,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1789,7 +1789,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1821,7 +1821,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1837,7 +1837,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1848,12 +1848,12 @@
    "titol": "Normativa, reglaments i directrius de participació ciutadana",
    "data": "2022-07-05",
    "font_ens": "Propi ens",
-   "paraules": 27,
+   "paraules": 0,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana.md"
+   "estat": "sense-text",
+   "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
    "classe": "pagina",
@@ -1949,7 +1949,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1981,7 +1981,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -1992,7 +1992,7 @@
    "titol": "Atenció ciutadana",
    "data": "2016-02-25",
    "font_ens": "Propi ens",
-   "paraules": 52,
+   "paraules": 481,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2013,7 +2013,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2029,7 +2029,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2045,7 +2045,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2061,7 +2061,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2077,7 +2077,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2088,7 +2088,7 @@
    "titol": "Factures electròniques",
    "data": "2016-09-21",
    "font_ens": "Propi ens",
-   "paraules": 89,
+   "paraules": 73,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
@@ -2104,12 +2104,12 @@
    "titol": "Finestreta Única Empresarial (FUE)",
    "data": null,
    "font_ens": null,
-   "paraules": 0,
+   "paraules": 173,
    "pagines": 1,
    "format": "html",
    "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--finestreta-unica-empresarial-fue.md"
   },
   {
    "classe": "pagina",
@@ -2125,7 +2125,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2141,7 +2141,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2157,7 +2157,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2173,7 +2173,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "classe": "pagina",
@@ -2189,7 +2189,7 @@
    "format": "html",
    "extraccio": "html",
    "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+   "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c843f9",
@@ -2657,5 +2657,7 @@
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--a39aa1.md"
   }
- ]
+ ],
+ "pendents": 430,
+ "en_curs": true
 }

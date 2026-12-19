@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Amb aquest espai, es podrà demanar cita amb algun dels càrrecs electes de l'Ajuntament per a que la ciutadania ens pugui fer arribar la seva opinió.
 

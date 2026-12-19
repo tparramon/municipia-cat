@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En sessió plenària de 25 d'abril de 2017, es va aprovar el codi de conducta dels alts càrrecs de l'Ajuntament de la Palma d'Ebre.
 

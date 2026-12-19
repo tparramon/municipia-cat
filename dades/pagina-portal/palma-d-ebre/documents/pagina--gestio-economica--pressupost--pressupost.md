@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Bases execució 2019](https://seu-e.cat/documents/28653/4581140/Bases+execuci%C3%B3+2019/28dec29d-b155-4a3a-802d-a01431ad3da7)
 
