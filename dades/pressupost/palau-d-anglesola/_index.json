@@ -1349,7 +1349,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/241/201924109912.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/241/201924109912.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/241/201924109912.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/241/201924109912.pdf: <urlopen error [Errno 61] Connection refused>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
