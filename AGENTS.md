@@ -13,6 +13,13 @@ estructura**. Per això el planejament urbanístic no depèn de cada ajuntament:
 surt del RPUC de la Generalitat i és igual als 947 municipis (vegeu
 «Planejament urbanístic»).
 
+## Pla de treball
+
+La feina pendent és a les issues de GitHub, amb l'ordre i les dependències a la
+issue #59 («Pla de treball»). Cada issue etiquetada `agent-ready` té el context,
+els fitxers i els criteris d'acceptació per fer-la sense preguntar. Abans de
+començar-ne una, llegeix-la sencera i mira si en depèn alguna altra.
+
 ## Invariants
 
 Tres regles que no es trenquen mai:
