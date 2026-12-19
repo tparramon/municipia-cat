@@ -1,0 +1,63 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ac644c"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43024"
+titol: "9. SETEMBRE"
+url: "https://bellvei.eadministracio.cat/preview-document/2ddef39f-8d5f-404c-ab8a-2c3c4284675c"
+pdf: "https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtXpfApX7zCfwBmMAZ0HmR8A1YfyMV0Uq7owW1jdSre88xH_e7XHpr_W665IeB8-SmxBcahb6P1Bdm4H3A-xDMyHK9HfXZDXMCV_LWoNr7ZrNpVnenonK43kBAw1p4bMOy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 2
+paraules: 281
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Bellvei** 
+
+
+|**set-21**|Agend|a d’actes i reunions de l’Alcalde|
+|---|---|---|
+|**DATA**|**HORA**|**ASSUMPTE**|
+|1/9/2021|11:00|REUNIÓ EMPRESA DRON|
+||19:00|CONSELL ALCALDES|
+|3/9/2021|13:00|REUNIÓ SALUT|
+|6/9/2021|10:00|REUNIÓ AMB VEÍ DEL MUNICIPI|
+|7/9/2021|18:00|RODA DE PREMSA CONTRA LA MAT|
+|9/9/2021|11:00|REUNIÓ AMB VEÍ DEL MUNICIPI|
+||11:30|REUNIÓ CULTURA DIPUTACIÓ|
+|10/9/2021|19:30|CELEBRACIÓ COMARCAL DIADA DE CATALUNYA|
+|14/9/2021|12:00|REUNIÓ VEÍ DEL MUNICIPI|
+||17:00|REUNIÓ PROTECCIÓ CIVIL|
+|15/9/2021|10:00|REUNIÓ EMPRESA ABSIS|
+||11:00|REUNIÓ VEÍ DEL MUNICIPI|
+||12:00|REUNIÓ EMPRESA AGBAR|
+||19:00|REUNIÓ ENTITAT ALFOMBRES|
+|16/9/2021|9:00|REUNIÓ VEÏNA DEL MUNICIPI|
+||10:00|REUNIÓ ENGINYER JAVIER RIBES|
+||12:00|REUNIÓ VEÏNA DEL MUNICIPI|
+||16:00|REUNIÓ VEÍ DEL MUNICIPI|
+|17/9/2021|10:00|REUNIÓ VEÍ DEL MUNICIPI|
+||11:00|REUNIÓ TÈCNIC RADIO|
+||12:00|REUNIÓ HISENDA INTERNA|
+|20/9/2021|9:00|REUNIÓ ALCALDES BARCELONA|
+|21/9/2021|10:00|REUNIÓ EMPRESA FORESTALIA|
+|22/9/2021|11:00|REUNIÓ AMB TÈCNIC PLEC PAVELLÓ|
+|23/9/2021|10:00|REUNIÓ AMB VENIA DEL MUNICIPI|
+|24/9/2021|9:30|REUNIÓ AMB DELEGAT TERRITORIAL|
+||12:00|REUNIÓ VEÏNA DEL MUNICIPI|
+|27/9/2021|10:00|REUNIÓ AMB EMPRESA AUTOCARS PENEDES|
+|28/9/2021|13:00|REUNIÓ AMB DIPUTACIÓ CARRETERES|
+|29/9/2021|10:00|REUNIÓ AMB VEÍ DEL MUNICIPI|
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Bellvei** 
+
+||12:00|REUNIÓ AMB AGRICULTURA TARRAGONA|
+|---|---|---|
+|30/9/2021|10:30|REUNIÓ AMB EMPRESA ITEVELESA|
+||12:00|REUNIÓ AMB EMPRESA POLÍGON|
+||16:15|REUNIÓ AMB ENTITAT BASQUET BELLVEI|
+
