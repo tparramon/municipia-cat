@@ -4,7 +4,7 @@
   "nom": "Granja d'Escarp",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://granjaescarp.ddl.net",
+  "web": "https://granjaescarp.ddl.net",
   "slug_portal": "lagranjadescarp"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/lagranjadescarp/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 5,
   "amb_text": 1,
@@ -114,7 +114,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/6716427 (http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/bases.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/6716427 (http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/bases.pdf: HTTP Error 503: Service Unavailable)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

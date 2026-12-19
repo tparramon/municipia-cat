@@ -4,7 +4,7 @@
   "nom": "Port de la Selva",
   "comarca": "Alt Empordà",
   "provincia": "Girona",
-  "web": "https://www.elportdelaselva.cat/ca/",
+  "web": "https://www.elportdelaselva.cat/ca",
   "slug_portal": "elportdelaselva"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/elportdelaselva/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 12,
   "amb_text": 8,
@@ -190,7 +190,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13156959 (https://docs.gestionaweb.cat/1349/fitxa-d-inscripcio-tramuntanart-2022-1779113.pdf: docs.gestionaweb.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13156959 (https://docs.gestionaweb.cat/1349/fitxa-d-inscripcio-tramuntanart-2022-1779113.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -228,7 +228,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/10221909 (https://docs.gestionaweb.cat/1349/sol-licitud-ajut-llibres-curs-2018-19-i-curs-2019-20-1280881.pdf: docs.gestionaweb.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/10221909 (https://docs.gestionaweb.cat/1349/sol-licitud-ajut-llibres-curs-2018-19-i-curs-2019-20-1280881.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

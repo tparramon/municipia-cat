@@ -4,14 +4,14 @@
   "nom": "Perafort",
   "comarca": "Tarragonès",
   "provincia": "Tarragona",
-  "web": "http://www.perafort.com",
+  "web": "https://www.perafort.com",
   "slug_portal": "perafort"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 145,
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--f6b1fd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
-   "ine": "43103",
-   "titol": "Informació geogràfica d'urbanisme",
-   "url": "https://www.seu-e.cat/documents/967005/4610106/Pl%C3%A0nol+Normes+Subsidi%C3%A0ries/566cbf04-5d5b-4c47-bf01-bbdf3562e896",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/967005/4610106/Pl%C3%A0nol+Normes+Subsidi%C3%A0ries/566cbf04-5d5b-4c47-bf01-bbdf3562e896",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme",
-   "paraules": 1071,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "94fe7911104abf636597f071cf12938a62b1820b068ba5759ec98c29fecbfbfa",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--f6b1fd.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--74238d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2228,6 +2209,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--f6b1fd)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--f6b1fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
+   "ine": "43103",
+   "titol": "Informació geogràfica d'urbanisme",
+   "url": "https://www.seu-e.cat/documents/967005/4610106/Pl%C3%A0nol+Normes+Subsidi%C3%A0ries/566cbf04-5d5b-4c47-bf01-bbdf3562e896",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/967005/4610106/Pl%C3%A0nol+Normes+Subsidi%C3%A0ries/566cbf04-5d5b-4c47-bf01-bbdf3562e896",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme",
+   "paraules": 1071,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "94fe7911104abf636597f071cf12938a62b1820b068ba5759ec98c29fecbfbfa",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--f6b1fd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3ba92c",
@@ -2376,5 +2376,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--b5240e.md"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }

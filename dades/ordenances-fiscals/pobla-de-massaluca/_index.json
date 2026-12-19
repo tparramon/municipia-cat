@@ -1,0 +1,71 @@
+{
+ "municipi": {
+  "ine": "43110",
+  "nom": "Pobla de Massaluca",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://poblamassaluca.altanet.org",
+  "slug_portal": "lapoblademassaluca"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2025
+  ],
+  "pagines": 4,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-f64974",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 28, preu públic del servei de recàrrega de vehicles elèctrics ens estacions públiques (BOPT 0)",
+   "data": "2025-03-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250327&anyp=2025&num=02585&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250327&anyp=2025&num=02585&v=i",
+   "fitxer": "documents/OF-2025-f64974.md",
+   "pagines": 1,
+   "paraules": 284,
+   "sha256": "189f228b9410b1d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19172244"
+  },
+  {
+   "id": "OF-2025-158ea7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 28, preu públic del servei de recàrrega de vehicles elèctrics ens estacions públiques (BOPT 0)",
+   "data": "2025-05-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346191",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346191",
+   "fitxer": "documents/OF-2025-158ea7.md",
+   "pagines": 3,
+   "paraules": 933,
+   "sha256": "571773e39848fc4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19172244"
+  }
+ ]
+}

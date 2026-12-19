@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08283",
+  "nom": "Tona",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://tona.cat",
+  "slug_portal": "tona"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/tona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 40,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2026-37c914",
+   "titol": "Ajuntament de Tona, empleats públics",
+   "data": "2026-12-11",
+   "url": "https://cido.diba.cat/convenis_collectius/17515336",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3631380",
+   "fitxer": "documents/CV-2026-37c914.md",
+   "pagines": 46,
+   "paraules": 15328,
+   "sha256": "5cedcb79b60087b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Tona (pàg. 1–2, 7–8, 14–15, 18–21, 27–40, 42–44); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 7–8, 14–15, 18–21, 27–40, 42–44",
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2023-339e2a",
+   "titol": "Ajuntament de Tona, personal funcionari",
+   "data": "2023-04-17",
+   "url": "https://cido.diba.cat/convenis_collectius/6164622",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/062015000926.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
+   "fitxer": "documents/CV-2023-339e2a.md",
+   "pagines": 7,
+   "paraules": 3935,
+   "sha256": "e0b07a27bcada595",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2006-9e0f83",
+   "titol": "Ajuntament de Tona, personal laboral",
+   "data": "2006-06-29",
+   "url": "https://cido.diba.cat/convenis_collectius/8069",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_05_20020517_DOGC_20020517_056_061.pdf",
+   "fitxer": "documents/CV-2006-9e0f83.md",
+   "pagines": 6,
+   "paraules": 7594,
+   "sha256": "21f1154aace0248a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -4,7 +4,7 @@
   "nom": "Masdenverge",
   "comarca": "Montsià",
   "provincia": "Tarragona",
-  "web": "https://www.masdenverge.cat/",
+  "web": "https://www.masdenverge.cat",
   "slug_portal": "masdenverge"
  },
  "font": {
@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/masdenverge/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 41,
-  "amb_text": 40,
+  "amb_text": 41,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 887,
+  "errors": 0,
+  "pagines": 888,
   "ocr": 1
  },
  "documents": [
@@ -525,19 +525,19 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Correcció d'errades — Anunci 15/02/2016 / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 45)",
    "data": "2016-03-07",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160307&anyp=2016&num=01748&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160307&anyp=2016&num=01748&v=i",
+   "fitxer": "documents/CF-2016-a4d9bd.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "ceb88a8cb8326c6b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6321199"
   },
   {
    "id": "CF-2016-eeba48",

@@ -4,7 +4,7 @@
   "nom": "Santa Maria de Martorelles",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.santamariademartorelles.cat",
+  "web": "https://www.santamariademartorelles.cat",
   "slug_portal": "santamariademartorelles"
  },
  "font": {
@@ -73,7 +73,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 43,
@@ -94,25 +94,6 @@
  },
  "documents": [
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4edac",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08256",
-   "titol": "EDICTE",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/0706004a-0c63-4dac-9b5a-5896f26f4a50",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1084,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "7246a5c898b639405a323ec73f6e7a85339d5a98728911d69dfb42d0598bb938",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4edac.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d2529a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -132,6 +113,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d2529a.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4edac",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08256",
+   "titol": "EDICTE",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/0706004a-0c63-4dac-9b5a-5896f26f4a50",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1084,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7246a5c898b639405a323ec73f6e7a85339d5a98728911d69dfb42d0598bb938",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4edac.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3347a6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -149,25 +149,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3347a6.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82583b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08256",
-   "titol": "Edicte aprovació definitiva",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/62031740-8cf3-4397-ab3b-80dd732db649",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 465,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "5982c3947d03dd93940ae1b31358d699d4bb297621a4877c3439a7157f77a191",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82583b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c068a0",
@@ -190,6 +171,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c068a0.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82583b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08256",
+   "titol": "Edicte aprovació definitiva",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/62031740-8cf3-4397-ab3b-80dd732db649",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 465,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5982c3947d03dd93940ae1b31358d699d4bb297621a4877c3439a7157f77a191",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82583b.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--dd887c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -208,25 +208,6 @@
    "avisos": "31 de 32 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dd887c.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d87abd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08256",
-   "titol": "O._Reguladora_de_l_administracio_electronica",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/6c6c5ca9-2405-4f8e-bae1-01d62a137aaa",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/3be2ecd0-a218-41bf-b712-cf54f717961a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 10675,
-   "pagines": 22,
-   "extraccio": "text-natiu",
-   "sha256": "2d7cb3cfca5bc941710d763bb842c18dc5d76996ce58bf17f6bf23073dcf5c22",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d87abd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c0544",
@@ -248,23 +229,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c0544.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7abc6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d87abd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08256",
-   "titol": "reglament_pista_poliesportiva_Can_Coll1",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/3d57bd67-e61f-405b-b679-251f948d1f93",
+   "titol": "O._Reguladora_de_l_administracio_electronica",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/6c6c5ca9-2405-4f8e-bae1-01d62a137aaa",
    "data": null,
    "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/3be2ecd0-a218-41bf-b712-cf54f717961a/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3052,
-   "pagines": 8,
+   "paraules": 10675,
+   "pagines": 22,
    "extraccio": "text-natiu",
-   "sha256": "b7f3c605fcbd372deb20cc79378e9454ce71570ab960d657296a30d149ab1ff2",
+   "sha256": "2d7cb3cfca5bc941710d763bb842c18dc5d76996ce58bf17f6bf23073dcf5c22",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7abc6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d87abd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a4b5f1",
@@ -287,6 +268,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a4b5f1.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7abc6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08256",
+   "titol": "reglament_pista_poliesportiva_Can_Coll1",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/3d57bd67-e61f-405b-b679-251f948d1f93",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/3be2ecd0-a218-41bf-b712-cf54f717961a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3052,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "b7f3c605fcbd372deb20cc79378e9454ce71570ab960d657296a30d149ab1ff2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7abc6.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ebb6a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -304,25 +304,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ebb6a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5eba17",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08256",
-   "titol": "1.Ordenança_General_núm._1_de_Gestio,_Inspeccio_i_Recaptacio_dels_ingressos_de_dret_public_municipals(3)",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/9287c632-e9fd-4801-85e2-a36044b77057",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 18401,
-   "pagines": 40,
-   "extraccio": "text-natiu",
-   "sha256": "98cba97f2f291654b790d929631f1f9d2a9333f060cd580cb032961fe3b74375",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5eba17.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--119190",
@@ -344,6 +325,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--119190.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5eba17",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08256",
+   "titol": "1.Ordenança_General_núm._1_de_Gestio,_Inspeccio_i_Recaptacio_dels_ingressos_de_dret_public_municipals(3)",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/9287c632-e9fd-4801-85e2-a36044b77057",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 18401,
+   "pagines": 40,
+   "extraccio": "text-natiu",
+   "sha256": "98cba97f2f291654b790d929631f1f9d2a9333f060cd580cb032961fe3b74375",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5eba17.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fce474",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -361,25 +361,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fce474.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e73bc0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08256",
-   "titol": "4.Ordenança_núm._4,_reguladora_de_l_Impost_sobre_vehicles_de_traccio_mecanica",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/ffeaea80-6393-4ca2-b75c-c291ebf538aa",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4132,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "7d6015266f0917808c628943ec17fb496b5bef6d3fdffeee41c61f2cc4f26060",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e73bc0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4171e1",
@@ -401,6 +382,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4171e1.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e73bc0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08256",
+   "titol": "4.Ordenança_núm._4,_reguladora_de_l_Impost_sobre_vehicles_de_traccio_mecanica",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/ffeaea80-6393-4ca2-b75c-c291ebf538aa",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4132,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "7d6015266f0917808c628943ec17fb496b5bef6d3fdffeee41c61f2cc4f26060",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e73bc0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d95a52",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -418,25 +418,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d95a52.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--558098",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08256",
-   "titol": "7.Ordenança_núm._7,_reguladora contribucions especials",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/42bd226b-ab7a-4f61-95ce-f8700d5d434f",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3008,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "a96848c9289e3038e8996dec92a4b9f901bd030e68b728f89a0d9f104e5d3d0d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--558098.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad44a4",
@@ -458,6 +439,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad44a4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--558098",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08256",
+   "titol": "7.Ordenança_núm._7,_reguladora contribucions especials",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/42bd226b-ab7a-4f61-95ce-f8700d5d434f",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3008,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "a96848c9289e3038e8996dec92a4b9f901bd030e68b728f89a0d9f104e5d3d0d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--558098.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fad336",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -475,25 +475,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fad336.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04965f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08256",
-   "titol": "10.Ordenança_núm._10,_reguladora taxa sol·licitud i emissió d&#039;inform",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/1b6a2482-3e09-48b6-abdf-66617ab085e3",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 474,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3c2883bae105ab9a6f68dff191b63eba5a9e7436b61d817c8958f1c45c865cea",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04965f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065602",
@@ -515,6 +496,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065602.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04965f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08256",
+   "titol": "10.Ordenança_núm._10,_reguladora taxa sol·licitud i emissió d&#039;inform",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/1b6a2482-3e09-48b6-abdf-66617ab085e3",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 474,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3c2883bae105ab9a6f68dff191b63eba5a9e7436b61d817c8958f1c45c865cea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04965f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf01f2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -532,25 +532,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf01f2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19520a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08256",
-   "titol": "14.O.F. Reguladora taxa pel servei de clavegueram",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/2f573427-c347-47f8-9fa9-c66280ab9105",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1609,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "bd64061c0b780f014bf84ef5ebbd7dd34dfc93c9968f27d1e6c7773b3af5a177",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19520a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--147d58",
@@ -572,23 +553,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--147d58.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88c2e3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19520a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08256",
-   "titol": "16.O.F. Reguladora taxa ocupació subsol sol volada via pública",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/5a852154-50f4-4b61-970a-e3c0fcaa048c",
+   "titol": "14.O.F. Reguladora taxa pel servei de clavegueram",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/2f573427-c347-47f8-9fa9-c66280ab9105",
    "data": null,
    "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2360,
-   "pagines": 6,
+   "paraules": 1609,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "36459fa4f7297f67286eec3cd3325dba02107deb2362825c9f6ec65efc1fd6de",
+   "sha256": "bd64061c0b780f014bf84ef5ebbd7dd34dfc93c9968f27d1e6c7773b3af5a177",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88c2e3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19520a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--351ec4",
@@ -629,6 +610,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41e215.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88c2e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08256",
+   "titol": "16.O.F. Reguladora taxa ocupació subsol sol volada via pública",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/5a852154-50f4-4b61-970a-e3c0fcaa048c",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2360,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "36459fa4f7297f67286eec3cd3325dba02107deb2362825c9f6ec65efc1fd6de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88c2e3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19fa28",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -646,25 +646,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19fa28.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--686275",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08256",
-   "titol": "20.O.F. Reguladora taxas entrada vehicles a través vorera",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/d22fbddf-74b5-4d82-b42e-b75c3263585d",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2622,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "6da8e3c2ea157c65dbbaa9333596cf405a05f8942b545c01fe8378726a43ece3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--686275.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54ecb1",
@@ -686,6 +667,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54ecb1.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--686275",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08256",
+   "titol": "20.O.F. Reguladora taxas entrada vehicles a través vorera",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/d22fbddf-74b5-4d82-b42e-b75c3263585d",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/a3519ff3-7a4b-497f-808b-d959011a5506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2622,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "6da8e3c2ea157c65dbbaa9333596cf405a05f8942b545c01fe8378726a43ece3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--686275.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dd0318",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -704,25 +704,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dd0318.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--26bd7a",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08256",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/55bd4ee1-945c-465c-9371-4aadd2e81684",
-   "data": null,
-   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/ef9a902d-659b-47f2-bfb7-d108bdf17516/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 329,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "d728d480a724d1932c109765977679a556f7eabcb517a5fd30401c519c8a9fc5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--26bd7a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--201748",
@@ -883,6 +864,25 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--26bd7a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08256",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://santamariademartorelles.eadministracio.cat/preview-document/55bd4ee1-945c-465c-9371-4aadd2e81684",
+   "data": null,
+   "dins_de": "https://santamariademartorelles.eadministracio.cat/transparency/ef9a902d-659b-47f2-bfb7-d108bdf17516/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 329,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d728d480a724d1932c109765977679a556f7eabcb517a5fd30401c519c8a9fc5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--26bd7a.md"
   }
  ],
  "pendents": 10

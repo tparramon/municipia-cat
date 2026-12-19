@@ -4,7 +4,7 @@
   "nom": "Òrrius",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "http://www.orrius.cat",
+  "web": "https://www.orrius.cat",
   "slug_portal": "orrius"
  },
  "font": {
@@ -12,7 +12,7 @@
   "tipus": "plens",
   "origen": "actes+taules"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "sessions": 137,
   "amb_documents": 137,
@@ -1764,6 +1764,11 @@
    "documents": [
     {
      "titol": "Acta del Ple extraordinària del 30 de gener de 2018",
+     "url": "https://media.seu-e.cat/acteca/815370005/2018/43d77375-4c99-4de6-a837-a4be04447b56/pleextr30012018.pdf",
+     "id": "AP-2018-304528"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 30 de gener de 2018",
      "url": "https://media.seu-e.cat/acteca/815370005/2018/ebf91073-6d7f-4346-acda-fe326d5ba0be/20191219_20180315_ACTA%20DEL%20PLE%202018-0001%20[01-Pl-18-0130-e]-1.pdf",
      "id": "AP-2018-771731"
     },
@@ -1771,11 +1776,6 @@
      "titol": "Acta del Ple extraordinària del 30 de gener de 2018",
      "url": "https://media.seu-e.cat/acteca/815370005/2018/bd6c53e3-3f3f-48b1-846f-5a6ff22ba317/20191219_20180315_ACTA%20DEL%20PLE%202018-0001%20[01-Pl-18-0130-e]-1.pdf",
      "id": "AP-2018-f66baa"
-    },
-    {
-     "titol": "Acta del Ple extraordinària del 30 de gener de 2018",
-     "url": "https://media.seu-e.cat/acteca/815370005/2018/43d77375-4c99-4de6-a837-a4be04447b56/pleextr30012018.pdf",
-     "id": "AP-2018-304528"
     }
    ],
    "origen": "actes",
@@ -1893,13 +1893,13 @@
    "documents": [
     {
      "titol": "Acta del Ple ordinària del 8 de juny de 2017",
-     "url": "https://media.seu-e.cat/acteca/815370005/2017/e32e0e7f-391f-486a-9d2c-809e39094fc2/04-Pl17-0608.pdf",
-     "id": "AP-2017-4cbdf6"
+     "url": "https://media.seu-e.cat/acteca/815370005/2017/0c163506-dd17-411d-9c1a-71b631bd6ddc/04-Pl17-0608.pdf",
+     "id": "AP-2017-e21869"
     },
     {
      "titol": "Acta del Ple ordinària del 8 de juny de 2017",
-     "url": "https://media.seu-e.cat/acteca/815370005/2017/0c163506-dd17-411d-9c1a-71b631bd6ddc/04-Pl17-0608.pdf",
-     "id": "AP-2017-e21869"
+     "url": "https://media.seu-e.cat/acteca/815370005/2017/e32e0e7f-391f-486a-9d2c-809e39094fc2/04-Pl17-0608.pdf",
+     "id": "AP-2017-4cbdf6"
     }
    ],
    "origen": "actes",
