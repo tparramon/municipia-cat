@@ -2210,6 +2210,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "17140",
+   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
+   "data": "2016",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2228,20 +2242,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "17140",
-   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
-   "data": "2016",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -2258,24 +2258,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 1 IBI urbana i rústica 2017",
-   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 7050,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1658d",
@@ -2620,24 +2602,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17e93b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 22 Preu públic prestació servei de deixalleria municipal",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1166,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "fb60a57d0c98ba95dc40a5f8e570ef07e1cea1c8abfcca1944c03e728254257b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02cb70",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2656,22 +2620,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02cb70.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8262b3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "2016 - ORDENANÇA DE MESURES PER FOMENTAR I GARANTIR LA CONVIVÈNCIA CIUTADANA A L'ESPAI PÚBLIC EN EL MUNICIPI DEL PORT DE LA SELVA",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2016+-+ORDENAN%C3%87A+DE+MESURES+PER+FOMENTAR+I+GARANTIR+LA+CONVIV%C3%88NCIA+CIUTADANA+A+L%27ESPAI+P%C3%9ABLIC+EN+EL+MUNICIPI+DEL+PORT+DE+LA+SELVA.pdf/6c717619-745c-4ea8-ba29-f8b4c0a3c44c",
-   "data": "2016",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2016+-+ORDENAN%C3%87A+DE+MESURES+PER+FOMENTAR+I+GARANTIR+LA+CONVIV%C3%88NCIA+CIUTADANA+A+L%27ESPAI+P%C3%9ABLIC+EN+EL+MUNICIPI+DEL+PORT+DE+LA+SELVA.pdf/6c717619-745c-4ea8-ba29-f8b4c0a3c44c",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7fe17",
-   "paraules": 20911,
-   "pagines": 48,
+   "titol": "OF núm 22 Preu públic prestació servei de deixalleria municipal",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1166,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "c6505b47a4713e119f04af2b7ef092662d9e4b64986bd0e8b2439649ae948a84",
+   "sha256": "fb60a57d0c98ba95dc40a5f8e570ef07e1cea1c8abfcca1944c03e728254257b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7fe17)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d39f",
@@ -2690,6 +2654,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d39f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8262b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2016 - ORDENANÇA DE MESURES PER FOMENTAR I GARANTIR LA CONVIVÈNCIA CIUTADANA A L'ESPAI PÚBLIC EN EL MUNICIPI DEL PORT DE LA SELVA",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2016+-+ORDENAN%C3%87A+DE+MESURES+PER+FOMENTAR+I+GARANTIR+LA+CONVIV%C3%88NCIA+CIUTADANA+A+L%27ESPAI+P%C3%9ABLIC+EN+EL+MUNICIPI+DEL+PORT+DE+LA+SELVA.pdf/6c717619-745c-4ea8-ba29-f8b4c0a3c44c",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2016+-+ORDENAN%C3%87A+DE+MESURES+PER+FOMENTAR+I+GARANTIR+LA+CONVIV%C3%88NCIA+CIUTADANA+A+L%27ESPAI+P%C3%9ABLIC+EN+EL+MUNICIPI+DEL+PORT+DE+LA+SELVA.pdf/6c717619-745c-4ea8-ba29-f8b4c0a3c44c",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7fe17",
+   "paraules": 20911,
+   "pagines": 48,
+   "extraccio": "text-natiu",
+   "sha256": "c6505b47a4713e119f04af2b7ef092662d9e4b64986bd0e8b2439649ae948a84",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7fe17)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04",
@@ -2836,6 +2818,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6596c3.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c78c77",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "1994 - Reglament del Servei d'Abastament i aigua potable",
+   "url": "https://seu-e.cat/documents/2091992/5816614/1994+-+Reglament+del+Servei+d%27Abastament+i+aigua+potable/199383e0-e3b6-404f-b213-be444865f5ba",
+   "data": "1994",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/1994+-+Reglament+del+Servei+d%27Abastament+i+aigua+potable/199383e0-e3b6-404f-b213-be444865f5ba",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 8713,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "43155a60de2068fa9b34a9997de70c3f86e22a24460081ab7d367eb7fcf0fc91",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c78c77.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--69ed78",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2872,25 +2873,6 @@
    "avisos": "6 de 151 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d37427.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c78c77",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "1994 - Reglament del Servei d'Abastament i aigua potable",
-   "url": "https://seu-e.cat/documents/2091992/5816614/1994+-+Reglament+del+Servei+d%27Abastament+i+aigua+potable/199383e0-e3b6-404f-b213-be444865f5ba",
-   "data": "1994",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/1994+-+Reglament+del+Servei+d%27Abastament+i+aigua+potable/199383e0-e3b6-404f-b213-be444865f5ba",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 8713,
-   "pagines": 7,
-   "extraccio": "ocr",
-   "sha256": "43155a60de2068fa9b34a9997de70c3f86e22a24460081ab7d367eb7fcf0fc91",
-   "format": "pdf",
-   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c78c77.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e4a0f0",
@@ -2986,6 +2968,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--71e958.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--72bb5f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "INFORME PREVI",
+   "url": "https://seu-e.cat/documents/2091992/7205260/INFORME+PREVI/7aaa2e2f-f949-4631-b8bc-25ea4beef322",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/7205260/INFORME+PREVI/7aaa2e2f-f949-4631-b8bc-25ea4beef322",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 1837,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a231679a9bf5be71ab251f1f482a274210518d77784287e797c1f71b92de69ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--72bb5f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--17216c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3020,24 +3020,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--306f35.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--72bb5f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "INFORME PREVI",
-   "url": "https://seu-e.cat/documents/2091992/7205260/INFORME+PREVI/7aaa2e2f-f949-4631-b8bc-25ea4beef322",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/7205260/INFORME+PREVI/7aaa2e2f-f949-4631-b8bc-25ea4beef322",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 1837,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "a231679a9bf5be71ab251f1f482a274210518d77784287e797c1f71b92de69ae",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--72bb5f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ded654",
@@ -3096,20 +3078,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa56e7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "Pla Especial Aprovacio Inicial",
-   "url": "https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd (https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd: ZIP que no sabem llegir a https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6180d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3127,6 +3095,20 @@
    "avisos": "40 de 97 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6180d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa56e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "Pla Especial Aprovacio Inicial",
+   "url": "https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd (https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd: ZIP que no sabem llegir a https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b",
@@ -3328,6 +3310,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 1 IBI urbana i rústica 2017",
+   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7050,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md"
   }
  ],
  "pendents": 2
