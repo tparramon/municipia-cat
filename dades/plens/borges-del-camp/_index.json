@@ -10,24 +10,569 @@
  "font": {
   "plataforma": "seu-e",
   "tipus": "plens",
-  "origen": "taules"
+  "origen": "actes+taules"
  },
  "revisat": "2026-12-19",
  "resum": {
-  "sessions": 15,
-  "amb_documents": 15,
-  "documents": 15,
+  "sessions": 111,
+  "amb_documents": 111,
+  "documents": 116,
   "amb_ordre_del_dia": 8,
   "sense_data": 0,
   "data_no_plausible": 0,
   "anys": {
-   "2023": 1,
-   "2022": 8,
-   "2021": 6
+   "2026": 2,
+   "2025": 8,
+   "2024": 9,
+   "2023": 11,
+   "2022": 16,
+   "2021": 15,
+   "2020": 9,
+   "2019": 13,
+   "2018": 9,
+   "2017": 10,
+   "2016": 9
   }
  },
  "avisos": [],
  "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-04-16",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de abril de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2026/72b9b16d-18fa-4e7a-a857-10d7410c7959/02-26-ACTA-PLE-16-04-2026.pdf",
+     "id": "AP-2026-73b013"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-04-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-01-15",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de gener de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2026/8484502b-d48a-4daa-9a7c-b548b52242df/01-26-ACTA-PLE-15-01-2026.pdf",
+     "id": "AP-2026-462b4a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-01-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-12-11",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de desembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/1d0814f4-8c5e-4f1a-99dc-34e5a928575c/ACTA%20PLE%2008-2025-11-12-25.pdf",
+     "id": "AP-2025-fd40d0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-12-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-11-13",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de novembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/1c9e43cb-6d9b-406c-a090-a5a7d93bce46/ACTA%20PLE%2007-2025-13-11-25.pdf",
+     "id": "AP-2025-78f848"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 13 de novembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/a8a925a8-a0f5-4b7f-a3f1-33918d256f59/ACTA%20PLE%2007-2025-13-11-25.pdf",
+     "id": "AP-2025-39fb90"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-11-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-10-16",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 16 de octubre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/78273c5a-53bf-436c-bc07-3363c612c143/ACTA%20PLE%2006-2025-16-10-25.pdf",
+     "id": "AP-2025-43e52f"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-10-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-09-18",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de setembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/d5bf7eb8-095d-4cb7-aa57-35553b3b187e/ACTA%20PLE%2005-2025-18-09-25.pdf",
+     "id": "AP-2025-c0bd02"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-09-18--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-07-10",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 10 de juliol de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/afab805e-c94c-40d8-90f7-3a03338021e2/ACTA%20PLE%2004-2025-10-07-25.pdf",
+     "id": "AP-2025-6da513"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-07-10--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-05-15",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de maig de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/2475e02b-bf3f-49d5-88f7-e43b442695d8/03-ACTA%20PLE%2003-2025-15-05-25.pdf",
+     "id": "AP-2025-8ef51a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-05-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-03-13",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de març de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/1efca446-af2f-4376-897f-035915dda50b/ACTA%20PLE%2002-2025-13-03-25.pdf",
+     "id": "AP-2025-b32ff6"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-03-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-01-16",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de gener de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2025/87eb9234-67e4-44a5-8261-612780550c56/ACTA%20PLE%2001-2025-16-01-25.pdf",
+     "id": "AP-2025-e2b35a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-01-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-11-14",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 14 de novembre de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/8edd6915-ecbd-4e13-a31d-2e2596f7a7fb/09-ACTA%20PLE-14-11-24.pdf",
+     "id": "AP-2024-1514a4"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-11-14--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-10-17",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 17 de octubre de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/f6dd8862-e6bc-47c0-90b1-6fffc0997a69/8-24.pdf",
+     "id": "AP-2024-1dac48"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-10-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-09-12",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 12 de setembre de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/e37580bb-8fc0-45a9-9df0-5ccb4c86df77/7-24.pdf",
+     "id": "AP-2024-c8e6c2"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-09-12--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-07-11",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 11 de juliol de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/388ab608-0d28-4ee9-88ed-a8085e3da5f6/6-24.pdf",
+     "id": "AP-2024-995443"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-07-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-05-14",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 14 de maig de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/a1d7026a-b50e-4f50-b5ad-9ab2fdd0f88e/4-24.pdf",
+     "id": "AP-2024-0c8d0b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-05-14--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-05-09",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 9 de maig de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/68041bdf-c633-44d9-9c0c-fb0b0eae4908/3-24.pdf",
+     "id": "AP-2024-449d51"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-05-09--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-04-15",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/0c2c2f39-b347-4842-b0bc-b7d96bc169dd/2-24.pdf",
+     "id": "AP-2024-094fac"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-04-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-03-22",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 22 de març de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/109193d3-5e96-4879-a52f-31fadac0dc6f/5-24.pdf",
+     "id": "AP-2024-48e19b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-03-22--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-02-14",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 14 de febrer de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2024/7a380d0a-1f2c-4081-ae4b-3709fd8854cc/1-24.pdf",
+     "id": "AP-2024-9b634a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-02-14--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-11-16",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de novembre de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/83b5fcb2-45c0-47de-8baf-fc0372382160/10.PLE_16-11-23.pdf",
+     "id": "AP-2023-e454cb"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-11-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-09-14",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 14 de setembre de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/5c390c07-8c05-4bec-a79b-cb87cf2e58b7/09.PLE_14-09-2023_.pdf",
+     "id": "AP-2023-3fa880"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-09-14--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-07-13",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de juliol de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/d3065326-527c-4f75-9854-31366dca94e2/08.PLE_13-07-23.pdf",
+     "id": "AP-2023-8970b6"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-07-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-06-23",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 23 de juny de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/253694d9-1f48-41d4-bfb1-0e83ddcaaf9f/07.PLE_23-06-23-EXT-org-meses.pdf",
+     "id": "AP-2023-c176ac"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-06-23--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-06-17",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 17 de juny de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/e9f45334-bae6-4770-a977-79145a3f6351/06.PLE_17-06-23-EXT-constituci%f3.pdf",
+     "id": "AP-2023-849510"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-06-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-06-14",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/4fd8f4be-2cc0-4eb6-8d1e-2522bc01c4f9/05.PLE_14-06-23-EXT.pdf",
+     "id": "AP-2023-65d950"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-06-14--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-05-11",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 11 de maig de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/70c642a8-ec49-417f-9d31-46d8e7fcbb58/04.PLE_11-05-23.pdf",
+     "id": "AP-2023-4cdff4"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-05-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-05-02",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 2 de maig de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/d852c161-f204-4a23-b838-2d1da775040f/03.PLE_02-05-23-EXT.pdf",
+     "id": "AP-2023-7a0044"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-05-02--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-03-29",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 29 de març de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/1ad0bd8f-e906-4135-ac35-44623bc068fb/02.PLE_29-03-23.pdf",
+     "id": "AP-2023-6a8370"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-03-29--ple"
+  },
   {
    "organ": "Ple",
    "numero": "01/23",
@@ -52,6 +597,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2023-01-19--ple--01-23"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2023-01-19",
+   "any": "2023",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de gener de 2023",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2023/39fdffa8-19a8-4366-a558-d286c189e9b0/01.PLE_19-01-23.pdf",
+     "id": "AP-2023-60bf35"
+    }
+   ],
+   "origen": "actes",
+   "id": "2023-01-19--ple"
   },
   {
    "organ": "Ple",
@@ -80,6 +644,30 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2022-11-17",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de novembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/9f525b37-5ab8-4416-88c3-5df033651006/08.%20Ple_17-11-22_Acta_1_4303110007_2022_0001245.7z",
+     "id": "AP-2022-4805cd"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 17 de novembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/e8c67019-a30a-4305-834e-3e67a97d053a/08.%20Ple_17-11-22_Acta_1_4303110007_2022_0001245.7z",
+     "id": "AP-2022-4547eb"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-11-17--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "Ple 7/22",
    "data": "2022-09-22",
    "any": "2022",
@@ -102,6 +690,44 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2022-09-22--ple--ple-7-22"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-09-22",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 22 de setembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/7583cc13-d63f-494a-a741-ccec2aedeef4/07.PLE%2022-09-22.pdf",
+     "id": "AP-2022-f85086"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-09-22--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-09-11",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de setembre de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/96d4eb7a-d934-44b8-be97-da3ce9842c48/06.PLE_11-09-22.pdf",
+     "id": "AP-2022-560335"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-09-11--ple"
   },
   {
    "organ": "Ple",
@@ -155,6 +781,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2022-07-28",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 28 de juliol de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/ce3d7691-f6eb-425c-a9a8-ee1d474f2b2a/05.PLE_28-07-22.pdf",
+     "id": "AP-2022-147247"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-07-28--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "04/22",
    "data": "2022-06-21",
    "any": "2022",
@@ -177,6 +822,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2022-06-21--ple--04-22"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-06-21",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 21 de juny de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/c613e6d6-28c0-4983-a203-e8704997f136/04.PLE_21-06-22.pdf",
+     "id": "AP-2022-cfb868"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-06-21--ple"
   },
   {
    "organ": "Ple",
@@ -205,6 +869,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2022-05-19",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de maig de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/9c52956c-f79f-4242-804b-8a1320626582/03.Acta%20Ple%2019-05-22.pdf",
+     "id": "AP-2022-9b3c9c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-05-19--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "02/22",
    "data": "2022-03-21",
    "any": "2022",
@@ -227,6 +910,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2022-03-21--ple--02-22"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2022-03-21",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de març de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/bf98df12-6523-4da3-a8e9-dcd058a25a38/02.Acta_1_4303110007_2022_0000327.pdf",
+     "id": "AP-2022-9f1a3e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-03-21--ple"
   },
   {
    "organ": "Ple",
@@ -255,6 +957,30 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2022-01-27",
+   "any": "2022",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 27 de gener de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/50fa1f52-b1e4-4169-a811-fa70833bdc5d/01.Acta_1_4303110007_2022_0000108.pdf",
+     "id": "AP-2022-aecfc8"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 27 de gener de 2022",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2022/f183de36-a63f-4ee7-9bb0-f213bcaf464d/01.Acta_1_4303110007_2022_0000108.pdf",
+     "id": "AP-2022-fe298b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2022-01-27--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "06/21",
    "data": "2021-11-25",
    "any": "2021",
@@ -277,6 +1003,44 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2021-11-25--ple--06-21"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2021-11-25",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 25 de novembre de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/2be73d38-fe0d-428e-be97-ea8b6e5f3409/PLE%2025.11.21-ORD.pdf",
+     "id": "AP-2021-fe2215"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-11-25--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2021-11-05",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 5 de novembre de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/2467507e-4bc4-4084-99f2-ed8e5fcf9323/PLE%2005.11.21-EXTRAORD.pdf",
+     "id": "AP-2021-6f2494"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-11-05--ple"
   },
   {
    "organ": "Ple",
@@ -305,6 +1069,44 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2021-09-27",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 27 de setembre de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/697c6e51-f4dc-4f7b-9e36-c0faf6c28a10/PLE%2027.09.21-ORD.pdf",
+     "id": "AP-2021-c018dd"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-09-27--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2021-07-15",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de juliol de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/cac3123e-790e-4633-8cfb-56fa51aca775/PLE%2015.07.21.pdf",
+     "id": "AP-2021-51123b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-07-15--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "04/21",
    "data": "2021-06-30",
    "any": "2021",
@@ -327,6 +1129,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2021-06-30--ple--04-21"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2021-06-30",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 30 de juny de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/8f64566b-9ad5-4993-8645-f58ff5e40354/Acta%20ple%2030-06-2021.pdf",
+     "id": "AP-2021-007055"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-06-30--ple"
   },
   {
    "organ": "Ple",
@@ -355,6 +1176,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2021-06-01",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 1 de juny de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/dc370606-66cb-451b-bc5c-feed771a5529/Acta%20ple%201-06-2021.pdf",
+     "id": "AP-2021-52fd5e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-06-01--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "02/21",
    "data": "2021-03-18",
    "any": "2021",
@@ -380,6 +1220,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2021-03-18",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de març de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/84c4a53f-881e-4bf4-995a-514799e23aba/Acta%20Ple%2018-03-2021.pdf",
+     "id": "AP-2021-26663c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-03-18--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "01/21",
    "data": "2021-01-28",
    "any": "2021",
@@ -402,6 +1261,1004 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2021-01-28--ple--01-21"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2021-01-28",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 28 de gener de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/6aefc1a7-aa08-4d07-aeb7-84eca9615574/Acta%20ple%2028-01-2021.pdf",
+     "id": "AP-2021-b2fe59"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-01-28--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2021-01-19",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 19 de gener de 2021",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2021/dde549ad-99dd-4dcf-8694-c955745ff0d4/Acta%20ple%2019-01-2021.pdf",
+     "id": "AP-2021-89a30a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2021-01-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-12-23",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 23 de desembre de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/ed18ba71-687a-466f-8830-c2259ffd9e7e/Acta%20ple%2023-12-2020.pdf",
+     "id": "AP-2020-ab2c26"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-12-23--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-11-19",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de novembre de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/a3891141-c91b-45ba-9228-b78a8a492668/Acta%20ple%2019-11-2020.pdf",
+     "id": "AP-2020-2a99b8"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-11-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-10-19",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 19 de octubre de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/2cc87c80-2985-416f-8734-82d01665bba0/Acta%20ple%20extraordinari%2019-10-20.pdf",
+     "id": "AP-2020-5f5527"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-10-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-09-24",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 24 de setembre de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/18594c20-10fe-4d60-a335-fa6336e50e80/Acta%20ple%20ordinari%2024-09-20.pdf",
+     "id": "AP-2020-f73cae"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-09-24--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-09-03",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 3 de setembre de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/9a1e81fd-0b8b-4272-a8c1-461883e43601/Acta%20ple%2003-09-2020.pdf",
+     "id": "AP-2020-de6cb0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-09-03--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-07-16",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de juliol de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/8e5e9a9d-a614-4527-86a4-d205e226f683/Acta%20ple%2016-07-2020_.pdf",
+     "id": "AP-2020-25babb"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-07-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-05-25",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 25 de maig de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/53f77512-0b23-4e66-8437-e8ad66729aed/Acta%20ple%2025-05-2020.pdf",
+     "id": "AP-2020-ed3a65"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-05-25--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-02-06",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 6 de febrer de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/36b43156-7ec5-41c1-9b6e-bfa79a7f3d1e/Acta%20ple%2006-02-2020.pdf",
+     "id": "AP-2020-4c9e1e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-02-06--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-01-16",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de gener de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2020/1134e47d-36fb-43e1-afa2-7a0cea0b00a6/Acta%20ple%2016-1-2020.pdf",
+     "id": "AP-2020-d6f59a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-01-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-11-21",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de novembre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/c1b26d56-3caa-4a5a-bfb2-92221c1aacec/Acta%20ple%2021-11-2019.pdf",
+     "id": "AP-2019-4d732b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-11-21--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-10-22",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 22 de octubre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/f005320c-cdf7-4466-aacc-c9116811eb93/Acta%20Ple%2012-19.pdf",
+     "id": "AP-2019-eb40be"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-10-22--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-10-15",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de octubre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/de8dc3d6-5c02-45ae-890e-877b2b7a1158/Acta%20Ple%2011-19.pdf",
+     "id": "AP-2019-6c9d54"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-10-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-09-26",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 26 de setembre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/d65046d5-ff34-44c8-99c0-a9d8887fa4da/Acta%20Ple%2010-19.pdf",
+     "id": "AP-2019-888d7f"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-09-26--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-07-25",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 25 de juliol de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/21be2a73-ddf4-4b38-b355-5c8864334315/Acta%20Ple%209-19.pdf",
+     "id": "AP-2019-a0e6ef"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-07-25--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-25",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 25 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/7ab30b0e-b1b0-47cf-8027-36b9e3c445b1/Acta%20Ple%208-19.pdf",
+     "id": "AP-2019-5eae53"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-25--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-15",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/5352d5c3-dd3c-4720-9dc1-eb55aad7d217/Acta%20Ple%207-19.pdf",
+     "id": "AP-2019-cd4505"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-11",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 11 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/c0f727f7-164c-4d09-846f-f0ebb2ecc3a4/Acta%20Ple%206-19.pdf",
+     "id": "AP-2019-6390d3"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-06",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 6 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/c3b27886-4ec3-452c-a50c-2fa99a094e7a/Acta%20Ple%205-19.pdf",
+     "id": "AP-2019-bdfcd9"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-06--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-05-16",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de maig de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/67980906-b24b-44bd-a3fb-3bd519da5cf6/Acta%20Ple%2004-19.pdf",
+     "id": "AP-2019-6fccc7"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-05-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-04-30",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 30 de abril de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/2dad2759-3291-4dab-8ebc-9b1ecdddfc72/Acta%20Ple%2003-19.pdf",
+     "id": "AP-2019-b39605"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-04-30--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-04-02",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 2 de abril de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/36e6e4fd-2687-43f2-8c5f-4e98c106a1f7/Acta%20Ple%202-19%201a%20part.pdf",
+     "id": "AP-2019-55fa62"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 2 de abril de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/ffb427ca-d79f-409f-b0cc-a30c2e947fd0/Acta%20Ple%202-19%202a%20part.pdf",
+     "id": "AP-2019-a91634"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-04-02--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-01-17",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de gener de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2019/03a4e17e-456b-4f21-bc09-c73e87ba1dc8/Acta%20Ple2019-01-17.pdf",
+     "id": "AP-2019-76525e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-01-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-12-20",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 20 de desembre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/2033cabe-9c65-4f7b-be3b-3b91577eb5a9/Acta%20Ple%209-18.pdf",
+     "id": "AP-2018-d5abdf"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-12-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-11-22",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 22 de novembre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/482490de-4a90-42e7-b0c9-ccaad77125c8/Acta%20Ple%208-18.pdf",
+     "id": "AP-2018-f373df"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-11-22--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-10-18",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 18 de octubre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/118d7676-8d95-44d4-94f5-c32641311e32/Acta%20Ple%207-18.pdf",
+     "id": "AP-2018-7c8c1d"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-10-18--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-09-20",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de setembre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/20a37019-f620-47cf-bacb-13d7c2456451/Acta%20Ple%206-18.pdf",
+     "id": "AP-2018-f07af8"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-09-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-07-19",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de juliol de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/ff3e7858-19a1-42f9-b7ce-15e728f3eccf/Acta%20ple%205-18.pdf",
+     "id": "AP-2018-709c5f"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-07-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-06-28",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 28 de juny de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/68b7a525-11cf-4ec4-938c-bb9e825dfa7d/Acta%20ple%204-18.pdf",
+     "id": "AP-2018-37581b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-06-28--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-05-17",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de maig de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/2e3c1ad2-6396-4428-b3f4-f54dba7fc234/Acta%20ple%203-18.pdf",
+     "id": "AP-2018-677fa4"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-05-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-03-15",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de març de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/538daeb0-be9b-419c-9edb-881f3062adaf/Acta%20ple%202-18.pdf",
+     "id": "AP-2018-c4f92a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-03-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-01-18",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de gener de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2018/8c9a90b4-9309-4eed-a67f-f44b44f81609/Acta%20ple%201-18.pdf",
+     "id": "AP-2018-f0d8da"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-01-18--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-11-23",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 23 de novembre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/a2b9b622-2209-46f2-8d4e-9706dcb3e170/Acta%20ple%2011-17.pdf",
+     "id": "AP-2017-278348"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-11-23--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-10-24",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 24 de octubre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/c887d160-147d-4ca3-b598-ac01e12f92d6/Acta%20ple%209-17W.pdf",
+     "id": "AP-2017-db260a"
+    },
+    {
+     "titol": "Acta del Ple urgent del 24 de octubre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/b6750a63-329c-4bce-a46d-eb769f4ce88c/Acta%20ple%2010-17W.pdf",
+     "id": "AP-2017-96b6eb"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-10-24--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-09-28",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 28 de setembre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/a1dd0440-68b3-4fac-9910-b5a3ee86c2cf/Acta%20ple%208-17W.pdf",
+     "id": "AP-2017-7b84c2"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-09-28--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-07-13",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de juliol de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/6ead364d-5e2f-4a27-8bc7-bd0c4859e10c/Acta%20ple%207-17.pdf",
+     "id": "AP-2017-e27f9e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-07-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-06-26",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 26 de juny de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/41757159-d312-42b6-9680-414b60f4fa60/Acta%20ple%206-17W.pdf",
+     "id": "AP-2017-2e9fd7"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-06-26--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-05-18",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de maig de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/0b8eadde-406e-46bd-a204-3791669db82c/Acta%20ple%205-17W.pdf",
+     "id": "AP-2017-cf0634"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-05-18--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-05-09",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 9 de maig de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/d737403c-faf5-43b0-af82-e5c2ed70e907/Acta%20ple%2004-17.pdf",
+     "id": "AP-2017-ffd624"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-05-09--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-04-06",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 6 de abril de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/23bf6ebc-4a18-453a-a1b7-0c2a734a8c06/Acta%20ple%2003-17.pdf",
+     "id": "AP-2017-f0b1bf"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-04-06--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-03-16",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de març de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/456f835b-6956-48e3-b184-078fd748caad/Acta%20ple%2002-17.pdf",
+     "id": "AP-2017-9e7fde"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-03-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-01-24",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 24 de gener de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2017/46e6a6aa-d73e-4958-9636-15c496b37ad3/Acta%20ple%201-17.pdf",
+     "id": "AP-2017-0c1a3c"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-01-24--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-11-17",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de novembre de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/3ffb24e5-d865-4dfa-a588-f20d76e73e11/Acta%20ple%208-16.pdf",
+     "id": "AP-2016-37a6e4"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-11-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-10-11",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de octubre de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/3b25a77c-580c-41af-93b6-51b9f712a401/Acta%20ple%207-16.pdf",
+     "id": "AP-2016-041956"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-10-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-09-22",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 22 de setembre de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/e2b0ae1e-8404-4a1f-8870-862c7dfb9a73/Acta%20ple%206-16.pdf",
+     "id": "AP-2016-2d9720"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-09-22--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-07-21",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de juliol de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/97917361-438a-468b-b811-05d891b30f8f/Ple%20Ajuntament%205-16.pdf",
+     "id": "AP-2016-5727b2"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-07-21--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-05-28",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 28 de maig de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/d3607e78-b09c-4cfb-922f-d8d262fe2715/Acta%20ple%20extraordinari%204-16W.pdf",
+     "id": "AP-2016-e6cede"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-05-28--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-05-26",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 26 de maig de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/1ac8c3f2-0393-48b9-b9d0-40d93f79bf94/Acta%20ple%203-16W.pdf",
+     "id": "AP-2016-346854"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-05-26--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-03-31",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 31 de març de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/5dd0c734-f0cc-4c78-ab96-26d20d408f2d/Acta%20ple%202-16.pdf",
+     "id": "AP-2016-a06c6e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-03-31--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-01-21",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de gener de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/22348e34-e508-4df8-b50a-f1c3b37672ff/Acta%20del%20pleW%201-16.pdf",
+     "id": "AP-2016-ac5d8a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-01-21--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-01-16",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de gener de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303110007/2016/e2e2d06b-5120-420e-a0c9-c09a8cb23ca1/Acta%20ple%201-14.W.pdf",
+     "id": "AP-2016-f82513"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-01-16--ple"
   }
  ]
 }
