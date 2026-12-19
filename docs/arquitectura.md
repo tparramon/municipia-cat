@@ -31,11 +31,11 @@ portal de transparència (seu-e / AOC)        RPUC (Generalitat)
         v                  v                  v
    web (Vue 3) en Cloudflare Pages + proxy /api/pdf + /text/
         |
-        +--> mcp (Node, stdio)   eines per a agents
+        +--> mcp (Node, stdio)   eina local de desenvolupament (decisió 58)
 ```
 
 No hi ha base de dades en calent. El repositori és la font de veritat: cada
-canvi de transcripció és un diff revisable, i la web i el MCP són índexs derivats
+canvi de transcripció és un diff revisable, i la web i el text pla són índexs derivats
 que es poden reconstruir sempre. `supabase/schema.sql` queda com a pla per quan
 calgui cerca compartida entre municipis, no com a dependència.
 

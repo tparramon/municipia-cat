@@ -361,7 +361,7 @@ export function cercaDetallada(index, consulta) {
   return { resultats: docs, paraules, absents, mode: 'paraules' }
 }
 
-// Compatible amb qui només vol la llista (tests i el MCP del navegador).
+// Compatible amb qui només vol la llista (tests i lectors que no pinten res).
 export function cerca(index, consulta) {
   return cercaDetallada(index, consulta).resultats
 }

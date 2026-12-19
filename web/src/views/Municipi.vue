@@ -568,8 +568,8 @@ async function copiaEnllac() {
       <section class="bloc">
         <h2 class="subtitular">Per a agents</h2>
         <p class="entradeta">
-          Aquest és el registre exacte que exposa el servidor MCP per a aquest
-          municipi.
+          Aquest és el registre del municipi tal com el llegeix un agent d’IA:
+          el mateix que hi ha al corpus en text pla.
         </p>
         <div class="codi-capsa">
           <button type="button" class="boto" @click="copia">
