@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43074",
+  "nom": "Llorenç del Penedès",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "https://llorenc.cat",
+  "slug_portal": "llorencdelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/llorencdelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2016-5028fd",
+   "titol": "Estatuts de la Taula de Cultura",
+   "data": "2016-08-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160805&anyp=2016&num=06262&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160805&anyp=2016&num=06262&v=i",
+   "fitxer": "documents/ET-2016-5028fd.md",
+   "pagines": 2,
+   "paraules": 1067,
+   "sha256": "c630aae1630a78c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6372982"
+  },
+  {
+   "id": "ET-2016-3d70f6",
+   "titol": "Estatuts de la Taula de Cultura — Aprovació inicial (BOPT 79)",
+   "data": "2016-04-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160426&anyp=2016&num=03017&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160426&anyp=2016&num=03017&v=i",
+   "fitxer": "documents/ET-2016-3d70f6.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "635874c42ecd2a18",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6372982"
+  }
+ ]
+}
