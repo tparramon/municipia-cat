@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-69090c",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-cb0f21",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la gestió dels residus de la construcció",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-def07e",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-11a948",
@@ -124,7 +188,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-4b9def",
@@ -143,7 +223,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343656"
+   "fitxa": "https://cido.diba.cat/normativa_local/18343656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 24/11/2025",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-84dffe",
@@ -162,7 +257,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22259528"
+   "fitxa": "https://cido.diba.cat/normativa_local/22259528",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   }
  ]
 }

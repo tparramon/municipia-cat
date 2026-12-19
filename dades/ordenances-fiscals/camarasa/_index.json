@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266225"
+   "fitxa": "https://cido.diba.cat/normativa_local/18266225",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 203
+    }
+   }
   },
   {
    "id": "OF-2024-e738f0",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266225"
+   "fitxa": "https://cido.diba.cat/normativa_local/18266225",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 241
+    }
+   }
   },
   {
    "id": "OF-2025-b79d1c",
@@ -86,7 +118,22 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266225"
+   "fitxa": "https://cido.diba.cat/normativa_local/18266225",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 65, preu públic per a la utilització de la pista de pàdel",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 67
+    }
+   }
   },
   {
    "id": "OF-2025-65b65c",
@@ -105,7 +152,22 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266225"
+   "fitxa": "https://cido.diba.cat/normativa_local/18266225",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 65, preu públic per a la utilització de la pista de pàdel",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 102
+    }
+   }
   },
   {
    "id": "OF-2025-a5778f",
@@ -124,7 +186,24 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20568469"
+   "fitxa": "https://cido.diba.cat/normativa_local/20568469",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa per la prestació del servei de gestió de residus i OF núm. 49, taxa per la utilització privativa o aprofitament especial del domini públic local per les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2025-45521d",
@@ -143,7 +222,24 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20568469"
+   "fitxa": "https://cido.diba.cat/normativa_local/20568469",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa per la prestació del servei de gestió de residus i OF núm. 49, taxa per la utilització privativa o aprofitament especial del domini públic local per les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   }
  ]
 }

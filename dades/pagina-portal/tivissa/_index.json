@@ -5648,7 +5648,21 @@
    "format": "pdf",
    "avisos": "1 de 22 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6cc5f0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6cc5f0.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Aprovació inicial, si escau, de la modificació d'Ordenances Fiscals Reguladores"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--748496",
@@ -5667,7 +5681,23 @@
    "sha256": "2f14f04b592cb51bde3ae868d135213f3a3d6277e82479a447f429f8414c3758",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--748496.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--748496.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08f405",
@@ -5686,7 +5716,23 @@
    "sha256": "d47ca77895babf08a48453d2e631e2cd7f9c968fcb6e39c93098ad044fe1f899",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08f405.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08f405.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 23, preu públic, utilització de maquinària, eines i feines a càrrec del personal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a49a96",
@@ -5705,7 +5751,22 @@
    "sha256": "5cedef2dfcfcd1632877e5676f345a85ec33a206b8acae1747f1736e73bab4e2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a49a96.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a49a96.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 23, preus públics, servei de recàrrega de vehicles elèctrics / Annex 11",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52de68",
@@ -5724,7 +5785,23 @@
    "sha256": "b4a9ef04baab32e88c2ce893a0d91bec4aecc2d483dc5b06827e4c6205e371ae",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52de68.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52de68.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9664ad",
@@ -5743,7 +5820,23 @@
    "sha256": "ac114332c7ef9709504972ffda593eca6ab1ecb6d7c30198f2827ab9dfeec672",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9664ad.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9664ad.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre bens immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6fbdce",
@@ -5762,7 +5855,23 @@
    "sha256": "351b6f8f536a559d0bb5c1409cb14266e424e6b0fe5e3d6d968296a6d2cb5c33",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6fbdce.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6fbdce.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 23, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cd0da",
@@ -5781,7 +5890,23 @@
    "sha256": "03e666ae5acad1ae564b458660cb25d5e5a6166e5afcfe6769207e5d3618f97b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cd0da.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cd0da.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per serveis urbanístics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5c7c7",
@@ -5800,7 +5925,23 @@
    "sha256": "9e310116056d7579b0e6343090214d100404c77dd50aee6970e504564bd7e7c8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5c7c7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5c7c7.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre bens immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a50412",
@@ -5820,7 +5961,23 @@
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a50412.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a50412.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e893ec",
@@ -5840,7 +5997,23 @@
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e893ec.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e893ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per serveis urbanístics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54528",
@@ -5859,7 +6032,23 @@
    "sha256": "9bb7ba4536273058abc9d129bdac72e271ea07e5ad02c557c6b2f7ea855194c2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54528.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54528.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5cf6ac",
@@ -5878,7 +6067,23 @@
    "sha256": "69248b6a840dea01ba31e79de04c591d39b12fd287f404ce683e126cafbec49e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5cf6ac.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5cf6ac.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e39ced",

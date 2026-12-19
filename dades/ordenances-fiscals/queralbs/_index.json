@@ -48,7 +48,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics de l'ús de les sales de propietat municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 118
+    }
+   }
   },
   {
    "id": "OF-2025-e25698",
@@ -67,7 +82,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'ús de les sales de propietat municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 169
+    }
+   }
   },
   {
    "id": "OF-2026-35e038",
@@ -86,7 +116,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 9, taxes per la prestació de serveis de cementiri",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 106
+    }
+   }
   },
   {
    "id": "OF-2026-689127",
@@ -105,7 +150,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 5, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 106
+    }
+   }
   },
   {
    "id": "OF-2026-3b5bb5",
@@ -124,7 +184,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 9, taxes per la prestació de serveis de cementiri",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 166
+    }
+   }
   },
   {
    "id": "OF-2026-67dda6",
@@ -143,7 +218,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 5, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 166
+    }
+   }
   }
  ]
 }

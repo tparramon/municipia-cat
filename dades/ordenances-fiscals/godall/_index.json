@@ -46,7 +46,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19887566"
+   "fitxa": "https://cido.diba.cat/normativa_local/19887566",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic, utilització dels punts de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   }
  ]
 }

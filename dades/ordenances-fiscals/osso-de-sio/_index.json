@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213553"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213553",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 197
+    }
+   }
   },
   {
    "id": "OF-2024-40cdf3",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213553"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213553",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2024-ab592c",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213553"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213553",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
   },
   {
    "id": "OF-2025-35990f",
@@ -105,7 +153,22 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213553"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213553",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 19
+    }
+   }
   },
   {
    "id": "OF-2025-8772ce",
@@ -124,7 +187,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20834788"
+   "fitxa": "https://cido.diba.cat/normativa_local/20834788",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2025-bff0ec",
@@ -143,7 +222,23 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20834788"
+   "fitxa": "https://cido.diba.cat/normativa_local/20834788",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
   },
   {
    "id": "OF-2025-32e3f9",
@@ -162,7 +257,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20834788"
+   "fitxa": "https://cido.diba.cat/normativa_local/20834788",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 22/12/2025",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   }
  ]
 }

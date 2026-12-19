@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": 32,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18341871"
+   "fitxa": "https://cido.diba.cat/normativa_local/18341871",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2024-a0d2e0",
@@ -67,7 +81,21 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18341871"
+   "fitxa": "https://cido.diba.cat/normativa_local/18341871",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2024-f96d02",
@@ -86,7 +114,23 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18341871"
+   "fitxa": "https://cido.diba.cat/normativa_local/18341871",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19 taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2025-579d4e",
@@ -105,7 +149,22 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18341871"
+   "fitxa": "https://cido.diba.cat/normativa_local/18341871",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 19 taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 38
+    }
+   }
   },
   {
    "id": "OF-2025-a1f33a",
@@ -124,7 +183,23 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20577932"
+   "fitxa": "https://cido.diba.cat/normativa_local/20577932",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2025-89f7f3",
@@ -143,7 +218,23 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20577932"
+   "fitxa": "https://cido.diba.cat/normativa_local/20577932",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   }
  ]
 }

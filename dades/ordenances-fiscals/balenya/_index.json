@@ -42,7 +42,16 @@
         "A6",
         "A7",
         "A8"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "IBI"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Impost sobre béns immobles (IBI)"
+      }
     },
     {
       "id": "OF-02",
@@ -53,7 +62,16 @@
       "pagines": 10,
       "url": "https://seu-e.cat/documents/1953261/14827760/Impost+Activitat+Econ%C3%B2mica/79703ca2-eb4b-4d01-839e-63b92932b218",
       "fitxer": "ooff/OF-02.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "IAE"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Impost sobre activitats econòmiques (IAE)"
+      }
     },
     {
       "id": "OF-03",
@@ -64,7 +82,16 @@
       "pagines": 9,
       "url": "https://seu-e.cat/documents/1953261/14827760/Impost+Vehicles+Tracci%C3%B3+Mec%C3%A0nica/72300092-fb91-47af-aa75-e0a6a4937989",
       "fitxer": "ooff/OF-03.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "IVTM"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Impost sobre vehicles de tracció mecànica (IVTM)"
+      }
     },
     {
       "id": "OF-04",
@@ -78,7 +105,16 @@
       "modificacions": [
         "A6",
         "A7"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "IIVTNU"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)"
+      }
     },
     {
       "id": "OF-05",
@@ -89,7 +125,16 @@
       "pagines": 11,
       "url": "https://seu-e.cat/documents/1953261/14827760/Impost+Construccions+Instal%C2%B7lacions+Obres/445f0993-8d9b-46be-ab0b-cc8aa32df034",
       "fitxer": "ooff/OF-05.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "ICIO"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Impost sobre construccions, instal·lacions i obres (ICIO)"
+      }
     },
     {
       "id": "OF-06",
@@ -100,7 +145,16 @@
       "pagines": 4,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+documents+administratius/4c2e9495-2659-4c0d-b871-09cf84ebd275",
       "fitxer": "ooff/OF-06.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-DOCUMENTS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per expedició de documents administratius"
+      }
     },
     {
       "id": "OF-07",
@@ -111,7 +165,16 @@
       "pagines": 3,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+llic%C3%A8ncia+autotaxi/a5c28f88-5a7f-44c1-94ce-24cad46242de",
       "fitxer": "ooff/OF-07.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-AUTOTAXI"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per la llicència d'autotaxi"
+      }
     },
     {
       "id": "OF-08",
@@ -122,7 +185,16 @@
       "pagines": 6,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+activitat+administrativa+en+mat%C3%A8ria+d%27urbanisme/99b6123f-9bf4-44dc-afe9-b2f8d367f113",
       "fitxer": "ooff/OF-08.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-URBANISME"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per llicències o comprovació d'activitats comunicades en matèria d'urbanisme"
+      }
     },
     {
       "id": "OF-09",
@@ -134,7 +206,13 @@
       "url": null,
       "fitxer": "ooff/OF-09.md",
       "dins_de": null,
-      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents. Cal demanar-lo a l'Ajuntament."
+      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents. Cal demanar-lo a l'Ajuntament.",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 1,
+        "confianca": 0.0
+      }
     },
     {
       "id": "OF-10",
@@ -145,7 +223,16 @@
       "pagines": 5,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+cementiri+municipal/311925a1-f171-45a7-b1a7-240f6cefbd9d",
       "fitxer": "ooff/OF-10.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-CEMENTIRI"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa de cementiri municipal"
+      }
     },
     {
       "id": "OF-11",
@@ -157,7 +244,13 @@
       "url": null,
       "fitxer": "ooff/OF-11.md",
       "dins_de": "A7",
-      "motiu": "No hi ha PDF propi, però el text íntegre vigent consta a l'anunci definitiu de 2026 (A7, pàg. 50-59) i la versió provisional a A6."
+      "motiu": "No hi ha PDF propi, però el text íntegre vigent consta a l'anunci definitiu de 2026 (A7, pàg. 50-59) i la versió provisional a A6.",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 1,
+        "confianca": 0.0
+      }
     },
     {
       "id": "OF-12",
@@ -168,7 +261,16 @@
       "pagines": 4,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+subministrament+d%27aigua/399d6a62-37ae-4ce2-9447-9a6eaee5b8a7",
       "fitxer": "ooff/OF-12.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-AIGUA"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa pel subministrament d'aigua"
+      }
     },
     {
       "id": "OF-13",
@@ -179,7 +281,17 @@
       "pagines": 2,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+retirada+vehicles+abandonats/fbb21a8a-dba3-4033-afc7-35ca25fbcddc",
       "fitxer": "ooff/OF-13.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-OVP-MATERIALS",
+          "TX-GRUA"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per retirada de vehicles i de runes, mobles i estris de la via pública"
+      }
     },
     {
       "id": "OF-14",
@@ -191,7 +303,13 @@
       "url": null,
       "fitxer": "ooff/OF-14.md",
       "dins_de": "A3",
-      "motiu": "No hi ha PDF. Només es coneix la modificació de 2025 (A3) de l'art. 6.1.A. No es pot reconstruir el text complet."
+      "motiu": "No hi ha PDF. Només es coneix la modificació de 2025 (A3) de l'art. 6.1.A. No es pot reconstruir el text complet.",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 1,
+        "confianca": 0.0
+      }
     },
     {
       "id": "OF-15",
@@ -205,7 +323,16 @@
       "modificacions": [
         "A6",
         "A7"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "TX-CLAVEGUERAM"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa de clavegueram"
+      }
     },
     {
       "id": "OF-16",
@@ -217,7 +344,13 @@
       "url": null,
       "fitxer": "ooff/OF-16.md",
       "dins_de": null,
-      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents."
+      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents.",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 1,
+        "confianca": 0.0
+      }
     },
     {
       "id": "OF-17",
@@ -228,7 +361,16 @@
       "pagines": 11,
       "url": "https://seu-e.cat/documents/1953261/14827760/Contribucions+Especials/f23e872c-a34a-4839-a825-cdc06b118a74",
       "fitxer": "ooff/OF-17.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "CE"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Contribucions especials"
+      }
     },
     {
       "id": "OF-18",
@@ -241,7 +383,16 @@
       "fitxer": "ooff/OF-18.md",
       "modificacions": [
         "A4"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "TX-SERVEIS-SOCIALS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per la prestació de serveis socials i culturals"
+      }
     },
     {
       "id": "OF-19",
@@ -252,7 +403,16 @@
       "pagines": 5,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+entrada+vehicles/d7598106-979e-4000-af6f-032a251c5ebc",
       "fitxer": "ooff/OF-19.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-GUALS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per entrada de vehicles per voreres i reserves d'aparcament a la via pública"
+      }
     },
     {
       "id": "OF-20",
@@ -263,7 +423,16 @@
       "pagines": 4,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+ocupaci%C3%B3+via+p%C3%BAblica+amb+mercaderies+i+materials/e1950c7c-8917-4494-b50a-f963ae48b10d",
       "fitxer": "ooff/OF-20.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-OVP-MATERIALS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per ocupació de terrenys d'ús públic amb materials, runes i instal·lacions anàlogues"
+      }
     },
     {
       "id": "OF-21",
@@ -274,7 +443,17 @@
       "pagines": 5,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+ocupaci%C3%B3+subs%C3%B2l+s%C3%B2l+i+vol/07235235-ea43-4887-b676-7ecfdae1a645",
       "fitxer": "ooff/OF-21.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-OVP-GENERAL",
+          "TX-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 0.8,
+        "detall": "Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
+      }
     },
     {
       "id": "OF-22",
@@ -285,7 +464,16 @@
       "pagines": 5,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+aprofitament+especial+domini+p%C3%BAblic+empreses+explotadores/e49849bc-a1b4-4cba-b718-dc736d06ba5b",
       "fitxer": "ooff/OF-22.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-SUBMINISTRAMENTS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per aprofitament especial del domini públic (empreses de subministraments)"
+      }
     },
     {
       "id": "OF-23",
@@ -296,7 +484,16 @@
       "pagines": 4,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+ocupaci%C3%B3+terreny+taules+cadires/85556bed-ad17-4d57-b6f5-b331ec176750",
       "fitxer": "ooff/OF-23.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-TAULES"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
+      }
     },
     {
       "id": "OF-24",
@@ -308,7 +505,13 @@
       "url": null,
       "fitxer": "ooff/OF-24.md",
       "dins_de": null,
-      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents."
+      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents.",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 1,
+        "confianca": 0.0
+      }
     },
     {
       "id": "OF-25",
@@ -319,7 +522,16 @@
       "pagines": 4,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+obertura+rases+terrenys+p%C3%BAblics/bfc40746-2268-481e-b251-494f5a3cff40",
       "fitxer": "ooff/OF-25.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-RASES"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per obertura de sondatges o rases i remoguda del paviment de les voreres"
+      }
     },
     {
       "id": "OF-26",
@@ -330,7 +542,16 @@
       "pagines": 3,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+servei+espectacles+o+transports/20b7072a-829d-436b-9aac-aea22c52171a",
       "fitxer": "ooff/OF-26.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-ESPECTACLES"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per serveis especials per espectacles o transports"
+      }
     },
     {
       "id": "OF-27",
@@ -341,7 +562,16 @@
       "pagines": 5,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+intervenci%C3%B3+administrativa+activitats+i+instal%C2%B7lacions/3d897db4-4ef6-488e-b1e6-b886ed85c96f",
       "fitxer": "ooff/OF-27.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-ACTIVITATS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Ordenança fiscal de les taxes per la intervenció administrativa en activitats i instal·lacions"
+      }
     },
     {
       "id": "OF-28",
@@ -352,7 +582,17 @@
       "pagines": 3,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+aprofitament+especial+domini+p%C3%BAblic+empreses+explotadores+%28no+general%29/b971ccaa-9667-48b8-b3a9-09fb9664f66a",
       "fitxer": "ooff/OF-28.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-OVP-GENERAL",
+          "TX-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 0.8,
+        "detall": "Taxa per aprofitament especial del domini públic (serveis que no afecten la generalitat del veïnat)"
+      }
     },
     {
       "id": "OF-29",
@@ -363,7 +603,16 @@
       "pagines": 4,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+instal%C2%B7lacions+portades+aparadors+vitrines/e1c156f5-fe64-4c19-abb0-c05c7d2cde4a",
       "fitxer": "ooff/OF-29.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-PUBLICITAT"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per portades, aparadors, vitrines i anuncis que ocupen el domini públic"
+      }
     },
     {
       "id": "OF-30",
@@ -374,7 +623,16 @@
       "pagines": 2,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+servei+b%C3%A0scula+municipal/2bf53cbb-a074-4e90-b5fe-506d5362887d",
       "fitxer": "ooff/OF-30.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 0.8,
+        "detall": "Taxa per la prestació del servei de la bàscula municipal"
+      }
     },
     {
       "id": "OF-31",
@@ -386,7 +644,13 @@
       "url": null,
       "fitxer": "ooff/OF-31.md",
       "dins_de": null,
-      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents."
+      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents.",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 1,
+        "confianca": 0.0
+      }
     },
     {
       "id": "OF-32",
@@ -397,7 +661,16 @@
       "pagines": 3,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+prestaci%C3%B3+serveis+festius/b962f637-f778-4ad8-84e1-f87fc143b536",
       "fitxer": "ooff/OF-32.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-ESPECTACLES"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per la prestació de serveis festius"
+      }
     },
     {
       "id": "OF-33",
@@ -410,7 +683,16 @@
       "fitxer": "ooff/OF-33.md",
       "modificacions": [
         "A5"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "TX-ESCOLA-BRESSOL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per la prestació del servei d'escola bressol"
+      }
     },
     {
       "id": "OF-34",
@@ -422,7 +704,13 @@
       "url": null,
       "fitxer": "ooff/OF-34.md",
       "dins_de": null,
-      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents."
+      "motiu": "No hi ha cap PDF ni cap referència dins dels 38 documents.",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 1,
+        "confianca": 0.0
+      }
     },
     {
       "id": "OF-35",
@@ -433,7 +721,16 @@
       "pagines": 2,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+utilitzaci%C3%B3+espais+R%C3%A0dio+Pista/702e2bb0-791a-42f4-96ce-153ab2da2f75",
       "fitxer": "ooff/OF-35.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 0.8,
+        "detall": "Taxa per utilització d'espais a Ràdio Pista i patrocini d'activitats"
+      }
     },
     {
       "id": "OF-36",
@@ -444,7 +741,16 @@
       "pagines": 3,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+instal%C2%B7laci%C3%B3+de+caixers+autom%C3%A0tics/3cea042f-ec7d-4969-9164-2d87d07a7cf1",
       "fitxer": "ooff/OF-36.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 0.8,
+        "detall": "Taxa per instal·lació de caixers automàtics a les façanes"
+      }
     },
     {
       "id": "OF-37",
@@ -455,7 +761,16 @@
       "pagines": 2,
       "url": "https://seu-e.cat/documents/1953261/14827760/Taxa+serveis+animals+de+companyia/18951c6a-369a-4ecb-b03b-6624c21e54e7",
       "fitxer": "ooff/OF-37.md",
-      "modificacions": []
+      "modificacions": [],
+      "classificacio": {
+        "codis": [
+          "TX-ANIMALS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 1,
+        "confianca": 1.0,
+        "detall": "Taxa per serveis relacionats amb els animals de companyia"
+      }
     }
   ],
   "anuncis": [
@@ -468,7 +783,18 @@
       "afecta": [
         "OF-01",
         "OF-11"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "IBI"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2025,
+        "fase": "inicial",
+        "detall": "Provisional (exercici 2025)"
+      }
     },
     {
       "id": "A2",
@@ -479,7 +805,18 @@
       "afecta": [
         "OF-01",
         "OF-11"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "IBI"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2025,
+        "fase": "definitiva",
+        "detall": "Definitiu (exercici 2025)"
+      }
     },
     {
       "id": "A3",
@@ -489,7 +826,19 @@
       "fitxer": "anuncis/A3.md",
       "afecta": [
         "OF-14"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "TX-ESPORTS",
+          "TX-EQUIPAMENTS"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2025,
+        "fase": "inicial",
+        "detall": "Provisional (exercici 2025)"
+      }
     },
     {
       "id": "A4",
@@ -499,7 +848,21 @@
       "fitxer": "anuncis/A4.md",
       "afecta": [
         "OF-18"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "TX-ACTIVITATS",
+          "TX-ENSENYAMENT",
+          "TX-EQUIPAMENTS",
+          "TX-SERVEIS-SOCIALS"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2025,
+        "fase": "inicial",
+        "detall": "Provisional (exercici 2025)"
+      }
     },
     {
       "id": "A5",
@@ -509,7 +872,18 @@
       "fitxer": "anuncis/A5.md",
       "afecta": [
         "OF-33"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "TX-ESCOLA-BRESSOL"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2025,
+        "fase": "inicial",
+        "detall": "Provisional (exercici 2025)"
+      }
     },
     {
       "id": "A6",
@@ -522,7 +896,19 @@
         "OF-04",
         "OF-11",
         "OF-15"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "IBI",
+          "IIVTNU"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2026,
+        "fase": "inicial",
+        "detall": "Provisional (exercici 2026)"
+      }
     },
     {
       "id": "A7",
@@ -535,7 +921,19 @@
         "OF-04",
         "OF-11",
         "OF-15"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "IBI",
+          "IIVTNU"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2026,
+        "fase": "definitiva",
+        "detall": "Definitiu (exercici 2026)"
+      }
     },
     {
       "id": "A8",
@@ -546,7 +944,18 @@
       "afecta": [
         "OF-01",
         "OF-11"
-      ]
+      ],
+      "classificacio": {
+        "codis": [
+          "IBI"
+        ],
+        "metode": "regla-text",
+        "versio_cataleg": 1,
+        "confianca": 0.75,
+        "exercici": 2027,
+        "fase": "inicial",
+        "detall": "Provisional (exercici 2027)"
+      }
     }
   ]
 }

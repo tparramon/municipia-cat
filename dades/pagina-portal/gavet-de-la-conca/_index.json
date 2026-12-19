@@ -7320,7 +7320,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2caec.md",
    "data": "2026-11-09",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409407.pdf",
-   "fitxa": "https://cido.diba.cat/normativa_local/22461151"
+   "fitxa": "https://cido.diba.cat/normativa_local/22461151",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Taxa pel subministrament d'aigua i electricitat",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0c0c1",
@@ -7337,7 +7352,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0c0c1.md",
    "data": "2026-06-02",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304444.pdf",
-   "fitxa": "https://cido.diba.cat/normativa_local/21683682"
+   "fitxa": "https://cido.diba.cat/normativa_local/21683682",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per utilització privativa o aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 103
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc7fb3",
@@ -7354,7 +7386,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc7fb3.md",
    "data": "2025-09-05",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/170/202517007376.pdf",
-   "fitxa": "https://cido.diba.cat/normativa_local/20051129"
+   "fitxa": "https://cido.diba.cat/normativa_local/20051129",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Sentència núm. 463/2025 de 22 d'abril",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 170
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc6998",

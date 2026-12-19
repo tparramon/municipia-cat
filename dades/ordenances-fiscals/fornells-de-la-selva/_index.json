@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2024-7b861a",
@@ -67,7 +81,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2025-74e38b",
@@ -86,7 +114,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per la prestació del servei de la llar d'infants municipal, article 5",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 62
+    }
+   }
   },
   {
    "id": "OF-2025-f48a34",
@@ -105,7 +149,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "OF núm. 29, taxa per la prestació del servei de la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 67
+    }
+   }
   },
   {
    "id": "OF-2025-8ee323",
@@ -124,7 +183,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 27/12/2024 / OF núm. 3 reguladora de l'impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 72
+    }
+   }
   },
   {
    "id": "OF-2025-776f9b",
@@ -143,7 +217,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per la prestació del servei de la llar d'infants municipal, article 5",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 115
+    }
+   }
   },
   {
    "id": "OF-2025-79bfe1",
@@ -162,7 +252,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "OF núm. 29, taxa per la prestació del servei de la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 119
+    }
+   }
   },
   {
    "id": "OF-2025-23ea47",
@@ -181,7 +286,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
   },
   {
    "id": "OF-2026-865a47",
@@ -200,7 +321,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la utilització de la pista de pàdel municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 23
+    }
+   }
   },
   {
    "id": "OF-2026-08a6a1",
@@ -219,7 +355,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 97
+    }
+   }
   }
  ]
 }

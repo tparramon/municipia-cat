@@ -48,7 +48,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20010434"
+   "fitxa": "https://cido.diba.cat/normativa_local/20010434",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Sentència relativa a la Taxa per l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 165
+    }
+   }
   },
   {
    "id": "OF-2025-683a4c",
@@ -67,7 +82,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20610278"
+   "fitxa": "https://cido.diba.cat/normativa_local/20610278",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la utilització privativa o l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua, i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
   },
   {
    "id": "OF-2025-b3363d",
@@ -86,7 +117,23 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20610278"
+   "fitxa": "https://cido.diba.cat/normativa_local/20610278",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la utilització privativa o l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua, i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   }
  ]
 }

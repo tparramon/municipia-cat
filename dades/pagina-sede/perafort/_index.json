@@ -2585,7 +2585,17 @@
    "node": "sede",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "derogacio",
+    "detall": "Proposta Derogació de l'Ordenança fiscal núm.9 reguladora de la taxa per recollida d'escombrariesacord d'aprovació inicial"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3380c6",
@@ -2601,7 +2611,19 @@
    "node": "sede",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Proposta d'acord Modificació ordenança fiscal número 15 taxa ocupació per parades, casetes venda, espectacles o atraccions situats en terrenys d'ús públici indústries del carrer i ambulants i rodatges cinemàtogràfic i tall de carrers"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--348405",

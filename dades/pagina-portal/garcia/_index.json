@@ -5707,7 +5707,19 @@
    "sha256": "81f7a8787391d4c78a244e65b097761da76ad313ab1168c776e0f77b7ed8ee2c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d480c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d480c.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Ordenança fiscal domini públic"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6146d",
@@ -5725,7 +5737,17 @@
    "sha256": "52af21666d6da4f690f3302d8761fabb1a6b734f4bff8ac70c364acc2a988298",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6146d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6146d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "detall": "Ordenança gimnàs (mod. 2025)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27f25f",
@@ -5743,7 +5765,17 @@
    "sha256": "858b94ad8818a2d014b134796d5b98cc81acb5b4baaf80130da44395df7c082a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27f25f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27f25f.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Ordenança reguladora de les pistes de pàdel"
+   }
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--84a0a7",

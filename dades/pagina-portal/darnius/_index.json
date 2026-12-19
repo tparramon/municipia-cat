@@ -5865,7 +5865,17 @@
    "sha256": "291081058ae5fd701ce4b064f446e67e04752a4443a87d32b13a7d90b78f808f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d3c27.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d3c27.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2026,
+    "detall": "TEXT REFÓS OOFF 2026"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--f019ce",
@@ -5905,7 +5915,17 @@
    "sha256": "5940deae74fc3b4322342ccd2c854b5bb612bd46e804252b08e2477592eb5c94",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11d906.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11d906.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "fase": "derogacio",
+    "detall": "Aprovació provisional ordenança fiscal 21 i derogació ordenança fiscal 16"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7efca4",
@@ -5923,7 +5943,19 @@
    "sha256": "c106520128dfe84236bcc3caac18e9c7ea9d856974ff588b1568480dc8ee6ff9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7efca4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7efca4.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Modificació de l'ordenança fiscal 20"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--933bc8",
@@ -5938,7 +5970,20 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22307213",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508570.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508570.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508570.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508570.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (1, 7 i 10) / Inclou derogació de l'OF núm. 12",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 195
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b90739",
@@ -5953,7 +5998,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22307213",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/215/202621509437.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/215/202621509437.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/215/202621509437.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/215/202621509437.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "OF núm. 21, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministrament d'interès general / Inclou derogació de OF núm. 16, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministrament d'",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 215
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f90d00",
@@ -5968,7 +6028,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20432034",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709135.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709135.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709135.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709135.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes. Inclou derogació de la OF num. 22, taxa per la prestació de serveis en la piscina municipal i OF núm. 23, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 197
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53f791",
@@ -5983,7 +6057,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20432034",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011617.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011617.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes. Inclou derogació de la OF num. 22, taxa per la prestació de serveis en la piscina municipal i OF núm. 23, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5b3de",
@@ -5998,7 +6086,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20432034",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704708.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704708.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704708.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704708.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per l'entrada de vehicles a través de les voreres i reserves d'aparcament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 107
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9b6ec",
@@ -6013,7 +6117,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20432034",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/110/202611004934.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/110/202611004934.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/110/202611004934.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/110/202611004934.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics de la piscina municipal i del casal municipal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 110
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29357f",
@@ -6028,7 +6148,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20432034",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/149/202614906820.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/149/202614906820.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/149/202614906820.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/149/202614906820.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per l'entrada de vehicles a través de les voreres i reserves d'aparcament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 149
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e650c",
@@ -6043,7 +6179,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18398788",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/218/202421809926.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/218/202421809926.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/218/202421809926.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/218/202421809926.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (8 i 17)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 218
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29a88f",
@@ -6058,7 +6208,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18398788",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011712.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011712.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011712.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011712.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm.8, taxa per recollida d'escombraries i OF núm. 17, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e5cc7",
@@ -6073,7 +6240,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18398788",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002397.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002397.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002397.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002397.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 31/12/2024 — OF núm. 17, taxa pel subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 60
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--659c4e",
@@ -6091,7 +6273,18 @@
    "sha256": "b9e47e76d9426763081f178f8390461d7ef2cb3a107a99d081737b79002d7195",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--659c4e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--659c4e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2027,
+    "detall": "OOFF per l'any 2027"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--377645",
@@ -6106,7 +6299,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18398788",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803960.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803960.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803960.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803960.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 88
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa984b",
@@ -6121,7 +6329,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18398788",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/127/202512705971.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/127/202512705971.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/127/202512705971.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/127/202512705971.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Ordenança general reguladora dels preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 127
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--086c3a",
@@ -6136,7 +6359,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18398788",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/132/202513206243.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/132/202513206243.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/132/202513206243.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/132/202513206243.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei de casal municipal i de la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 132
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--148d66",
@@ -6155,7 +6393,22 @@
    "sha256": "c8846fbbf1f547478ff98ff87a941f5d4da02354338de3e192b4d9b0a8eceff8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--148d66.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--148d66.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9408
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c4396",
@@ -6174,7 +6427,22 @@
    "sha256": "4e747bd0954ab54cb2e2a692e5260d4bef04e27feca6c750413775edfcaa0412",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c4396.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c4396.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9459
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8e5c58",

@@ -48,7 +48,22 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18365539"
+   "fitxa": "https://cido.diba.cat/normativa_local/18365539",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Taxa per la prestació de serveis en el viver d'empreses i espai coworking",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2026-76e47c",
@@ -67,7 +82,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21684073"
+   "fitxa": "https://cido.diba.cat/normativa_local/21684073",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Sentència de l'OF núm. 23, taxa per la utilització privativa del sòl i per l'aprofitament especial del vol dels terrenys comunals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 103
+    }
+   }
   }
  ]
 }

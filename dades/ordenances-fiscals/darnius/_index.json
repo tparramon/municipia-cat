@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (8 i 17)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 218
+    }
+   }
   },
   {
    "id": "OF-2024-97bd3b",
@@ -69,7 +83,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm.8, taxa per recollida d'escombraries i OF núm. 17, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
   },
   {
    "id": "OF-2025-d6e144",
@@ -88,7 +119,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 31/12/2024 — OF núm. 17, taxa pel subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 60
+    }
+   }
   },
   {
    "id": "OF-2025-b7272e",
@@ -107,7 +153,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18398788"
+   "fitxa": "https://cido.diba.cat/normativa_local/18398788",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9408
+    }
+   }
   },
   {
    "id": "OF-2025-179fd9",
@@ -126,7 +187,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 88
+    }
+   }
   },
   {
    "id": "OF-2025-6e3842",
@@ -145,7 +221,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Ordenança general reguladora dels preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 127
+    }
+   }
   },
   {
    "id": "OF-2025-69bf95",
@@ -164,7 +255,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei de casal municipal i de la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 132
+    }
+   }
   },
   {
    "id": "OF-2025-475f46",
@@ -183,7 +289,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18398788"
+   "fitxa": "https://cido.diba.cat/normativa_local/18398788",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9459
+    }
+   }
   },
   {
    "id": "OF-2025-42a995",
@@ -202,7 +323,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes. Inclou derogació de la OF num. 22, taxa per la prestació de serveis en la piscina municipal i OF núm. 23, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 197
+    }
+   }
   },
   {
    "id": "OF-2025-7dd806",
@@ -221,7 +356,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes. Inclou derogació de la OF num. 22, taxa per la prestació de serveis en la piscina municipal i OF núm. 23, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2026-4a91ad",
@@ -240,7 +389,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per l'entrada de vehicles a través de les voreres i reserves d'aparcament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 107
+    }
+   }
   },
   {
    "id": "OF-2026-2389d0",
@@ -259,7 +424,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics de la piscina municipal i del casal municipal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 110
+    }
+   }
   },
   {
    "id": "OF-2026-4a3e9f",
@@ -278,7 +459,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per l'entrada de vehicles a través de les voreres i reserves d'aparcament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 149
+    }
+   }
   },
   {
    "id": "OF-2026-0d10ed",
@@ -297,7 +494,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (1, 7 i 10) / Inclou derogació de l'OF núm. 12",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 195
+    }
+   }
   },
   {
    "id": "OF-2026-d7d4b1",
@@ -316,7 +526,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "OF núm. 21, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministrament d'interès general / Inclou derogació de OF núm. 16, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministrament d'",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 215
+    }
+   }
   }
  ]
 }

@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18407370"
+   "fitxa": "https://cido.diba.cat/normativa_local/18407370",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals obre taxes (10 i 20)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 220
+    }
+   }
   },
   {
    "id": "OF-2025-27fd30",
@@ -69,7 +83,24 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18407370"
+   "fitxa": "https://cido.diba.cat/normativa_local/18407370",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per recollida d'escombraries i OF núm. 20, taxa per la prestació del servei de l'Escola de Música",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 1
+    }
+   }
   },
   {
    "id": "OF-2025-2ca945",
@@ -88,7 +119,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602116"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602116",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 7 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2025-7fa317",
@@ -107,7 +152,21 @@
    "finestra": null,
    "pagines_text": 55,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602116"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602116",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 7 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2026-68d50e",
@@ -126,7 +185,23 @@
    "finestra": null,
    "pagines_text": 54,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602116"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602116",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 13
+    }
+   }
   },
   {
    "id": "OF-2026-4d9c29",
@@ -145,7 +220,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602116"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602116",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes i 1 sobre preus públics (10, 17, 23 i 22)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 78
+    }
+   }
   },
   {
    "id": "OF-2026-b4ab5a",
@@ -164,7 +253,21 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602116"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602116",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes i 1 sobre preus públics (10, 17, 23 i 22)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 108
+    }
+   }
   },
   {
    "id": "OF-2026-2c09b3",
@@ -183,7 +286,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22459595"
+   "fitxa": "https://cido.diba.cat/normativa_local/22459595",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 6 sobre taxes / Inclou derogació OF núm. 13",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
   }
  ]
 }

@@ -3719,7 +3719,16 @@
    "sha256": "038fb21017cbad042247fcf20beabadc35a6ea75dda144fe4c03b0acfd1c2a72",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efc597.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efc597.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Text integre ordenances"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4f79b4",

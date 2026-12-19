@@ -50,7 +50,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preus públics per la realització dels casals municipals de Nadal, Setmana Santa i d'estiu, i activitats de lleure",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 198
+    }
+   }
   },
   {
    "id": "OF-2023-1bfd72",
@@ -69,7 +84,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació dels serveis de cursos, tallers i activitats organitzats pel propi Ajuntament",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 198
+    }
+   }
   },
   {
    "id": "OF-2023-1761a6",
@@ -88,7 +118,24 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 23, impost sobre l'increment de valor de terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
   },
   {
    "id": "OF-2023-061216",
@@ -107,7 +154,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2023-6d6715",
@@ -126,7 +189,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "OF núm. 8, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2023-b44c73",
@@ -145,7 +223,29 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-266826",
@@ -164,7 +264,24 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, impost sobre l'increment de valor de terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 13
+    }
+   }
   },
   {
    "id": "OF-2024-b3c8e5",
@@ -183,7 +300,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Preu públic per lliurament paqueteria de regals de reis",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 94
+    }
+   }
   },
   {
    "id": "OF-2024-9915b2",
@@ -202,7 +334,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Preu públic per la prestació del servei públic de Menjador Social",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 157
+    }
+   }
   },
   {
    "id": "OF-2024-52e32b",
@@ -221,7 +368,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic per al lloguer de llotges del Casal per la Festa Major",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 171
+    }
+   }
   },
   {
    "id": "OF-2024-75aa46",
@@ -240,7 +402,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per àpats de Festa Major",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 193
+    }
+   }
   },
   {
    "id": "OF-2024-2501a6",
@@ -259,7 +437,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16182223"
+   "fitxa": "https://cido.diba.cat/normativa_local/16182223",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic del lloguer de llotges al Casal per la Festa Major",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-3f5541",
@@ -278,7 +471,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18339734"
+   "fitxa": "https://cido.diba.cat/normativa_local/18339734",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2024-d2df9e",
@@ -297,7 +504,21 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18339734"
+   "fitxa": "https://cido.diba.cat/normativa_local/18339734",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
   },
   {
    "id": "OF-2025-ff5f3e",
@@ -316,7 +537,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18339734"
+   "fitxa": "https://cido.diba.cat/normativa_local/18339734",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per als Tasts Gastronòmics de l'Abril Cultura",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 61
+    }
+   }
   },
   {
    "id": "OF-2026-2e3129",
@@ -335,7 +571,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22421849"
+   "fitxa": "https://cido.diba.cat/normativa_local/22421849",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació de serveis de bany, dutxes i piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
   }
  ]
 }

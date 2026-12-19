@@ -49,7 +49,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17464968"
+   "fitxa": "https://cido.diba.cat/normativa_local/17464968",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, preu públic per l'entrada i visita guiada a la Torre de Vallferosa, article 4",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 99
+    }
+   }
   },
   {
    "id": "OF-2025-f0dd84",
@@ -68,7 +84,25 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20567517"
+   "fitxa": "https://cido.diba.cat/normativa_local/20567517",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació del servei de piscines i instal·lacions esportives municipals i OF núm. 18, taxa per l'estada a la llar d'infants El Jardí. Inclou derogació de la OF núm. 14, taxa per distribució d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2025-8b4bce",
@@ -87,7 +121,25 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20567517"
+   "fitxa": "https://cido.diba.cat/normativa_local/20567517",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació del servei de piscines i instal·lacions esportives municipals i OF núm. 18, taxa per l'estada a la llar d'infants El Jardí. Inclou derogació de la OF núm. 14, taxa per distribució d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2026-7b212d",
@@ -106,7 +158,21 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22482222"
+   "fitxa": "https://cido.diba.cat/normativa_local/22482222",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes (24, 9, 10 i 21)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 217
+    }
+   }
   }
  ]
 }
