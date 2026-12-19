@@ -1,0 +1,31 @@
+---
+id: "OR-2023-e6bcff"
+tipus: "ordenances-reguladores"
+municipi: "08243"
+titol: "Reglament del Servei d'Arxiu Municipal"
+data: "2023-05-24"
+font:
+  url: "http://bop.diba.cat/anunci/3443593"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3443593"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "d77bb073a6ba8010"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/379323"
+---
+
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+El Ple de la corporació, en sessió ordinària del dia 31 de gener de 2023, va aprovar inicialment el Reglament del Servei d’Arxiu Municipal (SAM), el text del qual es coincident amb el model tipus aprovat per la Diputació de Barcelona i publicat al BOP de Barcelona del 26 de juliol de 2022 i anunciat al DOGC número 8722 del dia 2 d’agost de 2022. 
+
+L’esmentat reglament es va sotmetre a informació pública, per un termini de trenta dies hàbils, mitjançant anunci publicat al BOP de Barcelona del dia 13 de febrer de 2023, al DOGC, número 8847 del mateix dia 13 de febrer de 2023 i al tauler d’anuncis de la seu electrònica municipal, per tal que els interessats poguessin  examinar l’expedient i formular les reclamacions i els suggeriments que es consideressin oportuns, sense que durant aquest termini se n’hagi presentat cap. 
+
+En conseqüència l’acord d’aprovació inicial ha esdevingut definitiu, sense necessitat d’adoptar un nou acord i s’ha tramès a l’Administració de l’Estat a Catalunya i a la de la Generalitat de Catalunya un certificat de l’acord, de l’exposició pública i del text del Reglament als efectes previstos a l’article 65.2 de la Llei 7/1985, de 2 d’abril. 
+
+Contra aquesta aprovació definitiva es podrà interposar un recurs contenciós–administratiu, davant la Sala del Contenciós-Administratiu del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos comptats a partir del dia següent al de la publicació d’aquest anunci, de conformitat amb l’article 46 de la Llei 29/1998, de 13 de juliol, Reguladora de la Jurisdicció Contenciós-Administrativa. Sens perjudici d’interposar aquells altres recursos i accions que es considerin pertinents 
+
+L’alcalde, Joan Senmartí Escarrà Santa Cecília de Voltregà, 16 de maig de 2023

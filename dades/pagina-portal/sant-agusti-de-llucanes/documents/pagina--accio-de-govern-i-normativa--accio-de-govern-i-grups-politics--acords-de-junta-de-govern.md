@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santagustidellucanes/govern-obert-i-transparencia
 data: "2026-05-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest ajuntament no s'ha constituït Junta de Govern Local (article 35.1.d) del Reial Decret 2568/1986, de 28 de novembre, pel qual s'aprova el Reglament d'organització, funcionament i règim jurídic de les entitats locals)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santagustidellucanes/indicadors-de-transparencia)
