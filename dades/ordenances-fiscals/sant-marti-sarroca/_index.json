@@ -1,0 +1,616 @@
+{
+ "municipi": {
+  "ine": "08227",
+  "nom": "Sant Martí Sarroca",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.santmartisarroca.cat",
+  "slug_portal": "santmartisarroca"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santmartisarroca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 62,
+  "publicacions": 17,
+  "publicacions_text": 16,
+  "amb_text": 16
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-5389d2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3692526",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692526",
+   "fitxer": "documents/OF-2024-5389d2.md",
+   "pagines": 2,
+   "paraules": 555,
+   "sha256": "0ba75f2aeffef915",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364942",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3aa5f9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 15, taxa per la recollida d'escombraries (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3692514",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692514",
+   "fitxer": "documents/OF-2024-3aa5f9.md",
+   "pagines": 1,
+   "paraules": 434,
+   "sha256": "cdcdc9fbe4fcf28b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364942",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-458117",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 8, taxa per la prestació de serveis i la realització d'activitats de competència local (BOPG 213)",
+   "data": "2024-11-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309684.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309684.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309684.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per la prestació de serveis i la realització d'activitats de competència local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e4241b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics del concert de l'Escolania de Montserrat (BOPB 0)",
+   "data": "2024-11-28",
+   "url": "http://bop.diba.cat/anunci/3703003",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3703003",
+   "fitxer": "documents/OF-2024-e4241b.md",
+   "pagines": 1,
+   "paraules": 120,
+   "sha256": "19475af4cc90e946",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364942",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics del concert de l'Escolania de Montserrat",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ab0ae3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 15, reguladora de la taxa per la recollida d'escombraries i altres residus urbans (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3714977",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714977",
+   "fitxer": "documents/OF-2024-ab0ae3.md",
+   "pagines": 4,
+   "paraules": 2032,
+   "sha256": "870188df94135cbc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364942",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, reguladora de la taxa per la recollida d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-707488",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3714975",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714975",
+   "fitxer": "documents/OF-2024-707488.md",
+   "pagines": 62,
+   "paraules": 6683,
+   "sha256": "a5bdc68fdcbf0a25",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (62 pàgines). S'ha transcrit el que fa referència a Sant Martí Sarroca (pàg. 12–13, 18–19, 24–25, 27–28, 34–35, 61–62); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "12–13, 18–19, 24–25, 27–28, 34–35, 61–62",
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364942",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-24007c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'esdeveniment Sarrocatast (BOPB 0)",
+   "data": "2025-04-17",
+   "url": "http://bop.diba.cat/anunci/3757518",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3757518",
+   "fitxer": "documents/OF-2025-24007c.md",
+   "pagines": 1,
+   "paraules": 241,
+   "sha256": "c0436937c26dcfd2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364942",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'esdeveniment Sarrocatast",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-56ce7f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 15, taxa per recollida d'escombraries (BOPB 0)",
+   "data": "2025-11-07",
+   "url": "http://bop.diba.cat/anunci/3854696",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3854696",
+   "fitxer": "documents/OF-2025-56ce7f.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "e47ed5ba144f1e5a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4bef74",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-07",
+   "url": "http://bop.diba.cat/anunci/3854698",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3854698",
+   "fitxer": "documents/OF-2025-4bef74.md",
+   "pagines": 2,
+   "paraules": 594,
+   "sha256": "73c9144e8e10d6c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9edd40",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3882160",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882160",
+   "fitxer": "documents/OF-2025-9edd40.md",
+   "pagines": 56,
+   "paraules": 7929,
+   "sha256": "12be7088050c1519",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Sant Martí Sarroca (pàg. 7–8, 13–14, 20–21, 27–30, 54–56); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "7–8, 13–14, 20–21, 27–30, 54–56",
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8e06c0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 15, taxa per recollida d'escombraries (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3881977",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3881977",
+   "fitxer": "documents/OF-2025-8e06c0.md",
+   "pagines": 4,
+   "paraules": 2042,
+   "sha256": "d6d6d609ac3c988c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3b2219",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2026-09-23",
+   "url": "http://bop.diba.cat/anunci/3991012",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3991012",
+   "fitxer": "documents/OF-2026-3b2219.md",
+   "pagines": 2,
+   "paraules": 679,
+   "sha256": "0de88d923bd1000c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-29f246",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, impost sobre instal·lacions, construccions i obres (BOPB 0)",
+   "data": "2026-09-23",
+   "url": "http://bop.diba.cat/anunci/3991221",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3991221",
+   "fitxer": "documents/OF-2026-29f246.md",
+   "pagines": 2,
+   "paraules": 622,
+   "sha256": "b35f7a9d2ac2d49f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre instal·lacions, construccions i obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3ff95d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, impost sobre instal·lacions, construccions i obres (BOPB 0)",
+   "data": "2026-11-26",
+   "url": "http://bop.diba.cat/anunci/4018772",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4018772",
+   "fitxer": "documents/OF-2026-3ff95d.md",
+   "pagines": 10,
+   "paraules": 4997,
+   "sha256": "0bd527e940c6c4b9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre instal·lacions, construccions i obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9dff92",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 13, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2026-11-26",
+   "url": "http://bop.diba.cat/anunci/4018654",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4018654",
+   "fitxer": "documents/OF-2026-9dff92.md",
+   "pagines": 4,
+   "paraules": 2385,
+   "sha256": "776905517422680a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e06ecc",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2026-11-05",
+   "url": "http://bop.diba.cat/anunci/4010448",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4010448",
+   "fitxer": "documents/OF-2026-e06ecc.md",
+   "pagines": 2,
+   "paraules": 693,
+   "sha256": "c84e857615f22287",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444676",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4fff06",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic per l'espectacle Cançó d'amor i de guerra (BOPB 0)",
+   "data": "2026-11-10",
+   "url": "http://bop.diba.cat/anunci/4011939",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011939",
+   "fitxer": "documents/OF-2026-4fff06.md",
+   "pagines": 1,
+   "paraules": 154,
+   "sha256": "4ff4425f26568f5b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444676",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'espectacle Cançó d'amor i de guerra",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

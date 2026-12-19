@@ -1,0 +1,42 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b63100"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43094"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 13/23 (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231120&anyp=2023&num=10201&v=i"
+data: "2023-11-20"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231120&anyp=2023&num=10201&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/14630213"
+pagines: 1
+paraules: 360
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE LA REIAL VILA 
+
+DE MÓRA LA NOVA 
+
+## **AJUNTAMENT DE MORA LA NOVA** 
+
+# **A N U N C I** 
+
+El Ple de l’Ajuntament, en sessió extraordinària celebrada en data 14/11/2023, va acordar aprovar inicialment i amb caràcter definitiu, si durant el tràmit d’informació pública no es formulen reclamacions, el següent expedient de modificació de crèdits que afecta al pressupost municipal de 2023: 
+
+- ➢ Exp. 13/2023MC, de modificació de crèdits, del tipus Suplements de Crèdit, finançat amb baixes de crèdit i romanent de tresoreria 
+
+La qual cosa se sotmet a informació pública, a l’efecte i en compliment del que preveu l’article 177, en relació amb el 169, del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei Reguladora de les Hisendes Locals (TRLRHL), i article 38, en relació amb el 20, del Reial Decret 500/1990, de 20 d’abril, per tal que, en el termini de quinze dies comptats a partir del dia següent al de la inserció d’aquest edicte al BOP (Butlletí Oficial de la Província), els / les interessats / interessades a què es refereix l’article 170.1 de l’esmentat TRLRHL puguin examinar l’expedient de referència, que es troba de manifest a les dependències de la Secretaria General i a la Intervenció Municipal, i presentar, si escau, les reclamacions que considerin oportunes davant el Ple de la Corporació, per algun dels motius que s’expressen a l’article 170.2 de l’esmentada Llei Reguladora de les Hisendes Locals. 
+
+En el cas que no es formulin reclamacions durant el període d’exposició pública, l’esmentat acord plenari es considerarà definitiu de conformitat amb el que disposa l’article 169.1 del TRLRHL. 
+
+Móra la Nova,  a la data de la signatura electrònica 
+
+LA SECRETARIA-INTERVENTORA ACCTAL. M. Remei Nogués Pena 
+
+> C. Major, 88  43770 MÓRA LA NOVA (Ribera d’Ebre)  –  Tel. 977 400 347   Fax 977 414 274   –  CIF  P4309500I wwww.moralanova.cat  –  e-mail: ajuntament@moralanva.cat 
+
+SIGNAT ELECTRÒNICAMENT PER: MARIA REMEI NOGUÉS PENA - DNI ** (SIG) el dia 15/11/2023 a les 12:42:06
+

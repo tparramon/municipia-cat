@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17086",
+  "nom": "Jonquera",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.lajonquera.cat",
+  "slug_portal": "lajonquera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/lajonquera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2006-deb0ca",
+   "titol": "Estatuts de l'organisme autònom de l'Escola de Música de la Jonquera",
+   "data": "2006-02-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060220/BOPG_20060220_048_050.pdf&23c921a307ce74eaddb6fcd7901504a35627097b75dbac871272afa06c1b3f32",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060220/BOPG_20060220_048_050.pdf&23c921a307ce74eaddb6fcd7901504a35627097b75dbac871272afa06c1b3f32 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2006-a9e1d7",
+   "titol": "Estatuts de l'organisme autònom de l'Escola de Música de la Jonquera — Anunci de referència (DOGC 4570)",
+   "data": "2006-02-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/02/20060210/DOGC_20060210_065_065.pdf&afd3660b76d9a23427dc8b39bdc90fc01f4e636669020b39b4a8fded2d8bd651",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/02/20060210/DOGC_20060210_065_065.pdf&afd3660b76d9a23427dc8b39bdc90fc01f4e636669020b39b4a8fded2d8bd651 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2005-723286",
+   "titol": "Estatuts de l'organisme autònom de l'Escola de Música de la Jonquera — Aprovació inicial i creació d'un ens (BOPG 234)",
+   "data": "2005-12-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/12/20051209/BOPG_20051209_024_024.pdf&2bc43d393e96a0dd96f9740bbc99c427faf943fbd86d2f11f9dbd5e144eec1d2",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/12/20051209/BOPG_20051209_024_024.pdf&2bc43d393e96a0dd96f9740bbc99c427faf943fbd86d2f11f9dbd5e144eec1d2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
