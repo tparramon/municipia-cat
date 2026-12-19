@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08902",
+  "nom": "Vilanova del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.vilanovadelvalles.cat",
+  "slug_portal": "vilanovadelvalles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/vilanovadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 33,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2024-16c6c7",
+   "titol": "Ajuntament de Vilanova del Vallès, empleats públics",
+   "data": "2024-07-17",
+   "url": "https://cido.diba.cat/convenis_collectius/17788504",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3653277",
+   "fitxer": "documents/CV-2024-16c6c7.md",
+   "pagines": 23,
+   "paraules": 12597,
+   "sha256": "1a1489f39d70dabc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-a56dd6",
+   "titol": "Ajuntament de Vilanova del Vallès, personal laboral",
+   "data": "2009-07-09",
+   "url": "https://cido.diba.cat/convenis_collectius/8609",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_11_20021119_DOGC_20021119_071_075.pdf",
+   "fitxer": "documents/CV-2009-a56dd6.md",
+   "pagines": 5,
+   "paraules": 6748,
+   "sha256": "a3126e038962f48d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-2de01c",
+   "titol": "Ajuntament de Vilanova del Vallès, personal funcionari",
+   "data": "2009-05-08",
+   "url": "https://cido.diba.cat/convenis_collectius/8615",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_11_20021120_DOGC_20021120_023_027.pdf",
+   "fitxer": "documents/CV-2009-2de01c.md",
+   "pagines": 5,
+   "paraules": 6420,
+   "sha256": "b09d350d97c348bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
