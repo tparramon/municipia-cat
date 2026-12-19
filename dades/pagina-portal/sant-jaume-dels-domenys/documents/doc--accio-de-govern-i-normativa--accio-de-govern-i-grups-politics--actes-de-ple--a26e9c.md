@@ -1,0 +1,390 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a26e9c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43137"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/4313780001/2015/8c1b2275-bca1-4b37-ae75-a920091545ed/ACTA%2031%2008%2015.pdf"
+data: "2015"
+pdf: "https://media.seu-e.cat/acteca/4313780001/2015/8c1b2275-bca1-4b37-ae75-a920091545ed/ACTA%2031%2008%2015.pdf"
+pagines: 8
+paraules: 1457
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE
+SANT JAUME DELS DOMENYS
+
+ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE DE L'AJUNTAMENT DE SANT JAUME
+DELS DOMENYS
+
+Identilicació de la sessió
+
+Caràcter: extraordinari
+
+Dala: 31 d'agost de 2015
+
+Horari: De les 20,15 a 20,30 hores
+Lloc: Sala de sessions de l'Ajuntament
+
+Assistents:
+
+MAGI PALLARÈS MORGADES, alcalde CiU
+XAVIER VOMA I CASANELLÀ, regidor CiU
+MARC PALAU MORGADES, regidor CiU
+
+MARIA JOSEFA ROIG BATET, regidora CiU
+MONTSERRAT OSORIO VICENTE, regidora CiU
+ALBERT CARRERAS CARALT, regidor CilJ
+JOAN IGNASI LOPEZ VILA, regidor ERC
+
+NURIA CASTILLO MARCÓ, regidora ERC
+MARC BARTRA HERNANFEREZ, regidor ERC
+MANUEL CUENCA GUERRERO, regidor PSC
+
+Regidors absents que han excusat la seva assistència: cap
+Regidors absents que no han excusat la seva assistència: SIMO CASALS JANE, regidor ERC
+
+La secretària habilitada: Montserrat Vivas Carol, fa constar que el Ple es constitueix vàlidament
+per existir el quòrum legal establert els articles 46 .c) de la Llei 7/1985, de 2 d'abril, reguladora
+de les bases del règim local: 98.c) del Decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova
+el Text reiós de la Llei municipal i de règim local de Catalunya, 90.1 del RD 2568/1986, de 18
+de novembre, Reglament d'organització, funcionament i règim jurídic de les Entitats Locals.
+
+La sessió ha estat degudament convocada i establert el seguent ordre del dia:
+
+PUNT ÚNIC.- SORTEIG DELS MEMBRES DE LES MESES ELECTORALS PER A
+CELEBRACIÓ DE LES ELECCIONS AL PARLAMENT DE CATALUNYA DE 27 DE
+SETEMBRE DE 2015. (EXPD. 143/2015)
+
+Es comprova l'assistència de membres suficients per a constiluir vàlidament el ple, i l'alcalde
+declara oberta la sessió.
+
+Desenvolupament de la sessió
+
+PUNT ÚNIC.- SORTEIG DELS MEMBRES DE LES MESES ELECTORALS PER A
+CELEBRACIÓ DE LES ELECCIONS AL PARLAMENT DE CATALUNYA DE 27 DE
+SETEMBRE DE 2015 (EXPD. 143/2015)
+
+A li de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la vigent Llei
+Orgànica 5/1985, del règim electoral general, una vegada complertes totes les formalitats legals
+establertes, es procedeix al sorteig públic per a la formació de les meses electorals que es
+constituiran el dia 27/09/2015, per a les eleccions convocades mitjançant Reial Decret
+174/2015, de 3 d'agost, resultant les persones que s'expressen i per als càrrecs que es
+detallen:
+
+———————————————————————————————————————————
+Flaça Joan Roig, núm. 2 Tel. 877867 71 13 / Fax 977 G7 85 98 43713 Sant Jaume dels Domenys
+
+Pàgina 1
+
+<!-- pàgina 2 -->
+
+SECCIÓ: 1
+MESA: A
+TITULARS:
+PRESIDENT: DNI
+ALARCON GRANJA, ESTER 46122604Z
+1r VOCAL: ONI
+CASTIGNANI AMARO, OSCAR 46238700Y
+2n VOCAL: DNI
+FERNANDEZ ANDREU, JUDITH 48135568H
+SUPLENTS:
+DEL PRESIDENT: DNI
+DURO MUNOZ, MARIA DEL MAR 50966824C
+DEL PRESIDENT: DNI
+BATLLE URGELL, CARLA 77787885E
+DEL ir VOCAL: DNI
+CASTELLS SANTACANA, JOSE 38468843D
+DEL 1r VOCAL: DNI
+FIGUERAS BOLET, ORIOL 47636450T
+DEL 2n VOCAL: ONI
+ACOSTA GARCIA, ALEJANDRO 464507235
+DEL 2n VOCAL: ONI
+BUESO GOMEZ, RAMON 39730023F
+
+Plaça Joan Reig, núm. 2 Tel. 977 67 71 13 / Fax 977 67 85 98 43713 Sant Jaume dels Domenys
+
+<!-- pàgina 3 -->
+
+SECCIÓ: 1 - MESA: A
+
+HESERVES ADDICIONALS:
+
+DEL PRESIDENT: ESCOFET ROCA, JESSICA DNI 77789461B
+DEL PRESIDENT: CAIRO BAZA, GISELA DNI 45/794014)V
+DEL PRESIDENT: ENRIQUEZ NIEVAS, FRANCISCO CARLOS DNI 24235706P
+DEL PRESIDENT: DELGADO TORRES, GENOVEVA DNI 373677705
+DEL PRESIDENT: BASSEDA BALLESTER, CECILIA DNI 48025092B
+DEL PRESIDENT: CATASUS LAJAS, MARIA DEL MAR DNI 52209977T
+DEL PRESIDENT: FERNANDEZ SANTANA, MONTSERRAT DNI 46454893E
+DEL 1r VOCAL: BENACH GALOFRE, AURORA DNI 77783262E
+DEL 1r VOCAL: ARDERIU FERRER, PILAR DNI 77300552J
+
+DEL 1r VOCAL: AGUADO MUNOZ CAMACHO, SERGI DNI 44192954H
+DEL ir VOCAL: BENACH PELLICE, PERE DNI 38037874Z
+DEL ir VOCAL: CAPEL MARTINEZ, JUAN DNI 39129568)
+
+DEL 1r VOCAL: CAPEL BANULS, JORGE DNI 350652175
+DEL 1r VOCAL: BENACH TURDIU, PILAR DNI 38460884P
+DEL 2n VOCAL: CODES HERNANDEZ, MARIA MERCEDES DNI 38090580G
+DEL 2n VOCAL: COLL NIN, XAVIER DNI 39710173Y
+DEL 2n VOCAL: CAMAS MONTAGUT, ANGEL i DNI 39640878X
+
+DEL 2n VOCAL: FELIU ANGUERA, JAIME DNI 37676981Z
+
+DEL 2n VOCAL: FERNANDEZ CIVANTOS, JORGE DNI 46557642F
+
+DEL 2n VOCAL: CAMELL PALAU, ARNAU a DNI 77786166M
+DEL 2n VOCAL: ALCARIO DIAZ, ELISABET DNI 46459855Q
+
+————'sSl sà 3làààíàíàííàíàíàíàíàííííàíííàíàíàíàííàííííííl—,lQ5x
+Plaça Joan Roig, núm. 2 Tel. 877 67 71 13/ Fax 977 67 85 98 43713 Sant Jaume dels Domenys
+
+<!-- pàgina 4 -->
+
+SECCIÓ: 1
+MESA: B
+TITULARS:
+PRESIDENT: DNI
+MARTI LOPEZ, ISAAC Tri 84849E
+ir VOCAL: ONI
+GUZMAN MARTIN, CARMEN 37382290E
+2n VOCAL: ONI
+MENDOZA CARO, HUMILDAD 52422137P
+SUPLENTS:
+DEL PRESIDENT: DNI
+JANE SALVADO, DAVID TrrGG163VV
+DEL PRESIDENT: DNI
+LOPEZ GIL, ENCARNACION 38101399J
+DEL 1r VOCAL: DNI
+GALLARDO GARCIA, SERGIÓ Tii872562
+DEL 1r VOCAL: DNI
+MARTIN BERRUETA, DAVID 78940358B
+DEL 2n VOCAL: ONI
+LOPEZ MOLINE, FERE ANTON 7316/7087
+DEL 2n VOCAL: DNI
+MANYER LLAGOSTERA, ANNA MARIA Tfrr84265J
+
+a ——n———————————————É-aÉ——ÉÉÉÉ—aé a ——————-É-É-——————
+Plaça Joan Roig, núm. Z Tel. 977 67 F1 13/ Fax 977 67 85 98 423713 Sant Jaume dels Domenys
+
+<!-- pàgina 5 -->
+
+SECCIÓ: 1 - MESA: B
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: MESA GARRIDO, ESTRELLA DEL MAR
+
+DNI 39705119N
+
+DEL PRESIDENT: MARTINEZ BASSART, NEREA
+
+DNI 38884612F
+
+DEL PRESIDENT: GALLARDO GARCIA, SERGIÓ
+
+DNI 77787256Z
+
+DEL PRESIDENT: MURIEL GODOY, FRANCISCO JAVIER
+
+DNI 456827930
+
+DEL PRESIDENT: MARTIN GARCIA, AMELIA
+
+DNI 38426984X
+
+DEL PRESIDENT: JANE PIQUER, JOSE VICENTE
+
+DNI 39658776Z
+
+DEL PRESIDENT: MARTIN CORTINAS, ALEJANDRO
+
+DNI 48281121G
+
+DEL 1r VOCAL: GOMEZ DE TRAVESEDO AVILA, ALBERTO
+
+DNI 52151872Q
+
+DEL 1r VOCAL: GOMEZ GOMEZ, PEDRO
+
+DNI 38070041 G
+
+DEL 1r VOCAL: GUIXENS FERNANDEZ, RAFAEL
+
+DNI 39656359N
+
+DEL 1r VOCAL: GOMEZ CUSTODIO, LORENA
+
+DNI 79291030YV
+
+DEL 1r VOCAL: MONTSERRAT VALLES, CARME
+
+DNI 77302237L
+
+DEL 1r VOCAL: MONTSERRAT GASCON, INOCENCIO
+
+DNI 07807633F
+
+DEL 1r VOCAL: GABRIEL CANO, JAIME
+
+DNI 46725154X
+
+DEL 2n VOCAL: MIRALLES ZABAY, VICTOR
+
+DNI 47602086
+
+DEL 2n VOCAL: GONZALEZ GONZALEZ, JESUS SEBASTIAN
+
+DNI 44416213Q
+
+DEL 2n VOCAL: MANZANARES MESTRE, POL
+
+DNI 47835862VV
+
+DEL 2n VOCAL: GONZALEZ GARCIA, ANGEL
+
+DNI 46764914A
+
+DEL 2n VOCAL: LAFUENTE LOPEZ, LIDIA
+
+DNI 43692321A
+
+DEL 2n VOCAL: MONTORO RIANO, ROSARIO
+
+DNI 46558928M
+
+DEL 2n VOCAL: MAROTO ALVAREZ, CELIA MARIA
+
+DNI 46578183D
+
+Plaça Joan Roig, núm. 2 Tel. 977 67 71 13 / Fax 977 67 B5 98 43713 Sant Jaume dels Domenys
+
+<!-- pàgina 6 -->
+
+SECCIÓ: 1
+MESA: C
+TITULARS:
+PRESIDENT: DNI
+NARVAEZ CASTRO, VANESA MARIA 77789753G
+1r VOCAL: ONI
+VENTURA TORRAS, MARTA MONTSERRAT 47757924B
+2n VOCAL: DNI
+NUNEZ GARCIA, M AMELIA 39670145H
+SUPLENTS:
+DEL PRESIDENT: DNI
+PALAU GRAU, JORDI dr iG1780A
+DEL PRESIDENT: ONI
+XARTO PONS, MARTA 53312776H
+DEL 1r VOCAL: DNI
+RUFO VAS, ANTONIO JAVIER 38103041E
+DEL 1r VOCAL: DNI
+ROMAN HINOJO, MANUEL 46823688N
+DEL 2n VOCAL: DNI
+PAYA FULLANA, JORDI 46961636Y
+DEL 2n VOCAL: DHI
+PORTELLA PADRO, NURIA 52142914M
+
+———————én ———————————— a ———É a ————————
+Plaça Joan Roig, núm. 8 Tel. 977 67 71 13/ Fax 877 67 85 98 43713 Sant Jaume dels Domenys
+
+<!-- pàgina 7 -->
+
+SECCIÓ: 1 - MESA: C
+
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: ROMERO MEY, FRANCISCA
+
+DNI 52910413V
+
+DEL PRESIDENT: VALLS GAVILAN, JUDIT
+
+DNI 48018286J
+
+DEL PRESIDENT: PEDROS TOSAL, MONTSERRAT
+
+DNI 78079801E
+
+DEL PRESIDENT: TUDELA MIR, JORDI
+
+DNI 37731551M
+
+DEL PRESIDENT: PALAU FARRAN, ROBERTA
+
+DNI 39655012E
+
+DEL PRESIDENT: ROMERO DELGADO, CARLOS DNI 48022963R
+DEL PRESIDENT: URENA FERNANDEZ, JOSEFA DNI 46050306M
+DEL ir VOCAL: ORPI BAHENT, SUSANA DNI 777842678
+DEL 1r VOCAL: PALAU FERRAS, JOSE MANUEL DNI 39658705N
+
+DEL 1r VOCAL: ROIG ZUBERO, LLUIS
+
+DNI 47747945Z
+
+DEL 1r VOCAL: ROMERO PEREZ, MARIA CARMEM
+
+DNI 38076851Y
+
+DEL ir VOCAL: OLIVARES VECIANA, VICTOR DNI 38557871G
+DEL 1r VOCAL: OLIVARES BENACH, ROGER DNI 47767701J
+DEL 1r VOCAL: SADURNI COLL, ESTHER DNI 39690694PF
+
+DEL 2n VOCAL: SABATER BATLLE, PEDRO
+
+DNI 46053648N
+
+DEL 2n VOCAL: VAZQUEZ SANCHEZ, JUAN FRANCISCO
+
+DNI 38436131A
+
+DEL 2n VOCAL: VEGA CONDE, ALEJANDRO
+
+DNI 36983944J
+
+DEL 2n VOCAL: PEREZ MURIANA, ROCIO
+
+DNI 48018636H
+
+DEL 2n VOCAL: ORPI VENDRELL, MARIA MONTSERRAT
+
+DNI 39658875HR
+
+DEL 2n VOCAL: ROMERO VALERO, ANTONIO
+
+DNI 38435892V
+
+DEL 2n VOCAL: VALVERDE GASPAR, MARCELA
+
+DNI 44179003M
+
+Segon. Comunicar aquesta resolució a la Junta Electoral de Zona, miljançant certificat
+
+acreditatiu del mateix.
+
+En no fer ús de la paraula cap regidor, l'alcalde sotmet la proposta a votació que és aprovada
+per unanimitat dels regidors presents amb el segúent resultat:
+
+Vots a favor: 10 corresponent als partits polítics (06 CiU, 03 ERC, 01 PSC).
+
+Abstenció : O
+En contra: O
+
+L'alcalde declara aprovada per unanimitat dels presents el resultat del sorteig dels membres de
+
+les meses electorals anteriorment transcril.
+
+Plaça Joan Roig, núm. 2 Tel. 977 867 71 13 / Fax S7/ 67 85 98 43713 Sant Jaume dels Domenys
+
+<!-- pàgina 8 -->
+
+l no havent-hi més assumptes per tractar, s'aixeca la, sessió essent-les hores —20:30
+del contingut de la qual s'aixeca la present acta que signa l'alcalde i jo, el secretari que en dono
+1 rel
+
+Flaça Joan Roig, núm. € Tel. 97 6r Pl 13/ Fax 977 67 85 98 43713 Sant Jaume dels Domenys
+
