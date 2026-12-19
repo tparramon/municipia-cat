@@ -4,7 +4,7 @@
   "nom": "Olesa de Bonesvalls",
   "comarca": "Alt Penedès",
   "provincia": "Barcelona",
-  "web": "http://www.olesadebonesvalls.cat",
+  "web": "https://www.olesadebonesvalls.cat",
   "slug_portal": "olesadebonesvalls"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/olesadebonesvalls/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 56,
   "amb_text": 36,
@@ -1007,7 +1007,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf (https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf: olesadebonesvalls.net: 6 ",
+   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf (https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf: <urlopen error [SSL: TLSV",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1026,7 +1026,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte1.pdf (https://www.olesadebonesvalls.net/download/edicte1.pdf: olesadebonesvalls.net: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte1.pdf (https://www.olesadebonesvalls.net/download/edicte1.pdf: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1035)>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

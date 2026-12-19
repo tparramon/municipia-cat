@@ -4,7 +4,7 @@
   "nom": "Olesa de Bonesvalls",
   "comarca": "Alt Penedès",
   "provincia": "Barcelona",
-  "web": "http://www.olesadebonesvalls.cat",
+  "web": "https://www.olesadebonesvalls.cat",
   "slug_portal": "olesadebonesvalls"
  },
  "font": {
@@ -50,7 +50,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 15,
@@ -60,7 +60,7 @@
   "documents_text": 15,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 32371,
+  "paraules": 32437,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
@@ -70,26 +70,6 @@
   "pagines_pdf": 92
  },
  "documents": [
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--205032",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08146",
-   "titol": "Atribucions, indemnitzacions i assistències dels càrrecs electes",
-   "url": "https://olesadebonesvalls.webmunicipal.diba.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20230623_Acord_Acord_del_Ple_PROPOSTA_D_ACORD_MODIFICACIO_BASE_50_DE_LES_BEP.pdf?_t=1689002167",
-   "data": null,
-   "pdf": "https://olesadebonesvalls.webmunicipal.diba.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20230623_Acord_Acord_del_Ple_PROPOSTA_D_ACORD_MODIFICACIO_BASE_50_DE_LES_BEP.pdf?_t=1689002167",
-   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1171,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "0a7e4502cb2a32adfe0508726950c887617a6521540e73c31528f39a4c1c875f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--205032.md"
-  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1844a",
    "classe": "document",
@@ -111,24 +91,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1844a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--205032",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08146",
-   "titol": "Projecte d'ordenança general reguladora de la concessió de subvencions",
-   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
+   "titol": "Atribucions, indemnitzacions i assistències dels càrrecs electes",
+   "url": "https://olesadebonesvalls.webmunicipal.diba.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20230623_Acord_Acord_del_Ple_PROPOSTA_D_ACORD_MODIFICACIO_BASE_50_DE_LES_BEP.pdf?_t=1689002167",
    "data": null,
-   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
-   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
+   "pdf": "https://olesadebonesvalls.webmunicipal.diba.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20230623_Acord_Acord_del_Ple_PROPOSTA_D_ACORD_MODIFICACIO_BASE_50_DE_LES_BEP.pdf?_t=1689002167",
+   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 6912,
-   "pagines": 17,
+   "paraules": 1171,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "198100db40be4027131fa7688ed3d95c28eabfc0a13fcc4b0565f8c780c7d987",
+   "sha256": "0a7e4502cb2a32adfe0508726950c887617a6521540e73c31528f39a4c1c875f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--205032.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c84916",
@@ -151,24 +131,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c84916.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--446567",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08146",
-   "titol": "Ordenança municipal reguladora de prestació d'ajudes d'urgència social.",
-   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_APROVACIO_ORDENANcA_MUNICIPAL_REGULADORA_DE_PRESTACIO_D_AJUDES_D_URGENCIA_SOCIAL.pdf",
+   "titol": "Projecte d'ordenança general reguladora de la concessió de subvencions",
+   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
    "data": null,
-   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_APROVACIO_ORDENANcA_MUNICIPAL_REGULADORA_DE_PRESTACIO_D_AJUDES_D_URGENCIA_SOCIAL.pdf",
+   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
    "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 5990,
+   "paraules": 6912,
    "pagines": 17,
    "extraccio": "text-natiu",
-   "sha256": "a34bd209cde3b88b4df4a0f96cf7f53d5a1d92acfdab8f25fad6721a78cebaf2",
+   "sha256": "198100db40be4027131fa7688ed3d95c28eabfc0a13fcc4b0565f8c780c7d987",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--446567.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--028260",
@@ -209,6 +189,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--018be6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--446567",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08146",
+   "titol": "Ordenança municipal reguladora de prestació d'ajudes d'urgència social.",
+   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_APROVACIO_ORDENANcA_MUNICIPAL_REGULADORA_DE_PRESTACIO_D_AJUDES_D_URGENCIA_SOCIAL.pdf",
+   "data": null,
+   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_APROVACIO_ORDENANcA_MUNICIPAL_REGULADORA_DE_PRESTACIO_D_AJUDES_D_URGENCIA_SOCIAL.pdf",
+   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5990,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "a34bd209cde3b88b4df4a0f96cf7f53d5a1d92acfdab8f25fad6721a78cebaf2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--446567.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9cc20f",
@@ -351,24 +351,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--10d732.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86bb4d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef1a6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08146",
-   "titol": "Ple ordinari de 24 de març de 2026",
-   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/Convocatoria_Ple/20260319_Resolucio_DECRETS_ALCALDIA_2026-0070__Decret_de_la_convocatoria_-1.pdf",
+   "titol": "Ple Extraordinari de 22 de desembre de 2026",
+   "url": "https://www.olesadebonesvalls.cat/media/repository/ajuntament/plens/convocatories/20261217_Resolucio_DECRETS_ALCALDIA_2026-0327__Decret_de_la_convocatoria_.pdf",
    "data": "2026",
-   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/Convocatoria_Ple/20260319_Resolucio_DECRETS_ALCALDIA_2026-0070__Decret_de_la_convocatoria_-1.pdf",
-   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal/ple-ordinari-de-24-de-marc-de-2026.html",
+   "pdf": "https://www.olesadebonesvalls.cat/media/repository/ajuntament/plens/convocatories/20261217_Resolucio_DECRETS_ALCALDIA_2026-0327__Decret_de_la_convocatoria_.pdf",
+   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal/ple-extraordinari-de-22-de-desembre-de-2026-.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 378,
+   "paraules": 444,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "d19bc1d85b496af068231b7bf35cae3b2df6fa09c40414cc8a57f84d73b4a42a",
+   "sha256": "edcb4fa5f83ee5d9fa0c69671f2a04b9384f71548775436db0fa7bda642e1682",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86bb4d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef1a6.md"
   }
  ],
  "pendents": 0

@@ -4,7 +4,7 @@
   "nom": "Olesa de Bonesvalls",
   "comarca": "Alt Penedès",
   "provincia": "Barcelona",
-  "web": "http://www.olesadebonesvalls.cat",
+  "web": "https://www.olesadebonesvalls.cat",
   "slug_portal": "olesadebonesvalls"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/olesadebonesvalls/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 256,
   "amb_text": 255,
@@ -2744,25 +2744,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/346898"
   },
   {
-   "id": "PR-2010-3bcb0a",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPB 22)",
-   "data": "2010-01-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100126/B901_20100126_061_061.pdf&86ef930f5b58d2e9b7d67b3d59a09dd407ce55444c41a4d6f5f05f633406e1e2",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_01_20100126_B901_20100126_061_061.pdf",
-   "fitxer": "documents/PR-2010-3bcb0a.md",
-   "pagines": 1,
-   "paraules": 990,
-   "sha256": "ffc86d7e6201c047",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/346898"
-  },
-  {
    "id": "PR-2010-aecec5",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPB 22)",
    "data": "2010-01-26",
@@ -2778,6 +2759,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/346898"
+  },
+  {
+   "id": "PR-2010-3bcb0a",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPB 22)",
+   "data": "2010-01-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100126/B901_20100126_061_061.pdf&86ef930f5b58d2e9b7d67b3d59a09dd407ce55444c41a4d6f5f05f633406e1e2",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_01_20100126_B901_20100126_061_061.pdf",
+   "fitxer": "documents/PR-2010-3bcb0a.md",
+   "pagines": 1,
+   "paraules": 990,
+   "sha256": "ffc86d7e6201c047",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/346898"
   },

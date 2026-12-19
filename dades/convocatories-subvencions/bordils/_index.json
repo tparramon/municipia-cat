@@ -4,7 +4,7 @@
   "nom": "Bordils",
   "comarca": "Gironès",
   "provincia": "Girona",
-  "web": "http://www.bordils.cat",
+  "web": "https://www.bordils.cat/ca",
   "slug_portal": "bordils"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/bordils/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 23,
   "amb_text": 0,
@@ -114,7 +114,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/19908067 (https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807227.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/19908067 (https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807227.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -304,7 +304,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/15049695 (https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701749.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/15049695 (https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701749.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -456,7 +456,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/9681684 (https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200471.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/9681684 (https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200471.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
