@@ -20018,12 +20018,17 @@
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI",
-     "TX-ACTIVITATS",
      "TX-ENSENYAMENT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "28"
+     ]
+    },
     "detall": "PRESTACIO DE SERVEIS DE CEMENTIRI"
    }
   },
@@ -20047,8 +20052,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "definitiva",
     "modificacio": true,
     "detall": "ANUNCI BOP DEFINITIU MODIFICACIO ORDENANÇA IVTM 30112018"
@@ -20072,9 +20078,10 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "UTILITZACIO LOCALS DE TITULARITAT MUNICIPAL"
    }
   },
@@ -20098,8 +20105,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "definitiva",
     "modificacio": true,
     "detall": "ANUNCI DEFINITIU BOP MODIFICACIO ORDENANÇA IBI 18122017"
@@ -20121,12 +20129,21 @@
    "pdf": "https://seu-e.cat/documents/1578882/9342252/RODATGES.pdf/95931577-7d3f-4f77-883b-72a5e9442df9",
    "classificacio": {
     "codis": [
-     "IVTM",
-     "ICIO"
+     "IBI",
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "detall": "RODATGES"
    }
   },
@@ -20146,12 +20163,12 @@
    "pdf": "https://seu-e.cat/documents/1578882/9342252/EXPEDICIO+DE+DOCUMENTS+ADMINISTRATIUS.pdf/a49e041c-df1b-4456-969f-897553f1c761",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS",
-     "TX-GRUA"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "EXPEDICIO DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -20174,8 +20191,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
    }
   },
   {
@@ -20194,12 +20212,12 @@
    "pdf": "https://seu-e.cat/documents/1578882/9342252/GUALS.pdf/c8b21550-2636-49e4-a451-2d31fae6484f",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-GUALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "GUALS"
    }
   },
@@ -20220,12 +20238,12 @@
    "pdf": "https://seu-e.cat/documents/1578882/9342252/MODIFICACIO+ORDENANCES+FISCALS+PER+A+L%27EXERCICI+2013+I+SEG%C3%9CENTS.pdf/dd7de056-9089-4362-a7f9-5ea64c00d2b7",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-EQUIPAMENTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -20251,8 +20269,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "MODIFICACIO ORDENANÇA FISCAL REGUALDORA DE L'IMPOST DE BÉNS IMMOBLES"
@@ -20278,8 +20297,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2014,
     "fase": "modificacio",
     "modificacio": true,
@@ -20305,8 +20325,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "detall": "ORDENANÇA DE LA TAXA PEL SERVEI DE MANTENIMENT I CONSERVACIO DE LES XARXES D'ABASTAMENT D'AIGUA POTABLE ALS NUCLIS DEL MUNICIPI"
    }
   },
@@ -20341,11 +20362,30 @@
    "pdf": "https://seu-e.cat/documents/1578882/9342252/ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+PER+LA+PRESTACIO+DEL+SERVEI+DE+CLAVEGUERAM.pdf/852dc7ed-606c-4e81-b5e4-5880bab85f90",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM"
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LA PRESTACIO DEL SERVEI DE CLAVEGUERAM"
    }
   },

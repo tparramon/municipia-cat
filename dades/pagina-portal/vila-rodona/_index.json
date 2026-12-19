@@ -6864,11 +6864,85 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d45859.md",
    "classificacio": {
     "codis": [
-     "IAE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "20"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "25"
+     ],
+     "CE": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "9",
+      "30"
+     ],
+     "TX-CLAVEGUERAM": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "22"
+     ],
+     "TX-ACTIVITATS": [
+      "6",
+      "23"
+     ],
+     "TX-GUALS": [
+      "28"
+     ],
+     "TX-PARADES": [
+      "10",
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ],
+     "TX-ESPORTS": [
+      "33"
+     ]
+    },
     "detall": "ORDENANCES FISCALS"
    }
   },
@@ -6891,10 +6965,26 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab0973.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "25"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -6928,8 +7018,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -6963,8 +7059,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -6998,8 +7100,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "25"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -7033,8 +7141,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -7068,8 +7182,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -7103,8 +7223,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7138,8 +7264,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -7173,8 +7305,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "23"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7208,8 +7346,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7243,8 +7387,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "44"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7278,8 +7428,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "33"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7313,8 +7469,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7348,8 +7510,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7380,12 +7548,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--678b2f.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "34"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -7419,8 +7592,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "23"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -7454,8 +7633,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -7486,12 +7671,17 @@
    "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2d3f3).",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "34"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -7525,8 +7715,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -7560,8 +7756,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "44"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -7595,8 +7797,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "33"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -7630,8 +7838,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,

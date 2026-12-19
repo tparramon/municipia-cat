@@ -52,10 +52,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18365234",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "18"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "32"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +113,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18365234",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "32"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +174,14 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ESPORTS": [
+      "30"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -157,8 +215,14 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESPORTS": [
+      "30"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -192,8 +256,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 12, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
@@ -226,8 +291,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 12, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
@@ -261,8 +327,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -297,8 +369,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -332,8 +410,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -367,8 +451,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -398,10 +488,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22413837",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "18"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,

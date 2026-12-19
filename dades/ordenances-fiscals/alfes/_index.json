@@ -54,8 +54,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -89,8 +95,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -124,8 +136,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -159,8 +177,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "19"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -194,8 +218,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "19"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -230,8 +260,17 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -265,8 +304,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -301,8 +346,17 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -336,8 +390,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -367,10 +427,23 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18254697",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10",
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -400,10 +473,23 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18254697",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10",
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -435,8 +521,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 22, reglament d'ús d'espais, equipaments i béns municipals",
@@ -469,8 +556,14 @@
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -504,8 +597,14 @@
      "TX-CASAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 22, reglament d'ús d'espais, equipaments i béns municipals i OF núm. 23, taxa de matrimoni civil",

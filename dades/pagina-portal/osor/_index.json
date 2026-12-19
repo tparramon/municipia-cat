@@ -2623,8 +2623,9 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal General de Contribucions Especials"
    }
   },
@@ -2650,8 +2651,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal reguladora de l'IBI"
    }
   },
@@ -2677,8 +2679,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal reguladora de l'IAE"
    }
   },
@@ -2704,8 +2707,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal reguladora de l'IVTM"
    }
   },
@@ -2731,8 +2735,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal reguladora de l'ICIO"
    }
   },
@@ -2758,8 +2763,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal reguladora de l'IVTNU"
    }
   },
@@ -2782,11 +2788,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4c32d.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "detall": "Ordenança Fiscal reguladora de la Taxa RSU"
    }
   },
@@ -2812,8 +2824,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal reguladora de la Taxa Cementiri Municipal"
    }
   },
@@ -2839,8 +2852,9 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal reguladora de la Taxa de Tinença d'animals"
    }
   },
@@ -2863,16 +2877,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d8fbf.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS",
-     "TX-RASES",
-     "TX-ESPORTS",
-     "TX-SERVEIS-SOCIALS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança Fiscal reguladora de les Instal·lacions i Equipaments Municipals"
    }
   },
@@ -2898,8 +2913,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "detall": "Ordenança Fiscal reguladora de la Taxa de Subministrament d’Aigua Potable"
    }
   },
@@ -2922,12 +2943,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09ee57.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "12"
+     ]
+    },
     "detall": "Ordenança Fiscal reguladora de la Taxa per Ocupació del Sòl, Vol i Subsòl de la Via Pública"
    }
   },
@@ -2953,8 +2979,14 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "13"
+     ]
+    },
     "detall": "Ordenança Fiscal reguladora de l'establiment dels preus públics per la prestació de serveis i realització d'activitats a la piscina municipal descoberta del municipi d'Osor"
    }
   },

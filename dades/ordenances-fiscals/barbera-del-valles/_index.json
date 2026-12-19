@@ -53,12 +53,12 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -92,8 +92,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -127,8 +128,9 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -162,8 +164,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -197,8 +200,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -232,8 +236,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -267,8 +272,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -302,8 +308,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -335,8 +342,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -370,8 +378,9 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics de les Llars d'Infants Públiques Municipals",
@@ -401,11 +410,12 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -436,11 +446,12 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -474,8 +485,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -509,8 +521,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -544,8 +557,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "2.13"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -579,8 +598,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -614,8 +634,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "2.13"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -649,8 +675,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -684,8 +711,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "2.7"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -719,8 +752,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -754,8 +788,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -789,8 +824,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -824,8 +860,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -859,8 +896,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -892,8 +930,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -924,11 +963,12 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -962,8 +1002,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 15/12/2025 / Impost sobre béns immobles",
@@ -994,8 +1035,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -1029,8 +1071,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -1064,8 +1107,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "2.7"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -1099,8 +1148,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "2.7"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -1134,8 +1189,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "2.3"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -1169,8 +1230,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -1204,8 +1266,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -1239,8 +1302,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -1274,8 +1338,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -1307,8 +1372,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

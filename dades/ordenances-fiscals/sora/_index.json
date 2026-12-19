@@ -54,8 +54,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,11 +86,55 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18343294",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4",
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "7",
+      "8"
+     ],
+     "TX-AIGUA": [
+      "6",
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "8",
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "9",
+      "10"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +167,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 31/12/2024 / OF núm. 3, impost de vehicles de tracció mecànica",
@@ -156,8 +207,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 31/12/2024 / OF núm. 10, taxa d'utilització de sales d'equipaments municipals",
@@ -190,8 +247,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ANIMALS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 15, taxes pels serveis relacionats amb els animals de companyia",
@@ -224,8 +287,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 14, taxa per la tramitació de llicències, comunicacions i serveis urbanístics",
@@ -258,8 +327,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 14, taxa per la tramitació de llicències, comunicacions i serveis urbanístics",
@@ -292,8 +367,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ANIMALS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 15, taxes pels serveis relacionats amb els animals de companyia",
@@ -322,10 +403,66 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20458224",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-ACTIVITATS": [
+      "13"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-ANIMALS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "5 ordenances fiscals sobre impostos, 9 sobre taxes, Ordenança Fiscal General Reguladora de Contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
@@ -354,10 +491,68 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20458224",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-ACTIVITATS": [
+      "13"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-ANIMALS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "5 ordenances fiscals sobre impostos, 9 sobre taxes, Ordenança Fiscal General Reguladora de Contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
@@ -389,9 +584,15 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 30/12/2025 / OF núm. 2",
@@ -423,9 +624,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 30/12/2025 / OF núm. 1",
@@ -457,9 +664,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 30/12/2025 / OF núm. 1, article 12.6",
@@ -488,10 +701,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20458224",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -525,8 +746,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -560,8 +787,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -591,10 +824,66 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22461439",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-ACTIVITATS": [
+      "13"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-ANIMALS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "detall": "5 ordenances fiscals sobre impostos, 9 sobre taxes, l'Ordenança fiscal general reguladora de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",

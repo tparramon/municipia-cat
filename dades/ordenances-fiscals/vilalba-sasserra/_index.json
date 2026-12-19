@@ -54,10 +54,63 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16315614",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1",
+      "40"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-EQUIPAMENTS": [
+      "41"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -87,10 +140,63 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16315614",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1",
+      "40"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-CEMENTIRI": [
+      "26"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-EQUIPAMENTS": [
+      "41"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -124,8 +230,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -158,9 +270,15 @@
     "codis": [
      "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
     "exercici": 2024,
     "fase": "correccio",
     "detall": "Anunci 08/02/2024",
@@ -189,10 +307,50 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18384038",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -222,10 +380,50 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18384038",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -260,8 +458,17 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 31/12/2024 / OF núm. 1, Impost sobre Béns Immobles i OF núm. 5, Impost sobre Construccions, Instal·lacions i Obres",
@@ -294,8 +501,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 31/12/2024 / OF núm. 1, Impost sobre Béns Immobles",
@@ -324,10 +537,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593437",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -357,10 +606,40 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593437",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -390,10 +669,50 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22488934",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,

@@ -54,8 +54,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -86,11 +87,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18349910",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics",
@@ -120,11 +122,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18349910",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preu públics per la prestació del servei d'atenció domiciliaria (SAD)",
@@ -153,10 +156,55 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18349910",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-URBANISME": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -190,8 +238,9 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -225,8 +274,9 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics dels cursos, tallers i altres activitats formatives de la Regidoria de Joventut",
@@ -256,11 +306,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18349910",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics, activitats adreçades a la gent gran",
@@ -292,9 +343,10 @@
     "codis": [
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Tarifes del Servei d'Atenció Domiciliària prestat per l'empresa SUMAR, Serveis Públics d'Acció Social de Catalunya MP, SL",
@@ -325,8 +377,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -357,11 +410,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20557148",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -392,12 +446,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20557148",
    "classificacio": {
     "codis": [
-     "TX-RASES",
-     "TX-PUBLICITAT"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Tarifes dels serveis prestats per l'empresa C10 Serveis i Manteniments, SL",
@@ -426,10 +480,56 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20557148",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-GUALS": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "12",
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -462,9 +562,10 @@
     "codis": [
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Tarifes del servei d'atenció domiciliària",
@@ -497,8 +598,9 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Tarifes dels serveis complementaris del centre de dia per gent gran Les Teixidores",
@@ -528,11 +630,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20557148",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics per a la prestació del servei de centre de dia Les Teixidores",
@@ -563,8 +666,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -598,8 +702,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

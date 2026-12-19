@@ -125,17 +125,24 @@ cada ajuntament (issue #75):
   `codi`, `nom`, `naturalesa` (`impost`, `taxa`, `preu-public`, `contribucio`,
   `general`), `familia`, `obligatori`, `base_legal` (articles del TRLRHL
   verificats al BOE o la llei que correspongui), `ordre`, `alias` i `exclou`
-  (expressions regulars sobre el títol normalitzat) i, si és un calaix de
-  sastre, `generic: true` (`TX-GENERAL`, `PP-GENERAL`, `TX-OVP-GENERAL`).
+  (expressions regulars sobre el títol o el fragment normalitzat) i, si és un
+  calaix de sastre, `generic: true` (`TX-GENERAL`, `PP-GENERAL`,
+  `TX-OVP-GENERAL`; els dos primers amb `calaix: true`).
 - El classificador és `ingest/municipia/classifica.py` a `municipia-cat-ops`
   i té un mirall fi en JavaScript a `scripts/lib/ooff-classifica.mjs` perquè
   els tests de la CI puguin comprovar el mateix joc d'or sense Python
   (`tests/fixtures/ooff-or.json`, precisió ≥95 % i cobertura ≥85 %). Els dos
   han de donar el mateix resultat.
 - La classificació es desa a **l'entrada del `_index.json`** (`classificacio:
-  {codis, metode, versio_cataleg, confianca, fase, exercici, ...}`), mai al
-  `.md` de transcripció. L'ingest la calcula en escriure cada índex
-  (`ingesta.py`, `portal.py`, `web.py`, `espublico.py`).
+  {codis, metode, versio_cataleg, confianca, contingut, numeros, fase,
+  exercici, ...}`), mai al `.md` de transcripció. L'ingest la calcula en
+  escriure cada índex (`ingesta.py`, `portal.py`, `web.py`, `espublico.py`).
+  El classificador llegeix el **text sencer** (no només el títol): troba
+  mencions numerades i encapçalaments fiscals, resol el número local amb un
+  mapa per municipi (només si és unànime) i decideix `contingut`: `base` (text
+  propi), `annex` (text complet dins d'un anunci), `anunci` (només el cita),
+  `resum` (resum/paquet sense text propi) o `fora` (no és ordenança fiscal).
+  `numeros` guarda el número local per codi (p. ex. `{"IBI": ["1"]}`).
 - **Quan canvia el catàleg o una regla**, s'apuja `versio` a
   `cataleg/ooff.yaml` i es refactoritza tot el corpus des de
   `municipia-cat-ops`:
@@ -153,12 +160,16 @@ cada ajuntament (issue #75):
 - **Vista i matriu (issue #76).** `scripts/indexa-web.mjs` construeix
   `seccio.ooff` a l'`index.json` de cada municipi a partir de la classificació:
   una fila per codi amb l'estat (`publicada`, `dins-anunci`,
-  `nomes-modificacio`, `no-publicada`) i els documents que l'acompanyen, més el
-  `registre` original quan n'hi ha (Balenyà). `TaulaOoff.vue` la pinta a la
-  secció i `Matriu.vue` (ruta `/ordenances-fiscals`) llegeix
-  `web/public/dades/ooff-matriu.json` (INE → codis publicats) i
-  `ooff-cataleg.json`. La matriu només compta codis específics: els genèrics
-  són calaixos de sastre i no diuen quina ordenança és.
+  `nomes-modificacio`, `referenciada`, `no-publicada`), el número local quan
+  consta (`numeros`) i els documents que l'acompanyen, més el `registre`
+  original quan n'hi ha (Balenyà). Els documents `resum` i `fora` no surten a
+  la taula (el `registre` antic sí que conserva les 37 posicions).
+  `TaulaOoff.vue` la pinta a la secció i `Matriu.vue` (ruta
+  `/ordenances-fiscals`) llegeix `web/public/dades/ooff-matriu.json` (INE →
+  codis amb text complet) i `ooff-cataleg.json`. La matriu només compta codis
+  específics i estats amb text (`publicada` o `dins-anunci`): els genèrics són
+  calaixos de sastre i no diuen quina ordenança és, i `referenciada` vol dir
+  que només en tenim la cita en un anunci.
 - El mateix patró (catàleg versionat + classificació a l'índex + refactor amb
   `--tots` + vista estandarditzada + matriu) és el que caldrà estendre a les
   altres seccions quan toqui (issue #77).
@@ -167,9 +178,10 @@ cada ajuntament (issue #75):
 
 | Estat | Significat |
 |---|---|
-| `publicada` | el text complet és un document propi |
-| `dins-anunci` | el text complet és dins d'un anunci de modificacio |
-| `modificada` | només consta la modificacio; el text base no apareix enlloc |
+| `publicada` | el text complet és un document propi (`contingut: base`) |
+| `dins-anunci` | el text complet és dins d'un anunci de modificacio (`contingut: annex`) |
+| `nomes-modificacio` | només consta la modificacio; el text base no apareix enlloc (posició antiga `modificada`) |
+| `referenciada` | un anunci la cita però el document no en porta el text (`contingut: anunci`) |
 | `no-publicada` | no hi ha cap rastre; consta on s'ha buscat i quan |
 | `extret` | el document s'ha transcrit; el text és al fitxer |
 | `sense-text` | no hi ha text llegible: un document oficial que és un stub o un escaneig buit, o una pàgina del portal que només té la descripció de plantilla de l'AOC |

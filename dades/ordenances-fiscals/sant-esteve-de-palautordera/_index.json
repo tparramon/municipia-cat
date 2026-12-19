@@ -58,8 +58,17 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -95,8 +104,17 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -130,8 +148,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Preu públic per la prestació de serveis culturals i temps lliure",
@@ -164,8 +183,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Ordenança general de preus públics",
@@ -198,8 +218,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic, serveis culturals i de temps lliure",
@@ -232,8 +253,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Ordenança general reguladora preus públics",
@@ -267,8 +289,17 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -299,11 +330,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20490396",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "16"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "OF núm. 16, taxa per dret d'examen",
@@ -333,11 +370,26 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20490396",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-AIGUA",
+     "TX-GUALS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -368,11 +420,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20490396",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "16"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 16, taxa per dret d'examen",
@@ -402,11 +460,19 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20490396",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "0",
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -437,11 +503,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22353954",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "detall": "Preus públics per la venda de material associat a la gestió i tractament dels residus",
@@ -474,8 +541,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "detall": "Preus públics per la venda de llibres",
@@ -508,8 +576,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -543,8 +617,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

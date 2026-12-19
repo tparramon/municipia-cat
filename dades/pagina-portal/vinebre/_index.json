@@ -5097,11 +5097,43 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9749a2.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1",
+      "1.1"
+     ],
+     "IAE": [
+      "1.2",
+      "2"
+     ],
+     "IVTM": [
+      "1.3",
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "CE": [
+      "3",
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "4.2"
+     ]
+    },
     "exercici": 2025,
     "detall": "Ordenances_2025"
    }

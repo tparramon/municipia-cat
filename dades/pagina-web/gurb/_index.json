@@ -2267,11 +2267,50 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/ANUNCI_APROVACIO_DEFINITIVA_OOFF_2026_AJ_GURB.pdf",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "10"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Anunci d'informació pública de l'aprovació definitiva de les Ordenances fiscals per a l'exercici 2026 de l'Ajuntament de Gurb"
@@ -2296,9 +2335,10 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "OF00"
    }
   },
@@ -2321,9 +2361,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "OF01"
    }
   },
@@ -2346,9 +2392,15 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "OF02"
    }
   },
@@ -2371,9 +2423,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "OF03"
    }
   },
@@ -2393,12 +2451,17 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF04_IIVTNU__IMPOST_SOBRE_INCREMENT_DELS_VALORS_DELS_TERRENYS_DE_NATURALESA_URBANA.pdf",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "OF04"
    }
   },
@@ -2421,9 +2484,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "OF05"
    }
   },
@@ -2443,13 +2512,17 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF06_TAXA_SERVEI_DE_CEMENTIRI_I_ALTRES_SERVEIS_FUNEBRES.pdf",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-SERVEIS-SOCIALS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "6"
+     ]
+    },
     "detall": "OF06"
    }
   },
@@ -2469,11 +2542,12 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF07_ORDENANcA_SUBMINISTRAMENT_AIGUA_POTABLE___Ord_NO_FISCAL_-_PPCPNT_.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "OF07"
    }
   },
@@ -2496,9 +2570,15 @@
     "codis": [
      "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "detall": "OF08"
    }
   },
@@ -2521,9 +2601,15 @@
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "9"
+     ]
+    },
     "detall": "OF09"
    }
   },
@@ -2546,9 +2632,15 @@
     "codis": [
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "10"
+     ]
+    },
     "detall": "OF10"
    }
   },
@@ -2568,10 +2660,18 @@
    "data": "2026",
    "pdf": "https://www.gurb.cat/media/repository/documents_oficials/ORDENANCES_FISCALS/2026/MODIFICACIO_ORD_10.pdf",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "10"
+     ]
+    },
     "fase": "inicial",
     "modificacio": true,
     "detall": "Anunci informació pública aprovació inicial de la modificació de l'Ordenença Fiscal Núm. 10"
@@ -2595,9 +2695,15 @@
     "codis": [
      "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "11"
+     ]
+    },
     "detall": "OF11"
    }
   },
@@ -2617,12 +2723,17 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF12_TAXA_PER_LLICeNCIA_D_AUTOTAXI.pdf",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "12"
+     ]
+    },
     "detall": "OF12"
    }
   },
@@ -2644,9 +2755,15 @@
     "codis": [
      "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "13"
+     ]
+    },
     "detall": "OF13"
    }
   },
@@ -2666,16 +2783,17 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF14_TAXA_PER_EXPEDICIo_DE_DOCUMENTS_ADMINISTRATIUS.pdf",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
-     "TX-ESTACIONAMENT",
-     "TX-EQUIPAMENTS"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "14"
+     ]
+    },
     "detall": "OF14"
    }
   },
@@ -2696,11 +2814,17 @@
    "pdf": "https://www.gurb.cat/media/repository/documents_oficials/ORDENANCES_FISCALS/2026/OF15_TAXA_AMBIENTAL_D_ACTIVITATS_.pdf",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "15"
+     ]
+    },
     "detall": "OF15"
    }
   },
@@ -2721,15 +2845,21 @@
    "pdf": "https://www.gurb.cat/media/repository/documents_oficials/ORDENANCES_FISCALS/2026/OF16_TAXA_uS_INSTAL.LACIONS_I_EQUIPAMENTS_MUNICIPALS_i_CESSIo_DE_MATERIAL_MUNICIPAL.pdf",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-TAULES",
      "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
     "detall": "OF16"
    }
   },
@@ -2749,12 +2879,17 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF17_TAXA_APROFITAMENT_ESPECIAL_EMPRESES_SUBMINISTRAMENTS_SERVEIS.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ]
+    },
     "detall": "OF17"
    }
   },
@@ -2774,11 +2909,12 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF18_PREU_PUBLIC_SERVEIS_ESPECIALS_OCI_NOCTURN.pdf",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "OF18"
    }
   },
@@ -2798,15 +2934,17 @@
    "pdf": "https://www.gurb.cat/media/repository/ajuntament/ORDENANCES_FISCALS/OF19_TAXA_PER_UTILITZACIO_PRIVATIVA_DEL_SoL__SUBSOL_I_VOLADA_DEL_DOMINI_PUBLIC.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-TAULES",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "OF19"
    }
   },

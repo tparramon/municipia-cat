@@ -609,8 +609,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
     "detall": "anunci publicació text íntegre ordenança fiscal número 14 taxa ús privatiu establiments o locals municipals"
    }
   },
@@ -694,8 +700,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "Ordenança Fiscal Reguladora de la taxa per la prestació de visites guiades i altres serveis"
    }
   },
@@ -834,8 +841,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "Text de l'Ordenança fiscal"
    }
   },
@@ -862,8 +870,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Modificació ordenança fiscal reguladora de la taxa per recollida d'escombraries"
@@ -892,8 +901,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora del preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques"
    }
   },
@@ -920,8 +930,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2024,
     "fase": "modificacio",
     "modificacio": true,
@@ -966,10 +977,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2bbc5d.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Modificació de l'ordenança fiscal"

@@ -4155,9 +4155,15 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
     "detall": "Proposta d'Acord OF 1"
    }
   },
@@ -4182,9 +4188,15 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
     "detall": "Informe jurídic OF 1"
    }
   },
@@ -4209,9 +4221,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Proposta d'Acord OF 3"
    }
   },
@@ -4236,9 +4254,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Informe jurídic OF 3"
    }
   },
@@ -4263,9 +4287,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "Proposta d'Acord OF 5"
    }
   },
@@ -4290,9 +4320,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "Informe jurídic OF 5"
    }
   },
@@ -4315,13 +4351,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00473c.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-ACTIVITATS",
-     "TX-PARADES"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "detall": "Proposta d'Acord OF 7"
    }
   },
@@ -4344,12 +4384,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfdfc6.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "detall": "Informe econòmic OF 7"
    }
   },
@@ -4372,13 +4417,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23e975.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-ACTIVITATS",
-     "TX-EQUIPAMENTS"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "detall": "Informe jurídic OF 7"
    }
   },
@@ -4401,12 +4450,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70a8be.md",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS",
      "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "14"
+     ]
+    },
     "detall": "Proposta d'Acord OF 14"
    }
   },
@@ -4429,14 +4483,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e04a0a.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PARADES",
-     "TX-ESPORTS",
      "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "14"
+     ]
+    },
     "detall": "Informe econòmic OF 14"
    }
   },
@@ -4459,12 +4516,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a04322.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
      "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "14"
+     ]
+    },
     "detall": "Informe jurídic OF 14"
    }
   },
@@ -4490,8 +4552,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Acord de Ple modificació de preus públics núm. 17"

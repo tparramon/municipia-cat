@@ -210,12 +210,11 @@
    "data": "2024",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/INDEX_REGLAMENTS.pdf",
    "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ÍNDEX REGLAMENTS I ORDENANCES"
    }
   },
@@ -239,8 +238,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 1988,
     "detall": "1988-Taxa prestació servei bàscula municipal"
    }
@@ -261,12 +261,11 @@
    "data": "2024",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_1993__REGLAMENT_ESPECIAL_D_HONORS_I_DISTINCIONS.pdf",
    "classificacio": {
-    "codis": [
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 1933,
     "detall": "1933-Reglament especial d'honors i distincions"
    }
@@ -287,12 +286,11 @@
    "data": "1998",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_1998_COMISSIO_LOCAL_SALUT_PUBLICA.pdf",
    "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 1998,
     "detall": "1998-Comissió local salut pública"
    }
@@ -314,12 +312,12 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_1998_REGLAMENT_SERVEI_SUBMINISTRAMENT_AIGUA_OSONA_SUD.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-URBANISME"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "exercici": 1998,
     "detall": "1998-Reglament servei subministramen aigua osona sud"
    }
@@ -344,8 +342,14 @@
      "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "2001"
+     ]
+    },
     "exercici": 2001,
     "detall": "2001-Ordenança reguladora publicitat dinàmica"
    }
@@ -370,8 +374,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2002"
+     ]
+    },
     "exercici": 2002,
     "detall": "2002-Ordenança reguladora recollida residus"
    }
@@ -392,15 +402,11 @@
    "data": "2003",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2003_INSTAL.LACIONS_I_ACTIVITATS_PUBLICITARIES.pdf",
    "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2003,
     "detall": "2003-Instal·lacions i activitats publicitaries"
    }
@@ -422,14 +428,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2004__ORDENANcA_REGULADORA_LLICENCIES_PRIMERA_OCUPACIO_EDIFICIS.pdf",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-URBANISME",
-     "TX-SUBMINISTRAMENTS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "2004"
+     ]
+    },
     "exercici": 2004,
     "detall": "2004-Ordenança reguladora llicencies primera ocupació edificis"
    }
@@ -451,15 +460,12 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2006__REGLAMENT_DADES_PERSONALS_FITXERS.pdf",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-URBANISME",
-     "TX-OVP-MATERIALS",
-     "TX-RASES",
-     "TX-GRUA"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2006,
     "detall": "2006-Reglament dades personals i fitxers"
    }
@@ -480,14 +486,11 @@
    "data": "2010",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2010_REGLAMENT_DEL_CLAVEGUERAM.pdf",
    "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-ACTIVITATS",
-     "TX-PARADES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2010,
     "detall": "2010-Reglament del clavegaram"
    }
@@ -508,12 +511,11 @@
    "data": "2011",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2011_REGALAMENT_REGISTRE_ELECTRONIC.pdf",
    "classificacio": {
-    "codis": [
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2011,
     "detall": "2011-Reglament seu electronica"
    }
@@ -534,13 +536,11 @@
    "data": "2013",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2013_REGLAMENT_FIRA_DE_LA_MERCE.pdf",
    "classificacio": {
-    "codis": [
-     "TX-PARADES",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2013,
     "detall": "2013-Reglament Fira de la Mercè"
    }
@@ -563,8 +563,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2012,
     "detall": "2012-Reglament organic municipal"
    }
@@ -589,8 +590,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "2016"
+     ]
+    },
     "exercici": 2016,
     "detall": "2016-Ordenança de tinença i conducció animals"
    }
@@ -612,11 +619,18 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2016_ORDENANcA_GENERAL_DE_GESTIO_I_RECAPTACIO_INGRESSOS_DE_DRET_PuBLICS_MUNICIPALS.pdf",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "OGGIR",
+     "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "2016"
+     ]
+    },
     "exercici": 2016,
     "detall": "2016-Ordenança general de gestió i recaptació ingressos de dret públic municipal"
    }
@@ -637,12 +651,11 @@
    "data": "2018",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2018_DUPROCIM_CALLDETENES_HOMOLOGACIo_DATA_PUBLIC._signat.pdf",
    "classificacio": {
-    "codis": [
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2018,
     "detall": "2018-Homologació data públic"
    }
@@ -665,8 +678,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2018,
     "detall": "2018-Reglament registre municipal associacions i entitats"
    }
@@ -689,8 +703,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2018,
     "detall": "2018-Reglament registre associacions i entitats del municipi"
    }
@@ -715,8 +730,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "2018"
+     ]
+    },
     "exercici": 2018,
     "detall": "2018-Ordenança reguladora de mercat"
    }
@@ -739,8 +760,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament intern escola educació infantil municipal"
    }
   },
@@ -762,8 +784,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament us servei recarrega vehicles elèctrics"
    }
   },
@@ -785,8 +808,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "2022-Pla de mesures antifrau"
    }
@@ -809,8 +833,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "2022-Ordenança reguladora règim comunicació prèvia d'obres menors"
    }
@@ -835,8 +860,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2022,
     "detall": "2022-Ordenança preu públic servei recarrega ràpida vehicles elèctrics"
    }
@@ -859,8 +885,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "2022-Conveni associació voluntaris protecció civil"
    }
@@ -881,13 +908,11 @@
    "data": "2022",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2022__BASES_REGULADORES_PRESSUPOSTOS_PARTICIPATIUS.pdf",
    "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS",
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2022,
     "detall": "2022-Bases reguladores pressupostos participatius"
    }
@@ -910,8 +935,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2023,
     "detall": "2023-Pla local de Joventut"
    }
@@ -932,12 +958,11 @@
    "data": "2023",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2023-_REGLAMENT_US_CARPA_MUNICIPAL.pdf",
    "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2023,
     "detall": "2023-Reglament ús carpa municipal"
    }
@@ -958,12 +983,11 @@
    "data": "2023",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2023_REGLAMENT_DEL_SERVEI_D_ARXIU_MUNICIPAL.pdf",
    "classificacio": {
-    "codis": [
-     "TX-RASES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2023,
     "detall": "2023-Reglament del servei d'arxiu muicipal"
    }
@@ -985,11 +1009,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/Pag._web/ANY_2024_ORDENANcA_REGULADORA_DELS_USOS_DE_L_AIGUA_EN_SITUACIo_DE_SEQUERA.pdf",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "2024"
+     ]
+    },
     "exercici": 2024,
     "detall": "2024-Ordenança reguladora dels usos de l'aigua en situació de sequera"
    }
@@ -1011,12 +1041,12 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2026/Documentacio/REGLAMENTS/ANY_2025__REGLAMENT_D_uS_DE_LES_INSTAL.LACIONS_ESPORTIVES_MUNICIPALS.pdf",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "PP-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "detall": "2025-Reglament d'ús instal·lacions esportives municipals"
    }
@@ -1037,13 +1067,11 @@
    "data": "2026",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2026/Documents/ANY_2026_ORDENANcA_REGULADROA_DE_CIVISME_I_CONVIVENCIA.pdf",
    "classificacio": {
-    "codis": [
-     "ICIO",
-     "OGGIR"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "2026-Ordenança reguladora de civisme i convivència ciutadania"
    }
@@ -1067,9 +1095,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança fiscal num. 1 (mod.26)"
    }
   },
@@ -1092,9 +1126,15 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Ordenança fiscal num. 2"
    }
   },
@@ -1117,9 +1157,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Ordenança fiscal num. 3"
    }
   },
@@ -1140,12 +1186,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_4.pdf",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Ordenança fiscal num. 4"
    }
   },
@@ -1168,9 +1219,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Ordenança fiscal num. 5"
    }
   },
@@ -1191,15 +1248,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_6.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-SUBMINISTRAMENTS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
     "detall": "Ordenança fiscal num. 6"
    }
   },
@@ -1220,12 +1279,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_7.pdf",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "Ordenança fiscal num. 7"
    }
   },
@@ -1246,13 +1310,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_8.pdf",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
     "detall": "Ordenança fiscal num. 8"
    }
   },
@@ -1273,16 +1341,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_9.pdf",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-GRUA",
-     "TX-ANIMALS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "detall": "Ordenança fiscal num. 9"
    }
   },
@@ -1306,9 +1375,15 @@
      "TX-GUALS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ]
+    },
     "detall": "Ordenança fiscal num. 10"
    }
   },
@@ -1331,9 +1406,15 @@
     "codis": [
      "TX-TAULES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ]
+    },
     "detall": "Ordenança fiscal num. 11"
    }
   },
@@ -1354,14 +1435,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2026/Documents/ORDENANcA_FISCAL_NUM_12.pdf",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-TAULES",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "12"
+     ]
+    },
     "detall": "Ordenança fiscal num. 12 (mod.26)"
    }
   },
@@ -1382,11 +1466,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2026/Documents/ORDENANcA_FISCAL_NUM_13.pdf",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
     "detall": "Ordenança fiscal num. 13 (mod.26)"
    }
   },
@@ -1407,12 +1497,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_14.pdf",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança fiscal num. 14"
    }
   },
@@ -1433,11 +1528,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_15.pdf",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "15"
+     ]
+    },
     "detall": "Ordenança fiscal num. 15"
    }
   },
@@ -1460,9 +1561,15 @@
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenança fiscal num. 16 (mod.2026)"
    }
@@ -1484,14 +1591,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_17.pdf",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PUBLICITAT",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
+     "TX-PUBLICITAT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "17"
+     ]
+    },
     "detall": "Ordenança fiscal num. 17"
    }
   },
@@ -1514,9 +1624,15 @@
     "codis": [
      "TX-GRUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "18"
+     ]
+    },
     "detall": "Ordenança fiscal num. 18"
    }
   },
@@ -1537,12 +1653,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_19.pdf",
    "classificacio": {
     "codis": [
-     "TX-URBANISME",
-     "TX-GUALS"
+     "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "19"
+     ]
+    },
     "detall": "Ordenança fiscal num. 19"
    }
   },
@@ -1563,11 +1684,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_20.pdf",
    "classificacio": {
     "codis": [
-     "TX-EQUIPAMENTS"
+     "TX-OVP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "20"
+     ]
+    },
     "detall": "Ordenança fiscal num. 20"
    }
   },
@@ -1588,13 +1715,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_21.pdf",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-RASES",
-     "TX-EQUIPAMENTS"
+     "TX-RASES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "21"
+     ]
+    },
     "detall": "Ordenança fiscal num. 21"
    }
   },
@@ -1615,13 +1746,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_22.pdf",
    "classificacio": {
     "codis": [
-     "TX-OVP-MATERIALS",
-     "TX-GRUA",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
     "detall": "Ordenança fiscal num. 22"
    }
   },
@@ -1642,14 +1777,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NuM_23.pdf",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-SUBMINISTRAMENTS",
-     "TX-PUBLICITAT",
-     "TX-ESPORTS"
+     "TX-PUBLICITAT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "23"
+     ]
+    },
     "detall": "Ordenança fiscal num. 23"
    }
   },
@@ -1670,12 +1808,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_24.pdf",
    "classificacio": {
     "codis": [
-     "TX-ESTACIONAMENT",
      "TX-ESPECTACLES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "24"
+     ]
+    },
     "detall": "Ordenança fiscal num. 24"
    }
   },
@@ -1696,13 +1839,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_25.pdf",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-RASES",
-     "TX-SERVEIS-SOCIALS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "25"
+     ]
+    },
     "detall": "Ordenança fiscal num. 25"
    }
   },
@@ -1722,10 +1869,13 @@
    "data": "2024",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_26.pdf",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Ordenança fiscal num. 26"
    }
   },
@@ -1748,9 +1898,15 @@
     "codis": [
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "27"
+     ]
+    },
     "detall": "Ordenança fiscal num. 27"
    }
   },
@@ -1770,10 +1926,18 @@
    "data": "2024",
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_28.pdf",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "29"
+     ]
+    },
     "detall": "Ordenança fiscal num. 28"
    }
   },
@@ -1794,13 +1958,17 @@
    "pdf": "https://www.calldetenes.cat/media/repository/noticies/2024/ordenances/ORDENANcA_FISCAL_NUM_29.pdf",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-PUBLICITAT",
      "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "29"
+     ]
+    },
     "detall": "Ordenança fiscal num. 29"
    }
   },

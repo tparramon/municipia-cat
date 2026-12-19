@@ -184,15 +184,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9d022.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-GUALS",
-     "TX-RASES",
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ]
+    },
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -241,8 +251,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "23"
+     ]
+    },
     "fase": "definitiva",
     "detall": "Aprovació definitiva ordenança fiscal IVTNU"
    }
@@ -270,8 +286,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Anunci d'aprovació definitiva modificació ordenança fiscal taxa llar d'infants"
@@ -297,12 +319,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--643753.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-EQUIPAMENTS"
+     "IIVTNU",
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "23"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "exercici": 2023,
     "fase": "definitiva",
     "modificacio": true,
@@ -389,8 +420,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "16"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Anunci d'aprovació definitiva modificacio ordenança fiscal de la taxa pel servei municipal de subministrament d'aigua potable"
@@ -457,9 +494,18 @@
      "TX-DOCUMENTS",
      "TX-GUALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "21"
+     ],
+     "TX-GUALS": [
+      "25"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Anunci d'aprovació definitiva modificació ordenances fiscals num. 21 i 25"
@@ -489,8 +535,17 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Anunci d'aprovació definitiva modificació de les ordenances fiscals de l’IBI i IVTM"

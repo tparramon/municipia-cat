@@ -9095,11 +9095,73 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--700fac.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-ANIMALS": [
+      "5.11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "4.4"
+     ]
+    },
     "exercici": 2026,
     "detall": "https://seu-e.cat/documents/3145881/20118388/Textos+consolidats+ordenances+fiscals+2026/bab45b9e-bc05-48a2-aae0-06ded86357c8"
    }
@@ -9124,11 +9186,73 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6190e.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-ANIMALS": [
+      "5.11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "4.4"
+     ]
+    },
     "exercici": 2025,
     "detall": "https://www.seu-e.cat/documents/3145881/18183349/Textos+consolidats+ordenances+2025/17189892-ec69-4f16-a2bf-78b1fb9457d6"
    }
@@ -9153,11 +9277,73 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f34336.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-ANIMALS": [
+      "5.11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "4.4"
+     ]
+    },
     "exercici": 2024,
     "detall": "https://www.seu-e.cat/documents/3145881/16551457/Textos+consolidats+ordenances+fiscals+2024/eecb9ac8-1772-4d0a-b214-814ea207d64f"
    }
@@ -9182,11 +9368,85 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--907007.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-ACTIVITATS": [
+      "5.2"
+     ],
+     "TX-PARADES": [
+      "4.2"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-ESPORTS": [
+      "5.9"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-ANIMALS": [
+      "5.11"
+     ]
+    },
     "exercici": 2022,
     "detall": "https://www.seu-e.cat/documents/3145881/12656039/Textos+consolidats+ordenances+fiscals+2022/4405ec97-a499-48ea-b9e1-ab8b53517724"
    }
@@ -9211,11 +9471,69 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3a125.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-EQUIPAMENTS": [
+      "4.4"
+     ]
+    },
     "detall": "https://www.seu-e.cat/documents/3145881/12656039/OOFF2023TR.pdf/3ee9387f-9d12-4768-8f15-e6d728b5f5f7"
    }
   },
@@ -9238,12 +9556,19 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b6ed8.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "3.2"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
     "detall": "https://www.seu-e.cat/documents/3145881/12656039/Text+ref%C3%B3s+modificaci%C3%B3+OF+3.2+IIVTMU/88dadd04-c36a-47c1-8b1e-adeb8a981a66"
    }
   },
@@ -9266,11 +9591,81 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--182aeb.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-ACTIVITATS": [
+      "5.2"
+     ],
+     "TX-PARADES": [
+      "4.2"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-ESPORTS": [
+      "5.9"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-ANIMALS": [
+      "5.11"
+     ]
+    },
     "exercici": 2021,
     "detall": "https://www.seu-e.cat/documents/3145881/12656039/Text+refor%C3%A7+ord+fisc+2021.pdf/df6fced2-08b1-478e-8f77-346ed5cb582e"
    }
@@ -9295,11 +9690,85 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ee9e2.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-ACTIVITATS": [
+      "5.2"
+     ],
+     "TX-PARADES": [
+      "4.2"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-ESPORTS": [
+      "5.9"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-ANIMALS": [
+      "5.11"
+     ]
+    },
     "exercici": 2022,
     "detall": "https://www.seu-e.cat/documents/3145881/12656039/Ordenances+Fiscals+2022+signades/07a71409-a9c4-482e-a6bf-519a621579fe"
    }
@@ -9321,8 +9790,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -9350,8 +9820,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -9379,8 +9850,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -9410,8 +9882,9 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "detall": "Taxa per la cessió temporal de quotes de participació en les instal·lacions solars fotovoltaiques municipals",
@@ -9438,8 +9911,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -9466,8 +9940,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -9498,11 +9973,81 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ec1e8.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "3.1"
+     ],
+     "IIVTNU": [
+      "3.2"
+     ],
+     "CE": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "5.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.5"
+     ],
+     "TX-AIGUA": [
+      "5.4"
+     ],
+     "TX-CEMENTIRI": [
+      "5.6"
+     ],
+     "TX-DOCUMENTS": [
+      "5.1"
+     ],
+     "TX-ACTIVITATS": [
+      "5.2"
+     ],
+     "TX-PARADES": [
+      "4.2"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "4.3"
+     ],
+     "TX-ESPORTS": [
+      "5.9"
+     ],
+     "TX-AUTOTAXI": [
+      "5.8"
+     ],
+     "TX-ANIMALS": [
+      "5.11"
+     ]
+    },
     "exercici": 2020,
     "detall": "https://www.seu-e.cat/documents/3145881/12656039/Text+refor%C3%A7+ord+fisc+2020.pdf/7f4725b4-6ad2-462a-b265-aabb6084179a"
    }

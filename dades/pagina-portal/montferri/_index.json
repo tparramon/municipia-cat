@@ -2247,11 +2247,49 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fa51.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "10"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2277,11 +2315,66 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f868af.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "11"
+     ],
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "12",
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "TX-AUTOTAXI": [
+      "18"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
     "exercici": 2003,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/CIDO_bopt_2003_12_20031222_BOPT_20031222_004_027%28autotaxis%29.pdf/2090d72b-bdee-409a-8a9c-dabefd65ec8a"
    }
@@ -2307,10 +2400,18 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
     "exercici": 2020,
+    "fase": "modificacio",
+    "modificacio": true,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-fiscal-n%C3%BAm.-16-Modificaci%C3%B3-2020%28VUEP%29.pdf/5a6eee3c-30b9-4a49-8037-235a264c65b4"
    }
   },
@@ -2334,8 +2435,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2362,8 +2464,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2003,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/CIDO_bopt_2003_12_20031222_BOPT_20031222_004_027%28RCE%29.pdf/4d9c2f7c-9660-4531-b3f9-8f9b892ac4a5"
    }
@@ -2388,8 +2491,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2003,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/CIDO_bopt_2003_12_20031222_BOPT_20031222_004_027%28LLOE%29.pdf/02ba3421-5cad-4eee-96fc-6e8cd6c29c4f"
    }
@@ -2414,8 +2518,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2003,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/CIDO_bopt_2003_12_20031222_BOPT_20031222_004_027%28LLARIIAA%29.pdf/e0cabf6e-5fe3-4886-b351-09ada4db89e5"
    }
@@ -2438,10 +2543,13 @@
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fa51).",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2466,10 +2574,13 @@
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f868af).",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2003,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/CIDO_bopt_2003_12_20031222_BOPT_20031222_004_027%28IIVTNU%29.pdf/57815eea-80f1-422e-a509-eb6612c22972"
    }
@@ -2495,9 +2606,15 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ]
+    },
     "detall": "https://www.seu-e.cat/documents/875077/11667163/sortidor-aigua%28annexSAM%29.pdf/a8e1c472-2435-4777-8218-f2a47f467995"
    }
   },
@@ -2521,8 +2638,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2549,8 +2667,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2577,8 +2696,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2003,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/CIDO_bopt_2003_12_20031222_BOPT_20031222_004_027%28TUPSS%29.pdf/c6ef2e6a-9afd-4f17-8bad-97145983933d"
    }
@@ -2603,8 +2723,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2631,8 +2752,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2660,10 +2782,18 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "exercici": 2020,
+    "fase": "modificacio",
+    "modificacio": true,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-Fiscal-n%C3%BAm.-4-Modificaci%C3%B3-2020%28icio%29.pdf/b062ca0b-ad3f-4ca2-9025-009183d4dd4d"
    }
   },
@@ -2687,8 +2817,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2013,
     "fase": "modificacio",
     "modificacio": true,
@@ -2716,10 +2847,18 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2020,
+    "fase": "modificacio",
+    "modificacio": true,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-Fiscal-n%C3%BAm.-3-Modificaci%C3%B3-2020%28ivtm%29.pdf/db5cbfed-3b23-43a5-b614-9927e1e36aa7"
    }
   },
@@ -2742,13 +2881,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19f511.md",
    "classificacio": {
     "codis": [
-     "IBI",
-     "IAE"
+     "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2020,
+    "fase": "modificacio",
+    "modificacio": true,
     "detall": "https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-Fiscal-n%C3%BAm.-1-Modificaci%C3%B3-2020%28ibi%29.pdf/07cc90c9-7cb5-4458-9395-b9ac37a199d9"
    }
   },

@@ -965,12 +965,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28e2d1.md",
    "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "detall": "CALENDARI TRIBUTS 2027"
    }
@@ -2251,8 +2250,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "TEXT INICIALMENT APROVAT DEL REGLAMENT DEL REGISTRE MUNICIPAL D'ENTITATS I ASSOCIACIONS VEÏNALS D'ALBINYANA"
    }
   },
@@ -2275,12 +2275,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d029db.md",
    "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "TEXT INICIALMENT APROVAT DE L'ORDENANÇA GENERAL DE SUBVENCIONS"
    }
   },
@@ -2304,11 +2303,13 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc2f24.md",
    "classificacio": {
     "codis": [
-     "TX-URBANISME"
+     "TX-URBANISME",
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "fase": "inicial",
     "modificacio": true,
     "detall": "Certificat d'acord “7-. APROVAR PROVISIONALMENT, SI S'ESCAU, MODIFICACIÓ DE L' ORDENANÇA FISCAL DE LA TAXA LLICÈNCIES URBANÍSTIQUES. (EXPEDIENT 1396/20)"
@@ -2337,8 +2338,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "4"
+     ]
+    },
     "exercici": 2022,
     "fase": "inicial",
     "detall": "Certificat d'acord «3. APROVACIÓ PROVISIONAL, SI S’ESCAU DE LA NOVA ORDENANÇA FISCAL NÚM: 04 REGULADORA DE L’IMPOST D’ACTIVITATS ECONÒMIQUES PER ADAPTAR-LA ALS CANVIS LEGALS (EXPEDIENT 100/2022)"
@@ -2367,8 +2374,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "derogacio",
     "detall": "Certificat d'acord «2 APROVACIÓ PROVISIONAL, SI S’ESCAU, DEROGACIÓ DE L'ORDENANÇA FISCAL NÚM: 04 REGULADORA DE L'IMPOST D’ACTIVITATS ECONÒMIQUES PER ADAPTAR-LA ALS CANVIS LEGALS (EXPEDIENT 96/2022)."
@@ -2394,11 +2402,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78346f.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2022,
     "fase": "inicial",
     "detall": "Certificat d'acord «8.-APROVACIÓ INICIAL, SI S’ESCAU, ORDENANÇA FISCAL REGULADORA PER TAXA DRETS D’ EXÀMENS. (EXPEDIENT 373/2022)."
@@ -2427,8 +2436,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2022,
     "fase": "modificacio",
     "modificacio": true,
@@ -2458,8 +2468,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL REGULADORA DE L'IMPOST SOBRE L'INCREMENT DEL VALOR DELS TERRENYS DE NATURALESA URBANA"
    }
   },
@@ -2487,8 +2503,9 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PEL CLAVEGUERAM"
    }
   },
@@ -2516,8 +2533,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADROA PER LA TAXA DE PRSTACIÓ DEL SERVEI DE MENJADOR ESCOLAR"
    }
   },
@@ -2544,8 +2562,9 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA LLICÈNCIES URBANÍSTIQUES"
    }
   },
@@ -2572,8 +2591,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA REGULADORA DE L’IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES (TEXT CONSOLIDAT)"
    }
   },
@@ -2597,11 +2617,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c7cb3.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER DRETS D'EXAMEN"
    }
   },
@@ -2628,8 +2649,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENAÇA FISCAL REGULADORA DE LA TAXA D'ASSISTÈNCIA I ESTADA A LA LLAR D'INFANTS"
    }
   },
@@ -2656,8 +2678,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "4"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NUMERO 04 REGULADORA DE L'IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
@@ -2685,8 +2713,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANCES REGULADORA DE L'IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -2714,8 +2743,9 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA TAXA PER L'EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -2743,8 +2773,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA DE PRESTACIÓ DEL SERVEI DE TRANSPORT"
    }
   },
@@ -2772,8 +2803,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL, INSTAL.LACIONS ESPORTIVES I ALTRES SERVEIS ANÀLEGS"
    }
   },
@@ -2801,8 +2833,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA DEL CEMENTIRI LOCAL, CONDUCCIÓ DE CADÀVERS I ALTRES SERVEIS FÚNEBRES DE CARACTER LOCAL"
    }
   },
@@ -2830,8 +2868,9 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA FISCAL REGULADORA DE LES CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -2858,8 +2897,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "definitiva",
     "modificacio": true,
     "detall": "ANUNCI D’APROVACIÓ DEFINITIVA DE MODIFICACIÓ D’ORDENANÇA FISCAL IMPOST SOBRE BÉNS IMMOBLES"
@@ -2888,8 +2928,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "5"
+     ]
+    },
     "detall": "TEXT ÍNTEGRE DE L'ORDENANÇA FISCAL NÚM. 5 REGULADORA DE L'IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -2916,8 +2962,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "17"
+     ]
+    },
     "detall": "TEXT ÍNTEGRE DE L'ORDENANÇA FISCAL NÚM. 17 REGULADORA DE LA TAXA PER RECOLLIDA D'ESCOMBRARIES"
    }
   },
@@ -2944,8 +2996,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 5 REGULADORA DE L'IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -2973,8 +3031,9 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "detall": "ORDENANÇA REGULADORA DE LES TAXES PER A LA TRAMITACIÓ I L'ATORGAMENT DE LA LLICÈNCIA DE LES ACTIVITATS SOTMESES AL RÈGIM D'INTERVENCIÓ INTEGRAL DE L'ADMINISTRACIÓ AMBIENTAL"
    }
   },
@@ -3015,8 +3074,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "CALENDARI TRIBUTS 2026"
    }
@@ -3256,12 +3316,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d5021.md",
    "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ORDENANÇA FISCAL REGULADORA GENERAL DE SUBVENCIONS"
    }
   },
@@ -3438,11 +3497,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--15b9f8.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "PREU PUBLIC NÚMERO 1: SERVEI DE PODOLOGIA"
    }
   },
@@ -3466,11 +3526,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b661fb.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "PREU PÚBLIC NÚMERO 2: TALLER DE MEMÒRIA"
    }
   },
@@ -3494,11 +3555,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47d8c5.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IIVTNU"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "3"
+     ]
+    },
     "detall": "PREU PÚBLIC NÚMERO 3: GIMNÀSTICA DE MANTENIMENT"
    }
   },
@@ -3525,8 +3592,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "4"
+     ]
+    },
     "detall": "PREU PÚBLIC NÚMERO 4: ADQUISICIÓ DE TIQUETS PER ÀPATS POPULARS"
    }
   },
@@ -3553,8 +3626,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ACORD REGULADOR DEL PREU PÚBLIC PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL, INSTAL·LACIONS ESPORTIVES I ALTRES SERVEIS ANÀLEGS"
    }
   },
@@ -3581,8 +3655,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ACORD REGULADOR DEL PREU PÚBLIC PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL, INSTAL·LACIONS ESPORTIVES I ALTRES SERVEIS ANÀLEGS"
    }
   },
@@ -3624,12 +3699,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba8824.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Informe Jurídic"
    }
   },
@@ -3652,13 +3726,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5098d.md",
    "classificacio": {
-    "codis": [
-     "TX-AIGUA",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Informe d'Intervenció"
    }
   },
@@ -3701,13 +3773,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47ce0c.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Informe-proposta de resolució"
    }
   },
@@ -3730,13 +3800,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51d059.md",
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Certificat d'acord"
    }
   },

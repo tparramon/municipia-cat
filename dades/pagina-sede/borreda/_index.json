@@ -882,8 +882,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "OF 1 ordenança fiscal IBI"
    }
   },
@@ -1079,12 +1085,20 @@
    "classificacio": {
     "codis": [
      "TX-URBANISME",
-     "TX-RASES",
      "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
     "detall": "Anunci BOP ordenances fiscals 10 i 11"
    }
   },

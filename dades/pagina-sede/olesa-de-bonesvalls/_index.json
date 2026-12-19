@@ -4053,8 +4053,9 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
    }
   },
@@ -4081,8 +4082,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 1 REGULADORA DE L’IMPOST SOBRE BÉNS IMMOBLES"
    }
   },
@@ -4109,8 +4116,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 2 REGULADORA DE L’IMPOST SOBRE ACTIVITATS ECONÒMIQUES."
    }
   },
@@ -4137,8 +4150,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 3 REGULADORA DE L’IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -4165,8 +4184,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "ORDENANÇA Nº 4 IMPOST INCREMENT VALORS TERRENYS NATURALESA URBANA"
    }
   },
@@ -4193,9 +4218,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 5 REGULADORA DE L’IMPOST SOBRE INSTAL·LACIONS, CONSTRUCCIONS I OBRES"
    }
   },
@@ -4222,8 +4253,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA Nº6.- REGULADORA DE LA TAXA PER LLICÈNCIES O LA COMPROVACIÓ D’ACTES O ACTUACIONS COMUNICADES EN MATÈRIA D’URBANISME»."
    }
   },
@@ -4250,8 +4287,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
     "detall": "ORDENANÇA Nº7.-REGULADORA DE LA TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
    }
   },
@@ -4278,8 +4321,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 8 REGULADORA DE LES TAXES PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS"
    }
   },
@@ -4306,8 +4355,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
     "detall": "ORDENANÇA Nº 9.- TAXA PER LA PRESTACIO DELS SERVEIS D'INTERVENCIO ADMINISTRATIVA EN L'ACTIVITAT DELS CIUTADANS I LES EMPRESES A TRAVES DEL SOMETIMENT A PREVIA LLICÈNCIA, COMUNICACIO PREVIA O DECLARACIO RESPONSABLE"
    }
   },
@@ -4334,8 +4389,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "10"
+     ]
+    },
     "detall": "ORDENANÇA Nº 10.-TAXA PEL SERVEI DE CLAVEGUERAM"
    }
   },
@@ -4359,12 +4420,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ebafe.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ]
+    },
     "detall": "ORDENANÇA Nº 11 APROFITAMENTS ESPECIALS A FAVOR EMPRESES EXPLOTADORES DE SERVEIS"
    }
   },
@@ -4391,8 +4457,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "12"
+     ]
+    },
     "detall": "ORDENANÇA Nº 12.- TAXA PER L'OCUPACIO DE TERRENYS D'US PUBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA"
    }
   },
@@ -4419,8 +4491,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "14"
+     ]
+    },
     "detall": "ORDENANÇA Nº 14 TAXA PEL SUBMINISTRAMENT D'AIGUA POTABLE"
    }
   },
@@ -4447,8 +4525,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
     "detall": "ORDENANÇA Nº 15.- TAXA PER L'US PARTICULAR DELS SERVEIS DE FOTOIMPRESSIO I TELEIMPRESSIO MUNICIPALS"
    }
   },
@@ -4475,8 +4559,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "16"
+     ]
+    },
     "detall": "ORDENANÇA Nº16.-REGULADORA DE LES CONTRIBUCIONS ESPECIALS"
    }
   },
@@ -4503,8 +4593,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ]
+    },
     "detall": "ORDENANÇA Nº18.-REGULADORA DE LA TAXA PELS SERVEIS D'ESCOLA BRESSOL"
    }
   },
@@ -4531,8 +4627,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
     "detall": "ORDENANÇA Nº17.-REGULADORA DE LA TAXA PER SERVEI PISCINA MUNICIPAL"
    }
   },
@@ -4559,8 +4661,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
     "detall": "ORDENANÇA Nº 20.-TAXA PER A LA UTILITZACIÓ DE LES DEPENDÈNCIES DEL CENTR.._"
    }
   },
@@ -4587,8 +4695,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "21"
+     ]
+    },
     "detall": "ORDENANÇA Nº 21, REGULADORA DEL PREU PÚBLIC PER A LA PRESTACIÓ DE LES ACTIVITATS EXTRAESCOLARS."
    }
   },

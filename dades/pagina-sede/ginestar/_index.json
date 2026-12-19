@@ -731,12 +731,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f4226.md",
    "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2020,
     "fase": "definitiva",
     "modificacio": true,
@@ -1675,8 +1674,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2021
    }
   },
@@ -1703,8 +1708,9 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Reguladora de la taxa pel servei de sanitat preventiva per a animals de companyia"
    }
   },
@@ -1731,8 +1737,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
     "detall": "Ordenança fiscal reguladora de la taxa de l'Escola Bressol"
    }
   },
@@ -1759,8 +1771,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'IIVTNU"
    }
   },
@@ -1787,8 +1800,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'IAE"
    }
   },
@@ -1815,8 +1829,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'ICIO"
    }
   },
@@ -1843,8 +1858,9 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'import sobre vehicles de tracció mecànica"
    }
   },
@@ -1871,8 +1887,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Reguladora de la Taxa per la Recollida d’Escombraries"
    }
   },
@@ -1899,8 +1916,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Reguladora de la Taxa per la Prestació de Serveis a la Piscina Municipal i les Seves Instal·lacions"
    }
   },
@@ -1927,8 +1945,9 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança Fiscal Reguladora de la Taxa per la Prestació dels Serveis d’Intervenció Administrativa en l’activitat dels Ciutadans i les Empreses"
    }
   },
@@ -1955,8 +1974,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'impost sobre construccions, instal·lacions i obres"
    }
   },
@@ -1981,8 +2001,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Edicte"
    }
   },
@@ -4838,12 +4859,14 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "IAE",
-     "IVTM"
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Annex de Beneficis Fiscals en Tributs Locals"
    }
   },
@@ -5079,13 +5102,13 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "IAE",
      "IVTM",
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Annex de Beneficis Fiscals en Tributs Locals"
    }
   },

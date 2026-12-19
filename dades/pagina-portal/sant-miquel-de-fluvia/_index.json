@@ -2210,12 +2210,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c1d7c.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS",
-     "TX-URBANISME"
+     "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2027,
     "detall": "Expedient ordenances fiscals 2027"
    }

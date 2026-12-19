@@ -2229,13 +2229,17 @@
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-OVP-MATERIALS",
-     "TX-RASES"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "exercici": 2024,
     "fase": "modificacio",
     "modificacio": true,

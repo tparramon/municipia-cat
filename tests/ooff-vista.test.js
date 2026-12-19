@@ -63,9 +63,68 @@ test('la vista ordena per codi, marca estats i ignora els genèrics si hi ha esp
   assert.equal(perCodi.get('TX-GENERAL').estat, 'publicada')
   // El document d6 te IBI específic: no ha de comptar també com a genèric.
   assert.equal(perCodi.get('TX-GENERAL').n, 1)
-  assert.deepEqual(codisPublicats(vista, cataleg), ['IBI'])
+  assert.deepEqual(codisPublicats(vista, cataleg), ['IBI', 'TX-AIGUA'])
   const matriu = construeixMatriu({ '00001': vista }, cataleg)
-  assert.deepEqual(matriu.municipis['00001'], [matriu.codis.indexOf('IBI')])
+  assert.deepEqual(
+    matriu.municipis['00001'],
+    [matriu.codis.indexOf('IBI'), matriu.codis.indexOf('TX-AIGUA')]
+  )
+})
+
+test('contingut v2 decideix l\'estat, els números locals i la matriu', () => {
+  const docs = [
+    {
+      id: 'b1',
+      titol: 'IBI text',
+      estat: 'extret',
+      classificacio: { codis: ['IBI'], contingut: 'base', numeros: { IBI: ['1'] } },
+    },
+    {
+      id: 'b2',
+      titol: 'IBI modificació',
+      estat: 'extret',
+      classificacio: { codis: ['IBI'], contingut: 'annex', numeros: { IBI: ['1'] } },
+    },
+    {
+      id: 'b3',
+      titol: 'Anunci IVTM',
+      estat: 'extret',
+      classificacio: { codis: ['IVTM'], contingut: 'anunci', numeros: { IVTM: ['4'] } },
+    },
+    {
+      id: 'b4',
+      titol: 'Resum anual',
+      estat: 'extret',
+      classificacio: { codis: ['IBI'], contingut: 'resum' },
+    },
+    {
+      id: 'b5',
+      titol: 'Ordenança de soroll',
+      estat: 'extret',
+      classificacio: { codis: ['IBI'], contingut: 'fora' },
+    },
+    {
+      id: 'b6',
+      titol: 'Aigua dins anunci',
+      estat: 'extret',
+      classificacio: { codis: ['TX-AIGUA'], contingut: 'annex' },
+    },
+  ]
+  const vista = construeixVistaOoff(docs, cataleg)
+  const perCodi = new Map(vista.entrades.map((e) => [e.codi, e]))
+  assert.equal(perCodi.get('IBI').estat, 'publicada')
+  assert.equal(perCodi.get('IBI').n, 2)
+  assert.deepEqual(perCodi.get('IBI').numeros, ['1'])
+  assert.equal(perCodi.get('IVTM').estat, 'referenciada')
+  assert.deepEqual(perCodi.get('IVTM').numeros, ['4'])
+  assert.equal(perCodi.get('TX-AIGUA').estat, 'dins-anunci')
+  assert.equal(vista.resum.referenciades, 1)
+  assert.deepEqual(codisPublicats(vista, cataleg), ['IBI', 'TX-AIGUA'])
+  const matriu = construeixMatriu({ '00001': vista }, cataleg)
+  assert.deepEqual(
+    matriu.municipis['00001'],
+    [matriu.codis.indexOf('IBI'), matriu.codis.indexOf('TX-AIGUA')]
+  )
 })
 
 test('el registre original de Balenyà conserva les 37 posicions', () => {
