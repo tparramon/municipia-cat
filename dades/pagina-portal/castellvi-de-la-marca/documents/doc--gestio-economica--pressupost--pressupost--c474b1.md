@@ -1,0 +1,63 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--c474b1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08065"
+titol: "Annex inversions"
+url: "https://seu-e.cat/documents/3277001/16947246/6.+ANNEX+INVERSIONS.pdf/08dcae00-bf7d-4234-b3ef-f0ad58d227a8"
+pdf: "https://seu-e.cat/documents/3277001/16947246/6.+ANNEX+INVERSIONS.pdf/08dcae00-bf7d-4234-b3ef-f0ad58d227a8"
+pagines: 2
+paraules: 298
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ANEXOS: **7. ANNEX INVERSIONS** 
+
+ALTRES DADES 
+
+SIGNATURES 
+
+Codi per a validació: **JC7KQ-S7UPA-Q03PI** Data d'emissió: **26 de Gener de 2024 a les 9:28:27 Pàgina 1 de 2** 
+
+|MOBILIARI CASA CONSISTORIAL<br>500,00 €|1A FASE CASA CONSISTORIAL<br>26.031,44 €|**INVERSIÓ**<br>**COST TOTAL**|160<br>62203 CLAVEGUERAM C/MEDITERRANI|171<br>62903 PARC DE LA FASSINA|320<br>62204 INSONORITZACIO AULA MUSICA|153<br>60903 MILLORA INFRAESTRUCTURES VIAR<br>1531<br>62100 CONSERVACIO LLERES TRAMS URB|342<br>62901 MILLORES PISCINA MUNICIPAL I CA|342<br>60900 PISTES PÀDEL|920<br>62201 MOBILIARI CASA CONSISTORIAL|920<br>62200 1A FASE CASA CONSISTORIAL|**CAPÍTOL 6.**|**ANNEX D'INVERSI**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|||**PRÉSTEC**||||IES ACCES NUCLIS RUR<br>ANS|MP DE FUTBOL||||**INVERSIONS REALS**|**ONS AL PRESSUPOS**|
+|500,00 €|26.031,44 €|**FONS PROPIS**||||ALS||||||**T DE L’EXERCICI**|
+|||**SUBVENCIONS**<br>**DIPUTACIÓ**<br>**BARCELONA**||||||||||**2024**|
+|1||**SUBVENCIONS**<br>**GENERALITAT**|100.000,00 €|550.000,00 €|3.886,56 €|9.700,00 €<br>10.057,40 €|2.199,70 €|1.700,00 €|500,00 €|26.031,44 €|**704.075,10 €**||
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+ANEXOS: **7. ANNEX INVERSIONS** 
+
+SIGNATURES 
+
+ESTAT 
+
+**NO REQUEREIX SIGNATURES** 
+
+ALTRES DADES 
+
+Codi per a validació: **JC7KQ-S7UPA-Q03PI** Data d'emissió: **26 de Gener de 2024 a les 9:28:27 Pàgina 2 de 2** 
+
+|CLAVEGUERAM C/MEDITERRANI|PARC DE LA FASSINA|INSONORITZACIO AULA MUSICA|URBANS|CONSERVACIO LLERES TRAMS|VIARIES ACCES NUCLIS RURALS|MILLORA INFRAESTRUCTURES|CAMP DE FUTBOL|MILLORES PISCINA MUNICIPAL I|PISTES PÀDEL|
+|---|---|---|---|---|---|---|---|---|---|
+|100.000,00 €|550.000,00 €|3.886,56 €|10.057,40 €||9.700,00 €||2.199,70 €||1.700,00 €|
+|||3.886,56 €|||9.700,00 €||2.199,70 €||1.700,00 €|
+|100.000,00 €|550.000,00 €||10.057,40 €|||||||
+

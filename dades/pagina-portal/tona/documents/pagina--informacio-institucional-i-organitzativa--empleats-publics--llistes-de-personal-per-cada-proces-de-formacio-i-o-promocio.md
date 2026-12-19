@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 2079
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 D’acord amb l’article 9.1.g de la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern, la informació relativa a l’organització institucional i l’estructura administrativa que l’Administració ha de fer pública inclou les llistes que eventualment es creïn per accedir als processos de formació i promoció.
 

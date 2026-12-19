@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08292",
+  "nom": "Vallbona d'Anoia",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.vallbonadanoia.cat",
+  "slug_portal": "vallbonadanoia"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/vallbonadanoia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2010-5b1f0d",
+   "titol": "Ajuntament de Vallbona d´Anoia, empleats públics",
+   "data": "2010-01-19",
+   "url": "https://cido.diba.cat/convenis_collectius/15299",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_01_20100119_BOPB_20100119_020_030.pdf",
+   "fitxer": "documents/CV-2010-5b1f0d.md",
+   "pagines": 11,
+   "paraules": 14648,
+   "sha256": "6a24ff3b4bebce44",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

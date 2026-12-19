@@ -1,0 +1,396 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b4a760"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43019"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/4301920002/2012/15fa61df-1004-49a1-9363-906cca02f01f/2012-10-29.PLE.pdf"
+data: "2012-10-29"
+pdf: "https://media.seu-e.cat/acteca/4301920002/2012/15fa61df-1004-49a1-9363-906cca02f01f/2012-10-29.PLE.pdf"
+pagines: 4
+paraules: 931
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n 01430192 (Art. 8, R.D. 382/86)
+
+IDENTIFICACIÓ DE LA SESSIÓ
+
+Núm.: 12/2012
+
+Dia: 29 d'octubre de 2012
+
+Òrgan: Ple
+
+Hora: De 09,00 a 9:16 hores
+Lloc: Ajuntament d'Ascó
+Caràcter: Extraordinària
+
+Convocatòria: Primera
+
+ASSISTENTS.
+
+Alcalde-President Acctal.:
+
+Sr. Josep Martínez Costa
+
+Regidors:
+
+Sra. Angelines Gironés Sanz
+
+Sr. Pau Daniel Serrano de Yzaguirre
+Sr. Pablo Mesa Hernàndez
+
+Sr. Antonio Casanova Castelló
+
+Sr. Vicente Biarnés Biarnés
+
+Sra. Maria Teresa Faura Clua
+
+Sr. Salvador Florido Florido
+
+Secretària:
+
+Sra. Lidia Martorell Domingo
+
+AJUNTAMENT D'ASCÓ (Ribera d'Ebre)
+
+No assisteixen, però justifiquen la seva absència, l'Alcalde Sr. Rafael Vidal Ibars i el Regidor Sr.
+Antonio Casanova Castelló.
+
+ORDRE DEL DIA PREVIST.
+
+1.- Sorteig dels Presidents i Vocals de les Meses Electorals per a les Eleccions al Parlament de
+Catalunya a celebrar el 25 de novembre de 2012.
+
+DESENVOLUPAMENT DE LA SESSIÓ.
+
+1.- SORTEIG DELS PRESIDENTS I VOCALS DE LES MESES ELECTORALS PER A LES
+
+ELECCIONS AL PARLAMENT DE CATALUNYA A CELEBRAR EL 25 DE NOVEMBRE DE
+
+2012.
+
+A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la vigent Llei
+Orgànica 5/1985, del règim electoral general, una vegada complertes totes les formalitats legals
+establertes, es procedeix al sorteig públic per a la formació de la mesa electoral que es
+constituirà el dia 25 de novembre de 2012, per a les eleccions convocades mitjançant Decret
+104/2012, resultant les persones que s'expressen i per als càrrecs que es detallen:
+
+SECCIÓ: 1
+
+MESA: A
+
+1
+
+C/ Hospital, n 2 - 43791 ASCÓ
+
+- Tel. 977 405006 -
+
+Fax 977 4061 10 - E-mail: aj.asco Galtanet.org
+
+<!-- pàgina 2 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n. 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+TITULARS:
+
+(Ribera d'Ebre)
+
+PRESIDENT: FAIGET ANGOSTO, MARIA LUISA
+
+DNI 39880171B
+
+1R VOCAL: BRET SOLE, JAUME
+
+DNI 39910537V
+
+2N VOCAL: ALCOBER GIMENO, PEDRO
+
+DNI 39902353R
+
+SUPLENTS:
+
+DEL PRESIDENT: GREGORIO FERRÚS, CRISTINA
+
+DNI 77834937Q
+
+DEL PRESIDENT: FERRÚS SERRA, JAUME
+
+DNI 39887120Z
+
+DEL 1R VOCAL: BIARNÉS SANZ, JOSEP MIQUEL
+
+DNI 78577297M
+
+DEL 1R VOCAL: BIARNÉS RIBES, FORTUNATA
+
+DNI /78/5712N
+
+DEL 2N VOCAL: GRAU HERNANDEZ, JOSEFA LUISA
+
+DNI 39850027C
+
+DEL 2N VOCAL: BURRULL BAUSTISTA, MARIA ISABEL
+
+DNI 35082533N
+
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: ALBERTON RIBES, MIQUEL ANGEL
+
+DNI 39693886A
+
+DEL PRESIDENT: FAIGET TARRAGO, SEBASTIAN
+
+DNI 39823747Y
+
+DEL PRESIDENT: FLORIDO TOMAS, INES
+
+DNI 47626382Y
+
+DEL PRESIDENT: BIARNES MUNUERA, MARTA
+
+DNI 47855887V
+
+DEL PRESIDENT: BIARNES ANGUERA, ADA
+
+DNI 39918945F
+
+DEL PRESIDENT: FONOLLOSA BORRELL, EUDALD
+
+DNI 78087802L
+
+DEL PRESIDENT: BRET GALI, VERONICA MONTSERRAT
+
+DNI 47765801E
+
+DEL 1r VOCAL: CENTENO RUBIO, SHEILA
+
+DNI 4698161 9VV
+
+DEL 1r VOCAL: GARCIA JORNET, MARC
+
+DNI 77834067C
+
+DEL 1r VOCAL: BAGUENA ALPUENTE, MARIA AMPARO
+
+DNI 18407568R
+
+DEL 1r VOCAL: BARRAGAN ESTEBAN, JUAN JESUS
+
+DNI 77834851E
+
+DEL 1r VOCAL: BRET GALI, M DELS ANGELS
+
+DNI 47766572B
+
+DEL 1r VOCAL: DOMENECH JORNET, MIGUEL
+
+DNI 78579607S
+
+DEL 1r VOCAL: CARO REYES, VANESSA
+
+DNI 46716115X
+
+DEL 2n VOCAL: CARMONA SANTIAGO, ANA
+
+DNI 46035486C
+
+DEL 2n VOCAL: GARCIA LOSILLA, JULIANA
+
+DNI 39830806G
+
+DEL 2n VOCAL: ANGUERA BARGALLO, MERCE
+
+DNI 77832529T
+
+DEL 2n VOCAL: CUENDA GARCIA, CONCEPCION
+
+DNI 08748597H
+
+DEL 2n VOCAL: CABALLE AGUT, LUIS
+
+DNI 77882560Y
+
+DEL 2n VOCAL: BARRAGAN TRIVINO, FRANCISCO
+
+DNI 39839738N
+
+2
+
+C/ Hospital, n" 2 - 43791 ASCÓ - Tel. 977 405006 - Fax 977406110 - E-mail: aj.asco Caltanet.org
+
+<!-- pàgina 3 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, ne 01430192 (Art. 8, R.D. 382/86)
+
+ts AJUNTAMENT D'ASCÓ
+
+(Ribera d'Ebre)
+
+(DEL 2n VOCAL: GUILLEN BANEGAS, MARIA ROSA
+
+DNI 39824841L
+
+SECCIÓ: 1
+MESA: B
+
+TITULARS:
+
+PRESIDENT: LLOP DOMENECH, ROSA MARIA
+
+DNI 39862115X
+
+1R VOCAL: RODRIGUEZ MELERO, MANUELA
+
+DNI 40915766P
+
+2N VOCAL: NICOLAS GOMEZ, MERCEDES
+
+DNI 39892143T
+
+SUPLENTS:
+
+DEL PRESIDENT: SERRA MENDEZ, EVA
+
+DNI 39905034B
+
+DEL PRESIDENT: SUNE BLANCH, MARC
+
+DNI 47822550F
+
+DEL 1R VOCAL: MARTINEZ LOSILLA, FRANCISCO
+
+DNI 39650173J
+
+DEL 1R VOCAL: MONTORNÉS SERRANO, JOSE MARIA
+
+DNI 77875705M
+
+DEL 2N VOCAL: TORREBLANCA MOLINE, JOEL
+
+DNI 39887666P
+
+DEL 2N VOCAL: RADUA SERRANO, NURIA
+
+DNI 78579639R
+
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: PALLARES POVILL, MARIA TERESA
+
+DNI 40919629F
+
+DEL PRESIDENT: SERRA MONTANA, XAVIER
+
+DNI 7//834843Z
+
+DEL PRESIDENT: SALVADOR RUBIO, ENRIC
+
+DNI 35054589J
+
+DEL PRESIDENT: VILANOVA BAIGES, MERITXELL
+
+DNI 77834910N
+
+DEL PRESIDENT: MARTIN MACIAS, ALMUDENA
+
+DNI 39923403A
+
+DEL PRESIDENT: MONTE PUJOL, MARIA DOLORES
+
+DNI 78577341A
+
+DEL PRESIDENT: VALLES LLOP, MERCEDES
+
+DNI 78577303B
+
+DEL 1r VOCAL: MONTANA MARTINEZ, NEUS
+
+DNI 77834884D
+
+DEL 1r VOCAL: MORENO CARMONA, CATALINA
+
+DNI 39923075C
+
+DEL 1r VOCAL: RODRIGUEZ CARBONELL, JUAN JOSE
+
+DNI 79290318A
+
+DEL 1r VOCAL: MORCILLO AIBAR, FRANCISCA
+
+DNI 78577326B
+
+DEL 1r VOCAL: ROCAMORA JORNET, JOSEFA CELESTINA
+
+DNI 39848427F
+
+DEL 1r VOCAL: PUBILL AMBROS, AINA
+
+DNI 47856487L
+
+DEL 1r VOCAL: PUBILL AMBROS, AINA
+
+DNI 47856487L
+
+DEL 2n VOCAL: ROIGE SERRA, FRANCISCO JAVIER
+
+DNI 39855327F
+
+DEL 2n VOCAL: MONREAL CALAF, FRANCISCA
+
+DNI 37359931L
+
+DEL 2n VOCAL: ORTEGA RAMIREZ, MARIANO
+
+DNI 18406516F
+
+3
+
+C/ Hospital, n" 2 - 43791 ASCÓ - Tel. 977 405006 - Fax977406110 -
+
+E-mail: aj.asco CG altanet.org
+
+<!-- pàgina 4 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n. 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+(Ribera d'Ebre)
+
+DEL 2n VOCAL: RIBES JORNET, MIQUEL ANGEL
+
+DNI 77834846V
+
+DEL 2n VOCAL: MORCILLO FAURA, CRISTINA
+
+DNI 39922816Z
+
+DEL 2n VOCAL: NAVARRETE ROMERO, RAFAEL
+
+DNI 35081316Z
+
+DEL 2n VOCAL: VILANOVA FRANQUET, JOAN FRANCESC
+
+DNI 39840815P
+
+SEGON.- Comunicar aquest acord a la Junta Electoral de Zona, mitjançant certificat acreditatiu
+
+del mateix.
+
+El President aixeca la sessió, de la qual, com a Secretària, estenc aquesta acta.
+
+Vist i Plau
+L'ALCALDE
+
+4
+
+C/ Hospital, n" 2 - 43791 ASCÓ - Tel. 977 405006 - Fax 977406110 - E-mail: aj.asco Galtanet.org
+

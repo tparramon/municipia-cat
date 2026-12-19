@@ -4,7 +4,7 @@
   "nom": "Golmés",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://golmes.cat",
+  "web": "https://www.golmes.cat",
   "slug_portal": "golmes"
  },
  "font": {
@@ -41,7 +41,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 33,
@@ -81,25 +81,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b89e4c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f71b67",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25099",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://golmes.eadministracio.cat/preview-document/c81b1684-a668-440b-a135-0706a8be67a3",
-   "data": null,
-   "dins_de": "https://golmes.eadministracio.cat/transparency/3afe2ee3-d6ce-4085-9880-5e925c5afe37/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 359,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "f50cf6f5079f3fd30632fe23e0ca3af0e828f27d96ffdb6feda23ada2e88f8d0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f71b67.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dc2268",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -117,6 +98,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dc2268.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f71b67",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25099",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://golmes.eadministracio.cat/preview-document/c81b1684-a668-440b-a135-0706a8be67a3",
+   "data": null,
+   "dins_de": "https://golmes.eadministracio.cat/transparency/3afe2ee3-d6ce-4085-9880-5e925c5afe37/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 359,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f50cf6f5079f3fd30632fe23e0ca3af0e828f27d96ffdb6feda23ada2e88f8d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f71b67.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de135b",
@@ -137,25 +137,6 @@
    "avisos": "4 de 31 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de135b.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--6e98be",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25099",
-   "titol": "ANNEX_PMAS0001_PMAS0001_100063875_2026_13_ca.pdf",
-   "url": "https://golmes.eadministracio.cat/preview-document/e2a9d0c7-4c83-4bb3-85e0-cb6737765292",
-   "data": null,
-   "dins_de": "https://golmes.eadministracio.cat/transparency/36606e0e-37b6-485b-8f49-b2955406b67d/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 46820,
-   "pagines": 142,
-   "extraccio": "text-natiu",
-   "sha256": "4149897771e3d15a41aa8c043b627b4e6dc41cc6f3f17499999086c5c3365cd6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6e98be.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--56ccef",
@@ -540,23 +521,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--229aab.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c5c71f",
+   "id": "doc--gestio-economica--pressupost--pressupost--6e98be",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25099",
-   "titol": "ACTA DE JUNTA DE GOVERN 2026-0014 [Acta JGL 14/2026, de 21 de juliol]",
-   "url": "https://golmes.eadministracio.cat/preview-document/6169ffe6-4270-4b5e-9ea9-1ab50c4d072c",
+   "titol": "ANNEX_PMAS0001_PMAS0001_100063875_2026_13_ca.pdf",
+   "url": "https://golmes.eadministracio.cat/preview-document/e2a9d0c7-4c83-4bb3-85e0-cb6737765292",
    "data": null,
-   "dins_de": "https://golmes.eadministracio.cat/transparency/6dddf0a5-0497-4305-bfe4-3d3de6b52d7f/",
+   "dins_de": "https://golmes.eadministracio.cat/transparency/36606e0e-37b6-485b-8f49-b2955406b67d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4916,
-   "pagines": 15,
+   "paraules": 46820,
+   "pagines": 142,
    "extraccio": "text-natiu",
-   "sha256": "5e87a36c6ed7d54d5046f02585a9f35c77f34799cd6592692125b30c392baf1c",
+   "sha256": "4149897771e3d15a41aa8c043b627b4e6dc41cc6f3f17499999086c5c3365cd6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c5c71f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6e98be.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--525171",
@@ -692,6 +673,25 @@
    "avisos": "2 de 17 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f958bd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c5c71f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25099",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0014 [Acta JGL 14/2026, de 21 de juliol]",
+   "url": "https://golmes.eadministracio.cat/preview-document/6169ffe6-4270-4b5e-9ea9-1ab50c4d072c",
+   "data": null,
+   "dins_de": "https://golmes.eadministracio.cat/transparency/6dddf0a5-0497-4305-bfe4-3d3de6b52d7f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4916,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "5e87a36c6ed7d54d5046f02585a9f35c77f34799cd6592692125b30c392baf1c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c5c71f.md"
   }
  ],
  "pendents": 0
