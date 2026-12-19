@@ -4,7 +4,7 @@
   "nom": "Sant Celoni",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.santceloni.cat",
+  "web": "https://santceloni.cat",
   "slug_portal": "santceloni"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santceloni/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 659,
   "amb_text": 331,
@@ -10895,25 +10895,6 @@
    "fitxa": null
   },
   {
-   "id": "CP-2018-665617",
-   "titol": "1 plaça d'Auxiliar administratiu (PFO)",
-   "data": "2018-07-20",
-   "url": "http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_07_Auxiliar_administratiu_Comunitat.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_07_Auxiliar_administratiu_Comunitat.pdf (http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_07_Auxiliar_administratiu_Comunitat.pdf: HTTP Error 404: Not Found)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "CP-2018-fc1182",
    "titol": "1 plaça d'Auxiliar administratiu (PFO)",
    "data": "2018-07-20",
@@ -10926,6 +10907,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_06_Auxiliar_administratiu_Habitatge.pdf (http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_06_Auxiliar_administratiu_Habitatge.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2018-665617",
+   "titol": "1 plaça d'Auxiliar administratiu (PFO)",
+   "data": "2018-07-20",
+   "url": "http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_07_Auxiliar_administratiu_Comunitat.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_07_Auxiliar_administratiu_Comunitat.pdf (http://www.santceloni.cat/ARXIUS/tauler_anuncis/recursos_humans/2018/Acta_07_Auxiliar_administratiu_Comunitat.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
