@@ -1,0 +1,842 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ccc9b0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "25013"
+titol: "Ordenança municipal reguladora per l'estalvi d'aigua — Aprovació definitiva (BOPL 208)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/208/202320808901.pdf"
+data: "2023-10-27"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/208/202320808901.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/15929628"
+pagines: 26
+paraules: 11731
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Alfarràs** 
+
+
+## ANUNCI 
+
+_Edicte d’aprovació definitiva de l’Ordenança reguladora per l’estalvi d’aigua de l’Ajuntament d’Alfarràs_ 
+
+El Ple municipal de l’Ajuntament d’Alfarràs en sessió de data 16 d’agost de 2023, va aprovar inicialment _l’Ordenança reguladora per l’estalvi d’aigua de l’Ajuntament d’Alfarràs._ Atès que havent-se exposat al públic mitjançant edicte en el BOP número 160 de data 17 d’agost de 2023, i en el DOGC número 8982 de data 18 d’agost de 2023, i en el taulell electrònic de l’Ajuntament d’Alfarràs, i no s’han presentat reclamacions al respecte,  ha esdevingut definitiu. D’acord amb la normativa vigent es pública el text íntegre de l’ordenança. 
+
+Contra aquest acord es pot interposar recurs contenciós administratiu en el termini de dos mesos, a comptar des del dia següent al de la publicació d’aquest anunci en el BOP, de conformitat amb el que estableix l’article 46 de la Llei 29/1998 de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa. 
+
+## ANNEX 
+
+## **_ORDENANÇA MUNICIPAL REGULADORA PER L’ESTALVI D’AIGUA DE L’AJUNTAMENT D’ALFARRÀS_** 
+
+## _PREÀMBUL_ 
+
+_La protecció del medi i la preocupació creixent per assegurar un desenvolupament sostenible, on l’ús racional de l’aigua n’és una part d’importància indiscutible, han esdevingut objectius primordials de l’acció dels poders públics en tots els nivells._ 
+
+_En aquest sentit, el Tractat constitutiu de la Unió Europea estableix el principi fonamental que la protecció del medi i el desenvolupament sostenible són elements definitoris de les polítiques de la Comunitat (art. 6) i, per irradiació i efecte del dret comunitari, també ho ha de ser la política dels estats membres. El Tractat també disposa que aquesta política ha de contribuir a un ús racional dels recursos naturals i que la Comunitat adoptarà les mesures que afectin directament o indirectament la disponibilitat d’aquests recursos (art. 174 i 175)._ 
+
+_És en aquest àmbit que s’insereix la Directiva 2000/60/CE, de 23 d’octubre, que estableix un marc comunitari d’actuació en la política d’aigües._ 
+
+_D’altra banda, la Constitució Espanyola reconeix el dret de tothom a disposar d’un medi adequat, i l’obligació dels poders públics i, per tant, també dels ens locals, de defensar-lo (art. 46)._
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_Finalment, la Llei estatal 7/1985, de 2 d’abril, de bases del règim local, atribueix als municipis la potestat de dictar ordenances en l’àmbit de les seves competències (art. 4.1a), entre les quals s’inclou la protecció del medi (art. 25.2.f). Així mateix es reconeix aquesta potestat en la Llei municipal i de règim local de Catalunya (Text refós aprovat pel Decret legislatiu 2/2003, de 28 d’abril, arts. 8.1 a i 66.3.f)._ 
+
+_Dins d’aquest marc s’insereix l’estalvi d’aigua, i és la finalitat d’aquesta normativa vetllar per l’estalvi eficient i per l’ús racional de l’aigua com a bé escàs que és. De fet, malgrat que la majoria de ciutats catalanes tenen sistemes de proveïment modern, l’experiència demostra que l’augment de l’oferta d’aigua no resol indefinidament aquest problema. A aquest efecte, es regula la incorporació d’instal·lacions i mecanismes d’estalvi d’aigua en els edificis i altres construccions per tal de reduir-ne el consum i evitar que es malbarati, de manera que es contribueixi a fer-ne un ús racional._ 
+
+_Totes les mesures d’estalvi d’aigua requereixen una mínima comptabilitat del recurs hídric. Sense conèixer la quantitat d’aigua que introduïm a la xarxa de distribució és impossible valorar l’eficàcia de l’estalvi; per això, hem de considerar absolutament imprescindible la instal·lació de comptadors a tots els nusos o llocs clau de la distribució. Sense aquest pas previ resulten superflus tots els altres, per què, ni que es tracti de mesures de compliment obligatori, sense una comptabilitat bàsica de l’aigua serem incapaços de comprovar els seus resultats._ 
+
+_Segons les dades del tercer informe sobre el canvi climàtic a Catalunya de l’any 2017, la situació és cada cop més preocupant. A les comarques prelitorals es pot esperar una davallada de entre el 15 i el 20% de la disponibilitat dels  recursos hidrològics pel que fa al futur proper. Aquest escenari s’accentua amb el pas dels anys, principalment guanyant inestabilitat entre les diverses estacions._ 
+
+_En els nuclis urbans identifiquem els focus que suposen gran part del percentatge de consum de recursos hidrològics. Pel que fa a les tipologies residencials plurifamiliars, la dutxa i l’inodor acaparen el 50% del consum, amb un 30% i un 20% respectivament. D’altra banda, els habitatges unifamiliars i plurifamiliars de barris perifèrics mantenen aquest elevat consum d’aigua en inodors i dutxes, a la qual cosa se li afegeixen els consums destinats al manteniment de jardins i piscines, que arriben a superar el 35% del consum total. Del consum total d’aigua potable dels diferents sectors, resulta d’una gran rellevància el consum domèstic d’aigua de xarxa, ja que representa el 66% del consum total de la ciutat, equivalent a 4,4 milions de m³ l’any 2016._ 
+
+_Identificada la problemàtica, cal una gestió integrada de la demanda a fi d’adaptar-la a la disponibilitat del recurs, ja sigui amb l’estalvi, amb l’ús de fonts locals alternatives o, sobretot, amb la reutilització de les aigües regenerades en tots els àmbits on sigui possible. A tal efecte, es regula la incorporació d’instal·lacions i mecanismes estalviadors d’aigua pel control dels consums als edificis i construccions amb l’objecte de reduir-ne el consum i evitar que es malbarati._
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_Donar una utilització racional a l’aigua equival a estalviar, fent extensa aquesta accepció als conceptes d’aprofitament, reaprofitament i reutilització. D’aquesta manera, per a cada activitat que requereixi consum d’aigua s’ha de destinar aquella amb una qualitat i característiques que corresponguin a l’ús que se’n vol fer. Cal entendre, doncs, aquesta diferenciació de l’aigua en funció de la seva idoneïtat per al consum humà, amb el benentès que podem trobar usos que no requereixin emprar una aigua d’aquestes característiques (com la destinada al reg de parcs i jardins, a la neteja d’interiors, exteriors i eines de treball, o la pròpia per reomplir els dipòsits dels vàters, entre d’altres)._ 
+
+_L’objectiu de la protecció i preservació del medi ambient no pot anar contra si mateix, ni en detriment d’un altre com la protecció de la salut de les persones. Per aquest motiu, sota cap concepte s’ha de permetre que aquesta aigua no potable comporti un risc o un perill per a la salut de les persones ni una afecció per al medi ambient._ 
+
+_No obstant això, la demanda creixent de l’aigua està indissolublement lligada a l’augment del nombre d’habitants, fet que implica la sobreexplotació dels recursos hídrics amb el consegüent greuge per al medi ambient. Per això, cal establir una base normativa que permeti el correcte ús i estalvi d’aquest recurs. Amb aquest objectiu, la present regulació ha d’aplicar- se sobre la base de l’evolució de la tècnica, emprant la millor tecnologia disponible amb els materials menys nocius per al medi ambient._ 
+
+## **_Capítol I. Objecte, àmbit d’aplicació, objectius i definicions_** 
+
+## **_Article 1. Objecte i habilitació legal_** 
+
+_1. Aquesta ordenança té per objecte establir, dins del marc normatiu europeu, nacional i català, el règim jurídic de la gestió de l’aigua al municipi d’Alfarràs, fomentant l’ús racional dels recursos hídrics, l’aprofitament de recursos alternatius i la protecció de les xarxes d’abastament i de sanejament. Tot estipulant en quins casos i/o situacions la utilització de sistemes d’estalvi i reaprofitament d’aigua serà obligatòria, amb la qualitat i característiques que corresponguin a l’ús que se’n vol fer._ 
+
+_2. D’acord amb l’establert a l’apartat anterior, amb caràcter general les conductes regulades per aquesta ordenança compliran les normes i disposicions vigents. En particular, i per la seva especial vinculació amb la matèria objecte de la regulació, son especialment rellevants:_ 
+
+- _a) La Llei 7/1985, de 2 d’abril, reguladora de les Bases del Règim Local._ 
+
+- _b) El Reial Decret Legislatiu 1/2016, de 16 de desembre, pel qual s’aprova el text refós de la Llei de prevenció i control integrats de la contaminació._ 
+
+- _c) Decret Legislatiu 3/2003, de 4 de novembre, pel qual s'aprova el Text refós de la legislació en matèria d'aigües de Catalunya_ 
+
+- _d) Reial Decret 638/2016, de 9 de desembre, pel qual es modifica el Reglament del Domini Públic Hidràulic aprovat pel Reial Decret 849/1986, d'11 d'abril, el Reglament de Planificació Hidrològica, aprovat pel Reial Decret 907/2007, de 6 de juliol, i altres reglaments en matèria de gestió de riscos d'inundació, cabdals ecològics, reserves hidrològiques i vessaments d'aigües residuals_
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Alfarràs** 
+
+
+## **_Article 2. Objectius_** 
+
+_L’objectiu general d’aquesta ordenança és la gestió eficient dels recursos hídrics al municipi d’Alfarràs, per tal d’obtenir un alt nivell de protecció del medi ambient i dotar a l’Administració Municipal dels sistemes d’intervenció  i  control  necessaris  per garantir  que  la  gestió de l’aigua es realitza d’acord amb els següents objectius:_ 
+
+- _a) Assegurar a llarg termini la quantitat i qualitat del subministrament als ciutadans, promovent l’estalvi i la eficiència dels consums d’aigua amb l’aplicació de les millors tecnologies disponibles._ 
+
+- _b) Promoure la reducció del consum d’aigua i assegurar-ne el control per part dels usuaris._ 
+
+- _c) Fomentar i regular la utilització de recursos hídrics alternatius en aquells casos que no sigui necessària l’aigua potable._ 
+
+- _d) Fomentar l’eficiència pel que fa a l’ús de l’aigua en les activitats industrials, comercials i de serveis._ 
+
+- _e) Determinar les mesures per a la gestió eficaç dels recursos hídrics que han d’incloure’s en els instruments urbanístics._ 
+
+- _f) Fomentar la conscienciació i sensibilització dels ciutadans sobre l’ús racional de l’aigua._ 
+
+- _g) Qualsevol altre que pugui millorar la qualitat de l’aigua, la seva disponibilitat i el seu consum eficient i responsable._ 
+
+## **_Article 3. Àmbit d’aplicació_** 
+
+_1. L’àmbit d’aplicació recau sobre tot tipus de noves edificacions i construccions, incloses les sotmeses a rehabilitació i/o reforma integral, canvi d’ús de la totalitat o part de l’edifici o construcció, tant si són de titularitat pública com privada, inclosos els edificis independents que formin part d’instal·lacions complexes._ 
+
+- _En reformes integrals, rehabilitacions i ampliacions d’edificacions existents, tant si són de titularitat pública com privada, seran d’aplicació els següents articles:_ 
+
+   - _a) L’article 8.1 “airejadors per a aixetes i dutxes” serà d’aplicació en tota l’edificació, tant la sotmesa a reformar/ampliar com l’existent._ 
+
+   - _b) L’article 8.2 “reguladors de pressió” serà d’aplicació només si s’instal·la una nova escomesa._ 
+
+   - _c) Article 8.3 “cisternes dels vàters / inodors” només serà d’aplicació a la part reformada i/o ampliada._ 
+
+   - _d) L’article 9 “Gestió de l’aigua de pluja i permeabilitat del sòl”: – Si hi ha un increment de superfície de coberta igual o superior a 20 m² i supera el 25% respecte l’existent. No es considerarà un increment de la superfície de captació les noves edificacions de construccions auxiliars. S’entén per construccions auxiliars les edificacions o cossos d’edificació d’ús no residencial al servei dels edificis principals, com per exemple, els destinats a porteria, garatge particular, dipòsit d’eines de jardineria, maquinària de_
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_piscina, vestidors, quadres, safareigs, rebost, hivernacles, quioscs, barbacoes cobertes, garites de control i usos similars. – No serà d’aplicació si no es produeix cap increment de superfície de captació respecte l’existent, encara que es remunti un pis nou amb l’execució de tota una nova teulada._ 
+
+      - _e) L’article 10 “aigua sobrant de piscina” sempre serà d’aplicació si la làmina d’aigua de la piscina existent supera els 20 m² i/o s’executi en aquesta una ampliació superior al 50% respecte l’existent._ 
+
+      - _f) L’article 11 “reutilització d’aigües grises” no serà d’aplicació._ 
+
+   - _En especial, cal preveure la incorporació de sistemes d’estalvi d’aigua per als següents usos:_ 
+
+      - _a) Habitatge_ 
+
+      - _b) residencial, hoteler i similars c) educatiu d) Sanitari e) Recreatiu f) comercial g) Industrial h) Esportiu i) Qualsevol altre que comporti l’existència d’instal·lacions destinades al consum d’aigua_ 
+
+_2. Tots aquests usos, i els que es puguin esdevenir, s’han d’entendre en el sentit que defineixi la normativa urbanística vigent._ 
+
+_3. Tindran la consideració de grans consumidors d’aigua potable les activitats amb un consum superior a 5.000 m³ l’any._ 
+
+## **_Article 4. Persones responsables_** 
+
+_L’Ordenança s’adreça a persones físiques i/o jurídiques que, per la seva condició, han de garantir l’efectiu compliment d’aquesta Ordenança, i en especial les següents:_ 
+
+- _a) Companyies de subministrament d’aigua potable_ 
+
+- _b) Instal·ladors autoritzats d’instal·lacions d’aigua c) Arquitectes, Enginyers, Titulats, constructors i promotors immobiliaris_ 
+
+- _d) Propietaris, titulars i arrendataris d’edificis i construccions_ 
+
+- _e) Ciutadans en general que vetllaran per l’ús racional dels recursos naturals per la millora i conservació del medi ambient_ 
+
+- _f) Empreses de manteniment d’espais públics._ 
+
+## **_Article 5. Definicions_** 
+
+_A efectes d’aquesta Ordenança caldrà entendre per:_ 
+
+**_Sistemes d’estalvi d’aigua_** _: Tots aquells mecanismes i instal·lacions que garanteixin un estalvi eficient del consum d’aigua, així com una reutilització d’aquesta per a una utilitat diferent. Com per exemple els reguladors de pressió, els reductors de cabal, etc._
+
+<!-- pàgina 6 -->
+
+# **Ajuntament de Alfarràs** 
+
+**_Sistemes de captació d’aigua de pluja_** _: Tots aquells mecanismes i instal·lacions que garanteixin la recollida i emmagatzematge de l’aigua procedent de la pluja._ 
+
+**_Sistemes d’aigua sobrant de les piscines_** _: Tots aquells mecanismes i instal·lacions que garanteixin la captació i emmagatzematge de l’aigua procedent dels sistemes de renovació d’aigua de les piscines._ 
+
+**_Airejadors_** _: Economitzadors de raig per a aixetes i dutxes que redueixin el cabal d’aigua._ 
+
+**_Sistemes d’aigües grises:_** _Tots aquells mecanismes i instal·lacions que garanteixin la reutilització mitjançant la reconducció i depuració de les aigües de banyeres i dutxes per a omplir les cisternes dels vàters / inodors._ 
+
+**_Aprofitament d’aigües subterrànies_** _: Tots aquells mecanismes i instal·lacions que permetin la recollida, emmagatzematge i aprofitament de l’aigua que pugui ésser captada del subsol ja sigui través de surgències naturals, pous o mines subterrànies i qualsevol altre sistema legalment autoritzable._ 
+
+**_Estalvi d’aigua en jardins:_** _Tots aquells condicionants de disseny i mecanismes o sistemes de reg en jardins que afavoreixen la reducció en el consum d’aigua._ 
+
+## **_Capítol II. Sistemes per a l’estalvi d’aigua_** 
+
+## **_Article 6. Sistemes d’estalvi_** 
+
+_Sense caràcter limitatiu s’indiquen els següents sistemes, mecanismes o aprofitaments d’aigües de fonts alternatives, dirigides a l’estalvi d’aigua de la xarxa de distribució:_ 
+
+- _a) Comptadors individuals pel control rendiment de les instal·lacions b) Reguladors de pressió de l’aigua d’entrada c) Airejadors per a aixetes i dutxes d) Gestió d’aigua de pluja i permeabilitat del sòl e) Reutilitzadors de l’aigua sobrant de les piscines f) Recirculadors d’aigua de dutxes i banyeres g) Cisternes dels vàters / inodors h) Aprofitament d’aigües alternatives i) Estalvi d’aigua en jardins_ 
+
+## **_Article 7. Comptadors individuals pel control de la demanda d’aigua potable i del rendiment de les instal·lacions_** 
+
+_1. Tots els afectats per l’àmbit d’aplicació d’aquesta ordenança, segons s’ha definit a l’article 3, han d’estar obligatòriament dotats de comptadors individuals d’aigua per a cada habitatge o local i ús (piscines i jardins). Tots els sistemes d’estalvi d’aigua amb dipòsits d’acumulació (aigües grises, pluvials, piscines i reg de zones verdes) hauran de disposar d’un comptador volumètric per tal de comptabilitzar l’omplerta automàtica amb aigua de xarxa dels dipòsits d’acumulació d’aigua neta tractada._
+
+<!-- pàgina 7 -->
+
+# **Ajuntament de Alfarràs** 
+
+_2. En el cas d’instal·lacions d’aigua calenta centralitzada, aquesta instal·lació ha de disposar d’un comptador centralitzat en el circuit de distribució als habitatges o locals._ 
+
+_3. Amb l’objectiu de conèixer i classificar els consums dels diferents aprofitaments i rendiments dels sistemes, s’hauran de col·locar els següents comptadors:_ 
+
+   - _a) A l’omplerta del dipòsit d’acumulació d’aigües grises._ 
+
+   - _b) A l’omplerta del dipòsit d’acumulació d’aigües pluvials i piscina._ 
+
+   - _c) A la derivació utilitzada pel reg de zones verdes, neteja d’interiors i/o exteriors._ 
+
+   - _d) A la derivació utilitzada per l’omplerta amb aigua de xarxa de la piscina._ 
+
+   - _e) A la derivació utilitzada per l’omplerta d’inodors en reutilització de les aigües grises._ 
+
+_4. Els sistemes de lectura monitoritzats s’avaluaran segons el tipus de consum._ 
+
+**_Article 8. Instal·lació d’elements de fontaneria per a la reducció de consums a les noves edificacions i/o rehabilitacions d’edificis._** 
+
+_1. Airejadors per a les aixetes i dutxes:_ 
+
+   - _a) S’han d’instal·lar aixetes contrastadament eficients, mecanismes economitzadors d’aigua o similars i/o mecanismes reductors de cabal, de manera que per a una pressió de dos quilograms i mig per centímetre quadrat (2’5 kg/cm²) tinguin un cabal màxim de vuit litres minut (8 l/min) per a aixetes i de deu litres minut (10 l/min) per a les dutxes._ 
+
+   - _b) A banda d’aquests mecanismes, pel que fa a aixetes d’ús públic, aquestes han de disposar de temporitzadors o qualsevol altre mecanisme similar de tancament automàtic que dosifiqui el consum d’aigua limitant les descàrregues a un màxim d’un litre (1 l) d’aigua._ 
+
+_2. Reguladors de pressió:_ 
+
+   - _a) Per tal d’evitar una sobrepressió, s’ha d’instal·lar un regulador de pressió de l’aigua que garanteixi que a cada alçada o nivell topogràfic de l’edifici hi hagi una pressió màxima de 2 quilograms i mig per centímetre quadrat (2’5 Kg/cm²) durant tots els mesos de l’any._ 
+
+   - _b) En els edificis plurifamiliars, els reguladors de pressió de cada habitatge hauran d’estar ubicats en el recinte o buit per on discorren les muntants de la instal·lació d’aigua, a l’alçada de cadascun dels replans de la planta de l’edifici del vestíbul comunitari. El pis de cada armari disposarà d’un embornal que connectarà a una baixant: la que recull de manera exclusiva els desguassos provinents de cada armari, i que finalment aquesta última és connectarà al desguàs de l’armari de comptadors individuals en un punt previ al dispositiu sifònic que disposi aquest. Aquests armaris hauran de ser totalment accessibles per poder ser inspeccionats i les portes de l’armari disposaran de pany tipus “JIS”. Queda totalment prohibit posar reguladors de pressió en l’armari_
+
+<!-- pàgina 8 -->
+
+# **Ajuntament de Alfarràs** 
+
+      - _general de comptadors d’aigua de l’edifici, a excepció pels habitatges de la Planta Baixa._ 
+
+   - _c) En els habitatges unifamiliars aïllats, adossats, etc..., el regulador es posarà a la tanca de la parcel·la dins d’un armari que disposi de pany tipus “JIS”, de manera que es pugui inspeccionar des de l’exterior sense haver d’accedir dins la parcel·la._ 
+
+   - _d) Com a norma general, els reguladors s’han de col·locar en posició horitzontal, a no ser que el fabricant especifiqui el contrari._ 
+
+   - _e) El regulador de pressió portarà dos claus de tall manual, un a cada costat._ 
+
+   - _f) Es recomana la instal·lació d’un filtre-colador tipus “Y” entre la primera clau de tall manual i el regulador per tal de retenir partícules que poden obstruir-lo, i procedir a la revisió i manteniment regular del mateix._ 
+
+   - _g) En cas que l’edifici disposi d’un sistema d’emmagatzematge i bombeig d’aigua sanitària, el regulador de pressió estarà ubicat aigües a baix de l’equip de bombeig._ 
+
+   - _h) El material del qual estigui fet el regulador, serà llautó i/o acer inoxidable. No s’admeten reguladors de materials plàstics, o d’altres que per les seves característiques de resistència i durabilitat retallin significativament la seva vida útil._ 
+
+_3. Cisternes dels vàters / inodors:_ 
+
+   - _a) Les cisternes dels vàters / inodors d’edificis de nova construcció han de tenir un volum de descàrrega màxima de sis litres (6 l) i han de permetre la possibilitat d’aturar la descàrrega o d’un doble sistema de descàrrega._ 
+
+   - _b) A les cisternes dels vàters / inodors de lavabos d’ús públic cal fixar un rètol indicatiu que informi:_ 
+
+         - _que disposen d’un mecanisme que permet aturar la descàrrega o d’un sistema de doble descàrrega._ 
+
+         - _del funcionament del sistema d’estalvi d’aigua de què disposin._ 
+
+   - _c) Si les cisternes dels vàters / inodors empren un sistema d’aigües grises per a reomplir-les, caldrà indicar-ho convenientment mitjançant rètol indicatiu segons l’annex 4.2._ 
+
+## **_Article 9. Gestió de l’aigua de pluja i permeabilitat del sòl_** 
+
+_En totes les actuacions d’ordenació del sòl, inclosos els projectes d’urbanització i planejament, els projectes d’obra d’urbanització d’espais lliures públics i els projectes d’edificació que incloguin el tractament d’espais lliures de parcel·la, hauran d’utilitzar-se superfícies permeables minimitzant-se la quantia de pavimentació o d’ocupació impermeable a aquelles superfícies en les que sigui estrictament necessari. Aquesta mesura serà d’aplicació a tots els espais lliures._
+
+<!-- pàgina 9 -->
+
+# **Ajuntament de Alfarràs** 
+
+_Tindran la consideració de superfícies permeables, entre altres, els paviments porosos com la grava, la sorra i els materials ceràmics porosos. La instal·lació de rajoles, empedrats o llambordes executats amb juntes de material permeable també tindran aquesta consideració._ 
+
+_En aquelles noves edificacions i construccions, tant públiques com privades, que s’emplacin a l’interior de parcel·les o terrenys que incloguin espais no edificats destinats a jardí, terrassa pavimentada o sense pavimentar, o qualsevol altre susceptible de ser regats o netejats, de superfície igual o superior als 200 m², hauran de dotar-se d’un sistema de captació d’aigua de pluja mitjançant una instal·lació que garanteixi el seu emmagatzematge i consegüent ús en les millors condicions sanitàries sense tractament químic._ 
+
+_En aquesta ordenança s’entén per espai no edificat la superfície que s’obté d’aplicar la següent expressió: “Superfície de la parcel·la” – [“Ocupació de la parcel·la” + “Superfície de construccions auxiliars” + “Làmina d’aigua de la piscina”]._ 
+
+_En concret, es recolliran les aigües pluvials de teulades i terrats. En cas que amb aquestes aportacions no es puguin satisfer les necessitats hídriques per al reg i/o altres usos designats, també es podrà efectuar la recollida de les aigües del jardí (possibles drenatges)._ 
+
+_1. Usos aplicables de l’aigua_ 
+
+   - _L’aigua provinent de la pluja es pot fer servir per al reg de parcs i jardins, neteja d’interiors i exteriors...i qualsevol altre ús adequat a les seves característiques, exceptuant el consum humà._ 
+
+_2. Criteris bàsics del dipòsit de recollida_ 
+
+   - _L’aigua s’ha d’emmagatzemar dins del dipòsit, prèviament filtrada i netejada d’impureses. El dipòsit s’ha d’utilitzar pel reaprofitament de l’aigua de pluja, i els seus materials no poden alterar en cap cas la qualitat de l’aigua emmagatzemada._ 
+
+   - _Per una millor conservació de l’aigua, caldrà garantir la protecció del dipòsit dels raigs ultraviolats i de les temperatures extremes, per evitar la  proliferació microbiològica._ 
+
+   - _És imprescindible mantenir un registre o arqueta d’entrada al dipòsit, per tal de permetre la seva inspecció, neteja i manteniment, així com per assegurar la limitació d’entrada al personal no autoritzat._ 
+
+   - _Els components instal·lats dins del dipòsit han de ser fàcilment desmuntables en cas d’averies._ 
+
+_3. Disseny i dimensionat de les instal·lacions_ 
+
+_El sistema de captació d’aigua de pluja ha de constar de:_ 
+
+- _a) les canalitzacions exteriors (canals) de reconducció de l’aigua de pluja. b) un dipòsit de recepció i decantació de l’aigua de pluja._ 
+
+- _c) un sistema de decantació a cabal constant que incorpori el filtratge d’impureses (fins a 1mm) per evitar l’entrada de sòlids._
+
+<!-- pàgina 10 -->
+
+# **Ajuntament de Alfarràs** 
+
+- _d) En dipòsits o aljubs de recepció d’aigua de pluja de més de 15.000 L s’incorporarà un petit dipòsit regulador que compti amb un filtre per retenir partícules en suspensió i una dosificació mínima d’hipoclorit pel control de la legionel·la (amb sonda redox o similar) i/o raigs ultra violeta abans del seu ús pel reg o neteja d’exteriors. Opcionalment es podrà fer aquest mateix tractament en sèrie amb el grup de pressió just abans del consum._ 
+
+- _3.1. El disseny de la instal·lació ha de garantir que no es pugui confondre amb la d’aigua potable i la impossibilitat de contaminar el seu subministrament. Pel que fa a la senyalització, en els punts de subministrament d’aquesta aigua i al dipòsit d’emmagatzematge, caldrà fixar el rètol indicatiu reglat, com el que figura a l’annex 4.1. Aquest rètol ha d’estar col·locat en llocs fàcilment visibles en tots els casos._ 
+
+- _3.2. El càlcul del dimensionat de la instal·lació s’ha de fer en funció de les necessitats particulars que cal cobrir. En el cas de l’ús per a reg, s’ha de partir de la base que calen aproximadament quatre-cents litres (400 l) d’aigua per regar cent metres quadrats (100 m²) de gespa. En cap cas els dipòsits poden tenir unes dimensions inferiors a_ 
+
+   - _5 m³ en jardins de superfície de 200 a 1.000 m²_ 
+
+   - _15 m³ en jardins de superfície superior a 1.000 m²_ 
+
+_En les ampliacions de teulada, el volum del dipòsit es determinarà en funció de la superfície de coberta incrementada: la diferència entre la superfície final resultant de l’ampliació i la superfície actual; i correspondrà a algun d’aquests:_ 
+
+- _Un increment de superfície de entre 20 a 50m², ambdós inclosos, el volum del dipòsit serà de 1.000 litres._ 
+
+- _Un increment de superfície superior a 50m² i fins a 100m², inclòs, el volum del dipòsit serà de 3.000 litres._ 
+
+- _Un increment de superfície superior a 100 m² i fins a 200m², inclòs, el volum del dipòsit serà de 5.000 litres._ 
+
+- _Un increment de superfície superior a 200m² i fins a 600m², inclòs, el volum del dipòsit serà de 8.000 litres._ 
+
+- _Un increment de superfície superior a 600m², el volum del dipòsit serà de 10.000 litres._ 
+
+_El sistema de captació d’aigua de pluja es restringeix, només, a la  superfície de coberta ampliada._ 
+
+- _3.3. Les canalitzacions exteriors han d’anar centralitzades en un punt (canal baixant) per facilitar la recollida de l’aigua i la seva entrada dins el dipòsit d’emmagatzematge._ 
+
+- _3.4. Per garantir la qualitat de l’aigua emmagatzemada, cal disposar d’un sistema de filtració i decantació. El filtre ha de fer com a màxim 1 mil·límetre._ 
+
+- _3.5. El dipòsit d’emmagatzematge s’ha de soterrar a uns 50 cm del nivell del terra i ha de ser de polièster i fibra de vidre, ja que són els materials no porosos_
+
+<!-- pàgina 11 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_que garanteixen una millor qualitat de l’aigua, alhora que faciliten la neteja i el manteniment. Aquest dipòsit ha de comptar amb els següents elements:_ 
+
+   - _a) Un sobreeixidor d’un diàmetre igual o superior al diàmetre de la canonada d’aigua d’entrada, situat a una cota inferior a l’entrada d’aigua. El sobreeixidor caldrà que es connecti a la xarxa o sistema d’evacuació d’aigües pluvials. Sempre quedarà condicionat al diàmetre de connexió a la xarxa de pluvials del carrer._ 
+
+   - _b) Disposarà d’una alimentació des de la xarxa municipal d’abastament per a casos en que el règim pluviomètric no garanteixi el reg durant l’any. La connexió des de la xarxa municipal no pot entrar en cap cas en contacte amb el nivell màxim del dipòsit i cal vigilar les seves condicions sanitàries._ 
+
+   - _c) Un equip de bombeig que proporcioni la pressió i el cabal necessari per a cada ús._ 
+
+   - _d) Un recobriment d’obra que li serveixi de protecció i en garanteixi l’estat._ 
+
+   - _e) Una derivació prèvia al dipòsit, deflector o entrada   antiturbulència d’aigua._ 
+
+   - _f) S’instal·larà un sifó de protecció a la sortida d’aigua, per evitar la possible contaminació d’aquesta per insectes o altres petits animals que pogueren reduir la qualitat de l’aigua._ 
+
+   - _g) Per extraure aigua del dipòsit serà necessari un dispositiu de succió flotant connectat a la bomba d’impulsió._ 
+
+- _3.6. Sense perjudici de l’anterior, es podran utilitzar altres materials i sistemes, sempre que garanteixin les condicions de qualitat i seguretat._ 
+
+- _3.7. En qualsevol cas, per tal de minimitzar els costos i aprofitar eficientment l’espai, es permetrà l’emmagatzematge conjunt de les aigües provinents de la pluja i les de depuració de les piscines en un mateix dipòsit sempre que es garanteixi el tractament d’aquesta aigua per mitjà de filtres._ 
+
+## **_Article 10. Aigua sobrant de piscines_** 
+
+_En aquelles noves piscines (tant de caràcter públic com privat) que tinguin una superfície de làmina d’aigua superior a 20 m², l’aigua sobrant (del contra-rentat dels filtres de la piscina o dels buidats parcials) s’ha de captar mitjançant una instal·lació que en garanteixi l’emmagatzematge i el consegüent ús en les millors condicions sanitàries._ 
+
+_S’entén com a aigua sobrant de piscina la que prové del contra-rentat dels filtres en el moment en que perd la terbolesa i/o l’aigua dels buidats parcials que s’evacuen mitjançant l’embornal de desguàs de la piscina. Per realitzar el rentat dels filtres es procedirà al pas contra corrent d'aigua procedent de la piscina i bombada per la mateixa bomba de filtrat. Durant els quatre primers minuts el mantenidor obrirà el pas de l'aigua cap al desguàs i tancarà la vàlvula que permeti que aquesta aigua de neteja/esbandida vagi al dipòsit d'emmagatzematge. A partir del minut 5 fins al 10_
+
+<!-- pàgina 12 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_invertim aquesta operació i acumularem al dipòsit tota l’aigua fins a finalitzar el contra-rentat de filtres._ 
+
+_1. Usos aplicables de l’aigua_ 
+
+_L’aigua sobrant de les piscines prèviament filtrada i declorada, pot emprar-se per al reg de parcs i jardins, neteja d’interiors i exteriors, i qualsevol altre ús exceptuant el consum humà. Si l’aigua no es destina al reg serà suficient dur a terme una filtració, sense necessitat de declorar-la._ 
+
+_2. Disseny i dimensionat de les instal·lacions_ 
+
+   - _2.1 El disseny de la instal·lació ha de garantir que no es pugui confondre amb la d’aigua potable i la impossibilitat de contaminar-ne el subministrament. A tal efecte, la instal·lació ha de ser independent de la xarxa d’abastament d’aigua potable i ha d’estar senyalitzada tant en els punts de subministrament d’aigua com al dipòsit d’emmagatzematge. Concretament, caldrà fixar el rètol indicatiu reglat, com el que figura a l’annex 4.1. Aquest rètol ha d’estar col·locat en llocs fàcilment visibles en tots els casos._ 
+
+   - _2.2 El sistema de reutilització d’aigua sobrant de piscines ha de tenir un mecanisme que faciliti la canalització soterrada d’aquesta aigua cap a un dipòsit d’emmagatzematge._ 
+
+   - _2.3 El dimensionat d’aquest dipòsit serà el següent (serà opcional en les instal·lacions que compleixin el 2.5):_ 
+
+
+## _PISCINA_ 
+
+- _2.4 El Pel que fa a les característiques tècniques del dipòsit caldrà ajustarse al que disposa l’article anterior amb l’afegit de la incorporació d’un filtre declorador de carbó activat sempre que l’aigua es destini al reg. S’aprofitarà l’aigua del contra rentat de filtres de la piscina i dels buidats parcials amb la_
+
+<!-- pàgina 13 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_corresponent vàlvula per desviar l’aigua aprofitable. Un tram de la canonada de PVC haurà de ser transparent per visualitzar la terbolesa de l’aigua._ 
+
+_2.5 En qualsevol cas, per tal de minimitzar els costos i aprofitar eficientment l’espai, es permetrà l’emmagatzematge conjunt de les aigües provinents de la pluja i les de depuració de les piscines en un mateix dipòsit sempre que es garanteixi el tractament d’aquesta aigua per mitjà de filtres i dimensionat suficient._ 
+
+## **_Article 11. Reutilització d’aigües grises de dutxes i banyeres_** 
+
+_1. Tots els edificis residencials amb 8 o més habitatges i les edificacions o construccions per a altres usos, definits a l’article 3.1.f, en què es prevegi un volum de consum anual d’aigua destinada a dutxes i banyeres superior a 400 m³, han de tenir un sistema de reutilització d’aigües  grises._ 
+
+_2. En qualsevol cas, queden exceptuats d’instal·lar els sistemes de recuperació d’aigües grises els centres hospitalaris, centres sanitaris, llars i residències per a la gent gran, centres educatius, escoles bressol i tots els centres que, per les seves condicions i característiques, generin aigües grises que pugin contenir agents el tractament dels quals requereixi una intervenció  específica._ 
+
+_3. Aquest sistema està destinat exclusivament a reutilitzar l’aigua de dutxes i banyeres amb l’objectiu de reomplir les cisternes dels vàters / inodors. Pel que fa als vàters / inodors, cal aplicar el que disposa l’article 8.3 d’aquesta Ordenança, mentre que per a dutxes i banyeres, cal aplicar l’article 8.1._ 
+
+_4. Queda prohibida la captació d’aigua per aquest sistema d’un lloc diferent al que s’especifica en aquest article, en especial aigües provinents de processos industrials, cuines, bidets, rentadores, rentaplats i qualsevol aigua que pugui contenir greixos, olis, detergents, productes químics contaminants així com un elevat nombre d’agents infecciosos i/o restes fecals._ 
+
+_5. El disseny de la instal·lació ha de garantir que no es pugui confondre amb   la d’aigua potable i la impossibilitat de contaminar-ne el subministrament, d’acord amb el que disposa la norma UNE-EN 1717 sobre la protecció contra la contaminació d’aigües i requisits generals dels dispositius per evitar la contaminació per reflux. A tal efecte, la instal·lació ha de ser independent de la xarxa d’abastament d’aigua potable i ha d’estar senyalitzada tant a la depuradora com en els punts de subministrament d’aigua a les cisternes dels vàters / inodors. Concretament, caldrà fixar el rètol indicatiu reglat, com el que figura a l’annex 4.1. Aquest rètol ha d’estar col·locat en llocs fàcilment visibles en tots els casos. Per tal de fer-les fàcilment diferenciables de la resta, totes les canonades del sistema d’aigües grises han de ser específiques per a aigua no potable i senyalitzades a tal efecte amb color porpra. Les canonades utilitzades seran, amb caràcter preferent, de PVC, tot i que les de coure no es troben excloses, caldria tenir em compte que l’ús d’hipoclorit podria afectar negativament a aquestes últimes al llarg del temps._
+
+<!-- pàgina 14 -->
+
+# **Ajuntament de Alfarràs** 
+
+_6. Caldrà preveure parts comunes als edificis i construccions per allotjar la depuradora, que ha de ser de fàcil accés, per tal de garantir-ne el manteniment i control._ 
+
+_Així mateix, s’ha de preveure el disseny d’aquest sistema d’estalvi d’aigua, junt amb els altres subministraments, i fer que tot el conjunt de canonades discorrin per l’interior dels edificis i construccions, per evitar qualsevol impacte visual._ 
+
+_7. El disseny del sistema d’aigües grises haurà de complir els requisits tècnics especificats a l’Annex 1 d’aquesta ordenança._ 
+
+## **_Article 12. Aprofitament d’aigües alternatives_** 
+
+_En aquells casos en els que es detectin sorgiments naturals d’aigua en l’excavació dels soterranis d’un edifici, caldrà aprofitar aquest cabal per al reg de jardins, neteja i qualsevol altre ús adequat a les seves característiques, exceptuant el consum humà._ 
+
+_L’Ajuntament vetllarà per l’efectiu aprofitament de les aigües de fonts alternatives (pluvials, de mina o de piscina) existents al municipi per al reg de parcs, jardins i zones verdes públiques així com per a la neteja de carrers._ 
+
+_En tots els casos caldrà obtenir les corresponents autoritzacions o concessions per a l’aprofitament de les aigües subterrànies atorgades per l’Agència Catalana de l’Aigua de conformitat amb la legislació bàsica estatal i normativa autonòmica en la matèria._ 
+
+## **_Article 13. Estalvi d’aigua en jardins i permeabilitat del sòl_** 
+
+_Totes les zones verdes hauran de tenir en compte les següents disposicions:_ 
+
+_1. El disseny bàsic de les zones verdes seguirà les pautes de xerojardineria o jardineria de baix consum següents:_ 
+
+   - _Respectar l’estructura natural del terreny._ 
+
+   - _Reduir la superfície ocupada per les zones de consum elevat d’aigua com la gespa en favor de les formacions menys exigents. Normalment aquesta elecció requereix disminuir la superfície dedicada a la gespa i augmentar la d’arbres, arbusts o plantes d’entapissar._ 
+
+   - _Seleccionar espècies amb requeriments d’aigua modestos o que, senzillament, no necessiten reg una vegada han arrelat  bé._ 
+
+   - _Incorporar recobriments de sòl que redueixen les pèrdues d’aigua per evaporació, i que, alhora, produeixen agradables efectes estètics. Es tracta de cobrir algunes superfícies del jardí amb materials com ara pedra, grava, escorça d’arbres, etc._ 
+
+   - _Crear zones d’ombra, que redueixen el poder dessecant del sol._ 
+
+   - _Utilitzar sistemes de reg eficient i distribuir les plantes en grups amb necessitats de reg similars._ 
+
+_2. D’acord amb el disseny bàsic de les zones verdes establert per l’apartat anterior, la utilització d’aigua potable per al reg de jardins haurà de ser reduïda i tindrà en compte en tot moment les possibles limitacions que es puguin establir en_
+
+<!-- pàgina 15 -->
+
+# **Ajuntament de Alfarràs** 
+
+_aplicació de les disposicions que es puguin dictar pel Govern de la Generalitat de Catalunya en situació de sequera. L’objectiu és minimitzar el consum d’aigua i els efectes sobre les plantes en situacions excepcionals._ 
+
+_3. El sistema de reg haurà de complir les següents disposicions:_ 
+
+   - _El sistema de reg s’ha d’adequar a la vegetació. S’utilitzaran aquells que minimitzen el consum d’aigua. Tant com sigui possible, s’ha de regar amb aigua procedent dels captadors d’aigua de pluja o dels sobreeixidors de piscines, convenientment declorada._ 
+
+   - _El disseny de les noves zones verdes públiques o privades, de superfície igual o superior a 200m2 ha de considerar la possibilitat d’usar aigües pluvials i/o regenerades més que no pas aigua potable, i redactar un programa anual de manteniment que, en tot cas, inclourà sistemes per a l’estalvi d’aigua consistents en:_ 
+
+      - _a) Equip de mesura específic per a la zona de reg. b) Programadors de reg ajustats a les necessitats hídriques concretes de la plantació._ 
+
+      - _c) Sensors de pluja, d’humitat del sòl i/o vent, en el cas que aquests factors puguin modificar les necessitats de reg._ 
+
+      - _d) Detectors de fuites. e) Aspersors de curt abast a les zones de gespa. f) Reg per degoteig a les zones arbustives i arbrades. g) Sistemes de prevenció d’escolament._ 
+
+_4. Disposaran de sistemes de control i alarma de fuites les canonades de les instal·lacions de gran consum, les superfícies enjardinades de més de 1.000m² o les que utilitzin aigües regenerades pel reg._ 
+
+## **_Article 14. Grans consumidors d’aigua potable_** 
+
+_1. Tots aquells consumidors d’aigua potable (camps de golf, edificis industrials o de serveis, etc.) amb consums d’aigua de xarxa superiors a 5.000 m³/any, hauran de elaborar un pla de gestió sostenible del cicle de l’aigua._ 
+
+_2. La vigència d’aquest pla serà de 4 anys i s’haurà de presentar davant de l’administració municipal per a la seva aprovació._ 
+
+_3. Per l’elaboració del pla de gestió sostenible del cicle de l’aigua haurà de seguir el contingut mínim de l’Annex 5._ 
+
+## **_Article 15. Impacte visual_** 
+
+_Per als sistemes d’aprofitament d’aigua és d’aplicació el que s’estableix a les Normes Urbanístiques del Pla General Metropolità i a les Ordenances Metropolitanes d’Edificació per tal d’impedir la desfiguració de la perspectiva del paisatge o trencament de l’harmonia paisatgística o arquitectònica, i també a la preservació i protecció dels edificis, conjunts, entorns i paisatges inclosos als corresponents catàlegs o plans urbanístics de protecció del patrimoni._ 
+
+## **_Capítol III. Requisits_**
+
+<!-- pàgina 16 -->
+
+**Ajuntament de Alfarràs** 
+
+
+## **_Article 16. Requisits formals_** 
+
+_1. A la sol·licitud de la llicència o comunicació d’obres segons s’escaigui, cal adjuntar el projecte bàsic, i com annexos, les formalitats, les determinacions i especificacions de les instal·lacions i els càlculs corresponents que justifiquin el compliment d’aquesta Ordenança. En qualsevol cas, i previ a l’inici de les obres, serà necessari presentar la memòria tècnica justificativa. Aquesta memòria tècnica haurà de relacionar tots i cadascun dels articles justificant la seva aplicació o possible exempció._ 
+
+_2. La tramitació de la Comunicació envers la 1ª ocupació de l’edifici i la posada en marxa de la instal·lació objecte de la present Ordenança, un cop executades les obres, requereix la presentació d’un certificat acreditatiu com el que figura a l’annex 3 d’aquesta ordenança, emès i signat per un tècnic competent i l’empresa instal·ladoramantenidora, que faci constar que les instal·lacions executades s’ajusten al projecte i funcionen correctament._ 
+
+## **_Article 17. Millors tecnologies disponibles_** 
+
+_L’aplicació d’aquesta Ordenança es farà en cada cas d’acord amb la millor tecnologia disponible. Amb aquesta finalitat, els projectes presentats en cada moment s’hauran d’adaptar als canvis tecnològics que s’hagin produït, i tractar d’incorporar les darreres novetats tècniques._ 
+
+## **_Capítol IV. Sistemes de control i manteniment_** 
+
+## **_Article 18. Control i manteniment_** 
+
+_1. Control_ 
+
+_1.1. Els serveis tècnics municipals controlaran la correcta instal·lació i  el bon funcionament de tots els sistemes d’estalvi d’aigua mitjançant els mètodes de mesura i control que s’estimin convenients. En aquest sentit, cal que en el tràmit de la llicència de primera ocupació, s’efectuï la comprovació in situ de la instal·lació de tots els elements d’estalvi d’aigua, per la qual cosa l'empresa sol·licitant haurà d’informar de la data de finalització de les obres. Igualment, una vegada finalitzades les obres, caldrà presentar un certificat signat pel tècnic competent conforme les instal·lacions executades s’ajusten al projecte i a la normativa, utilitzant el model de l’annex 3 de la present Ordenança._ 
+
+_1.2. A tal efecte, en les inspeccions que realitzin es poden sol·licitar tots els documents sobre les instal·lacions que es considerin necessaris per garantir l’estalvi eficient de l’aigua._ 
+
+_1.3. Si es comprova que una instal·lació o el seu funcionament no s’ajusta a aquesta Ordenança, l’òrgan municipal competent practicarà els requeriments que siguin procedents i, si és necessari, resoldrà la restauració de la realitat física alterada que correspongui per assegurar- ne el compliment._
+
+<!-- pàgina 17 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_1.4. L’Alcaldia, o l’òrgan delegat a tal efecte, pot encomanar la realització d’inspeccions en edificis i construccions per tal de comprovar el compliment de les previsions d’aquesta Ordenança, de conformitat al pla d’inspeccions aprovat per aquest mateix òrgan._ 
+
+_1.5. L’Àmbit de Gestió Municipal encarregat del compliment d’aquesta Ordenança registrarà i farà el seguiment i control dels sistemes d’aigües grises instal·lats al municipi. Per a cada instal·lació haurà de disposar, com a mínim, de les següents dades:_ 
+
+- _a) L’esquema i dades tècniques, b) Dades de l’instal·lador, c) Dades del titular, propietari o responsable_ 
+
+_1.6 En qualsevol cas, caldrà garantir el compliment de la normativa vigent per a la prevenció i control de la legionel·losi en tots els elements de la instal·lació._ 
+
+- _1.7 La informació referent a les característiques, funcionament i manteniment dels dispositius instal·lats s’han d’incorporar al Manual d’ús i manteniment de l’edifici, al Llibre de l’Edifici._ 
+
+## _2. Manteniment_ 
+
+_2.1. El/s titular/s o responsable/s d’edificis i construccions que comptin amb sistemes d’estalvi d’aigua, estarà/n obligat/s a realitzar les operacions de manteniment i reparació per mantenir les instal·lacions en perfecte estat de funcionament, eficiència i eficàcia. En especial, per als sistemes de reutilització d’aigües caldrà fer manteniments periòdics que consistiran en:_ 
+
+   - _a) Neteja de filtres un mínim d’una vegada a l’any i llur reposició quan s’esgoti la seva vida útil neteja dels dipòsits d’emmagatzematge d’aigua un mínim d’una vegada a l’any_ 
+
+   - _b) Revisió del sistema de bombeig_ 
+
+   - _c) No obstant això, se seguiran les indicacions recomanades pel fabricant dels equips o del responsable de mantenir-los, sempre que aquests límits siguin superiors als mínims abans indicats._ 
+
+   - _d) En el cas de sistemes de reutilització d’aigües grises, s’han de revisar i comprovar el comptador previ a l’entrada d’aigua potable al dipòsit d’acumulació d’aigües tractades i el comptador a la sortida del sistema._ 
+
+   - _e) Conèixer el rendiment dels sistemes d’aprofitament d’estalvi d’aigua amb la lectura trimestral dels comptadors i comunicar-la als propietaris._ 
+
+- _2.2. A fi d’assegurar que es porten a terme aquestes mesures, el/s titular/s o responsable/s d’edificis i construccions hauran de subscriure un contracte de manteniment per un període mínim de 2 anys, en el que es prevegi una revisió del funcionament de tota la instal·lació com a mínim un cop l’any. El primer_
+
+<!-- pàgina 18 -->
+
+# **Ajuntament de Alfarràs** 
+
+_contracte de manteniment ha d’anar a càrrec del promotor, per tal de garantir que el sistema tindrà un correcte manteniment inicial fins que, passats els dos primers anys a comptar des de la data de la llicència de primera ocupació, la comunitat de propietaris es pugui fer càrrec del cost de manteniment de la instal·lació, que haurà d’ésser de caràcter preventiu i correctiu._ 
+
+_L’empresa encarregada del manteniment de les instal·lacions d’estalvi d’aigua haurà de prendre totes les mesures adients durant les operacions de manteniment per garantir la seguretat dels treballadors i evitar accidents._ 
+
+_El protocol de manteniment haurà d’estar en tot moment a disposició del personal encarregat del manteniment, i contindrà tota la informació necessària per garantir un bon manteniment en condicions de seguretat. Haurà de preveure la possible formació de gasos tòxics per la interacció d’elements químics de productes de rebuig, com hipoclorit sòdic (lleixiu), o àcid clorhídric (salfumant), o d’altres. En aquest sentit s’haurà de garantir una bona ventilació del local per evitar intoxicacions per inhalació abans de l’entrada del personal, i incloure un apartat al llistat de recomanacions de bones pràctiques indicant als usuaris que en el cas de fer ús d’aquest productes s’aboquin sempre als inodors i de manera independent, i mai a les dutxes o banyeres._ 
+
+_2.3. Els serveis tècnics municipals podran efectuar controls i revisions per assegurar el bon manteniment dels sistemes i prendre les accions oportunes segons es disposa en l’article 18 punts 1.3 i 1.4._ 
+
+_2.4. El tècnic facultatiu o instal·lador autoritzat ha de certificar i controlar la correcta pre-instal·lació, instal·lació i el bon funcionament de tots els sistemes d’estalvi d’aigua mitjançant els mètodes de mesura i control que s’estimin convenients._ 
+
+_2.5. El/s titular/s o responsable/s de l’edifici, construcció i/o instal·lació dotats de sistemes d’estalvi d’aigua estan obligats a fer-ne un ús efectiu, amb prohibició de tota manipulació per inutilitzar-los totalment o parcialment i/o eliminar-los._ 
+
+## **_Article 19. Suspensió d’obres i activitats_** 
+
+_1. Les llicències d’obres incorporaran com a condicions de les mateixes les disposicions establertes en la present ordenança._ 
+
+_2. L’Alcaldia, o l’òrgan delegat a tal efecte, podrà acordar la suspensió de les obres d’edificis i usos en els casos en què s’incompleixi la present Ordenança._ 
+
+_3. La potestat de suspensió d’obres i usos requerirà la instrucció d’expedient tramitat en els termes previstos a la present ordenança, sense perjudici de qualsevol altre normativa sectorial aplicable._
+
+<!-- pàgina 19 -->
+
+# **Ajuntament de Alfarràs** 
+
+## **_Article 20. Informació als usuaris_** 
+
+_1. En el moment de la compra o lloguer de l’edifici o construcció cal informar l’usuari mitjançant la facilitació d’instruccions protocol·litzades sobre l’estalvi de l’aigua, funcionament i manteniment de les instal·lacions dels sistemes d’estalvi d’aigua._ 
+
+_2. El promotor i/o venedor en cas de successives compravendes, serà responsable d’informar el comprador de l’existència dels sistemes d’estalvi d’aigua. Així mateix, el propietari serà responsable d’informar els usuaris en cas que l’edifici o construcció sigui destinat a lloguer._ 
+
+_3. Els instal·ladors autoritzats dels sistemes d’estalvi d’aigua, també han d’informar mitjançant instruccions protocol·litzades sobre l’estalvi d’aigua, funcionament i manteniment de les instal·lacions, així com el rendiment dels sistemes. 4. Els edificis plurifamiliars que disposin de sistemes d’aigües grises, s’haurà de penjar en un lloc ben visible (portes d’accés, ascensors, porta local tècnic, entrada aparcament, etc.) per part de tots els usuaris recomanacions de bon ús, que com a mínim han de disposar de les esmentades a l’Annex 2 d’aquesta ordenança._ 
+
+_5. L’empresa encarregada del manteniment de les instal·lacions d’estalvi d’aigua mantindrà informats els usuaris/propietaris de les instal·lacions de totes les operacions que s’efectuïn (manteniment, neteja, reposició de productes consumibles, recanvi, reparacions, lectura dels comptadors d’aigua, rendiment dels sistemes d’estalvi mínim trimestral, controls analítics i els seus resultats)._ 
+
+## **_Capítol V. Infraccions, sancions i procediment sancionador_** 
+
+## **_Article 21. Infraccions_** 
+
+_Són infraccions les previstes a la legislació general sobre habitatge i medi ambient, i en particular:_ 
+
+_1. Constitueix una infracció molt greu:_ 
+
+   - _1.1. No instal·lar els sistemes d’estalvi d’aigua quan sigui obligatori i d’acord amb el que preveu aquesta Ordenança._ 
+
+   - _1.2. Possibilitar que l’aigua potable entri en contacte amb la no potable._ 
+
+   - _1.3. La no senyalització o senyalització insuficient de la no potabilitat de les aigües, d’acord amb el que disposa aquesta Ordenança._ 
+
+   - _1.4. La manca de manteniment que comporti una disminució de la qualitat final de l’aigua tractada per sota els valors mínims exigits en aquesta ordenança a l’annex 1 apartat IX) i que representi un risc per la salut humana._ 
+
+   - _1.5. L’incompliment de les mesures adoptades en les situacions d’excepcionalitat o de sequera._ 
+
+_2. Constitueixen infraccions greus:_
+
+<!-- pàgina 20 -->
+
+# **Ajuntament de Alfarràs** 
+
+- _2.1. La realització incompleta o insuficient de les instal·lacions dels sistemes d’estalvi d’aigua que correspon, atenent a les característiques de l’edificació i a les exigències fixades per a cada sistema d’estalvi d’aigua._ 
+
+- _2.2. La manca de manteniment que comporti la disminució de l’efectivitat de les instal·lacions._ 
+
+_2.3. La no informació degudament protocol·litzada per part de qui correspongui sobre els sistemes d’estalvi d’aigua instal·lats a l’edifici o construcció._ 
+
+   - _2.4. L’incompliment dels requeriments i ordres d’execució dictats per assegurar el compliment d’aquesta Ordenança._ 
+
+_3. Constitueixen infraccions lleus:_ 
+
+   - _3.1. Impedir l'accés a les instal·lacions als encarregats de la funció d'inspecció habilitats a tal efecte, així com negar-se a presentar la informació sol·licitada. La reiterada pràctica d’aquesta infracció constituirà una infracció greu._ 
+
+   - _3.2. Qualsevol altre incompliment de la present Ordenança no definit com a infracció greu o molt greu._ 
+
+## **_Article 22. Sancions_** 
+
+_Les sancions que corresponen per a la comissió d’infraccions segons el que disposa el règim d’aquesta Ordenança, amb independència de les actuacions municipals tendents a impedir les utilitzacions a què doni lloc la infracció, són:_ 
+
+_1. Per infraccions lleus, multa de fins a 750 EUR._ 
+
+_2. Per infraccions greus, multa de 750 a 1.500 EUR._ 
+
+_3. Per infraccions molt greus, multa de 1.500 a 3.000 EUR._ 
+
+_L’òrgan competent per resoldre els procediments sancionadors serà l’Alcaldia o l’òrgan delegat a tal efecte._ 
+
+## **_Article 23. Multes coercitives_** 
+
+_En cas d’incompliment de les obligacions derivades dels requeriments formulats a l’empara del que estableix aquesta Ordenança, de conformitat amb el que estableix l’article 33 de la llei 3/2003, de 4 de novembre, pel qual s'aprova el Text refós de la legislació en matèria d'aigües de Catalunya, es poden imposar multes coercitives fins a la quantia màxima de 300 euros cadascuna i amb un màxim de tres de consecutives._ 
+
+## **_Article 24. Procediment sancionador_** 
+
+_El procediment sancionador, les circumstàncies de qualificació de les infraccions i les mesures complementàries a les sancions són les que s’estableixen en la legislació urbanística i sobre habitatge de Catalunya, essent en tot cas aplicable la Llei bàsica estatal 39/2015, de 1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques i el Decret 278/1993, de 9 de juny, sobre el procediment sancionador d’aplicació als  àmbits de competència de la Generalitat o altre normativa que en cada moment es pugui dictar en la matèria._
+
+<!-- pàgina 21 -->
+
+**Ajuntament de Alfarràs** 
+
+
+## **_Capítol VI. Acció de foment_** 
+
+## **_Article 25. Mesures de foment_** 
+
+_1. Per facilitar l’aplicació d’aquesta Ordenança, l’Ajuntament podrà incorporar en el pressupost anual municipal una línia de subvencions o ajuts econòmics per incentivar propietaris i promotors cap a noves instal·lacions o cap a l’adaptació de les existents a les millors tecnologies disponibles._ 
+
+_2. Per a la concessió i efectivitat de les subvencions, se seguirà en allò que sigui d’aplicació el procediment previst  per Atorgament de subvencions._ 
+
+## **_Disposició transitòria_** 
+
+_Els afectats pel contingut de l’article 14, sobre grans consumidors d’aigua, disposen fins el 31 de desembre de l’any 2024 per presentar el corresponent Pla de Gestió Sostenible del cicle de l’aigua._ 
+
+## **_Disposició derogatòria_** 
+
+_Queden derogades totes les disposicions municipals d’igual o inferior rang que s’oposin, contradiguin o resultin incompatibles amb el contingut d’aquesta Ordenança._ 
+
+## **_Disposició final_** 
+
+_La present Ordenança entrarà en vigor una vegada s’hagi publicat el seu text íntegre en el Butlletí Oficial de la Província i transcorregut el termini previst en l’article 65.2 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local._ 
+
+## **_Annex 1. Criteris tècnics per al disseny i dimensionat dels sistemes de recuperació_** 
+
+**_d’aigües grises_** 
+
+## **_Requisits tècnics mínims_** 
+
+_La instal·lació dels sistemes de reutilització d’aigües grises ha d’obeir com a mínim els següents requisits._ 
+
+## **_I – Instal·lació de canonades i recepció d’aigües grises_** 
+
+_Cal fer separació de baixants d’aigües residuals amb contingut fecal i un únic baixant per a la recollida de dutxes i banyeres (aigües grises). El baixant  d’aigües grises conduirà les aigües fins a una depuradora. L’entrada de la depuradora ha de disposar obligatòriament d’un bypass que permeti desviar les aigües grises produïdes a la xarxa de clavegueram de residuals en cas que el dipòsit d’emmagatzematge de les aigües grises sigui ple._ 
+
+## **_II – Connexions_** 
+
+_La instal·lació depuradora ha de tenir un sobreeixidor i unes vàlvules de buidatge connectades a la xarxa de clavegueram de residuals. El sobreeixidor haurà de vessar les aigües sobrants dels dipòsits per acció de la gravetat sempre que es pugui. En cas de bombejar-les, caldrà disposar d’una arqueta exclusiva per aigües grises que bombejarà les aigües a la xarxa d’aigües fecals del carrer. Així, el disseny de l’edifici_
+
+<!-- pàgina 22 -->
+
+**Ajuntament de Alfarràs** 
+
+
+_haurà de preveure que el sistema de depuració es trobi per sobre del nivell de clavegueram._ 
+
+## **_III – Subministrament d’aigua de xarxa_** 
+
+_Cal preveure una entrada d’aigua de xarxa per tal de garantir en tot moment el subministrament d’aigua a les cisternes dels inodors, i incorporar un sistema de doble seguretat o trencament de flux per evitar contaminació de la xarxa d’aigua potable._ 
+
+_Per tal de poder comprovar l’eficiència i el bon funcionament de la depuradora, s’ha de disposar obligatòriament de 2 comptadors d’aigua diferenciats ubicats al subministrament d’aigua gris depurada cap a les cisternes i al subministrament d’aigua de xarxa cap al dipòsit d’aigua gris depurada. L’empresa de manteniment haurà d’efectuar lectures trimestrals dels comptadors de manera regular per tal de comprovar que el sistema de depuració d’aigües grises no consumeix una quantitat d’aigua de xarxa anormalment elevada. Els valors mesurats hauran de ser compartits entre els usuaris/propietat/empresa de manteniment._ 
+
+_En cas de fallada del sistema de depuració hi ha d’haver un sistema “bypass” que permeti subministrar aigua a les cisternes dels wàters directament des de la xarxa d’aigua potable. Aquest “bypass” disposarà de vàlvules antiretorn i sempre estarà desmuntat, de manera que quan es necessiti s’haurà d’empalmar expressament._ 
+
+## **_IV – Local tècnic_** 
+
+_Cal preveure parts comunes als edificis i construccions per allotjar el sistema de depuració d’aigües grises. Aquest local ha de complir unes característiques mínimes:_ 
+
+- _S’ha de preveure el disseny d’aquest sistema, juntament amb els altres subministraments, i fer que tot el conjunt de canonades discorri per l’interior dels edificis i construccions, evitant així l’impacte visual_ 
+
+- _Ha de ser de fàcil accés._ 
+
+- _Ha de ser d’ús exclusiu. S’establirà un tancament del recinte de depuració que podrà ser d’obra, cerca metàl·lica, o qualsevol altre sistema amb la finalitat d’impedir l’accés a personal aliè. La porta d’accés ha de disposar de clau, un rètol on s’indiqui “Sala de Depuració” i el rètol reglat que expressi “Prohibit el pas a tota persona no autoritzada” , com el que figura a l’annex 4.3._ 
+
+- _Ha de tenir dimensions mínimes per tal de poder dur a terme el manteniment en condicions de seguretat._ 
+
+- _La sala haurà de disposar d’un sistema general de ventilació que podrà ser híbrida o mecànica, per tal d’evitar l’acumulació dels possibles gasos emesos per la descomposició de la matèria orgànica que porta l’aigua i dels vapors despresos dels productes químics possiblement utilitzats en la desinfecció (lleixius, clor, ...). Aquest sistema haurà de complir amb les següents preceptes:_ 
+
+   - _El cabal de ventilació mínim exigit serà de 10 litres per segon per metre quadrat de superfície del recinte (10 l/s per m²)._
+
+<!-- pàgina 23 -->
+
+# **Ajuntament de Alfarràs** 
+
+   - _Les obertures d’extracció s’hauran de connectar a conductes d’extracció que sortiran per damunt de la teulada._ 
+
+   - _Els conductes d’extracció seran exclusius per aquest ús i no es podran compartir amb locals d’altres usos._ 
+
+- _S’ha d’ubicar i dissenyar el local de tal manera que els habitants dels habitatges propers al local tècnic no pateixin molèsties derivades del soroll que pugui produir el funcionament normal del sistema de depuració. En concret, s’ha d’evitar que les parets del local siguin contigües amb algun habitatge, i les bombes han de disposar de coixinets de fixació a les parets per a reduir l’impacte de les vibracions o estar allunyades de les parets (0,5 metres com a mínim)_ 
+
+- _Ha de disposar d’un embornal amb sifó per tal de recollir possibles vessaments, connectat per gravetat a la xarxa d’aigües residuals de l’edifici o al clavegueram. El local ha d’estar ubicat per sobre del nivell de la xarxa de clavegueram._ 
+
+- _Ha de disposar d’un endoll per a la connexió d’equips mòbils._ 
+
+- _Ha de disposar d’una presa d’aigua potable per a les neteges_ 
+
+- _Ha de disposar d’una caixa o indret específic fàcilment localitzable per tal de guardar la documentació:_ 
+
+   - _i. Manual d’instal·lació_ 
+
+   - _ii. Manual de funcionament del sistema (fabricant)_ 
+
+   - _iii. Llistat de característiques dels elements accessoris del sistema (marca, model i referències dels fabricants dels mateixos)_ 
+
+   - _iv. Llistat de característiques dels consumibles i referències dels fabricants i subministradors_ 
+
+   - _v. Còpia del contracte de manteniment i referències de l’empresa contractada._ 
+
+   - _vi. Registre de les operacions de manteniment efectuades._ 
+
+## **_V – Bombeig i xarxa de distribució d’aigües tractades_** 
+
+_Per tal de garantir el sistema de bombeig, s’ha d’establir un sistema de doble bomba com a mesura preventiva d’avaries. També es podrà distribuir per gravetat quan les cisternes estiguin situades a un nivell inferior al de la depuradora._ 
+
+_S’ha de tenir en compte que alguns sistemes de tractament químic poden induir un risc més alt de corrosió de les canonades. Si s’escull utilitzar canonades que poden patir corrosió, s’ha de justificar que s’ha avaluat el risc induït pel sistema de tractament._ 
+
+_En tot cas, la xarxa de distribució de les aigües tractades haurà de complir les disposicions del Codi Tècnic de l’Edificació sobre Salubritat pel que fa als productes de construcció (DB HS4, capítol 6 i HS5). Les canonades d’aigua freda no podran veure’s afectades pels focus de calor, per la qual cosa hauran d’estar separades de les canalitzacions d’aigua calenta (ACS o calefacció) com a mínim 4 cm. De trobar-se en vertical, la canonada d’aigua freda haurà d’anar sempre per sota de la d’aigua calenta._
+
+<!-- pàgina 24 -->
+
+# **Ajuntament de Alfarràs** 
+
+_En cas d’utilitzar un tractament químic a base de clor, la dosificació de clor màxima permesa és de 4 ppm._ 
+
+## **_VI – Posada en marxa_** 
+
+_En edificis plurifamiliars, la posada en marxa del sistema ha de ser quan  l’ocupació d’habitatges arribi al 30 %._ 
+
+_La posada en marxa es farà per part de personal competent de l’empresa de manteniment contractada._ 
+
+_La posada en marxa s’haurà de fer injectant a l’aigua depurada un colorant blau no tòxic i biodegradable, per tal de poder detectar possibles encreuaments o fuites en el sistema. Es tornarà a seguir aquest procediment després d’una reparació molt important o uns canvis substancials al sistema._ 
+
+_Després de la posada en marxa, es seguirà fent aquesta injecció permanentment durant el primer mes i quan es superi el 80% de l’ocupació que es programarà una nova injecció de colorant com a mitjà d’informació als  usuaris per a indicar que l’aigua no és de xarxa d’aigua  potable._ 
+
+_El promotor de l’obra és el responsable d’assegurar que al constituir-ne la nova Comunitat de Veïns tots els propietaris coneixen el funcionament i normes d’ús de les instal·lacions._ 
+
+## **_VII – Càlcul de la demanda_** 
+
+_El càlcul de la instal·lació d’aigües grises ha de tenir en compte l’ús de l’habitatge o construcció._ 
+
+- _Edificis unifamiliars i plurifamiliars Es pren com a càlcul de referència que el consum mitjà d’aigua per a inodors que tenen incorporats sistemes d’estalvi d’aigua, és de 48 litres/persona/dia._ 
+
+- _Hotels_ 
+
+   - _Es pren com a càlcul de referència que el consum mitjà d’aigua per a inodors que tenen incorporats sistemes d’estalvi d’aigua, és de 60 litres/usuari/dia_ 
+
+- _Complexos esportius_ 
+
+   - _Es pren com a càlcul de referència que el consum mitjà d’aigua per a inodors que tenen incorporats sistemes d’estalvi d’aigua, és de 48 litres/usuari/dia_ 
+
+## **_VIII – Esquema orientatiu de les instal·lacions de recuperació d’aigües grises_** 
+
+_A més del sistema de tractament principal, el sistema ha de disposar d’un dipòsit d’arribada i d’emmagatzematge de les aigües grises provinent de les dutxes, banyeres i rentamans que subministri el sistema de tractament principal i un dipòsit d’emmagatzematge de les aigües grises   depurades._
+
+<!-- pàgina 25 -->
+
+# **Ajuntament de Alfarràs** 
+
+_En els casos en que s’utilitzi sistemes de desinfecció per hipoclorit, es recomana establir un nivell màxim de dosificació mitjançant sondes redox o similar així com un control rutinari de clor residual._ 
+
+## **_IX – Mostrejos i qualitat de l’aigua tractada_** 
+
+_S’hauran d’efectuar analítiques de mostrejos de l’aigua gris depurada, subministrada amb una freqüència de mostres determinada que alterni matí/tarda cada trimestre, per tal de comprovar la qualitat de l’aigua gris tractada, comprovant així el bon funcionament del sistema._ 
+
+_Els mostrejos es realitzaran en els punts següents:_ 
+
+- _a) A l’entrada del sistema de tractament_ 
+
+- _b) A la sortida del sistema de tractament a una cisterna d’inodor allunyada del sistema_ 
+
+_Els paràmetres a analitzar seran els següents:_ 
+
+- _a) La terbolesa: dona informació sobre el correcte funcionament del sistema, doncs una terbolesa elevada protegeix els microorganismes de la desinfecció, pot estimular la proliferació de bacteris i generar una demanda significativa del clor. Es troba relacionada amb la percepció per part dels usuaris._ 
+
+- _b) E.coli:  Microorganisme bacterià indicador de la contaminació fecal. És un indicador bàsic pel que fa a seguretat sanitària._ 
+
+_Els requisits mínims exigits pel que fa a l’aigua tractada seran els següents o si són més restirctius, els requisits  indicats per la reglamentació actual:_ 
+
+- _a) Terbolesa: 2 NTU b) E.Coli: 0 UFC / 100 ml (absència) c) PH (7-7,5)_ 
+
+_En cas d’utilitzar un tractament químic a base d’hipoclorit, també s’haurà de mesurar la concentració de clor residual._ 
+
+_En l’absència d’una normativa comunitària, estatal o autonòmica, aquests requisits són provisionals, a l’espera de l’aprovació d’una normativa d’escala superior per part de les institucions corresponents. Quan s’aprovi una normativa referent a criteris biològics de referència per a les aigües grises depurades destinades a l’ús de cisternes d’inodors, quedaran cancel·lats els requisits de la present Ordenança i seran substituïts pels novament aprovats._ 
+
+## **_Annex 2. Recomanacions a seguir pel que fa a l’ús de les depuradores d’aigües grises_** 
+
+_→ Evitar l’abocament de tints, colorants, pintures, medicaments, matèries orgàniques (menjar), etc... que puguin interferir en la qualitat de l’aigua tractada o en el correcte funcionament dels equips instal·lats._ 
+
+_► Durant els períodes de poc ús de l’aigua gris (vacances, caps de setmana, etc..) és quan més possibilitat existeix en l’aparició de males olors degut a l’aigua estancada que pugui quedar en els elements i trams finals de la xarxa de distribució_
+
+<!-- pàgina 26 -->
+
+# **Ajuntament de Alfarràs** 
+
+_(canalitzacions, lavabos, etc...). Es recomana com a mesura preventiva, posar una pastilla de clor dins dels dipòsits dels WC (de les de colors dels supermercats), evitant així que l’aigua que es quedi sense utilitzar a les cisternes es corrompi i emeti males olors._ 
+
+_► En cas de tenir olors irritants per la sobre-dosificació d’algun additiu (hipoclorit) caldrà comprovar els nivells d’additius i el correcte funcionament de les bombes amb dosificació per part de l’empresa de manteniment._ 
+
+_► La goma de silicona del polsador dels WC és la que s’arruga i es deteriora amb el temps, creant fugues i consum d’aigua constant de les cisternes que desequilibra el balanç de la demanda teòrica i ús final d’aigua gris tractada. La revisió periòdica i la substitució de la goma en cas d’estar defectuosa, evitarà un increment de les despeses de manteniment de les instal·lacions, sobretot pel que fa a l’excés de  consum d’aigua de xarxa de la comunitat de veïns._ 
+
+_► Regular l’aportació d’aigua de xarxa al dipòsit final d’aigua tractada, per limitar al mínim l’omplerta addicional i reduir consums i costos de l’aigua de xarxa de la comunitat (controlar la sonda de nivell del dipòsit o regular al mínim el cabal)._ 
+
+_► Comprovar el manteniment realment realitzat per l’empresa contractada, la seva freqüència (revisió mensual mínima) i l’existència d’un llibre de registre amb les actuacions fetes i els subministres utilitzats._ 
+
+_► Implementar un sistema de buidatge i renovació automàtic de l’aigua,    quan l’equip d’aigües grises mantingui retingudes les aigües grises tractades sense consumir durant més de 24 hores, dins el dipòsit de la depuradora, per evitar-ne la degradació de la mateixa o bé garantir-ne el manteniment de les seves propietats per mitjà d’un tractament específic._ 
+
+_L’anterior Ordenança entrarà en vigor una vegada hagi estat publicat el seu text íntegre en el Butlletí Oficial e la Província de Barcelona i hagi transcorregut el termini de 15 dies a què es refereix l’article 65.2) de la Llei estatal 7/1985, de 2 d’abril, reguladora de les bases del règim local._ 
+
+_La qual cosa es fa pública per al general coneixement._ 
+
+_L’alcalde_ 
+
+_Joan Carles Garcia Guillamon_ 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per JOAN CARLES GARCIA (R: P) en data 16/10/2023
+
