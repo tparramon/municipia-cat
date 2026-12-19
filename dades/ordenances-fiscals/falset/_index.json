@@ -56,6 +56,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -91,6 +97,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -126,6 +138,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Preu públic pels diferents serveis i activitats de la Fira del Vi",
@@ -160,6 +173,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -195,6 +209,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -230,6 +250,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -265,6 +291,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic en matèria de promoció cultural i festiva, comerç i activitats econòmiques",
@@ -299,6 +326,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -334,6 +362,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -369,6 +398,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -404,6 +434,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -439,6 +470,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -474,6 +506,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -509,6 +542,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -544,6 +578,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -579,6 +614,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -614,6 +650,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic per la inscripció a la cursa de muntanya Vila de Falset",
@@ -642,10 +679,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20584314",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -681,6 +726,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -713,9 +759,15 @@
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
+    "metode": "regla-titol",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -751,6 +803,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
