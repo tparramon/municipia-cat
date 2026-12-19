@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08143",
+  "nom": "Òdena",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.odena.cat",
+  "slug_portal": "odena"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/odena/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 16,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2015-c5afe3",
+   "titol": "Ajuntament d'Òdena, empleats públics",
+   "data": "2015-05-04",
+   "url": "https://cido.diba.cat/convenis_collectius/15305",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_01_20100120_BOPB_20100120_010_025.pdf",
+   "fitxer": "documents/CV-2015-c5afe3.md",
+   "pagines": 16,
+   "paraules": 21512,
+   "sha256": "4f985f36f2a180fb",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "16 de 16 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-1995-e2ddc7",
+   "titol": "Ajuntament de Òdena, personal laboral",
+   "data": "1995-06-20",
+   "url": "https://cido.diba.cat/convenis_collectius/1658",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/1658 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-1995-983bfc",
+   "titol": "Ajuntament de Òdena, personal funcionari",
+   "data": "1995-04-24",
+   "url": "https://cido.diba.cat/convenis_collectius/1526",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/1526 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
