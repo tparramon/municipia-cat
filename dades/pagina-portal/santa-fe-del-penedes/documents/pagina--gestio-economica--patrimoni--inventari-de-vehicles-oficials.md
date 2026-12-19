@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 49
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/vilallongadelcamp/govern-obert-i-transparencia/ac
 data: "2026-09-16"
 font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
 pagines: 1
-paraules: 57
+paraules: 206
 extraccio: "html"
 motor: "6"
 ---
@@ -18,3 +18,9 @@ La Comissió Nacional d’Accés, Avaluació i Tria Documental (CNAATD) de la Ge
 El Registre de destrucció de documents és l’instrument que permet controlar l’eliminació de documents.
 
 Actualment no se'n disposa.
+
+| ORGAN | MUNICIPI | COMARCA | ADMINISTRACIO | CODI | SERIE | ANY_DOCUMENTACIO | Ml | Gb | ORGAN_DESTRUCTOR | OBSERVACIONS | ANY_DESTRUCCIO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Vilallonga del Camp | Tarragonès | Local | #22 | Expedients d’inspecció i control en matèria tributària | 2011 | 02 | 0 | Diputació de Tarragona |  | 2025-10-31T00:00:00 |
+|  | Vilallonga del Camp | Tarragonès | Local | #22 | Expedients d’inspecció i control en matèria tributària | 2012 | 02 | 0 | Diputació de Tarragona |  | 2025-10-31T00:00:00 |
+|  | Vilallonga del Camp | Tarragonès | Local | #22 | Expedients d’inspecció i control en matèria tributària | 2013 | 01 | 0 | Diputació de Tarragona |  | 2025-10-31T00:00:00 |

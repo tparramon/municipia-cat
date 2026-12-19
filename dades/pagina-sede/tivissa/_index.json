@@ -4,7 +4,7 @@
   "nom": "Tivissa",
   "comarca": "Ribera d'Ebre",
   "provincia": "Tarragona",
-  "web": "http://www.tivissa.cat",
+  "web": "https://www.tivissa.cat",
   "slug_portal": "tivissa"
  },
  "font": {
@@ -65,7 +65,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 53,
@@ -124,25 +124,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--46ead4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2afc59",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43150",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://tivissa.eadministracio.cat/preview-document/dd63456b-da0c-45dd-b99c-fd19dbb2c96c",
-   "data": null,
-   "dins_de": "https://tivissa.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 427,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "cc9edc329f3bffed304dfa75ebce9bf1ed2a347ce37e6c0b1cbedf18da197c95",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2afc59.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--d8db79",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -160,6 +141,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--d8db79.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2afc59",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43150",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://tivissa.eadministracio.cat/preview-document/dd63456b-da0c-45dd-b99c-fd19dbb2c96c",
+   "data": null,
+   "dins_de": "https://tivissa.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 427,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cc9edc329f3bffed304dfa75ebce9bf1ed2a347ce37e6c0b1cbedf18da197c95",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2afc59.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6d1e5c",

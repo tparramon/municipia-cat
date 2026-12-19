@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08016",
+  "nom": "Bagà",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.baga.cat",
+  "slug_portal": "baga"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/baga/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "PC-2015-d29469",
+   "titol": "Plec de clàusules administratives generals de contractació aplicables als contractes de serveis, de subministraments, d'obres i instal·lacions, de concessió d'obra publica, a altres contractes administratius i als privats",
+   "data": "2015-06-05",
+   "url": "https://cido.diba.cat/contractacio/6441533",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=695163&type=01&language=ca_ES",
+   "fitxer": "documents/PC-2015-d29469.md",
+   "pagines": 2,
+   "paraules": 930,
+   "sha256": "156e2d39dad3b482",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2002-faedaa",
+   "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions, de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
+   "data": "2002-10-21",
+   "url": "https://cido.diba.cat/contractacio/2046058",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_10_20021015_BOPB_20021015_022_022.pdf",
+   "fitxer": "documents/PC-2002-faedaa.md",
+   "pagines": 1,
+   "paraules": 1053,
+   "sha256": "8b38fa13479431cd",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparenc
 data: "2023-02-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 122
+paraules: 119
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El quadre de classificació és una estructura jeràrquica i lògica de conceptes que reflecteix les diferents funcions, activitats i transaccions de l’ens, i que permet identificar-ne i agrupar-ne físicament o intel·lectualment els documents i facilitar-ne la recuperació.
 
@@ -28,5 +28,3 @@ Es pot descarregar la versió csv del següent enllaç
 Es pot descarregar la versió xls del següent enllaç
 
 [QdCAL per dades obertes en format xlsx (actualització gener 2023)](https://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/14_Gestio_documental/03_GD_Administracio_Local/01_Suport_administracio_local/01_Model_QdCM/20230123_Actualizacio_Gener_2023/20230201_QdCAL_dades_obertes.xlsx)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santaceciliadevoltrega/indicadors-de-transparencia)

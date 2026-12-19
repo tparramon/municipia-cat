@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Actualment, l'Ajuntament de Santa Fe del Penedès no disposa d'un apartat on s'exposin les notícies i opinions sobre les actuacions de govern i de l'oposició.

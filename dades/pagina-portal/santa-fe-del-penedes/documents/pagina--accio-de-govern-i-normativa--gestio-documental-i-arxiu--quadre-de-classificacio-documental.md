@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 252
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El Quadre de classificació (QdC) és una estructura jeràrquica i lògica que reflecteix les funcions i activitats de l'administració i que permet identificar i agrupar temàticament els documents.
 

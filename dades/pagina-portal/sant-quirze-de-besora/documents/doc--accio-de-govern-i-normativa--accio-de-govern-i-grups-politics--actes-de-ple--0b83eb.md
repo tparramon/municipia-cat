@@ -1,0 +1,276 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0b83eb"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08237"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/823780001/2023/1e53dadb-06c5-475f-8bec-ad5d2d1303df/ACTA%20PLE%20ORDINARI%2024%207%202023%20N.%207%202023.pdf"
+data: "2023"
+pdf: "https://media.seu-e.cat/acteca/823780001/2023/1e53dadb-06c5-475f-8bec-ad5d2d1303df/ACTA%20PLE%20ORDINARI%2024%207%202023%20N.%207%202023.pdf"
+pagines: 21
+paraules: 780
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS Núm.: **2023/8** 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES 
+
+Codi per a validació: **GH0BZ-WHZ9Q-BF1W1** Data d'emissió: **8 de Agost de 2023 a les 10:09:54 Pàgina 1 de 21** 
+
+SIGNATURES 
+
+- 1.- Alcalde de l'Ajuntament de Sant Quirze de Besora.Signat 07/08/2023 12:34 
+
+2.- Secretari Interventor de l'Ajuntament de Sant Quirze de Besora.Signat 08/08/2023 08:47
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES 
+
+
+1.- Alcalde de l'Ajuntament de Sant Quirze de Besora.Signat 07/08/2023 12:34
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 
+
+08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 5 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 6 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 7 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 8 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 9 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 10 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES 
+
+Codi per a validació: **GH0BZ-WHZ9Q-BF1W1** Data d'emissió: **8 de Agost de 2023 a les 10:09:54** 
+
+**Pàgina 10 de 21** 
+
+
+- 1.- Alcalde de l'Ajuntament de Sant Quirze de Besora.Signat 07/08/2023 12:34
+
+<!-- pàgina 11 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+Núm.: **2023/8** 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 12 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 13 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 14 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+Núm.: **2023/8** 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 15 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 16 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 17 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+Núm.: **2023/8** 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 18 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+Núm.: **2023/8** 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 19 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES 
+
+
+- 1.- Alcalde de l'Ajuntament de Sant Quirze de Besora.Signat 07/08/2023 12:34
+
+<!-- pàgina 20 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+
+<!-- pàgina 21 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/8_ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2023 N. 7/2023_07082023** (versión 2) 
+
+ESTAT 
+
+**SIGNAT** 08/08/2023 08:47 
+
+ALTRES DADES
+

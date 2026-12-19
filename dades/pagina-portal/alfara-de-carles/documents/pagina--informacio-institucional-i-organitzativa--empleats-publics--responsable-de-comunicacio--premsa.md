@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Les funcions de comunicació i premsa són assumides directament per l'àrea d'Alcaldia, presidida per l'alcalde d'Alfara de Carles, el Sr. Jordi Forné Ribé
 

@@ -4,7 +4,8 @@
   "nom": "Espunyola",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.diba.es/municipis/munview.asp?Ine=08078&Vista=1"
+  "web": "https://www.diba.cat/ca/inici",
+  "slug_portal": "espunyola"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,12 +22,149 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 282,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-8776b4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-10-14",
+   "url": "http://bop.diba.cat/anunci/3684208",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3684208",
+   "fitxer": "documents/OF-2024-8776b4.md",
+   "pagines": 2,
+   "paraules": 582,
+   "sha256": "10f7f231571e289f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224881"
+  },
+  {
+   "id": "OF-2024-766575",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3712759",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712759",
+   "fitxer": "documents/OF-2024-766575.md",
+   "pagines": 96,
+   "paraules": 43742,
+   "sha256": "a98d950178efc87a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (96 pàgines). S'ha transcrit el que fa referència a Espunyola (pàg. 1–96); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–96",
+   "pagines_text": 96,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224881"
+  },
+  {
+   "id": "OF-2025-8f4109",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-10-14",
+   "url": "http://bop.diba.cat/anunci/3832546",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3832546",
+   "fitxer": "documents/OF-2025-8f4109.md",
+   "pagines": 2,
+   "paraules": 534,
+   "sha256": "ff1b481df06db3f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425035"
+  },
+  {
+   "id": "OF-2025-315af5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-18",
+   "url": "http://bop.diba.cat/anunci/3874547",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874547",
+   "fitxer": "documents/OF-2025-315af5.md",
+   "pagines": 76,
+   "paraules": 35332,
+   "sha256": "13a80bc197b91151",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (76 pàgines). S'ha transcrit el que fa referència a Espunyola (pàg. 1–76); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–76",
+   "pagines_text": 76,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425035"
+  },
+  {
+   "id": "OF-2026-61b351",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 18/12/2025 / OF núm. 29 (BOPB 0)",
+   "data": "2026-02-16",
+   "url": "http://bop.diba.cat/anunci/3897558",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3897558",
+   "fitxer": "documents/OF-2026-61b351.md",
+   "pagines": 2,
+   "paraules": 619,
+   "sha256": "e6b3f3202f9918e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425035"
+  },
+  {
+   "id": "OF-2026-a94dbe",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4005523",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005523",
+   "fitxer": "documents/OF-2026-a94dbe.md",
+   "pagines": 3,
+   "paraules": 669,
+   "sha256": "a8e2652c30873a2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22372176"
+  },
+  {
+   "id": "OF-2026-7189a7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-16",
+   "url": "http://bop.diba.cat/anunci/4028966",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028966",
+   "fitxer": "documents/OF-2026-7189a7.md",
+   "pagines": 101,
+   "paraules": 47033,
+   "sha256": "c4e41496f69c0739",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (101 pàgines). S'ha transcrit el que fa referència a Espunyola (pàg. 1–101); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–101",
+   "pagines_text": 101,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22372176"
+  }
+ ]
 }

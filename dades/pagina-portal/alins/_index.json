@@ -4,14 +4,14 @@
   "nom": "Alins",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://alins.ddl.net",
+  "web": "https://alins.ddl.net",
   "slug_portal": "alins"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--042607",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25017",
-   "titol": "Llistat d'Amessos i exclossos",
-   "url": "https://seu-e.cat/documents/5769395/0/Llistat+d%27Amessos+i+exclossos/f001ae56-e9c8-4c83-ac75-b226152ef45e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/5769395/0/Llistat+d%27Amessos+i+exclossos/f001ae56-e9c8-4c83-ac75-b226152ef45e",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 281,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "35b92383e5d534dddf3a22d7543b13cd2b0484dd4e267b223ebcf3ccd5c35908",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--042607.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--436558",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -2244,6 +2226,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2c1b6e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--042607",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25017",
+   "titol": "Llistat d'Amessos i exclossos",
+   "url": "https://seu-e.cat/documents/5769395/0/Llistat+d%27Amessos+i+exclossos/f001ae56-e9c8-4c83-ac75-b226152ef45e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/5769395/0/Llistat+d%27Amessos+i+exclossos/f001ae56-e9c8-4c83-ac75-b226152ef45e",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 281,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "35b92383e5d534dddf3a22d7543b13cd2b0484dd4e267b223ebcf3ccd5c35908",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--042607.md"
   }
  ],
  "pendents": 0

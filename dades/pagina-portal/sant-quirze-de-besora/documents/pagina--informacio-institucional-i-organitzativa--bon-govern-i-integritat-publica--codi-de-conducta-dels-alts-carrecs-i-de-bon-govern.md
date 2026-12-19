@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santquirzedebesora/govern-obert-i-transparencia/i
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 180
+paraules: 213
 extraccio: "html"
 motor: "6"
 ---
@@ -24,3 +24,7 @@ Aquest codi té dos objectius fonamentals:
 El codi ètic de l’Ajuntament de Sant Quirze de Besora és aplicable a tots els treballadors i treballadores de l’Ajuntament i a tots els càrrecs electes.
 
 Els principis ètics recollits en aquest codi s’hauran de respectar també per part de les entitats i empreses privades amb les que l’ajuntament manté relació, així com les associacions i entitats que rebin subvencions públiques per part de l’ajuntament.
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi ètic, de conducta i de bon govern | 2023-02-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14648766) |  |

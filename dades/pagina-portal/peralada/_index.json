@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
-  "total": 335,
+  "total": 377,
   "pagines": 135,
   "pagines_text": 36,
-  "documents": 200,
-  "documents_text": 195,
+  "documents": 242,
+  "documents_text": 201,
   "sense_text": 99,
-  "errors": 3,
-  "paraules": 1222868,
+  "errors": 39,
+  "paraules": 1227006,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 34,
   "seccions_antigues": 2,
   "actualitzat_propi": "2026-01-09",
   "seccions_propies_amb_data": 21,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 3221
+  "pagines_pdf": 3236
  },
  "documents": [
   {
@@ -2206,25 +2206,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2154496/20330784/Actes+administratiu+domini+p%C3%BAblic+fins+a+2025/bd5b7368-f17f-4e5d-95e0-8cfae035d3c5 (https://seu-e.cat/documents/2154496/20330784/Actes+administratiu+domini+p%C3%BAblic+fins+a+2025/bd5b7368-f17f-4e5d-95e0-8cfae035d3c5: ZIP que no sabem llegir a https://seu-e.cat/documents/2154496/20330784/Actes+administratiu+domini+p%C3%BAblic+fins+a+202)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd7e7e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17132",
-   "titol": "Acta del Ple 4 de desembre de 2025",
-   "url": "https://seu-e.cat/documents/2154496/19716523/Acta+del+Ple+4+de+desembre+de+2025/4bd48437-f0e4-47eb-8eae-bfc9a84429c2",
-   "data": "2025-12-04",
-   "pdf": "https://seu-e.cat/documents/2154496/19716523/Acta+del+Ple+4+de+desembre+de+2025/4bd48437-f0e4-47eb-8eae-bfc9a84429c2",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 15760,
-   "pagines": 40,
-   "extraccio": "ocr",
-   "sha256": "b313dc5d0916ada1d2d41c6c8a647ad9e3afaacfc3378b6ba21a3958f2aafd7e",
-   "format": "pdf",
-   "avisos": "40 de 40 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd7e7e.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7f10c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2242,6 +2223,25 @@
    "avisos": "52 de 52 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7f10c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd7e7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17132",
+   "titol": "Acta del Ple 4 de desembre de 2025",
+   "url": "https://seu-e.cat/documents/2154496/19716523/Acta+del+Ple+4+de+desembre+de+2025/4bd48437-f0e4-47eb-8eae-bfc9a84429c2",
+   "data": "2025-12-04",
+   "pdf": "https://seu-e.cat/documents/2154496/19716523/Acta+del+Ple+4+de+desembre+de+2025/4bd48437-f0e4-47eb-8eae-bfc9a84429c2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 15760,
+   "pagines": 40,
+   "extraccio": "ocr",
+   "sha256": "b313dc5d0916ada1d2d41c6c8a647ad9e3afaacfc3378b6ba21a3958f2aafd7e",
+   "format": "pdf",
+   "avisos": "40 de 40 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd7e7e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a39081",
@@ -2861,24 +2861,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee7737.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b31ae",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17132",
-   "titol": "Acta del Ple del 15 de desembre de 2022",
-   "url": "https://seu-e.cat/documents/2154496/13910956/Acta+del+Ple+del+15+de+desembre+de+2022/5b0c5575-765a-424b-8836-ee5f1b14235e",
-   "data": "2022-12-15",
-   "pdf": "https://seu-e.cat/documents/2154496/13910956/Acta+del+Ple+del+15+de+desembre+de+2022/5b0c5575-765a-424b-8836-ee5f1b14235e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 14572,
-   "pagines": 34,
-   "extraccio": "text-natiu",
-   "sha256": "6bf12aab7acad752690a254ee240525bc04a83ae1b4052b9d0f14c6f1578bd5f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b31ae.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed6ed9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2913,6 +2895,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--26759a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b31ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17132",
+   "titol": "Acta del Ple del 15 de desembre de 2022",
+   "url": "https://seu-e.cat/documents/2154496/13910956/Acta+del+Ple+del+15+de+desembre+de+2022/5b0c5575-765a-424b-8836-ee5f1b14235e",
+   "data": "2022-12-15",
+   "pdf": "https://seu-e.cat/documents/2154496/13910956/Acta+del+Ple+del+15+de+desembre+de+2022/5b0c5575-765a-424b-8836-ee5f1b14235e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 14572,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "6bf12aab7acad752690a254ee240525bc04a83ae1b4052b9d0f14c6f1578bd5f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b31ae.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fe3972",
@@ -3586,24 +3586,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--faaeba.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--12baaf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17132",
-   "titol": "11_2018_EXTRAORDINARI.pdf",
-   "url": "https://seu-e.cat/documents/2154496/9699282/11_2018_EXTRAORDINARI.pdf/6288edc5-5ac3-47fc-b41e-bb261ef6597f",
-   "data": "2018-12-12",
-   "pdf": "https://seu-e.cat/documents/2154496/9699282/11_2018_EXTRAORDINARI.pdf/6288edc5-5ac3-47fc-b41e-bb261ef6597f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2693,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "b26d3dc0ec0c1b7d4fba7a7279a8137cafe6598042d21f41ccf8e4d94b7c6f01",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--12baaf.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f1af5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3620,6 +3602,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f1af5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--12baaf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17132",
+   "titol": "11_2018_EXTRAORDINARI.pdf",
+   "url": "https://seu-e.cat/documents/2154496/9699282/11_2018_EXTRAORDINARI.pdf/6288edc5-5ac3-47fc-b41e-bb261ef6597f",
+   "data": "2018-12-12",
+   "pdf": "https://seu-e.cat/documents/2154496/9699282/11_2018_EXTRAORDINARI.pdf/6288edc5-5ac3-47fc-b41e-bb261ef6597f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2693,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b26d3dc0ec0c1b7d4fba7a7279a8137cafe6598042d21f41ccf8e4d94b7c6f01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--12baaf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f5981f",
@@ -3674,25 +3674,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0771af.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--15c487",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17132",
-   "titol": "06_2018_EXTRAORDINARI.pdf",
-   "url": "https://seu-e.cat/documents/2154496/9699282/06_2018_EXTRAORDINARI.pdf/ab564083-2adc-47d2-9f8a-4c397828e6d3",
-   "data": "2018-06-19",
-   "pdf": "https://seu-e.cat/documents/2154496/9699282/06_2018_EXTRAORDINARI.pdf/ab564083-2adc-47d2-9f8a-4c397828e6d3",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4125,
-   "pagines": 12,
-   "extraccio": "ocr",
-   "sha256": "0af90cbc1457488c5e1958218d55dbb5535cea5802a9dc8d1c141fa767b02761",
-   "format": "pdf",
-   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--15c487.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7d6c95",
@@ -4378,6 +4359,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6c7382.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--15c487",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17132",
+   "titol": "06_2018_EXTRAORDINARI.pdf",
+   "url": "https://seu-e.cat/documents/2154496/9699282/06_2018_EXTRAORDINARI.pdf/ab564083-2adc-47d2-9f8a-4c397828e6d3",
+   "data": "2018-06-19",
+   "pdf": "https://seu-e.cat/documents/2154496/9699282/06_2018_EXTRAORDINARI.pdf/ab564083-2adc-47d2-9f8a-4c397828e6d3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 4125,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "0af90cbc1457488c5e1958218d55dbb5535cea5802a9dc8d1c141fa767b02761",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--15c487.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f58b98",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -4761,24 +4761,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a4500.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--030eb2",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17132",
-   "titol": "Conveni de col·laboració amb Orange pel desplegament d'infraestructures de telecomunicacions a Peralada",
-   "url": "https://seu-e.cat/documents/2154496/17335919/Conveni+de+col%C2%B7laboraci%C3%B3+amb+Orange+pel+desplegament+d%27infraestructures+de+telecomunicacions+a+Peralada/b448133a-0bd7-4057-b397-877e68a2e28f",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2154496/17335919/Conveni+de+col%C2%B7laboraci%C3%B3+amb+Orange+pel+desplegament+d%27infraestructures+de+telecomunicacions+a+Peralada/b448133a-0bd7-4057-b397-877e68a2e28f",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 3846,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "c5e02d2089c41defbdcff50b6f4e63205159ffc0debeffc535d2c664474cdbe2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--030eb2.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--466bb1",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -4797,22 +4779,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--466bb1.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eff764",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--030eb2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "17132",
-   "titol": "Conveni de col·laboració entre la Diputació de Girona i l’Ajuntament de Peralada per a l’execució d’obres de tractament superficial asfàltic a diversos camins municipals",
-   "url": "https://seu-e.cat/documents/2154496/15713340/Conveni+de+col%C2%B7laboraci%C3%B3+entre+la+Diputaci%C3%B3+de+Girona+i+l%E2%80%99Ajuntament+de+Peralada+per+a+l%E2%80%99execuci%C3%B3+d%E2%80%99obres+de+tractament+superficial+asf%C3%A0ltic+a+diversos+camins+municipals/30557278-5f88-4ef1-9930-1a3003950390",
+   "titol": "Conveni de col·laboració amb Orange pel desplegament d'infraestructures de telecomunicacions a Peralada",
+   "url": "https://seu-e.cat/documents/2154496/17335919/Conveni+de+col%C2%B7laboraci%C3%B3+amb+Orange+pel+desplegament+d%27infraestructures+de+telecomunicacions+a+Peralada/b448133a-0bd7-4057-b397-877e68a2e28f",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2154496/15713340/Conveni+de+col%C2%B7laboraci%C3%B3+entre+la+Diputaci%C3%B3+de+Girona+i+l%E2%80%99Ajuntament+de+Peralada+per+a+l%E2%80%99execuci%C3%B3+d%E2%80%99obres+de+tractament+superficial+asf%C3%A0ltic+a+diversos+camins+municipals/30557278-5f88-4ef1-9930-1a3003950390",
+   "pdf": "https://seu-e.cat/documents/2154496/17335919/Conveni+de+col%C2%B7laboraci%C3%B3+amb+Orange+pel+desplegament+d%27infraestructures+de+telecomunicacions+a+Peralada/b448133a-0bd7-4057-b397-877e68a2e28f",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 750,
-   "pagines": 2,
+   "paraules": 3846,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "677b44f9bd5fe5faa8014e37d47c3bcf7754cd6ca9fe8a63bf06472ce1f216d8",
+   "sha256": "c5e02d2089c41defbdcff50b6f4e63205159ffc0debeffc535d2c664474cdbe2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eff764.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--030eb2.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4df201",
@@ -4831,6 +4813,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4df201.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eff764",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17132",
+   "titol": "Conveni de col·laboració entre la Diputació de Girona i l’Ajuntament de Peralada per a l’execució d’obres de tractament superficial asfàltic a diversos camins municipals",
+   "url": "https://seu-e.cat/documents/2154496/15713340/Conveni+de+col%C2%B7laboraci%C3%B3+entre+la+Diputaci%C3%B3+de+Girona+i+l%E2%80%99Ajuntament+de+Peralada+per+a+l%E2%80%99execuci%C3%B3+d%E2%80%99obres+de+tractament+superficial+asf%C3%A0ltic+a+diversos+camins+municipals/30557278-5f88-4ef1-9930-1a3003950390",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/15713340/Conveni+de+col%C2%B7laboraci%C3%B3+entre+la+Diputaci%C3%B3+de+Girona+i+l%E2%80%99Ajuntament+de+Peralada+per+a+l%E2%80%99execuci%C3%B3+d%E2%80%99obres+de+tractament+superficial+asf%C3%A0ltic+a+diversos+camins+municipals/30557278-5f88-4ef1-9930-1a3003950390",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 750,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "677b44f9bd5fe5faa8014e37d47c3bcf7754cd6ca9fe8a63bf06472ce1f216d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eff764.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9ebc77",
@@ -5198,24 +5198,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--72591f.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49d396",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17132",
-   "titol": "Conveni recollida de residus",
-   "url": "https://seu-e.cat/documents/2154496/7625262/Conveni+recollida+de+residus/16c8ec49-96e8-41a1-a64f-b851aa97b01a",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2154496/7625262/Conveni+recollida+de+residus/16c8ec49-96e8-41a1-a64f-b851aa97b01a",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 4998,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "a9d2beb56b26b241141fbdf2ef242fd70ed33fad302a5a93b3fb9f6db1c1f7af",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49d396.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--86cad9",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -5232,6 +5214,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49d396)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49d396",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17132",
+   "titol": "Conveni recollida de residus",
+   "url": "https://seu-e.cat/documents/2154496/7625262/Conveni+recollida+de+residus/16c8ec49-96e8-41a1-a64f-b851aa97b01a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/7625262/Conveni+recollida+de+residus/16c8ec49-96e8-41a1-a64f-b851aa97b01a",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 4998,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "a9d2beb56b26b241141fbdf2ef242fd70ed33fad302a5a93b3fb9f6db1c1f7af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49d396.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0c6bab",
@@ -5253,6 +5253,20 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0c6bab.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--73018e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17132",
+   "titol": "Conveni ajuntament amb societat de caçadors santa eulalia",
+   "url": "https://seu-e.cat/documents/2154496/10773626/Conveni+ajuntament+amb+societat+de+ca%C3%A7adors+santa+eulalia/93d31386-bd42-4ceb-9c70-e638b683ba5a",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2154496/10773626/Conveni+ajuntament+amb+societat+de+ca%C3%A7adors+santa+eulalia/93d31386-bd42-4ceb-9c70-e638b683ba5a"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--31e23d",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -5271,18 +5285,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--31e23d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--73018e",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f77e9",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "17132",
-   "titol": "Conveni ajuntament amb societat de caçadors santa eulalia",
-   "url": "https://seu-e.cat/documents/2154496/10773626/Conveni+ajuntament+amb+societat+de+ca%C3%A7adors+santa+eulalia/93d31386-bd42-4ceb-9c70-e638b683ba5a",
+   "titol": "conveni cessió de desfibril·ladors",
+   "url": "https://seu-e.cat/documents/2154496/7625262/conveni+cessi%C3%B3+de+desfibril%C2%B7ladors/3682f59e-ee26-415e-8548-db85f1cecfd1",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/2154496/7625262/conveni+cessi%C3%B3+de+desfibril%C2%B7ladors/3682f59e-ee26-415e-8548-db85f1cecfd1",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2154496/10773626/Conveni+ajuntament+amb+societat+de+ca%C3%A7adors+santa+eulalia/93d31386-bd42-4ceb-9c70-e638b683ba5a"
+   "paraules": 4695,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "3348266f2dbc024aea5a995887f31ba4de65ec99cdfe9a532c62aa99b384d13f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f77e9.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--756bfe",
@@ -5301,24 +5319,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--756bfe.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f77e9",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17132",
-   "titol": "conveni cessió de desfibril·ladors",
-   "url": "https://seu-e.cat/documents/2154496/7625262/conveni+cessi%C3%B3+de+desfibril%C2%B7ladors/3682f59e-ee26-415e-8548-db85f1cecfd1",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2154496/7625262/conveni+cessi%C3%B3+de+desfibril%C2%B7ladors/3682f59e-ee26-415e-8548-db85f1cecfd1",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 4695,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "3348266f2dbc024aea5a995887f31ba4de65ec99cdfe9a532c62aa99b384d13f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f77e9.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4dcec6",
@@ -5377,25 +5377,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--00f06c.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--964af0",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
-   "ine": "17132",
-   "titol": "Conveni urbanístic Finca Registral 2521 de Peralada destinat a Pati de l'Institut",
-   "url": "https://seu-e.cat/documents/2154496/17080865/Conveni+urban%C3%ADstic+Finca+Registral+2521+de+Peralada+destinat+a+Pati+de+l%27Institut/42675a78-903f-4d7e-8ba3-c1fc8e0f12f3",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2154496/17080865/Conveni+urban%C3%ADstic+Finca+Registral+2521+de+Peralada+destinat+a+Pati+de+l%27Institut/42675a78-903f-4d7e-8ba3-c1fc8e0f12f3",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
-   "paraules": 1673,
-   "pagines": 6,
-   "extraccio": "mixt",
-   "sha256": "629b87d30e81b191c1c941b0358e99f2e50f1f7bc0c13657fd578d6811d8e4d9",
-   "format": "pdf",
-   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--964af0.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f3330",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -5450,6 +5431,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1b2177.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--964af0",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
+   "ine": "17132",
+   "titol": "Conveni urbanístic Finca Registral 2521 de Peralada destinat a Pati de l'Institut",
+   "url": "https://seu-e.cat/documents/2154496/17080865/Conveni+urban%C3%ADstic+Finca+Registral+2521+de+Peralada+destinat+a+Pati+de+l%27Institut/42675a78-903f-4d7e-8ba3-c1fc8e0f12f3",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/17080865/Conveni+urban%C3%ADstic+Finca+Registral+2521+de+Peralada+destinat+a+Pati+de+l%27Institut/42675a78-903f-4d7e-8ba3-c1fc8e0f12f3",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
+   "paraules": 1673,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "629b87d30e81b191c1c941b0358e99f2e50f1f7bc0c13657fd578d6811d8e4d9",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--964af0.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a2b68f",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -5486,6 +5486,20 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f6b02.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--466e38",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "17132",
+   "titol": "Registre de Factures 2025",
+   "url": "https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0-2c2102403a89",
+   "data": "2025",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0-2c2102403a89 (https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0-2c2102403a89: ZIP que no sabem llegir a https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0)"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--63a5c3",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -5502,20 +5516,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--63a5c3.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--466e38",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "17132",
-   "titol": "Registre de Factures 2025",
-   "url": "https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0-2c2102403a89",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0-2c2102403a89 (https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0-2c2102403a89: ZIP que no sabem llegir a https://seu-e.cat/documents/2154496/20491226/Registre+de+Factures+2025/cac9e54f-4f43-4345-93f0)"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--728220",
@@ -5591,24 +5591,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--19bd1e.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b1bdf5",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "17132",
-   "titol": "Contracte menor pel manteniment de la piscina municipal estiu 2017",
-   "url": "https://seu-e.cat/documents/2154496/0/Contracte+menor+pel+manteniment+de+la+piscina+municipal+estiu+2017/3b54bf57-0ba9-4010-893e-51fbf19be14b",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2154496/0/Contracte+menor+pel+manteniment+de+la+piscina+municipal+estiu+2017/3b54bf57-0ba9-4010-893e-51fbf19be14b",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "paraules": 1277,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "80ec1ff79e075068f050e4eea1b47ce6248e791c901ef5a61b05368150fe0e7b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b1bdf5.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7bb886",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -5625,6 +5607,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7bb886.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b1bdf5",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "17132",
+   "titol": "Contracte menor pel manteniment de la piscina municipal estiu 2017",
+   "url": "https://seu-e.cat/documents/2154496/0/Contracte+menor+pel+manteniment+de+la+piscina+municipal+estiu+2017/3b54bf57-0ba9-4010-893e-51fbf19be14b",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2154496/0/Contracte+menor+pel+manteniment+de+la+piscina+municipal+estiu+2017/3b54bf57-0ba9-4010-893e-51fbf19be14b",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 1277,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "80ec1ff79e075068f050e4eea1b47ce6248e791c901ef5a61b05368150fe0e7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b1bdf5.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--8db94b",
@@ -5845,7 +5845,789 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--5c5e30.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--fd2b2d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "17132",
+   "titol": "Consultar",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/22/2017220586.pdf",
+   "data": "2017",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/22/2017220586.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/22/2017220586.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--e26102",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "17132",
+   "titol": "Consultar",
+   "url": "http://ssl4.ddgi.cat/bopV1/pdf/2021/29/20212901022.pdf",
+   "data": "2021",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://ssl4.ddgi.cat/bopV1/pdf/2021/29/20212901022.pdf (http://ssl4.ddgi.cat/bopV1/pdf/2021/29/20212901022.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--45632a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+   "ine": "17132",
+   "titol": "Conveni empleats públics de l'Ajuntament de Peralada",
+   "url": "https://seu-e.cat/documents/2154496/15713345/Conveni+empleats+p%C3%BAblics+de+l%27Ajuntament+de+Peralada/2a626e79-a0ee-4803-80df-5d28d9a5fe04",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/15713345/Conveni+empleats+p%C3%BAblics+de+l%27Ajuntament+de+Peralada/2a626e79-a0ee-4803-80df-5d28d9a5fe04",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+   "paraules": 1092,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1a4dcefbea3c3ac79db9cc867d6bd356a760969726bfc59ed31d2618c0273c93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--45632a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--79e61a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "EDICTE DEDICACIONS RETRIBUCIONS ASSITENCIES",
+   "url": "https://seu-e.cat/documents/2154496/9819200/EDICTE+DEDICACIONS+RETRIBUCIONS+ASSITENCIES.pdf/e1ce3d58-e80b-40a4-989b-85249b46802c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/9819200/EDICTE+DEDICACIONS+RETRIBUCIONS+ASSITENCIES.pdf/e1ce3d58-e80b-40a4-989b-85249b46802c",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "paraules": 682,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ae080f6e1faeb5b18c484dceae87e81371c3e3fe2ef0c2b4e08ad6d13a0bf2e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--79e61a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--869657",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "EDICTE DELEGACIO D'AREA ALS REGIDORS_",
+   "url": "https://seu-e.cat/documents/2154496/9819200/EDICTE+DELEGACIO+D%27AREA+ALS+REGIDORS_.pdf/80e63739-fd7f-49d0-9a6b-2c31414ae39c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/9819200/EDICTE+DELEGACIO+D%27AREA+ALS+REGIDORS_.pdf/80e63739-fd7f-49d0-9a6b-2c31414ae39c",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "paraules": 1306,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "035e84daf107002089da97c082bc9b85e66ea210d1abb1be57afd491d2a6c220",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--869657.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b3f470",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "EDICTE MEMBRES DE LA JGL",
+   "url": "https://seu-e.cat/documents/2154496/9819200/EDICTE+MEMBRES+DE+LA+JGL.pdf/2a62375d-0bd7-47d7-8030-314b1f970b02",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/9819200/EDICTE+MEMBRES+DE+LA+JGL.pdf/2a62375d-0bd7-47d7-8030-314b1f970b02",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "paraules": 645,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7cc5d17dafd80b06f4ff299fe401b7105258335e4b3f1f7bdfd1c1b15ec8dc8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b3f470.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--64d3c3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPG 138)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805900.pdf",
+   "data": "2023-07-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805900.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805900.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a95b88",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPG 138)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805895.pdf",
+   "data": "2023-07-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805895.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805895.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--39a4d2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 138)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805894.pdf",
+   "data": "2023-07-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805894.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805894.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--683439",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Junta de Govern Local (BOPG 138)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805893.pdf",
+   "data": "2023-07-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805893.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805893.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--33ef76",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de sessions del Ple (BOPG 138)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805885.pdf",
+   "data": "2023-07-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805885.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805885.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d5002b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de sessions del Ple (BOPG 2)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242011350.pdf",
+   "data": "2024-01-03",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242011350.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242011350.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2771a6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Grups polítics (BOPG 62)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/62/20246202378.pdf",
+   "data": "2024-03-27",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/62/20246202378.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/62/20246202378.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--21f392",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPG 86)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/86/20248603631.pdf",
+   "data": "2024-05-03",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/86/20248603631.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/86/20248603631.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--072cf8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació i retribucions (BOPG 134)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/134/202413406092.pdf",
+   "data": "2024-07-11",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/134/202413406092.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/134/202413406092.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--bf6188",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPG 134)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/134/202413406091.pdf",
+   "data": "2024-07-11",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/134/202413406091.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/134/202413406091.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--9dd0c3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Alcaldia (BOPG 163)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/163/202416307540.pdf",
+   "data": "2024-08-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/163/202416307540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/163/202416307540.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--4ecb10",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPG 167)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/167/202416707526.pdf",
+   "data": "2024-08-29",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/167/202416707526.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/167/202416707526.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--11420e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Modificació — Delegacions en les regidories (BOPG 194)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/194/202419408670.pdf",
+   "data": "2024-10-08",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/194/202419408670.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/194/202419408670.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--72b2d2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 199)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908780.pdf",
+   "data": "2024-10-15",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908780.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908780.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--e815d7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les tinències d'Alcaldia (BOPG 91)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/91/20259104315.pdf",
+   "data": "2025-05-14",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/91/20259104315.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/91/20259104315.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--4263fb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Modificació — Règim de sessions de la Junta de Govern Local (BOPG 113)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305250.pdf",
+   "data": "2025-06-13",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15786897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305250.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305250.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d77566",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 141)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105835.pdf",
+   "data": "2019-07-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105835.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105835.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--14b364",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Junta de Govern Local (BOPG 141)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105830.pdf",
+   "data": "2019-07-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105830.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105830.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--833be8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en les regidories (BOPG 141)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105829.pdf",
+   "data": "2019-07-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105829.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105829.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--032ff6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Junta de Govern Local i règim de sessions (BOPG 141)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105836.pdf",
+   "data": "2019-07-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105836.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105836.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a99661",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPG 141)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105831.pdf",
+   "data": "2019-07-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105831.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/141/201914105831.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--7e1ea2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinència d'Alcaldia (BOPG 148)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/148/201914806152.pdf",
+   "data": "2019-08-02",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/148/201914806152.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/148/201914806152.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--244aea",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Grups polítics (BOPG 128)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/128/202012804334.pdf",
+   "data": "2020-07-06",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/128/202012804334.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/128/202012804334.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--802def",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en les regidories (BOPG 122)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/122/202212205737.pdf",
+   "data": "2022-06-28",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9068582",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/122/202212205737.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/122/202212205737.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--169c7a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia (BOPG 159)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908378.pdf",
+   "data": "2015-08-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908378.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908378.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ef2365",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 159)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908382.pdf",
+   "data": "2015-08-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908382.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908382.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5cdf60",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local (BOPG 159)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908375.pdf",
+   "data": "2015-08-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908375.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908375.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--397756",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Delegacions del Ple en l'Alcaldia (BOPG 159)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908379.pdf",
+   "data": "2015-08-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908379.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/159/201515908379.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--1ffd05",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local (BOPG 249)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/249/2015249011914.pdf",
+   "data": "2015-12-29",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/249/2015249011914.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/249/2015249011914.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f95fba",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia (BOPG 250)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/250/2015250011980.pdf",
+   "data": "2015-12-30",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/250/2015250011980.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/250/2015250011980.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d87669",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Modificació — Delegacions d'àrees a regidors (BOPG 250)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/250/2015250011986.pdf",
+   "data": "2015-12-30",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/250/2015250011986.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/250/2015250011986.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d5c6b7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Modificació — Delegacions d'àrees a regidors (BOPG 21)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/21/2016210641.pdf",
+   "data": "2016-02-02",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/21/2016210641.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/21/2016210641.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--4d309e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Modificació — Delegacions en la Junta de Govern Local (BOPG 192)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/192/201719208288.pdf",
+   "data": "2017-10-06",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/192/201719208288.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/192/201719208288.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--dc78a7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Règim de dedicació i retribucions (BOPG 190)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/190/201819008432.pdf",
+   "data": "2018-10-02",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6155517",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/190/201819008432.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/190/201819008432.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--861602",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17132",
+   "titol": "EDICTE TINENTS ALCALDE",
+   "url": "https://seu-e.cat/documents/2154496/9819200/EDICTE+TINENTS+ALCALDE.pdf/9cae108f-1b2a-41ce-ab5d-28c3828b01d3",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2154496/9819200/EDICTE+TINENTS+ALCALDE.pdf/9cae108f-1b2a-41ce-ab5d-28c3828b01d3",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "paraules": 251,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "38df04b218b0793b7b8035fa07cfab64958be8366a2dfc2e4de0c0902608c878",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--861602.md"
+  },
+  {
+   "id": "doc--participacio--consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions--e31de2",
+   "classe": "document",
+   "seccio": "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
+   "ine": "17132",
+   "titol": "Arxiu de l’Ajuntament de Peralada",
+   "url": "https://seu-e.cat/documents/4123793/17593520/03.-Oferta+2019_02_Plantilla+respostes+%281%29.pdf/313630c8-d6b6-441a-a6c8-9c82f435eaa2",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/4123793/17593520/03.-Oferta+2019_02_Plantilla+respostes+%281%29.pdf/313630c8-d6b6-441a-a6c8-9c82f435eaa2",
+   "dins_de": "pagina--participacio--consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
+   "paraules": 162,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3462bf2cd66b858aa5dd0a6a29750d2493449558755f7424349da381d3620476",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions--e31de2.md"
   }
  ],
- "pendents": 47
+ "pendents": 39
 }

@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43008"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/alfaradecarles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 385
+paraules: 445
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega 0. ORDENANÇA FISCAL REGULADORA DELS PREUS PUBLICS EN DEFINITIVA](https://seu-e.cat/documents/1222386/11444477/0.+ORDENAN%C3%87A+FISCAL+REGULADORA+DELS+PREUS+PUBLICS+EN+DEFINITIVA/84e69c8f-bb70-4341-b394-4983c0d6885c)
 
@@ -56,3 +56,9 @@ motor: "5"
 - [Descarrega 23. ORDENANÇA MUNICIPAL NÚMERO 23, REGULADORA DE LES ACTIVITATS ECONÒMIQUES SOTMESES A COMUNICACIÓ PRÈVIA O DECLARACIÓ RESPONSABLE](https://seu-e.cat/documents/1222386/11444477/23.+ORDENAN%C3%87A+MUNICIPAL+N%C3%9AMERO+23%2C+REGULADORA+DE+LES+ACTIVITATS+ECON%C3%92MIQUES+SOTMESES+A+COMUNICACI%C3%93+PR%C3%88VIA+O+DECLARACI%C3%93+RESPONSABLE/d1026611-b0cf-4c83-9242-9430d7aac4ce)
 
 - [Descarrega 10 ORDENANÇA FISCAL NÚMERO 10 REGULADORA DE LA TAXA PER LLICÈNCIES D’OBERTURA D’ESTABLIMENTS](https://seu-e.cat/documents/1222386/11444477/10+ORDENAN%C3%87A+FISCAL+N%C3%9AMERO+10+REGULADORA+DE+LA+TAXA+PER+LLIC%C3%88NCIES+D%E2%80%99OBERTURA+D%E2%80%99ESTABLIMENTS/b0823955-82b8-44a9-809e-21e9e94c477b)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-10-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22329664) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-07-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21046137) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-01-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18398772) | True |

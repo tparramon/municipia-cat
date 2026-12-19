@@ -1,0 +1,36 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--467b12"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08285"
+titol: "Pressupost i plantilla per a l'any 2011 — Aprovació inicial de modificació pressupostària — 4/11 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&03/022011006822.pdf&8991c29d3026706599b13aaed857a79371e1070ac95646e69cce2b5eb4486365"
+data: "2011-03-24"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&03/022011006822.pdf&8991c29d3026706599b13aaed857a79371e1070ac95646e69cce2b5eb4486365"
+fitxa: "https://cido.diba.cat/normativa_local/374494"
+pagines: 1
+paraules: 108
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dijous, 24 de març de 2011 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Torelló** 
+
+## _EDICTE_ 
+
+Aquest Ajuntament ha aprovat l’expedient de modificació de crèdits núm. 4/2011, dins el pressupost ordinari vigent, per mitjà de transferències de crèdits, i l’exposa al públic a la Secretaria de l’Ajuntament, en el termini de quinze dies hàbils, durant el qual s’admetran reclamacions davant d’aquesta corporació. 
+
+En el supòsit que no se’n presentin, l'acord inicial esdevindrà definitiu, sense necessitat d’un acord posterior. 
+
+Torelló, 4 de març de 2011 L’alcalde, Miquel Franch i Ferrés 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
+

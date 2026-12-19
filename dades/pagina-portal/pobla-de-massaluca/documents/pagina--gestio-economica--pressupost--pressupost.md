@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/g
 data: "2016-09-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 36
+paraules: 33
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega INFORMES_DE_LA_INTERVENCIO_DEL_PRESSUPOST_2016.pdf](https://seu-e.cat/documents/28676/2479057/INFORMES_DE_LA_INTERVENCIO_DEL_PRESSUPOST_2016.pdf/19589d7f-7c2c-4f89-b7c4-ac8634f940e9)
 
@@ -28,5 +28,3 @@ motor: "3"
 - [Descarrega Bases execució pressupost 2016.pdf](https://seu-e.cat/documents/28676/2479057/Bases+execuci%C3%B3+pressupost+2016.pdf/da827b18-1dbe-4d6b-83e1-f6cf1d27e57a)
 
 - [Descarrega ANNEX DE LES INVERSIONS 2016.pdf](https://seu-e.cat/documents/28676/2479057/ANNEX+DE+LES+INVERSIONS+2016.pdf/d52e1fd4-9c6b-4e27-b0f4-f251b1d2f0b1)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lapoblademassaluca/indicadors-de-transparencia)

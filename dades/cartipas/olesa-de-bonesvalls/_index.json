@@ -4,7 +4,7 @@
   "nom": "Olesa de Bonesvalls",
   "comarca": "Alt Penedès",
   "provincia": "Barcelona",
-  "web": "http://www.olesadebonesvalls.cat",
+  "web": "https://www.olesadebonesvalls.cat",
   "slug_portal": "olesadebonesvalls"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/olesadebonesvalls/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 16,
   "amb_text": 16,
@@ -179,25 +179,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9033626"
   },
   {
-   "id": "CT-2019-4b7224",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPB 0)",
-   "data": "2019-07-12",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012498.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012498.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "fitxer": "documents/CT-2019-4b7224.md",
-   "pagines": 1,
-   "paraules": 172,
-   "sha256": "35311a3bea305fb1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9033626"
-  },
-  {
    "id": "CT-2019-1cf5e8",
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPB 0)",
    "data": "2019-07-12",
@@ -213,6 +194,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9033626"
+  },
+  {
+   "id": "CT-2019-4b7224",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPB 0)",
+   "data": "2019-07-12",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012498.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012498.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/CT-2019-4b7224.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "35311a3bea305fb1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/9033626"
   },

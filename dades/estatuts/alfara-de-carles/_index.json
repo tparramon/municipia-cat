@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "43008",
+  "nom": "Alfara de Carles",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.alfaracarles.cat",
+  "slug_portal": "alfaradecarles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/alfaradecarles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 7,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2003-e2fa5a",
+   "titol": "Estatuts del Patronat Municipal de Turisme",
+   "data": "2003-11-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/11/20031121/DOGC_20031121_081_082.pdf&00663be6774fdbec6bf6d54e13675ce86c0b442de23e70e22ec96e711040351a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_11_20031121_DOGC_20031121_081_082.pdf",
+   "fitxer": "documents/ET-2003-e2fa5a.md",
+   "pagines": 2,
+   "paraules": 2660,
+   "sha256": "f2b6a2126c6683a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75858"
+  },
+  {
+   "id": "ET-2003-a9628c",
+   "titol": "Estatuts del Patronat Municipal de Turisme — Aprovació definitiva de modificació (BOPT 263)",
+   "data": "2003-11-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031115/BOPT_20031115_015_016.pdf&4eccb12660cbb48f44b2639a6b304d99e0b6bcfe3847aa7f6e340e98b8878938",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_11_20031115_BOPT_20031115_015_016.pdf",
+   "fitxer": "documents/ET-2003-a9628c.md",
+   "pagines": 2,
+   "paraules": 2218,
+   "sha256": "a0947d2c91efe5ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75858"
+  },
+  {
+   "id": "ET-2003-93362c",
+   "titol": "Estatuts del Patronat Municipal de Turisme — Aprovació inicial de modificació (DOGC 3975)",
+   "data": "2003-09-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/09/20030926/DOGC_20030926_121_121.pdf&fb56f973001ee0c6e07a7d6a4fd0071e04af03c3304a8225a282469246576629",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_09_20030926_DOGC_20030926_121_121.pdf",
+   "fitxer": "documents/ET-2003-93362c.md",
+   "pagines": 1,
+   "paraules": 1077,
+   "sha256": "b788ae64a08bb373",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75858"
+  },
+  {
+   "id": "ET-2003-80de5d",
+   "titol": "Estatuts del Patronat Municipal de Turisme — Aprovació inicial de modificació (BOPT 219)",
+   "data": "2003-09-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030924/BOPT_20030924_003_004.pdf&5588055bd6499746b30265549bfabbe6f8cf2e3c9522e3935dab987fae5c860a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_09_20030924_BOPT_20030924_003_004.pdf",
+   "fitxer": "documents/ET-2003-80de5d.md",
+   "pagines": 2,
+   "paraules": 1997,
+   "sha256": "338f79b021cfc501",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75858"
+  }
+ ]
+}

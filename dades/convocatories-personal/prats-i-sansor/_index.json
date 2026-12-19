@@ -4,7 +4,7 @@
   "nom": "Prats i Sansor",
   "comarca": "Cerdanya",
   "provincia": "Lleida",
-  "web": "http://pratssansor.ddl.net",
+  "web": "https://pratssansor.ddl.net",
   "slug_portal": "pratsisansor"
  },
  "font": {
@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/pratsisansor/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 28,
   "amb_text": 22,
-  "sense_document": 3,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
+  "errors": 4,
   "pagines": 89,
   "ocr": 0
  },
@@ -322,8 +322,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "[Errno 54] Connection reset by peer",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

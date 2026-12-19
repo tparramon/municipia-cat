@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25127"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/llesdecerdanya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 128
+paraules: 188
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega IMPOST BÉNS IMMOBLES](https://seu-e.cat/documents/6141739/10431907/IMPOST+B%C3%89NS+IMMOBLES/d6730ac8-7559-4b68-95f5-efb8b34752ff)
 
@@ -52,3 +52,9 @@ motor: "3"
 - [Descarrega TAXA CASAMENTS CIVILS](https://seu-e.cat/documents/6141739/0/TAXA+CASAMENTS+CIVILS/fe94e5cf-337c-496d-a94d-2faed81fc8a2)
 
 - [Descarrega IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES 2022](https://seu-e.cat/documents/6141739/0/IMPOST+SOBRE+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES+2022/b4517c7a-1655-4757-ac4a-7e763b403b8a)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22276940) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-02-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20834460) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18357927) | True |

@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25127",
+  "nom": "Lles de Cerdanya",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "https://lles.ddl.net",
+  "slug_portal": "llesdecerdanya"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/llesdecerdanya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-18",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2025-21fef0",
+   "titol": "Conveni de col·laboració entre el Centre de Ciència i Tecnologia Forestal de Catalunya (CTFC) i l'Ajuntament de Lles de Cerdanya per a l'execució del pilot 2.3 del projecte Interreg Sudoe BIO4RES.",
+   "data": "2025-11-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0740/2025_5_0740_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0740/2025_5_0740_0.pdf",
+   "fitxer": "documents/CVL-2025-21fef0.md",
+   "pagines": 10,
+   "paraules": 5336,
+   "sha256": "3824cb9cdfb5b66a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

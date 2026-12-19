@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Actualment, no hi ha constituïda cap borsa de treball destinada a la selecció de personal ni tampoc cap procés de promoció interna dins la plantilla de personal municipal

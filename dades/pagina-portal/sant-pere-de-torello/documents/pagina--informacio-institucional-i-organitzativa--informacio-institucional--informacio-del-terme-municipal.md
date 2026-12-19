@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santperedetorello/govern-obert-i-transparencia/in
 data: "2017-03-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 511
+paraules: 780
 extraccio: "html"
 motor: "6"
 ---
@@ -50,3 +50,7 @@ La fauna
 Si parlem de mamífers destaquen el porc senglar, el teixó, la guilla, el conill, la llebre, el gat mesquer i l'eriçó. Per altra banda els pinsans, la garsa, la cadernera, la merla, el verdum, el bernat pescaire... són alguns dels ocells que més podem veure en el terme de Sant Pere.
 
 En llocs molt assolellats destaquen els escurçons els llangardaixos i les sargantanes i en els rius, malgrat la fauna és molt limitada encara si pot veure alguna truita, barb o bagra.
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Verdaguer, 18 | Sant Pere de Torelló | 93-8584024 | 93-8509130 | P0823300I | Osona | 8102490004 | Barcelona | 8000840003 | N | 2025 | 2596 | 2 | 575 |  | Municipis | 08572 |  | N | OS | 621 | H | Sant Pere de Torelló | st.peret@stpere.cat | st.peret@stpere.cat | [enllaç](http://www.stpere.cat) | Vic | Vic | santperencs | Sant Pere de Torelló | Catalunya Central | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=0823310007) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=441773.5608&lat=4658398.1056) | [enllaç](https://goo.gl/maps/UDPrpoWhdSevy25x6) |  | Benvolgut Alcalde President | 2026-10-08 | Ajuntament de Sant Pere de Torelló | Ajuntament de Sant Pere de Torelló | L01082331 |

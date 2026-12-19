@@ -1,0 +1,204 @@
+---
+id: "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "25051"
+titol: "Actes de Ple"
+url: "https://seu-e.cat/ca/web/bellverdecerdanya/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+data: "2026-12-18"
+font_ens: "https://presidencia.gencat.cat"
+pagines: 1
+paraules: 1697
+extraccio: "html"
+motor: "6"
+---
+| DATA_ACORD | TIPUS | ENLLAÇ_ACTA | CODI_ACTA |
+| --- | --- | --- | --- |
+| 2026-10-19T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/4f99929d-b027-45a5-837d-93e4290487b9/JGL.2026.21.pdf) | 4f99929d-b027-45a5-837d-93e4290487b9 |
+| 2026-10-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/cbe685f2-bc10-4da7-8969-d73c081fac9f/JGL.2026.20.pdf) | cbe685f2-bc10-4da7-8969-d73c081fac9f |
+| 2026-09-21T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/85c25a6e-ae9b-4c81-b394-a1e815e2525f/JGL.2026.19.pdf) | 85c25a6e-ae9b-4c81-b394-a1e815e2525f |
+| 2026-09-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/6fd51a37-7beb-404e-9247-feb80c5e74da/JGL.2026.18.pdf) | 6fd51a37-7beb-404e-9247-feb80c5e74da |
+| 2026-08-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/9beb0ed9-6894-499f-88b4-a464c3dc4a5e/JGL.2026.17.pdf) | 9beb0ed9-6894-499f-88b4-a464c3dc4a5e |
+| 2026-08-03T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/5dbc1fcc-5918-4bcf-87d7-9bd0e977f1ab/PLN.2026.7.pdf) | 5dbc1fcc-5918-4bcf-87d7-9bd0e977f1ab |
+| 2026-08-03T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/2765fa23-f6c8-4b43-89bd-9b5520acd1be/JGL.2026.16.pdf) | 2765fa23-f6c8-4b43-89bd-9b5520acd1be |
+| 2026-07-13T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/127f37da-2429-4f4e-93dc-8fb0a3a83668/JGL.2026.15.pdf) | 127f37da-2429-4f4e-93dc-8fb0a3a83668 |
+| 2026-07-06T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/2ac03b8c-175a-4b3e-a055-e28f5c5c82fb/PLN.2026.6.pdf) | 2ac03b8c-175a-4b3e-a055-e28f5c5c82fb |
+| 2026-06-29T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/20b31dbe-7876-4b83-be79-d6fd60e96fcf/JGL.2026.14.pdf) | 20b31dbe-7876-4b83-be79-d6fd60e96fcf |
+| 2026-06-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/10f63283-27da-4164-99cd-617085d9fe09/PLN.2026.5.pdf) | 10f63283-27da-4164-99cd-617085d9fe09 |
+| 2026-06-17T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/2dedfbd8-9bc4-44f0-9857-0189e34420bd/2023.06.17%20(06)%20-%20Extraordinari.pdf) | 2dedfbd8-9bc4-44f0-9857-0189e34420bd |
+| 2026-06-16T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/b0975377-3f5c-41fb-8566-e91a5de9d0f1/JGL.2026.13.pdf) | b0975377-3f5c-41fb-8566-e91a5de9d0f1 |
+| 2026-06-04T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/0af95938-d099-4cf3-ae8d-73f8890848d4/JGL.2026.12.pdf) | 0af95938-d099-4cf3-ae8d-73f8890848d4 |
+| 2026-06-01T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/5b8793e8-2752-4c3b-b81c-f12e696c763b/PLN.2026.4.pdf) | 5b8793e8-2752-4c3b-b81c-f12e696c763b |
+| 2026-06-01T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/f5fd7227-2544-4332-b3ed-8a82cfaa9e56/JGL.2026.11.pdf) | f5fd7227-2544-4332-b3ed-8a82cfaa9e56 |
+| 2026-05-11T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/5e27faac-a6e5-4bb3-b4bc-ff418be5e67b/PLN.2026.3.pdf) | 5e27faac-a6e5-4bb3-b4bc-ff418be5e67b |
+| 2026-05-04T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/b2055559-675a-4ef4-ab79-3b0591eb0985/JGL.2026.9.pdf) | b2055559-675a-4ef4-ab79-3b0591eb0985 |
+| 2026-04-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/0a65443a-5ace-4cfc-b898-e054916d7ca5/JGL.2026.8.pdf) | 0a65443a-5ace-4cfc-b898-e054916d7ca5 |
+| 2026-04-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/be4597cf-e9bf-4da7-9208-9e406fc04264/JGL.2026.7.pdf) | be4597cf-e9bf-4da7-9208-9e406fc04264 |
+| 2026-03-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/efd946ae-1629-473b-9ee3-81de7a9c69ef/PLN.2026.2.pdf) | efd946ae-1629-473b-9ee3-81de7a9c69ef |
+| 2026-03-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/c4d3aee5-eac9-47de-a5d1-155b986d78d8/PLN.2026.2_DILIG%c8NCIA%20DE%20SECRETARIA.pdf) | c4d3aee5-eac9-47de-a5d1-155b986d78d8 |
+| 2026-03-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/4d01e2ae-2980-442c-8fa4-385ca88b24c7/JGL.2026.6.pdf) | 4d01e2ae-2980-442c-8fa4-385ca88b24c7 |
+| 2026-03-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/7dc6f94e-8f54-40fd-b019-2e08d9cd178e/JGL.2026.5.pdf) | 7dc6f94e-8f54-40fd-b019-2e08d9cd178e |
+| 2026-02-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/cd2e4b4d-960b-4f39-b980-2d9c4c1e3bda/JGL.2026.4.pdf) | cd2e4b4d-960b-4f39-b980-2d9c4c1e3bda |
+| 2026-02-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/5ff0d6c3-e34c-4e49-82e1-65487aed6995/JGL.2026.3.pdf) | 5ff0d6c3-e34c-4e49-82e1-65487aed6995 |
+| 2026-02-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/7c2efb8f-dcff-4123-a1f6-72c15a5fa327/JGL.2026.1.pdf) | 7c2efb8f-dcff-4123-a1f6-72c15a5fa327 |
+| 2026-02-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/28bfc7de-9617-4832-89fe-c620e16a940d/PLN.2026.1.pdf) | 28bfc7de-9617-4832-89fe-c620e16a940d |
+| 2026-01-26T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/7ae1edaa-67cc-4ffd-857c-e28ca8a88fd7/JGL.2026.2.pdf) | 7ae1edaa-67cc-4ffd-857c-e28ca8a88fd7 |
+| 2026-01-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2026/c2065173-d970-4f88-a1e5-af2a35962545/JGL.2026.1.pdf) | c2065173-d970-4f88-a1e5-af2a35962545 |
+| 2025-12-11T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/bc17e968-2cca-45cb-85f8-186c0c951f5f/PLN.2025.8.pdf) | bc17e968-2cca-45cb-85f8-186c0c951f5f |
+| 2025-11-03T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/d4979ddb-7ed9-46ac-afdd-78d005d6cbf6/PLN.2025.7.pdf) | d4979ddb-7ed9-46ac-afdd-78d005d6cbf6 |
+| 2025-10-23T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/45c8b14c-12f1-4e63-9b06-2e769b882785/PLN.2025.6.pdf) | 45c8b14c-12f1-4e63-9b06-2e769b882785 |
+| 2025-08-04T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/8637c473-f14d-4e18-b58d-e7a9e7848dbf/PLN.2025.5.pdf) | 8637c473-f14d-4e18-b58d-e7a9e7848dbf |
+| 2025-05-20T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/2498951c-470a-43b3-87ef-91d12343380f/PLN.2025.4.pdf) | 2498951c-470a-43b3-87ef-91d12343380f |
+| 2025-05-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/c30d61e2-1925-48f9-95df-ea73af2cb181/PLN.2025.3.pdf) | c30d61e2-1925-48f9-95df-ea73af2cb181 |
+| 2025-04-10T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/1a6da352-9f82-4d1f-a7c8-64ab66863776/PLN.2025.2.pdf) | 1a6da352-9f82-4d1f-a7c8-64ab66863776 |
+| 2025-02-03T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2025/7622cc41-1abf-4f35-9c70-c9a8192d76f3/PLN.2025.1.pdf) | 7622cc41-1abf-4f35-9c70-c9a8192d76f3 |
+| 2024-12-09T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/5e715ab1-05c4-4ee6-b018-b6ded5c9a613/PLN.2024.9.pdf) | 5e715ab1-05c4-4ee6-b018-b6ded5c9a613 |
+| 2024-11-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/aa2c8a3e-ed1d-44b1-b337-ee4ee846f3da/PLN.2024.8.pdf) | aa2c8a3e-ed1d-44b1-b337-ee4ee846f3da |
+| 2024-09-23T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/314208ed-2ff9-4933-b4c9-4e5d73dcfabd/20240927_Uns%20altres_ACTA%20DEL%20PLE%202024-0008%20[Esborrany%20d%27acta].pdf) | 314208ed-2ff9-4933-b4c9-4e5d73dcfabd |
+| 2024-09-23T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/0d1fb218-01e3-43fd-9ee8-53266d08460e/PLN.2024.7.pdf) | 0d1fb218-01e3-43fd-9ee8-53266d08460e |
+| 2024-08-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/a144f325-59bd-4e68-926b-f5bca5b4d94e/20240924_Acta_ACTA%20DEL%20PLE%202024-0007%20[Esborrany%20d%27acta]%20(2).pdf) | a144f325-59bd-4e68-926b-f5bca5b4d94e |
+| 2024-08-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/75647008-d7c9-4c62-bb3b-e5977b65cea3/PLN.2024.6.pdf) | 75647008-d7c9-4c62-bb3b-e5977b65cea3 |
+| 2024-05-14T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/f3a28ac5-e221-409f-affb-972d08b6f24c/20240516_Acta_ACTA%20DEL%20PLE%202024-0006%20[Esborrany%20d%27acta]%20(1).pdf) | f3a28ac5-e221-409f-affb-972d08b6f24c |
+| 2024-05-14T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/b61fa266-6c4a-42e5-b299-e99e360609cd/PLN.2024.5.pdf) | b61fa266-6c4a-42e5-b299-e99e360609cd |
+| 2024-04-15T00:00:00 |  | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/786cbbfd-137b-4104-85c5-15ee599d2928/20240415_Acta_ACTA%20DEL%20PLE%202024-0005%20[Esborrany%20d%27acta]%20(1).pdf) | 786cbbfd-137b-4104-85c5-15ee599d2928 |
+| 2024-04-15T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/d98d1573-9514-4be1-bc1f-138a227ed361/PLN.2024.4.pdf) | d98d1573-9514-4be1-bc1f-138a227ed361 |
+| 2024-04-15T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/b6516f6b-743d-433d-9d1a-f4d7bfd6b00f/20240415_Acta_ACTA%20DEL%20PLE%202024-0005%20[Esborrany%20d%27acta]%20(1).pdf) | b6516f6b-743d-433d-9d1a-f4d7bfd6b00f |
+| 2024-03-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/62623ba8-2fe0-484d-aefb-2fa44b6b9cb8/PLN.2024.3.pdf) | 62623ba8-2fe0-484d-aefb-2fa44b6b9cb8 |
+| 2024-03-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/4645de16-5768-41e7-ba0a-e0a0ad032809/20240405_Acta_ACTA%20DEL%20PLE%202024-0004%20[Esborrany%20d%27acta]%20(1).pdf) | 4645de16-5768-41e7-ba0a-e0a0ad032809 |
+| 2024-03-04T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/d3e0f9af-4e9a-41f6-bec5-f7ed2d2b70f2/JGL.2024.5.pdf) | d3e0f9af-4e9a-41f6-bec5-f7ed2d2b70f2 |
+| 2024-02-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/72f28066-d306-4e27-aa18-b08dddd1db38/PLN.2024.2.pdf) | 72f28066-d306-4e27-aa18-b08dddd1db38 |
+| 2024-02-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/6f0d7be8-e31a-4594-80b1-739e8a4b76a1/PLN.2024.2.pdf) | 6f0d7be8-e31a-4594-80b1-739e8a4b76a1 |
+| 2024-02-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/466f9607-72cc-4c00-8cb7-8f5bd04bd251/20240312_Acta_ACTA%20DEL%20PLE%202024-0003%20[Esborrany%20d%27acta]%20(1).pdf) | 466f9607-72cc-4c00-8cb7-8f5bd04bd251 |
+| 2024-02-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/523e0140-d16e-4f6d-b9e4-c1b9538dd8f7/PLN.2024.2.pdf) | 523e0140-d16e-4f6d-b9e4-c1b9538dd8f7 |
+| 2024-01-15T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/98fef11a-4f1b-43e6-8b1e-d99da0cc0bcd/PLN.2024.1.pdf) | 98fef11a-4f1b-43e6-8b1e-d99da0cc0bcd |
+| 2024-01-15T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2024/42269886-0f75-41ef-9ad5-29fb7830d49c/PLN.2024.1.pdf) | 42269886-0f75-41ef-9ad5-29fb7830d49c |
+| 2023-12-04T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/5066353c-e73c-4478-9da4-27a9ab17e700/2023.12.04%20(11)%20-%20Extraordinari.pdf) | 5066353c-e73c-4478-9da4-27a9ab17e700 |
+| 2023-11-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/8615a07f-4280-4348-aac7-0c3d635b7e15/2023.11.06%20(10)%20-%20Ordinari.pdf) | 8615a07f-4280-4348-aac7-0c3d635b7e15 |
+| 2023-11-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/f478d26d-68b6-4f04-b4eb-68b79144ef1b/2023.11.06%20(10)%20-%20Ordinari.pdf) | f478d26d-68b6-4f04-b4eb-68b79144ef1b |
+| 2023-11-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/eaba1da2-2cf3-47df-9c59-895d0d022028/2023.11.06%20(10)%20-%20Ordinari.pdf) | eaba1da2-2cf3-47df-9c59-895d0d022028 |
+| 2023-11-04T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/da3c3c78-7a18-4cfc-ad45-8db63074f506/2023.12.04%20(11)%20-%20Extraordinari.pdf) | da3c3c78-7a18-4cfc-ad45-8db63074f506 |
+| 2023-10-23T00:00:00 |  | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/bae097b2-9aae-4789-b2ef-1f7021ceeb81/J.2023.10.23%20(19).pdf) | bae097b2-9aae-4789-b2ef-1f7021ceeb81 |
+| 2023-10-09T00:00:00 |  | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/010240d1-f76f-408a-b39d-2df856cd11c6/J.2023.10.23%20(19).pdf) | 010240d1-f76f-408a-b39d-2df856cd11c6 |
+| 2023-09-12T00:00:00 |  | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/97f2d3a5-35f6-472c-8463-8a94b68fb6de/J.2023.09.12%20(16).pdf) | 97f2d3a5-35f6-472c-8463-8a94b68fb6de |
+| 2023-08-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/9a5a1804-ba9e-46e0-8ed4-964f62ec0d96/2023.08.07%20(09)%20-%20Ordinari.pdf) | 9a5a1804-ba9e-46e0-8ed4-964f62ec0d96 |
+| 2023-08-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/37997fc7-b546-4fca-90d1-27a2880b86f0/2023.08.07%20(08)%20-%20Ordinari.pdf) | 37997fc7-b546-4fca-90d1-27a2880b86f0 |
+| 2023-07-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/50305d93-a526-4685-adee-21675b25d112/J.2023.07.24%20(13).pdf) | 50305d93-a526-4685-adee-21675b25d112 |
+| 2023-06-22T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/4c703dde-dfc5-452a-9b8b-867dc82803ff/2023.06.22%20(07)%20-%20Extraordinari.pdf) | 4c703dde-dfc5-452a-9b8b-867dc82803ff |
+| 2023-06-22T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/eb94b56c-00a6-498b-bdb4-6363fe3790ff/2023.06.22%20(08)%20-%20Extraordinari.pdf) | eb94b56c-00a6-498b-bdb4-6363fe3790ff |
+| 2023-06-17T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/8992b5c7-2849-4308-836a-d338570812a9/2023.06.17%20(07)%20-%20Extraordinari.pdf) | 8992b5c7-2849-4308-836a-d338570812a9 |
+| 2023-06-08T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/2265d058-e1a8-4def-9dcb-03ead6c9de11/2023.06.07%20(05)%20-%20Extraordinari.pdf) | 2265d058-e1a8-4def-9dcb-03ead6c9de11 |
+| 2023-06-07T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/7f822103-4519-4dd3-b239-84015b49967d/2023.06.07%20(06)%20-%20Extraordinari.pdf) | 7f822103-4519-4dd3-b239-84015b49967d |
+| 2023-05-24T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/f1fdf849-4b58-4619-aa78-c25a1e149f5b/2023.05.24%20(05)%20-%20Extraordinari.pdf) | f1fdf849-4b58-4619-aa78-c25a1e149f5b |
+| 2023-05-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/40c2c3a3-7700-4d44-80e2-7bb6beae811f/2023.05.03%20(04)%20-%20Extraordinari.pdf) | 40c2c3a3-7700-4d44-80e2-7bb6beae811f |
+| 2023-03-31T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/a6b88509-2ca1-497b-8c93-4b825e0680b5/2023.03.31%20(03).%20-%20Extraordinari.pdf) | a6b88509-2ca1-497b-8c93-4b825e0680b5 |
+| 2023-03-31T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/8a272a45-b5cb-4d5f-bc4a-b8c484df5630/2023.03.31%20(03).%20-%20Extraordinari.pdf) | 8a272a45-b5cb-4d5f-bc4a-b8c484df5630 |
+| 2023-02-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/afeb40dd-7420-4144-b08e-5ba6507a2ae8/2023.02.20%20(02)%20-%20Ordinari.pdf) | afeb40dd-7420-4144-b08e-5ba6507a2ae8 |
+| 2023-01-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/1d77c150-6236-4b64-a41b-19177714fd66/20230223_Acta_ACTA%20DEL%20PLE%202023-0002%20[Esborrany%20d%27acta].pdf) | 1d77c150-6236-4b64-a41b-19177714fd66 |
+| 2023-01-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2023/c6418c96-e843-487b-a2ad-090ab682b262/2023-01-03%20(01)%20-%20Extraordinari.pdf) | c6418c96-e843-487b-a2ad-090ab682b262 |
+| 2022-12-13T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2022/d4b797db-c42d-41b0-b3e1-18b874808ade/2022-12-13%20(07)%20-%20Extraordinari.pdf) | d4b797db-c42d-41b0-b3e1-18b874808ade |
+| 2022-11-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2022/42dc1b1d-05cb-4f05-a49b-8d89ed576267/2022-11-23%20(06)%20-%20Ordinari.pdf) | 42dc1b1d-05cb-4f05-a49b-8d89ed576267 |
+| 2022-08-03T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2022/52f85875-7d2c-49fe-af53-d35834efcb6a/2022-08-03%20(05)%20-%20Ordinari.pdf) | 52f85875-7d2c-49fe-af53-d35834efcb6a |
+| 2022-05-26T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2022/eab06c4e-de39-48f3-b254-8c7f4514c95d/2022-05-26%20(04)%20-%20Extraordinari.pdf) | eab06c4e-de39-48f3-b254-8c7f4514c95d |
+| 2022-05-17T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2022/259f5313-6929-4eb0-991f-ee77a732e630/2022-05-17%20(03)%20-%20Extraordinari.pdf) | 259f5313-6929-4eb0-991f-ee77a732e630 |
+| 2022-05-03T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2022/2888c1b4-a49f-4055-8450-356ed5260293/2022-05-03%20(02)%20-%20ordinari.pdf) | 2888c1b4-a49f-4055-8450-356ed5260293 |
+| 2022-02-16T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2022/cd7128ee-832f-4498-acfb-505cea36358c/2022-02-16%20(01)%20-%20ordinari.pdf) | cd7128ee-832f-4498-acfb-505cea36358c |
+| 2021-12-16T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/891fe7bc-dd46-484b-8a71-8460ff25378f/2021-12-16(06)%20-%20extraordinari.pdf) | 891fe7bc-dd46-484b-8a71-8460ff25378f |
+| 2021-12-16T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/5a550c69-e7d5-428b-8aab-7b469b1b84e4/2021-12-16(06)%20-%20extraordinari.pdf) | 5a550c69-e7d5-428b-8aab-7b469b1b84e4 |
+| 2021-11-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/f08b9600-c6d2-4413-b097-6d98682d3423/2020-11-15(05)%20-%20ordinari.pdf) | f08b9600-c6d2-4413-b097-6d98682d3423 |
+| 2021-08-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/7efe21af-06dd-493a-8d0e-af26f3b32cfc/2020-08-27(04)%20-%20ordinari.pdf) | 7efe21af-06dd-493a-8d0e-af26f3b32cfc |
+| 2021-08-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/ba6b2d1f-7190-4f80-aebb-2cfa10ef941c/2020-08-27(04)%20-%20ordinari.pdf) | ba6b2d1f-7190-4f80-aebb-2cfa10ef941c |
+| 2021-06-21T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/6616e08c-2422-4a3c-bf83-10130d092688/2020-06-21(03)%20-%20ordinari.pdf) | 6616e08c-2422-4a3c-bf83-10130d092688 |
+| 2021-03-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/7095d6c0-cd2e-4d1c-a75c-731aff2e667c/2021-03-30(02)%20-%20ordinari.pdf) | 7095d6c0-cd2e-4d1c-a75c-731aff2e667c |
+| 2021-01-20T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2021/2c440501-cda2-4211-91e1-bda39b3ec0e2/2021-01-20(01)-extraordinari%20urgent.pdf) | 2c440501-cda2-4211-91e1-bda39b3ec0e2 |
+| 2020-12-11T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/9d7a644f-0878-414f-b794-b633cf2b3e99/2020-12-11(07).pdf) | 9d7a644f-0878-414f-b794-b633cf2b3e99 |
+| 2020-12-11T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/f6ca262f-fbec-43e0-adb3-b6b929e8d4ae/2020-12-11(07).pdf) | f6ca262f-fbec-43e0-adb3-b6b929e8d4ae |
+| 2020-10-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/d315d75c-35fb-4b36-99af-3e8f08c5cc15/2020-10-14(06).pdf) | d315d75c-35fb-4b36-99af-3e8f08c5cc15 |
+| 2020-08-13T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/d5440c43-70ee-4f91-8bb2-8134f4b181b6/2020-08-13(05).pdf) | d5440c43-70ee-4f91-8bb2-8134f4b181b6 |
+| 2020-07-08T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/ede51e9c-b3c2-4a30-9e9b-949db382fd74/2020-07-08(04).pdf) | ede51e9c-b3c2-4a30-9e9b-949db382fd74 |
+| 2020-06-05T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/05c86879-3a68-406e-859b-128fbf3cd7af/2020-06-05(03).pdf) | 05c86879-3a68-406e-859b-128fbf3cd7af |
+| 2020-05-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/f3205abb-c960-4efd-a32d-43d227e27008/2020-05-06(02).pdf) | f3205abb-c960-4efd-a32d-43d227e27008 |
+| 2020-02-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2020/c6edce14-901c-4970-8f01-935876cc4ab3/2020-02-05(01).pdf) | c6edce14-901c-4970-8f01-935876cc4ab3 |
+| 2019-11-28T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/62f01c9e-150b-486a-8f16-7cec294000da/2019-11-28(10).pdf) | 62f01c9e-150b-486a-8f16-7cec294000da |
+| 2019-11-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/0aee8f08-fd9c-4e2e-8d9d-c03b38b7253f/2019-11-07(09).pdf) | 0aee8f08-fd9c-4e2e-8d9d-c03b38b7253f |
+| 2019-10-16T00:00:00 | Urgent | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/76e1fa48-e5da-48e8-93a4-b5effc4233b0/2019-10-16(08)%20-%20extraordinari%20urgent.pdf) | 76e1fa48-e5da-48e8-93a4-b5effc4233b0 |
+| 2019-10-02T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/824bd622-9493-4357-b43b-25f2dbe37d56/2019.10.02%20(07).pdf) | 824bd622-9493-4357-b43b-25f2dbe37d56 |
+| 2019-07-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/86a0f86e-4fa5-4b55-8a8e-851884f7383b/2019.07.03%20(06).pdf) | 86a0f86e-4fa5-4b55-8a8e-851884f7383b |
+| 2019-06-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/10c6dbb4-9813-47ed-bc54-dc13d4087bd1/2019.06.15%20(05)%20Constituci%f3%20Ajuntament.pdf) | 10c6dbb4-9813-47ed-bc54-dc13d4087bd1 |
+| 2019-06-12T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/dc44ff3b-19cf-49d6-8f68-3f0ddc22d6e0/doc20190717090031.pdf) | dc44ff3b-19cf-49d6-8f68-3f0ddc22d6e0 |
+| 2019-05-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/ec4dc3ab-18b5-4c1d-8f10-6eb11e2df8b3/2019.05.02%20(03).pdf) | ec4dc3ab-18b5-4c1d-8f10-6eb11e2df8b3 |
+| 2019-03-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/245ccd54-9301-491d-bef5-7720f623c4c9/2019.03.29(02).pdf) | 245ccd54-9301-491d-bef5-7720f623c4c9 |
+| 2019-03-18T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2019/0726ac05-ca45-4ea9-bbcf-e09321e68f59/2019.03.18(01).pdf) | 0726ac05-ca45-4ea9-bbcf-e09321e68f59 |
+| 2018-12-21T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/a29bc40e-5968-4ec8-aea6-808fd34cd76e/2018.12.21%20(07).pdf) | a29bc40e-5968-4ec8-aea6-808fd34cd76e |
+| 2018-11-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/77ad7c03-acb2-434c-99a5-744a60710098/2018.11.09(06).pdf) | 77ad7c03-acb2-434c-99a5-744a60710098 |
+| 2018-08-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/3b47c322-32eb-4265-9559-cd67c15b54bb/2018.08.30%20(05).pdf) | 3b47c322-32eb-4265-9559-cd67c15b54bb |
+| 2018-07-18T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/d946f5be-04e7-4758-867a-242b4b168773/2018.07.18%20(04)%20-%20extraordinari.pdf) | d946f5be-04e7-4758-867a-242b4b168773 |
+| 2018-06-18T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/a46256ae-99fb-4e58-bd10-60bc8aa565e1/2018.06.18%20(03).pdf) | a46256ae-99fb-4e58-bd10-60bc8aa565e1 |
+| 2018-04-16T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/25ed6096-e836-4991-a875-2e7e3769fddf/2018.04.16%20(02).pdf) | 25ed6096-e836-4991-a875-2e7e3769fddf |
+| 2018-02-05T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/0e9e56e4-d2c2-4a70-82d8-f09f6cc30cf1/2018.02.05%20(01)%20-%20extraordinari.pdf) | 0e9e56e4-d2c2-4a70-82d8-f09f6cc30cf1 |
+| 2018-02-05T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2018/c78b8540-c165-44a0-9751-074aedd1f414/2018.02.05%20(01)%20-%20extraordinari.pdf) | c78b8540-c165-44a0-9751-074aedd1f414 |
+| 2017-11-22T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/4c4665ae-af85-4098-ad48-1aa8f15c0355/2017-11-22%20(09).pdf) | 4c4665ae-af85-4098-ad48-1aa8f15c0355 |
+| 2017-11-10T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/016baa07-87f6-4289-bac2-c1437e71be34/2017-11-10%20(08)%20-%20extraordinari.pdf) | 016baa07-87f6-4289-bac2-c1437e71be34 |
+| 2017-11-06T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/93d9bb2d-b0cd-4be9-a862-b1da9491adab/2017-11-06%20(07)%20-%20extraordinari%20urgent.pdf) | 93d9bb2d-b0cd-4be9-a862-b1da9491adab |
+| 2017-10-25T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/a76bed54-169a-4ffe-802e-6d3817bbe9b8/2017-10-25%20(06)%20-%20extraordinari%20urgent.pdf) | a76bed54-169a-4ffe-802e-6d3817bbe9b8 |
+| 2017-10-10T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/8db9b437-3acd-4b50-b41b-6e5b10572805/2017-10-10%20(05).pdf) | 8db9b437-3acd-4b50-b41b-6e5b10572805 |
+| 2017-08-16T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/24788836-0e16-4cdd-bc48-9244471333c4/2017-08-16(04).pdf) | 24788836-0e16-4cdd-bc48-9244471333c4 |
+| 2017-06-21T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/def3bedb-713c-4124-97e4-04bf7c1b8a54/2017-06-21(03).pdf) | def3bedb-713c-4124-97e4-04bf7c1b8a54 |
+| 2017-04-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/0c27e767-03ae-4b29-8ce4-1916a87c5b69/2017.04.20%20(02).pdf) | 0c27e767-03ae-4b29-8ce4-1916a87c5b69 |
+| 2017-03-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2017/6cf258ba-b219-4811-956a-adfa65a2db4d/acta%20del%20dia%2029.03.2017.pdf) | 6cf258ba-b219-4811-956a-adfa65a2db4d |
+| 2016-12-22T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/924634cf-de23-4c4a-baf6-2db84ee5ba7b/Acta%20Ple%2010.2016.pdf) | 924634cf-de23-4c4a-baf6-2db84ee5ba7b |
+| 2016-11-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/30a86b99-6427-4ac2-bd99-f4bed01a72c9/Acta%20Ple%209.2016.pdf) | 30a86b99-6427-4ac2-bd99-f4bed01a72c9 |
+| 2016-10-07T00:00:00 | Urgent | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/0613b70d-ce35-40d1-8803-9036523c909d/Acta%20Ple%208.2016.pdf) | 0613b70d-ce35-40d1-8803-9036523c909d |
+| 2016-09-30T00:00:00 | Urgent | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/998f7d9a-dbe4-4442-986d-14678d0827e8/Acta%20Ple%207.2016.pdf) | 998f7d9a-dbe4-4442-986d-14678d0827e8 |
+| 2016-09-30T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/ba5b7f79-e0f3-40fe-8d6f-2a5c3fa7d13e/Acta%20Ple%206.2016.pdf) | ba5b7f79-e0f3-40fe-8d6f-2a5c3fa7d13e |
+| 2016-08-03T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/7a142e0f-4b74-4d1d-992d-ff219a3ea460/Acta%20Ple%205.2016.pdf) | 7a142e0f-4b74-4d1d-992d-ff219a3ea460 |
+| 2016-06-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/8f15b113-3238-40f3-bf87-fa2222353a8a/Acta%20Ple%204.2016.pdf) | 8f15b113-3238-40f3-bf87-fa2222353a8a |
+| 2016-05-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/5487b101-166b-47d0-a08b-6d77b454a124/Acta%20Ple%203.2016.pdf) | 5487b101-166b-47d0-a08b-6d77b454a124 |
+| 2016-03-29T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/56fc375a-8c9b-4791-9828-8e5b5ce53bc6/Acta%20Ple%202.2016.pdf) | 56fc375a-8c9b-4791-9828-8e5b5ce53bc6 |
+| 2016-02-15T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2016/b5d14b00-dedb-4246-a8d4-e0711e51d7d0/Acta%20Ple%201.2016.pdf) | b5d14b00-dedb-4246-a8d4-e0711e51d7d0 |
+| 2015-12-18T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/6e6cf0e8-e7b4-444b-b5d2-4487fdebd52d/Acta%20Ple%2011.2015.pdf) | 6e6cf0e8-e7b4-444b-b5d2-4487fdebd52d |
+| 2015-11-23T00:00:00 | Urgent | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/8399f003-2e72-4240-bcfc-c922fe7fb6e5/Acta%20Ple%2010.2015.pdf) | 8399f003-2e72-4240-bcfc-c922fe7fb6e5 |
+| 2015-11-23T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/4a07d998-208e-44d0-9dc1-59b31477c6dc/Acta%20Ple%209.2015.pdf) | 4a07d998-208e-44d0-9dc1-59b31477c6dc |
+| 2015-09-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/24b60fa2-517b-4410-8945-a41539587403/Acta%20Ple%208.2015.pdf) | 24b60fa2-517b-4410-8945-a41539587403 |
+| 2015-08-31T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/442512bc-180f-46c5-b1cc-8a0bcfa9a3b3/Acta%20Ple%207.2015.pdf) | 442512bc-180f-46c5-b1cc-8a0bcfa9a3b3 |
+| 2015-07-28T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/c991d50c-c8e7-41f9-b838-7a1b3cd3cace/Acta%20Ple%206.2015.pdf) | c991d50c-c8e7-41f9-b838-7a1b3cd3cace |
+| 2015-07-02T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/5e21a358-5b0e-4f8b-86db-c35d5ddf1347/Acta%20Ple%205.2015.pdf) | 5e21a358-5b0e-4f8b-86db-c35d5ddf1347 |
+| 2015-06-13T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/5eeb381c-abd4-4838-92fb-2696f8f225b0/Acta%20Ple%204.2015.pdf) | 5eeb381c-abd4-4838-92fb-2696f8f225b0 |
+| 2015-06-10T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/21b55d2e-1402-477d-a5d9-2d8badf13188/Acta%20Ple%203.2015.pdf) | 21b55d2e-1402-477d-a5d9-2d8badf13188 |
+| 2015-04-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/5213305d-8878-4159-a021-941c6df35d02/Acta%20Ple%202.2015.pdf) | 5213305d-8878-4159-a021-941c6df35d02 |
+| 2015-03-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2015/d0766404-e988-41d4-b45c-952025282129/Acta%20Ple%201.2015.pdf) | d0766404-e988-41d4-b45c-952025282129 |
+| 2014-12-19T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/e34ee320-32b0-4cb1-ac16-c114c29b1622/Acta%20Ple%2011.2014.pdf) | e34ee320-32b0-4cb1-ac16-c114c29b1622 |
+| 2014-12-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/b9536e62-e5d9-45b4-8f59-115f24d9b2bd/Acta%20Ple%2010.2014.pdf) | b9536e62-e5d9-45b4-8f59-115f24d9b2bd |
+| 2014-11-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/2537d15f-4a9e-4a02-84c0-cdce7db09be8/Acta%20Ple%209.2014.pdf) | 2537d15f-4a9e-4a02-84c0-cdce7db09be8 |
+| 2014-10-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/99b2e333-ab80-4a84-b74f-a3b7e61530fa/Acta%20Ple%208.2014.pdf) | 99b2e333-ab80-4a84-b74f-a3b7e61530fa |
+| 2014-09-26T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/e90f272d-537f-4d2d-a046-9dfb5410f0b4/Acta%20Ple%207.2014.pdf) | e90f272d-537f-4d2d-a046-9dfb5410f0b4 |
+| 2014-07-24T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/76254949-e485-40b0-9944-ec332d2fbf7c/Acta%20Ple%206.2014.pdf) | 76254949-e485-40b0-9944-ec332d2fbf7c |
+| 2014-06-11T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/983a174a-e44e-411f-96a4-30ee23186df8/Acta%20Ple%205.2014.pdf) | 983a174a-e44e-411f-96a4-30ee23186df8 |
+| 2014-04-28T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/c3a2bb6e-71c2-4911-85ba-f9697b97c218/Acta%20Ple%204.2014.pdf) | c3a2bb6e-71c2-4911-85ba-f9697b97c218 |
+| 2014-04-15T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/05ddabe1-f410-486f-bfd5-7af5a19d43e6/Acta%20Ple%203.2014.pdf) | 05ddabe1-f410-486f-bfd5-7af5a19d43e6 |
+| 2014-03-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/23fe9e7c-9b9b-42b5-be2f-b96fdc797764/Acta%20Ple%202.2014.pdf) | 23fe9e7c-9b9b-42b5-be2f-b96fdc797764 |
+| 2014-01-22T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2014/da3c0256-65d2-4a2b-9b49-782be949c09b/Acta%20Ple%201.2014.pdf) | da3c0256-65d2-4a2b-9b49-782be949c09b |
+| 2013-12-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2013/08b3fdf9-9152-4ba6-bcfd-1ffbbc748572/Acta%20Ple%207.2013.pdf) | 08b3fdf9-9152-4ba6-bcfd-1ffbbc748572 |
+| 2013-11-12T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2013/b0a253b4-ed72-4c91-ac63-07d26a622fb8/Acta%20Ple%206.2013.pdf) | b0a253b4-ed72-4c91-ac63-07d26a622fb8 |
+| 2013-10-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2013/81b02e0e-005b-4f60-9134-2bed5b283fbe/Acta%20Ple%205.2013.pdf) | 81b02e0e-005b-4f60-9134-2bed5b283fbe |
+| 2013-08-08T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2013/59eebb7c-690d-44ee-80a6-559283b5e17e/ACTA%20PLE%204.2013.pdf) | 59eebb7c-690d-44ee-80a6-559283b5e17e |
+| 2013-06-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2013/e046d36c-1f2f-4893-8b73-7b0f009ad69b/ACTA%20PLE%203.2013.pdf) | e046d36c-1f2f-4893-8b73-7b0f009ad69b |
+| 2013-04-25T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2013/4521e736-94f4-4e7d-be2d-53930d60c0c5/ACTA%20PLE%202.2013.pdf) | 4521e736-94f4-4e7d-be2d-53930d60c0c5 |
+| 2013-03-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2013/36119891-da68-4a6e-a88d-a94630d20c0c/Acta%20Ple%201.2013.pdf) | 36119891-da68-4a6e-a88d-a94630d20c0c |
+| 2012-12-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2012/b107088d-47c5-4d19-abb5-17fef2e19c42/ACTA%20PLE%207.2012.pdf) | b107088d-47c5-4d19-abb5-17fef2e19c42 |
+| 2012-11-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2012/cf20204a-3805-424a-9a45-14b802723017/ACTA%20PLE%2014.11.2012%20(EXP%206.2012).pdf) | cf20204a-3805-424a-9a45-14b802723017 |
+| 2012-10-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2012/2dccb799-d0ee-423d-a76f-f5c69fdbdc12/ACTA%20PLE%2029.10.2012%20(EXP%205.2012).pdf) | 2dccb799-d0ee-423d-a76f-f5c69fdbdc12 |
+| 2012-10-04T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2012/47e36d06-7bc5-47f6-9660-32ae20692978/ACTA%20PLE%2004.10.2012%20(EXP%204.2012).pdf) | 47e36d06-7bc5-47f6-9660-32ae20692978 |
+| 2012-08-09T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2012/4eca025d-90dc-4ad9-b718-0917150a1929/ACTA%20PLE%2009.10.2012%20(EXP%203.2012).pdf) | 4eca025d-90dc-4ad9-b718-0917150a1929 |
+| 2012-06-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2012/25fc0f3b-722a-4d40-978f-4a50b190bb96/ACTA%20PLE%2006.06.2012%20(EXP%202.2012).pdf) | 25fc0f3b-722a-4d40-978f-4a50b190bb96 |
+| 2012-03-14T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2012/cd6b56a6-fd7b-46fc-870d-07d3440ab41f/ACTA%20PLE%2014.03.2012%20(EXP.%201.12).pdf) | cd6b56a6-fd7b-46fc-870d-07d3440ab41f |
+| 2011-12-28T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/440a0c7d-439e-4ea2-a2f1-9e3ea0ddcacd/ACTA%20PLE%2028.12.2011%20(EXP.%208.2011).pdf) | 440a0c7d-439e-4ea2-a2f1-9e3ea0ddcacd |
+| 2011-10-13T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/32b7b995-654e-453a-a831-d3bc2c2116c6/ACTA%20PLE%2013%20.10.2011%20(EXP.%207.11).pdf) | 32b7b995-654e-453a-a831-d3bc2c2116c6 |
+| 2011-07-06T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/45b1e24e-57f9-43d7-9fbe-e2e111fdb3ac/2011-07-06%20(6).doc) | 45b1e24e-57f9-43d7-9fbe-e2e111fdb3ac |
+| 2011-06-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/e2615a85-3df1-4869-894a-17b48eb0c0c1/2011-06-26%20(5)%20organitzaci%f3.doc) | e2615a85-3df1-4869-894a-17b48eb0c0c1 |
+| 2011-06-11T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/477e5da4-20f0-44f2-a72f-da963e4667d4/2011-06-11%20(4)%20constituci%f3%20ajuntament.doc) | 477e5da4-20f0-44f2-a72f-da963e4667d4 |
+| 2011-06-08T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/61bb7f1f-ba6c-433a-8b0e-a4dca8dfdd7d/2011-06-08%20(3)%20aprovaci%f3%20acta.doc) | 61bb7f1f-ba6c-433a-8b0e-a4dca8dfdd7d |
+| 2011-04-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/3da89f61-8233-499b-aa8f-1563eaee067c/2011-04-27%20(2).doc) | 3da89f61-8233-499b-aa8f-1563eaee067c |
+| 2011-03-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2011/b84db925-9937-4cee-98cf-7dc92197cc96/2011-03-09%20(1).doc) | b84db925-9937-4cee-98cf-7dc92197cc96 |
+| 2010-12-16T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2010/60fca864-69d3-49d5-9c9c-3610db1ff640/2010-12-16%20(7).doc) | 60fca864-69d3-49d5-9c9c-3610db1ff640 |
+| 2010-11-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/2505180001/2010/3638395a-a1d0-484b-a73c-e7320c80b550/2010-11-3%20(6).doc) | 3638395a-a1d0-484b-a73c-e7320c80b550 |

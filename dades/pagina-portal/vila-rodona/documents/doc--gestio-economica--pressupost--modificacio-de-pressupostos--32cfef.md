@@ -1,0 +1,35 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--32cfef"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43170"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPT 0)"
+url: "https://www.dipta.cat/bopt/web/anunci/345161"
+data: "2025-04-24"
+pdf: "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345161"
+fitxa: "https://cido.diba.cat/normativa_local/19095036"
+pagines: 1
+paraules: 252
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+El Ple de l’Ajuntament de Vila-rodona, en sessió de caràcter extraordinari celebrada en data 22 d’abril de 2025, ha aprovat inicialment el Pressupost Municipal, juntament amb els seus annexos, les Bases d'Execució, i la plantilla de personal funcionari i laboral per a l'exercici econòmic 2025. De conformitat amb el previst en l'article 169 del Text Refós de la llei Reguladora d'Hisendes Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i l'article 20 del Reial decret 500/1990, de 20 d'abril, s'exposa al públic l'expedient i la documentació preceptiva per termini de quinze dies hàbils, comptadors a partir del següent de la data de la publicació d’aquest anunci en el Butlletí Oficial de la Província de Tarragona. 
+
+Durant l’esmentat termini podrà ser examinat per qualsevol interessat legitimat en les dependències municipals perquè es formulin les al·legacions i reclamacions que s'estimin pertinents. 
+
+
+Així mateix, de conformitat amb l’article 83.2 de la Llei 39/2015, d'1 d'octubre de Procediment Administratiu Comú de las Administracions Públiques, i als efectes de garantir l’accés per mitjans telemàtics, l’expedient també podrà consultar-se a la seu electrònica de l’ajuntament: 
+
+https://vila-rodona.eadministracio.cat 
+
+De conformitat amb l'acord adoptat, el Pressupost es considerarà definitivament aprovat si durant el citat termini no es presenten reclamacions. 
+
+Vila-rodona, a la data de la signatura electrònica. 
+
+L’Alcalde Josep Maria Comas Pié
+

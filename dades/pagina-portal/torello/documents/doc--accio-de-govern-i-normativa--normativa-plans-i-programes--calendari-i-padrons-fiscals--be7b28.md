@@ -1,0 +1,31 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--be7b28"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "08285"
+titol: "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa pel servei de teleassistència domiciliària, 1r trimestre (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2021&01/022021000630.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+data: "2021-01-22"
+pdf: "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2021&01/022021000630.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+fitxa: "https://cido.diba.cat/normativa_local/11070470"
+pagines: 1
+paraules: 98
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÀREA D'ECONOMIA I HISENDA TRESORERIA Núm Exp:X2021000226 
+
+
+# **EDICTE** 
+
+Per resolució de l'alcaldia del dia 14 de gener de 2021, s'ha aprovat el padró de la taxa pel servei de teleassistència domiciliària del 1r. trimestre de 2021 i s'exposa al públic pel termini de vint dies naturals, durant el qual els interessats podran consultar-lo i presentar les reclamacions que considerin procedents. 
+
+En el supòsit que no se’n presentin, l'acord inicial esdevindrà definitiu, sense necessitat d’un acord posterior. 
+
+Torelló, 14 de gener de 2021. 
+
+L’alcalde, Marçal Ortuño Jolis
+

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 843
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El municipi, per a la gestió dels seus interessos i en l'àmbit de les seves competències, pot promoure activitats i prestar els serveis públics que contribueixin a satisfer les necessitats i aspiracions de la comunitat veïnal.
 

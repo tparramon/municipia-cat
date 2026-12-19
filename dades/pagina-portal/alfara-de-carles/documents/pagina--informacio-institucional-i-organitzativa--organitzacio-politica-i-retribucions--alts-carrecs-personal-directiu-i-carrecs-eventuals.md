@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 39
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Retribucions_carrecs_electes](https://seu-e.cat/documents/1222386/2734901/Retribucions_carrecs_electes/ed7f8fe5-299a-4ee4-96cd-8d654fc8dbb0)
 

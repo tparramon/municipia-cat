@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Consulta les actes del Ple, on es dona compte dels decrets i resolucions d'alcaldia mitjançant una relació inclosa en l'apartat control i fiscalització.
 

@@ -4,7 +4,7 @@
   "nom": "Horta de Sant Joan",
   "comarca": "Terra Alta",
   "provincia": "Tarragona",
-  "web": "http://www.hortadesantjoan.cat",
+  "web": "http://hortadesantjoan.cat",
   "slug_portal": "hortadesantjoan"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/hortadesantjoan/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 21,
   "amb_text": 16,
@@ -84,25 +84,6 @@
    "fitxa": null
   },
   {
-   "id": "CP-2024-0f9d43",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPT 0)",
-   "data": "2024-12-17",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11627&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11627&v=i",
-   "fitxer": "documents/CP-2024-0f9d43.md",
-   "pagines": 4,
-   "paraules": 1552,
-   "sha256": "560b754fcf0f26db",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13490448"
-  },
-  {
    "id": "CP-2024-4d6f54",
    "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPT 0)",
    "data": "2024-12-17",
@@ -118,6 +99,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13490448"
+  },
+  {
+   "id": "CP-2024-0f9d43",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPT 0)",
+   "data": "2024-12-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11627&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11627&v=i",
+   "fitxer": "documents/CP-2024-0f9d43.md",
+   "pagines": 4,
+   "paraules": 1552,
+   "sha256": "560b754fcf0f26db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13490448"
   },

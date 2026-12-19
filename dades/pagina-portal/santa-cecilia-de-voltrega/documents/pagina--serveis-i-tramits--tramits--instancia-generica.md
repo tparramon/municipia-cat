@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparenc
 data: "2016-04-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 141
+paraules: 138
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En què consisteix
 
@@ -50,5 +50,3 @@ T.93 850 24 74
 Pl. de l'Ajuntament, s/n
 
 Santa Cecília de Voltregà
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santaceciliadevoltrega/indicadors-de-transparencia)

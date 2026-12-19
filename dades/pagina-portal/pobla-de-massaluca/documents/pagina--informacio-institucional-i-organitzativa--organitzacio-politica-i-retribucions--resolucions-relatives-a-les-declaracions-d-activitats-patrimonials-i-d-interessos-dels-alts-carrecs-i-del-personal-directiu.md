@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/i
 data: "2022-07-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 31
+paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No hi ha cap resolució presa des de l'ajuntament de la Pobla de Massaluca en relació a les declaracions d'activitats, patrimonials i d'interessos d'alcalde i regidors d'aquest ens.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lapoblademassaluca/indicadors-de-transparencia)

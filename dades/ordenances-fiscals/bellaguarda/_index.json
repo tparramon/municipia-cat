@@ -4,7 +4,8 @@
   "nom": "Bellaguarda",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "https://www.bellaguarda.cat"
+  "web": "https://www.bellaguarda.cat",
+  "slug_portal": "bellaguarda"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/bellaguarda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
   "exercicis": [
    2025
   ],
-  "pagines": 0
+  "pagines": 3,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-fb14f0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost sobre vehicles de tracció mecànica i taxa d'escombraries (BOPL 215)",
+   "data": "2024-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/215/202421509050.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/215/202421509050.pdf",
+   "fitxer": "documents/OF-2024-fb14f0.md",
+   "pagines": 1,
+   "paraules": 271,
+   "sha256": "c68c87ca030e25e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374327"
+  },
+  {
+   "id": "OF-2024-7c8f49",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Impost sobre vehicles de tracció mecànica i taxa d'escombraries (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010959.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010959.pdf",
+   "fitxer": "documents/OF-2024-7c8f49.md",
+   "pagines": 2,
+   "paraules": 465,
+   "sha256": "f4d238ffe7c3d67a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374327"
+  }
+ ]
 }

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 63
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Quins contractes ha adjudicat aquesta administració?
 

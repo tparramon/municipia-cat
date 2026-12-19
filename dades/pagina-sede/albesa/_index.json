@@ -4,7 +4,7 @@
   "nom": "Albesa",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://albesa.cat",
+  "web": "https://www.albesa.cat",
   "slug_portal": "albesa"
  },
  "font": {
@@ -69,7 +69,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 36,
@@ -89,6 +89,25 @@
   "pagines_pdf": 118
  },
  "documents": [
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25008",
+   "titol": "Alerta de productes cosmètics, productes de cura personal i/o biocides YODEYMA KIDS.pdf",
+   "url": "https://albesa.eadministracio.cat/preview-document/aa73d903-9001-4215-a455-6d5096815d8a",
+   "data": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/6413cd46-5e41-4d22-bef2-1ed59231b7c0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 560,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ae2e9882914cefdd6c7931bc9f666a35ed2a1544ab3870a1c596b8cdfc242890",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31.md"
+  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--45cdd4",
    "classe": "document",
@@ -126,25 +145,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--21ec67.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25008",
-   "titol": "Alerta de productes cosmètics, productes de cura personal i/o biocides YODEYMA KIDS.pdf",
-   "url": "https://albesa.eadministracio.cat/preview-document/aa73d903-9001-4215-a455-6d5096815d8a",
-   "data": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/6413cd46-5e41-4d22-bef2-1ed59231b7c0/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 560,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "ae2e9882914cefdd6c7931bc9f666a35ed2a1544ab3870a1c596b8cdfc242890",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--630642",
@@ -736,6 +736,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fcabf6.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25008",
+   "titol": "CTES ANUALS_MEMORIA 2025",
+   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--80833c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -753,22 +769,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--80833c.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25008",
-   "titol": "CTES ANUALS_MEMORIA 2025",
-   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 1

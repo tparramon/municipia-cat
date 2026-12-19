@@ -14,35 +14,36 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/serradedaro/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 1,
-  "amb_text": 1,
+  "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 10,
+  "errors": 1,
+  "pagines": 0,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CP-2025-580508",
+   "id": "CP-2025-e76d13",
    "titol": "Borsa de treball de places d'Administratiu",
    "data": "2025-08-01",
-   "url": "https://cido.diba.cat/oposicions/19907016",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/146/202514607175.pdf",
-   "fitxer": "documents/CP-2025-580508.md",
-   "pagines": 10,
-   "paraules": 4251,
-   "sha256": "c0f7c3f0d72da3ff",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/146/202514607175.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/146/202514607175.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/146/202514607175.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 10,
-   "motor": "3"
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

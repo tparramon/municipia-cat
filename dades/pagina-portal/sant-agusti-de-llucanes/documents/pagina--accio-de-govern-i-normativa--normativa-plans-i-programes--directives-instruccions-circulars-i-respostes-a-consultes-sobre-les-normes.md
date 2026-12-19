@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santagustidellucanes/govern-obert-i-transparencia
 data: "2026-04-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 51
+paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l'Ajuntament de Sant Agustí de Lluçanès no ha rebut cap consulta sobre les normes, ni ha elaborat cap directiva, instrucció o circular.
 
 Tanmateix, en cas que se’n generin en el futur, es faran públiques en aquest apartat per tal de garantir la màxima transparència i seguretat jurídica.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santagustidellucanes/indicadors-de-transparencia)

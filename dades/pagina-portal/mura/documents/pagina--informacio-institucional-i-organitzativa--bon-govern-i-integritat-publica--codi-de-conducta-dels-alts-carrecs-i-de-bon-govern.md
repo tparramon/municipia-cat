@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 651
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Aprovat per l'ajuntament de Mura en data 25 de juliol de 2017
 

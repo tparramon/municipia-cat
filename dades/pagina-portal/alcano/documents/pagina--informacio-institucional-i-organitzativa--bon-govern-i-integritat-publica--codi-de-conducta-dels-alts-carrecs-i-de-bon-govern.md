@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/alcano/govern-obert-i-transparencia/informacio-in
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 201
+paraules: 232
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 EDICTE D’APROVACIÓ DEFINITIVA DEL CODI DE CONDUCTA I BON GOVERN
 
@@ -26,3 +26,7 @@ L’alcalde,
 Sebastià Ricart Florensa
 
 Alcanó, 24 d’agost de 2017.
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta i bon govern | 2017-08-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7159259) |  |

@@ -4,7 +4,7 @@
   "nom": "Òrrius",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "http://www.orrius.cat",
+  "web": "https://www.orrius.cat",
   "slug_portal": "orrius"
  },
  "font": {
@@ -14,15 +14,15 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/orrius/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 138,
-  "amb_text": 137,
-  "sense_document": 1,
+  "amb_text": 138,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 292,
+  "pagines": 293,
   "ocr": 51
  },
  "documents": [
@@ -1133,19 +1133,19 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació definitiva de modificació pressupostària — 5/17 (BOPT 245)",
    "data": "2017-12-22",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171222&anyp=2017&num=10619&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171222&anyp=2017&num=10619&v=i",
+   "fitxer": "documents/PR-2017-a18ab6.md",
+   "pagines": 1,
+   "paraules": 223,
+   "sha256": "110470d9cef34adb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6872958"
   },
   {
    "id": "PR-2017-e1b169",

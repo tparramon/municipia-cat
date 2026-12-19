@@ -4,7 +4,8 @@
   "nom": "Espunyola",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.diba.es/municipis/munview.asp?Ine=08078&Vista=1"
+  "web": "https://www.diba.cat/ca/inici",
+  "slug_portal": "espunyola"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,25 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
-  "total": 2,
-  "amb_text": 2,
+  "total": 5,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 4,
+  "pagines": 11,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "CT-2023-efbed1",
+   "id": "CT-2023-25dc28",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
    "data": "2023-07-06",
-   "url": "https://cido.diba.cat/normativa_local/15722382",
+   "url": "http://bop.diba.cat/anunci/3483823",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3483823",
-   "fitxer": "documents/CT-2023-efbed1.md",
+   "fitxer": "documents/CT-2023-25dc28.md",
    "pagines": 2,
    "paraules": 599,
    "sha256": "2d4d60dfcd02dfea",
@@ -40,15 +42,54 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15722382"
   },
   {
-   "id": "CT-2020-022bdc",
+   "id": "CT-2020-e3cb8b",
    "titol": "Cartipàs municipal per al mandat 2019-2023",
    "data": "2020-12-02",
-   "url": "https://cido.diba.cat/normativa_local/9002991",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011711.pdf&1&2f2429283dc16e2c7b2b04d513fa67d670db58a7a71138d9fabdc618b8024119",
-   "fitxer": "documents/CT-2020-022bdc.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020018951.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020018951.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2020-e3cb8b.md",
+   "pagines": 3,
+   "paraules": 965,
+   "sha256": "5aea61427d6f581c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9002991"
+  },
+  {
+   "id": "CT-2019-acfe18",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPB 0)",
+   "data": "2019-08-19",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015269.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015269.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2019-acfe18.md",
+   "pagines": 2,
+   "paraules": 573,
+   "sha256": "3c82d0d833095033",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9002991"
+  },
+  {
+   "id": "CT-2019-823ab9",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPB 0)",
+   "data": "2019-07-02",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011711.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011711.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2019-823ab9.md",
    "pagines": 2,
    "paraules": 571,
    "sha256": "09bf65010e021407",
@@ -58,7 +99,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9002991"
+  },
+  {
+   "id": "CT-2019-1108a9",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en les regidories (BOPB 0)",
+   "data": "2019-07-02",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011712.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011712.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CT-2019-1108a9.md",
+   "pagines": 2,
+   "paraules": 1014,
+   "sha256": "454b2fc8b13dd09f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9002991"
   }
  ]
 }

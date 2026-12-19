@@ -4,7 +4,8 @@
   "nom": "Gratallops",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.gratallops.altanet.org"
+  "web": "https://gratallops.altanet.org",
+  "slug_portal": "gratallops"
  },
  "font": {
   "datasets": [
@@ -13,12 +14,13 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 0,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
   "ocr": 0

@@ -10,7 +10,7 @@ data: "2016-08-08"
 pagines: 1
 paraules: 73
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Òrgan | Adreça | Telèfon | Correu electrònic | Web | Horari d'atenció | Persones de contacte | Més informació | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

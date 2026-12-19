@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 252
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Acta JGL 1 2023.pdf](https://seu-e.cat/documents/28653/20106872/Acta+JGL+1+2023.pdf/38623b58-c8f1-4b5f-aa1f-d4da2b1f8d5c)
 

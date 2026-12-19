@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 164
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Què és la revisió d’actes administratius?
 

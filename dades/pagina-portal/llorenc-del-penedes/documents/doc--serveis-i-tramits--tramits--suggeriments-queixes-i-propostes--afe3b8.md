@@ -1,0 +1,106 @@
+---
+id: "doc--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes--afe3b8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
+municipi: "43074"
+titol: "Queixes i suggeriments 2024"
+url: "https://seu-e.cat/documents/1286230/18646552/Quiexes+i+suggeriments+2024/9317f17a-c349-4d80-8163-b6f71fb3e418"
+data: "2024"
+pdf: "https://seu-e.cat/documents/1286230/18646552/Quiexes+i+suggeriments+2024/9317f17a-c349-4d80-8163-b6f71fb3e418"
+pagines: 1
+paraules: 236
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+QUEIXES I SUGGERIMENTS
+
+2024 ESTIMADES — DESESTIMADES TOTAL
+GENER 3 2 5
+FEBRER 2 1 3
+
+MARÇ 1 0 1
+ABRIL 2 0 2
+MAIG 0 0 0
+JUNY 3 1 4
+JULIOL 0 0 0
+AGOST 5 11 16
+SETEMBRE 3 1 4
+OCTUBRE 14 1 15
+NOVEMBRE 12 3 15
+DESEMBRE 3 1 4
+TOTAL 48 21 69
+QUEIXES I SUGGERIMENTS
+MATÈRIA ESTIMADES —Ò DESESTIMADES TOTAL
+VIA PÚBLICA 9 0 9
+TRÀNSIT 3 2 5
+BROSSA 25 2 27
+CLAVEGUERAM 1 0 1
+URBANISME 4 2 6
+SONORITAT 1 1 2
+PARCS I JARDINS 1 1 2
+SUBMINISTRAMENT D'AIGUA 0 1 1
+PAGAMENTS 1 2 3
+TELECOMUNICACIONS 1 10 11
+SERVEIS SOCIALS 2 0 2
+TOTAL 48 21 69
+2024
+s VIA PÚBLICA
+m TRÀNSIT
+1 BROSSA
+E CLAVEGUERAM
+El URBANISME
+dl SONORITAT
+PARCS I JARDINS
+dl SUBMINISTRAMENT
+D'AIGUA
+E PAGAMENTS
+ds TELECOMUNICACIONS
+
+En SERVEIS SOCIALS
+
+18
+
+16
+
+14
+
+12
+
+10
+
+2024
+ul a) nm Lu :
+
+Q Q 8) Q Ro sl g a Z X Z
+LL ES £ È SL Cl L£
+P RDL ss
+
+La DL
+8 DESESTIMADES El ESTIMADES
+2024 mM ESTIMADES —€4 DESESTIMADES
+
+SERVEIS SOCIALS IH
+TELECOMUNICACIONS MU a
+PAGAMENTS MEUS
+SUBMINISTRAMENT D'... (4
+PARCS I JARDINS ms
+SONORITAT a
+URBANISME IM
+CLAVEGUERAM (HH
+BROSSA Mann
+TRÀNSIT MN
+VIA PÚBLICA ———
+0 5 10 15 20 25 30
+
+3 96
+
+1 06
+3 90
+
+3 90
+
+1 96
+

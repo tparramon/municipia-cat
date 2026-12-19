@@ -1,0 +1,616 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2a7aba"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17150"
+titol: "Anunci"
+url: "https://www.seu-e.cat/documents/28820/15918317/Anunci+abril+2024/d85dbdbf-1331-4bfc-9083-0b5197dba459"
+data: "2024"
+pdf: "https://www.seu-e.cat/documents/28820/15918317/Anunci+abril+2024/d85dbdbf-1331-4bfc-9083-0b5197dba459"
+pagines: 19
+paraules: 7207
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Edicte d’aprovació de les bases reguladores del procés de selecció mitjançant concurs oposició de dues places d’educador/a per la Llar d’Infants Municipal de l’Ajuntament de Riudellots de la Selva.** 
+
+Per Resolució de l’Alcaldia número 2024DECR000351 de 9 d’abril de 2024, s’han aprovat les bases reguladores per a la selecció mitjançant concurs oposició de dues places d’educador/a per la Llar d’Infants Municipal en règim laboral fix del grup C1, i la corresponent convocatòria, incloses a l’Oferta Pública d’Ocupació de l’Ajuntament de Riudellots de la Selva. 
+
+D’acord amb el que disposa l’article 90 del Decret 214/1990, de 30 de juliol, pel que s’aprova el Reglament de Personal al servei de les entitats locals, es procedeix a publicar la convocatòria i les bases regides del procés de selecció que es transcriuen a continuació: 
+
+# **BASES REGULADORES I CONVOCATÒRIA DEL PROCÉS DE SELECCIÓ PER A COBRIR DE FORMA DEFINITIVA DOS (2) LLOCS D’EDUCADOR/A LLAR D’INFANTS TORN LLIURE, DE L’ESCALA D’ADMINISTRACIÓ GENERAL, PERSONAL LABORAL FIX I LA CONSTITUCIÓ D’UNA  BORSA DE TREBALL DE L’AJUNTAMENT DE RIUDELLOTS DE LA SELVA** 
+
+# **1.- OBJECTE:** 
+
+1.1 L’objecte d’aquestes bases i la seva convocatòria és dur a terme la selecció per a cobrir de forma definitiva dos (2) llocs de treball d’Educ ador/a Llars d’Infants per a l’Ajuntament de Riudellots de la Selva, en règim laboral fix. Per la seva incorporació el dia 1 de setembre de 2024 i la constitució d’una borsa de treball per la cobertura provisional de vacants, substitucions o altres situacions temporal. La vigència de la borsa de treball serà de 2 anys. Tot això a excepció que s’exhaureixi la llista d’aspirants seleccionats en un termini inferior o que se’n constitueixi una de nova per al mateix lloc. 
+
+1.2. Dades administratives 
+
+Denominació: Educador/a Llars d’Infants Escala: General Classe: Educador/a Grup de classificació: C1 
+
+1.3 Les funcions del lloc de treball d’Educador/a Llars d’Infants són les següents: 
+
+# **RESPONSABILITATS:** 
+
+Especialització: 
+
+- Donar suport en l'elaboració del projecte educatiu del centre. 
+
+- Atendre directament als infants, sent la responsable del grup assignat, en el seu desenvolupament de la personalitat individual i social, tant en el camp físic com psíquic i social i de la seva higiene personal, vestit i alimentació. 
+
+- Programar i organitzar activitats orientades a estimular el desenvolupament físic i la sociabilitat de la canalla. 
+
+- Observar els infants per a poder avaluar-ne els progressos i posar els pares
+
+<!-- pàgina 2 -->
+
+i mares al corrent dels resultats assolits o dels problemes detectats. 
+
+- Atendre, informar i/o assessorar en totes aquelles consultes i/o qüestions que s'adrecin al centre i que facin referència a l'especialitat tècnica del lloc. 
+
+- - Executar i fer el seguiment dels projectes i programes planificats i assignats pel/per la cap. 
+
+- Assessorar i donar suport tècnic en l'elaboració i execució de projectes i accions del centre. 
+
+- Elaborar i proposar projectes i programes d'actuacions al/a la cap. 
+
+- Atendre la vigilància i custòdia dels infants tant al centre educatiu com en el cas de sortides programades pel centre. 
+
+- Mantenir una relació periòdica amb els familiars dels infants, proporcionant - los orientació i suport, així com amb altres professionals i serveis educatius relacionats amb l'educació i el desenvolupament dels infants. 
+
+- Supervisar i avaluar el personal en pràctiques adscrit a l'aula. 
+
+- Vetllar per la seguretat i salut en el seu lloc de treball utilitzant adequadament maquinària, eines o substàncies relacionades amb la seva activitat, així com els mitjans i equips de protecció posats a la seva disposició, d'acord amb els procediments establerts per la corporació i la normativa vigent en matèria de prevenció de riscos laborals. 
+
+   - Proposar millores en les tasques pròpies. 
+
+- Proposar millores en la gestió de l'escola i en els projectes i programes que s'executin, d'acord amb l'especialitat tècnica. 
+
+Substitució: 
+
+- Substituir els superiors jeràrquics immediats de la seva unitat organitzativa d'adscripció en situacions puntuals. 
+
+General: 
+
+- En general, totes aquelles funcions de caràcter general que li siguin atribuïdes en l'àmbit de la unitat organitzativa d'adscripció. 
+
+Funcions específiques: 
+
+- Exercir la docència 
+
+- Ésser la tutora d’aula, quan s’escaigui 
+
+# **2.- REQUISITS ESPECÍFICS DE LES PERSONES ASPIRANTS:** 
+
+- a) Tenir nacionalitat espanyola o la de qualsevol dels estats membres de la Unió Europea o d’aquells estats membres en què, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per l’Estat espanyol, els sigui d’aplicació la lliure circulació de treballadors en els termes en què es troba definida en el tractat constitutiu de la Comunitat Europea. També podran ser admesos/es el cònjuge, els descendents i els descendents del cònjuge, tant dels ciutadans espanyols com dels nacionals dels altres estats membres de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per l’Estat espanyol, els sigui aplicable la lliure circulació de treballadors, qualsevol que sigui la seva nacionalitat, sempre que els cònjuges no estiguin separats de dret i, pel que fa als descendents, siguin menors de 21 anys o majors d’aquesta edat però visquin a càrrec dels seus progenitors.
+
+<!-- pàgina 3 -->
+
+Els/les aspirants que no tinguin nacionalitat espanyola hauran de demostrar coneixements suficients de llengua espanyola i hauran de superar les proves establertes amb aquesta finalitat. 
+
+Les persones estrangeres d’Estats que no pertanyen a la Unió Europea, sempre que tinguin  acreditada  la  condició  de  residents  a  Espanya, podran  presentar-se  a  les  places reservades al personal laboral. 
+
+- b) Haver complert 16 anys i no excedir de l’edat màxima de jubilació forçosa. 
+
+- c) No estar inhabilitat/da per a l’exercici de les funcions públiques ni estar separat/da mitjançant expedient disciplinari del servei de cap administració pública. 
+
+- d) Estar en possessió de la titulació de Cicle formatiu de Grau Superior en Educació Infantil o equivalent, a la data de finalització del termini de presentació de sol·licituds. 
+
+   - Les titulacions obtingudes a l’estranger hauran d’haver-se homologat a efectes de ser títols reconeguts a Espanya, de conformitat amb el que estableix la normativa vigent en aquesta matèria. 
+
+- e) Posseir la capacitat funcional per a l’exercici de les tasques. Aquest compliment s’entén referit al fet de no patir cap malaltia o defecte físic que impedeixi l’exercici de les funcions pròpies de la plaça per a la qual es convoca aquest procés de selecció. 
+
+- f) Tenir coneixements de nivell de suficiència de coneixements de llengua catalana (nivell C1, corresponent a l’anterior nivell C) expedit per la Secretaria de Política Lingüística (abans, Direcció General de Política Lingüística) o un dels altres títols, diplomes i certificats que són considerats equivalents, o un certificat de nivell superior de coneixements de català. Els/les aspirants que no acreditin documentalment els coneixements exigits de llengua catalana, hauran de superar una prova específica en el moment del procediment que es determini. 
+
+- g) Les persones aspirants que no tinguin la nacionalitat espanyola han de tenir coneixements de llengua castellana del nivell B2. Aquest coneixement s’acredita mitjançant la superació de la prova o l’exercici establert a aquest efecte o la presentació d’un dels documents que s’indiquen a continuació: 
+
+      - Haver cursat a l’estat espanyol el títol necessari per l’accés a aquesta plaça. 
+
+      - Diploma de nivell  d’espanyol B2 (Reial Decret 1137/2002) o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l’obtenció d’aquest. 
+
+      - Certificat d’aptitud en espanyol per a estrangers expedit per les escoles oficials d’idiomes. 
+
+      - Certificat d’aptitud en espanyol per a estrangers expedit per les escoles oficials d’idiomes. 
+
+També estan exemptes de realitzar l’exercici de coneixements de llengua
+
+<!-- pàgina 4 -->
+
+castellana les persones aspirants nacionals de països en que la llengua castellana sigui llengua oficial o que hagin cursat en llengua castellana els estudis conduents a obtenir la titulació exigida com a requisit d’accés. Tots els requisits anteriors hauran de complir-se i acreditar-se l’últim dia de presentació de sol·licituds, sense perjudici del termini que es concedeixi per a esmena de sol·licituds. En cas de no acreditar-se degudament en l’esmentada data tenir els coneixements exigits, podrà acreditar-se a través de les proves programades en el procés selectiu. Els aspirants discapacitats han de fer constar en la sol·licitud aquesta condició, així com les adequacions de temps i mitjans materials específics que sol·liciten per realitzar les proves. Només es tindran en compte aquelles sol·licituds relatives a adaptacions que tinguin relació directa amb la prova a realitzar. Correspon al Tribunal qualificador resoldre sobre l’oportunitat i concreció de l’adaptació en funció de les circumstàncies específiques de cada prova selectiva. 
+
+- h) No haver estat condemnat/da per sentència ferma per qualsevol delicte contra la llibertat i indemnitzat sexual dels tipificats al títol VIII de la LO 10/1995 de 23 de novembre del codi Penal, de conformitat amb el que preveu l’article 57 de la Lo 8/2021 de 4 de juny de protecció integral de la infància i a l’adolescència enfront de la violència. A tal efecte la persona aspirat haurà d’aportar un certificació negativa del Registre Central de delinqüents sexuals. 
+
+# **3.- PROCÉS SELECTIU:** 
+
+El procediment de selecció serà el de concurs oposició, d’acord amb el que estableix l’article 61 del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic. El procés tindrà dues fases: la primera de realització de la oposició i la segona de la valoració dels mèrits al·legats per les persones aspirants, d’acord amb les bases i sempre que hagin superat la fase d’oposició. 
+
+# **<u>3.1 DESENVOLUPAMENT DE LA FASE D’OPOSICIÓ</u>** 
+
+La fase d’oposició es puntuarà en 70 punts i abastarà les proves que tot seguit es detallen. 
+
+# **<u>3.1.1 Coneixement de llengües oficials. De caràcter obligatori  eliminatori.</u>** 
+
+# **3.1.1.1 Prova de coneixements de català.** 
+
+Consisteix en la realització d’exercici de coneixements de suficiència de la llengua catalana (expressió escrita, comprensió lectora, expressió oral, gramàtica i vocabulari), corresponent al nivell C1. La qualificació d’aquest exercici serà d’apte o no apte, quedant aquests darrers eliminats del procés selectiu. La durada màxima s’estableix en 3 hores aproximadament. 
+
+Queden exempts/tes de realitzar aquesta els/les aspirants que acreditin documentalment posseir el certificat de suficiència de coneixements de llengua
+
+<!-- pàgina 5 -->
+
+catalana (nivell C1, corresponent a l’anterior nivell C) expedit per la Secretaria de Política Lingüística (abans, Direcció General de Política Lingüística) o un dels altres títols, diplomes i certificats que són considerats equivalents (Ordre VCP/491/2009, de 12 de novembre (DOGC 5511, del 23), per la qual es refonen i s’actualitzen els títols, diplomes i certificats equivalents als certificats de coneixements de català de la Secretaria de Política Lingüística (abans, Direcció General de Política Lingüística), modificada per l’Ordre VCP/233/2010, de 12 d’abril), d’acord amb el Decret 161/2002, d’11 de juny, sobre l’acreditació del coneixement del català i l’aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya, o un certificat de nivell superior de coneixements de català. 
+
+Per realitzar aquestes proves, el tribunal ha de comptar amb l’assessorament de persones tècniques especialitzades en normalització Lingüística. El requisit del coneixement de català es pot complir i s'ha d'acreditar, com a màxim, fins al moment d'inici de la prova de català esmentada en el paràgraf anterior. 
+
+# **3.1.1.2 Prova de coneixements de llengua espanyola.** 
+
+Els coneixements de la llengua espanyola s’hauran d’acreditar per aquells/elles aspirants que no tinguin la nacionalitat espanyola. La prova de coneixements de la llengua espanyola consistirà en  una o diverses proves, de manera que quedi demostrat un domini suficient de l’idioma per part de l’aspirant.(B2). Restaran exempts de realitzar aquesta prova els aspirants provinent d’un Estat diferent a l’Estat espanyol que tingui com a llengua oficial l’idioma espanyol o que hagin presentat, juntament amb la instància sol·licitant prendre part en el procés de selecció, fotocòpia compulsada d’algun dels documents següents: 
+
+- Haver cursat a l’estat espanyol el títol necessari per l’accés a aquesta plaça. 
+
+- Diploma de nivell d’espanyol B2 (Reial Decret 1137/2002) o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l’obtenció d’aquest. 
+
+- Certificat d’aptitud en espanyol per a estrangers expedit per les escoles oficials d’idiomes. 
+
+Aquestes dues proves es valoraran, cadascuna, com a apte o no apte. Ambdues són obligatòries i eliminatòries segons correspongui, tot quedant exclosos/es del procés de selecció els/les aspirants que, no estant dintre d’un dels supòsits d’exempció degudament acreditats, no superin alguna d’aquestes dues proves de la primera fase. 
+
+# **3.1.2 Coneixements teòrica-pràctics** 
+
+De caràcter obligatori i eliminatori, constarà d’un examen teòric i de dos casos pràctics. 
+
+# **3.1.2.1 Preguntes teòriques**
+
+<!-- pàgina 6 -->
+
+Consistirà en respondre per escrit, durant un temps màxim de 60 minuts, 30 preguntes tipus test relacionades amb el temari (Annex I). Aquest exercici serà qualificat amb una puntuació màxima de 30 punts. 
+
+Les preguntes correctes sumen 1 punt, les incorrectes descompten 0,15 punts i les preguntes en blanc no sumen ni descompten. 
+
+Per superar aquesta prova serà necessari obtenir un mínim de 15 punts, per la qual cosa, si no s’obté aquest mínim, el tribunal quedarà exonerat de corregir el següent exercici, i l’aspirant serà qualificat com a no apte i eliminat. 
+
+# **3.1.2.2 Prova pràctica** 
+
+Consistirà en realitzar dos supòsits pràctics relacionats amb les funcions pròpies del lloc de treball objecte de la convocatòria i seran determinats pel tribunal. La durada màxima de la prova serà determinada pel Tribunal i no podrà superar els 120 minuts. 
+
+Es valoraran els coneixements sobre el tema, la claredat i l’ordre d’idees, la precisió i rigor en l’exposició, la capacitat de síntesi i la qualitat de l’exposició escrita. Cada cas pràctic es puntuarà en un màxim de 20 punts. 
+
+Per superar aquesta prova serà necessari obtenir un mínim de 10 punts a cada cas pràctic, per la qual cosa, si no s’obté aquest mínim en el primer cas pràctic, el tribunal quedarà exonerat de corregir el segon cas, i l’aspirant serà qualificat com a no apte i eliminat. De la mateixa manera, si l’aspirant no obté un mínim de 10 punts al segon cas pràctic serà qualificat com a no apte i eliminat. 
+
+L’ordre de les proves indicat és orientatiu i el Tribunal pot canviar-lo sota el principi d’agilitat, sense perjudici de l’objectivitat i sempre respectant la resta de principis rectors d’accés a l’ocupació pública. 
+
+# **<u>3.2.-DESENVOLUPAMENT DE LA FASE DE CONCURS</u>** 
+
+La fase de concurs, la qual es puntuarà fins a 30 punts, consisteix en la valoració dels mèrits de les persones aspirants. 
+
+# <u>Valoració de mèrits</u> 
+
+La valoració de mèrits es durà a terme d’acord amb el següent barem i sempre sobre la documentació acreditativa que hauran aportat dins el termini indicat. La puntuació màxima de la valoració total de mèrits serà de 30 punts, d’acord amb els següents criteris: 
+
+   - <u>Experiència professional</u> (fins a un màxim de 20 punts) 
+
+- Serveis prestats a l’administració pública local en llocs de treball del mateix grups/subgrups de titulació i amb les funcions del cos, escala, categoria al qual pertany la plaça convocada : 0,30 punts per mes treballat. 
+
+- Serveis prestats en altres  administracions públiques en llocs de treball del mateix grups/subgrups de titulació i amb les funcions del cos, escala, categoria al qual pertany la plaça convocada : 0,20 punts per mes treballat.
+
+<!-- pàgina 7 -->
+
+- Serveis efectius prestats en escoles bressol o llar d’infants de titularitat privada, en la categoria d’educador/a d’escola bressol a raó de 0,10 punts per mes treballat. 
+
+Els serveis prestats a les administracions públiques com a personal eventual no es valoraran. 
+
+Es valorarà l’experiència adquirida, en l’exercici de funcions de la mateixa categoria a les places convocades. 
+
+L’experiència professional en les administracions o empreses del sector públic s’ha d’acreditar mitjançant certificació de l’òrgan competent amb indicació expressa de l’escala i subescala o categoria professional desenvolupada, funcions, període de temps i règim de dedicació. 
+
+L’experiència professional a l’empresa privada s’ha d’acreditar amb la certificació de l’empresa que indiqui els serveis prestats, la categoria professional i les funcions, el període de temps i règim de dedicació, juntament amb la fotocòpia del/s contractes de treball i de l’informe de la vida laboral. 
+
+- <u>Formació</u> (fins a un màxim de 10 punts) 
+
+1.- Cursos de formació o perfeccionament impartits per organismes oficials i sobre matèries directament relacionades amb les funcions del lloc de treball amb **<u>certificat d’aprofitament:</u>** 
+
+|**Cursos** **de** **formació** **i** **perfeccionament**|**Barem**|
+|---|---|
+|Fins A 20 hores|0,80 punt|
+|De 21 a 50 hores|1 punts|
+|De 51 a 100 hores|1,20 punt|
+|Superiors a 100 hores|1,50 punts|
+
+
+2.- Cursos de formació o perfeccionament impartits per organismes oficials i sobre matèries directament relacionades amb les funcions del lloc de treball amb **<u>certificat d’assistència:</u>** 
+
+|**Cursos** **de** **formació** **assistència**|**Barem**|
+|---|---|
+|Fins A 20 hores|0,40 punt|
+|De 21 a 50 hores|0,50 punts|
+
+<!-- pàgina 8 -->
+
+|De 51 a 100 hores|0,60 punt|
+|---|---|
+|Superiors a 100 hores|0,75 punts|
+
+
+3.- Coneixement superiors de la llengua catalana en funció del nivell exigit a la convocatòria : 0,50 punts. 
+
+4.- Competències Digitals: 
+
+|**competències** **digitals**|**Barem**|
+|---|---|
+|Certificat ACTIC i equivalent. Nivell bàsic|0,50 punts|
+|Certificat ACTIC i equivalent. Nivell mitjà|0,75 punts|
+|Certificat ACTIC i equivalent. Nivell avançat|1  punt|
+
+
+Només es tindran en compte els cursos dels darrers 10 anys i del nivell més alt obtingut per cada curs. Les persones candidates han d'aportar certificat justificatiu on s’especifiqui l’entitat organitzadora, denominació del curs i nombre d’hores. En el supòsit que no s’especifiqui la durada en hores, es farà aplicant la puntuació mínima del barem establert. 
+
+# **4.- PRESENTACIÓ DE SOL·LICITUDS** 
+
+Les sol·licituds d’admissió en el procés selectiu es podran presentar al registre de l’Ajuntament de Riudellots de la Selva durant els vint dies naturals següents a comptar des de la publicació del corresponent anunci de publicació de la convocatòria al BOP i el Diari Oficial de la Generalitat de Catalunya. Els aspirants hauran d’emplenar el formulari de la convocatòria. Les esmentades bases es publicaran íntegrament en el BOP, en l’e-tauler i un extracte en el DOGC. 
+
+Finalitzat aquest termini, es publicarà a la pàgina web municipal de l’Ajuntament de Riudellots de la Selva, en el BOP i DOGC,  en el termini màxim d’un mes, la llista provisional d’admesos i exclosos, que també inclourà els candidats/es que provisionalment hagin de fer la prova de coneixements de la llengua catalana i castellana, com si s’escau, el fet d’estar exempts de realitzar aquestes proves. Aquesta publicació substitueix la notificació individual als interessats, d’acord amb l’art. 45 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+En cas que algun candidat quedi provisionalment exclòs, tindrà un termini de 10 dies hàbils per a esmenar o al·legar el que consideri convenient, a partir de la publicació de la llista provisional d’admesos en el BOP i el DOGC. 
+
+Les reclamacions presentades s’hauran de resoldre en el termini màxim de 15 dies
+
+<!-- pàgina 9 -->
+
+hàbils següents a la finalització del termini per a la presentació de les mateixes. 
+
+Aquest llistat provisional d’admesos i exclosos esdevindrà automàticament definitiu de no presentar-se al·legacions per part dels aspirants, sense necessitat d’ulterior tràmit. 
+
+El fet de figurar en la llista definitiva de  persones admeses i excloses no implica el reconeixement de la possessió de tots els requisits exigits per a la contractació o nomenament, el compliment íntegre dels quals, sota la seva responsabilitat, hauran d’acreditar les persones aspirants. 
+
+La relació de mèrits a valorar en la fase de concurs l’hauran de presentar els aspirants emplenant el formulari « **Relació de mèrits en processos selectius** ». El tribunal qualificador no tindrà en compte altres mèrits que els que es relacionin en aquest tràmit, mitjançant el formulari detallat a l’annex III. 
+
+# No obstant, la **<u>documentació justificativa dels mèrits l’hauran de presentar només les persones que hagin superat la fase d’oposició.</u>** 
+
+Aquesta haurà de presentar-se presencialment al Registre General de l’Ajuntament de Riudellots de la Selva, en horari de 9-14h de dilluns a divendres, durant els deu dies naturals següents a comptar des de l’endemà de la publicació de la puntuació final de la fase d’oposició a la web municipal. Es presentaran els documents originals, els quals es compulsaran al Registre General d’aquest Ajuntament. 
+
+Els candidats/es per a acreditar els mèrits que sol·licitin que siguin valorats, hauran d’adjuntar als efectes de poder valorar l’experiència laboral: el Informe de la Vida Laboral emès per la Seguretat Social; els certificats de l’Administració en la que hagin treballat en el que s’indiqui inici i fi de la prestació dels serveis, grup del lloc de treball en que ha estat treballant a l’Administració i denominació del lloc pel que s’ha contractat i; en cas d’haver treballat al sector privat contracte mercantil privat o contracte laboral o document equivalent on s’especifiqui la duració de la prestació dels serveis, les funcions o tasques a desenvolupar i, en el seu cas, la categoria per la que va ser contractat/ada. 
+
+En cas de persones autònomes, s’haurà d’aportar certificat de serveis prestats i haurà de constar a la vida laboral. 
+
+Sens perjudici de l’establert en l’article 28 de la Llei 39/2015, d’1 d’octubre, el temps de prestació de serveis en aquest ens s’acreditarà d’ofici en l’Expedient de selecció. 
+
+L’acreditació de la formació es farà mitjançant fotocòpia de la certificació, amb especificació de l’entitat organitzadora, denominació del curs i durada del curs en hores o en crèdits. En cas de que no consti les hores es computarà pel mínim. 
+
+En el cas que es presenti la sol·licitud de manera prèvia a l’obertura del termini, però posterior a la publicació en qualsevol dels diaris oficials de les bases de la convocatòria, aquesta es tindrà per presentada el primer dia hàbil del termini. La presentació de la sol·licitud fora del termini comporta l’exclusió de l’aspirant.
+
+<!-- pàgina 10 -->
+
+# **5.-FORMA DE PRESENTACIÓ DE LES SOL·LICITUDS** 
+
+Per a participar en aquest procés de selecció cal aportar tota la documentació al Registre General de l’Ajuntament de Riudellots de la Selva  – Oficina d’Atenció al Ciutadà (OAC), dintre del període d’inscripció indicat, o en forma telemàtica tal i com preveu l’article 16 de la Llei 39/2015, de 1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+Caldrà aportar la documentació requerida en fotocòpies dels originals. 
+
+Caldrà aportar com a mínim: 
+
+- a) Sol·licitud per a la participació en processos de selecció (Annex II) 
+
+- b) Fotocòpia del Document Nacional d’Identitat o document equivalent. 
+
+- c) Còpia del títol acadèmic necessari per l’accés. 
+
+- d) Document acreditatiu d’estar en possessió del nivell de suficiència C1 de la llengua catalana i castellà,  si s’escau. 
+
+El Tribunal podrà requerir en qualsevol moment del procés del selectiu la presentació dels documents originals per tal de comprovar la seva veracitat. En qualsevol cas, la o les persones aspirants que superin el procés, hauran d’aportar tota la documentació original quan siguin requerits per prendre possessió. 
+
+Les persones amb discapacitat que necessitin algun tipus d’adapt ació o adequació l’han de sol·licitar amb indicació de les adequacions necessàries que necessitaran durant el procés de selecció en els termes de l’article 6 del Decret 66/1999, de 9 de març, sobre l’accés a la funció pública de les persones amb discapacit at i dels equips de valoració multiprofessional. 
+
+Les persones amb discapacitat podran demanar en la sol·licitud de participació l’adaptació del lloc o llocs de treball sol·licitats sempre que aquesta no impliqui una modificació exorbitant en el context de l’organització o sigui incompatible amb el contingut del lloc i el servei públic que s'ha de prestar en els termes de l’article 7 del Decret 66/1999. A tal fi hauran d’aportar el corresponent dictamen dels equips multiprofessionals o òrgans tècnics competents en relació amb la procedència de l'esmentada adaptació i de la compatibilitat amb el desenvolupament de les funcions i tasques del lloc concret. 
+
+La presentació de la sol·licitud implicarà la declaració responsable que la documentació presentada es correspon exactament amb la documentació original. L’Ens podrà requerir en qualsevol moment a la persona interessada que aporti la documentació original acreditativa. 
+
+Totes les persones aspirants podran ser excloses motivadament en qualsevol moment si no compleixen els requisits. 
+
+# **6.- REALITZACIÓ DE LES PROVES** 
+
+Les proves selectives es duran a terme en un termini màxim de tres mesos des de la data de publicació d’aquestes bases selectives.
+
+<!-- pàgina 11 -->
+
+# **7.- TRIBUNAL QUALIFICADOR** 
+
+L’òrgan de selecció serà col·legiat i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres i es tendirà, així mateix, a la paritat entre dona i home. 
+
+La pertinença als òrgans de selecció serà sempre a títol individual, i no es podrà ostentar aquesta pertinença en representació o per compte d’altri. 
+
+El tribunal qualificador de les proves selectives restarà format per: 
+
+**President/a:** Funcionari/a o laboral que poden ser o no de la pròpia corporació i el seu suplent. 
+
+**Vocals:** Un/a vocal a proposta de l’escola d’administració pública i el seu suplent i dos tècnics/es en la matèria, que poden ser o no de la pròpia Corporació i els seus suplents/es. 
+
+**Secretari/a:** La Secretària el de la Corporació  o personal en qui delegui. 
+
+L’òrgan de selecció pot disposar la incorporació d’assessors especialistes per a totes o alguna de les proves. Els assessors no tenen vot. 
+
+La composició de l’òrgan de selecció s’ha d’ajustar al principi d’especialitat i el president i els vocals han de tenir una titulació igual o superior a l’exigida per a l’accés a les places de la convocatòria. 
+
+L’òrgan de selecció no es pot constituir ni actuar sense l’assistència com a mínim de la meitat dels seus membres, bé siguin titulars, bé suplents, i sempre és necessària la presència del president i del secretari. Les decisions s’han d’adoptar per majoria simple de vots dels presents i, en cas d’empat, ha de resoldre el vot de qui actuï com a president. Tots els membres actuen amb veu i vot, tret del secretari/a, que actuarà amb veu però sense vot. 
+
+Els Tribunals qualificadors es podran constituir, convocar, realitzar les sessions, adoptar acords i remetre actes tant de forma presencial com a distància, sempre i quan, en aquest darrer cas, organitzativament i tècnicament sigui possible. Es podran dur a terme sessions on el personal membre dels Tribunals qualificadors, i en el seu cas les persones assessores corresponents, estiguin en part presencialment i en part a distància. 
+
+En relació amb les sessions que siguin totalment o parcialment a distància, el personal membre titular o suplents podran trobar-se en diferents llocs sempre i quan s’asseguri la seva identitat, el contingut de les manifestacions, el moment en que es produeixen, així com la interactivitat i intercomunicació a temps real i la disponibilitat dels mitjans durant tota la sessió. Es consideren mitjans vàlids el correu electrònic, les audioconferències i les videoconferències. 
+
+Els membres de l’òrgan de selecció es poden abstenir i les persones aspirants els poden recusar si concorre algun dels motius dels articles 23 i 24 de la Llei 40/2015, d’1 d’octubre, del Règim Jurídic del Sector Públic.
+
+<!-- pàgina 12 -->
+
+De cada sessió que faci l’òrgan de selecció, se n’ha d’estendre l’acta corresponent, signada pel secretari, que n’ha de donar fe, amb el vistiplau del president. També podrà ser signada per la resta de membres de l’òrgan de selecció, si així s’estableix per acord del mateix. 
+
+L’òrgan de selecció resoldrà per majoria tots els dubtes que puguin sorgir en relació amb l’aplicació i la interpretació d’aquestes bases, així com la forma d’actuació en els casos no previstos en les mateixes. 
+
+El tribunal de selecció podrà excloure del procés selectiu qualsevol persona participant que realitzi alguna conducta contrària a la bona fe o orientada a desvirtuar els principis d’equitat i igualtat o altres comportaments que alterin el normal desenvolupament de qualsevol de les fases establertes en la convocatòria. 
+
+# **8.- LLISTA DE PERSONES APROVADES I FUNCIONAMENT DE LA BORSA** 
+
+Finalitzat el procés de selecció, el Tribunal publicarà la llista de persones aspirants que l’hagin superat per ordre de puntuació a la pàgina web de l’Ajuntament de Riudellots de la Selva. Les dos persones aspirants que hagin obtingut les majors puntuacions seran proposades pel Tribunal per ser nomenades de forma definitiva. La resta d’aspirants que hagin superat el procés de selecció passaran a constituir la borsa que la Corporació podrà utilitzar per totes aquelles baixes i vacants temporals que es produeixin en la mateixa escala i subescala, per rigorós ordre de puntuació globalment obtinguda, la qual serà utilitzada fins que no es produeixi una nova convocatòria i, en tot cas, per un període màxim de 2 anys. 
+
+El funcionament de la borsa serà dinàmic, d’acord amb els següents supòsits: 
+
+- Les persones aspirants que formin part de més d’una borsa de treball de l’Ajuntament de Riudellots de la Selva estaran disponibles en totes elles sempre que estiguin vigents i fins que comencin a prestar serveis per alguna d’elles, fet que implica restar en suspens de les borses de treball. Quinze dies abans de finalitzar la seva contractació i/o un cop finalitzada aquesta per qualsevol de les causes legalment establertes, s’activarà d’ofici la seva disponibilitat en totes les borses mantenint l’ordre de prelació que tenia en el moment d’activar-se la suspensió en el lloc que li correspongui. 
+
+- Quan es produeixi una necessitat d’incorporació es cridarà a la persona de la llista que li correspongui per ordre de puntuació, sempre que en aquells moments no estigui prestant serveis amb una contractació temporal per a l’Ajuntament de Riudellots de la Selva, o bé li faltin menys de 15 dies per a finalitzar-la. 
+
+- S’intentarà comunicar amb la persona per correu electrònic que ens hagi facilitat. 
+
+- Si una persona rebutja una oferta o no s’aconsegueix localitzar-la, es cridarà la següent persona per ordre de puntuació, i així successivament. La persona que rebutgi una oferta o no sigui localitzada passarà a ocupar l’últim lloc de la llista de puntuació. 
+
+- Quan es faci l’oferiment, la persona disposa de 24 hores per a donar resposta a l’Ajuntament sobre si desitja incorporar-se o no. En cas que no
+
+<!-- pàgina 13 -->
+
+doni resposta en el termini anteriorment indicat, s’entendrà que rebutja l’oferta i es passarà al següent. 
+
+# **9.- PRESENTACIÓ DE DOCUMENTS** 
+
+Les persones aspirants proposades hauran de presentar a l’Ajuntament, en el termini màxim de 10 dies naturals, a partir de l’endemà de la data de la publicació dels resultats definitius, per qualsevol dels mitjans admesos en la seva sol·licitud, sense requeriment previ, els documents acreditatius –original o fotocòpia compulsada- de les condicions que es detallen a continuació: 
+
+a) DNI 
+
+- b) Certificat mèdic 
+
+- c) Declaració jurada de no haver estat separat mitjançant expedient disciplinari del servei de l’Administració pública, ni haver estat inhabilitat per condemna penal per exercir càrrecs públics. 
+
+- d) Declaració d’incompatibilitats 
+
+- e) Certificat de manca d’antecedents en delictes sexuals. 
+
+- f) Targeta d’afiliació a la Seguretat Social, si en disposa. 
+
+- g) Número de compte corrent, mitjançant certificat bancari de titularitat original. 
+
+La persona aspirant que, dins del termini fixat, exceptuant els casos de força major, no presenti la documentació requerida o bé que, un cop examinada, es comprovi que no compleix algun dels requisits assenyalats en la base segona, no podrà ser nomenat/ada i s’anul·laran les seves actuacions. En aquest cas, el Tribunal proposarà la persona següent o següents aspirants que hagin obtingut la major puntuació, per ordre estricte de puntuació, sense perjudici de les possibles responsabilitats penals en les quals hagi pogut eventualment incórrer. 
+
+# **10.- PERÍODE DE PROVA** 
+
+La persona aspirant nomenada tindrà un període de prova de 2 mesos, durant els quals tindrà assignat un/a tutor/a. Durant aquest període el tutor o la tutora n’emetrà  un informe. En el supòsit d’informe desfavorable es donarà a conèixer a la persona interessada, que hi podrà fer les al·legacions que consideri oportunes, en el termini màxim de 10 dies d’audiència que li atorgarà la corresponent resolució de l’Alcaldia. Tota aquesta documentació s'inclourà en el seu expedient personal. Transcorregut aquest termini, l’Alcaldia ha de resoldre, de forma motivada, la superació o no d’aquest període o fase, la qual cosa donarà lloc a la revocació del nomenament i a la pèrdua de qualsevol dret que li pugui correspondre en virtut del procés selectiu. 
+
+# **11.- DISPOSICIONS FINALS** 
+
+En tot allò no previst en aquestes bases, s’ha d’aplicar la normativa següent: 
+
+- Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local. 
+
+- Reial Decret Legislatiu 781/1986, de 18 d’abril, pel qual s’aprova el text refós de les disposicions legals vigents en matèria de règim local. 
+
+- Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el Text Refós de l’Estatut Bàsic de l’Empleat Públic. 
+
+- Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la
+
+<!-- pàgina 14 -->
+
+Llei municipal i de règim local de Catalunya. 
+
+- Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública. 
+
+- Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals. 
+
+- Reial Decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d’Administració local amb habilitació de caràcter nacional.. 
+
+- Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+- Llei 40/2015, d’1 d’octubre, del Règim Jurídic del Sector Públic. 
+
+- Resta de normes i disposicions complementàries i concordants d’aplicació. 
+
+# **12.- RECURSOS** 
+
+La convocatòria i les seves bases, així com la llista d’aspirants admesos i exclosos, poden ser impugnats per les persones interessades, mitjançant la interposició d’un recurs contenciós administratiu davant la jurisdicció contenciosa administrativa, en el termini de dos mesos a comptar de l’endemà de la seva notificació o publicació, sens perjudici del recurs potestatiu de reposició que es pot interposar en el termini d’un mes des de la data de notificació o publicació de l’acte, davant l’alcalde. 
+
+El resultat del concurs que emeti el tribunal qualificador pot ser recorregut en alçada davant l’alcalde en el termini d’un mes des de la data en què s’hagi publicat o notificat. 
+
+Els actes de tràmit del tribunal qualificador no podran ser objecte de recurs, sens perjudici que s’hi puguin interposar reclamacions quan es tracti d’esmenar possibles errors materials en la confecció de la llista d’aprovats, errors en la transcripció de publicacions, errors aritmètics en les qualificacions o errors observables a simple vista. Aquests errors també podran ser corregits d’ofici pels òrgans de selecció. 
+
+# **<u>ANNEX I TEMARI:</u>** 
+
+# **Temes generals:** 
+
+1. La Constitució espanyola de 1978. Principis generals. Drets i deures. 
+
+2. L’Estatut d’Autonomia de Catalunya: naturalesa i contingut. La Generalitat de Catalunya i els seus òrgans de govern. 
+
+3. El municipi. El terme municipal. La població. El padró d’habitants. Organització. Competències. 
+
+4. Règim Local. Atribucions del Alcalde com a President de la Corporació. Atribucions del Ple i de la Junta de Govern Local. 
+
+5. Procediment administratiu: Dels interessats en el procediment. Normes generals d’actuació, termes i terminis. Els actes administratius: requisits, eficàcia i validesa. La iniciació del procediment: Classes. Presentació de sol·licituds, escrits i comunicacions. Esmena i millora de sol·licituds. Els registres administratius. Ordenació del procediment. Principis. 
+
+6. Procediment administratiu: Instrucció del procediment. Les seues fases: disposicions generals, al·legacions en el procediment administratiu, prova i
+
+<!-- pàgina 15 -->
+
+informes. La intervenció dels interessats. 
+
+7. Procediment administratiu: finalització del procediment. Formes de finalització del procediment. 
+
+8. Drets i deures dels treballadors públics. 
+
+# **Temes específics** 
+
+9. El desenvolupament cognitiu de zero a tres anys. 
+
+10. El desenvolupament psicomotor dels infants de zero a tres anys. 
+
+11. El desenvolupament afectiu i emocional dels infants de zero a tres anys. El desenvolupament de la personalitat. 
+
+12. La conquesta de l’autonomia. Intervenció educativa 
+
+13. El desenvolupament de la comunicació i llenguatge dels infants de zero a tres anys. 
+
+14. L’alimentació de zero a tres anys. Actituds dels infants davant del menjar. Criteris per a la intervenció educativa. L’hora de l’àpat com a moment educatiu. 
+
+15. El control d’esfínters. 
+
+16. Els moments de higiene. El canvi de bolquers dels zero als tres anys. 
+
+17. El nen descobreix als altres. La socialització. Els agents de socialització. L’escola com a context socialitzador. La intervenció educativa. 
+
+18. Activitat i descans. Ritme de la son i l’edat. Les estones de descans a l’escola. 
+
+19. El <mark>Currículum. Decret 21/2023 de 7 de febrer.</mark> 
+
+20. Projecte educatiu de centre 
+
+21. Documents pedagògics: el NOFC, Programació general anual (PGA) i Memòria. 
+
+22. El Consell de Participació a la Llar d’Infants 
+
+23. La programació en el primer cicle d’educació infantil. El disseny de les situacions d’aprenentatge. 
+
+24. Avaluació dels aprenentatges. L’observació. Finalitat i tèc niques d’observac ió i registrament de les dades observades. 
+
+25. L’avaluació de la programació. 
+
+26. Estratègies metodològiques, recursos i activitats adequades al primer cicle. 
+
+27. La quotidianitat a la Llar d’Infants 
+
+28. Importància del joc 0-3 anys. Tipus de joc. 
+
+29. Diferents llenguatges en que es comunica i s’expressa l’infant . 
+
+30. Els contes a la Llar d’Infants. El conte: el seu valor educatiu. Criteris per a seleccionar, utilitzar i explicar contes orals o escrits. 
+
+31. Els espais i materials. Selecció, utilització i criteris per a la distribució i organització. 
+
+32. La família com a primer agent de socialització. Relacions entre la família i l’escola. Importància de la relació amb les famílies. Comunicació amb les famílies. 
+
+33. L’adaptació en el primer cicle d’Educació infantil. 
+
+34. Atenció a la diversitat en el marc d’un sistema educatiu inclusiu. 
+
+35. La funció de l’educador/a en l’educació infantil. La intencionalitat educativa. Relacions interactives entre l’infant i l’educador/a. 
+
+36. L’educador/a com a membre de l’equip docent. Beneficis i importànc ia del treball en equip.
+
+<!-- pàgina 16 -->
+
+37. La Llar d’Infants i el seu context. Relació amb altres serveis. 
+
+38. Salut a la Llar d’Infants. Malaltes transmissibles. Farmaciola escolar. Administració de medicaments. 
+
+39. Primers auxilis de 0-3 anys. 
+
+40. L’ús de les pantalles en infants de 0-3 anys. 
+
+# **ANNEX II** 
+
+MODEL I: SOL·LICITUD CONCURS OPOSICIÓ LLIURE, PER A LA PROVISIÓ  DE DUES PLACES D’EDUCADORA 
+
+Dades d’identificació del/de la sol·licitant: 
+
+Nom Cognoms DNI/NIE Data naixement Domicili Població CP Telèfon 
+
+Adreça correu electrònic 
+
+Vull rebre notificacions a través de mitjans electrònics (E-Notum) □ Sí   □ NO 
+
+# MANIFESTO 
+
+Que m’he assabentat de la convocatòria del concurs oposició, per a la provisió de dues places d’educadores en règim laboral, i la creació d’una borsa de treball per a la cobertura provisional de vacants, substitucions o altres situacions temporals, que ha estat publicada al DOGC i al BOP de Girona. 
+
+# DEMANO 
+
+Ser admès/a al procés selectiu 
+
+# DECLARO 
+
+Que accepto les bases del concurs oposició, i que compleixo totes i cadascuna de les condicions exigides en les bases de la convocatòria. 
+
+DOCUMENTACIÓ ADJUNTA 
+
+- Fotocòpia del document nacional d’ identitat. 
+
+- - Fotocòpia del certificat de nivell de català exigit i de castellà, si procedeix. 
+
+- Titulació exigida per la convocatòria. 
+
+Datat i signat electrònicament
+
+<!-- pàgina 17 -->
+
+# **ANNEX III** 
+
+MODEL II.- RELACIÓ DE MÈRITS 
+
+## **<u>1. Dades personals</u>** 
+
+|**Nom i cognoms**|**DNI**|
+|---|---|
+
+
+## **<u>2. Dades de la plaça objecte de la convocatòria</u>** **<mark>Identificació de la plaça</mark>** 
+
+Denominació: Educador/a Llar d’Infants Subgrup: C1 Règim: Laboral 
+
+## **3. Experiència professional:** 
+
+- a) Serveis prestats a l’administració pública local en llocs de treball del mateix grups/subgrups de titulació i amb les funcions del cos, escala, categoria al qual pertany la plaça convocada: 0,30 punts per mes treballat 
+
+|**Nom de l’administració**|**Categoria**|**Data**|**Data**|**Mesos**|**Puntuació**|
+|---|---|---|---|---|---|
+|**pública**||**d’inici:**|**fi:**|**complets**||
+
+
+- b) Serveis prestats en altres administracions públiques en llocs de treball del ma teix grups/subgrups de titulació i amb les funcions del cos, escala, categoria al qual pertany la plaça convocada: 0,20 punts per mes treballat 
+
+|**Nom de l’administració**|**Categoria**|**Data**|**Data**|**Mesos**|**Puntuació**|
+|---|---|---|---|---|---|
+|**pública**||**d’inici:**|**fi:**|**complets**||
+
+
+- c) Serveis efectius prestats en escoles bressol o llar d’infants de titularitat privada, en la categoria d’educador/a d’escola bressol a raó de 0,10 punts per mes treballat.
+
+<!-- pàgina 18 -->
+
+|**Nom**|**de**|**l’escola**|**Categoria**|**Data**|**Data**|**Mesos**|**Puntuació**|
+|---|---|---|---|---|---|---|---|
+|**bressol**||||**d’inici:**|**fi:**|**complets**||
+
+
+<!-- Start of picture text -->
+4. Formació<br>Formació<br>Denominació  del  Organisme  Hores  Certificat  Certificat  Puntuació<br>curs  o centre  d’aprofitament  d’assistència<br>(SÍ/NO)   (SÍ/NO)<br><!-- End of picture text -->
+
+|**Coneixements superiors de llengua catalana**|||
+|---|---|---|
+|**Denominació**|**Nivell**|**Puntuació**|
+|**Competències digitals**||**Puntuació**|
+|Certificat ACTIC i equivalent. Nivell bàsic|||
+|Certificat ACTIC i equivalent. Nivell mitjà|||
+|Certificat ACTIC i equivalent. Nivell avançat|||
+
+<!-- pàgina 19 -->
+
+**Només podran ser valorats aquells mèrits assolits fins a la data de finalització del termini de presentació de presentació de sol·licituds, i descrits en el present llistats de mèrits. Aquests hauran d’acreditar-se degudament, mitjançant certificat o document equivalent, en el moment indicat en les bases del procés de selecció.** 
+
+Josep Lluís Santamaria Moreno Alcalde 
+
+Riudellots de la Selva, a la data de la signatura electrònica.
+

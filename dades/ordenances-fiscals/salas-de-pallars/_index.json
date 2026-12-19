@@ -1,0 +1,73 @@
+{
+ "municipi": {
+  "ine": "25190",
+  "nom": "Salàs de Pallars",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://www.salas.cat",
+  "slug_portal": "salasdepallars"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/salasdepallars/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2027
+  ],
+  "pagines": 2,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2025,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-96a3ad",
+   "titol": "Ordenances fiscals per a l'any 2025 — Exposició al públic — Sentencia de cassació i anul·lació de la taxa per l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPL 184)",
+   "data": "2025-09-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/184/202518407667.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/184/202518407667.pdf",
+   "fitxer": "documents/OF-2025-96a3ad.md",
+   "pagines": 1,
+   "paraules": 419,
+   "sha256": "c5afe5102f995d52",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20352590"
+  },
+  {
+   "id": "OF-2026-be0b66",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la utilització privativa o l'aprofitament especial del domini públic local (BOPL 215)",
+   "data": "2026-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/215/202621509355.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/215/202621509355.pdf",
+   "fitxer": "documents/OF-2026-be0b66.md",
+   "pagines": 1,
+   "paraules": 194,
+   "sha256": "1ee35d6e764a8706",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22469936"
+  }
+ ]
+}

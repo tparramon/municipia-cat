@@ -1,0 +1,1635 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2c7a3a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08283"
+titol: "4-12_pressupost_de_despeses_exercici_2022_per_programa"
+url: "https://tona.cat/wp-content/uploads/4-12_pressupost_de_despeses_exercici_2022_per_programa.pdf"
+data: "2026-11-03"
+pdf: "https://tona.cat/wp-content/uploads/4-12_pressupost_de_despeses_exercici_2022_per_programa.pdf"
+pagines: 74
+paraules: 7163
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 17/02/2022 9:38:12AM_ 
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_1_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 0110 DEUTE PUBLIC, INTERESOS I AMORTITZACIONS PRÈSTECS 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**0110**|**31000**|**T06**|INTERESSOS PRESTECS|4.804,73|
+|**0110**|**91100**|**T06**|AMORTIZ.PRESTECS A LLARG TERMINI ENS SECTOR PUBLIC|71.049,66|
+|**0110**|**91300**|**T06**|AMORTITZ.PRESTECS A LLARG TERMINI ENS FORA SECTOR PUBLIC|177.837,28|
+||||_Total programa . .  ._|253.691,67|
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_2_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|1320|POLICIA|LOCAL||
+|---|---|---|---|---|
+|---|Classificació ---<br>||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|Programes|Econòmica|Orgànica|||
+|**1320**|**12003**|**T02**|RETRIB. BASIQUES SOUS DEL GRUP C1. POLICIA LOCAL|110.404,09|
+|**1320**|**12004**|**T02**|RETRIB. BASIQUES SOUS DEL GRUP C2. POLICIA LOCAL|50.155,02|
+|**1320**|**12006**|**T02**|TRIENNIS.<br>|20.168,92|
+|**1320**|**12100**|**T02**|RETRIB. COMPL. COMPLEMENT DE DESTINACIÓ. POLICIA LOCAL<br>|77.863,41|
+|**1320**|**12101**|**T02**|RETRIB. COMPL. COMPLEMENT ESPECÍFIC. POLICIA LOCAL|105.382,95|
+|**1320**|**12103**|**T02**|RETRIB. COMPL. ALTRES COMPLEMENTS. POLICIA LOCAL|65.174,78|
+|**1320**|**15000**|**T02**|PRODUCTIVITAT. POLICIA LOCAL|63.338,59|
+|**1320**|**15100**|**T02**|GRATIFICACIONS POLICIA LOCAL|36.500,00|
+|**1320**|**16000**|**T02**|SEGURETAT SOCIAL POLICIA LOCAL|187.355,36|
+|**1320**|**20400**|**T02**|ARRENDAMENT VEHICLES POLICIAL LOCAL|25.330,48|
+|**1320**|**21300**|**T02**|MAQUINARIA, INSTAL.LACIONS I ESTRIS POLICIA LOCAL|5.000,00|
+|**1320**|**21400**|**T02**|MANTENIMENT VEHICLES POLICIA LOCAL|400,00|
+|**1320**|**22000**|**T02**|ORDINARI NO INVENTARIABLE. POLICIA LOCAL|1.200,00|
+|**1320**|**22103**|**T02**|COMBUSTIBLES I CARBURANTS.|7.000,00|
+|**1320**|**22104**|**T02**|VESTUARI POLICIA LOCAL|4.700,00|
+|**1320**|**22699**|**T02**|ALTRES DESPESES DIVERSES POLICIA LOCAL|4.325,77|
+|**1320**|**23300**|**T02**|ALTRES INDEMNITZACIONS (ASSIST. JUDICIS I ALTRES) POLICIAL L|2.500,00|
+|**1320**|**62307**|**T02**|PRESSUPOSTOS PARTICIPATIUS CÀMERES DE SEGURETAT|25.122,00|
+|**1320**|**62500**|**T02**|MOBILIARI I ESTRIS|174,24|
+||||_Total programa . .  ._|792.095,61|
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_3_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1351 SERVEI DE PROTECCIÓ CIVIL 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**1351**|**25000**|**T02**|CONSELL COMARCAL CONVENI PROTECCIÓ CIVIL|910,00|
+|**1351**|**46500**|**T02**|CONSELL COMARCAL PLA ASSISTENCIA I SUPORT PROTECCIÓ CIVIL|964,60|
+|**1351**|**48000**|**T02**|ASSOCIACIÓ DE VOLUNTARIS DE PROTECCIÓ CIVIL DE TONA|5.000,00|
+||||_Total programa . .  ._|6.874,60|
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_4_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+1360 SERVEI DE PREVENCIÓ I EXTINCIÓ D'INCENDIS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1360**|**22706**|**T10**|PLA PREVENCIÓ INCENDIS|4.200,00|
+|**1360**|**48010**|**T10**|ADF FONTFREDA|1.500,00|
+||||_Total programa . .  ._|5.700,00|
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_5_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+# 1500 ADM.GENERAL D'HABITATGE I URBANISME 
+
+|---<br>|Classificació ---<br>||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**1500**|**12000**|**T12**|SOUS DEL GRUP A1.|16.392,89|
+|**1500**|**12001**|**T12**|SOUS DEL GRUP A2.|28.829,96|
+|**1500**|**12006**|**T12**|TRIENNIS.<br>|2.939,42|
+|**1500**|**12100**|**T12**|COMPLEMENT DE DESTINACIÓ.<br>|20.319,18|
+|**1500**|**12101**|**T12**|COMPLEMENT ESPECÍFIC.|46.315,61|
+|**1500**|**13100**|**T12**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|22.584,73|
+|**1500**|**16000**|**T12**|SEGURETAT SOCIAL.|44.104,53|
+|**1500**|**16205**|**T12**|ASSEGURANCES.<br>|1.650,00|
+|**1500**|**22002**|**T12**|MATERIAL INFORMÀTIC NO INVENTARIABLE. URBANISME|1.500,00|
+|**1500**|**22699**|**T12**|ALTRES DESPESES DIVERSES URBANISME<br>|1.500,00|
+|**1500**|**22706**|**T12**|ESTUDIS I TREBALLS TÈCNICS URBANISME|15.000,00|
+|**1500**|**22799**|**T12**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.<br>|5.000,00|
+|**1500**|**64000**|**T12**|REDACCIÓ DE PROJECTES|12.000,00|
+||||_Total programa . .  ._|218.136,32|
+
+<!-- pàgina 6 -->
+
+_Data obtenció 17/02/2022 9:38:12AM Pàg. 6_ 
+
+**Ajuntament de Tona** 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|1532|PAVIMEN|TACIÓ DE VIES PÚBLIQUES||
+|---|---|---|---|---|
+|---<br>|Classificació ---<br>||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|Programes|Econòmica|Orgànica|||
+|**1532**|**13000**|**T07**|RETRIBUCIONS BÀSIQUES.<br>|212.682,96|
+|**1532**|**13001**|**T07**|HORES EXTRAORDINÀRIES|9.000,00|
+|**1532**|**13002**|**T07**|ALTRES REMUNERACIONS.|23.000,00|
+|**1532**|**13100**|**T07**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|44.413,88|
+|**1532**|**16000**|**T07**|SEGURETAT SOCIAL.|105.266,05|
+|**1532**|**20200**|**T07**|ARRENDAMENTS NAU BRIGADA 4 CARRETERES.|30.940,07|
+|**1532**|**20400**|**T07**|LLOGUERS DE VEHICLES ESPECIALITZATS, BRIGADA.|5.500,00|
+|**1532**|**21000**|**T07**|INFRAESTRUCTURA I BENS NATURALS, BRIGADA.<br>|19.000,00|
+|**1532**|**21001**|**T07**|SENYALITZACIÓ VIÀRIA, BRIGADA.|11.500,00|
+|**1532**|**21200**|**T07**|MANTENIMENT NAU I MAGATZEM I ALTRES CONSTR, BRIGADA. MPAL|1.500,00|
+|**1532**|**21300**|**T07**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, BRIGADA MUNICIPAL|5.800,00|
+|**1532**|**21400**|**T07**|MANTENIMENT VEHICLES, BRIGADA.|8.600,00|
+|**1532**|**22100**|**T07**|ENERGIA ELÈCTRICA. NAU I MAGATZEM BRIGADA|3.200,00|
+|**1532**|**22103**|**T07**|COMBUSTIBLES I CARBURANTS. BRIGADA MUNICIPAL|10.500,00|
+|**1532**|**22104**|**T07**|VESTUARI BRIGADA MUNICIPAL|3.500,00|
+|**1532**|**22400**|**T07**|PRIMES D'ASSEGURANCES BRIGADA MUNICIPAL|4.000,00|
+|**1532**|**22501**|**T07**|CC AA. IMPOST CANON HIDRÀULIC AIGUA,|400,00|
+|**1532**|**22699**|**T07**|ALTRES DESPESES DIVERSES BRIGADA|2.600,00|
+|**1532**|**22700**|**T07**|TREBALLS DE NETEJA DESPATXOS BRIGADA|2.133,23|
+|**1532**|**22799**|**T07**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.|20.500,00|
+|**1532**|**60900**|**T07**|MILLORES PMUS RAVAL|10.000,00|
+|**1532**|**60901**|**T07**|OBRES MILLORA ENTORN ESCOLA ERA DE DALT|20.000,00|
+|**1532**|**60902**|**T07**|INVERSIONS DIVERSES|17.650,20|
+|**1532**|**62306**|**T07**|MAQUINARIA, INSTAL.LACIONS I ESTRIS|600,00|
+|**1532**|**62500**|**T07**|MOBILIARI I ESTRIS|3.000,01|
+|**1532**|**62501**|**T07**|SENYALITZACIÓ MILLORES PMUS RAVAL|5.000,00|
+|**1532**|**62900**|**T07**|ADQUISICIÓ DE TANQUES|9.403,00|
+||||_Total programa . .  ._|589.689,40|
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_7_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 1600 CLAVEGUERAM 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1600**|**21000**|**T07**|INFRAESTRUCTURA I BENS NATURALS, CLAVEGUERAM|31.000,00|
+|**1600**|**22799**|**T12**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.|0,01|
+||||_Total programa . .  ._|31.000,01|
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_8_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1610 ABASTAMENT I DISTRIBUCIO D'AIGUA 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1610**|**21000**|**T12**|INFRAESTRUCTURA I BENS NATURALS ABASTAMENT D'AIGUA<br>|1.089,00|
+|**1610**|**22501**|**T12**|CC AA. IMPOST CANON HIDRÀULIC AIGUA, URB.<br>|378.500,00|
+|**1610**|**22799**|**T12**|GESTIÓ SERVEI AIGUA MUNICIPAL|583.000,00|
+|**1610**|**63300**|**T12**|MILLORES INFRAESTRUCTURA ABASTAMENT AIGUA POTABLE|0,01|
+||||_Total programa . .  ._|962.589,01|
+
+<!-- pàgina 9 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_9_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1621 RECOLLIDA DE RESIDUS. 
+
+|---<br>Programes|Classificació ---<br>Orgànica<br>Econòmica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|
+|**1621**|**25000**<br>**T10**|TREBALLS REALITZATS PER AA.PP, SERVEI RECOLLIDA ESCOMBRARIES|434.707,01|
+|||_Total programa . .  ._|434.707,01|
+
+<!-- pàgina 10 -->
+
+**Ajuntament de Tona** 
+
+_Pàg. 10_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1622 GESTIÓ DE RESIDUS SÒLIDS URBANS 
+
+|---<br>Programes|Classificació ---<br>Orgànica<br>Econòmica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|
+|**1622**|**25000**<br>**T10**|TREBALLS REALITZATS PER AA.PP, GESTIÓ DE RESIDUS DEIXALLERIA|57.061,45|
+|||_Total programa . .  ._|57.061,45|
+
+<!-- pàgina 11 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_11_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1623 TRACTAMENT DE RESIDUS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1623**|**25000**|**T10**|TREBALLS REALITZATS PER AA.PP,SERVEI TRACTAMENT ESCOMBRARIES|239.216,90|
+||||_Total programa . .  ._|239.216,90|
+
+<!-- pàgina 12 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1630 NETEJA VIARIA 
+
+|---<br>Programes|Classificació ---<br>Orgànica<br>Econòmica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|
+|**1630**|**25000**<br>**T10**|TREBALLS REALITZATS PER AA.PP. SERVEI DE NETEJA VIÀRIA|161.160,51|
+|||_Total programa . .  ._|161.160,51|
+
+<!-- pàgina 13 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_13_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1640 CEMENTIRI MUNICIPAL 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**1640**|**21200**|**T07**|EDIFICIS I ALTRES CONSTRUCCIONS, CEMENTIRI|3.000,00|
+|**1640**|**22100**|**T07**|SUBMINISTRAMENT ENERGIA ELECTRICA, CEMENTIRI.|400,00|
+|**1640**|**22501**|**T07**|CC AA. IMPOST CANON HIDRÀULIC AIGUA, CEMENTIRI.|1.000,00|
+||||_Total programa . .  ._|4.400,00|
+
+<!-- pàgina 14 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_14_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+1641 TANATORI 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1641**|**22400**|**T07**|PRIMES D'ASSEGURANCES, TANATORI.|500,00|
+|**1641**|**22699**|**T07**|ALTRES DESPESES DIVERSES, TANATORI.|1.500,00|
+||||_Total programa . .  ._|2.000,00|
+
+<!-- pàgina 15 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 1650 ENLLUMENAT PUBLIC 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1650**|**22100**|**T07**|SUBMINISTRAMENT ENERGIA ELECTRICA, ENLL. PUBLIC.|99.000,00|
+|**1650**|**22799**|**T07**|SUBM. ELECTR. I MANTENIMENT  ENLL. PUBLIC.|78.962,14|
+||||_Total programa . .  ._|177.962,14|
+
+<!-- pàgina 16 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 1700 ADMINISTRACIÓ GENERAL DEL MEDI AMBIENT. 
+
+|---<br>Programes|Classificació ---<br>Orgànica<br>Econòmica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|
+|**1700**|**25000**<br>**T10**|TREBALLS REALITZATS PER AA.PP, TÈCNIC DE MEDIAMBIENT|21.799,41|
+|||_Total programa . .  ._|21.799,41|
+
+<!-- pàgina 17 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1710 PARCS I JARDINS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1710**|**20000**|**T07**|ARRENDAMENT SOLAR PLAÇA MAJOR|240,00|
+|**1710**|**21000**|**T07**|INFRAESTRUCTURA I BENS NATURALS, PARCS I JARDINS|22.700,00|
+|**1710**|**22799**|**T07**|SERVEI DE PODA I MANT.  PARCS I JARDINS|115.451,28|
+|**1710**|**62220**|**T07**|PRESSUPOSTOS PARTICIPATIUS PARC GENT GRAN|9.680,00|
+||||_Total programa . .  ._|148.071,28|
+
+<!-- pàgina 18 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 1711 ESPAIS VERDS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1711**|**22799**|**T07**|MANTENIMENT MOBILIARI I ESPAIS VERDS MPALS BRIGADA.|13.799,81|
+||||_Total programa . .  ._|13.799,81|
+
+<!-- pàgina 19 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_19_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 1721 PROTECCIÓ CONTRA LA CONTAMINACIÓ ACÚSTICA, LUMÍNICA I ATMO 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**1721**|**21000**|**T10**|INFRAESTRUCTURES I BENS NATURALS, MEDI AMBIENT.|2.000,00|
+|**1721**|**22699**|**T10**|ALTRES DESPESES DIVERSES, MEDI AMBIENT.|6.000,00|
+|**1721**|**46500**|**T10**|CONSELL COMARCAL, QUOTA AGENCIA LOCAL D'ENERGIA|1.738,04|
+|**1721**|**46501**|**T10**|CONSELL COMARCAL PROJECTE DESENDOLLA'T|2.250,00|
+||||_Total programa . .  ._|11.988,04|
+
+<!-- pàgina 20 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|2311|SERVEIS|D'ATENCIÓ SOCIAL||
+|---|---|---|---|---|
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|Programes|Econòmica|Orgànica|||
+|**2311**|**22699**|**T08**|ALTRES DESPESES DIVERSES BENESTAR SOCIAL|7.000,00|
+|**2311**|**22700**|**T08**|TREBALLS DE NETEJA SALA CAN CODINA|2.095,38|
+|**2311**|**22799**|**T08**|ALTRES TREBALLS EMPRESES I PROFES. TALLERS I ACTIVITATS|4.400,00|
+|**2311**|**22799**|**T14**|FEMINISME I LGTBI|5.500,00|
+|**2311**|**25000**|**T08**|TREBALLS REALITZATS PER AA.PP, TÈCNIQUES DE SERVEIS SOCIALS|187.775,93|
+|**2311**|**25000**|**T14**|TREBALLS REALITZATS PER AA.PP, TÈCNIC/A D'IGUALTAT|12.088,86|
+|**2311**|**25001**|**T08**|TREBALLS REALITZATS PER AA.PP. ESPAI SIS|8.000,00|
+|**2311**|**25001**|**T14**|TREBALLS REALITZATS PER ADMINISTRACIONS PÚBLIQUES<br>|0,01|
+|**2311**|**46302**|**T08**|AJUTS SOCALS, BEQUES I AC. COMPLEMENTARIES DE GESTIÓ MANCO.|30.000,00|
+|**2311**|**48001**|**T08**|ASSOCIACIO SANT TOMAS - PARMO|5.500,00|
+|**2311**|**48003**|**T08**|SUBVENCIÓ ASSOCIACIÓ PERSONES VOLUNTÀRIES TONA|5.000,00|
+|**2311**|**48006**|**T08**|FUNDACIÓ PRIVADA PEL SUPORT SOCIAL SOLIDARI<br>|600,00|
+|**2311**|**48011**|**T08**|ASSOCIACIÓ DISMINUÏTS FÍSICS OSONA|900,00|
+|**2311**|**49000**|**T14**|FONS CATALÀ DE COOPERACIÓ|2.500,00|
+|**2311**|**49001**|**T14**|ASSOCIACIÓ COOPERACIÓ OSONA SÀHARA|600,00|
+||||_Total programa . .  ._|271.960,18|
+
+<!-- pàgina 21 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 2312 RESIDÈNCIA AVIS I HABITATGES TUTELATS 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**2312**|**21200**|**T08**|EDIFICIS I ALTRES CONSTRUCCIONS, CAN CODINA<br>|6.000,00|
+|**2312**|**22100**|**T08**|ENERGIA ELÈCTRICA. CAN CODINA|19.000,00|
+|**2312**|**22102**|**T08**|GAS. CAN CODINA|17.500,00|
+|**2312**|**22400**|**T08**|PRIMES D'ASSEGURANCES CAN CODINA|4.500,00|
+|**2312**|**22699**|**T08**|ALTRES DESPESES DIVERSES CAN CODINA|4.000,00|
+|**2312**|**22799**|**T08**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.|3.600,00|
+|**2312**|**25000**|**T08**|TREBALLS REALITZATS PER AA.PP. SERVEIS D'ATENCIÓ  GENT GRAN|618.000,00|
+|**2312**|**62220**|**T08**|EDIFICIS I ALTRES CONSTRUCCIONS, CAN CODINA|8.134,32|
+||||_Total programa . .  ._|680.734,32|
+
+<!-- pàgina 22 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3110 ACCIONS PUBLIQUES RELATIVES A LA SALUT 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3110**|**22602**|**T10**|PUBLICITAT I PROPAGANDA.|600,00|
+|**3110**|**22699**|**T10**|ALTRES DESPESES DIVERSES, SALUT|2.200,00|
+|**3110**|**22799**|**T10**|ALTRES TREB.  EMPRESES I PR. ACCIONS RELATIVES A LA SALUT P.<br>|14.000,00|
+|**3110**|**48003**|**T10**|ASSOCIACIÓ TONA GATS|4.600,00|
+|**3110**|**62220**|**T10**|PRESSUPOSTOTS PARTICIPATIUS CORRECANS|14.878,00|
+||||_Total programa . .  ._|36.278,00|
+
+<!-- pàgina 23 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 3200 ADMINISTRACIÓ GENERAL D'EDUCACIÓ. 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3200**|**13000**|**T03**|RETRIBUCIONS BASIQUES LABORAL FIXE A2, ENSENYAMENT|29.894,37|
+|**3200**|**16000**|**T03**|SEGURETAT SOCIAL. ENSENYAMENT|9.386,83|
+|**3200**|**21300**|**T03**|MAQUINARIA, INSTAL.LACIONS I ESTRIS|3.200,00|
+|**3200**|**22602**|**T03**|PUBLICITAT I PROPAGANDA.|600,00|
+|**3200**|**22699**|**T03**|ALTRES DESPESES DIVERSES, ENSENYAMENT|5.000,00|
+|**3200**|**45390**|**T03**|PROGRAMA MILLORA ESCOLAR IGUALTAT D'OPORTUNITATS|2.000,00|
+|**3200**|**48000**|**T03**|SUBVENCIONS EDUCACIÓ|6.000,00|
+|**3200**|**48004**|**T03**|BEQUES I PREMIS TREBALLS DE RECERCA, EDUCACIÓ|1.600,00|
+||||_Total programa . .  ._|57.681,20|
+
+<!-- pàgina 24 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+# 3201 PROGRAMA EDUCACIÓ 360 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3201**|**22799**|**T03**|PROGRAMA EDUCACIÓ 360|1.500,00|
+||||_Total programa . .  ._|1.500,00|
+
+<!-- pàgina 25 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3202 PROJECTE ESCOLA PARES I MARES 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3202**|**22799**|**T03**|PROJECTE ESCOLA PARES I MARES|1.500,00|
+||||_Total programa . .  ._|1.500,00|
+
+<!-- pàgina 26 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|3230|CEIP ER|A DE DALT||
+|---|---|---|---|---|
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|Programes|Econòmica|Orgànica|||
+|**3230**|**13100**|**T03**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|17.017,90|
+|**3230**|**16000**|**T03**|SEGURETAT SOCIAL. CEIP ERA DE DALT|6.228,55|
+|**3230**|**21200**|**T03**|EDIFICIS I ALTRES CONSTRUCCIONS, CEIP ERA DE DALT|8.000,00|
+|**3230**|**21300**|**T03**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, CEIP ERA DE DALT|5.000,00|
+|**3230**|**22100**|**T03**|ENERGIA ELÈCTRICA. CEIP ERA DE DALT|12.000,00|
+|**3230**|**22102**|**T03**|GAS. CEIP ERA DE DALT|15.000,00|
+|**3230**|**22400**|**T03**|PRIMES D'ASSEGURANCES, CEIP ERA DE DALT|4.000,00|
+|**3230**|**22501**|**T03**|CC AA. IMPOST CANON HIDRÀULIC AIGUA. CEIP ERA DE DALT|1.000,00|
+|**3230**|**22700**|**T03**|TREBALLS DE NETEJA, CEIP ERA DE DALT|80.980,94|
+|**3230**|**62220**|**T03**|EDIFICIS I ALTRES CONSTRUCCIONS. ESCOLA DE L'ERA|2.532,48|
+||||_Total programa . .  ._|151.759,87|
+
+<!-- pàgina 27 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3233 ESCOLA BRESSOL PA AMB XOCOLATA 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3233**|**13000**|**T03**|RETRIBUCIONS BÀSIQUES PERSONAL LABORAL FIXE, E.B. P&X|346.851,40|
+|**3233**|**13100**|**T03**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|0,01|
+|**3233**|**16000**|**T03**|SEGURETAT SOCIAL. E.B. P & X|109.521,97|
+|**3233**|**21200**|**T03**|EDIFICIS I ALTRES CONSTRUCCIONS  E.B. P& X|3.000,00|
+|**3233**|**21300**|**T03**|MAQUINARIA, INSTAL.LACIONS I ESTRIS  E.B. P&X|2.800,00|
+|**3233**|**22000**|**T03**|ORDINARI NO INVENTARIABLE. E.B. P&X|4.000,00|
+|**3233**|**22100**|**T03**|ENERGIA ELÈCTRICA.  E.B P&X|6.000,00|
+|**3233**|**22102**|**T03**|GAS. E.B. P&X|6.000,00|
+|**3233**|**22104**|**T03**|VESTUARI. E.B. P&X|800,00|
+|**3233**|**22110**|**T03**|PRODUCTES DE NETEJA I LAVABO.|400,00|
+|**3233**|**22400**|**T03**|PRIMES D'ASSEGURANCES.  E.B. P&X|1.800,00|
+|**3233**|**22501**|**T03**|CC AA IMPOST CANON HIDRAULIC AIGUA E.B.P&X|900,00|
+|**3233**|**22699**|**T03**|ALTRES DESPESES DIVERSES. E .B. P&X|2.400,00|
+|**3233**|**22700**|**T03**|TREBALLS DE NETEJA. E.B. P&X|52.444,79|
+|**3233**|**22799**|**T03**|ALTRES TRALTREBALLS EMPRESES I PR. MENJADOR ESCOLA BRESSOL|44.269,83|
+|**3233**|**62220**|**T03**|EDIFICIS I ALTRES CONSTRUCCIONS|7.800,00|
+|**3233**|**62500**|**T03**|MOBILIARI I ESTRIS|0,01|
+||||_Total programa . .  ._|588.988,01|
+
+<!-- pàgina 28 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3240 ESCOLA D'HOSTALERIA 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3240**|**21200**|**T03**|EDIFICIS I ALTRES CONSTRUCCIONS, E. HOSTELERIA|200,00|
+|**3240**|**22400**|**T03**|PRIMES D'ASSEGURANCES, E. HOSTELERIA|2.200,00|
+||||_Total programa . .  ._|2.400,00|
+
+<!-- pàgina 29 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3260 CASAL D'ESTIU 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3260**|**22699**|**T03**|ALTRES DESPESES DIVERSES CASAL D'ESTIU|350,00|
+|**3260**|**22799**|**T03**|PRESTACIÓ SERVEI CASAL D'ESTIU|18.000,00|
+||||_Total programa . .  ._|18.350,00|
+
+<!-- pàgina 30 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|3261|ESCOLA|DE MÚSICA||
+|---|---|---|---|---|
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|**3261**|**21200**|**T03**|EDIFICIS I ALTRES CONSTRUCCIONS, E. MUSICA|1.000,00|
+|**3261**|**21300**|**T03**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, E. MUSICA|900,00|
+|**3261**|**22100**|**T03**|ENERGIA ELÈCTRICA. E. MUSICA|3.000,00|
+|**3261**|**22400**|**T03**|PRIMES D'ASSEGURANCES, E. MUSICA|350,00|
+|**3261**|**22699**|**T03**|ALTRES DESPESES DIVERSES, E. MUSICA|500,00|
+|**3261**|**22700**|**T03**|TREBALLS DE NETEJA, E. MUSICA|5.119,77|
+|**3261**|**22799**|**T03**|ESCOLA DE MÚSICA, ATLÀNTIDA|65.000,00|
+||||_Total programa . .  ._|75.869,77|
+
+<!-- pàgina 31 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3262 ESCOLA D'ADULTS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3262**|**22799**|**T03**|AULA OBERTA -ESCOLA D'ADULTS|92.900,00|
+||||_Total programa . .  ._|92.900,00|
+
+<!-- pàgina 32 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+# 3300 ADMINISTRACIÓ GENERAL DE CULTURA. 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3300**|**13001**|**T04**|HORES EXTRAORDINÀRIES|3.000,00|
+|**3300**|**13100**|**T04**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|29.867,25|
+|**3300**|**16000**|**T04**|SEGURETAT SOCIAL. ADM CULTURA|10.413,12|
+|**3300**|**22400**|**T04**|PRIMES D'ASSEGURANCES<br>|100,00|
+|**3300**|**22609**|**T04**|ACTIVITATS CULTURALS SONORITZACIÓ I IL·LUMINACIÓ|19.000,00|
+|**3300**|**22699**|**T04**|ALTRES DESPESES DIVERSES CULTURA I SGAE|5.300,00|
+|**3300**|**22799**|**T04**|TREBALLS REALITZATS PER EMPRESES I PROFES. ACTUACIONS|13.500,00|
+|**3300**|**48000**|**T04**|SUBVENCIONS CULTURALS<br>|19.000,00|
+|**3300**|**48001**|**T04**|ASSOCIACIÓ LA REVISTONA|4.500,00|
+|**3300**|**48002**|**T04**|TRADICAT, CULTURA|120,00|
+|**3300**|**48900**|**T04**|APORTACIO FUNDACIO BUXADERAS GRAU, CULTURA|4.532,60|
+|**3300**|**62900**|**T04**|ADQUISICIÓ DE TAULES I CADIRES|3.800,00|
+||||_Total programa . .  ._|113.132,97|
+
+<!-- pàgina 33 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3321 BIBLIOTEQUES PÚBLIQUES 
+
+|---|Classificació ---<br>||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3321**|**13000**|**T03**|RETRIBUCIONS BÀSIQUES. BIBLIOTECA|45.650,94|
+|**3321**|**16000**|**T03**|SEGURETAT SOCIAL. BIBLIOTECA|14.334,39|
+|**3321**|**21200**|**T03**|EDIFICIS I ALTRES CONSTRUCCIONS, BIBLIOTECA|800,00|
+|**3321**|**21300**|**T03**|MAQUINARIA, INSTAL.LACIONS I ESTRIS. BIBLIOTECA|2.400,00|
+|**3321**|**22000**|**T03**|ORDINARI NO INVENTARIABLE. BILBIOTECA<br>|5.500,00|
+|**3321**|**22100**|**T03**|ENERGIA ELÈCTRICA., BIBLIOTECA|4.000,00|
+|**3321**|**22102**|**T03**|GAS. BIBLIOTECA|4.000,00|
+|**3321**|**22400**|**T03**|PRIMES D'ASSEGURANCES, BILBIOTECA<br>|1.800,00|
+|**3321**|**22501**|**T03**|CC AA. IMPOST CANON HIDRÀULIC AIGUA, BIBLIOTECA|200,00|
+|**3321**|**22699**|**T03**|ALTRES DESPESES DIVERSES BIBLIOTECA|5.000,00|
+|**3321**|**62500**|**T03**|MOBILIARI I ESTRIS|0,01|
+||||_Total programa . .  ._|83.685,34|
+
+<!-- pàgina 34 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 3322 ARXIUS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3322**|**22699**|**T11**|ALTRES DESPESES DIVERSES ARXIU|600,00|
+||||_Total programa . .  ._|600,00|
+
+<!-- pàgina 35 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 3332 SALA POLIVALENT "LA CANAL" 
+
+|---<br>|Classificació ---<br>||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3332**|**13000**|**T04**|RETRIBUCIONS BÀSIQUES. SALA LA CANAL<br>|25.062,37|
+|**3332**|**13001**|**T04**|HORES EXTRAORDINÀRIES,. SALA LA CANAL|0,01|
+|**3332**|**16000**|**T04**|SEGURETAT SOCIAL. SALA LA CANAL|8.207,93|
+|**3332**|**21200**|**T04**|EDIFICIS I ALTRES CONSTRUCCIONS. SALA LA CANAL|2.000,00|
+|**3332**|**21300**|**T04**|MAQUINARIA, INSTAL.LACIONS I ESTRIS. SALA LA CANAL<br>|4.500,00|
+|**3332**|**22100**|**T04**|ENERGIA ELÈCTRICA. SALA LA CANAL|17.000,00|
+|**3332**|**22104**|**T04**|VESTUARI. SALA LA CANAL|150,00|
+|**3332**|**22400**|**T04**|PRIMES D'ASSEGURANCES, SALA LA CANAL<br>|2.400,00|
+|**3332**|**22501**|**T04**|CC AA. IMPOST CANON HIDRÀULIC AIGUA. SALA LA CANAL<br>|150,00|
+|**3332**|**22609**|**T04**|ACTIVITATS CULTURALS, PROGRAMACIÓ TEATRAL LA CANAL|25.000,00|
+|**3332**|**22699**|**T04**|ALTRES DESPESES DIVERSES. SALA LA CANAL|400,00|
+|**3332**|**22700**|**T04**|TREBALLS DE NETEJA. SALA LA CANAL|8.532,94|
+|**3332**|**62500**|**T04**|MOBILIARI I ESTRIS|0,01|
+||||_Total programa . .  ._|93.403,26|
+
+<!-- pàgina 36 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 3334 CENTRE CULTURAL "MURIEL CASALS" 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3334**|**21200**|**T04**|EDIFICIS I ALTRES CONSTRUCCIONS, MURIEL CASALS|3.000,00|
+|**3334**|**21300**|**T04**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, MURIEL CASALS<br>|2.500,00|
+|**3334**|**22100**|**T04**|ENERGIA ELÈCTRICA. "MURIEL CASALS"|12.000,00|
+|**3334**|**22400**|**T04**|PRIMES D'ASSEGURANCES "MURIEL CASALS"<br>|1.800,00|
+|**3334**|**22501**|**T04**|TRIBUTS DE LES COMUNITATS AUTÒNOMES."MURIEL CASALS"<br>|500,00|
+|**3334**|**22609**|**T04**|ACTIVITATS CULTURALS I DINAMITZACIÓ ESPAI MURIEL CASALS|3.000,00|
+|**3334**|**22699**|**T04**|ALTRES DESPESES DIVERSES."MURIEL CASALS"|1.000,00|
+|**3334**|**22700**|**T04**|TREBALLS DE NETEJA."MURIEL CASALS"|16.763,07|
+|**3334**|**62220**|**T04**|EDIFICIS I ALTRES CONSTRUCCIONS MURIEL CASALS|30.000,00|
+|**3334**|**62500**|**T04**|MOBILIARI I ESTRIS|0,01|
+||||_Total programa . .  ._|70.563,08|
+
+<!-- pàgina 37 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 3335 SALA MOSSEN PERE DEVESA 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3335**|**21200**|**T04**|EDIFICIS I ALTRES CONSTRUCCIONS, MN. PERE DEVESA.|100,00|
+|**3335**|**21300**|**T04**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, MN. PERE DEVESA<br>|500,00|
+|**3335**|**22100**|**T04**|ENERGIA ELÈCTRICA, MN. PERE DEVESA.<br>|3.000,00|
+|**3335**|**22501**|**T04**|CC AA. IMPOST CANON HIDRÀULIC AIGUA,  MN. PERE DEVESA|100,00|
+|**3335**|**22699**|**T04**|ALTRES DESPESES DIVERSES SALA MN. PERE DEVESA|400,00|
+|**3335**|**22700**|**T04**|TREBALLS DE NETEJA SALA MN. PERE DEVESA|2.133,23|
+|**3335**|**48000**|**T04**|CONVENI BISBAT DE VIC LLOGUER SALA MN. PERE DEVESA|26.148,96|
+||||_Total programa . .  ._|32.382,19|
+
+<!-- pàgina 38 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3340 PROMOCIÓ CULTURAL 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3340**|**22609**|**T04**|PROMOCIÓ CULTURAL I EXPOSICIONS|3.000,00|
+|**3340**|**22799**|**T04**|DESPESES GESTIO VENDA ANTICIPADA ENTRADES|900,00|
+|**3340**|**22799**|**T16**|ALTRES TREBALLS REALITZATS PER ALTRES LLIBRE DE TONA|2.000,00|
+|**3340**|**48005**|**T04**|SUBVENCIÓ AGRUPACIÓ FOTOGRÀFICA DE TONA|1.800,00|
+||||_Total programa . .  ._|7.700,00|
+
+<!-- pàgina 39 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 3341 ACTUACIONS TEATRALS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3341**|**22799**|**T04**|DESPESES FESTIVAL INTERNACIONAL "UNA TONA DE MÀGIA"|60.000,00|
+||||_Total programa . .  ._|60.000,00|
+
+<!-- pàgina 40 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 3360 JACIMENT CAMP DE LES LLOSES 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3360**|**13000**|**T11**|RETRIBUCIONS BÀSIQUES. PATRIMONI|86.907,65|
+|**3360**|**16000**|**T11**|SEGURETAT SOCIAL. PATRIMONI|27.419,36|
+|**3360**|**21200**|**T11**|EDIFICIS I ALTRES CONSTRUCCIONS, PATRIMONI|2.800,00|
+|**3360**|**21300**|**T11**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, PATRIMONI|2.400,00|
+|**3360**|**21500**|**T11**|MOBILIARI, PATRIMONI|1.000,00|
+|**3360**|**22000**|**T11**|ORDINARI NO INVENTARIABLE, PATRIMONI<br>|2.000,00|
+|**3360**|**22100**|**T11**|ENERGIA ELÈCTRICA., PATRIMONI|7.000,00|
+|**3360**|**22400**|**T11**|PRIMES D'ASSEGURANCES, PATRIMONI<br>|1.000,00|
+|**3360**|**22501**|**T11**|CC AA. IMPOST CANON HIDRÀULIC AIGUA, PATRIMONI|300,00|
+|**3360**|**22602**|**T11**|PUBLICITAT I PROPAGANDA, PATRIMONI|100,00|
+|**3360**|**22699**|**T11**|ALTRES DESPESES DIVERSES, PATRIMONI|17.889,76|
+|**3360**|**22700**|**T11**|TREBALLS DE NETEJA, PATRIMONI<br>|2.133,23|
+|**3360**|**22706**|**T11**|ESTUDIS I TREBALLS TÈCNICS, PATRIMONI|10.000,00|
+|**3360**|**22799**|**T11**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.|5.000,00|
+|**3360**|**48900**|**T11**|COL·LABORACIÓ CONVENI MUSEUS D'OSONA, PATRIMONI|500,00|
+||||_Total programa . .  ._|166.450,00|
+
+<!-- pàgina 41 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|3370|EDIFICI|CAN LICUS||
+|---|---|---|---|---|
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|Programes|Econòmica|Orgànica|||
+|**3370**|**13100**|**T09**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|27.647,19|
+|**3370**|**16000**|**T09**|SEGURETAT SOCIAL. CAN LICUS (LUDOTECA)|8.722,69|
+|**3370**|**21200**|**T09**|EDIFICIS I ALTRES CONSTRUCCIONS. CAN LICUS|900,00|
+|**3370**|**21300**|**T09**|MAQUINARIA, INSTAL.LACIONS I ESTRIS. CAN LICUS<br>|2.400,00|
+|**3370**|**22100**|**T09**|ENERGIA ELÈCTRICA. CAN LICUS|3.500,00|
+|**3370**|**22102**|**T09**|GAS. CAN LICUS|5.500,00|
+|**3370**|**22400**|**T09**|PRIMES D'ASSEGURANCES. CAN LICUS<br>|1.200,00|
+|**3370**|**22501**|**T09**|CC AA. IMPOST CANON HIDRÀULIC AIGUA. CAN LICUS|100,00|
+|**3370**|**22699**|**T09**|ALTRES DESPESES DIVERSES. CAN LICUS|900,00|
+|**3370**|**22700**|**T09**|TREBALLS DE NETEJA. CAN LICUS|25.598,83|
+||||_Total programa . .  ._|76.468,71|
+
+<!-- pàgina 42 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3371 CENTRE DE JOVES 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3371**|**13100**|**T09**|RETRIBUCIONS BÀSIQUES JOVENTUT|28.435,53|
+|**3371**|**16000**|**T09**|SEGURETAT SOCIAL JOVENTUT|8.971,41|
+|**3371**|**22000**|**T09**|MATERIAL OFICINA JOVENTUT<br>|600,00|
+|**3371**|**22699**|**T09**|ALTRES DESPESES PLA LOCAL DE JOVENTUT I DESPESES INFÀNCIA<br>|15.200,00|
+|**3371**|**25000**|**T09**|TREBALLS REALITZATS PER AA.PP, TÈCNIC/A DE JUVENTUT|1.093,55|
+||||_Total programa . .  ._|54.300,49|
+
+<!-- pàgina 43 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3373 ESPAI LÚDIC "EL CASTELL" 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3373**|**21200**|**T09**|EDIFICIS I ALTRES CONSTRUCCIONS, ESPAI LÚDIC "EL CASTELL"<br>|100,00|
+|**3373**|**21300**|**T09**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, ESPAI LÚDIC "EL CASTELL<br>|750,00|
+|**3373**|**22100**|**T09**|ENERGIA ELÈCTRICA., ESPAI LÚDIC "EL CASTELL"<br>|2.500,00|
+|**3373**|**22501**|**T09**|CC.AA. IMPOST.CANON HIDRAULIC AIGUA  ESPAI LÚDIC "EL CASTELL<br>|500,00|
+|**3373**|**22700**|**T09**|TREBALLS DE NETEJA,ESPAI LÚDIC "EL CASTELL"|3.237,10|
+||||_Total programa . .  ._|7.087,10|
+
+<!-- pàgina 44 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_44_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+# 3380 FESTES I ACTES POPULARS 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3380**|**22609**|**T04**|ACTIVITATS CULTURALS FESTA MAJOR D'ESTIU<br>|50.000,00|
+|**3380**|**22699**|**T09**|PROGRAMACIÓ ACTIVITATS FESTIVES JUVENILS|22.000,00|
+|**3380**|**22799**|**T02**|ALTRES TREBALLS REALITZATS PER ALTRES SEGURETAT PRIVADA<br>|4.500,00|
+|**3380**|**48000**|**T04**|ASSOCIACIÓ TONIS DE TONA<br>|3.500,00|
+|**3380**|**48001**|**T04**|SUBVENCIÓ AGRUPACIÓ PESSEBRE VIVENT DE TONA|1.300,00|
+||||_Total programa . .  ._|81.300,00|
+
+<!-- pàgina 45 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3381 CARNESTOLTES 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3381**|**22609**|**T04**|ACTIVITATS CULTURALS CARNESTOLTES|3.600,00|
+||||_Total programa . .  ._|3.600,00|
+
+<!-- pàgina 46 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3382 ACTIVITATS DE NADAL, FESTA DELS REIS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3382**|**22609**|**T04**|ACTIVITATS CULTURALS FESTA DELS REIS|9.500,00|
+||||_Total programa . .  ._|9.500,00|
+
+<!-- pàgina 47 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3383 PESSEBRE VIVENT 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3383**|**22609**|**T04**|ACTIVITATS CULTURALS PESSEBRE VIVENT|3.600,00|
+||||_Total programa . .  ._|3.600,00|
+
+<!-- pàgina 48 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3384 FESTA MAJOR HIVERN 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3384**|**22609**|**T04**|ACTIVITATS CULTURALS FESTA MAHOR HIVERN|9.000,00|
+||||_Total programa . .  ._|9.000,00|
+
+<!-- pàgina 49 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3385 SETMANA CULTURAL 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3385**|**22609**|**T04**|ACTIVITATS CULTURALS SETMANA CULTURAL|4.000,00|
+||||_Total programa . .  ._|4.000,00|
+
+<!-- pàgina 50 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3386 DIADA NACIONAL 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3386**|**22609**|**T04**|ACTIVITATS CULTURALS DIADA NACIONAL|3.000,00|
+||||_Total programa . .  ._|3.000,00|
+
+<!-- pàgina 51 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3387 APLEC AL CASTELL 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3387**|**22609**|**T04**|ACTIVITATS CULTURALS APLEC AL CASTELL|1.800,00|
+||||_Total programa . .  ._|1.800,00|
+
+<!-- pàgina 52 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3388 PROGRAMACIÓ D'ESTIU 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3388**|**22609**|**T04**|ACTIVITATS CULTURALS PROGRAMACIÓ D'ESTIU|3.500,00|
+||||_Total programa . .  ._|3.500,00|
+
+<!-- pàgina 53 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3389 FESTES POPULARS BARRI FONTORDERA 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3389**|**22609**|**T04**|ACTIVITATS FESTA BARRI FONTORDERA|800,00|
+||||_Total programa . .  ._|800,00|
+
+<!-- pàgina 54 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 3400 ADMINISTRACIÓ GENERAL D'ESPORTS. 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3400**|**12000**|**T05**|SOUS DEL GRUP A1.|16.392,89|
+|**3400**|**12006**|**T05**|TRIENNIS.<br>|1.892,73|
+|**3400**|**12100**|**T05**|COMPLEMENT DE DESTINACIÓ.|7.972,23|
+|**3400**|**12101**|**T05**|COMPLEMENT ESPECÍFIC.|18.522,87|
+|**3400**|**16000**|**T05**|SEGURETAT SOCIAL.|14.038,76|
+|**3400**|**22799**|**T05**|TREB.  ALTRES EMPRESES JARDINERIA ZONA ESPORTIVA|35.846,28|
+||||_Total programa . .  ._|94.665,76|
+
+<!-- pàgina 55 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|3410|ESPORT|S||
+|---|---|---|---|---|
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|**3410**|**22400**|**T05**|PRIMES D'ASSEGURANCES, ESPORTS.|6.000,00|
+|**3410**|**22699**|**T05**|ALTRES DESPESES DIVERSES, ESPORTS.|12.000,00|
+|**3410**|**48000**|**T05**|SUBVENCIONS ESPORTIVES|4.500,00|
+|**3410**|**48001**|**T05**|FUNDACIÓ UNIÓ ESPORTIVA TONA|10.000,00|
+|**3410**|**48007**|**T05**|HOQUEI PATINS TONA|500,00|
+|**3410**|**48903**|**T05**|APORTACIO CONSELL ESPORTIU D'OSONA|325,00|
+||||_Total programa . .  ._|33.325,00|
+
+<!-- pàgina 56 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|3420|PAVELL|Ó D'ESPORTS||
+|---|---|---|---|---|
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|**3420**|**21200**|**T05**|EDIFICIS I ALTRES CONSTRUCCIONS, PAVELLÓ.|2.000,00|
+|**3420**|**21300**|**T05**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, PAVELLÓ.|4.000,00|
+|**3420**|**22100**|**T05**|SUBMINISTRAMENT ENERGIA ELECTRICA, PAVELLÓ.|15.000,00|
+|**3420**|**22102**|**T05**|GAS, PAVELLÓ.|24.000,00|
+|**3420**|**22199**|**T05**|ALTRES SUBMINISTRAMENTS PAVELLÓ|1.000,00|
+|**3420**|**22501**|**T05**|CC AA. IMPOST CANON HIDRÀULIC AIGUA, PAVELLÓ.|1.000,00|
+|**3420**|**22799**|**T05**|ALTRES TREBALLS EMPRESES I PROFES. GESTIÓ PAVELLÓ|83.611,08|
+|**3420**|**62500**|**T05**|MOBILIARI I ESTRIS|0,01|
+||||_Total programa . .  ._|130.611,09|
+
+<!-- pàgina 57 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_57_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 3421 CAMPS DE FUTBOL I PISTA D'ATLETISME 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**3421**|**21200**|**T05**|EDIFICIS I ALTRES CONSTRUCCIONS, CAMP F. I POLISP.|4.000,00|
+|**3421**|**21300**|**T05**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, CAMP F. I POLISP.|2.500,00|
+|**3421**|**22100**|**T05**|SUBMINISTRAMENT ENERGIA ELECTRICA, CAMP F. I POLISP.|9.000,00|
+|**3421**|**22102**|**T05**|GAS, CAMP F. I POLISP.<br>|4.000,00|
+|**3421**|**22501**|**T05**|CC AA. IMPOST CANON HIDRÀULIC AIGUA, CAMP F. I POLISP.|1.700,00|
+|**3421**|**62500**|**T05**|MOBILIARI I ESTRIS|0,01|
+||||_Total programa . .  ._|21.200,01|
+
+<!-- pàgina 58 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|Programa:|3422|PISCINA|MUNICIPAL||
+|---|---|---|---|---|
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|**3422**|**21200**|**T05**|EDIFICIS I ALTRES CONSTRUCCIONS, PISCINA MPAL.|1.500,00|
+|**3422**|**21300**|**T05**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, PISCINA MPAL.|2.000,00|
+|**3422**|**22100**|**T05**|SUBMINISTRAMENT ENERGIA ELECTRICA, PISCINA MPAL.|6.500,00|
+|**3422**|**22199**|**T05**|ALTRES SUBMINISTRAMENTS.|1.500,00|
+|**3422**|**22501**|**T05**|CC AA. IMPOST CANON HIDRÀULIC AIGUA, PISCINA MPAL.<br>|5.400,00|
+|**3422**|**22799**|**T05**|ALTRES TREB. EMPRESES I PROFES. GESTIÓ PISCINA MUNICIPAL|45.048,02|
+|**3422**|**62220**|**T05**|EDIFICIS I ALTRES CONSTRUCCIONS, PISCINA MUNICIPAL|24.000,00|
+|**3422**|**62306**|**T05**|MAQUINARIA, INSTAL.LACIONS I ESTRIS. PISCINA|0,01|
+|**3422**|**62500**|**T05**|MOBILIARI I ESTRIS|3.000,00|
+||||_Total programa . .  ._|88.948,03|
+
+<!-- pàgina 59 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+3423 INSTAL·LACIONS ESPORTIVES. 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**3423**|**45000**|**T05**|CONVENI INSTITUT DE TONA PER CESSIÓ D'ÚS DEL PAVELLÓ|4.800,00|
+||||_Total programa . .  ._|4.800,00|
+
+<!-- pàgina 60 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 4300 COMERÇ, TURISME I PETITES I MITJANES EMPRESES. 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**4300**|**13100**|**T11**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|27.647,19|
+|**4300**|**16000**|**T11**|SEGURETAT SOCIAL. COMERÇ I TURISME|8.722,69|
+||||_Total programa . .  ._|36.369,88|
+
+<!-- pàgina 61 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 4310 COMERÇ. 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**4310**|**21900**|**T11**|ALTRE IMMOBILITZAT MATERIAL.|0,01|
+|**4310**|**22799**|**T11**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.|0,01|
+||||_Total programa . .  ._|0,02|
+
+<!-- pàgina 62 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 4311 FIRES 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**4311**|**22609**|**T11**|FIRES COMERÇ|25.000,00|
+||||_Total programa . .  ._|25.000,00|
+
+<!-- pàgina 63 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 4320 INFORMACIÓ I PROMOCIÓ TURÍSTICA. 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**4320**|**22699**|**T11**|ALTRES DESPESES DIVERSES TURISME|3.000,00|
+|**4320**|**46500**|**T11**|CONSELL COMARCAL, QUOTA OSONA TURISME|2.300,00|
+||||_Total programa . .  ._|5.300,00|
+
+<!-- pàgina 64 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 4391 FOMENT DEL COMERÇ 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**4391**|**22699**|**T11**|ALTRES DESPESES DIVERSES ACCIONS DE DINAMITZACIÓ DEL COMERÇ|9.000,00|
+|**4391**|**48002**|**T11**|ASSOCIACIÓ TONA PUNT DE COMERÇ I SERVEIS|1.600,00|
+||||_Total programa . .  ._|10.600,00|
+
+<!-- pàgina 65 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 4540 CAMINS VEÏNALS. 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**4540**|**21000**|**T12**|ARRANJAMENT DE CAMINS|8.500,00|
+|**4540**|**46500**|**T12**|APORTACIÓ AL CC ARRANJAMENT CAMINS|1.000,00|
+||||_Total programa . .  ._|9.500,00|
+
+<!-- pàgina 66 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 4910 SOCIETAT DE LA INFORMACIÓ. 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**4910**|**13000**|**T16**|RETRIBUCIONS BÀSIQUES.|36.152,07|
+|**4910**|**16000**|**T16**|SEGURETAT SOCIAL.|11.839,80|
+|**4910**|**22200**|**T16**|SERVEIS DE TELECOMUNICACIONS.|20.000,00|
+|**4910**|**22602**|**T16**|PUBLICITAT I PROPAGANDA.|24.000,00|
+||||_Total programa . .  ._|91.991,87|
+
+<!-- pàgina 67 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 9120 ORGANS DE GOVERN 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**9120**|**11000**|**T01**|RETRIBUCIONS BÀSIQUES.|29.301,72|
+|**9120**|**16000**|**T01**|SEGURETAT SOCIAL.|9.537,71|
+|**9120**|**22606**|**T06**|REUNIONS, CONFERÈNCIES I CURSOS.|500,00|
+|**9120**|**23000**|**T06**|DIETES MEMBRES ORGANS DE GOVERN<br>|300,00|
+|**9120**|**23100**|**T06**|KM DELS MEMBRES DELS ÒRGANS DE GOVERN.|500,00|
+|**9120**|**23300**|**T06**|ALTRES INDEMNITZACIONS MEMBRES ORGANS COL.LEGIATS|64.800,00|
+|**9120**|**48900**|**T06**|ASSIGNACIO GRUPS POLITICS MUNICIPALS|4.600,00|
+||||_Total programa . .  ._|109.539,43|
+
+<!-- pàgina 68 -->
+
+_Data obtenció 17/02/2022 9:38:12AM Pàg. 68_ 
+
+**Ajuntament de Tona** 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 9200 ADMINISTRACIO GENERAL 
+
+|--- C|lassificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**9200**|**12000**|**T06**|RETRIBUCIONS BASIQUES SERVEIS GENERALS, FUNCIONARIS, GRUP A1|32.785,76|
+|**9200**|**12001**|**T06**|SOUS DEL GRUP A2.|10.811,27|
+|**9200**|**12003**|**T06**|RETRIBUCIONS BASIQUES SERVEIS GENERALS, FUNCIONARIS GRUP C1|11.040,41|
+|**9200**|**12006**|**T06**|TRIENNIS.|7.542,83|
+|**9200**|**12100**|**T06**|RETRIB. COMPL. COMPLEMENT DE DESTINACIÓ. A.G.|32.520,00|
+|**9200**|**12101**|**T06**|RETRIBUCIONS COMPLEMENTARIES, COMPLEMENT ESPECÍFIC. A.G.|62.980,83|
+|**9200**|**13000**|**T06**|RETRIBUCIONS BASIQUES PERSONAL LABORAL FIXE, A.G|215.544,29|
+|**9200**|**13100**|**T06**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|0,01|
+|**9200**|**14300**|**T01**|ALTRE PERSONAL.|28.226,65|
+|**9200**|**15000**|**T06**|PRODUCTIVITAT.|5.219,77|
+|**9200**|**16000**|**T01**|SEGURETAT SOCIAL.|10.523,85|
+|**9200**|**16000**|**T06**|QUOTES SEGURETAT SOCIAL, A.G.<br>|110.428,88|
+|**9200**|**16200**|**T01**|FORMACIÓ I PERFECCIONAMENT DEL PERSONAL.|6.500,00|
+|**9200**|**16204**|**T01**|ACCIÓ SOCIAL.|3.520,00|
+|**9200**|**16205**|**T06**|ASSEGURANCES.|1.200,00|
+|**9200**|**20300**|**T06**|LLOGUERS MAQUINÀRIA, INSTAL. I ESTRIS, A.G.|4.922,57|
+|**9200**|**21200**|**T06**|EDIFICIS I ALTRES CONSTRUCCIONS, ADMINISTRACIÓ GENERAL|2.000,00|
+|**9200**|**21300**|**T06**|MAQUINARIA, INSTAL.LACIONS I ESTRIS, ADMINISTRACIÓ GENERAL|15.000,00|
+|**9200**|**21600**|**T16**|EQUIPAMENT PER PROCESSOS D'INFORMACIÓ|24.870,53|
+|**9200**|**22000**|**T06**|MATERIAL D'OFICINA ORDINARI NO INVENTARIABLE|6.000,00|
+|**9200**|**22001**|**T06**|PREMSA, REVISTES, LLIBRES I ALTRES PUBLICACIONS.<br>|4.500,00|
+|**9200**|**22002**|**T16**|MATERIAL INFORMÀTIC NO INVENTARIABLE.|9.000,00|
+|**9200**|**22100**|**T06**|ENERGIA ELÈCTRICA.|9.500,00|
+|**9200**|**22102**|**T06**|GAS.|8.000,00|
+|**9200**|**22104**|**T06**|VESTUARI.|100,00|
+|**9200**|**22110**|**T06**|PRODUCTES DE NETEJA I LAVABO.|2.700,00|
+|**9200**|**22199**|**T06**|ALTRES SUBMINISTRAMENTS.|300,00|
+|**9200**|**22201**|**T06**|COMUNICACIONS POSTALS|6.000,00|
+|**9200**|**22400**|**T06**|PRIMES D'ASSEGURANCES|21.000,00|
+|**9200**|**22501**|**T06**|CC AA. IMPOST CANON HIDRÀULIC AIGUA,|400,00|
+|**9200**|**22601**|**T01**|ATENCIONS PROTOCOL·LÀRIES I REPRESENTATIVES. ALCALDIA|2.400,00|
+|**9200**|**22603**|**T06**|PUBLICACIÓ EN DIARIS OFICIALS.|3.000,00|
+|**9200**|**22604**|**T06**|JURÍDICS, CONTENCIOSOS.|6.500,00|
+
+<!-- pàgina 69 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+|**9200**|**22699**|**T01**|ALTRES DESPESES DIVERSES ALCALDIA|3.000,00|
+|---|---|---|---|---|
+|**9200**|**22699**|**T06**|ALTRES DESPESES DIVERSES ADMINISTRACIÓ GENERAL|4.000,00|
+|**9200**|**22700**|**T06**|TREBALLS DE NETEJA BORSA D'HORES<br>|14.968,60|
+|**9200**|**22706**|**T06**|ESTUDIS I TREBALLS TÈCNICS ADMINISTRACIÓ GENERAL<br>|5.000,00|
+|**9200**|**22708**|**T06**|SERVEIS DE RECAPTACIÓ A FAVOR DE L'ENTITAT.|91.500,00|
+|**9200**|**22799**|**T06**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.|36.780,00|
+|**9200**|**22799**|**T16**|ALTRES TREBALLS REALITZATS PER ALTRES EMPRESES I PROFES.<br>|38.500,00|
+|**9200**|**23020**|**T06**|DIETES DEL PERSONAL NO DIRECTIU ADMINISTRACIÓ GENERAL<br>|200,00|
+|**9200**|**23120**|**T06**|LOCOMOCIÓ DEL PERSONAL NO DIRECTIU ADMNISTRACIÓ GENERAL|1.200,00|
+|**9200**|**23300**|**T06**|ALTRES INDEMNITZACIONS (MEMBRES TRIBUNALS)|2.500,00|
+|**9200**|**46600**|**T06**|QUOTES ASSOCIACIONS|6.500,00|
+|**9200**|**46700**|**T06**|A CONSORCIS|1.000,00|
+|**9200**|**62500**|**T06**|MOBILIARI I ESTRIS|2.000,00|
+|**9200**|**62600**|**T16**|EQUIPS PER PROCESSOS D'INFORMACIÓ|6.993,46|
+||||_Total programa . .  ._|879.179,71|
+
+<!-- pàgina 70 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 9220 COORDINACIÓ I ORGANITZACIÓ INSTITUCIONAL ENTITATS LOCALS 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**9220**|**22705**|**T06**|PROCESSOS ELECTORALS.|0,01|
+||||_Total programa . .  ._|0,01|
+
+<!-- pàgina 71 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_71_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 9240 PARTICIPACIÓ CIUTADANA 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**9240**|**13100**|**T16**|RETRIBUCIONS BASIQUES PERSONAL LABORAL TEMPORAL|29.903,88|
+|**9240**|**16000**|**T16**|SEGURETAT SOCIAL.|9.793,52|
+|**9240**|**22602**|**T16**|PUBLICITAT I PROPAGANDA.|600,00|
+|**9240**|**22699**|**T16**|ALTRES DESPESES DIVERSES<br>|5.000,00|
+|**9240**|**22706**|**T16**|ESTUDIS I TREBALLS TÈCNICS PARTICIPACIÓ CIUTADANA|100,00|
+||||_Total programa . .  ._|45.397,40|
+
+<!-- pàgina 72 -->
+
+**Ajuntament de Tona** 
+
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+Programa: 
+
+# 9290 IMPREVISTOS I FUNCIONS NO CLASSIFICADES. 
+
+|---<br>Programes|Classificació ---<br>Econòmica|Orgànica|DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|**9290**|**50000**|**T06**|FONS DE CONTINGÈNCIA|61.951,50|
+||||_Total programa . .  ._|61.951,50|
+
+<!-- pàgina 73 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_73_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 
+
+# 9310 POLÍTICA ECONÒMICA I FISCAL. 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**9310**|**12000**|**T06**|SOUS DEL GRUP A1.|16.392,87|
+|**9310**|**12003**|**T06**|SOUS DEL GRUP C1.|22.080,82|
+|**9310**|**12006**|**T06**|TRIENNIS.|6.032,42|
+|**9310**|**12100**|**T06**|COMPLEMENT DE DESTINACIÓ.<br>|24.687,39|
+|**9310**|**12101**|**T06**|COMPLEMENT ESPECÍFIC.<br>|39.165,45|
+|**9310**|**13000**|**T06**|RETRIBUCIONS BÀSIQUES.|33.214,15|
+|**9310**|**15000**|**T06**|PRODUCTIVITAT.|6.910,23|
+|**9310**|**16000**|**T06**|SEGURETAT SOCIAL.|37.907,09|
+||||_Total programa . .  ._|186.390,42|
+
+<!-- pàgina 74 -->
+
+**Ajuntament de Tona** 
+
+_Pàg._ 
+
+_74_ 
+
+# **PRESSUPOST DE DESPESES EXERCICI 2022 per Programa** 
+
+# (AVANTPROJECTE) 
+
+# Programa: 9340 ADMINISTRACIO FINANCERA 
+
+|---|Classificació ---||DENOMINACIÓ DE LES APLICACIONS|Crèdits inicials|
+|---|---|---|---|---|
+|Programes|Econòmica|Orgànica|||
+|**9340**|**12000**|**T06**|SOUS DEL GRUP A1.|16.392,89|
+|**9340**|**12100**|**T06**|COMPLEMENT DE DESTINACIÓ.<br>|9.686,27|
+|**9340**|**12101**|**T06**|COMPLEMENT ESPECÍFIC.|14.920,02|
+|**9340**|**16000**|**T06**|SEGURETAT SOCIAL.|12.853,25|
+|**9340**|**35200**|**T06**|INTERESSOS DE DEMORA|500,00|
+|**9340**|**35900**|**T06**|ALTRES DESPESES FINANCERES|17.500,00|
+||||_Total programa . .  ._|71.852,43|
+||||_Total pressupost . . ._|8.904.360,22|
+

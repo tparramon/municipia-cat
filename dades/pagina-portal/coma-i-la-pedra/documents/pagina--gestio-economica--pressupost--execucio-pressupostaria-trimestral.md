@@ -9,31 +9,16 @@ url: "https://seu-e.cat/ca/web/lacomailapedra/govern-obert-i-transparencia/gesti
 data: "2016-02-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 83
+paraules: 92
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-| |
- | Trimestre |
- | Grau d'execució |
-
-Pressupost Ingressos (DRN)
-
-(En termes acumulats pendent de liquidació)
-
-|
- | 4rt 2015 |
- | 75,95% |
-
-Pressupost Despeses (ORN)
-
-(En termes acumulats pendent de liquidació)
-
-|
- | 4rt 2015 |
- | 74,15% |
+|  | Trimestre | Grau d'execució |
+| --- | --- | --- |
+| Pressupost Ingressos (DRN) (En termes acumulats pendent de liquidació) | 4rt 2015 | 75,95% |
+| Pressupost Despeses (ORN) (En termes acumulats pendent de liquidació) | 4rt 2015 | 74,15% |
 
 |  | Trimestre | Grau d'execució |
-|---|---|---|
+| --- | --- | --- |
 | Pressupost Ingressos (DRN) (En termes acumulats pendent de liquidació) | 4rt 2015 | 75,95% |
 | Pressupost Despeses (ORN) (En termes acumulats pendent de liquidació) | 4rt 2015 | 74,15% |

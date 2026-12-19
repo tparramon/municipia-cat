@@ -4,7 +4,7 @@
   "nom": "Fatarella",
   "comarca": "Terra Alta",
   "provincia": "Tarragona",
-  "web": "http://www.lafatarella.cat",
+  "web": "https://www.lafatarella.cat",
   "slug_portal": "lafatarella"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/lafatarella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 89,
   "amb_text": 88,
@@ -1273,7 +1273,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/187/2014187010326.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/187/2014187010326.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/187/2014187010326.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/187/2014187010326.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

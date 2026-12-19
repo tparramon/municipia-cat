@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/tona/govern-obert-i-transparencia/serveis-i-trami
 pagines: 1
 paraules: 173
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 La Finestreta Única Empresarial (FUE) és el punt de referència únic dels emprenedors, empresaris i intermediaris en la seva relació amb l'Administració.
 

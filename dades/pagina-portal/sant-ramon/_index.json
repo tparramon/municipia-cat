@@ -4,14 +4,14 @@
   "nom": "Sant Ramon",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://santramon.ddl.net",
+  "web": "https://santramon.ddl.net",
   "slug_portal": "santramon"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--c4d088",
-   "classe": "document",
-   "seccio": "gestio-economica/gestio-economica/auditories-de-comptes",
-   "ine": "25194",
-   "titol": "Informe de la Sindicatura de comptes - 2024",
-   "url": "https://seu-e.cat/documents/4943473/0/Informe+de+la+Sindicatura+de+comptes+-+2024/511d077b-0c24-44a9-ab88-1071fce8ff60",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/4943473/0/Informe+de+la+Sindicatura+de+comptes+-+2024/511d077b-0c24-44a9-ab88-1071fce8ff60",
-   "dins_de": "pagina--gestio-economica--gestio-economica--auditories-de-comptes",
-   "paraules": 46820,
-   "pagines": 142,
-   "extraccio": "text-natiu",
-   "sha256": "4149897771e3d15a41aa8c043b627b4e6dc41cc6f3f17499999086c5c3365cd6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--gestio-economica--auditories-de-comptes--c4d088.md"
-  },
-  {
    "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--b4b4db",
    "classe": "document",
    "seccio": "gestio-economica/gestio-economica/auditories-de-comptes",
@@ -2244,6 +2226,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--87570f.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--c4d088",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/auditories-de-comptes",
+   "ine": "25194",
+   "titol": "Informe de la Sindicatura de comptes - 2024",
+   "url": "https://seu-e.cat/documents/4943473/0/Informe+de+la+Sindicatura+de+comptes+-+2024/511d077b-0c24-44a9-ab88-1071fce8ff60",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/4943473/0/Informe+de+la+Sindicatura+de+comptes+-+2024/511d077b-0c24-44a9-ab88-1071fce8ff60",
+   "dins_de": "pagina--gestio-economica--gestio-economica--auditories-de-comptes",
+   "paraules": 46820,
+   "pagines": 142,
+   "extraccio": "text-natiu",
+   "sha256": "4149897771e3d15a41aa8c043b627b4e6dc41cc6f3f17499999086c5c3365cd6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--auditories-de-comptes--c4d088.md"
   }
  ],
  "pendents": 0

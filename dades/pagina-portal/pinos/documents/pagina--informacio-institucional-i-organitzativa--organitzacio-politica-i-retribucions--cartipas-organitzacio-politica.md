@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "25167"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/pinos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-11"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 83
+paraules: 129
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 CARTIPÀS LEGISLATURA 2015-2019
 
@@ -30,3 +30,8 @@ Regidoria de Cultura, Turisme, Promoció econòmica i Indústria: Mònica Renali
 Regidoria de Sanitat: Marc Closa Soler
 
 La resta de funcions seran exercides per l’Alcalde, entre les quals es troben Urbanisme i Habitatge i Mitjans de Comunicacions.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2024-10-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16048540) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2019-08-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9156294) | False |

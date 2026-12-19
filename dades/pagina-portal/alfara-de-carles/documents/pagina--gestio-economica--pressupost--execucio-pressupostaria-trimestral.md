@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 262
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega execució pressupostària 1r. trimestre 2016](https://seu-e.cat/documents/1222386/0/execuci%C3%B3+pressupost%C3%A0ria+1r.+trimestre+2016/018ee4e3-508b-4386-843b-d3f469fe260f)
 

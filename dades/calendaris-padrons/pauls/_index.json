@@ -4,7 +4,7 @@
   "nom": "Paüls",
   "comarca": "Baix Ebre",
   "provincia": "Tarragona",
-  "web": "http://www.pauls.cat/",
+  "web": "http://www.pauls.cat",
   "slug_portal": "pauls"
  },
  "font": {
@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/pauls/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 46,
-  "amb_text": 45,
+  "amb_text": 46,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 895,
+  "errors": 0,
+  "pagines": 897,
   "ocr": 1
  },
  "documents": [
@@ -563,19 +563,19 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016",
    "data": "2016-10-26",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018612.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018612.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018612.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018612.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
+   "fitxer": "documents/CF-2016-6636f4.md",
+   "pagines": 2,
+   "paraules": 965,
+   "sha256": "ecb7c4991e3c18a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6471965"
   },
   {
    "id": "CF-2016-e4f389",

@@ -9,42 +9,32 @@ url: "https://seu-e.cat/ca/web/das/govern-obert-i-transparencia/informacio-insti
 data: "2023-06-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 219
+paraules: 518
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-Informació Bàsica sobre Protecció de Dades
+|  |  |
+| --- | --- |
+|  | Informació Bàsica sobre Protecció de Dades |
+| Responsable: | FORRELLAT CONSULTORS, S.L. |
+| Finalitat | Realitzar la gestió administrativa, comptable i comercial, així com enviar-li informació sobre els nostres productes i/o serveis. |
+| Legitimació: | Per Execució de contracte i Consentiment de l'interessat d'acord amb el que disposa el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016 (RGPD) i la Llei Orgànica 3/2018, de 5 de desembre de 2018 de Protecció de dades personals i garantia de drets digitals (LOPDGDD) |
+| Destinataris: | No es cediran dades a tercers, excepte per obligació legal. |
+| Drets: | Accedir, rectificar i suprimir les dades, així com altres drets, com se explica a la informació addicional. |
+| Procedència: | El propi interessat o el seu Representant legal. |
+| Informació addicional | Si volen consultar la informació addicional i detallada sobre la nostra política de Protecció de Dades ens la poden sol·licitar enviant un correu eletrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection). |
+| Altres: | Si vostè no desitja rebre la nostra informació, poseu-vos en contacte amb nosaltres enviant un correu electrònic a la següent adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#224b4c444d62444d5050474e4e4356414d4c51574e564d50510c414356). |
+| Confidencialitat: | Aquest missatge i els adjunts van dirigits exclusivament al seu destinatari i pot contenir informació confidencial sotmesa a secret professional. No està permesa la seva reproducció o distribució sense la nostra autorització expressa. Si vostè no és el destinatari final si us plau elimineu-i informeu-nos per aquesta via. |
 
-Responsable:
-
-FORRELLAT CONSULTORS, S.L.
-
-Realitzar la gestió administrativa, comptable i comercial, així com enviar-li informació sobre els nostres productes i/o serveis.
-
-Legitimació:
-
-Per Execució de contracte i Consentiment de l'interessat d'acord amb el que disposa el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016 (RGPD) i la Llei Orgànica 3/2018, de 5 de desembre de 2018 de Protecció de dades personals i garantia de drets digitals (LOPDGDD)
-
-Destinataris:
-
-No es cediran dades a tercers, excepte per obligació legal.
-
-Drets:
-
-Accedir, rectificar i suprimir les dades, així com altres drets, com se explica a la informació addicional.
-
-Procedència:
-
-El propi interessat o el seu Representant legal.
-
-Informació addicional
-
-Si volen consultar la informació addicional i detallada sobre la nostra política de Protecció de Dades ens la poden sol·licitar enviant un correu eletrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection).
-
-Altres:
-
-Si vostè no desitja rebre la nostra informació, poseu-vos en contacte amb nosaltres enviant un correu electrònic a la següent adreça: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0c65626a634c6a637e7e6960606d786f63627f796078637e7f226f6d78).
-
-Confidencialitat:
-
-Aquest missatge i els adjunts van dirigits exclusivament al seu destinatari i pot contenir informació confidencial sotmesa a secret professional. No està permesa la seva reproducció o distribució sense la nostra autorització expressa. Si vostè no és el destinatari final si us plau elimineu-i informeu-nos per aquesta via.
+|  |  |
+| --- | --- |
+|  | Informació Bàsica sobre Protecció de Dades |
+| Responsable: | FORRELLAT CONSULTORS, S.L. |
+| Finalitat | Realitzar la gestió administrativa, comptable i comercial, així com enviar-li informació sobre els nostres productes i/o serveis. |
+| Legitimació: | Per Execució de contracte i Consentiment de l'interessat d'acord amb el que disposa el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016 (RGPD) i la Llei Orgànica 3/2018, de 5 de desembre de 2018 de Protecció de dades personals i garantia de drets digitals (LOPDGDD) |
+| Destinataris: | No es cediran dades a tercers, excepte per obligació legal. |
+| Drets: | Accedir, rectificar i suprimir les dades, així com altres drets, com se explica a la informació addicional. |
+| Procedència: | El propi interessat o el seu Representant legal. |
+| Informació addicional | Si volen consultar la informació addicional i detallada sobre la nostra política de Protecció de Dades ens la poden sol·licitar enviant un correu eletrònic a . [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Altres: | Si vostè no desitja rebre la nostra informació, poseu-vos en contacte amb nosaltres enviant un correu electrònic a la següent adreça: . [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#224b4c444d62444d5050474e4e4356414d4c51574e564d50510c414356) |
+| Confidencialitat: | Aquest missatge i els adjunts van dirigits exclusivament al seu destinatari i pot contenir informació confidencial sotmesa a secret professional. No està permesa la seva reproducció o distribució sense la nostra autorització expressa. Si vostè no és el destinatari final si us plau elimineu-i informeu-nos per aquesta via. |

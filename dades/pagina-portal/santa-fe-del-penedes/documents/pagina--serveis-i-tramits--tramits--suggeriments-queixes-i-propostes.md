@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 67
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Pots fer arribar una petició d'informació o consulta, incidència, queixa o suggeriment, en relació al funcionament de Santa Fe del Penedès o dels seus serveis municipals, utilitzant qualsevol dels canals següents:
 
@@ -19,7 +19,7 @@ Pots fer arribar una petició d'informació o consulta, incidència, queixa o su
 
 - [Presencialment ](https://www.santafepenedes.cat/el-municipi/guia-del-municipi/equipaments/ajuntament-de-santa-fe-del-penedes.html)(registre o verbalment).
 
-- [Correu electrònic](https://seu-e.cat/cdn-cgi/l/email-protection#bfcccb91d9daffccded1cbded9dacfdad1dadbdacc91dcdecb80cccaddd5dadccb82eccad8d8dacdd6d2dad1cb9a8dfc9a8d8fcecadad6c7de9a8d8fd09a8d8fcfcdd0cfd0cccbde9a8d8f97dad1c9d6ded2dad1cb9a8d8fefd0cdcbded39a8d8febcdded1cccfdecd9afc8c9afe87d1dcd6de96).
+- [Correu electrònic](https://seu-e.cat/cdn-cgi/l/email-protection#b4c7c09ad2d1f4c7d5dac0d5d2d1c4d1dad1d0d1c79ad7d5c08bc7c1d6ded1d7c089e7c1d3d3d1c6ddd9d1dac09186f7918684c5c1d1ddccd5918684db918684c4c6dbc4dbc7c0d59186849cd1dac2ddd5d9d1dac0918684e4dbc6c0d5d8918684e0c6d5dac7c4d5c691f78791f58cdad7ddd59d).
 
 - [Formulari de contacte](https://www.santafepenedes.cat/altres-continguts/contacte/).
 
