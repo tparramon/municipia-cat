@@ -36,10 +36,13 @@ export const router = createRouter({
       component: () => import('./views/Cerca.vue'),
     },
     {
-      path: '/mcp',
-      name: 'mcp',
-      component: () => import('./views/Mcp.vue'),
+      path: '/agents',
+      name: 'agents',
+      component: () => import('./views/Agents.vue'),
     },
+    // L'antiga pàgina del servidor MCP. Es manté l'adreça perquè hi ha enllaços
+    // fora (i al llms.txt dels desplegaments vells) que hi apunten.
+    { path: '/mcp', redirect: '/agents' },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior(to, from, saved) {

@@ -24,8 +24,9 @@ MunicipIA en fa el que cal perquè siguin útils:
    portal de transparència són iguals a tots els 947, i cada municipi hi té a
    més el **mateix bloc de planejament urbanístic** (NNSS o POUM, segons el
    cas), tret del Registre de Planejament Urbanístic de la Generalitat.
-4. **Consultable per màquina.** Sense autenticació: MCP en stdio, text pla a
-   `/text/` i `llms.txt`. El corpus es pot reconstruir sencer des de `dades/`.
+4. **Llegible per la IA.** Sense autenticació: text pla a `/text/` i
+   `llms.txt`, perquè qualsevol agent o model de llenguatge el pugui llegir i
+   citar. El corpus es pot reconstruir sencer des de `dades/`.
 
 ## Estat
 
@@ -40,7 +41,7 @@ partit judicial) i, a més, el corpus transcrit:
 | Municipis de menys de 10.000 habitants | 815 | 546 pendents d'ingerir |
 
 El recompte viu és a `web/public/dades/estadistiques.json`, que genera
-`npm run estadistiques` i alimenta la portada i la pàgina `/mcp`. Les xifres
+`npm run estadistiques` i alimenta la portada i la pàgina `/agents`. Les xifres
 d'aquesta taula són del 13 de desembre de 2026 i es mouen cada vegada que el
 bucle d'ingesta acaba un municipi.
 
@@ -76,7 +77,7 @@ no es confongui amb el que diu la Generalitat.
 
 ```
 web/        Aplicació Vue 3 + Vite (directori públic, sense autenticació)
-mcp/        Servidor MCP en stdio (@municipia/mcp)
+mcp/        Servidor local en stdio, eina de desenvolupament (decisió 58)
 dades/      Directori de municipis i documents transcrits, versionats
 functions/  Cloudflare Pages Functions (proxy de PDF oficials, /text/)
 identitat/  Logotips, icones, imatge social i normes de marca
@@ -84,7 +85,7 @@ scripts/    Derivadors: índex web, text pla, cerca, estadístiques, identitat
 cataleg/    Catàleg de les 135 seccions del portal de transparència
 supabase/   Esquema de la base de dades (pla, encara no és dependència)
 docs/       Arquitectura, decisions, graf de portals i cua d'OCR
-tests/      Tests de dades, de text, de cerca i del MCP
+tests/      Tests de dades, de text, de cerca i del servidor local
 ```
 
 El motor d'adquisició (ingesta, OCR, cua de municipis, crawler del RPUC) no és
@@ -96,9 +97,9 @@ es comitegen aquí.
 ## Comandes
 
 ```bash
-npm install                 # instal·la web, mcp i les eines de build
+npm install                 # instal·la web, el servidor local i les eines de build
 npm run dev                 # http://localhost:5173
-npm test                    # tests de dades, text, cerca, portal i MCP
+npm test                    # tests de dades, text, cerca, portal i servidor local
 npm run build               # build estàtic a web/dist (dades i text són actius, no bundle)
 ```
 
@@ -109,7 +110,7 @@ npm run indexa              # arbre i catàleg de la web (web/public/dades/)
 npm run publica             # text pla per a agents: /text/, llms.txt, sitemap
 npm run cerca               # índex de cerca de cada municipi
 npm run cerca:global        # índex de cerca de tot el corpus
-npm run estadistiques       # xifres de la portada i de /mcp
+npm run estadistiques       # xifres de la portada i de /agents
 npm run identitat           # logotips, icones i imatge social
 ```
 
@@ -127,13 +128,20 @@ npm run deriva:metriques    # cerca + cerca:global (uns 20 min)
 d'una cau; `metriques.yml` fa els cinc passos sencers cada 6 hores i deixa la
 cau plena.
 
-## MCP
+## Servidor local per a desenvolupadors
+
+MunicipIA no és un servidor MCP: és un corpus obert pensat perquè el llegeixi
+una persona o un model de llenguatge (vegeu la decisió 58). La porta per a
+agents és el text pla de més avall. El que hi ha a `mcp/` és una eina de
+desenvolupament que llegeix `dades/` d'un clon local i exposa les mateixes
+consultes amb el protocol MCP; serveix per provar el corpus des d'un client
+d'agent mentre es prepara la fase 2 (un model de llenguatge al damunt).
 
 ```bash
 npm run mcp
 ```
 
-Configuració per a un client MCP:
+Configuració per a un client que parli MCP:
 
 ```json
 {
@@ -149,7 +157,7 @@ Configuració per a un client MCP:
 Nou eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
 `municipia_portal`, `municipia_documents`, `municipia_document`,
 `municipia_cerca_documents`, `municipia_taula` i `municipia_font`. El detall és
-a la pàgina `/mcp` de la web.
+a `mcp/README.md`.
 
 Si ets un agent i has de treballar amb aquest corpus, comença per `AGENTS.md`:
 hi ha l'ordre de les eines, què vol dir cada estat d'un document, com es cita la
@@ -217,7 +225,7 @@ Logs a `.ingesta/` (no versionat): `ingesta.log` i un fitxer per municipi.
 
 | Workflow | On viu | Què fa |
 |---|---|---|
-| `ci.yml` | aquí | tests de la web i del MCP, i build |
+| `ci.yml` | aquí | tests de la web i del servidor local, i build |
 | `desplega.yml` | aquí | push a `main` i cada 12 h: derivats, tests, build i Cloudflare Pages |
 | `ingesta.yml` | ops | un o uns quants municipis per INE (cal `MUNICIPIA_TOKEN`) |
 | `ingesta-nuvol.yml` | ops | tanda en paral·lel amb una matriu de runners |

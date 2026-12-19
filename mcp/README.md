@@ -1,8 +1,12 @@
 # @municipia/mcp
 
-Servidor MCP en stdio que exposa el directori dels 947 municipis de Catalunya,
-els documents transcrits dels seus portals de transparència i el planejament
-urbanístic del RPUC de la Generalitat.
+Eina de desenvolupament: un servidor local en stdio que exposa, amb el protocol
+MCP, el directori dels 947 municipis de Catalunya, els documents transcrits dels
+seus portals de transparència i el planejament urbanístic del RPUC de la
+Generalitat. Llegeix `dades/` d'un clon local.
+
+No és el producte ni la porta per a agents: la porta és el text pla
+(`/llms.txt`, `/text/`). Vegeu la decisió 58 de `docs/decisions.md`.
 
 ## Executar
 
