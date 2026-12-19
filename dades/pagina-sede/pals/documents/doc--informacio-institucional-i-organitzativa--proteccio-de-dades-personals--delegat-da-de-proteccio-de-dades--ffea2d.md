@@ -1,0 +1,478 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades--ffea2d"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
+municipi: "17124"
+titol: "3. REGISTRE D&#039;ACTIVITATS DE TRACTAMENT AJ.PALS"
+url: "https://pals.eadministracio.cat/preview-document/f8f9c586-4e72-4273-a50c-5fa7eb1c3bf3"
+pdf: "https://pals.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnfWE8qIdWy3tmpWWCoDQK2lcdoMR2nBStZDA8ikW4ZTByVla0qnB0HMNqvCGv3AjmxBcahb6P1Bdm4H3A-xDMzd9dWuzDgi5cW4lqEp3j97cYzZLPGHgHYRXyrh5xHeWC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 23
+paraules: 4930
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Pals** 
+
+## **REGISTRE ACTIVITATS DE TRACTAMENT – AJUNTAMENT DE PALS** 
+
+
+Compliment de l’article 30 del _Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades._ 
+
+Versió vigent a partir de: 22 de maig de 2018 
+
+Aprovació: Decret núm.413/2018, de 22 de maig 
+
+|Nom responsable|Ajuntament de Pals|
+|---|---|
+|Dades de contacte|Plaça<br>Major<br>7,<br>de<br>Pals<br>(CP<br>17256).<br>Tel.<br>972<br>63<br>61<br>61. ajuntament@pals.cat<br>.|
+|Delegat de Protecció de Dades (DPD)|Secretari de l’Ajuntament|
+|Dades contacte del DPD|Plaça Major 7, de Pals (CP 17256). Tel. 972 63 61 61. dpd@pals.cat<br>.|
+
+
+### TRACTAMENTS en qualitat de RESPONSABLE 
+
+|TRACTAMENTS|Alta al<br>Registre|Modificacion<br>s|
+|---|---|---|
+|Gestió del padró d’habitants|25/05/2018||
+|Registre de documents|25/05/2018||
+|Interessats en procediments|25/05/2018||
+|Gestió del personal|25/05/2018||
+|Gestió de la nòmina i seguretat social|25/05/2018||
+|Salut laboral|25/05/2018||
+|Registre d’interessos|25/05/2018||
+|Càrrecs electes|25/05/2018||
+|Gestió de proveïdors|25/05/2018||
+|Atenció a suggeriments, queixes i consultes|25/05/2018||
+|Gestió drets funeraris|25/05/2018||
+|Gestió de la llar d’infants|25/05/2018||
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Pals** 
+
+|Gestió d’activitats culturals i de lleure|25/05/2018|
+|---|---|
+|Casals|25/05/2018|
+|Cens d’animals|25/05/2018|
+|Videovigilància|25/05/2018|
+|Enviament d’informació|25/05/2018|
+|Actuacions Policia Local|25/05/2018|
+|Registre i serveis als usuaris de la biblioteca|25/05/2018|
+|Usuaris Arxiu|25/05/2018|
+|Organització de fires i mercats|25/05/2018|
+|Usuaris Pavelló|25/05/2018|
+|Consultes turisme|25/05/2018|
+|Registre d’unions estables de parella|25/05/2018|
+|Videovigilància àrees de recollide de<br>residus|18/01/2021|
+|Videovigilància control de trànsit|18/01/2021|
+
+
+### TRACTAMENTS de responsabilitat pròpia efectuats íntegrament per altres persones 
+
+|TRACTAMENT|Encarregat del tractament|Formalització|
+|---|---|---|
+|Gestió del servei de proveïment<br>d’aigua|Sociedad Regional de Abastecimiento<br>de Aguas SA (SOREA)|Contracte de concessió de la gestió de serveis<br>d’abastament domiciliari d’aigua del municipi.|
+|Serveis Socials|Consell Comarcal del Baix Empordà|Conveni de delegació per a la prestació dels serveis socials<br>bàsics i especialitzats.|
+|Gestió tributària i recaptació|Consell Comarcal del Baix Empordà|Conveni de delegació per a la prestació de serveis de gestió<br>i recaptació de tributs i altres ingressos de dret públic.|
+|Gestió del padró d’habitants|||
+|Finalitat del tractament|- Empadronament i identificació dels ha<br>- Acreditació de residència en el munici<br>- Reconeixement de drets.<br>- Elaboració dels cens electoral.<br>- Compliment de la funció estadística p|bitants del municipi.<br>pi i del domicili.<br>ública.|
+
+<!-- pàgina 3 -->
+
+||- Informació de serveis substancials.<br>- Notificacions.<br>- Altres establertes per la normativa reguladora del padró.<br>|
+|---|---|
+|Categories d’interessats<br>|- Habitants del municipi.<br>|
+|Categories de dades personals|- Identificatives.<br>- Característiques personals.<br>- Acadèmiques i professionals|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Institut Nacional d’Estadística.<br>- Altres administracions públiques en els casos autoritzats per la normativa reguladora.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Conservació permanent.|
+|Mesures tècniques i organitzatives<br>de seguretat<br>|- Les generals previstes en el Document de seguretat.<br>|
+|Legitimació|Compliment d’obligació legal.|
+|Registre de documents||
+|Finalitat del tractament|- Deixar constància d’entrades i sortides dels documents.<br>- Identificació de les persones remitents o destinatàries.<br>- Còmput de terminis a efectes de compliment de les obligacions establertes a cada procediment.<br>- Seguiment de les actuacions.|
+|Categories d’interessats|- Persones remitents o destinatàries de documents diligenciats en el registre, o bé representants<br>d’aquestes|
+|Categories de dades personals|- Dades identificatives.|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Altres administracions públiques per a garantir la intercomunicació i coordinació de registres.|
+
+<!-- pàgina 4 -->
+
+|Categorie<br>tercers|s de destinataris països|---|
+|---|---|---|
+|Terminis<br>supressió<br>de dades|previstos<br>per<br>a<br>la<br>de<br>les<br>diferents categories|- La conservació de les dades vindrà determinada per la classe de procediment al que faci referència<br>el document que es diligencia en el Registre.|
+|Mesures t<br>de segure|ècniques i organitzatives<br>tat|- Les previstes en el Document de seguretat.|
+|Legitimaci|ó|- Compliment d’obligació legal.|
+|Gestió d’in|teressats en procediment|s|
+|Finalitat d|el tractament|- Identificació de persones interessades en procediments administratius.<br>- Notificació de resolucions.|
+|Categorie|s d’interessats|- Persones que tenen la condició d’interessades en els procediments.|
+|Categorie|s de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Infraccions i sancions administratives.|
+|Dades de|categories especials|---|
+|Categorie<br>cessions|s de destinataris|- Altres administracions públiques quan sigui necessari a efectes de seguir el procediment.|
+|Categorie<br>tercers|s de destinataris països|---|
+|Terminis<br>supressió<br>de dades|previstos<br>per<br>a<br>la<br>de<br>les<br>diferents categories|- El termini de conservació de les dades ve determinat per la classe del procediment i les obligacions<br>legals que se’n deriven.|
+|Mesures t<br>de segure|ècniques i organitzatives<br>tat|- Les previstes en el Document de seguretat.<br>- Les pròpies de l’aplicació i de la plataforma de gestió d’expedients.|
+|Legitimaci|ó|- Compliment d’obligació legal.|
+|Gestió del<br>Finalitat d|personal<br>el tractament|- Gestió del personal.|
+
+<!-- pàgina 5 -->
+
+||- Seguiment de l’activitat laboral.<br>- Formació.<br>- Gestió i resolució d’incidències.<br>- Atorgament de llicències, permisos o bestretes.<br>|
+|---|---|
+|Categories d’interessats<br>|- Empleats<br>|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades acadèmiques i professionals.<br>- Dades d’ocupació.<br>- Dades econòmiques, financeres i d’assegurances.<br>- Infraccions i sancions administratives.|
+|Dades de categories especials|- Dades dactiloscòpiques, dades de salut (grau minusvalidesa).|
+|Categories de destinataris<br>cessions|- Entitats asseguradores.<br>- Administració Tributària.<br>- Institut Nacional de la Seguretat Social.<br>- Entitats bancàries amb finalitat d’abonament de la nòmina.<br>- Persones que accedeixen a la informació en aplicació del principi de publicitat activa.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la supressió<br>deles<br>diferents<br>categories de dades|- Les dades es conserven de forma permanent.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment d’obligació legal.<br>- Compliment d’un contracte.|
+|Gestió de la nòmina i seguretat soci|al|
+|Finalitat del tractament|- Confecció de la nòmina dels empleats i abonament de les contraprestacions econòmiques pel seu|
+
+<!-- pàgina 6 -->
+
+||treball.|
+|---|---|
+|Categories d’interessats|- Empleats de la Corporació municipal.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades de circumstàncies socials.<br>- Dades acadèmiques i professionals.<br>- Dades d’ocupació.<br>- Dades econòmiques, financeres i d’assegurances.|
+|Dades de categories especials|- Dades especialment protegides: grau minusvalidesa, quota sindical.|
+|Categories de destinataris<br>cessions|- Administració Tributària.<br>- Institut Nacional de la Seguretat Social.<br>- Entitats bancàries amb finalitat d’abonament de la nòmina.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Els previstos a la normativa laboral en relació a la prescripció de responsabilitats en aquesta<br>matèria.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment d’obligació legal.<br>- Compliment d’un contracte.|
+|Salut laboral||
+|Finalitat del tractament|- Documentar els processos de prevenció i promoció de la salut del personal de l’Ajuntament segons<br>la normativa reguladora.<br>- Planificar actuacions de millora.<br>- Organitzar activitats de formació.|
+|Categories d’interessats|<br>- Personal de l’Ajuntament.|
+|Categories de dades personals|- Dades identificatives.|
+
+<!-- pàgina 7 -->
+
+||- Dades de característiques personals.<br>- Dades d’ocupació.|
+|---|---|
+|Dades de categories especials|- Dades de salut.|
+|Categories de destinataris<br>cessions|- Organismes públics competents en matèria de salut laboral.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment d’obligació legal.<br>- Compliment d’un contracte.|
+|Registre d’interessos||
+|Finalitat del tractament|- Compliment de les obligacions establertes a l’art. 75.7 de la Llei 7/1985 de 2 d’abril, reguladora de<br>les bases de règim local, i a l’art. 11.1b i 56 de la Llei 19/2014, de 29 de desembre, de transparència,<br>accés a la informació pública i bon govern.<br>- Registre de les activitats i béns dels càrrecs electes de l’Ajuntament.<br>- Identificació, seguiment i control de possibles incompatibilitats.<br>- Informació pública.|
+|Categories d’interessats|- Càrrecs electes de l’Ajuntament.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades comercials.<br>- Dades d’ocupació.<br>- Dades de circumstàncies socials.<br>- Dades econòmiques, financeres i d’assegurances.<br>- Dades de transaccions.|
+|Dades de categories especials|---|
+
+<!-- pàgina 8 -->
+
+|Categories de destinataris<br>cessions|- Publicitat en els termes establerts per les normes reguladores del Registre i la Llei de transparència.|
+|---|---|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la supressió<br>deles<br>diferents<br>categories de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment d’obligació legal.|
+|Càrrecs electes||
+|Finalitat del tractament|- Registre de dades dels càrrecs electes.<br>- Convocatòria i organització de reunions i actes.<br>- Abonament de compensacions.<br>- Informació als ciutadans.|
+|Categories d’interessats|- Regidors i regidores del municipi.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades acadèmiques i professionals.<br>- Dades econòmiques, financeres i d’assegurances.|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Les dades es faran públiques al lloc web o seu electrònica de l’Ajuntament.<br>- Entitats asseguradores.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la supressió<br>deles<br>diferents<br>categories de dades|- Les dades identificatives es conservaran permanentment pel seu interès històric.|
+|Mesures tècniques i organitzatives|- Les previstes en el Document de seguretat.|
+
+<!-- pàgina 9 -->
+
+|de seguretat||
+|---|---|
+|<br>Legitimació|- Compliment d’obligació legal.|
+|Gestió de proveïdors||
+|Finalitat del tractament|- Registre de persones amb les que existeix relació econòmica per a la realització d’obres o<br>l’obtenció de béns o serveis.<br>- Gestió comptable.<br>- Registre i abonament de factures.<br>- Aplicació del pressupost.|
+|Categories d’interessats|- Persones amb les que existeix relació contractual com a proveïdors de productes, serveis o obres.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de transaccions.<br>- Dades econòmiques, financeres i d’assegurances.|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Administració Tributària.<br>- Sindicatura de Comptes.<br>- Persones que accedeixen a la informació per la difusió que en fa la institució en aplicació del<br>principi de publicitat activa.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Les dades s’han de conservar mentre sigui vigent la relació comercial i posteriorment fins que no<br>hagin prescrit les responsabilitats en matèria fiscal d’acord amb l’art. 66 de la_Llei 58/2003, de 17 de_<br>_desembre, general tributària._S’apliquen les taules d’avaluació documental aprovades per la CNAATD.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment d’un contracte.|
+|Atenció a suggeriments, queixes i co|nsultes|
+|<br>Finalitat del tractament|<br>- Deixar constància de queixes, suggeriments i comentaris dels ciutadans.|
+
+<!-- pàgina 10 -->
+
+||- Atenció als suggeriments, queixes i comentaris dels ciutadans.<br>- Registre dels ciutadans que fan arribar els suggeriments, queixes o comentaris.<br>- Resposta a les comunicacions.<br>- Elaboració d’estadístiques.|
+|---|---|
+|Categories d’interessats|- Persones remitents de les queixes, suggeriments o comentaris o bé que hi apareixen esmentades.|
+|Categories de dades personals|- Dades identificatives.|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|---|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Les dades de les persones representants d’entitats públiques i privades es conserven de forma<br>permanent. Les dades de les persones físiques que actuen en nom propi es poden eliminar en el<br>termini de dos anys (DOGC 6627).|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment de missió d’interès públic.|
+|Gestió drets funeraris||
+|Finalitat del tractament|- Registre de persones titulars de drets funeraris.<br>- Identificació de titulats a efectes de manteniment i gestió de drets.<br>- Administració del Cementiri Municipal.|
+|Categories d’interessats|- Titulars de drets funeraris.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de circumstàncies socials.|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|---|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades per|
+
+<!-- pàgina 11 -->
+
+|supressió<br>de<br>les<br>diferents<br>categories de dades<br>|la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica aplicable.|
+|---|---|
+|Mesures tècniques i organitzatives<br>de seguretat<br>|- Les previstes en el Document de seguretat.<br>|
+|Legitimació|- Compliment d’obligació legal.|
+|Gestió de la llar d’infants||
+|Finalitat del tractament|- Gestió de la Llar.<br>- Organització dels seus serveis.<br>- Gestió d’inscripcions.<br>- Planificació dels serveis de la Llar.<br>- Seguiment dels infants.<br>- Documentació de necessitats especials dels infants.<br>- Enviament d’informació.<br>- Cobrament de quotes.|
+|Categories d’interessats|- Infants inscrits al centre i els seus pares o representants legals.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades acadèmiques i professionals.<br>- Dades d’ocupació.<br>- Dades econòmiques, financeres i d’assegurances.|
+|Dades de categories especials<br>|- Dades de necessitats educatives especials, discapacitats, dades de salut, dietes alimentàries.<br>|
+|Categories de destinataris<br>cessions|- Entitats bancàries per a la domiciliació de cobrament de quotes.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la supressió<br>deles<br>diferents<br>categories de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|Mesures tècniques i organitzatives|- Les previstes en el Document de seguretat.|
+
+<!-- pàgina 12 -->
+
+|de seguretat||
+|---|---|
+|Legitimació|- Compliment de missió d’interès públic.|
+|Gestió d’activitats culturals i de lleur|e|
+|Finalitat del tractament|- Organització d’activitats culturals i de lleure.<br>- Gestió d’inscripcions.<br>- Tramesa d’informació.<br>- Cobrament de quotes.|
+|Categories d’interessats|- Persones interessades en participar en les activitats culturals i de lleure organitzades per la<br>Corporació o els seus representants legals.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades econòmiques, financeres i d’assegurances.|
+|Dades de categories especials|---|
+|<br>Categories de destinataris<br>cessions|- Entitats bancàries.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la supressió<br>deles<br>diferents<br>categories de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Consentiment de la persona interessada.|
+|Casals<br>Finalitat del tractament|- Portar un registre de les persones inscrites.<br>- Seguiment de les activitats de les persones inscrites als casals i colònies organitzades per la<br>Corporació.<br>- Cobrament de les quotes.|
+
+<!-- pàgina 13 -->
+
+||- Informació.|
+|---|---|
+|Categories d’interessats|- Persones inscrites als casals i colònies i els seus pares o representants legals.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades econòmiques, financeres i d’assegurances.|
+|Dades de categories especials|- Dades de salut.<br>|
+|Categories de destinataris<br>cessions|- Entitats bancàries amb finalitats de cobrament de les quotes.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la supressió<br>deles<br>diferents<br>categories de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Consentiment de la persona interessada.|
+|Cens d’animals||
+|Finalitat del tractament|- Identificació dels propietaris d’animals domèstics del terme municipal i de gossos potencialment<br>perillosos.<br>- Control sanitari.<br>- Seguretat ciutadana.<br>- Tramesa d’informació.|
+|Categories d’interessats|- Propietaris dels animals.|
+|Categories de dades personals|- Dades identificatives|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Departament de Medi Ambient i Habitatge.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades per|
+
+<!-- pàgina 14 -->
+
+|supressió<br>de<br>les<br>diferents<br>categories de dades|la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica aplicable.|
+|---|---|
+|Mesures tècniques i organitzatives<br>de seguretat<br>|- Les previstes en el Document de seguretat.<br>- Les pròpies de l’aplicació.<br>|
+|Legitimació|- Compliment d’obligació legal.|
+|Videovigilància||
+|Finalitat del tractament|- Registre d’imatges de les persones que accedeixen als edificis o instal·lacions.<br>- Control d’accessos.<br>- Seguretat de les persones i béns.|
+|Categories d’interessats|- Persones que accedeixen als edificis o instal·lacions.|
+|Categories de dades personals|- Dades identificatives (imatge)|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Cossos i forces de seguretat en cas d’incidències que puguin ser constitutives de falta o delicte.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la|- Es conserven com a màxim un mes, excepte quan es produeix una incidència i s’han de posar a<br>disposició dels cossos i forces de seguretat.|
+|supressió<br>de<br>les<br>diferents categories||
+|de dades||
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment de missió d’interès públic.|
+|Enviament d’informació||
+|Finalitat del tractament|- Proporcionar informació sobre serveis, activitats o esdeveniments.|
+|Categories d’interessats|- Persones interessades en rebre informació de la institució.|
+|Categories de dades personals|- Dades identificatives|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|---|
+
+<!-- pàgina 15 -->
+
+|Categories de destinataris països|---|
+|---|---|
+|tercers||
+|Terminis<br>previstos<br>per<br>a<br>la|- Les dades s’eliminen a petició de la persona interessada, immediatament després de la sol·licitud.|
+|supressió<br>de<br>les<br>diferents categories<br>de dades||
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Consentiment de la persona interessada.|
+|Actuacions Policia Local||
+|Finalitat del tractament|- Registre d’actuacions de la Policia Local administratives, informatives, assistencials i de seguretat<br>ciutadana.<br>- Seguiment del compliment d’ordenances i normes.<br>- Imposició de sancions.<br>- Suport i informació a àrees de l’Ajuntament.<br>- Funcions de policia judicial.|
+|Categories d’interessats|- Persones objecte d’actuacions de la Policia Local o relacionades amb aquestes actuacions.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades de circumstàncies socials.<br>- Dades comercials.<br>- Dades econòmiques, financeres i d’assegurances.<br>- Infraccions administratives.|
+|Dades de categories especials|- Sancions i infraccions penals, dades de salut.|
+|Categories de destinataris<br>cessions|- Altres cossos i forces de seguretat.<br>- Òrgans judicials.<br>- Companyies d’assegurances.|
+|Categories de destinataris països<br>tercers|---|
+
+<!-- pàgina 16 -->
+
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|---|---|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Exercici de potestats públiques.|
+|Registre i serveis als usuaris de la b|iblioteca|
+|Finalitat del tractament|- Registre de persones interessades en les activitats i serveis de la Biblioteca.<br>- Organització d’activitats i serveis de la Biblioteca.<br>- Prestació de serveis.<br>- Enviament d’informació.<br>- Convocatòries.|
+|Categories d’interessats|- Persones interessades i participants a activitats de la Biblioteca i, si escau, els seus pares o<br>representants legals.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.|
+|Dades de categories especials|<br>---|
+|Categories de destinataris<br>cessions|---|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la supressió<br>deles<br>diferents<br>categories de dades|- Les dades s’eliminen a petició de la persona interessada, immediatament després de la sol·licitud.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment de missió d’interès públic.|
+
+<!-- pàgina 17 -->
+
+|Usuaris Arxiu<br>Finalitat del tractament|- Registre de les persones que utilitzen els serveis de l’Arxiu municipal, especialment la consulta de<br>documentació.<br>- Registre de la documentació consultada i dels serveis obtinguts pels usuaris.<br>- Comunicació a les persones interessades en rebre informació de les activitats de l’Arxiu.<br>- Estadística dels serveis.|
+|---|---|
+|Categories d’interessats|- Persones que consulten la documentació de l’Arxiu.<br>- Interessats en rebre informació de les activitats del centre.|
+|Categories de dades personals|- Dades identificatives.<br>- Acadèmiques i professionals|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|---|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Compliment de missió d’interès públic.|
+|Organització de fires i mercats||
+|Finalitat del tractament|- Registre de comerciants amb parada al mercat i participants a fires a efectes de seguiment i<br>tramesa d’informació.<br>- Organització de l’esdeveniment i assignació d’espais.<br>- Informació.|
+|Categories d’interessats|- Comerciants que participen en mercats i fires.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.|
+
+<!-- pàgina 18 -->
+
+||- Dades de circumstàncies socials.<br>- Dades comercials.|
+|---|---|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|---|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica<br>aplicable.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Consentiment de la persona interessada.|
+|Usuaris pavelló||
+|Finalitat del tractament|- Gestió dels usuaris del servei d’esports.<br>- Gestió i organització d’activitats i serveis.<br>- Tramesa d’informació.|
+|Categories d’interessats|- Persones abonades al servei d’esports municipal.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.<br>- Dades econòmiques, financeres i d’assegurances|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Entitats asseguradores.|
+|Categories de destinataris<br>països tercers|---|
+|Terminis previstos per a la<br>supressió de les diferents<br>categories de dades<br>|- Les dades s’eliminaran en els terminis previstos a les taules d’avaluació documental, aprovades<br>per la Comissió Nacional d’Accés Avaluació i Tria Documental i segons la normativa específica.<br>|
+|Mesures tècniques i organitzatives|- Les previstes en el Document de seguretat.|
+
+<!-- pàgina 19 -->
+
+|de seguretat||
+|---|---|
+|<br>Legitimació|- Compliment de missió d’interès públic.|
+|Consultes turisme||
+|Finalitat del tractament|- Atendre consultes i sol·licituds d’informació a les oficines de turisme.<br>- Estadística.<br>- Tramesa d’informació.|
+|Categories d’interessats|- Persones sol·licitants d’informació turística.|
+|Categories de dades personals|- Dades identificatives.|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|---|
+|Categories de destinataris<br>països tercers|---|
+|Terminis previstos per a la<br>supressió de les diferents<br>categories de dades|- Les dades s’eliminen a petició de la persona interessada, immediatament després de la sol·licitud.|
+|<br>Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Consentiment de la persona interessada.|
+
+
+|Registre d’unions estables de parell|es|
+|---|---|
+|<br>Finalitat del tractament|<br>- Registre de persones que formen unions estables de parella i que resideixen en el terme municipal.|
+|Categories d’interessats|- Persones integrants d’unions estables de parella que resideixen en el terme municipal i sol·liciten la<br>inscripció en el Registre.|
+|Categories de dades personals|- Dades identificatives.<br>- Dades de característiques personals.|
+|Dades de categories especials|---|
+|Categories de destinataris|---|
+|cessions||
+|Categories de destinataris països|---|
+
+<!-- pàgina 20 -->
+
+# **Ajuntament de Pals** 
+
+|tercers||
+|---|---|
+|Terminis previstos per a la<br>supressió de les diferents<br>categories de dades|- Conservació permanent.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de Seguretat.|
+|Legitimació|- Exercici de potestats públiques.|
+
+
+|Videovigilància àrees de recollide de|residus|
+|---|---|
+|<br>Finalitat del tractament|<br>- Registre d’imatges de les persones que accedeixen a les àrees de recollida de residus.<br>- Verificació del compliment de les ordenances municipals.<br>- Documentació d’incidències. Acreditació d’infraccions.<br>- Procediments sancionadors que se’n derivin.|
+|Categories d’interessats|- Persones que accedeixen a les àrees de recollida de residus.|
+|Categories de dades personals|- Dades identificatives (imatge).|
+|<br>Dades de categories especials|<br>---|
+|<br>Categories de destinataris<br>cessions|- Policía Local. Cossos i forces de seguretat. Jutjats I Tribunals.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Es conserven com a màxim un mes, excepte quan es produeix una incidència i se’n deriva<br>procediment sancionador i/o s’han de posar a disposició dels cossos i forces de seguretat o Jutjats i<br>Tribunals.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|<br>Legitimació|- Exercici de poders públics.|
+|Videovigilància control de trànsit||
+|<br>Finalitat del tractament|- Gestió i control de trànsit en vies urbanes i per l’accés al nucli antic de Pals, control residents i no<br>residents.<br>- Documentació d’incidències. Acreditació d’infraccions.<br>- Procediments sancionadors que se’n derivin.|
+|Categories d’interessats|<br>- Usuaris de la via pública.|
+|Categories de dades personals|- Dades identificatives (imatge).<br>- Altres: matricula.|
+
+<!-- pàgina 21 -->
+
+||**Ajuntament de Pals**|
+|---|---|
+|Dades de categories especials|---|
+|Categories de destinataris<br>cessions|- Policía Local. Cossos i forces de seguretat. Jutjats I Tribunals.|
+|Categories de destinataris països<br>tercers|---|
+|Terminis<br>previstos<br>per<br>a<br>la<br>supressió<br>de<br>les<br>diferents categories<br>de dades|- Es conserven com a màxim un mes, excepte quan es produeix una incidència i se’n deriva<br>procediment sancionador i/o s’han de posar a disposició dels cossos i forces de seguretat o Jutjats i<br>Tribunals.|
+|Mesures tècniques i organitzatives<br>de seguretat|- Les previstes en el Document de seguretat.|
+|Legitimació|- Exercici de poders públics. Compliment de missió d’interès públic.|
+
+
+### ANNEX. Categories de dades personals 
+
+S’enumeren seguidament les dades de caràcter personal agrupades per categories (enumeració als efectes d’aquest document). 
+
+- **Identificatives:** nom i cognoms, DNI/NIF; número de la Seguretat Social o mutualitat; adreça postal, adreça electrònica, telèfon; signatura manuscrita, signatura electrònica, empremta dactilar; imatge, veu; nom d’usuari, identificador personal, número de registre personal. 
+
+- **Característiques personals:** sexe, estat civil, dades familiars, data de naixement, lloc de naixement, edat; nacionalitat, llengua materna, característiques físiques. 
+
+- **Circumstàncies socials:** allotjament o habitatge; propietats o possessions; aficions i estils de vida; pertinença a clubs i associacions. 
+
+- **Acadèmiques i professionals:** formació i titulacions; historial acadèmic; experiència professional; pertinença a col·legis o associacions professionals. 
+
+- **Ocupació:** professió, lloc de treball, dades no econòmiques de nòmina, historial laboral.
+
+<!-- pàgina 22 -->
+
+EZ 9p ZZ euibed J euonses5 ooiqndse euuoyg)ejd el 9p sep jusvueoiUQN09/9 JLUBIS JUSLUNDOG
+Res'orensiunupes'sjed//:SsdNy :01991)U8A l yHSA 4SHdNC6.L4HYXdQdMZOCAV :9ILPIEN IPOS
+
+Ajuntament de Pals
+
+Plaça Major, 7 - 17256 Pals (Girona) Tel. 972 63 61 61 - ajuntamentApals.cat - vvvvvv.pals.cat
+
+<!-- pàgina 23 -->
+
+- **Comercials:** activitats i negocis; llicències, permisos, autoritzacions; subscripcions i publicacions/mitjans de comunicació; creacions artístiques, literàries, científiques/tècniques. 
+
+- **Econòmiques, financeres i d’assegurances:** dades econòmiques de nòmina; dades bancàries; número targeta de crèdit, ingressos i rendes; inversions; crèdits, préstecs, avals, hipoteques; deduccions impositives/impostos, plans de pensió; assegurances; subsidis. 
+
+- **Transaccions:** béns o serveis subministrats per l’interessat, béns o serveis rebuts per l’interessat; transaccions financeres; compensacions, indemnitzacions. 
+
+- **Sancions i infraccions administratives:** infraccions administratives, sancions administratives. 
+
+- **Dades especialment protegides:** condemnes penals, infraccions penals; salut, origen ètnic, vida sexual, orientació sexual; dades genètiques, dades biomètriques, ideologia, religió, afiliació sindical, creences, opinions polítiques, conviccions filosòfiques. 
+
+### **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+
