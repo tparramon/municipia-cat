@@ -4,7 +4,7 @@
   "nom": "Gavet de la Conca",
   "comarca": "Pallars Jussà",
   "provincia": "Lleida",
-  "web": "http://www.gavet.cat",
+  "web": "https://gavet.cat",
   "slug_portal": "gavetdelaconca"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/gavetdelaconca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,12 +22,73 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 3,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-c2ab79",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Sentència núm. 463/2025 de 22 d'abril (BOPL 170)",
+   "data": "2025-09-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/170/202517007376.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/170/202517007376.pdf",
+   "fitxer": "documents/OF-2025-c2ab79.md",
+   "pagines": 1,
+   "paraules": 449,
+   "sha256": "258eb646569881a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20051129"
+  },
+  {
+   "id": "OF-2026-09285a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per utilització privativa o aprofitament especial del domini públic local (BOPL 103)",
+   "data": "2026-06-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304444.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304444.pdf",
+   "fitxer": "documents/OF-2026-09285a.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "23bd89b0c016c809",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21683682"
+  },
+  {
+   "id": "OF-2026-266cf1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Taxa pel subministrament d'aigua i electricitat (BOPL 214)",
+   "data": "2026-11-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409407.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409407.pdf",
+   "fitxer": "documents/OF-2026-266cf1.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "763629daf712f9ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461151"
+  }
+ ]
 }
