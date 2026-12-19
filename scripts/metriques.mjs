@@ -1,9 +1,11 @@
 // Mètriques de cada municipi: quants documents publica i cada any.
 //
-// Escriu `web/public/dades/<slug>/metriques.json`, al costat de l'`index.json`
-// que deixa `indexa-web`. La fitxa del municipi el demana amb `fetch` i en pinta
-// la secció «Quan publica»; si el fitxer no hi és, la secció no es pinta i no
-// passa res.
+// Afegeix el camp `metriques` a `web/public/dades/<slug>/index.json`, el fitxer
+// que deixa `indexa-web` i que la fitxa del municipi ja demana. No s'escriu un
+// fitxer a part: amb un `metriques.json` per municipi el desplegament passava de
+// 19.000 fitxers i Cloudflare Pages en topa a 20.000 (run 50503543752). Si un
+// municipi no té `index.json` (cap document), no hi ha fitxa on pintar-ho i no
+// s'escriu res.
 //
 // Per què una passa global i una de fina:
 //
@@ -17,7 +19,7 @@
 //   node scripts/metriques.mjs            # els 947
 //   node scripts/metriques.mjs --compta   # només quant triga, sense escriure
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { carregaContext, metriques, slug } from './lib/cronologia.mjs'
@@ -42,9 +44,11 @@ for (const m of ctx.municipis) {
   if (carpetes[m.ine]) m.carpeta = carpetes[m.ine]
   const d = metriques(ctx, m)
   if (NOMES_COMPTA) continue
-  const cartera = join(DESTI, m.carpeta ?? slug(m.nom))
-  mkdirSync(cartera, { recursive: true })
-  writeFileSync(join(cartera, 'metriques.json'), JSON.stringify(d) + '\n')
+  const index = join(DESTI, m.carpeta ?? slug(m.nom), 'index.json')
+  if (!existsSync(index)) continue
+  const dades = JSON.parse(readFileSync(index, 'utf8'))
+  dades.metriques = d
+  writeFileSync(index, JSON.stringify(dades) + '\n')
   escrites += 1
 }
 
