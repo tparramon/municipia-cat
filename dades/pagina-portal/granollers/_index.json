@@ -14299,7 +14299,20 @@
    "sha256": "c8a937ac78264a07652480b7319c139353cf19343099d5e74f1a7cd4dac1c2bc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ffd73.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ffd73.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6a69c",
@@ -14318,7 +14331,23 @@
    "sha256": "711fb4f951649a9a66c4ca63c478ac349a2b6fcbe97e6d185a428597bc5e2677",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6a69c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6a69c.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1b81b4",
@@ -14338,7 +14367,23 @@
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (36 pàgines). S'ha transcrit el que fa referència a Granollers (pàg. 1–36); la resta del número són altres anuncis.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1b81b4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1b81b4.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics / Deixa sense efecte l'anunci publicat el 27/11/2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2c4fc",
@@ -14357,7 +14402,23 @@
    "sha256": "9f577ee8a95b27854f737700141b31e0caa91a3460dc78b1f9e53526611aa227",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2c4fc.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2c4fc.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF 2.7 núm. taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6934d4",
@@ -14376,7 +14437,23 @@
    "sha256": "ed43a4c529e108d411a5d1fd2d4345cf968535eb618f75310ec54e3fa9a3e9b6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6934d4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6934d4.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF 2.7 núm. taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--335a77",
@@ -14395,7 +14472,21 @@
    "sha256": "d9214e935b8c26364d1758fd1f39c6015e2a400ccceccac79008e5d79a3c523c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--335a77.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--335a77.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b2366",
@@ -14414,7 +14505,23 @@
    "sha256": "a6ae3bb93eee8874f4f8293325f4298dd7e1d32ee7e71f583a6160ae5202fe46",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b2366.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b2366.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics, ús d'instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e063a1",
@@ -14434,7 +14541,21 @@
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (112 pàgines). S'ha transcrit el que fa referència a Granollers (pàg. 1–112); la resta del número són altres anuncis.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e063a1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e063a1.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c5ee9",
@@ -14453,7 +14574,23 @@
    "sha256": "8364a5551ac7332227f8f111ef5ff5699d8a0d8419c1ed14ffb23e24859f424d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c5ee9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c5ee9.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per la inscripció al XVIII Congrés Internacional de Ciutats Educadores de Granollers 2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--575934",
@@ -14472,7 +14609,23 @@
    "sha256": "6c90d454a1c9b80b353176c8fd0c8f629b4e95e520598b4d2a8729f39c1b490f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--575934.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--575934.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics pels serveis d'inspecció sanitària en general i serveis de sanitat preventiva",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f76145",
@@ -14491,7 +14644,23 @@
    "sha256": "fb358a40b478c39c6401e1f28282581ffd4b6cd8e64dd7fbb430424a26c6361b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f76145.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f76145.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per la inscripció al XVIII Congrés Internacional de Ciutats Educadores de Granollers 2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c64a2b",
@@ -14510,7 +14679,23 @@
    "sha256": "c7aefa189af6675b7600a6b124294003ef5170343e934ed80ee3623486a16657",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c64a2b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c64a2b.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per la inscripció al XVIII Congrés Internacional de Ciutats Educadores de Granollers 2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f57f3f",
@@ -14529,7 +14714,21 @@
    "sha256": "e6c8dd8adcce6b60817fc7844a8a7230fd912578a77247d722025efb80cc6abe",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f57f3f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f57f3f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59864a",
@@ -14548,7 +14747,23 @@
    "sha256": "0d708f5e374164fecd979085f606c3fc6f5852e1bff935f7fb26dff08cdf7008",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59864a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59864a.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics, epígraf 19. Servei d'escoles bressol municipals, i epígraf 20. Servei de menjador escolar",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3859d0",
@@ -14568,7 +14783,21 @@
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Granollers (pàg. 1–45); la resta del número són altres anuncis.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3859d0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3859d0.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1ce69",
@@ -14587,7 +14816,20 @@
    "sha256": "061f5a650e83e9b380a1d40403e48228c55182f71c6cd859c77c0fe9fe2919f0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1ce69.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1ce69.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1027b",
@@ -14606,7 +14848,23 @@
    "sha256": "4fff6475934f1dd03853ee49e01898c446ad1843c8ae558706ceba2ff06a72fc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1027b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1027b.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85844a",
@@ -14626,7 +14884,22 @@
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (107 pàgines). S'ha transcrit el que fa referència a Granollers (pàg. 1–2, 4–5, 16–17, 19–20, 22–26, 36–37, 41–42, 54–55, 59–60, 63–64, 68–69, 81–84, 90–91, 94–95, 101–107); la resta del número són altres anuncis.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85844a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85844a.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7dd76",
@@ -14645,7 +14918,24 @@
    "sha256": "bdffd0f7eb231702267be0b8fa8abd787fadb8d38902354a83280bb3e0cbf0da",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7dd76.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7dd76.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.10, taxa de llicències de tall i ocupació de la via pública",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--741b2d",
@@ -14664,7 +14954,23 @@
    "sha256": "cd3f097e7129483ff68b4558107281f5ebfea2834e93dfd0bbc1b332c3f0aa2e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--741b2d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--741b2d.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic de prestació de serveis d'escoles bressol municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fab80",
@@ -14683,7 +14989,24 @@
    "sha256": "c24634c678e1f38cab6882ccad5fff183b3ce7729f6a1958448b6963e2f6bf8b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fab80.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fab80.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.10, taxa de llicències de tall i ocupació de la via pública",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0150cf",
@@ -14702,7 +15025,20 @@
    "sha256": "dc623b175a65172d7d69a0cb2efc820f8e7626429f10e32a558e22e0d7f78048",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0150cf.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0150cf.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Tarifes de l'aparcament soterrat ubicat a la plaça Barangé",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09e4ff",
@@ -14721,7 +15057,23 @@
    "sha256": "2d0c04de003a74b5cb494457af4758ce9ec0c34e05eab1c51daeb65954cf2438",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09e4ff.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09e4ff.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança fiscal del preu públic, epígraf 26, prestació del servei de menjador escolar",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e4adf6",

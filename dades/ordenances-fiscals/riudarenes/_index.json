@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2024-e025cf",
@@ -69,7 +83,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2025-65be49",
@@ -88,7 +116,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 24/12/2024 / OF núm.12, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 38
+    }
+   }
   },
   {
    "id": "OF-2025-f93d54",
@@ -107,7 +150,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics pel casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 93
+    }
+   }
   },
   {
    "id": "OF-2025-c60070",
@@ -126,7 +184,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 206
+    }
+   }
   },
   {
    "id": "OF-2025-0483eb",
@@ -145,7 +217,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
   },
   {
    "id": "OF-2026-13a41c",
@@ -164,7 +250,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel Casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 92
+    }
+   }
   },
   {
    "id": "OF-2026-236ac5",
@@ -183,7 +284,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per expedició de documents administratius i OF núm. 25, taxa pel registre d'animals de companyia",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2026-9b97f9",
@@ -202,7 +320,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per la utilització de determinats elements del domini públic local i dels serveis municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 239
+    }
+   }
   }
  ]
 }

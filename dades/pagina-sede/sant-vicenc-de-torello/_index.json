@@ -1883,7 +1883,16 @@
    "sha256": "bcf47037936c23b96c30b2b4a50c30b3865a45bf248fcbcc2233469f4c32633c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5f0183.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5f0183.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Annex Beneficis Fiscals Tributs Locals"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--ca46b9",
@@ -2263,7 +2272,14 @@
    "sha256": "c9e0547677118e29aa4becc23f5591f2653d9271f72f60fc57a8dd4f779e0fd3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--506458.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--506458.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "Annex Beneficis Fiscals Tributs Locals"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--883fca",
@@ -2624,7 +2640,16 @@
    "sha256": "9532e8487aca710c134cb4214b810251778bee72967441f9efe68b407ae0142d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0faf00.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0faf00.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Annex Beneficis Fiscals Tributs Locals"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a9e95c",

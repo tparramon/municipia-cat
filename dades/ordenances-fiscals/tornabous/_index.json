@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes (8, 9, 13 i 25)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 218
+    }
+   }
   },
   {
    "id": "OF-2024-386431",
@@ -69,7 +83,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per a l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
   },
   {
    "id": "OF-2024-c16e25",
@@ -88,7 +118,21 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes (8, 9, 13 i 25)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 250
+    }
+   }
   },
   {
    "id": "OF-2025-75c63a",
@@ -107,7 +151,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per serveis al cementiri municipal i OF núm. 16, taxa per llicències d'obertura d'establiments",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 47
+    }
+   }
   },
   {
    "id": "OF-2025-44d1dd",
@@ -126,7 +187,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per a l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 47
+    }
+   }
   },
   {
    "id": "OF-2025-3e98be",
@@ -145,7 +222,22 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 28, règim jurídic dels camins municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 52
+    }
+   }
   },
   {
    "id": "OF-2025-80cd38",
@@ -164,7 +256,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, contribucions especials",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 75
+    }
+   }
   },
   {
    "id": "OF-2025-8e34bb",
@@ -183,7 +291,24 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per serveis al cementiri municipal i OF núm. 16, taxa per llicències d'obertura d'establiments",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 91
+    }
+   }
   },
   {
    "id": "OF-2025-3c8060",
@@ -202,7 +327,23 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, contribucions especials",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 139
+    }
+   }
   },
   {
    "id": "OF-2025-7b6254",
@@ -221,7 +362,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per la utilització privativa i aprofitament especial del domini públic i per la utilització d'instal·lacions, materials i estris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 169
+    }
+   }
   },
   {
    "id": "OF-2025-a1d26a",
@@ -240,7 +398,24 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18390992"
+   "fitxa": "https://cido.diba.cat/normativa_local/18390992",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per la utilització privativa i aprofitament especial del domini públic i per la utilització d'instal·lacions, materials i estris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 204
+    }
+   }
   },
   {
    "id": "OF-2025-b277f6",
@@ -259,7 +434,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593218"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593218",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2025-59993c",
@@ -278,7 +467,21 @@
    "finestra": null,
    "pagines_text": 114,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593218"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593218",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2026-52b4b9",
@@ -297,7 +500,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593218"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593218",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 30/12/2025 / OF núm. 2",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 28
+    }
+   }
   },
   {
    "id": "OF-2026-798c28",
@@ -316,7 +534,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593218"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593218",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 35
+    }
+   }
   },
   {
    "id": "OF-2026-48ed07",
@@ -335,7 +569,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593218"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593218",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per l'ús de les piscines municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 122
+    }
+   }
   },
   {
    "id": "OF-2026-3156d0",
@@ -354,7 +604,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593218"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593218",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per l'ús de les piscines municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 164
+    }
+   }
   },
   {
    "id": "OF-2026-01c19d",
@@ -373,7 +639,23 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593218"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593218",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 170
+    }
+   }
   },
   {
    "id": "OF-2026-5d69e4",
@@ -392,7 +674,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22469685"
+   "fitxa": "https://cido.diba.cat/normativa_local/22469685",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 2, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2026-cd3b6f",
@@ -411,7 +710,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22469685"
+   "fitxa": "https://cido.diba.cat/normativa_local/22469685",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per la recollida i gestió dels residus procedents de la construcció",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   }
  ]
 }

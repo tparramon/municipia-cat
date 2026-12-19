@@ -50,7 +50,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2024-e33abd",
@@ -69,7 +85,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
   },
   {
    "id": "OF-2025-eab260",
@@ -88,7 +120,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres i OF núm. 10, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2025-8dc08d",
@@ -107,7 +156,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres i OF núm. 10, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2026-22befe",
@@ -126,7 +192,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació del servei de recollida i tractament dels plàstics ramaders",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 116
+    }
+   }
   },
   {
    "id": "OF-2026-a78aef",
@@ -145,7 +226,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre béns immobles i OF núm. 10, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   }
  ]
 }

@@ -6085,7 +6085,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18358816",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxes del servei d'escombraries i del servei del clavegueram",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6a9138",
@@ -6100,7 +6117,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18358816",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxes del servei d'escombraries i del servei del clavegueram",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cafaed",
@@ -6119,7 +6153,23 @@
    "sha256": "f00647e2965975a1f90661962638c0d4f6c84d23cdfa4fea043e4aeb50fd0b03",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cafaed.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cafaed.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la utilització del complex esportiu",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--434b42",
@@ -6157,7 +6207,22 @@
    "sha256": "293076c01c882ec109390b942c9ffdbf7a46b37a2d7dd0911a69681adbc5cc57",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4d3aa.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4d3aa.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--197e64",
@@ -6176,7 +6241,23 @@
    "sha256": "bf82b711c4f40ef0fd8f2055a5367310560e4145369bcdcf4906c902e02c58e9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--197e64.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--197e64.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la utilització del complex esportiu",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10fe81",
@@ -6195,7 +6276,22 @@
    "sha256": "067ab6bbef0548cf368afb8e46e6ca0218628e7f6fb4a4e2eacb4d60645f6238",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10fe81.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10fe81.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--870492",

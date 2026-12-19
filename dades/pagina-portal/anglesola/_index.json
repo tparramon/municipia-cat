@@ -2207,7 +2207,16 @@
    "sha256": "3a558d6575923eebb7990e294f1780e1641373f06fe6eba2d447907dfc175f21",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d004b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d004b.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "IMPOST SOBRE BÉNS IMMOBLES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0318f0",
@@ -2225,7 +2234,16 @@
    "sha256": "f1705dd22795efbe50bd2d631208ab362c4f136b3b44b4f7bb31310b526e9e05",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0318f0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0318f0.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66012b",
@@ -2243,7 +2261,16 @@
    "sha256": "42f052a05b3f7916c2b7885a963f8ff2dd979533a8fb4729e279c226be6d67f2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66012b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66012b.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d15b90",
@@ -2261,7 +2288,16 @@
    "sha256": "d69fa5025c630454d013127f7901cc8378e919ac98b95dbd1c85c3a884ac4a0a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d15b90.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d15b90.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "OBERTURA D'ESTABLIMENTS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c20b8",
@@ -2279,7 +2315,16 @@
    "sha256": "2cb36930a2bd3c2d25953b26938be1bb09633f668250a79243ceb997fcfacc7f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c20b8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c20b8.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER LA PRESTACIÓ DE SERVEIS EN EL CEMENTIRI MUNICIPAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d961df",
@@ -2297,7 +2342,16 @@
    "sha256": "e6987ddd1eeaa6a5d85ea758ff2c6cca7343c6f678f049708dd0cfee9c095f6d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d961df.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d961df.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA DE CLAVEGUERAM"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f6418",
@@ -2315,7 +2369,16 @@
    "sha256": "aca47cf1f8bdedae6508ffa92ebb64a0d3e39a8a3ec5c460ce4d8d73bdaacbdd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f6418.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f6418.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA RECOLLIDA D'ESCOMBRARIES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--286533",
@@ -2333,7 +2396,16 @@
    "sha256": "3dbc27fc806f5d18ce681a093f54c4775024bf8bbb44fe33197dc52ab17ea74d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--286533.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--286533.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38999f",
@@ -2351,7 +2423,16 @@
    "sha256": "1124a75ac16d2a9575fdcfbe3e4734ee69c2f921995159736e3936ef8c1f4d65",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38999f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38999f.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "CONTRIBUCIONS ESPECIALS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99092c",
@@ -2369,7 +2450,16 @@
    "sha256": "51fee9187d73567ffb08367875d93a0696d68c704b8f7e0b575943a663947111",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99092c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99092c.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER OCUPACIÓ DE TERRENYS D'ÚS PÚBLIC AMB TAULES I CADIRES FINALITAT LUCRATIVA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bd696",
@@ -2387,7 +2477,17 @@
    "sha256": "605a80c9469df5ef072158ecac33f98fd0092f9290411eef51a5158df43e2dd1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bd696.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bd696.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER OCUPACIÓ DEL DOMINI PÚBLIC MUNICIPAL AMB PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES, ATRACCIONS, INDÚSTRIES DE CARRER I AMBULANTS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23882f",
@@ -2405,7 +2505,16 @@
    "sha256": "97041ece78d90506dfe42f0b9433749cc04a439ff81326ce78f2945c8c57e2fa",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23882f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23882f.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIALS CONTITUÏTS AL SÒL, SUBSÒL O VOLADA DE LES VIES PÚBLIQUES A FAVOR D'EMPRESES DE SUBMINISTRAMENT"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fddc2",
@@ -2423,7 +2532,16 @@
    "sha256": "44f21672d7224f092f63e67c627bcde693b81529f5778798bd51780b58ead3ce",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fddc2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fddc2.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "TAXA PEL DESGUÀS DE CANALOS EN TERRENYS D'ÚS PÚBLIC LOCAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d893cc",
@@ -2441,7 +2559,16 @@
    "sha256": "b51a8c7f67b3f0825ce7f16bf04f15f631dae121bf5057a2233e8bf5976154b1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d893cc.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d893cc.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "TAXA PER LA PRESTACIÓ DE SERVEIS DE VEU PÚBLICA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--032ee7",
@@ -2459,7 +2586,16 @@
    "sha256": "065856812416a4b178deb433a2178aa3cbea7729f43e91015362d0184d88b965",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--032ee7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--032ee7.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PEL SERVEI DE DISTRIBUCIÓ D'AIGUA POTABLE"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82bdd3",
@@ -2477,7 +2613,17 @@
    "sha256": "c26eaa0d57734b906f68454ff8c177568058d952e53eccb4d9e2bc7601bc3b93",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82bdd3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82bdd3.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "PISCINES MUNICIPALS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--074135",
@@ -2495,7 +2641,16 @@
    "sha256": "42f44978c2253102025e9a46e2e90b3ad687c317cd980f393d0bd3c00d72db36",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--074135.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--074135.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "ORDENANÇA GENERAL REGULADORA DELS PREUS PÚBLICS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--feb17a",
@@ -2513,7 +2668,17 @@
    "sha256": "336620ace64503a9c48564ba8306127c4a5e42b791e59aa02d81675d8cd99bbb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--feb17a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--feb17a.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-RASES"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "ENTRADA DE VEHICLES.GUALS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89dda1",
@@ -2531,7 +2696,16 @@
    "sha256": "7facb59a5e1758b6649d860424458d50934c7d17d55027c70e311b2b4f94fda8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89dda1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89dda1.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "TAXA PER LA REGULACIÓ DEL TRÀNSIT DE BESTIAR"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1dc67a",
@@ -2549,7 +2723,17 @@
    "sha256": "722c0863f9af2ad5805a34393e1f7ca7633a2cf13d4286fd07eb7375ddadf1c4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1dc67a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1dc67a.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "LLAR D'INFANTS 1"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--673a98",
@@ -2567,7 +2751,16 @@
    "sha256": "528b6df68200099dbc1c4963984a9b58b2db7829f93e4bb6398a699082bcb31a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--673a98.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--673a98.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA LLICÈNCIA AUTOTAXI I ALTRES VEHICLES DE LLOGUER"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--262e1e",
@@ -2585,7 +2778,16 @@
    "sha256": "6a5783e72c9568ae5fa08ff61c04b3e33366584d9f430c594954d74bc0b9430c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--262e1e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--262e1e.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "TAXA PRESTACIÓ DE SERVEI DE MENJADOR ESCOLAR"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--427cb1",
@@ -2603,7 +2805,16 @@
    "sha256": "ae92783bba511272914466b84442ee4eb7b7214460d06d28ce5c49bf1a5b1b92",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--427cb1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--427cb1.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "TAXA BÀCULA MUNICIPAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1b11b",
@@ -2621,7 +2832,16 @@
    "sha256": "0c90e2b2ab4334ef807c338631df2f867d78bcb2691c9a8fa24b1775664be8cb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1b11b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1b11b.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "EMPLAÇAMENT I DE LES MESURES CORRECTORES A DISPOSAR EN LES ACTIVITATS RAMADERES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c758d",
@@ -2639,7 +2859,16 @@
    "sha256": "de1c913dbb3cbd3589a464fa5cff7c316aa86fc4550cc94b6941ddbbf2ccae39",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c758d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c758d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXES PER LA TRAMITACIÓ I OTORGAMENT DE LA LLICÈNCIA DE LES ACTIVITATS SOTMESES AL REGIM D'INTERVENCIÓ INTEGRAL DE L'ADMINISTRACIÓ AMBIENTAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e11670",
@@ -2657,7 +2886,16 @@
    "sha256": "4e4d12cf0a294cdc86b449e5b64b9fb206c90e758eb3bb72e98b1535f3b79492",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e11670.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e11670.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08581f",
@@ -2675,7 +2913,16 @@
    "sha256": "156d514dd729fa831f8769a540cb0efcf0b5d296ad08dd04f1f5d6779e00f85f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08581f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08581f.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4788b2",
@@ -2694,7 +2941,17 @@
    "format": "pdf",
    "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4788b2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4788b2.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-TAULES"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "REGULADORA DE LES AUTORITZACIONS I FUNCIONAMENT DE LES TERRASSES DEL TERME"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--663769",
@@ -2712,7 +2969,16 @@
    "sha256": "a0ac050ae064c9852c62bc54d6084ce67a90b51c665e3c297f7b02bb0125b62c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--663769.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--663769.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER LLICÈNCIES URBANISTIQUES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0e1d",
@@ -2730,7 +2996,19 @@
    "sha256": "ce822c11f6cb970b5eedfd7df4ca85bc6b15f95c6a6916b1721527c74eb64f14",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0e1d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0e1d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "TINENÇA DE GOSSOS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24a362",
@@ -2748,7 +3026,16 @@
    "sha256": "36ce53586529fa479a7aaab9f20292c57e83e2d2653227dae3f1ad7360b95405",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24a362.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24a362.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "ORDENANÇA MUNICIPAL REGULADORA DE LA NETEJA I TANCAMENT DE TERRENYS O SOLARS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--98e152",
@@ -2766,7 +3053,16 @@
    "sha256": "03f92c043b9e56ce6d0749af6e503af79817ba6331677f8f9a8178a1d5797fcd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--98e152.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--98e152.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER LA PRESTACIÓ DEL SERVEIS DE CENTRE DE DIA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6b7ed",
@@ -2784,7 +3080,16 @@
    "sha256": "9b58c06eb5285f8bc84d6a777f4756f1c979c7ed861bdf8cae37a57a0263cd7b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6b7ed.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6b7ed.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "ORDENANÇA REGULADORA DEL SOROLL I LES VIBRACIONS AL TERME MUNICIPAL D'ANGLESOLA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05a85b",
@@ -2802,7 +3107,16 @@
    "sha256": "aa176ec174c77f3a41550b781aa5b105b1c5620a3bb9624f5fe4109502c7ae0f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05a85b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05a85b.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TAXA PER LA PRESTACIÓ DEL SERVEI D'UTILITZACIÓ D'INSTAL·LACIONS ESPORTIVES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37f9c",
@@ -2820,7 +3134,16 @@
    "sha256": "9a4df95ac01f5c323578e331976ae0d42b994297f5afab7d4f179594c1ae9f3e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37f9c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37f9c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "REGULADORA DE LA TAXA PER A LA UTILITZACIÓ PRIVATIVA DE LES LLOTGES DEL PAVELLÓ POLIESPORTIU"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3546ec",
@@ -2838,7 +3161,16 @@
    "sha256": "8ef8431528d001f9a009181d0c87d0dafe53e5c6c278f4929bce92773f31e6e3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3546ec.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3546ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "OF NÚM. RESIDUS CONSTRUCCIÓ"
+   }
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--95a165",

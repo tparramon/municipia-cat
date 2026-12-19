@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
   },
   {
    "id": "OF-2023-4298d6",
@@ -67,7 +81,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2024-e52cbb",
@@ -86,7 +114,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics (19, 21 i 1)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 47
+    }
+   }
   },
   {
    "id": "OF-2024-059806",
@@ -105,7 +147,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics (19, 21 i 1)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 83
+    }
+   }
   },
   {
    "id": "OF-2025-8feb18",
@@ -124,7 +180,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles urbans i OF núm. 7, taxa per la tramitació de llicències urbanístiques i comunicacions prèvies d'obres menors",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 209
+    }
+   }
   },
   {
    "id": "OF-2025-845730",
@@ -143,7 +216,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles urbans i OF núm. 7, taxa per la tramitació de llicències urbanístiques i comunicacions prèvies d'obres menors",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
   },
   {
    "id": "OF-2026-950209",
@@ -162,7 +252,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 79
+    }
+   }
   },
   {
    "id": "OF-2026-a3015a",
@@ -181,7 +287,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 22, impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 113
+    }
+   }
   }
  ]
 }

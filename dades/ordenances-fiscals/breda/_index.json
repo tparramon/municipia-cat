@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2024-b815a2",
@@ -69,7 +83,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2025-aec0b6",
@@ -88,7 +116,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, tarifes del servei del taller d'activitats recreatives, d'estimulació cognitiva i animació sociocultural",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 15
+    }
+   }
   },
   {
    "id": "OF-2025-9d5c67",
@@ -107,7 +149,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públic, núm.1/25, servei de recàrrega de vehicles elèctrics en estacions públiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 56
+    }
+   }
   },
   {
    "id": "OF-2025-93c480",
@@ -126,7 +183,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic pel dinar de la festa d'Homenatge a la Vellesa",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 63
+    }
+   }
   },
   {
    "id": "OF-2025-51034f",
@@ -145,7 +217,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, tarifes del servei municipal de subministrament d'aigua i clavegueram, per incorporar mitjançant annex, un quadre de preus unitaris",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 70
+    }
+   }
   },
   {
    "id": "OF-2025-3b8459",
@@ -164,7 +253,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per la prestació de serveis a la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 70
+    }
+   }
   },
   {
    "id": "OF-2025-0281a1",
@@ -183,7 +288,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per activitats de formació i oci",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 70
+    }
+   }
   },
   {
    "id": "OF-2025-8ecad3",
@@ -202,7 +323,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per la prestació de serveis a la piscina municipal i OF núm. 21, taxa per activitats de formació i oci",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 105
+    }
+   }
   },
   {
    "id": "OF-2025-5d1cf9",
@@ -221,7 +358,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 13, taxa per la recollida i tractament de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 198
+    }
+   }
   },
   {
    "id": "OF-2025-9d7097",
@@ -240,7 +393,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa pel servei d'atenció integral a la gent gran d'àmbit rural (SAIAR)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 200
+    }
+   }
   },
   {
    "id": "OF-2025-a7972e",
@@ -259,7 +428,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 13, taxa per la recollida i tractament de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
   },
   {
    "id": "OF-2025-861dc3",
@@ -278,7 +463,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa pel servei d'atenció integral a la gent gran d'àmbit rural (SAIAR)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 241
+    }
+   }
   },
   {
    "id": "OF-2025-c75a36",
@@ -297,7 +498,20 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20439305"
+   "fitxa": "https://cido.diba.cat/normativa_local/20439305",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9572
+    }
+   }
   },
   {
    "id": "OF-2026-a8708b",
@@ -316,7 +530,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (14, 20 i 23)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 22
+    }
+   }
   },
   {
    "id": "OF-2026-a8d2ed",
@@ -335,7 +563,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics pels serveis del Servei d'Atenció Integral a les Persones Grans en l'Àmbit Rural (SAIAR)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 54
+    }
+   }
   },
   {
    "id": "OF-2026-c5aa02",
@@ -354,7 +597,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics pel dinar de l'Homenatge a la Vellesa 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 54
+    }
+   }
   },
   {
    "id": "OF-2026-3deeb1",
@@ -373,7 +631,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (14, 20 i 23)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 58
+    }
+   }
   },
   {
    "id": "OF-2026-5aa4e2",
@@ -392,7 +664,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació dels serveis d'intervenció administrativa municipal en les activitats i instal·lacions",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 70
+    }
+   }
   },
   {
    "id": "OF-2026-5b7348",
@@ -411,7 +699,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per la prestació del servei de l'escola bressol municipal / Articles 6 i 8",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 109
+    }
+   }
   },
   {
    "id": "OF-2026-29fbf6",
@@ -430,7 +734,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació dels serveis d'intervenció administrativa municipal en les activitats i instal·lacions",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 113
+    }
+   }
   },
   {
    "id": "OF-2026-7291b5",
@@ -449,7 +769,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per la prestació del servei de l'escola bressol municipal / Articles 6 i 8",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 144
+    }
+   }
   },
   {
    "id": "OF-2026-7cd213",
@@ -468,7 +804,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxes per la utilització privativa i aprofitaments especials del domini públic local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 163
+    }
+   }
   },
   {
    "id": "OF-2026-363de3",
@@ -487,7 +840,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxes per la utilització privativa i aprofitaments especials del domini públic local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 199
+    }
+   }
   },
   {
    "id": "OF-2026-d11db1",
@@ -506,7 +876,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 197
+    }
+   }
   },
   {
    "id": "OF-2026-91faf8",
@@ -525,7 +911,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment del valors dels terrenys de naturalesa urbana (IIVTNU)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
   },
   {
    "id": "OF-2026-1dfc48",
@@ -544,7 +946,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
   }
  ]
 }

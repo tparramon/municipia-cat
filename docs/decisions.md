@@ -1510,3 +1510,61 @@ cap usuari final no el pot fer servir.
 **Què no s'ha tocat.** Les decisions anteriors que parlen del MCP (37 i altres)
 expliquen el que es va fer en el seu moment i no es reescriuen. El paquet
 `@municipia/mcp`, `npm run mcp` i el job de CI continuen igual.
+
+## 59. Ordenances fiscals: catàleg canònic, classificació versionada i vista estandarditzada
+
+**El problema.** Les ordenances fiscals són el document que més vegades es
+demana («quines ordenances té aquest ajuntament?», «qui té IBI?», «què li falta
+a Balenyà?») i eren justament on hi havia menys estructura comuna. Cada
+municipi les publica com vol —un dataset anual amb posicions `OF-01`…, PDFs al
+web municipal, anuncis del BOP, o res— i els documents de les quatre fonts
+(`ordenances-fiscals`, `pagina-portal`, `pagina-web`, `pagina-sede`) no tenien
+cap camp que digués de quina ordenança parlaven. La resposta depenia de llegir
+títols i endevinar; no hi havia ni una vista igual a tots els municipis ni una
+manera de comparar-los.
+
+**Decisió.**
+
+1. **Un catàleg canònic versionat** (`cataleg/ooff.yaml`, issue #75): els codis
+   que importen (IBI, IAE, IVTM, ICIO, IIVTNU, IEET, CE, OGGIR i les taxes i
+   preus públics amb entitat pròpia), amb naturalesa, família, obligatorietat,
+   base legal verificada al TRLRHL i expressions regulars d'`alias`/`exclou`.
+   Els calaixos de sastre porten `generic: true` i no compten com a resposta
+   específica.
+2. **Un classificador determinista i compartit.** Les regles viuen al catàleg;
+   el motor és `classifica.py` a `municipia-cat-ops` i el seu mirall
+   `scripts/lib/ooff-classifica.mjs` aquí. Un joc d'or de 300 títols
+   estratificats de les quatre fonts (`tests/fixtures/ooff-or.json`) fixa els
+   llindars (precisió ≥95 %, cobertura ≥85 %) i es comprova als dos
+   repositoris. El classificador desempata per la paraula de naturalesa del
+   títol, resol les ordenances enllaçades per claus, i salta els resums de
+   paquets («4 ordenances sobre impostos, 7 sobre taxes…»), que no diuen cap
+   ordenança concreta.
+3. **La classificació es desa a l'índex, no al text.** Cada entrada de
+   `_index.json` porta `classificacio {codis, metode, versio_cataleg,
+   confianca, fase, exercici, modificacio, butlleti}`. Així la vista no ha de
+   classificar a cada build, els `.md` continuen sent transcripció fidel i el
+   procés de refactorització és explícit: es puja `versio`, es passa
+   `npm run classifica` (`--tots`) sobre tot el corpus i el test
+   `tests/ooff-classificacio-dades.test.js` falla si queda qualque índex amb la
+   versió vella. Aquest és el model que també caldrà per a les altres seccions
+   (issue #77).
+4. **Vista estandarditzada i matriu** (issue #76). `indexa-web` tradueix la
+   classificació a `seccio.ooff`: per a cada municipi, una fila per codi del
+   catàleg amb estat (`publicada`, `dins-anunci`, `nomes-modificacio`,
+   `no-publicada`) i els documents; el registre antic de Balenyà (37 posicions)
+   es conserva sencer al costat i es pot verificar. La mateixa passada genera
+   `web/public/dades/ooff-matriu.json` (INE → codis publicats; ~13 KB) i
+   `ooff-cataleg.json`; la ruta `/ordenances-fiscals` (`Matriu.vue`) permet
+   cercar per municipi, comarca o ordenança.
+
+**Què s'ha descartat.** Classificar a la vista (repetiria la feina a cada build
+i no deixaria rastre de la versió del catàleg), desar la classificació dins
+dels `.md` (barreja text i metadades derivades), i posar a la matriu els codis
+genèrics (inflaria la cobertura amb «altres taxes» sense dir res).
+
+**Conseqüències.** El catàleg i el classificador són el punt on s'afegeixen
+regles noves quan aparegui un cas; no es toca la vista per fer-ho. Els tests
+dels dos repositoris han de passar abans de fusionar un canvi de catàleg, i el
+workflow d'ingesta continua classificant en escriure cada índex gràcies a
+`classifica_index`.

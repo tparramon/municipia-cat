@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 22 sobre taxes, l'Ordenança general de preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2024-7b9d42",
@@ -69,7 +83,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, Regulació General de Preus Públics Municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2024-39dfcd",
@@ -88,7 +118,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu del públic del Parc de Nadal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2024-363b59",
@@ -107,7 +150,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 22 sobre taxes, l'Ordenança general de preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
   },
   {
    "id": "OF-2025-2805f2",
@@ -126,7 +183,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm 31, de Regulació general de Preus Públics — Punt 2, preus públics del Teatre, 1er semestre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 35
+    }
+   }
   },
   {
    "id": "OF-2025-35dea5",
@@ -145,7 +218,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la venda d'entrades per la representació de \"Fent Camí. Hoy va a ser un gran día\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 59
+    }
+   }
   },
   {
    "id": "OF-2025-4be08c",
@@ -164,7 +252,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per la venda de llibres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 84
+    }
+   }
   },
   {
    "id": "OF-2025-b8406c",
@@ -183,7 +286,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 18, taxa per aprofitament de llocs de venda i resta de dependències del mercat municipal cobert",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 93
+    }
+   }
   },
   {
    "id": "OF-2025-0d60c3",
@@ -202,7 +320,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 31/12/2024 / OF núm. 13, taxa per al subministrament municipal d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 126
+    }
+   }
   },
   {
    "id": "OF-2025-f5e3ff",
@@ -221,7 +354,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per aprofitament de llocs de venda i resta de dependències del mercat municipal cobert",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 136
+    }
+   }
   },
   {
    "id": "OF-2025-d0c041",
@@ -240,7 +389,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics pels espectacles del teatre, 2n semestre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 160
+    }
+   }
   },
   {
    "id": "OF-2025-f4f05c",
@@ -259,7 +423,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics pels espectacles del teatre, campanya \"Per Nadal regala Teatre\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2025-2091b1",
@@ -278,7 +457,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa del servei de tractament de residus prestats pel centre de tractament de residus municipals i pel dipòsit controlat de residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
   },
   {
    "id": "OF-2025-587810",
@@ -297,7 +492,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic, llibre \"Compromís, cultura i opinió\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 228
+    }
+   }
   },
   {
    "id": "OF-2025-71b746",
@@ -316,7 +526,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 234
+    }
+   }
   },
   {
    "id": "OF-2025-0319f8",
@@ -335,7 +560,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa del servei de tractament de residus prestats pel centre de tractament de residus municipals i pel dipòsit controlat de residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2026-8f1174",
@@ -354,7 +595,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels espectacles del teatre, 1r semestre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 13
+    }
+   }
   },
   {
    "id": "OF-2026-1e810c",
@@ -373,7 +629,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per les entrades de l'obra de teatre Ai, la IA. Viva México a càrrec del grup de teatre Jubil",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 21
+    }
+   }
   },
   {
    "id": "OF-2026-0ad20a",
@@ -392,7 +663,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels espectacles del teatre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 55
+    }
+   }
   },
   {
    "id": "OF-2026-a77517",
@@ -411,7 +697,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, entrades del cicle de concerts de primavera-estiu 2026 a l'amfiteatre dels Jardins de Santa Clotilde",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 67
+    }
+   }
   },
   {
    "id": "OF-2026-365dea",
@@ -430,7 +731,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per l'estacionament de vehicles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 132
+    }
+   }
   },
   {
    "id": "OF-2026-6ea46b",
@@ -449,7 +766,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel teatre, 2n semestre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 171
+    }
+   }
   },
   {
    "id": "OF-2026-f45db7",
@@ -468,7 +800,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per l'estacionament de vehicles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
   },
   {
    "id": "OF-2026-e67e1e",
@@ -487,7 +835,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics per la sortida a la fira de manualitats creativa de Barcelona",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 199
+    }
+   }
   },
   {
    "id": "OF-2026-51bc8c",
@@ -506,7 +869,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 11 sobre taxes, l'Ordenança general de preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 208
+    }
+   }
   }
  ]
 }

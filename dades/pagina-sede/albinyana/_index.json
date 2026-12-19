@@ -983,7 +983,17 @@
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28e2d1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28e2d1.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2027,
+    "detall": "CALENDARI TRIBUTS 2027"
+   }
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--27a20a",
@@ -1850,7 +1860,15 @@
    "node": "sede",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "detall": "CALENDARI TRIBUTS 2026"
+   }
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a2a404",
@@ -2429,7 +2447,14 @@
    "sha256": "78c0846e0acfd596cb816f854a88e1e4a96a8395b69f3fba8c9101ce21415bca",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c66a5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c66a5.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "TEXT INICIALMENT APROVAT DEL REGLAMENT DEL REGISTRE MUNICIPAL D'ENTITATS I ASSOCIACIONS VEÏNALS D'ALBINYANA"
+   }
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--020cfd",
@@ -2468,7 +2493,18 @@
    "sha256": "1b78ec26205786ec5881f3f2d8334dab5d8b179a0b1c9ba0464c10ca65f218f6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc2f24.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc2f24.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Certificat d'acord “7-. APROVAR PROVISIONALMENT, SI S'ESCAU, MODIFICACIÓ DE L' ORDENANÇA FISCAL DE LA TAXA LLICÈNCIES URBANÍSTIQUES. (EXPEDIENT 1396/20)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b663f",
@@ -2487,7 +2523,18 @@
    "sha256": "b51c327242298e813b58c00aa8735fa8a94ae642f23d012fe9f0b62ef7562dea",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b663f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b663f.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2022,
+    "fase": "inicial",
+    "detall": "Certificat d'acord «3. APROVACIÓ PROVISIONAL, SI S’ESCAU DE LA NOVA ORDENANÇA FISCAL NÚM: 04 REGULADORA DE L’IMPOST D’ACTIVITATS ECONÒMIQUES PER ADAPTAR-LA ALS CANVIS LEGALS (EXPEDIENT 100/2022)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fac5f",
@@ -2506,7 +2553,18 @@
    "sha256": "567f603f5d79fe8e5562bb01ecdf2d2f13b96ba5dba4f16daf75ef400c3975e0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fac5f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fac5f.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2022,
+    "fase": "derogacio",
+    "detall": "Certificat d'acord «2 APROVACIÓ PROVISIONAL, SI S’ESCAU, DEROGACIÓ DE L'ORDENANÇA FISCAL NÚM: 04 REGULADORA DE L'IMPOST D’ACTIVITATS ECONÒMIQUES PER ADAPTAR-LA ALS CANVIS LEGALS (EXPEDIENT 96/2022)."
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78346f",
@@ -2525,7 +2583,18 @@
    "sha256": "de1f6d4f5b2b69ac4a5878eef67d6c3e6d9a1599e832d849cae07f8aea422d79",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78346f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78346f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2022,
+    "fase": "inicial",
+    "detall": "Certificat d'acord «8.-APROVACIÓ INICIAL, SI S’ESCAU, ORDENANÇA FISCAL REGULADORA PER TAXA DRETS D’ EXÀMENS. (EXPEDIENT 373/2022)."
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04ae4f",
@@ -2544,7 +2613,19 @@
    "sha256": "ae25b6d970d25963e0cbfe3f5257f0ce50302bcb187a92a7c9e7f0d31f2e0eae",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04ae4f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04ae4f.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2022,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Certificat d'acord «9-. APROVACIÓ SI S’ESCAU, MODIFICACIÓ ORDENANÇA FISCAL REGULADORA DE LA TAXA PER ASSISTÈNCIA I ESTADA A LA LLAR D’INFANTS (EXPEDIENT 1639/2022)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d029db",
@@ -2563,7 +2644,16 @@
    "sha256": "b335130cdabc927e6bc92a977d9da3d719b2d853d703f2ed3cd8e118bca5e8c0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d029db.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d029db.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "TEXT INICIALMENT APROVAT DE L'ORDENANÇA GENERAL DE SUBVENCIONS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa1a45",
@@ -2582,7 +2672,16 @@
    "sha256": "9efa29bdf69a5b2d898acf95cf2dd4e870f101eba408db6090c491d1344a7236",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa1a45.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa1a45.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE L'IMPOST SOBRE L'INCREMENT DEL VALOR DELS TERRENYS DE NATURALESA URBANA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--651046",
@@ -2602,7 +2701,16 @@
    "format": "pdf",
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--651046.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--651046.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "ORDENANÇA FISCAL REGULADROA PER LA TAXA DE PRSTACIÓ DEL SERVEI DE MENJADOR ESCOLAR"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5df7b5",
@@ -2621,7 +2729,16 @@
    "sha256": "5e36ba65fcf9cf7e52124250a15c7822250a715900fe087ff9e90ff6494bc38e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5df7b5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5df7b5.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA LLICÈNCIES URBANÍSTIQUES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1086e0",
@@ -2640,7 +2757,16 @@
    "sha256": "65b8f085410a1c97952cb7bdcfd8ad7d89090bd8534c76da3d73719910f76001",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1086e0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1086e0.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA REGULADORA DE L’IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES (TEXT CONSOLIDAT)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c7cb3",
@@ -2659,7 +2785,16 @@
    "sha256": "24229050725bc7adf3fb19fd627285d2cbf5f5715a44cc835877e2a02ede2d4e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c7cb3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c7cb3.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER DRETS D'EXAMEN"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0ddc5",
@@ -2678,7 +2813,16 @@
    "sha256": "437f3bfc64e301286b10ad71c9b9883d964c3798d6187e4b55126ea94adfbabc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0ddc5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0ddc5.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENAÇA FISCAL REGULADORA DE LA TAXA D'ASSISTÈNCIA I ESTADA A LA LLAR D'INFANTS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ba71e",
@@ -2698,7 +2842,16 @@
    "format": "pdf",
    "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ba71e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ba71e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PEL CLAVEGUERAM"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9369f8",
@@ -2717,7 +2870,16 @@
    "sha256": "04504f572d79f89402764a6f03acb46996f3bfe169f4571324f02850d8dd1df5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9369f8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9369f8.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL NUMERO 04 REGULADORA DE L'IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--727b63",
@@ -2737,7 +2899,16 @@
    "format": "pdf",
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--727b63.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--727b63.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL REGULADORA TAXA PER L'EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f9f12",
@@ -2757,7 +2928,16 @@
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f9f12.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f9f12.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA DE PRESTACIÓ DEL SERVEI DE TRANSPORT"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88e5a7",
@@ -2777,7 +2957,16 @@
    "format": "pdf",
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88e5a7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88e5a7.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL, INSTAL.LACIONS ESPORTIVES I ALTRES SERVEIS ANÀLEGS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--162108",
@@ -2797,7 +2986,16 @@
    "format": "pdf",
    "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--162108.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--162108.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANCES REGULADORA DE L'IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20967c",
@@ -2817,7 +3015,16 @@
    "format": "pdf",
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20967c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20967c.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE LA TAXA DEL CEMENTIRI LOCAL, CONDUCCIÓ DE CADÀVERS I ALTRES SERVEIS FÚNEBRES DE CARACTER LOCAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b12617",
@@ -2836,7 +3043,18 @@
    "sha256": "80afa310a7e5c4fb74905838d82971115639fa4d47c143f29000311fab0c23a5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b12617.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b12617.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "ANUNCI D’APROVACIÓ DEFINITIVA DE MODIFICACIÓ D’ORDENANÇA FISCAL IMPOST SOBRE BÉNS IMMOBLES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4020c3",
@@ -2855,7 +3073,16 @@
    "sha256": "56356b49cfe3334948f0e8ad7a88d2a415e6238ad26a27b0f77e68206bbc8ea0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4020c3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4020c3.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TEXT ÍNTEGRE DE L'ORDENANÇA FISCAL NÚM. 5 REGULADORA DE L'IMPOST SOBRE BÉNS IMMOBLES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb70f8",
@@ -2874,7 +3101,16 @@
    "sha256": "f66554f4d18f98e5e30957ecf17f01edba8505e3cb7d93c1f52584dbbd2e7e5c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb70f8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb70f8.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "TEXT ÍNTEGRE DE L'ORDENANÇA FISCAL NÚM. 17 REGULADORA DE LA TAXA PER RECOLLIDA D'ESCOMBRARIES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d88db",
@@ -2893,7 +3129,16 @@
    "sha256": "bd513d079e1a84b66a2db59d46d904aacd6919703a2bb36865b84fcc5545b4f0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d88db.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d88db.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL NÚM. 5 REGULADORA DE L'IMPOST SOBRE BÉNS IMMOBLES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d76fb5",
@@ -2913,7 +3158,16 @@
    "format": "pdf",
    "avisos": "15 de 15 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d76fb5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d76fb5.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL REGULADORA DE LES CONTRIBUCIONS ESPECIALS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--576f00",
@@ -2933,7 +3187,16 @@
    "format": "pdf",
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--576f00.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--576f00.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA REGULADORA DE LES TAXES PER A LA TRAMITACIÓ I L'ATORGAMENT DE LA LLICÈNCIA DE LES ACTIVITATS SOTMESES AL RÈGIM D'INTERVENCIÓ INTEGRAL DE L'ADMINISTRACIÓ AMBIENTAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2fcac2",

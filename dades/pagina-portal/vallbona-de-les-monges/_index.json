@@ -2780,7 +2780,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF18_IAE"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0c6fc",
@@ -2794,7 +2803,14 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF15_VEHICLES_VIA_PUBLICA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d6267",
@@ -2808,7 +2824,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//12_PREUS_PUBLICS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b394cf",
@@ -2822,7 +2847,14 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF11_DOMINI_PUBLIC"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--073718",
@@ -2836,7 +2868,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//10_TAXA_DOCUMENTS_ADMINISTRATIUS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ee71ed",
@@ -2850,7 +2891,14 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF9_AIGUA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e98bd",
@@ -2864,7 +2912,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//8_TAXA_SERVEI_RECOLLIDA_D_ESCOMBRARIES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8fceaf",
@@ -2878,7 +2935,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//7_TAXA_PRESTACI__SERVEI_CEMENTIRI_LOCAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61f622",
@@ -2892,7 +2958,14 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//Serveis_Urban_stics_Vigents"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e6fff",
@@ -2906,7 +2979,14 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF5_ESPECIALS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--94d859",
@@ -2920,7 +3000,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF4_IVTNU"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba560e",
@@ -2934,7 +3023,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//icio_3"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ba6ad",
@@ -2948,7 +3046,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF2_IVTM"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e7ef1",
@@ -2962,7 +3069,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
+   "motiu": "HTTPError: HTTP Error 404: Not Found",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "http://vallbonadelesmonges.cat/fotos/vallbona//OF1_IBI"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--571bfe",

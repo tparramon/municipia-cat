@@ -250,7 +250,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a606e.md",
    "data": "2026",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2026/ORDEN_GESTIO_LIQUIDACIO_INSPECCIO_I_RECAPTACIO.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2026/ORDEN_GESTIO_LIQUIDACIO_INSPECCIO_I_RECAPTACIO.doc",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Document Word OF_GESTIO LIQUIDACIO INSPECCIO I RECAPTACIO"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0f8fd",
@@ -266,7 +275,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0f8fd.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F01_IMPOST_BENS_IMMOBLES.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F01_IMPOST_BENS_IMMOBLES.doc",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF01_IMPOST BENS IMMOBLES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adf14e",
@@ -282,7 +300,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adf14e.md",
    "data": "2026",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2026/ORDEN_F02_IMPOST_SOBRE_ACTIVITATS_ECONOMIQUES.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2026/ORDEN_F02_IMPOST_SOBRE_ACTIVITATS_ECONOMIQUES.doc",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF02_IMPOST SOBRE ACTIVITATS ECONOMIQUES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75e21a",
@@ -298,7 +325,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75e21a.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F03_IMPOST_SOBRE_VEHICLES_TRACCIO_MECANICA.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F03_IMPOST_SOBRE_VEHICLES_TRACCIO_MECANICA.doc",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF03_IMPOST SOBRE VEHICLES TRACCIO MECANICA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e814c",
@@ -314,7 +350,17 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e814c.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F04_IMPOST_INCRMENT_VALOR_TERRENYS_URBANS.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F04_IMPOST_INCRMENT_VALOR_TERRENYS_URBANS.doc",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Document Word OF04_IMPOST INCRMENT VALOR TERRENYS URBANS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21d404",
@@ -330,7 +376,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21d404.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F05_IMPOST_CONSTRUCCIONS_OBRES.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F05_IMPOST_CONSTRUCCIONS_OBRES.doc",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Document Word OF05_IMPOST CONSTRUCCIONS OBRES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31e400",
@@ -345,7 +400,16 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31e400.md",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/OF07_TAXA_APROFITAMENTS_ESPECIALS.pdf"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/OF07_TAXA_APROFITAMENTS_ESPECIALS.pdf",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "OF07_TAXA APROFITAMENTS ESPECIALS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c85bd2",
@@ -361,7 +425,17 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c85bd2.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F11_TAXA_OCUPACIO_TERRENYS.DOCX"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F11_TAXA_OCUPACIO_TERRENYS.DOCX",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "Document Word OF11_TAXA OCUPACIO TERRENYS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fabc32",
@@ -377,7 +451,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fabc32.md",
    "data": "2024",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F13_TAXA_PARADES_04012024.DOCX"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F13_TAXA_PARADES_04012024.DOCX",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF13_TAXA PARADES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc5399",
@@ -393,7 +476,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc5399.md",
    "data": "2024",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F16_TAXA_EXPEDICIO_DOCUMENTS_04012024.DOCX"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F16_TAXA_EXPEDICIO_DOCUMENTS_04012024.DOCX",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF16_TAXA EXPEDICIO DOCUMENTS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--accfdf",
@@ -409,7 +501,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--accfdf.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F20_TAXA_LLICENCIES_URBANISTIQUES.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F20_TAXA_LLICENCIES_URBANISTIQUES.doc",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF20_TAXA LLICENCIES URBANISTIQUES"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b42ec",
@@ -425,7 +526,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b42ec.md",
    "data": "2024",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F21_TAXA_ACTIVITATS_04012024.DOCX"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F21_TAXA_ACTIVITATS_04012024.DOCX",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF21_TAXA ACTIVITATS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8fb8a",
@@ -441,7 +551,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8fb8a.md",
    "data": "2024",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F24_TAXA_ESCOLA_BRESSOL_TELECENTRE_I_LUDOTECA_04012024.DOCX"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F24_TAXA_ESCOLA_BRESSOL_TELECENTRE_I_LUDOTECA_04012024.DOCX",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF24_TAXA ESCOLA BRESSOL, TELECENTRE I LUDOTECA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a05195",
@@ -457,7 +576,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a05195.md",
    "data": "2024",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F25_TAXA_PISCINA_04012024.DOCX"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F25_TAXA_PISCINA_04012024.DOCX",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF25_TAXA PISCINA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b70a8f",
@@ -473,7 +601,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b70a8f.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F26_TAXA_CEMENTIRI.DOCX"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F26_TAXA_CEMENTIRI.DOCX",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF26_TAXA CEMENTIRI"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8421f4",
@@ -489,7 +626,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8421f4.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F27_TAXA_CLAVEGUERAM.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F27_TAXA_CLAVEGUERAM.doc",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF27_TAXA CLAVEGUERAM"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed0e21",
@@ -505,7 +651,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed0e21.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F28_TAXA_RESIDUS.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F28_TAXA_RESIDUS.doc",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF28_TAXA RESIDUS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--009167",
@@ -521,7 +676,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--009167.md",
    "data": "2027",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F31_PREU_PUBLIC_LLOGUER_LOCAL_MATERIAL.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F31_PREU_PUBLIC_LLOGUER_LOCAL_MATERIAL.doc",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word OF31_TAXA LLOGUER LOCAL MATERIAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf84ad",
@@ -536,7 +700,16 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf84ad.md",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/OF34_TAXA_INSPECCIO_ESTABLIMENTS_VENDA_CARN_FRESCA.pdf"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/OF34_TAXA_INSPECCIO_ESTABLIMENTS_VENDA_CARN_FRESCA.pdf",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "OF34_TAXA INSPECCIO ESTABLIMENTS VENDA CARN FRESCA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2ed5f",
@@ -552,7 +725,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2ed5f.md",
    "data": "2024",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_AIGUA_21032024.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_AIGUA_21032024.doc",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Document Word O41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_SERVEI_AIGUA"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--441bb4",
@@ -568,7 +750,16 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--441bb4.md",
    "data": "2025",
-   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2025/ORDEN_F50_PREU_PUBLIC_PUNT_RECARREGA_VEHICLES_ELECTRICS_12032025.doc"
+   "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2025/ORDEN_F50_PREU_PUBLIC_PUNT_RECARREGA_VEHICLES_ELECTRICS_12032025.doc",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Document Word ORDEN_F50_PREU PUBLIC PUNT RECARREGA VEHICLES ELECTRICS"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6e68f3",

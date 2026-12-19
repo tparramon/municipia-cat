@@ -50,7 +50,20 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18333332"
+   "fitxa": "https://cido.diba.cat/normativa_local/18333332",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-d20d7b",
@@ -69,7 +82,21 @@
    "finestra": null,
    "pagines_text": 166,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18333332"
+   "fitxa": "https://cido.diba.cat/normativa_local/18333332",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 12 sobre taxes, 1 sobre preus púbics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-d09261",
@@ -88,7 +115,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18333332"
+   "fitxa": "https://cido.diba.cat/normativa_local/18333332",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-d0a5ad",
@@ -107,7 +150,23 @@
    "finestra": null,
    "pagines_text": 166,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18333332"
+   "fitxa": "https://cido.diba.cat/normativa_local/18333332",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-bd631f",
@@ -126,7 +185,20 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20547461"
+   "fitxa": "https://cido.diba.cat/normativa_local/20547461",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-478cf5",
@@ -145,7 +217,22 @@
    "finestra": null,
    "pagines_text": 167,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20547461"
+   "fitxa": "https://cido.diba.cat/normativa_local/20547461",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-ac4d8e",
@@ -164,7 +251,20 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22413931"
+   "fitxa": "https://cido.diba.cat/normativa_local/22413931",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   }
  ]
 }
