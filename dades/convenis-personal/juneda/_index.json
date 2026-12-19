@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25119",
+  "nom": "Juneda",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.juneda.cat",
+  "slug_portal": "juneda"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/juneda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 41,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2009-e17bf7",
+   "titol": "Ajuntament de Juneda, personal funcionari i laboral",
+   "data": "2009-05-22",
+   "url": "https://cido.diba.cat/convenis_collectius/14753",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_04_20090409_09065014.pdf",
+   "fitxer": "documents/CV-2009-e17bf7.md",
+   "pagines": 19,
+   "paraules": 10231,
+   "sha256": "b646db2adcdaabb4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2008-cc740b",
+   "titol": "Patronat municipal assistencial residència d'avis de Juneda",
+   "data": "2008-11-20",
+   "url": "https://cido.diba.cat/convenis_collectius/14439",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_11_20081120_08294130.pdf",
+   "fitxer": "documents/CV-2008-cc740b.md",
+   "pagines": 22,
+   "paraules": 10505,
+   "sha256": "e7eaa5b060bd0f12",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
