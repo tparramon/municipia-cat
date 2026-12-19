@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43060",
+  "nom": "Flix",
+  "comarca": "Ribera d'Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www.flix.cat",
+  "slug_portal": "flix"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/flix/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2014-f430c5",
+   "titol": "Ajuntament de Flix, personal laboral",
+   "data": "2014-05-31",
+   "url": "https://cido.diba.cat/convenis_collectius/13049",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_07_20070716_DOGC_20070716_107_115.pdf",
+   "fitxer": "documents/CV-2014-f430c5.md",
+   "pagines": 9,
+   "paraules": 12027,
+   "sha256": "6fa3d8857df4ba86",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2014-1a48bf",
+   "titol": "Ajuntament de Flix, personal funcionari",
+   "data": "2014-05-31",
+   "url": "https://cido.diba.cat/convenis_collectius/12936",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_06_20070613_DOGC_20070613_023_030.pdf",
+   "fitxer": "documents/CV-2014-1a48bf.md",
+   "pagines": 8,
+   "paraules": 10625,
+   "sha256": "9f98fa9dbc35eacd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
