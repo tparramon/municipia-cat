@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43055",
+  "nom": "Falset",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://www.falset.org",
+  "slug_portal": "falset"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/falset/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 21,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2024-2ff823",
+   "titol": "Ajuntament de Falset, personal laboral",
+   "data": "2024-09-17",
+   "url": "https://cido.diba.cat/convenis_collectius/1369",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_06_20000602_DOGC_20000602_020_025.pdf",
+   "fitxer": "documents/CV-2024-2ff823.md",
+   "pagines": 6,
+   "paraules": 7393,
+   "sha256": "2db4395c14c4c22d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2024-649b5c",
+   "titol": "Ajuntament de Falset, personal funcionari",
+   "data": "2024-09-17",
+   "url": "https://cido.diba.cat/convenis_collectius/14247",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_08_20080821_08203026.pdf",
+   "fitxer": "documents/CV-2024-649b5c.md",
+   "pagines": 15,
+   "paraules": 7271,
+   "sha256": "00d6f4995f2396bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
