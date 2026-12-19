@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43094",
+  "nom": "Móra la Nova",
+  "comarca": "Ribera d'Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www.moralanova.cat",
+  "slug_portal": "moralanova"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/moralanova/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2024-ca8c69",
+   "titol": "Ajuntament de Móra la Nova, personal funcionari",
+   "data": "2024-02-15",
+   "url": "https://cido.diba.cat/convenis_collectius/9226634",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2021-0a53ee",
+   "titol": "Ajuntament de Móra la Nova, personal laboral",
+   "data": "2021-09-30",
+   "url": "https://cido.diba.cat/convenis_collectius/799",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_12_20001204_DOGC_20001204_009_014.pdf",
+   "fitxer": "documents/CV-2021-0a53ee.md",
+   "pagines": 6,
+   "paraules": 7162,
+   "sha256": "aadc6d420104e830",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
