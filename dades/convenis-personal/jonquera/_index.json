@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17086",
+  "nom": "Jonquera",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.lajonquera.cat",
+  "slug_portal": "lajonquera"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lajonquera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 32,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2011-ca4c7b",
+   "titol": "Ajuntament de La Jonquera, empleats públics",
+   "data": "2011-04-11",
+   "url": "https://cido.diba.cat/convenis_collectius/16522",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2011_04_20110411_BOPG_20110411_008_031.pdf",
+   "fitxer": "documents/CV-2011-ca4c7b.md",
+   "pagines": 24,
+   "paraules": 9890,
+   "sha256": "ac44ca706eb16700",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2006-c90a57",
+   "titol": "Ajuntament de la Jonquera, personal laboral",
+   "data": "2006-11-10",
+   "url": "https://cido.diba.cat/convenis_collectius/10088",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_06_20040617_DOGC_20040617_041_045.pdf",
+   "fitxer": "documents/CV-2006-c90a57.md",
+   "pagines": 5,
+   "paraules": 6207,
+   "sha256": "6464b872e9509ca1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2006-6f7a46",
+   "titol": "Ajuntament de la Jonquera, personal funcionari",
+   "data": "2006-11-09",
+   "url": "https://cido.diba.cat/convenis_collectius/8728",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_01_20030131_DOGC_20030131_017_019.pdf",
+   "fitxer": "documents/CV-2006-6f7a46.md",
+   "pagines": 3,
+   "paraules": 3901,
+   "sha256": "ce81beb628cf5898",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
