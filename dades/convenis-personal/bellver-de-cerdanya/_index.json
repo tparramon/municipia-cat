@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25051",
+  "nom": "Bellver de Cerdanya",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "http://www.bellver.cat",
+  "slug_portal": "bellverdecerdanya"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/bellverdecerdanya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2026-6199d2",
+   "titol": "Ajuntament de Bellver de Cerdanya, empleats públics",
+   "data": "2026-11-26",
+   "url": "https://cido.diba.cat/convenis_collectius/22565525",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/227/202622709905.pdf",
+   "fitxer": "documents/CV-2026-6199d2.md",
+   "pagines": 2,
+   "paraules": 754,
+   "sha256": "1eaa364501817526",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
