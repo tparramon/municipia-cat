@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08042",
+  "nom": "Cànoves i Samalús",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.canovesisamalus.cat",
+  "slug_portal": "canovesisamalus"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/canovesisamalus/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 40,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2017-6407f6",
+   "titol": "Ajuntament de Cànoves i Samalús, empleats públics",
+   "data": "2017-02-14",
+   "url": "https://cido.diba.cat/convenis_collectius/6843381",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/062017000031.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
+   "fitxer": "documents/CV-2017-6407f6.md",
+   "pagines": 29,
+   "paraules": 15971,
+   "sha256": "5f6541b981f0942f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-fcfd55",
+   "titol": "Ajuntament de Cànoves i Salamús, personal funcionari",
+   "data": "2007-08-20",
+   "url": "https://cido.diba.cat/convenis_collectius/13199",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070820_DOGC_20070820_005_015.pdf",
+   "fitxer": "documents/CV-2007-fcfd55.md",
+   "pagines": 11,
+   "paraules": 15324,
+   "sha256": "5843eb2109f924be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

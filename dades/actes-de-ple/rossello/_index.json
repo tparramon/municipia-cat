@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25189",
+  "nom": "Rosselló",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.rossello.cat",
+  "slug_portal": "rossello"
+ },
+ "font": {
+  "datasets": [
+   "agn-ag-actes-de-ple"
+  ],
+  "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+  "portal": "https://seu-e.cat/ca/web/rossello/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 16,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "AP-2019-782269",
+   "titol": "Acta del Ple extraordinària del 15 de juny de 2019",
+   "data": "2019-06-15",
+   "url": "https://media.seu-e.cat/acteca/2518980001/2019/5b0179f7-5f67-451e-808f-54cb8181e345/SESSI%d3%20P%daBLICA%20DE%20CONSTITUCI%d3%20DEL%20NOU%20AJUNTAMENT%2015062019%20ESBORRANY.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2518980001/2019/5b0179f7-5f67-451e-808f-54cb8181e345/SESSI%d3%20P%daBLICA%20DE%20CONSTITUCI%d3%20DEL%20NOU%20AJUNTAMENT%2015062019%20ESBORRANY.pdf",
+   "fitxer": "documents/AP-2019-782269.md",
+   "pagines": 7,
+   "paraules": 2549,
+   "sha256": "538f8b80e90a4bc6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-d34da6",
+   "titol": "Acta del Ple extraordinària del 12 de juny de 2019",
+   "data": "2019-06-12",
+   "url": "https://media.seu-e.cat/acteca/2518980001/2019/6f7be2b9-59af-4fe2-ae7f-cff0d9aa0682/ACTA%20DE%20LA%20DARRERA%20SESSI%d3%20DEL%20PLE%20%20DE%2012062019.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2518980001/2019/6f7be2b9-59af-4fe2-ae7f-cff0d9aa0682/ACTA%20DE%20LA%20DARRERA%20SESSI%d3%20DEL%20PLE%20%20DE%2012062019.pdf",
+   "fitxer": "documents/AP-2019-d34da6.md",
+   "pagines": 2,
+   "paraules": 369,
+   "sha256": "ee7dd9de5e751c67",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2011-3f3a9a",
+   "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+   "data": "2011-06-11",
+   "url": "https://media.seu-e.cat/acteca/2518980001/2011/341e010a-dc81-404d-8ce9-c592a730d810/Acta%20sessio%20Constitucio%20Ajuntament.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2518980001/2011/341e010a-dc81-404d-8ce9-c592a730d810/Acta%20sessio%20Constitucio%20Ajuntament.pdf",
+   "fitxer": "documents/AP-2011-3f3a9a.md",
+   "pagines": 7,
+   "paraules": 2596,
+   "sha256": "5cfbe22df9d5265b",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

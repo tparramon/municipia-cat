@@ -39,7 +39,7 @@ Regidora: Maria Teresa Aixalà Solé (JxCAT-JUNTS)
 
 Àmbits d’actuació: Eonomia i Ensenyament
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c2a3a8b7acb6a3afa7acb682a8b7aca7a6a3eca1a3b6) 973 15 00 14 www.juneda.cat
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fb9a918e958f9a969e958fbb918e959e9f9ad5989a8f) 973 15 00 14 www.juneda.cat
 
 Regidor i portaveu de Junts pe Juneda: Josep Mateus Santandreu (JxJ-AM)
 
@@ -47,12 +47,12 @@ Regidor: Eduard Porta Josa (JxJ-AM)
 
 Regidor: Gerard Pallerola Rius (JxJ-AM)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#157f607b61666570677f607b707174557278747c793b767a78)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#741e011a00070411061e011a111015341319151d185a171b19)
 
 Regidora i portaveu de JST: Lluïsa Rosinach Buira (JST)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#513b243f343530223e3c253e25342211363c30383d7f323e3c)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#214b544f444540524e4c554e55445261464c40484d0f424e4c)
 
 Regidor i portaveu de PSC-CP: Joan Pons Farré (PSC-CP)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b8d2cdd6dddcd9cbd7dbd1d9d4d1cbccddcbf8dfd5d9d1d496dbd7d5)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e18b948f848580928e8288808d8892958492a1868c80888dcf828e8c)

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25189",
+  "nom": "Rosselló",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.rossello.cat",
+  "slug_portal": "rossello"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/rossello/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-e6cc6a",
+   "titol": "Conveni de col·laboració interadministrativa entre els ajuntaments d'Aitona, Alguaire, la Granja d'Escarp, Rosselló, Soses, Torrefarrera i Torres de Segre per a la creació i utilització conjunta de borses de treball.",
+   "data": "2024-10-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1569/2024_11_1569_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1569/2024_11_1569_0.pdf",
+   "fitxer": "documents/CVL-2024-e6cc6a.md",
+   "pagines": 5,
+   "paraules": 1548,
+   "sha256": "0e9fcf01d2d3e7c1",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-a95f21",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Rosselló, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Rosselló en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1149/2020_5_1149_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1149/2020_5_1149_0.pdf",
+   "fitxer": "documents/CVL-2020-a95f21.md",
+   "pagines": 8,
+   "paraules": 4222,
+   "sha256": "52965d22a9f31cc2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

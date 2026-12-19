@@ -1,0 +1,535 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8252e6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08032"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1345/2018_11_1345_0.pdf"
+data: "2018"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1345/2018_11_1345_0.pdf"
+pagines: 16
+paraules: 6393
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+i) Diputació HDibaOberta gen
+Ajuntament de $ Caldes d'Estrac
+
+Àrea de Territori i Sostenibilitat ADF
+Oficina Tècnica de Prevenció Municipal Serralada de
+d'Incendis Forestals i Desenvolupament Agrari Montalt
+
+CONVENI TIPUS ENTRE LA DIPUTACIÓ DE BARCELONA, L'AJUNTAMENT DE
+CALDES D'ESTRAC, L'AGRUPACIÓ DE DEFENSA FORESTAL SERRALADA DE
+MONTALT l LA 0òFEDERACIÓ 0òOD'ADF DEL MARESME, PER AL
+DESENVOLUPAMENT DE PROGRAMES TERRITORIALS DEL PLA DE SUPORT
+ALS MUNICIPIS EN MATÈRIA DE PREVENCIÓ D'INCENDIS FORESTALS
+
+I. ENTITATS QUE INTERVENEN
+
+DIPUTACIÓ DE BARCELONA, representada pel vicepresident 1r, Àrea de Territori i
+Sostenibilitat, l'Il-Im. Sr. Dionís Guiteras i Rubio, i facultat d'acord amb la Refosa núm.
+1/2016, sobre nomenaments i delegació de competències i atribucions dels òrgans de
+la Diputació de Barcelona, diferents del Ple, aprovada pel Decret de la Presidència
+núm. 3048/16, de data 14 d'abril de 2016 (publicada al BOPB de 22 d'abril de 2016),
+assistit pel secretari delegat, Sr. Ferran Gonzalo Sànchez, en virtut de les facultats
+conferides pel Decret de la Presidència número 3299/18, de data 13 d'abril de 2018
+(BOPB de 20/04/2018).
+
+AJUNTAMENT DE CALDES D'ESTRAC, representat per l'alcadessa, l'llima. Sra.
+Rosa Pou Baró, assistit/da per la secretària de la Corporació, Sra. Mercè Gobartt
+Vazquez.
+
+AGRUPACIÓ DE DEFENSA FORESTAL SERRALADA DE MONTALT, representada
+pel president, Sr. Josep Bertran Abril.
+
+FEDERACIÓ D'ADF DEL MARESME, representada pel president, Sr. Joan Aldrufeu i
+Orriols, en nom i representació d'aquesta entitat.
+
+ll. ANTECEDENTS I MOTIVACIÓ
+
+De caràcter general.
+
+1. Els incendis forestals són una clara i present realitat del territori del municipis,
+que poden causar greus danys a persones, bens i espais naturals d'aquest.
+
+2. Els Ajuntaments tenen atribuides les competències sobre prevenció i extinció
+d'incendis, així com en matèria de protecció del medi, d'acord amb el que
+preveuen l'art. 40 de la Llei 6/1988, de 30 de març, forestal de Catalunya, l'art.
+25.2, f) de la Llei 7/1985, de 2 d'abril, reguladora de les bases de Règim Local,
+
+<!-- pàgina 2 -->
+
+modificat per la Llei 27/2013, de 27 de desembre, de racionalització i sostenibilitat de l’Administració Local, i l'art. 66.3, lletres c), d) i f) del Text Refós de la Llei municipal i de Règim Local de Catalunya, aprovat per Decret Legislatiu 2/2003, de 28 d'abril i l’art. 84.2, f) de l’Estatut d’Autonomia de Catalunya, aprovat per la Llei Orgànica 6/2006, de 19 de juliol. 
+
+3. Els ens locals, dins l'àmbit de les seves competències, adoptaran les mesures addicionals de prevenció que considerin oportunes d'aplicació a les zones forestals del seu terme municipal segons l’article 13 del Decret 64/1995, de 7 de març, pel qual s'estableixen mesures de prevenció d'incendis forestals. (DOGC 2022 de 10.3.1995). 
+
+4. La Diputació de Barcelona té atribuïdes competències en matèria d'assistència i cooperació jurídica, econòmica i tècnica als municipis, tal i com es preveu a la Llei 7/1985, de 2 d'abril, reguladora de les bases de Règim Local. 
+
+5. Les Agrupacions de Defensa Forestal (en endavant ADF) contemplades a la Llei 6/1988, de 30 de març, Forestal de Catalunya, són entitats privades amb personalitat jurídica pròpia i plena capacitat d’obrar, amb un caràcter eminentment associatiu, i sense ànim de lucre, molt esteses i arrelades en el territori, i que tenen com a objectiu principal la prevenció i la lluita contra els incendis forestals. El principal actiu que aporten les ADF en la prevenció i lluita contra els incendis forestals és el profund coneixement del medi en el qual desenvolupen la seva activitat. 
+
+6. La Federació d’ADF del Maresme és una entitat privada amb personalitat jurídica pròpia i plena capacitat d’obrar, amb un caràcter eminentment associatiu i de representació de les ADF de la comarca, sense ànim de lucre, i que té com a objectiu principal recolzar i complementar les activitats de prevenció i de lluita contra els incendis forestals de les ADF federades. 
+
+7. La Diputació de Barcelona, a través de la seva Oficina Tècnica de Prevenció Municipal d’Incendis Forestals i Desenvolupament Agrari (en endavant, OTPMIFDA) desenvolupa, des de l’any 1987, una línia de suport als municipis en matèria de prevenció d’incendis forestals. 
+
+8. El suport de la Diputació de Barcelona es concreta en la gestió de programes territorials, amb el suport tècnic i l’aportació econòmica corresponents per dur-los a terme en els municipis de la demarcació de Barcelona. 
+
+9. Els programes territorials del Pla de suport als municipis en matèria de prevenció d’incendis forestals són: Programa municipal de Prevenció d’Incendis forestals, Programa d’informació i Vigilància contra Incendis forestals, Programa de Prevenció d’incendis en Urbanitzacions i Programa de Restauració i Millora Forestal. 
+
+10. Els programes tenen l’objecte general de preparar el territori per tal de minimitzar els efectes dels incendis forestals, millorant les infraestructures per accedir amb seguretat i disposar d’aigua, gestionant el bosc mitjançant les Associacions de Propietaris Forestals, fomentant l’ús de la biomassa, protegint les zones urbanes i sensibilitzant i detectant els usos de risc. 
+
+2
+
+<!-- pàgina 3 -->
+
+11. L’any 2014 es va signar un conveni de cooperació i col·laboració entre la Diputació de Barcelona, l’Ajuntament, l’ADF i la Federació per al desenvolupament dels programes territorials del Pla de suport als municipis en matèria de prevenció d’incendis, la vigència del qual va finalitzar el 31 de desembre de 2017. En aquest punt es va constatar l’interès d’Ajuntaments, ADF i Federació per a mantenir el marc de col·laboració establert en l’esmentat conveni. 
+
+12. L’any 2015 es va aprovar la Llei 40/2015, d’1 d’octubre, de Règim Jurídic del Sector Públic, que va entrar en vigor el 2 d’octubre de 2016, i que en la seva Disposició addicional vuitena s’estableix que els convenis subscrits per qualsevol Administració Pública o qualsevol dels seus organismes o entitats vinculats o dependents hauran d’adaptar-se al que preveu aquesta normativa en el termini de tres anys des de l’entrada en vigor d’aquesta Llei. Es vol per tant subscriure un nou conveni, per la finalització de la vigència de l’anterior i per tal d’adaptar-lo a la normativa vigent en matèria de convenis de col·laboració. 
+
+13. El present conveni es centra en els següents programes territorials de prevenció d’incendis forestals: 
+
+   - Programa del pla municipal de Prevenció d’Incendis forestals (en endavant PPI) 
+
+   - Programa d’informació i Vigilància contra Incendis forestals (en endavant PVI) 
+
+14. L’execució dels esmentats programes obliga a desenvolupar un conjunt de procediments tècnics i administratius complexos i llargs, que per el seu volum i especialització fan necessari un suport extern, que complementi la tasca que pot realitzar l’Ajuntament. 
+
+15. Els documents dels programes es redacten i revisen de forma consensuada entre l’Ajuntament, l’ADF, la Diputació de Barcelona i d’altres institucions vinculades a la prevenció dels incendis forestals. Tanmateix, la Diputació de Barcelona i els Ajuntaments donen suport tècnic i econòmic per a la seva execució. 
+
+## **De caràcter específic.** 
+
+## **En relació al Programa del pla Municipal de Prevenció d’Incendis Forestals (PPI)** 
+
+16. El PPI és obligatori per als municipis d’alt risc d’incendis forestals segons la Llei 6/1988, de 30 de març, Forestal de Catalunya. El PPI és el document  bàsic que conté el conjunt de previsions i mesures a prendre per a la millora i conservació de les infraestructures i elements del territori, necessaris per reduir el nombre, la propagació i les conseqüències dels incendis forestals. Aquest pla defineix, fonamentalment, la xarxa viària bàsica municipal per a la prevenció i extinció dels incendis forestals, i la xarxa de punts d’aigua per abastir els equips d’extinció. Aquest pla també recull informació sobre els models de combustible, els equipaments i les infraestructures més vulnerables i els  elements del territori que poden provocar un incendi, a més de determinar les accions que s’han de realitzar per fer operatives les xarxes viàries i de punts d’aigua i per reduir la vulnerabilitat i el perill; en defineix el cost i n’estableix un calendari d’execució. 
+
+3
+
+<!-- pàgina 4 -->
+
+17. Segons l’article 40.3 de la Llei 6/1988, de 30 de març, forestal de Catalunya, els propietaris dels terrenys forestals, les Agrupacions de Defensa Forestal i les entitats locals de les zones d’alt risc d’incendi forestal tenen l’obligació de prendre les mesures adequades per a prevenir els incendis forestals i han de fer pel seu compte els treballs que els pertoquen en la forma, els terminis i les condicions continguts en el pla, amb els ajuts tècnics i econòmics establerts per l’Administració. 
+
+18. Un total de 284 municipis forestals de Barcelona tenen redactat el PPI, que és revisat periòdicament, tot especificant-hi l’aportació econòmica anual que en concreta l’execució. La Diputació, com a entitat supramunicipal, i mitjançant l’OTPMIFDA, és qui coordina el planejament i l’execució de l’esmentat programa territorial. 
+
+19. Les previsions i mesures contingudes en el PPI es duen a terme mitjançant un programa econòmic anual, per a tota la vigència del pla. Aquestes previsions i mesures es presenten mitjançant fitxes descriptives d’actuacions i inversions, i un mapa de l’àmbit territorial del municipi per al PPI. L’esmentat programa conté, de forma prioritzada, el concepte de l’actuació amb el codi de localització, l’amidament, el cost unitari i el cost total d’inversió. 
+
+20. La Diputació de Barcelona dóna suport tècnic a la revisió del PPI als Ajuntaments que en tinguin exhaurida la vigència. 
+
+## **En relació al Programa d’Informació i Vigilància contra incendis forestals (PVI)** 
+
+21. El PVI és un pla de vigilància mòbil amb un reforç especial en els parcs de la província amb una xarxa de punts de guaita. 
+
+22. El PVI té la finalitat bàsica de reduir el nombre d’incendis a través de la sensibilització a la població i minimitzar el seu efecte en cas que es produeixin gràcies a la coordinació amb l’administració forestal, bombers, cos d’agents rurals, i amb la col·laboració d’Ajuntaments, ADF i Federacions. 
+
+23. El PVI combina la informació a la població de la normativa vigent en matèria de prevenció d’incendis, segons el Decret 64/95 de 7 de març, amb la detecció i informació d’infraccions a la reglamentació, i l’avís de les ignicions d’incendis detectades per la seva ràpida extinció. 
+
+24. El PVI és operatiu durant el període de risc d’incendi forestal i es du a terme en 269 municipis de 10 comarques, amb la participació de 118 ADF i 9 Federacions d’ADF de Barcelona, La Diputació, com a entitat supramunicipal, i mitjançant l’OTPMIFDA, és qui coordina el planejament i l’execució de més del 90% del cost de l’esmentat programa territorial. 
+
+25. El Programa Tècnic és l’eina que desenvolupa les directrius i característiques del PVI i recull les especificacions de la campanya pel que fa a planificació, gestió i assignació de mitjans materials i humans. El programa tècnic també inclou el pressupost general de la campanya i els termes en què es finança aquest pressupost. 
+
+4
+
+<!-- pàgina 5 -->
+
+Per tal de consolidar el desenvolupament i l’execució dels esmentats programes territorials, es decideix establir un programa de col·laboració conjunta que es regeix pel present conveni. Aquest conveni serà l’instrument mitjançant el qual es regularà la gestió deIs esmentats programes territorials de prevenció d’incendis. 
+
+Les parts consideren que tots els temes que s’exposen són d'interès comú i que la col·laboració mútua per a desenvolupar-los és valuosa i eficaç. És per això que les parts manifesten que la convergència d’interessos justifica la formalització d’un conveni que estableixi el marc de col·laboració i coordinació que permeti aconseguir resultats positius. 
+
+La minuta del conveni tipus va ser aprovada per dictamen de la Junta de Govern de la Diputació de Barcelona, en sessió ordinària del dia 19 de juliol de 2018. 
+
+En virtut del que precedeix i atès que els objectius esmentats de les parts signants són plenament coincidents amb els objectius, missió i projecte de l’Oficina Tècnica de Prevenció Municipal d’Incendis Forestals i Desenvolupament Agrari, de l’Àrea de Territori i Sostenibilitat de la Diputació de Barcelona, les parts consideren que existeix un interès recíproc per col·laborar conjuntament en el desenvolupament dels programes del Pla de suport als municipis en matèria de prevenció d’incendis forestals. 
+
+Per tot això, les parts, de comú acord, i reconeixent-se plena capacitat per a aquest acte, formalitzen aquest conveni, que es regirà pels següents 
+
+## **PACTES** 
+
+## **<u>Primer.- Objecte del conveni</u>** 
+
+Constitueix l’objecte d’aquest conveni l’establiment del marc de col·laboració entre l’Ajuntament de Caldes d'Estrac (en endavant l’Ajuntament),  l’ADF Serralada de Montalt (en endavant l’ADF), la Federació d’ADF del Maresme (en endavant la Federació), i la Diputació de Barcelona, durant l’any 2018 prorrogable per un any més, per al desenvolupament dels següents programes de Pla de suport als municipis en matèria de prevenció d’incendis forestals: 
+
+- Programa del pla municipal de Prevenció d’Incendis forestals (PPI) 
+
+- Programa d’informació i Vigilància contra Incendis forestals (PVI) 
+
+El Pla de suport es desenvoluparà mitjançant programes anuals d’execució, quan procedeixi. Per a l’any 2018, les actuacions a realitzar, segons els programes anuals d’execució econòmica, s’adjunten com a Annex al present conveni. 
+
+Per al 2019, si s’escau, la Comissió de seguiment del conveni, prevista al pacte cinquè, s’encarregarà de la definició i proposta de les actuacions del programa anual. L’aprovació dels programes anuals que hagi procedit redactar, haurà de ser ratificada pels respectius òrgans de govern de les parts intervinents. 
+
+5
+
+<!-- pàgina 6 -->
+
+## **<u>Segon.- Compromisos de l’Ajuntament</u>** 
+
+## **En relació al PPI** 
+
+- Participar en la revisió del PPI per implementar les modificacions i millores que siguin necessàries. 
+
+- Aprovar el PPI per l’òrgan competent de l’Ajuntament, i trametre’l per a la seva aprovació al Departament d’Agricultura. 
+
+- Participar en la Comissió de seguiment per a l’elaboració de l’annex anual que concreta les actuacions a realitzar i les aportacions de despesa de la Diputació de Barcelona i de l’Ajuntament. 
+
+- Participar en la gestió i direcció del Pla i concretament en la realització i seguiment de les actuacions juntament amb representants de l’ADF, de la Federació i de la Diputació de Barcelona. 
+
+- Donar suport a l’ADF i a la Federació per al compliment dels principis de publicitat, concurrència i integritat i els requeriments derivats de l’aplicació de la Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
+
+- Facilitar suport administratiu i jurídic a l’ADF i a la Federació per als tràmits d’obtenció dels permisos necessaris per part dels titulars de les finques on es realitzaran les actuacions. 
+
+- Realitzar l’aportació econòmica corresponent al percentatge del cost del Pla no coberta per la Diputació de Barcelona, segons el criteri del nombre d’habitants en el municipi a partir de les dades disponibles del darrer padró, i que es representa en la següent taula: 
+
+|**Nombre d’habitants del**<br>**municipi **|**Percentatge a finançar des**<br>**de l’ajuntament**|
+|---|---|
+|Fins a 5.000|5 %|
+|Major de 5.000 i fins a 10.000|10 %|
+|Major de 10.000 i fins a 20.000|15 %|
+|Major de 20.000|20 %|
+
+
+- Transferir al compte corrent de la Federació, un cop rebuda la justificació i emès l’informe favorable, i en un termini màxim de 60 dies des de l’entrada de la documentació justificativa al registre, d’acord amb el que estableix la Llei 15/2010, de 5 de juliol, per la que s’estableixen mesures de lluita contra la morositat en les operacions comercials, l’import corresponent de l’annex aprovat i adjunt al present conveni, quan hagi procedit. Aquest es transferirà segons les previsions del pacte vuitè del conveni. 
+
+- Participar en la comissió de seguiment del conveni i en les reunions i activitats que es convoquin. 
+
+6
+
+<!-- pàgina 7 -->
+
+## **En relació al PVI** 
+
+- Col·laborar en el disseny de la campanya del PVI juntament amb l’ADF, la Federació i l’ OTPMIFDA. 
+
+- Col·laborar en l’execució del PVI d’acord amb els pactes del present conveni i del Programa Tècnic amb la Diputació de Barcelona, la Federació i l’ADF. 
+
+- Aprovar el Programa tècnic anual redactat per l’OTPMIFDA i en col·laboració amb els Ajuntaments, la Federació i l’ADF de la zona. 
+
+- Finançar si s’escau, destinant a l’efecte la quantitat que s’especifica en el Programa Tècnic esmentat anteriorment, les despeses generades en el decurs de la campanya pel consum de combustible dels vehicles de l’operatiu, així com les del seu rentat. 
+
+- Participar en la Comissió de seguiment del conveni i facilitar els espais necessaris per a  les reunions i activitats que es convoquin. 
+
+## **<u>Tercer.- Compromisos de l’ADF i de la Federació d’ADF</u>** 
+
+## **En relació al PPI** 
+
+- Participar en la revisió del PPI per implementar les modificacions i millores que siguin necessàries. 
+
+- Participar en l’elaboració de l’annex anual que concreta les actuacions a realitzar i les aportacions de despesa de la Diputació de Barcelona i de l’Ajuntament. 
+
+- La Federació contractarà les actuacions d’execució del PPI determinades per la Comissió de seguiment. La seva contractació haurà de garantir el compliment dels principis, en particular els de publicitat, concurrència i integritat i els requeriments derivats de l’aplicació de la Llei 9/2017, de 8 de novembre, de contractes del sector públic (LCSP). En aquest sentit, resultarà preceptiu, entre altres: 
+
+   - El compliment per part dels contractistes dels requisits d’aptitud, capacitat, solvència econòmica i tècnica que resultin exigibles i la no concurrència de cap causa de prohibició de contractar. 
+
+   - La tramitació dels procediments d’adjudicació de conformitat amb els requeriments previstos a la LCSP. 
+
+   - La sol·licitud i valoració d’una pluralitat d’ofertes quan l’objecte contractual no superi les quanties previstes a la LCSP per a la contractació menor, tot justificant la no alteració de l’objecte del contracte per evitar l’aplicació de les regles generals de contractació i la no adjudicació al mateix contractista d’altres contractes menors, d’objectes qualitativament iguals, durant el termini d’un any, que individualment o conjunta, superin els imports assenyalats, llevat que l’obra o el servei només pugui ser executat per un empresari determinat. 
+
+7
+
+<!-- pàgina 8 -->
+
+- Col·laborar amb l’ajuntament per a l’obtenció dels permisos necessaris per part dels titulars de les finques on es realitzaran les actuacions. 
+
+- La Federació destinarà l’aportació de l’ajuntament i de la Diputació de Barcelona a l’execució de les actuacions relacionades en el PPI i a executar segons el calendari previst en el Pla. 
+
+- La Federació realitzarà el pagament de la factura o factures a l’empresa o empreses adjudicatàries de les actuacions un cop validada pel tècnic de la Diputació la certificació de les mateixes, i a partir del moment que hagi ingressat els imports del ajuts compromesos per la Diputació i l’ajuntament. 
+
+- Participar en la gestió i direcció del PPI i concretament en la realització i seguiment de les actuacions, amb representants de l’Ajuntament i de la Diputació de Barcelona. 
+
+- Participar en les reunions de la Comissió de seguiment del conveni que es convoquin. 
+
+## **En relació al PVI** 
+
+- Col·laborar en el disseny del PVI juntament amb l’Ajuntament i l’OTPMIFDA. 
+
+- Col·laborar en l’execució del PVI d’acord amb els pactes del present conveni  i del Programa Tècnic amb la Diputació de Barcelona i l’Ajuntament. 
+
+- Contribuir en el seguiment i control de les activitats a realitzar pel personal contractat d’acord amb les condicions recollides en el Programa Tècnic del PVI. 
+
+## **<u>Quart.- Compromisos de la Diputació de Barcelona</u> En relació al PPI** 
+
+- Preparar la documentació tècnica i econòmica necessària per dur a terme la revisió del PPI; presentar, debatre i consensuar la proposta de revisió del PPI amb els representants de l’ajuntament, l’ADF, la Federació i altres institucions vinculades amb la prevenció dels incendis; i presentar i lliurar el Pla definitiu als representants de l’ajuntament, de l’ADF, la Federació i, si s’escau, d’altres institucions vinculades amb la prevenció dels incendis forestals. 
+
+- Vetllar pel compliment per part de la Federació dels principis i requeriments derivats de l’aplicació de la LCSP i relacionats al Pacte tercer d’aquest conveni. 
+
+- Assumir el suport tècnic a la contractació de les actuacions del programa anual, segons l’esmentada Llei, respecte a: 
+
+   - Seguiment de la documentació legal de les empreses. 
+
+   - Informació de criteris tècnics d’actuació obligatoris i recomanables. 
+
+   - Redacció del model de contracte i llurs clàusules. 
+
+   - Certificació de les actuacions finalitzades. 
+
+8
+
+<!-- pàgina 9 -->
+
+- Assumir, sempre que les disponibilitats pressupostàries i de personal ho permetin, la direcció de les actuacions durant llur execució, previ nomenament del director per part de la Federació com a promotor. 
+
+- Aportar part de la inversió que hagi quedat establerta per al municipi, un cop aplicats els criteris de repartiment indicats en el pacte sisè del present conveni, en funció del nombre d’habitants del darrer padró, i segons el següent quadre de percentatges: 
+
+|**Nombre**<br>**d’habitants**<br>**del**<br>**municipi **|**Percentatge de la inversió aportat**<br>**per la Diputació de Barcelona**|
+|---|---|
+|Fins a 5.000|95 %|
+|Major de 5.000 i fins a 10.000|90 %|
+|Major de 10.000 i fins a 20.000|85 %|
+|Major de 20.000|80 %|
+
+
+- Transferir al compte corrent de la Federació, un cop rebuda la justificació i emès l’informe favorable, i en un termini màxim de 30 dies des de l’entrada de la documentació justificativa al registre de Factures, d’acord amb el que estableix la circular núm. 22/2009, sobre els terminis de pagament de la Diputació de Barcelona i els seus criteris d’aplicació, l’import corresponent de l’annex aprovat i adjunt al present conveni, quan hagi procedit. Aquest es transferirà segons les previsions del pacte vuitè del conveni. 
+
+- Convocar si procedeix, participar i vetllar per la marxa de la Comissió de Seguiment del conveni. 
+
+- Preparar la proposta anual que estableixi les actuacions a realitzar en l’exercici pròxim, si procedeix, seguint les pautes i el calendari del PPI així com l’informe anual de desenvolupament i execució. 
+
+- Contractar una pòlissa d’assegurança de responsabilitat civil general per treballs de prevenció d’incendis per les ADF i Federacions incloent personal i actuacions contractades. 
+
+## **En relació al PVI** 
+
+- Dissenyar la campanya i redactar el Programa Tècnic. 
+
+- Col·laborar amb l’Ajuntament, la Federació i l’ADF en l’execució del PVI d’acord amb els pactes del present conveni  i del Programa Tècnic. 
+
+- Contractar el personal resultant del procés de selecció i seguint les indicacions del Programa Tècnic per l’execució del PVI durant el temps de la seva durada. 
+
+- Contractar el lloguer dels vehicles i material logístic necessari, seguint les indicacions del Programa Tècnic, per garantir la viabilitat i execució  del PVI. 
+
+- Formar tècnicament i en matèria de Prevenció de Riscos Laborals el personal de campanya contractat. 
+
+- Dotar el personal contractat dels equips de protecció individual corresponents. 
+
+9
+
+<!-- pàgina 10 -->
+
+- Fer-se càrrec de la direcció tècnica i de la gestió de la campanya. 
+
+## **<u>Cinquè.- Comissió de Seguiment</u>** 
+
+La Comissió de seguiment del conveni es l’òrgan paritari per a la interpretació del present conveni, la seva execució i la proposta de modificacions del propi conveni. 
+
+**Objecte:** La Comissió té per objecte: 
+
+- Informar i estar informada de l’estat de realització dels Plans de prevenció que es desenvolupen en el municipi. 
+
+- Acordar les actuacions a executar del programa del PPI durant la vigència del conveni. 
+
+- Realitzar el seguiment de l’execució del programa del PPI, i valorar les incidències que es puguin produir durant aquesta. 
+
+- Analitzar la campanya del PVI i realitzar, si s’escau, propostes de millora. 
+
+- Informar de les característiques i novetats proposades al Programa Tècnic anual del PVI. 
+
+- Interpretar el present conveni i proposar, si s’escau, la seva modificació. 
+
+**Composició:** La Comissió estarà integrada com a mínim pels següents membres: 
+
+- Un representant de l’Ajuntament 
+
+- Un representant de l’ADF 
+
+- Un representant de la Federació d’ADF. 
+
+- Un representant adscrit a l’Oficina Tècnica de Prevenció Municipal d’Incendis Forestals de la Diputació de Barcelona qui actuarà de Secretari de la Comissió. 
+
+**Funcionament:** La Comissió de Seguiment es reunirà com a mínim una vegada a l’any amb l’objecte de: 
+
+- Conèixer l’estat d’execució del PPI. 
+
+- Determinar, si procedeix, les actuacions a executar del PPI durant l’any en curs. 
+
+- Proposar millores per al següent exercici pressupostari. 
+
+- Proposar modificacions per millorar el contingut del PPI. 
+
+- Analitzar la campanya del PVI. 
+
+- Presentar propostes de millora per al programa tècnic del PVI. 
+
+Les convocatòries de les sessions de la Comissió seran fetes pel representant de la Diputació de Barcelona, qui  actuarà com a secretari de la Comissió i redactarà l’acta de la reunió, emetrà informes i elaborarà i tramitarà els documents que s’acordi impulsar. 
+
+10
+
+<!-- pàgina 11 -->
+
+La Comissió es podrà reunir en qualsevol moment a petició de qualsevol dels seus membres. La convocatòria de la sessió incorporarà l’ordre del dia dels assumptes a tractar. 
+
+Les sessions de la Comissió es consideraran vàlidament constituïdes amb l’assistència de dos dels seus membres un dels quals haurà de ser necessàriament el secretari. 
+
+## **<u>Sisè.- Desenvolupament del conveni</u>** 
+
+El conveni es desenvoluparà segons els següents paràmetres: 
+
+## **En relació al PPI** 
+
+- La Comissió de seguiment establirà i acordarà les actuacions a executar durant l’any en curs, mitjançant el següent procediment: 
+
+   1. Es decidiran les prioritats entre les actuacions previstes en el programa econòmic anual del PPI, amb els següents criteris: 
+
+      - Presència de danys greus o punts crítics que no permetin l’ús en condicions de seguretat de la infraestructura. 
+
+      - Anys transcorreguts des de la darrera actuació. 
+
+      - Previsió i prioritat en el programa econòmic anual del PPI. 
+
+      - Valor estratègic per al funcionament i la consolidació de les infraestructures del PPI. 
+
+   2. Si es preveu que el cost unitari de les actuacions prioritàries sigui superior a un 20% del cost indicat en el programa del PPI, caldrà justificar-ho mitjançant valoració i pressupost de les actuacions sobre el terreny. 
+
+   3. S’escolliran les actuacions, per ordre de prioritat, i preferentment s’inclouran senceres, tal i com consten en el programa del PPI. 
+
+   4. L’import de referència de la inversió per a la realització de les actuacions seleccionades, serà calculat i aportat per l’OTPMIFDA, a partir de: 
+
+      - La disponibilitat pressupostària de la Diputació de Barcelona per a l’any en curs. 
+
+      - La disponibilitat pressupostària de l’ajuntament per a l’any en curs. 
+
+      - La inversió mitjana per ha forestal, un cop afegit el percentatge aportat pels ajuntaments. 
+
+      - La superfície forestal del municipi. 
+
+      - La pluviometria mitjana anual del municipi. En aquells casos que sigui superior a 700 mm o a 800 mm, s’aplicarà un factor de reducció d’un 10% o un 20%, respectivament, a l’import de referència calculat. 
+
+      - L’import resultant del factor de reducció aplicat, es repartirà proporcionalment a la superfície forestal, entre la resta de municipis de 
+
+11
+
+<!-- pàgina 12 -->
+
+la província que tinguin una pluviometria inferior a 700 mm, i per tant que presentin un elevat risc potencial d’incendis forestals. 
+
+   5. La proposta final, per a l’any en curs, de les actuacions acordades i valorades per la Comissió es redactarà en una acta o document similar, per tal que quedi constància de l’acord. 
+
+- Les actuacions s’executaran segons les determinacions del PPI descrites en les Fitxes Tècniques per a cada tipologia d’actuació, que es troben adjuntes al dossier del pla, ubicat a l’Ajuntament. 
+
+- El llistat de les actuacions aprovades es farà constar en l’Annex adjunt al present conveni i estarà signat pel president de l’ADF i de la Federació, per l’alcalde i pel representant de la Diputació de Barcelona, en ell s’especificarà tant l’import de les inversions com la part aportada per la Diputació de Barcelona i per l’ajuntament respectiu. Per a l’anualitat 2019, si s’escau, l’annex s’aprovarà d’acord amb el que s’estableix en el pacte primer del present conveni. 
+
+- La Comissió es podrà reunir per a la certificació conjunta de les actuacions executades, o en el cas de què una o varies de les actuacions acordades no es puguin dur a terme per causes alienes a les parts, com causes meteorològiques, imprevistos o raons de força major, que obliguin a realitzar un canvi en les prioritats del programa. En aquest darrer cas es podrà plantejar una sol·licitud de canvi de destí, en una acta de la reunió, que requerirà informe tècnic favorable. 
+
+## **En relació al PVI** 
+
+- L’OTPMIFDA prepararà el programa tècnic anual segons els acords relacionats en aquest conveni i el presentarà a l’Ajuntament i ADF per a la seva aprovació, facilitant així la justificació de la despesa compromesa per l’Ajuntament per la execució del PVI en el seu municipi. 
+
+- El programa tècnic aprovat, farà referència al present conveni i s’ajustarà a les determinacions i objectius generals aquí relacionats. 
+
+- La Comissió de seguiment analitzarà el funcionament del PVI en totes les vessants que afecten a aquest conveni proposant modificacions i millores si s’escauen a l’OTPMIFDA mitjançant informe signat per les parts que integren la Comissió. 
+
+## **<u>Setè.- Pressupost</u>** 
+
+## **En relació al PPI** 
+
+La distribució del pressupost per al programa anual de 2018 és la següent: Aportació de la Diputació de Barcelona: 537,23 € 
+
+Aportació de l’Ajuntament de Caldes d'Estrac:  28,28 € 
+
+## **En relació al PVI** 
+
+Determinat en el Programa Tècnic anual i segons la seva aprovació. 
+
+12
+
+<!-- pàgina 13 -->
+
+## **<u>Vuitè.- Finançament, pagament i forma de justificació</u>** 
+
+## **En relació al PPI** 
+
+La Diputació de Barcelona es compromet a efectuar el pagament de 537,23 €, amb càrrec a l’aplicació pressupostària G/50405/17200/48900, de l’any 2018, segons les actuacions del programa anual aprovat per la Comissió de seguiment, i que s’adjunten com a annex del present conveni. 
+
+L’Ajuntament es compromet a efectuar el pagament de  28,28 €, amb càrrec a les aplicacions pressupostàries corresponents, de l’any 2018, i segons les actuacions establertes en el programa anual, proposat per la Comissió de seguiment. Per tant, aportarà la part que li correspon a la Federació en concepte de prevenció d’incendis forestals, per a la execució de les actuacions del PPI de l’any en curs. 
+
+La justificació de les actuacions detallades en el programa anual aprovat per la Comissió de seguiment es realitzarà mitjançant la presentació per part del/de president/a de la Federació d’un compte justificatiu on es detallin les despeses efectuades i que permeti identificar-les com a vinculades al desenvolupament de les activitats objecte d’aquest conveni. Per tant, el compte haurà de permetre identificar el número de factura, el creditor, el concepte de l’actuació, l’import i la data prevista de pagament de cadascuna de les despeses, així com la identificació d’altres possibles agents finançadors i imports percebuts per a la mateixa finalitat. L’IVA només s’inclourà en el compte quan aquest no sigui recuperable per part de la Federació. 
+
+El compte justificatiu requerirà de la conformitat de l’alcalde/ssa o el/la representant municipal en qui delegui i del/de la president/a de la Federació, així com d’un informe tècnic signat per representants de l’OTPMIFDA, que verifiqui que s’han complert els criteris tècnics d’execució i els objectius de col·laboració previstos, així com l’adequada aplicació dels fons econòmics a la seva consecució. 
+
+La Federació podrà presentar comptes justificatius per una part de les actuacions previstes, de manera que els ens finançadors podran procedir a tramitar pagaments parcials. 
+
+Un cop la o les justificacions estiguin informades favorablement, es procedirà al pagament per part dels ens finançadors del valor monetari de l’activitat realitzada, segons les quanties estipulades en el programa anual i els imports efectivament justificats. Tanmateix, abans del pagament la Federació haurà d’acreditar fefaentment trobar-se al corrent de les seves obligacions tributàries i amb la Seguretat Social. 
+
+La o les justificacions recolliran les despeses efectuades entre l’1 de gener i el 31 de desembre de l’any en curs, atès que el desenvolupament de les actuacions objecte del present conveni és de caire anual. El termini d’execució de les actuacions serà fins el 31 de desembre de l’any en curs, i el termini de presentació de la documentació justificativa de les actuacions serà de, com a màxim, tres mesos després de la finalització del termini d’execució (31 de març de 2019). 
+
+## **En relació al PVI** 
+
+La Diputació gestionarà directament el pressupost aprovat en el Programa Tècnic dins de les partides del seu pressupost general ordinari. La despesa del combustible de les 
+
+13
+
+<!-- pàgina 14 -->
+
+unitats de vigilància serà cofinançada per la Diputació i l’Ajuntament, segons les imports establerts en l’esmentat Programa Tècnic. 
+
+L’Ajuntament finançarà, pel procediment que consideri més adient, la part que li correspongui en concepte de combustible dels vehicles de l’operatiu, segons la quantitat màxima prevista en el Programa Tècnic aprovat. A tal efecte, l’Ajuntament podrà sol·licitar a la Diputació informe justificatiu del quilometratge recorregut i les despeses de combustible derivades. 
+
+## **<u>Novè.-</u> Vigència** 
+
+El present conveni estendrà la seva vigència des de l’1 de gener fins el 31 de desembre de l’any 2018, i podrà ser prorrogable per a l’any 2019, a efectes que la Comissió de seguiment del conveni defineixi la proposta d’actuacions del programa anual. La pròrroga haurà de ser aprovada pels respectius òrgans de govern de les parts intervinents _`.`_ 
+
+## **<u>Desè.- Protecció de dades de caràcter personal</u>** 
+
+Les parts signants del conveni s’obliguen a complir amb les prescripcions que es prevegin a la normativa vigent en matèria de protecció de dades de caràcter personal i, en especial, les contingudes a l’article 12, números 2 a 4, de la Llei Orgànica 15/1999, de 13 de desembre, de Protecció de Dades de Caràcter Personal i al Reglament de desenvolupament de la Llei de Protecció de dades, aprovat per RD 1720/2007, de 21 de desembre i reglament de mesures de seguretat dels fitxers automatitzats que continguin dades de caràcter personal aprovat per RD 994/1999 d’11 de juny, així com les previstes en el <mark>Reglament (UE) 2016/679 del Parlament i del Consell, de 27 d'abril de 2016, que entra en vigor el 25 de maig de 2018.</mark> 
+
+## **<u>Onzè.-  Modificació del conveni</u>** 
+
+Aquest conveni constitueix la manifestació expressa de la voluntat de les parts, en relació a la matèria aquí continguda, i recull l'esperit i els objectius de les converses i els acords orals i escrits que hagin pogut realitzar-se amb anterioritat a aquest conveni. 
+
+Qualsevol modificació dels continguts del present conveni haurà de constar per escrit, en un acord de Comissió, signat per totes les parts que estiguin degudament autoritzades per a fer-ho. 
+
+## **<u>Dotzè.- Causes de resolució</u>** 
+
+Són causes de resolució del present conveni: 
+
+- La realització de l’objecte del conveni o la finalització del termini de vigència. 
+
+- La impossibilitat d’aconseguir l’objecte o la  finalitat prevista en el conveni. 
+
+14
+
+<!-- pàgina 15 -->
+
+- L’incompliment de les obligacions establertes en aquest conveni per qualsevol de les parts, sense perjudici del dret al rescabalament dels danys i perjudicis que correspongui a la/les part/s complidora/es. En supòsit de litigi, per a la resolució del conveni, s’estarà a allò que disposa l’article 44 de la Llei reguladora de la jurisdicció contenciós administrativa. 
+
+- L’acord mutu de les parts que el subscriuen, expressat per escrit. 
+
+- La denúncia d’una de les parts, comunicada per escrit. 
+
+- Qualsevol altra causa admissible en dret. 
+
+## **<u>Tretzè.- Marc normatiu</u>** 
+
+El règim jurídic d’aquest conveni està constituït pels presents pactes i per tot allò establert en el capítol 1 del Títol 7 del Decret 179/1995, de 13 de juny, del reglament d’obres, activitats i serveis dels ens locals, els articles 47 a 53 i 140 de la Llei 40/2015, d’1 d’octubre, de Règim Jurídic del Sector Públic, així com els articles 108 al 112, i la disposició addicional cinquena de la Llei 26/2010, del 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, i per la resta de la normativa que sigui materialment aplicable a l’objecte del conveni. 
+
+## **<u>Catorzè.- Transparència, accés a la informació pública i bon govern</u>** 
+
+Aquest conveni es publicarà al web del Registre de convenis signats per la Diputació de Barcelona amb altres institucions públiques i privades, que és accessible des del Portal de la Transparència. 
+
+## **<u>Quinzè.- Jurisdicció competent</u>** 
+
+La jurisdicció competent per a conèixer dels litigis que puguin sorgir entre les parts signants d’aquest conveni, és la jurisdicció contenciós – administrativa. 
+
+I, en prova de conformitat, les persones que l’atorguen signen aquest conveni, per quadruplicat, en el lloc i la data que s’assenyalen. 
+
+El president de El president de la Federació l’ADF Serralada de Montalt d’ADF del Maresme 
+
+Josep Bertran Abril Joan Aldrufeu i Orriols 
+
+15
+
+<!-- pàgina 16 -->
+
+**Annex al conveni per a la gestió i l’execució dels programes del pla de suport als municipis en matèria de prevenció d’incendis forestals** 
+
+Aportacions a les actuacions del Pla municipal de prevenció d'incendis forestals. Any **2018** 
+
+# **CALDES D'ESTRAC** 
+
+# ADF Serralada de Montalt 
+
+|**Descripció**<br>**de l'actuació**||**Codi en**<br>**el mapa**|**Cost**<br>**(IVA inclós)**|
+|---|---|---|---|
+|Repàs del ferm i net<br>Muntanyà|eja de vores del camí del Parc de Can|1|**565,50**|
+||**Cost total de les actuacions any**<br>**2018**||**565,50**|
+||Aportació de la Diputació de Barcelona|95<br>%|537,23|
+||Aportació de l'ajuntament|5<br>%|28,28|
+||**CALDES D'ESTRAC**|||
+

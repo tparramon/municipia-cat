@@ -1,0 +1,492 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--96a9b1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08042"
+titol: "Borsa de treball de places d'Integrador social — Bases específiques. Convocatòria (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3625657"
+data: "2024-05-13"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3625657"
+fitxa: "https://cido.diba.cat/oposicions/17409359"
+pagines: 17
+paraules: 6634
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+## **<u>ANUNCI</u>** 
+
+Per Resolució d’Alcaldia número 108 de 8 de maig de 2024, s’ha convocat procés selectiu de concurs de mèrits, per tal de crear una llista d’aspirants per a la cobertura de les situacions de necessitat que es produeixin per al llocs de treball, en règim de funcionari interí, de: 
+
+## - Integradors/ores socials (grup C subgrup C1) 
+
+Aprovant-se les bases per les quals es regirà la convocatòria, el contingut íntegre de les quals és el següent: 
+
+**BASES QUE HAN DE REGIR LA CONVOCATÒRIA DEL PROCÉS DE SELECCIÓ DE PERSONAL LABORAL PER A LA CREACIÓ D'UNA BORSA DE TREBALL PER COBRIR PLACES VACANTS O SUBSTITUCIONS, EN RÈGIM D’INTERINITAT, MITJANÇANT EL PROCEDIMENT DE CONCURS DE MÈRITS, D’UN/A INTEGRADOR/A SOCIAL, GRUP DE CLASSIFICACIÓ C1, A L’AJUNTAMENT DE CÀNOVES I SAMALÚS.** 
+
+## **Base 1a. Objecte de la convocatòria.** 
+
+L'objecte d'aquesta convocatòria és la selecció, pel procediment de concurs de mèrits, de les persones que han de formar part de la llista d'aspirants per cobrir places vacants o substitucions, en règim d’interinitat, d’una plaça de personal laboral, d’un/a **Integrador/a social,** grup de titulació C1, segons l'article 76 del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel que s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic, dotades amb les retribucions que corresponguin d'acord amb la relació de llocs de treball i la legislació vigent. 
+
+## **Base 2a. Jornada de treball i funcions del lloc de treball** 
+
+Jornada de treball parcial en funció de les necessitats del servei, amb una dedicació horària setmanal de 20 hores. 
+
+Les funcions del lloc de treball de Integrador/asocial inclouen, entre d’altres: 
+
+- Desenvolupar habilitats d'autonomia personal i social amb alumnes en situació de risc 
+
+- Participar en la planificació i desenvolupament d'activitats d'inclusió social 
+
+- Col·laborar en la prevenció, detecció i resolució de conflictes entre iguals 
+
+- Prevenir, detectar i intervenir en casos d'absentisme escolar 
+
+- Fer el seguiment de l'alumnat en activitats lectives i extraescolars 
+
+- Donar suport a les famílies en el procés d'inclusió social dels joves i infants 
+
+- Afavorir relacions positives de l'alumnat amb l'entorn
+
+<!-- pàgina 2 -->
+
+## **Base 3a. Titulació mínima exigida.** 
+
+Cal estar en condicions de tenir l'acreditació corresponent en la data en què acaba el termini de presentació de sol·licituds. Si aquesta titulació s’ha obtingut en un altre país, caldrà que estigui homologada pel Ministeri d’Educació 
+
+Posseir la titulació de **cicle formatiu de grau superior en Integració social o equivalent.** 
+
+Per les titulacions obtingudes a l'estranger es requerirà aportar certificat d'equivalència o d'homologació de conformitat amb el que estableix la normativa sobre aquesta matèria, i 
+
+que es pot consultar a la pàgina web www.mecd.gob.es 
+
+## **Base 4a. Requisits de participació a la convocatòria** 
+
+Les persones aspirants han de complir les següents condicions: 
+
+- a) Tenir la **nacionalitat espanyola** , sense perjudici d'allò disposat en l'article 57 del Reial Decret Legislatiu 5/2015 de  l'EBEP pel que fa a l'accés dels nacionals d'altres estats. 
+
+- b) Posseir la **capacitat funcional** per al desenvolupament de les tasques i l'exercici de les funcions corresponents al cos i a l'especialitat a la qual s'opta. 
+
+- c) Tenir complerts setze anys  i no excedir, si escau, l'edat màxima de jubilació forçosa. 
+
+- d) **No haver estat separat/da mitjançant expedient disciplinari** del servei de qualsevol de les administracions públiques o dels òrgans constitucionals o estatutaris de les comunitats autònomes ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial, per a l'accés al cos o escala de funcionari, o per exercir funcions similars a les que desenvolupaven en el cas del personal laboral, en  què hagi estat separat/da o inhabilitat/da. En el cas de ser nacional d'un altre estat, no trobar-se inhabilitat/da o en situació equivalent ni haver estat sotmès/esa a sanció disciplinària o equivalent que impedeixi, en el seu estat i en els mateixos termes, l'accés a l'ocupació pública. 
+
+- e) Posseir la **titulació mínima** exigida a la base tercera. 
+
+- f) Acreditar, en el seu cas, el pagament de la taxa per participar en el procés selectiu d’acord amb l’ordenança fiscal vigent. 
+
+- g) Acreditar el coneixement adequat, oral i escrit, de la llengua catalana, i en concret, amb el **nivell de suficiència de català (C1)** d’acord amb el que estableix l'Ordre VCP/491/2009, de 12 de novembre, per la qual es refonen i s'actualitzen els títols, diplomes i certificats equivalents als certificats de coneixements de català de la Secretaria de Política Lingüística o Certificat d'haver superat una prova de nivell igual o superior al requerit en un procés de selecció convocat per l’Ajuntament de Cànoves i Samalús dins del mateix any o haver participat i obtingut plaça en processos anteriors en què hi hagi establerta una prova de català de nivell igual o superior al requerit .
+
+<!-- pàgina 3 -->
+
+Aquells aspirants que no acreditin el coneixement adequat, oral i escrit, de la llengua catalana, i en concret, amb el **nivell de suficiència de català (C1),** hauran de realitzar un exercici obligatori i eliminatori, que consisteix en la realització d’exercicis de coneixements gramaticals i de comprensió escrita i oral que acreditin el coneixement de la llengua catalana amb el nivell exigit, d’acord amb els criteris emprats per la Secretaria de Política Lingüística de la Generalitat de Catalunya. La qualificació dels/de les aspirants en aquest exercici és la d'apte o no apte. 
+
+- h) Els/Les aspirants que no tinguin la nacionalitat espanyola, han d’acreditar tenir coneixements de **la llengua castellana** . Les persones que no presentin certificat, ni acreditin de trobar-se exemptes. 
+
+Als efectes de l'exempció, els/les aspirants a places corresponents a escales classificades del grup A o C hauran d'acreditar documentalment una de les tres opcions següents: 
+
+- Haver cursat la primària, la secundària i el batxillerat, si s'escau, a Espanya. 
+
+- - Diploma d'espanyol (nivell superior) que estableix el Reial decret 1137/2002, de 31 d'octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l'obtenció d'aquest. 
+
+- Certificat d'aptitud en espanyol per a estrangers/es expedit per les escoles oficials d'idiomes. 
+
+Als efectes de l'exempció, els/les aspirants a places corresponents a agrupacions professionals sense requisits de titulació hauran d'acreditar documentalment una de les dues opcions següents: 
+
+- Haver cursat la primària i la secundària a Espanya. 
+
+- Diploma d'espanyol (nivell intermedi) que estableix el Reial decret 1137/2002, de 31 d'octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l'obtenció d'aquest. 
+
+- Certificat d'aptitud en espanyol per a persones estrangeres expedit per les escoles oficials d'idiomes. 
+
+Els/les aspirants que no comptin amb el certificat o títols esmentats, hauran de realitzar una prova de llengua castellana de caràcter obligatori i eliminatori, la qual es qualificarà d'apte/a o no apte/a. Aquesta prova consistirà en un exercici de comprensió oral i un altre de caràcter escrit equivalent al nivell requerit. 
+
+i) Acreditar que no consten antecedents penals per haver comès delictes contra la llibertat i la indemnitat sexual, en els termes del que disposa la Llei 26/2015, de 28 de juliol, de modificació del sistema de protecció a la infància i a l'adolescència, que ha modificat l'article 13 de la Llei Orgànica 1/1996, de 15 de gener, de protecció jurídica del menor.
+
+<!-- pàgina 4 -->
+
+Aquesta circumstància s’haurà d’acreditar mitjançant una certificació negativa del Registre General de Delinqüents Sexuals abans del nomenament, al tractar-se d’un requisit necessari. 
+
+j) No estar afectat/da per cap dels motius d’incompatibilitat continguts en la Llei 53/1984, de 26 de desembre, d’Incompatibilitats del personal al servei de les Administracions Públiques. 
+
+El compliment d’aquestes condicions s'ha de produir en la data d'acabament del termini de presentació de sol·licituds i mantenir-se fins a la data de contractació, segons el cas. 
+
+## **Base 5a. Publicitat.** 
+
+Es publicarà al tauler d’edictes electrònic de l’Ajuntament i al Butlletí Oficial de la Província de Barcelona, el corresponent anunci pel qual es dona publicitat a la convocatòria i les bases que regeixen aquest procés selectiu. 
+
+La llista d'aspirants admesos i exclosos, la composició del tribunal i les puntuacions obtingudes per les persones aspirants s'exposen al tauler d’edictes electrònic de l’Ajuntament. 
+
+La publicació dels actes derivats del desenvolupament del procés selectiu al e-tauler tenen tots els efectes de notificació als interessats d'acord amb allò que estableix l'article 40 de la Llei 39/2015, d’1 de octubre, del Procediment Administratiu Comú de les Administracions Públiques (en endavant, LPACAP). 
+
+## **Base 6a. Presentació de sol·licituds.** 
+
+La persona aspirant ha de fer constar a la sol·licitud que <u>reuneix tots i cadascun dels requisits que s'exigeixen per prendre part a la convocatòria i haurà de facilitar en la</u> sol·licitud un telèfon mòbil i una adreça electrònica per tal que l'Ajuntament s'hi pugui posar en contacte, si procedeix. 
+
+La sol·licitud es presenta al registre general de l'Ajuntament, Oficina d’Atenció al Ciutadà ( OAC ), Marisa Can Casademunt, s/n, de forma personal o bé per mitjà de qualsevol dels mitjans previstos a l’article 2.1 de la Llei 39/2015, d’1 de octubre, LPACAP, **en el termini dels 10 dies hàbils següents a la data de publicació de l’extracte de la convocatòria publicat al DOGC amb expressió de la publicació al BOP de Barcelona que conté el text íntegre de les bases** . 
+
+La veracitat de les dades que es fan constar a la sol·licitud és responsabilitat de qui ho signa. 
+
+Amb la formalització i presentació de la sol·licitud, la persona aspirant dona el seu consentiment al tractament de les dades de caràcter personal que són necessàries per
+
+<!-- pàgina 5 -->
+
+prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, d'acord amb la normativa vigent. 
+
+A la sol·licitud s’hi haurà d'acompanyar la documentació que acrediti el compliment de les condicions previstes a les bases tercera, quarta i cinquena, en concret, la documentació següent: 
+
+1. **Índex dels documents** que s'adjunten. 
+
+2. Fotocòpia del **document nacional d'identitat** , o del passaport, vigent. En el cas de no ser nacional espanyol/a o de qualsevol país de la Unió Europea, caldrà presentar també una fotocòpia del permís de residència vigent. 
+
+3. Fotocòpia de la **titulació mínima exigida a la base tercera** , o fotocòpia del rebut que acrediti el pagament dels drets d'expedició del títol. Si la titulació s'ha obtingut a l'estranger, caldrà adjuntar la corresponent homologació 
+
+4. Fotocòpia del certificat que acrediti el coneixement del **nivell de suficiència de català (C1)** de conformitat amb el que preveu l'Ordre VCP/491/2009, de 12 de novembre i en el cas de persones aspirants que no tinguin nacionalitat espanyola, de la certificació de coneixements de castellà, establerts per a cada convocatòria. 
+
+5. **Currículum** de l'aspirant, que haurà de contenir: 
+
+   - Dades personals i de contacte 
+
+   - Dades i codi de la plaça a la qual s’opta 
+
+   - Experiència laboral, amb indicació dels diversos llocs desenvolupats, temps durant el qual es varen ocupar i detall de les funcions realitzades. 
+
+   - Formació acadèmica reglada 
+
+   - Formació complementària, amb indicació del nombre d’hores lectives de cada curs o seminari 
+
+   - Competències digitals i altres mèrits específics. 
+
+6. Fotocòpia dels **documents que acrediten els mèrits** que la persona aspirant desitgi fer constar per ser valorades pel tribunal qualificador de conformitat amb el que preveu la base novena, d’acord amb les següents especificacions: 
+
+   - La valoració dels serveis prestats en l’Administració pública i ens instrumentals del sector públic, en virtut d’un nomenament o d’un contracte de naturalesa laboral, es farà a través de la certificació de la Secretaria o de l’òrgan competent en matèria de personal de l’Administració corresponent, dels serveis prestats en l’ens públic corresponent, en el qual hi haurà de constar de forma clara i expressa el càrrec de l’òrgan que té la competència per expedir el certificat i el grup, subgrup, el règim jurídic, categoria, especialitat de les funcions, la jornada desenvolupada i el període concret de prestació dels serveis. 
+
+   - La formació s’acreditarà mitjançant fotocòpia de les titulacions o certificats formatius emesos pel centre corresponent en què constarà la denominació del centre emissor, el nombre d’hores, el programa formatiu i l’assistència, i l’aprofitament, si escau.
+
+<!-- pàgina 6 -->
+
+7. Justificant de pagament dels drets de participació en el procés de selecció, mitjançant transferència bancària a un dels següent compte de l'Ajuntament: 
+
+      - ES28 2100 0125 7602 0039 9762 
+
+   - En el concepte de de la transferència s’haurà d’indicar: “TAXA INTEG + DNI ASPIRANT” 
+
+El preu de la taxa per a prendre part en el procés selectiu és de quinze euros (15,00 €) segons regula la ordenança fiscal de la taxa per a la participació en processos selectius i drets d’examen de l’Ajuntament de Cànoves i Samalús. 
+
+Quedem exemptes del pagament de la taxa les persones que tinguin la condició de membre de família nombrosa o de família monoparental en el moment de presentar la sol·licitud. Cal acreditar aquesta circumstància amb el títol de família nombrosa o monoparental, segons correspongui. 
+
+La taxa de drets d'examen que es fixa ha de ser satisfeta prèviament per les persones aspirants. 
+
+S’haurà d’adjuntar el corresponent resguard acreditatiu del pagament en el moment de la presentació de la sol·licitud. En cap cas, el pagament dels drets d’examen suposarà la substitució del tràmit de presentació, en temps i forma, de la instància per participar en la convocatòria. 
+
+No es procedirà a la devolució de les taxes per drets d’examen en els supòsits d’exclusió del procés selectiu per causa imputable a l’interessat. 
+
+Tota  la documentació caldrà presentar-la com a màxim fins al moment de finalització <u>del termini de presentació d’instàncies</u> amb l’excepció del català que podrà acreditar-se fins al dia de la prova. 
+
+Amb la formalització i presentació de la sol·licitud la persona aspirant dona el seu consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, d’acord amb la normativa vigent. 
+
+Així mateix, amb la sol·licitud, les persones aspirants declaren responsablement que no estan incloses en cap dels supòsits d'incompatibilitat que determina la legislació vigent, o bé que sol·licitaran l'autorització de compatibilitat o que exerciran l'opció que preveu l'article 10 de la Llei 21/1987, de 26 de novembre, d'incompatibilitats del personal al servei de l'Administració de la Generalitat, en el cas que siguin nomenades.
+
+<!-- pàgina 7 -->
+
+Les persones aspirants també declaren responsablement amb la sol·licitud que tenen la capacitat funcional per acomplir les tasques pròpies de la plaça convocada, i que no estan separades del servei de cap Administració pública ni inhabilitades per ocupar càrrecs i desenvolupar funcions públiques. 
+
+## **Base 7a. Llista d’admissió i exclusió al procés selectiu** 
+
+Un cop finalitzat el termini de presentació de sol·licituds s'exposarà al tauler d’edictes electrònic de l’Ajuntament, en el termini màxim d’un mes, l'anunci pel qual es fa pública la llista de persones admeses i excloses, amb indicació si la persona aspirant està exempta de fer la prova de llengua catalana. 
+
+L'admissió al procés selectiu no implica el reconeixement a les persones interessades de la possessió dels requisits exigits a les bases. 
+
+Es concedirà a les persones interessades un termini de cinc dies hàbils, a comptar de l'endemà de la publicació del corresponent anunci, per tal que puguin formular les reclamacions oportunes i esmenar els defectes que s’hagin produït, exclusivament respecte a la sol·licitud, el document identificatiu, l’exempció de la prova de llengua catalana i la indicació de l'especialitat. 
+
+Les possibles reclamacions s'han de resoldre en els 30 dies següents a la finalització del termini  per a la seva presentació. Transcorregut aquest termini sense que s'hagi dictat resolució, les reclamacions s'entenen desestimades. 
+
+En el cas que no proposés l’exclusió de cap persona aspirant en la mateixa resolució es fixarà el dia, l’hora i el lloc de l’inici de les proves que s’hagin de realitzar. 
+
+Finalitzat el termini per presentar les reclamacions corresponents, es dictarà una nova resolució en la que es resoldran les reclamacions i es fixarà el dia, l’hora i el lloc de l’inici de les proves de català i castellà que s’hagin de realitzar. També s’exposarà  al  tauler d’edictes electrònic de l’Ajuntament de Cànoves i Samalús ) a l’apartat de Recursos Humans el corresponent anunci. 
+
+La publicació dels actes derivats del desenvolupament del procés selectiu al e-tauler tenen tots els efectes de notificació als interessats d'acord amb allò que estableix l'article 40 de la Llei 39/2015, d’1 de octubre, LPACAP. 
+
+## **Base 8a. Tribunal qualificador.** 
+
+El tribunal qualificador estarà constituït per: 
+
+Un/a president/a, tres vocals i un/a funcionari/ària de la corporació, que actuarà com a secretari/ària del tribunal amb els/les respectius/ves suplents.
+
+<!-- pàgina 8 -->
+
+Un/a dels vocals serà un representant de l’Escola d’Administració Pública de Catalunya, a proposta de la mateixa Escola. 
+
+La composició nominal del tribunal qualificador es determina en la resolució que declara aprovada la llista d’admissió i exclusió al procés selectiu. 
+
+El funcionament del tribunal qualificador s’ha d’adequar a les normes pròpies dels òrgans col·legiats, contingudes al capítol II del títol preliminar de la Llei 40/2015, d’1 d’octubre, de Règim Jurídic del Sector Públic, i articles 13 a 20 de la Llei 26/2010, de 3 d’agost, de règim jurídic i procediment de les administracions públiques de Catalunya. 
+
+El tribunal no es pot constituir ni actuar sense l'assistència de més de la meitat dels seus membres, i sense la presència de la presidència i la secretaria. 
+
+Es requerirà l'assistència de personal tècnic del Consorci de Normalització Lingüística per realitzar la prova de català, si s'escau. 
+
+El tribunal disposarà, si així ho creu convenient, la incorporació d'assessors/es especialistes perquè col·laborin amb els seus membres en la valoració de les proves. L'informe que emetin no tindrà caràcter vinculant, però serà tingut en compte a l'hora de determinar la puntuació dels/de les aspirants. 
+
+Les persones membres del tribunal qualificador es poden abstenir i els/les aspirants poden recusar-les si concorre algun dels motius dels articles 23 i 24 de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic (en endavant LRJSP), en qualsevol moment del procés selectiu. La possibilitat de recusació és extensiva als/a les membres assessors/res del tribunal des del moment de la seva incorporació. 
+
+El tribunal de selecció podrà excloure del procés selectiu qualsevol persona participant que realitzi alguna conducta contrària a la bona fe o orientada a desvirtuar els principis d’equitat i igualtat o altres comportaments que alterin el normal desenvolupament de qualsevol de les fases establertes en la convocatòria. 
+
+El tribunal haurà d’observar l’oportuna confidencialitat i el secret professional en tot el que fa referència a les qüestions tractades en les reunions que es duguin a terme. 
+
+Les indemnitzacions per assistència de les persones membres del tribunal s'acreditaran d'acord amb el que disposi la normativa vigent en cada moment. A aquests efectes, la categoria del tribunal serà la que correspongui d'acord amb el grup i subgrup de la plaça a cobrir. 
+
+## **Base 9a. Procediment de selecció: concurs de mèrits** 
+
+El procediment de selecció és el de concurs oposició, que consisteix, d’acord amb l’article 50 del Decret Legislatiu 1/1997, de 31 d’octubre en la valoració, d’acord amb el
+
+<!-- pàgina 9 -->
+
+barem inclòs en la convocatòria, de determinades condicions de formació, mèrits o nivells d’experiència, relacionats amb les característiques de la plaça que s’ocupa. 
+
+## **I.- VALORACIÓ DELS MÈRITS** 
+
+La fase de concurs consistirà en la valoració dels mèrits al·legats i acreditats documentalment per els/les aspirants d’acord amb el barem exposat per a cada plaça en concret en l’annex a les presents bases. 
+
+Es valoraran els mèrits al·legats per les persones aspirants en base a la documentació presentada i reflectida al full de mèrits i al Curriculum Vitae que acompanya la sol·licitud, d’acord amb els barems que s’indiquen. No es valoraran els mèrits al·legats que no s’acreditin degudament. 
+
+Els mèrits es computaran amb referència a la data de finalització del termini de presentació de sol·licituds de manera que no es tindran en compte els obtinguts després d’aquesta data. 
+
+El barem de puntuació dels mèrits s’ha calculat sobre els **50 punts** que corresponen al 100% de la puntuació total del procés. 
+
+|**1. Experiència professional (màxim 22,5 punts, 45%)**<br>Es valoren els serveis prestats com a Integrador/a Social:|||
+|---|---|---|
+|**1.1.** Serveis prestats a l’administració pública:|0,05|punts/mes|
+|complet|||
+|**1.2.** Serveis prestats a l’empresa privada:|0,03|punts/mes|
+|complet|||
+
+
+L’experiència professional s’acredita mitjançant **l’Informe actualitzat de vida laboral** emès per la Tresoreria General de la Seguretat Social i còpia del **contracte laboral** i/o del **nomenament** o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats i categoria laboral o grup, amb indicació de l’inici i fi de la prestació de serveis. 
+
+L'antiguitat i els serveis prestats a l’Ajuntament de Cànoves i Samalús no caldrà que s'acreditin documentalment i s'admetran i valoraran en base a les dades que consten a l'expedient personal de l'aspirant. 
+
+No es tindrà en compte l'experiència professional que no s'acrediti d'acord amb aquestes consideracions. 
+
+## **<u>2. Formació (màxim 22,5 punts, 45%)</u>** 
+
+**2.1** Titulació reglada (màxim 10 punts ):
+
+<!-- pàgina 10 -->
+
+Titulació de formació reglada superior a l'exigida, que estiguin relacionades amb l'àmbit de treball objecte d'aquesta convocatòria, sempre que no sigui l’aportada per la persona aspirant com a titulació exigida a la base tercera, ni les de nivell inferior necessàries per aconseguir-les, fins a 2 punts a raó de: 
+
+- Titulacions universitàries: 2,50 punt per cada titulació. 
+
+- Títol de formació professional de segon grau, cicle formatiu de grau superior o un altre d'equivalent, de 2 punts. l'àmbit administratiu: 
+
+- Mestratges i Postgraus: 
+
+- 1,5 punts 
+
+La titulació s'acreditarà mitjançant l’aportació de la corresponent fotocòpia de la titulació o fotocòpia del rebut que acrediti el pagament dels drets d'expedició del títol. 
+
+**2.2.** Cursos i seminaris de formació, reciclatge i perfeccionament, fins a 12,5 punts. Es valoren només les activitats de formació que tinguin relació directa amb les funcions del lloc a proveir, sempre que tinguin una duració mínima de 10 hores lectives, al marc de l'Acord de Formació per a l'ocupació o dels Plans per a la Formació Contínua del Personal de les Administracions Públiques, i d'acord amb el barem següent: 
+
+- Cursos amb certificat d'ASSISTÈNCIA: a raó de 0.04 punts per hora, amb un màxim de 3 punts per curs. 
+
+- Cursos amb certificat d'APROFITAMENT: a raó de 0.05 punts per hora, amb un màxim de 4 punts per curs. 
+
+La formació s'acreditarà mitjançant l’aportació del certificat de l'acció formativa emès per l'organisme públic o privat corresponent amb indicació de les hores lectives. No es tindrà en compte la formació que no s'acrediti d'acord amb aquestes consideracions. 
+
+De les accions formatives de similar contingut temàtic, encara que siguin edicions diferents, es valora únicament la que meriti més. 
+
+<u>No es valoren les accions formatives realitzades fa més de 10 anys comptats a partir del</u> darrer dia hàbil de presentació de sol·licituds. Tampoc es valoren els cursos o estudis que formen part de carreres o titulacions. No es tenen en compte les jornades, trobades o activitats similars. 
+
+## **<u>3. Entrevista personal (màxim 5 punts, 10%)</u>** 
+
+Es podrà realitzar una entrevista personal als 10 aspirants amb més puntuació corresponent a la valoració dels mèrits, per tal de comprovar la seva idoneïtat per al lloc de treball objecte de la convocatòria. Aquesta entrevista consistirà en mantenir un diàleg amb el tribunal sobre qüestions vinculades al lloc de treball i a l'experiència professional.
+
+<!-- pàgina 11 -->
+
+Els factors a valorar en l'entrevista son els següents, referits a les característiques de la plaça a ocupar: 
+
+- Control emocional. 
+
+- Flexibilitat i polivalència. 
+
+- Coneixements i experiència per al desenvolupament de les funcions de la plaça 
+
+- a la qual s'opta. 
+
+- Trajectòria i motivació professional. 
+
+- Capacitat aprenentatge i presa de decisions. 
+
+- Capacitat integració en equips de treball. 
+
+La puntuació màxima de l’entrevista serà de 5 punts. 
+
+## **II. CONEIXEMENT DE LLENGÜES:** 
+
+- _Llengua catalana:_ 
+
+De caràcter obligatori i eliminatori que tindrà per objecte l’avaluació del coneixement de la llengua catalana. 
+
+Consisteix en la realització d'exercicis de coneixements sintàctics i de comprensió de la llengua catalana i, si escau, en la realització d'una entrevista amb una persona experta que permeti valorar-ne els coneixements orals. 
+
+Queden exempts de realitzar aquesta els i les aspirants que acreditin documentalment, dins el termini de presentació de les sol·licituds, posseir el certificat de **nivell de suficiència de català (C1)** de la Direcció General de Política Lingüística del Departament de Cultura, o equivalent o superior. 
+
+Poden restar igualment exempts de realitzar aquesta prova els i les aspirants que, hagin participat i obtingut plaça en algun procés de selecció per a l’accés a la condició de funcionari públic, hagin superat una prova o un exercici de coneixements de llengua catalana del mateix nivell o superior al que es demana, sempre i quan aportin la documentació que acrediti aquesta circumstància. 
+
+Per realitzar aquestes proves, el tribunal ha de comptar amb l’assessorament de persones tècniques especialitzades en normalització lingüística. 
+
+Qualificació: La prova es qualificarà d’apte o no apte. Els aspirants que no obtinguin la qualificació d’apte quedaran eliminats d’aquest procés de selecció. 
+
+- _Llengua castellana - Només els/les aspirants que no compleixin els requisits establerts en la Base 4a, en relació al coneixement de llengua castellana._ 
+
+Consisteix en una prova de coneixements de llengua castellana, de caràcter eliminatori, en què els/les aspirants hauran de realitzar un exercici que consistirà en una redacció
+
+<!-- pàgina 12 -->
+
+de 200 paraules, com a mínim, i a mantenir una conversa amb els membres del tribunal. La qualificació de la prova serà APTE o NO APTE i caldrà obtenir la qualificació d’APTE per a participar en el procés selectiu. 
+
+Resten exempts de la realització d’aquesta prova els aspirants que acreditin documentalment, fins el moment de la realització d’aquesta prova, estar en possessió dels coneixements de llengua castellana de nivell intermedi o superior o nivell B2 o C2 i es consideraran com a aptes, o tinguin la nacionalitat espanyola. 
+
+## **Base 10a. Aprovació de la borsa de treball i vigència.** 
+
+Un cop finalitzat el procés selectiu, el tribunal qualificador elevarà a l’Alcaldia la proposta amb la llista de les persones que han aprovat el procés selectiu, en una relació ordenada segons la puntuació total obtinguda, per tal que l’Alcaldia, mitjançant resolució, aprovi la llista de persones que per estricte ordre de puntuació, podran cobrir les places vacants i les substitucions, en règim d’interinitat, de Integrador/a social a l’Ajuntament de Cànoves i Samalús, grup de classificació C1, i integraran la corresponent borsa de treball. 
+
+Es publicarà el corresponent anunci al tauler d’edictes electrònic de l’Ajuntament, als efectes de considerar-se notificada aquesta resolució a totes les persones interessades. 
+
+La borsa de treball continuarà vigent mentre l’Ajuntament no convoqui un procés selectiu de places de Integrador/a social, grup professional C1, o una nova borsa de treball i, com a màxim, durant DOS anys a comptar des de la publicació del resultat del procés de selecció. 
+
+## **Base 12a. Funcionament de la borsa de treball** 
+
+En el moment que hi hagi la necessitat de cobrir interinament una plaça vacant o cobrir una substitució, s’oferirà als aspirants la contractació per rigorós ordre de puntuació de la borsa en cada una de les especialitats i es procedirà de la forma següent: 
+
+**Primer.** L’Ajuntament intentarà contactar amb la persona candidata, telefònicament un màxim de 3 vegades i mitjançant la tramesa d’un correu electrònic. 
+
+Correspon als aspirants l'obligació de facilitar i actualitzar en tot moment l’adreça de correu electrònic i els números de contacte telefònic adequats. 
+
+En el cas de no poder-hi contactar, el candidat o candidata mantindrà la seva posició a la borsa per ulteriors necessitats i es contactarà amb la persona següent de la llista. 
+
+**Segon.** Si la persona aspirant proposada no acceptés la proposta de contracte  podrà ser contractada la persona que ocupi el lloc immediatament següent de la llista, i així successivament.
+
+<!-- pàgina 13 -->
+
+La persona que no accepti la proposta de contracte mantindrà la seva posició a la borsa per ulteriors necessitats. 
+
+**Tercer.** Les persones que s'hagin de contractarhauran de presentar a l’Ajuntament, quan siguin convocades, els documents següents: 
+
+- Documents originals de les condicions i mèrits aportats al presentar la sol·licitud de participació al procés selectiu. 
+
+- Declaració jurada de no haver estar separat/da mitjançant expedient disciplinari del servei de cap administració pública, ni de trobar-se inhabilitat/da per a l'exercici de les funcions públiques. 
+
+Si la persona aspirant proposada no presenta la documentació indicada o no compareix a l’inici del contracte, de forma injustificada i per causes imputables exclusivament a ella, perdrà tots els drets que es puguin derivar de la seva participació a aquesta convocatòria i deixarà de formar part de la borsa de treball, sens perjudici de la responsabilitat en què pugui haver incorregut i de les actuacions que puguin recaure sobre seu. 
+
+En aquests supòsits, així com si es produís la renúncia de la persona aspirant proposada, la presidència de la corporació formularà proposta de contractació a favor de la persona que ocupi el lloc immediatament següent de la llista, i així successivament. 
+
+**Quart.** En el cas que sorgeixi una nova substitució o vacant a l’Ajuntament que millori les condicions de treball de les persones que estiguin en aquell moment contractades, se’ls hi oferirà la nova contractació, respectant  l’ordre de puntuació. En el cas que la refusés, el candidat o candidata mantindrà la seva posició a la borsa per ulteriors necessitats i es contactarà amb la persona següent de la llista. 
+
+**Cinquè.** En el cas que sorgeixi una nova substitució vinculada al mateix lloc de treball al què estigui adscrita la persona contractadaper l’Ajuntament, la persona contractada tindrà preferència per ocupar de forma temporal aquest lloc de treball i se li oferirà la nova contractació. En el cas que la refusés, el candidat o candidata mantindrà la seva posició a la borsa per ulteriors necessitats i es contactarà amb els candidats d’acord amb l’orde de puntuació. 
+
+**Sisè.** Si durant el contracte la persona presenta la renuncia voluntària, passarà a ocupar el darrer lloc de la borsa de treball. 
+
+**Setè.** Quan la persona aspirant finalitzi el contracte mantindrà la seva posició a la borsa de treball. 
+
+**Vuitè.** En els casos en què en finalitzar, hi hagi un informe negatiu de la persona responsable del servei on hagi estat destinada, la persona aspirant deixarà de formar part de la borsa de treball.
+
+<!-- pàgina 14 -->
+
+**Base 12a. Contractació i període de prova, per necessitats de la borsa de treball.** 
+
+En el moment que hi hagi la necessitat de cobrir interinament una plaça vacant o cobrir una substitució, els/les aspirants seleccionats/des es cridaran d’acord amb l’ordre de puntuació, sempre que existeixi consignació pressupostària suficient i adequada, i seran contractats/des amb el període de prova que s'indica a continuació. 
+
+Els contractes laborals que es formalitzaran podran ser de dos tipus: 
+
+- a) Contracte laboral  per cobrir la vacant d’un lloc de treball a l’Ajuntament fins que aquesta vacant no sigui coberta de forma definitiva o bé es produeixi l’amortització del lloc de treball, amb un període de prova de 1 mes. 
+
+- b) Contracte laboral  per cobrir la substitució d’un lloc de treball subjecte a reserva de plaça mentre duri la situació que provoca la reserva, amb un període de prova de 15 dies. 
+
+Durant el període de prova es realitzarà una avaluació per part d'una persona responsable del servei on hagi estat destinada, que tindrà en compte l’aplicació de coneixements pràctics i de la formació, la capacitat per a la realització de tasques i grau de fiabilitat en aquestes, disposició de complir o acceptar suggeriments i indicacions, la relació i integració en equips de treball i col·laboració amb la resta d’empleats, capacitat d’assumir tasques encomanades i acceptar com a propis els resultats, capacitat de prendre decisions i el nivell de dedicació efectiva al compliment de les seves funcions. 
+
+Si no es supera el període de prova es produirà el cessament de l’empleat o empleada i deixarà de formar part de la borsa de treball. 
+
+Si la persona contractadarenunciés al contracte durant la seva durada, passarà automàticament a ocupar el darrer lloc de la borsa de treball i podrà ser contractada la persona que ocupi el primer lloc a la borsa de treball, i així successivament. 
+
+## **Base 13a. Incidències. Recursos.** 
+
+Mentre estigui constituït, el tribunal qualificador està facultat per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que corresponguin en tots els supòsits no previstos en elles per tal de facilitar el desenvolupament normal del procés selectiu, els quals podran ser objecte de recurs d’alçada davant de l’Alcaldia, en el termini màxim d’un mes a comptar des de l’endemà a la data de la seva notificació o publicació. Abans de la constitució del tribunal i després que aquest hagi efectuat la seva proposta, aquesta facultat correspondrà a l’Alcaldia. 
+
+Les presents bases i convocatòria podran ser impugnades de conformitat amb allò que s'ha fixat en la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+Així mateix, la Jurisdicció competent per resoldre les controvèrsies en relació amb els efectes i resolució del contracte laboral serà la Jurisdicció Social.
+
+<!-- pàgina 15 -->
+
+Contra la convocatòria i les seves bases, que esgoten la via administrativa, els interessats podran interposar demanda davant els jutjats socials de Granollers en el termini de DOS MESOS comptats des del dia següent al d’aquesta notificació, a quina demanda s’haurà d’adjuntar còpia d’aquestes bases amb una altra còpia de tot per a la part demandada, d’acord a allò que estableix l’article 69, núm. 1 de la Llei 36/2011, de 10 d’octubre, reguladora de la jurisdicció social, en la seva redacció donada per la Llei 39/2015, d’1 d’octubre. 
+
+Per tot allò que no preveuen les bases serà d’aplicació el Decret Legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la Refosa en un text únic de la Llei de la Funció Pública de l’Administració de la Generalitat de Catalunya, el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del Personal al Servei de les Entitats Locals, el Reial Decret Legislatiu 5/2015, del 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic, el Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, la Llei 7/1985, de 2 d’abril, de Bases del Règim Local; el Reial Decret Legislatiu 781/1986, de 18 d’abril, pel qual s’aprova el Text Refós de les disposicions legals vigents en matèria de Règim Local, Reial Decret Legislatiu 2/2015, del 23 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut dels Treballadors i la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat a l'ocupació pública. 
+
+Per la mera concurrència als processos selectius s'entén que la persona aspirant accepta íntegrament aquestes bases, tret que, prèviament, hagi exercit el seu dret a impugnar-les. 
+
+## **Base 14a. Protecció de dades** 
+
+Els aspirants amb la formalització i presentació de la sol·licitud, donen el seu consentiment al tractament de les dades de caràcter personal que són necessàries per a prendre part en la convocatòria i per a la consulta de dades personals d’altres Administracions Públiques que siguin necessàries, durant la tramitació del procés selectiu, d’acord amb la normativa vigent. En el supòsit de consultes fetes per Internet, i per garantir el respecte i la confidencialitat de les dades dels/les aspirants en el marc del dret fonamental a la autodeterminació informativa, resultant de la entrada en vigor de la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades de caràcter personal, el número corresponent al registre d'entrada de la sol·licitud presentada en el registre de l’Ajuntament per participar en la convocatòria, constituirà la referència per a cada aspirant, a l'efecte d'informar-se. 
+
+Cànoves i Samalús, 8 de maig de  2024 
+
+# **L’Alcalde,** 
+
+# **Josep Cuch i Codina**
+
+<!-- pàgina 16 -->
+
+## **ANNEX 1 MODEL D’INSTÀNCIA** 
+
+|En/Na<br>...........................................................|............|..................|..........|..........,|
+|---|---|---|---|---|
+|veí/na<br>de<br>...............................................,|amb|domicili|al|Carrer|
+|............................................................................|núm. .|........., pis|.........|., codi|
+|postal<br>...................,||||telèfon|
+|..............................................................................<br>...................................................,|...........|......, amb|DNI|núm.|
+
+
+## **EXPOSO:** 
+
+Que havent tingut coneixement del procés de selecció d’una plaça de **Integrador/a Social, grup C1** , quina convocatòria és publicada al (BOP) número ....................., de ............. de ........................ de 20......, 
+
+## **MANIFESTO:** 
+
+I. - Que compleixo totes i cadascuna de les condicions exigides a les bases referides a la data en què expira el termini assenyalat per a la presentació d’instàncies, gaudint de la següent titulació acadèmica escaient. 
+
+II. – Que desitjo optar a la plaça de **Integrador/a Social** , per la qual cosa al·lego els següents mèrits, a la vista del que disposen les bases: *_______________________________________________________________ 
+
+__________ *_______________________________________________________________ __________ *_______________________________________________________________ __________ *_______________________________________________________________ __________ *_______________________________________________________________ 
+
+III. – Que per acreditar els mèrits anteriorment exposats, adjunt acompanyo la següent documentació: 
+
+*_______________________________________________________________
+
+<!-- pàgina 17 -->
+
+*_______________________________________________________________ __________ *_______________________________________________________________ __________ *_______________________________________________________________ __________ *_______________________________________________________________ __________ 
+
+IV. – Que tanmateix, acompanyo a la present instància els següents documents: 
+
+- fotocòpia del document nacional d’identitat. 
+
+- currículum vitae de l’aspirant i vida laboral. 
+
+- fotocòpia del títol acadèmic requerit per a la plaça, o certificat lliurat per l’òrgan competent que n’acrediti l’equivalència. 
+
+- fotocòpia de la documentació acreditativa dels mèrits al·legats en el currículum i valorables en la fase de concurs. 
+
+- fotocòpia, si s’escau, del nivell de suficiència C1 de la Junta Permanent de Català o de l’Escola d’Administració Pública o equivalent. 
+
+Per tot això, **SOL·LICITO** : 
+
+Que tingueu per formulada la present sol·licitud per concórrer a la selecció de la plaça de **Integrador/a social, grup C1** , juntament amb la documentació que s’acompanya, i sigui admès/a com a aspirant al procés selectiu. 
+
+Cànoves i Samalús., ......... de ........................................ de 2024 SIGNATURA 
+
+IL·LM. SR. ALCALDE DE L’AJUNTAMENT DE CÀNOVES I SAMALÚS
+

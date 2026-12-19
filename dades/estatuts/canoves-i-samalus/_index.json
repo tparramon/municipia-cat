@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08042",
+  "nom": "Cànoves i Samalús",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.canovesisamalus.cat",
+  "slug_portal": "canovesisamalus"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/canovesisamalus/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2010-0a1d33",
+   "titol": "Estatuts del Consell del Poble de Samalús",
+   "data": "2010-03-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100313/BOPB_20100313_030_030.pdf&76bebdf4e5fd200138ecddac7f001a30e39e87c2e9520addbf94fb7fbcb25c97",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100313/BOPB_20100313_030_030.pdf&76bebdf4e5fd200138ecddac7f001a30e39e87c2e9520addbf94fb7fbcb25c97 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2008-5582ca",
+   "titol": "Estatuts del Consell del Poble de Samalús — Aprovació inicial (DOGC 5195)",
+   "data": "2008-08-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080814/08219132.pdf&c4e48fa752fe8bedf8f56a9f35f91ecc301d8a1d3d62adc6c6ac775d7d81873c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080814/08219132.pdf&c4e48fa752fe8bedf8f56a9f35f91ecc301d8a1d3d62adc6c6ac775d7d81873c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2008-008e56",
+   "titol": "Estatuts del Consell del Poble de Samalús — Aprovació inicial (BOPB 194)",
+   "data": "2008-08-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/08/20080813/BOPB_20080813_014_015.pdf&7d1d873f389028a16aeeb8717b94645b797f2fe003901231ffd28ea3a3c935e9",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/08/20080813/BOPB_20080813_014_015.pdf&7d1d873f389028a16aeeb8717b94645b797f2fe003901231ffd28ea3a3c935e9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
