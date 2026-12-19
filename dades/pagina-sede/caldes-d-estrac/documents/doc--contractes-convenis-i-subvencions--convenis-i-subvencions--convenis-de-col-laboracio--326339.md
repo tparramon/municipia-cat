@@ -1,0 +1,352 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--326339"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08032"
+titol: "CONVENI CONVENI INTERADMINISTRATIU PER A LA MILLORA DE LES COMUNICACIONS DE TRANSPORT PÚBLIC PER CARRETERA-2024 signat per totes les parts 15-03 -2025"
+url: "https://caldetes.eadministracio.cat/preview-document/ad84a3ff-72d4-4866-b0ed-c92ab2387b6c"
+pdf: "https://caldetes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrc8J4vVm7sXrKnV9PNaP8LTDmprdfMQeSEtGKXJWEX4H6Xy1B79EDlCCIf29V46AmxBcahb6P1Bdm4H3A-xDMwR_loj1BTprkAcxftMJzIUq99XPI1Xsc4WfvDMUHMJ8VhTucjXb2TZPDB4xI_gfNQ.pdf"
+pagines: 14
+paraules: 5224
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_1_ 
+
+
+**Conveni entre l’Administració de la Generalitat de Catalunya mitjançant el Departament de Territori, Habitatge i Transició Ecològica, l’Autoritat del Transport Metropolità, l’Ajuntament de Sant Vicenç de Montalt, l’Ajuntament de Caldes d’Estrac i la societat Empresa Casas, SA per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera entre Sant Vicenç de Montalt i Caldes d’Estrac** 
+
+# **HI INTERVENEN** 
+
+
+El senyor **Manel Nadal i Farreras,** que actua en representació de l’Administració de la Generalitat de Catalunya mitjançant el Departament de Territori, Habitatge i Transició Ecològica, en qualitat de Secretari de Mobilitat i Infraestructures segons nomenament mitjançant Decret 170/2024, de 27 d’agost (DOGC núm. 9236, de 28.8.2024) i en virtut de les atribucions que li confereix l’article 4.3 de la Resolució TER/285/2023, de 2 de febrer, de delegació de competències de la persona titular del Departament de Territori en diversos òrgans del Departament (DOGC núm. 8849, de 7.2.2023), i d’acord amb el que determina l’article 8 de la Llei 26/2010, del 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya. 
+
+El senyor **Manuel Valdes Lopez** , que actua en representació de l'Autoritat del Transport Metropolità (d’ara endavant, ATM), en qualitat de director general, segons el nomenament del Consell d'Administració de I'ATM de 19 de de desembre de 2023, i en virtut de les atribucions que li confereix l’article 11.e) del text refós dels Estatuts del Consorci, aprovats per l’Acord de govern de data 21 de febrer de 2017 (DOGC núm. 7315, de 23.2.2017) i per l’Acord de govern de data 4 de gener de 2022 (DOGC núm. 8579 de 7.1.2022). 
+
+El senyor **Javier Sandoval Carrillo** , que actua en representació de l’Ajuntament de Sant Vicenç de Montalt, en qualitat d’alcalde, segons el nomenament de data 17 de juny de 2023, i en virtut de les atribucions que li confereixen els articles 21.1b) de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, i 53.1 del text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d’abril. 
+
+El senyor **Albert Batlle Salvaña** , que actua en representació de l’Ajuntament de Caldes d’Estrac, en qualitat d'alcalde, segons el nomenament de data 17 de juny de 2023, i en virtut de les atribucions que li confereixen els articles 21.1b) de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, i 53.1 del text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d’abril. 
+
+I, el senyor **Josep Maria Martí i Escursell** , que actua en representació d’Empresa Casas, SA, en qualitat de representant de l'Administradora única Marfina, SL, segons escriptura de poder atorgada pel notari Miquel Tarragona Coromina en data 20 de juliol de 2009. 
+
+Les parts signants, que actuen en exercici dels càrrecs respectius, declaren i manifesten que intervenen en aquest conveni amb la capacitat legal necessària i la competència suficient per subscriure’l, i a aquest efecte, 
+
+# **EXPOSEN** 
+
+1. L’Estatut d’autonomia de Catalunya, aprovat per la Llei orgànica 6/2006, de 19 de juliol, fixa a l’article 169 la competència exclusiva de la Generalitat de Catalunya sobre els transports terrestres de viatgers per carretera que transcorrin íntegrament dins el territori de Catalunya. 
+
+
+Doc.original signat per: Javier SANDOVAL CARRILLO 29/11/2024, Albert Batlle Salvaña 11/12/2024, JOSEP MARIA MARTI 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras 12/03/2025 
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 1 de 14 
+
+`*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 2 -->
+
+L’apartat 3 de l'article 30 de la Llei 12/1987, del 28 de maig, de regulació del transport de viatgers per carretera mitjançant vehicles de motor, modificada per la Llei 5/2020, del 29 d'abril, de mesures fiscals, financeres, administratives i del sector públic i de creació de l'impost sobre les instal·lacions que incideixen en el medi ambient, reconeix a l’administració autonòmica i als ajuntaments la possibilitat de subscriure convenis per coordinar els transports urbans i els transports interurbans quan raons d'interès públic ho aconsellin. 
+
+L’article 11 dels estatuts de l’ATM, aprovats per l’Acord de Govern de la Generalitat de Catalunya de data 21 de febrer de 2017 (ACORD GOV/16/2017), faculta el Consorci per subscriure convenis i protocols amb els operadors de transport col·lectiu. 
+
+De conformitat amb l’article 66.3 del text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d’abril, els ajuntaments de Sant Vicenç de Montalt i de Caldes d’Estrac tenen competències pròpies sobre el transport públic de viatgers. 
+
+La societat Empresa Casas, SA és titular de la concessió per a l’explotació del servei regular de transport públic de viatgers per carretera Barcelona a Mataró amb filloles (V-6434), de competència de la Generalitat de Catalunya. 
+
+2. En data 3 d’abril de 2024 es formalitza el Conveni entre l’Administració de la Generalitat de Catalunya mitjançant el Departament de Territori (actualment, Departament de Territori, Habitatge i Transició Ecològica), l’Autoritat del Transport Metropolità, l’Ajuntament de Sant Vicenç de Montalt, l’Ajuntament de Caldes d’Estrac i la societat Empresa Casas, SA per a la millora dels serveis de transport de viatgers per carretera entre Sant Vicenç de Montalt i Caldes d’Estrac, en què es defineixen les actuacions de les parts per a la millora de les comunicacions mitjançant serveis de transport públic de viatgers per carretera en les esmentades poblacions, per a l’any 2023, amb l’establiment de les comunicacions que se’n detallen en els annexos dins del servei regular interurbà de transport de viatgers per carretera Barcelona a Mataró amb filloles (V-6434), del qual és concessionària la societat Empresa Casas, SA. 
+
+Un cop exhaurida la vigència del Conveni esmentat, la continuïtat de les actuacions que n’eren l’objecte exigeix la formalització d’un nou conveni al respecte. 
+
+3. Els ajuntaments de Sant Vicenç de Montalt i de Caldes d’Estrac consideren necessari mantenir l’oferta de transport de viatgers per carretera entre Sant Vicenç de Montalt i Caldes d’Estrac, dins el servei públic regular de transport de viatgers per carretera Barcelona a Mataró amb filloles (V-6434). 
+
+4. El Departament de Territori, Habitatge i Transició Ecològica, dins de les actuacions per a la millora de la xarxa de transport públic de viatgers, amb la finalitat de permetre a la ciutadania exercir el seu dret de mobilitat amb una assignació més eficient dels recursos, considera positiu mantenir els serveis que atenen Sant Vicenç de Montalt i Caldes d’Estrac de manera que es mantingui l’oferta de transport en aquests municipis. 
+
+5. La comunicació entre els diferents nuclis de la població de Sant Vicenç de Montalt i de Caldes d’Estrac és atesa pel servei regular de transport públic de viatgers per carretera Barcelona a Mataró amb filloles (V-6434), del qual és concessionària la societat Empresa Casas, SA. 
+
+6. La Resolució de 28 d’octubre de 2003, aprova el Pla d'innovació i millora de la qualitat de la societat Empresa Casas, SA. De conformitat amb la clàusula sisena, el Pla d'innovació i millora de la qualitat presentat per la societat Empresa Casas, SA no suposa un compromís de despesa pel Departament de Territori, Habitatge i Transició Ecològica quant a l'atorgament 
+
+
+Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al Javier SANDOVAL CARRILLO web csv.gencat.cat fins al 13/03/2028 29/11/2024,Albert Batlle Salvaña Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29Data creació còpia: 11/12/2024, JOSEP MARIA MARTI CODI SEGUR DE VERIFICACIÓ 20/02/2025, MANUEL VALDÉS LÓPEZ Pàgina 2 de 14 27/02/2025, Manuel Nadal Farreras `*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 12/03/2025 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC 
+
+
+_2_
+
+<!-- pàgina 3 -->
+
+_3_ 
+
+
+de futures subvencions i ajuts públics per tal d’atendre a l'explotació de les concessions de les quals és titular la societat Empresa Casas, SA, per a l'execució de les mesures contingudes en el Pla. En tot cas, l'atorgament de les esmentades subvencions i ajuts públics resta supeditat al compliment de les condicions que es puguin establir en els programes de subvencions segons la disponibilitat pressupostària existent, i el seu atorgament es durà a terme amb la tramitació prèvia de l'expedient corresponent d’acord amb la normativa vigent en matèria de subvencions i a la que en cada cas sigui d'aplicació segons les bases per a l'atorgament dels ajuts de què es tracti. 
+
+El Pla d'innovació i millora de la qualitat de la societat Empresa Casas, SA, no inclou, dins de les mesures que s'hi contenen i que són compensades per l'ampliació concessional, la prestació dels serveis regulars de transport públic detallats en aquest Conveni a càrrec de l’empresa concessionària, per la qual cosa és necessari preveure una compensació econòmica per atendre el desequilibri econòmic que produeix la concessió de la qual és titular l’empresa esmentada. 
+
+7. Tant els ajuntaments de Sant Vicenç de Montalt i de Caldes d’Estrac com el Departament de Territori, Habitatge i Transició Ecològica consideren adient mantenir les condicions de la prestació del servei regular interurbà de transport públic de viatgers per carretera Barcelona a Mataró amb filloles (V-6439) a fi d’assolir un nivell de servei que doni una cobertura suficient al dret de mobilitat de les persones usuàries de Sant Vicenç de Montalt i de Caldes d’Estrac i garantir-ne l’accés a la xarxa de transport metropolità de la Regió Metropolitana de Barcelona, especialment als serveis ferroviaris a Caldes d’Estrac. 
+
+8. L’ATM, consorci que regula el sistema tarifari integrat, considera positiu mantenir els serveis de transport de Sant Vicenç de Montalt i de Caldes d’Estrac, que es mantenen incorporats en el referit sistema tarifari integrat de la Regió Metropolitana de Barcelona. 
+
+9. D’acord amb les consideracions exposades, les parts creuen necessari establir, mitjançant aquest Conveni, un marc de col·laboració que permeti la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera d’aquests municipis adaptant-lo a la demanda de transport detectada, al mateix temps que fixen un règim de finançament estable que garanteixi l’equilibri econòmic necessari per assolir uns nivells correctes de prestació del servei en benefici de les persones usuàries. 
+
+Per tot el que s’ha exposat, d'acord amb aquestes consideracions, les parts 
+
+# **ACORDEN** 
+
+Primer. Objecte del conveni 
+
+Aquest Conveni té com a objectiu definir les actuacions de les parts per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera a Sant Vicenç de Montalt i a Caldes d’Estrac, amb la prestació durant l’exercici de 2024 de les comunicacions que es detallen en els annexos d'aquest Conveni dins del servei regular interurbà de transport públic de viatgers per carretera Barcelona a Mataró amb filloles (V6434), del qual és concessionària la societat Empresa Casas, SA. 
+
+Segon. Actuacions i compromisos de les parts 
+
+L’aleshores Departament de Territori i Sostenibilitat (actualment Departament de Territori, Habitatge i Transició Ecològica), mitjançant la Resolució de la cap de servei Territorial de Transports de Barcelona de data 30 de setembre de 2019, autoritzà a la societat Empresa Casas, SA les modificacions necessàries en les condicions de prestació del servei regular de 
+
+
+Doc.original signat per: Javier SANDOVAL CARRILLO 29/11/2024, Albert Batlle Salvaña 11/12/2024, JOSEP MARIA MARTI 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras 12/03/2025 
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 3 de 14 
+
+`*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 4 -->
+
+transport públic de viatgers per carretera, esmentat en el pacte anterior, per prestar els serveis de transport que són l’objecte d'aquest Conveni. 
+
+L'ATM assessora i fa el seguiment del servei especificat en aquest Conveni, que resta incorporat al sistema tarifari integrat de la Regió Metropolitana de Barcelona. 
+
+L'Ajuntament de Sant Vicenç de Montalt i l’Ajuntament de Caldes d’Estrac financen els serveis regulars de transport públic establerts en aquest Conveni, d’acord amb les prescripcions descrites en el pacte tercer, i en promouen l’ús de cara al públic usuari. 
+
+La societat Empresa Casas, SA, es compromet a prestar els serveis de transport de viatgers esmentats en les condicions que figuren en els annexos d’aquest Conveni. 
+
+Tercer. Règim econòmic i finançament del servei 
+
+L’Ajuntament de Sant Vicenç de Montalt i l’Ajuntament de Caldes d’Estrac assumeixen, amb càrrec als seus pressupostos, el finançament de la prestació del servei de transport especificat en aquest Conveni. Aquesta aportació es calcula com la diferència dels costos estimats d’explotació del servei i els ingressos obtinguts en concepte de recaptació del servei que es detalla en el pressupost que s’acompanya com a annex 2, xifrat en **193.491,90** euros anuals, per a l’any 2024. 
+
+Les aportacions econòmiques s’efectuaran de conformitat amb els criteris i les quanties que es detallen: 
+
+- Ajuntament de Sant Vicenç de Montalt fins a un màxim de 172.154,37 euros (88,97%) anuals, amb càrrec a la partida pressupostària 2024/12/4411/47900. 
+
+- Ajuntament de Caldes d’Estrac fins a un màxim de 21.337,53 euros (11,03%) anuals, amb càrrec a la partida pressupostària 22.440.472600. 
+
+El pressupost del servei es podrà revisar amb motiu de la modificació del servei de transport detallat en aquest Conveni en els termes que preveu el pacte cinquè, mitjançant la formalització de la corresponent addenda de modificació, i es prendrà com a base el desglossament de costos del pressupost del servei tal i com s’expressa en l’annex 2 que s’adaptarà a la nova situació. 
+
+Quart. Liquidació 
+
+L'abonament de les aportacions econòmiques dels ajuntaments Sant Vicenç de Montalt i de Caldes d’Estrac s'efectuarà mensualment amb caràcter provisional i a compte mitjançant transferència bancària a favor d’Empresa Casas, SA, en un termini màxim de trenta dies des de la data de presentació de la sol·licitud de l’aportació corresponent. 
+
+Amb aquesta finalitat, Empresa Casas, SA, haurà de presentar davant l'Ajuntament de Sant Vicenç de Montalt i de l’Ajuntament de Caldes d’Estrac, dins la setmana següent a la finalització de cada mes, una sol·licitud d’aportació resultant de la dotzena part a la quota del pressupost d’explotació menys els ingressos d’explotació del mes corresponent, acompanyada de la documentació següent: una breu memòria explicativa del desenvolupament dels serveis en aquell mes, que reculli l’estadística d’ús, els ingressos obtinguts i les potencials incidències en la seva prestació. 
+
+Els ingressos es repartiran d’acord amb les proporcions establertes en el finançament, és a dir, un 88,97% per a Sant Vicenç de Montalt i un 11,03% per a Caldes d’Estrac. 
+
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 4 de 14 
+
+Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al Javier SANDOVAL CARRILLO web csv.gencat.cat fins al 13/03/2028 29/11/2024, Albert Batlle Salvaña Original electrònic / Còpia electrònica autèntica 11/12/2024, JOSEP MARIA MARTI CODI SEGUR DE VERIFICACIÓ 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras `*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 12/03/2025 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC 
+
+
+_4_
+
+<!-- pàgina 5 -->
+
+_5_ 
+
+
+Amb motiu de la presentació de la documentació corresponent al darrer mes de l'any, la societat Empresa Casas, SA, presentarà, a més, una liquidació anual dels serveis en què es detallin els ingressos obtinguts i les seves despeses d'explotació, calculades d’acord amb els criteris establerts en el pressupost que recull l'annex 2, a fi de poder fer la liquidació definitiva del servei. 
+
+# Cinquè. Modificacions de les condicions de prestació dels serveis 
+
+Amb caràcter previ a l’autorització de modificacions en les condicions de prestació del servei que és objecte d’aquest Conveni, el Departament de Territori, Habitatge i Transició Ecològica consultarà als ajuntaments de Sant Vicenç de Montalt i de Caldes d’Estrac sobre l’oportunitat de la modificació proposada. Així mateix, els esmentats ajuntaments de Sant Vicenç de Montalt i de Caldes d’Estrac poden proposar al Departament de Territori, Habitatge i Transició Ecològica la introducció d’aquelles modificacions en les condicions de prestació del servei que considerin oportunes, que s’hauran de tramitar d’acord amb la normativa vigent. 
+
+En ambdós casos, les modificacions en la prestació dels serveis s’hauran de recollir de forma expressa en l’addenda de modificació de les condicions de prestació dels serveis corresponent, i pel cas que comportin una alteració de les condicions econòmiques de prestació del servei previst en aquest Conveni, les parts, acorden que aquesta addenda haurà d’incloure també la corresponent revisió del pressupost. 
+
+Sisè. Títols i tarifes 
+
+En els serveis de transport objecte d’aquest Conveni seran aplicables els títols de transport del sistema tarifari integrat de l’ATM de Barcelona i el sistema de tarifació social en els termes que es detallen a l’annex 3. 
+
+Setè. Controls i inspecció 
+
+El Departament de Territori, Habitatge i Transició Ecològica, l'Ajuntament de Sant Vicenç de Montalt i l’Ajuntament de Caldes d’Estrac poden efectuar els controls i les inspeccions que considerin oportunes en relació amb la prestació dels serveis establerts en aquest Conveni. En qualsevol cas, correspon al Departament de Territori, Habitatge i Transició Ecològica l'adopció de les mesures sancionadores corresponents en el cas que es constati l'incompliment d’alguna de les condicions de prestació dels serveis, amb la tramitació prèvia del corresponent expedient, en els termes que preveu la normativa vigent en matèria de transport de viatgers per carretera. 
+
+Vuitè. Material mòbil per a la prestació dels serveis 
+
+El servei previst en aquest Conveni es farà amb un vehicle adaptat a persones amb mobilitat reduïda, que haurà d'anar degudament identificat, de conformitat amb els requeriments d'imatge corresponents en els termes establerts per l’Ajuntament de Sant Vicenç de Montalt, l’Ajuntament de Caldes d’Estrac i el Departament de Territori, Habitatge i Transició Ecològica, sense perjudici del seguiment de les especificacions que corresponguin per la participació del servei en el sistema tarifari integrat de l'ATM. 
+
+Novè. Comissió de seguiment 
+
+Les parts acorden crear una Comissió de seguiment d’aquest Conveni, que té com a funció principal vetllar pel correcte desenvolupament dels seus objectius i, específicament, per tal de liquidar les aportacions de les administracions signants en els termes que preveu el pacte quart, és a dir, avaluar el grau d’assoliment de l’objecte del Conveni, en especial controlar el 
+
+
+Doc.original signat per: Javier SANDOVAL CARRILLO 29/11/2024, Albert Batlle Salvaña 11/12/2024, JOSEP MARIA MARTI 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras 12/03/2025 
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 5 de 14 
+
+`*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 6 -->
+
+compliment dels seus aspectes econòmics, així com l’execució dels compromisos i actuacions assumits per les parts. 
+
+Així mateix, aquesta Comissió és competent per a conèixer, amb caràcter previ a la jurisdicció contenciosa administrativa, els conflictes i les discrepàncies que sorgeixin entre les parts relatius a la interpretació i/o compliment del contingut del present Conveni, amb l’objectiu de resoldre’ls de mutu acord sota els criteris de bona fe i de col·laboració mútua, sense perjudici del que preveu el pacte catorzè. 
+
+Pel que fa la composició, amb un representant de cadascuna de les parts signants, i el funcionament d’aquesta Comissió de seguiment, es regulen per les previsions contingudes al règim jurídic dels òrgans col·legiats previst al capítol II del títol I de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya. 
+
+Desè. Vigència 
+
+Aquest Conveni és vigent fins el 31 de desembre de 2024, i fins a la liquidació de la despesa produïda per les actuacions que en constitueixen l’objecte. Aquesta vigència s’entén sense perjudici que les parts puguin acordar la continuïtat d’aquestes actuacions mitjançant la signatura d’un nou conveni. 
+
+Tanmateix, el pressupost anual es pot modificar d'acord amb el que preveu el pacte tercer d'aquest Conveni. 
+
+Un cop finalitzada la vigència del Conveni o acordada la seva resolució, la societat Empresa Casas, SA, cessarà en la prestació dels serveis de transport especificats en aquest Conveni sense dret a percebre cap indemnització pel que fa a les inversions o despeses realitzades. 
+
+Onzè. Causes d’extinció del conveni 
+
+1. A banda de l’expiració del termini de vigència com a causa d’extinció ordinària, constitueixen causes de resolució anticipada del present Conveni: 
+
+- la resolució unànime acordada entre les parts que l’han subscrit; 
+
+- la resolució unilateral per part de qualsevol de les parts signants; també la resolució per part de l’Administració de la Generalitat per motius d’interès públic degudament justificats; 
+
+- la denúncia d’alguna de les parts amb un preavís de dos mesos, comunicada de forma fefaent a les altres parts, sense que això afecti les accions ja començades i pendents d’acabar o es procedeixi a liquidar les obligacions contretes per cadascuna de les parts fins al moment de la resolució; 
+
+- l’incompliment per qualsevol de les parts de les obligacions i els compromisos contrets en aquest Conveni, que facultarà a les parts restants a exigir-ne el compliment efectiu. En aquest cas, qualsevol de les parts podrà notificar a la part incomplidora un requeriment perquè compleixi en un termini determinat amb les obligacions o compromisos que es consideren incomplerts. Aquest requeriment serà comunicat a les altres parts signants del present conveni. Si transcorregut el termini indicat al requeriment persisteix l'incompliment, s'entendrà resolt el conveni. 
+
+- la resolució del contracte de gestió de servei públic de transport de viatgers per carretera citat en l’acord primer; 
+
+- la impossibilitat sobrevinguda, legal o material, de donar compliment als pactes; 
+
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 6 de 14 
+
+Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al Javier SANDOVAL CARRILLO web csv.gencat.cat fins al 13/03/2028 29/11/2024, Albert Batlle Salvaña Original electrònic / Còpia electrònica autèntica 11/12/2024, JOSEP MARIA MARTI CODI SEGUR DE VERIFICACIÓ 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras `*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 12/03/2025 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC 
+
+
+_6_
+
+<!-- pàgina 7 -->
+
+_7_ 
+
+
+- la decisió judicial declaratòria de la nul·litat del conveni; 
+
+- qualsevol altra causa diferent de les anteriors prevista en el conveni o en altres lleis. 
+
+2. En cas d’extinció anticipada, les administracions signants vetllaran per garantir l’adequada finalització de les actuacions en curs, i, en el seu cas, els mecanismes que, si escau, pugui garantir el servei públic de transport. 
+
+Dotzè. Publicitat i transparència 
+
+Una vegada formalitzat, d’acord amb el que disposa l’article 110.3 de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, així com en compliment de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern i la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació i bon govern, aquest conveni s’ha de publicar en l’espai web corporatiu de les parts signatàries o mitjançant els mecanismes de publicitat activa propi de cada entitat. 
+
+# Tretzè. Llei aplicable 
+
+Aquest document es regeix pel que estableixen les clàusules que conté. Els aspectes que no prevegin es regeixen per la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya i la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
+
+Catorzè. Jurisdicció i competència judicial 
+
+Les qüestions derivades de l'aplicació i la interpretació d'aquest Conveni que no puguin ser resoltes per la Comissió de seguiment prevista en el pacte novè, restaran sotmeses a la Sala contenciosa administrativa del Tribunal Superior de Justícia de Catalunya. 
+
+I, en prova de conformitat amb tot el que s’hi ha exposat, les parts signen electrònicament aquest Conveni a un sol efecte. La data de Conveni és la de la darrera signatura. 
+
+Manel Nadal i Farreras, Manuel Valdes Lopez, secretari de Mobilitat i Infraestructures del director general de l’Autoritat del Departament de Territori, Habitatge i Transport Metropolità Transició Ecològica, per delegació Resolució TER/285/2023, de 2 de febrer (DOGC núm. 8849, de 7.2.2023) 
+
+Javier Sandoval Carrillo, Albert Batlle Salvaña, alcalde de Sant Vicenç de Montalt alcalde de Caldes d’Estrac 
+
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 7 de 14 
+
+Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al Javier SANDOVAL CARRILLO web csv.gencat.cat fins al 13/03/2028 29/11/2024, Albert Batlle Salvaña Original electrònic / Còpia electrònica autèntica 11/12/2024, JOSEP MARIA MARTI CODI SEGUR DE VERIFICACIÓ 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras `*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 12/03/2025 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 8 -->
+
+_8_ 
+
+
+Josep Maria Martí i Escursell, Empresa Casas, SA 
+
+
+Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al Javier SANDOVAL CARRILLO web csv.gencat.cat fins al 13/03/2028 29/11/2024,Albert Batlle Salvaña Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29Data creació còpia: 11/12/2024, JOSEP MARIA MARTI CODI SEGUR DE VERIFICACIÓ 20/02/2025, MANUEL VALDÉS LÓPEZ Pàgina 8 de 14 27/02/2025, Manuel Nadal Farreras `*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 12/03/2025 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 9 -->
+
+# **ANNEX 1. Horaris, parades i recorregut del servei** 
+
+_9_ 
+
+
+> Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 
+
+> Javier SANDOVAL CARRILLO  29/11/2024, 13/03/2028 Albert Batlle Salvaña  11/12/2024, JOSEP MARIA MARTI 20/02/2025, Data creació còpia: 
+
+> MANUEL VALDÉS LÓPEZ  27/02/2025,Manuel Nadal Farreras  12/03/2025 Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 9 de 14 *0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC* 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 10 -->
+
+_10_ 
+
+
+> Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 
+
+> Javier SANDOVAL CARRILLO  29/11/2024, 13/03/2028 Albert Batlle Salvaña  11/12/2024, JOSEP MARIA MARTI 20/02/2025, Data creació còpia: 
+
+> MANUEL VALDÉS LÓPEZ  27/02/2025,Manuel Nadal Farreras  12/03/2025 Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 10 de 14 *0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC* 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 11 -->
+
+_11_ 
+
+
+Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al Javier SANDOVAL CARRILLO web csv.gencat.cat fins al 13/03/2028 29/11/2024,Albert Batlle Salvaña Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29Data creació còpia: 11/12/2024, JOSEP MARIA MARTI CODI SEGUR DE VERIFICACIÓ 20/02/2025, MANUEL VALDÉS LÓPEZ Pàgina 11 de 14 27/02/2025, Manuel Nadal Farreras `*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 12/03/2025 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 12 -->
+
+12 
+
+
+Doc.original signat per: Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al Javier SANDOVAL CARRILLO web csv.gencat.cat fins al 13/03/2028 29/11/2024,Albert Batlle Salvaña Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29Data creació còpia: 11/12/2024, JOSEP MARIA MARTI CODI SEGUR DE VERIFICACIÓ 20/02/2025, MANUEL VALDÉS LÓPEZ Pàgina 12 de 14 27/02/2025, Manuel Nadal Farreras `*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 12/03/2025 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 13 -->
+
+**ANNEX 2. Pressupost 2024** 
+
+
+Distribució dels costos per any: 
+
+
+13 
+
+
+Doc.original signat per: Javier SANDOVAL CARRILLO 29/11/2024, Albert Batlle Salvaña 11/12/2024, JOSEP MARIA MARTI 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras 12/03/2025 
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 13 de 14 
+
+`*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
+<!-- pàgina 14 -->
+
+14 
+
+
+# **ANNEX 3. Gamma de títols i preus** 
+
+Seran vàlids per aquest servei els títols següents: 
+
+- Bitllet senzill. 
+
+- Títols ATM. Resultaran d’aplicació els títols de transport integrats aprovats pel Consell d’Administració de l’Autoritat del Transport Metropolità. 
+
+- Títols propis de l’operador: 
+
+   - Targeta Bonificada C21: Títol monomodal, personal i anual, amb un preu de validació del 80% del preu de la T-casual d’ATM, vàlid per a realitzar qualsevol trajecte de la línia C21, amb viatges il·limitats. 
+
+Aquest títol només el podran adquirir els Ajuntaments de Sant Vicenç de Montalt i de Caldes d’Estrac directament al proveïdor autoritzat per ATM i Empresa Casas. 
+
+Serà responsabilitat dels ajuntaments, la distribució / venda d’aquests títols, el qual podrà ser lliurat amb un descompte de fins al 100% o a preu reduït a les persones beneficiàries, segons les condicions que estableixi cada Ajuntament. 
+
+En relació a la facturació d’aquest títol, Empresa Casas SA, a part de la liquidació mensual del servei, realitzarà una factura mensual on es facturaran les validacions d’aquesta targeta per un import del 80% del preu de la T-casual ATM a cada Ajuntament. 
+
+
+Doc.original signat per: Javier SANDOVAL CARRILLO 29/11/2024, Albert Batlle Salvaña 11/12/2024, JOSEP MARIA MARTI 20/02/2025, MANUEL VALDÉS LÓPEZ 27/02/2025, Manuel Nadal Farreras 12/03/2025 
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la seva integritat al web csv.gencat.cat fins al 13/03/2028 Data creació còpia: Original electrònic / Còpia electrònica autèntica 13/03/2025 09:00:29 CODI SEGUR DE VERIFICACIÓ Pàgina 14 de 14 
+
+`*0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC*` 0MYOMKMX9S4C64P6PAUUHHEZ2TA2JVVC
+
