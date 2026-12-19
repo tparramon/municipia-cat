@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 354
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 ACORDS JUNTA DE GOVERN
 

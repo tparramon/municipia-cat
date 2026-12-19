@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 52
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Podeu consultar incidències de serveis a través de l'App de E-Agora de l'Ajuntament de Salàs de Pallars.
 
