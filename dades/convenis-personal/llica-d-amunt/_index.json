@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08107",
+  "nom": "Lliçà d'Amunt",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.llicamunt.cat",
+  "slug_portal": "llicadamunt"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/llicadamunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 25,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2021-a1a8a7",
+   "titol": "Ajuntament de Lliça d'Amunt, personal laboral",
+   "data": "2021-03-19",
+   "url": "https://cido.diba.cat/convenis_collectius/7434",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_06_19990614_DOGC_19990614_018_022.pdf",
+   "fitxer": "documents/CV-2021-a1a8a7.md",
+   "pagines": 5,
+   "paraules": 6808,
+   "sha256": "79f95515df37d515",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2008-4da4fe",
+   "titol": "Ajuntament de Lliçà d'Amunt, personal funcionari",
+   "data": "2008-11-13",
+   "url": "https://cido.diba.cat/convenis_collectius/14416",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_11_20081113_08298035.pdf",
+   "fitxer": "documents/CV-2008-4da4fe.md",
+   "pagines": 20,
+   "paraules": 9899,
+   "sha256": "b0a133bee2dbc36e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
