@@ -8,10 +8,10 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2016-07-05"
 pagines: 1
-paraules: 33
+paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Brigada municipal | Opel | Corsa | Utilitari | 2012 | 1 | 1 |

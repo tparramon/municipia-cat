@@ -4,14 +4,14 @@
   "nom": "Verdú",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.verdu.cat",
+  "web": "https://www.verdu.cat",
   "slug_portal": "verdu"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 146,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "25242",
-   "titol": "pladepagaments",
-   "url": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1316,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9fe847d9248c419b66bb011aa0c8d1e2789f1120fc48a4530f25e87f4abb98fd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12bda9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12bda9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "25242",
+   "titol": "pladepagaments",
+   "url": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1316,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9fe847d9248c419b66bb011aa0c8d1e2789f1120fc48a4530f25e87f4abb98fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a39923",
@@ -2245,25 +2245,6 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a39923.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cbd42c",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "25242",
-   "titol": "projecte executiu",
-   "url": "https://seu-e.cat/documents/836152/9123020/projecte+executiu.pdf/c8661a4c-b50b-4347-af7e-2fd71c44571e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/836152/9123020/projecte+executiu.pdf/c8661a4c-b50b-4347-af7e-2fd71c44571e",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
-   "paraules": 79469,
-   "pagines": 195,
-   "extraccio": "mixt",
-   "sha256": "711cc9bc3d6a71354cd62f87a418e2f7ac5afa4bf97a7dfa04e3bffd1eb155e5",
-   "format": "pdf",
-   "avisos": "9 de 195 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cbd42c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--661003",
@@ -2338,22 +2319,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dc8b79.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6e4084",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cbd42c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
    "ine": "25242",
-   "titol": "Certificat i fiscalització",
-   "url": "https://seu-e.cat/documents/836152/9123020/Certificat+i+fiscalitzaci%C3%B3.pdf/9660dca0-3bdd-482b-aaad-da07894a9416",
+   "titol": "projecte executiu",
+   "url": "https://seu-e.cat/documents/836152/9123020/projecte+executiu.pdf/c8661a4c-b50b-4347-af7e-2fd71c44571e",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/836152/9123020/Certificat+i+fiscalitzaci%C3%B3.pdf/9660dca0-3bdd-482b-aaad-da07894a9416",
+   "pdf": "https://seu-e.cat/documents/836152/9123020/projecte+executiu.pdf/c8661a4c-b50b-4347-af7e-2fd71c44571e",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
-   "paraules": 262,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "43567c825a96008d3707262c9a99dffd0b1409a8d42dde1739163cac938dbdf8",
+   "paraules": 79469,
+   "pagines": 195,
+   "extraccio": "mixt",
+   "sha256": "711cc9bc3d6a71354cd62f87a418e2f7ac5afa4bf97a7dfa04e3bffd1eb155e5",
    "format": "pdf",
+   "avisos": "9 de 195 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6e4084.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cbd42c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--0e2c56",
@@ -2386,6 +2368,24 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/836152/0/C%C3%A0rrecs+electes+Verd%C3%BA.xlsx/b936da0f-5aa7-42bc-aba4-6fcab50ebaf9 (https://seu-e.cat/documents/836152/0/C%C3%A0rrecs+electes+Verd%C3%BA.xlsx/b936da0f-5aa7-42bc-aba4-6fcab50ebaf9: ZIP que no sabem llegir a https://seu-e.cat/documents/836152/0/C%C3%A0rrecs+electes+Verd%C3%BA.xlsx/b936da0f-5aa7-42bc-a)"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6e4084",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "25242",
+   "titol": "Certificat i fiscalització",
+   "url": "https://seu-e.cat/documents/836152/9123020/Certificat+i+fiscalitzaci%C3%B3.pdf/9660dca0-3bdd-482b-aaad-da07894a9416",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/836152/9123020/Certificat+i+fiscalitzaci%C3%B3.pdf/9660dca0-3bdd-482b-aaad-da07894a9416",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
+   "paraules": 262,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "43567c825a96008d3707262c9a99dffd0b1409a8d42dde1739163cac938dbdf8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6e4084.md"
   }
  ],
  "pendents": 1

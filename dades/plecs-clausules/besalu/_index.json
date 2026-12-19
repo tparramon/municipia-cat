@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "17019",
+  "nom": "Besalú",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "http://www.besalu.cat",
+  "slug_portal": "besalu"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-plecs-de-clausules-generals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+  "portal": "https://seu-e.cat/ca/web/besalu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "PC-2001-1f9f30",
+   "titol": "Plec de clàusules administratives generals per als contractes de consultoria i assistència, de serveis i de subministraments",
+   "data": "2001-10-29",
+   "url": "https://cido.diba.cat/contractacio/2071455",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2001_08_20010822_BOPG_20010822_010_011.pdf",
+   "fitxer": "documents/PC-2001-1f9f30.md",
+   "pagines": 2,
+   "paraules": 1551,
+   "sha256": "100127949df348aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PC-2001-dca803",
+   "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obres",
+   "data": "2001-10-29",
+   "url": "https://cido.diba.cat/contractacio/2071456",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2001_08_20010822_BOPG_20010822_010_011.pdf",
+   "fitxer": "documents/PC-2001-dca803.md",
+   "pagines": 2,
+   "paraules": 1551,
+   "sha256": "100127949df348aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

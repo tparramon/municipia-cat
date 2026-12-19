@@ -1,0 +1,123 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--0c5ced"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+municipi: "08193"
+titol: "Retribucions del personal laboral i funcionari, any 2024"
+url: "https://www.seu-e.cat/documents/3453157/18463316/Retribucions+any+2024/9e36a4e4-6d79-4ea0-8860-e3fde943a7d7"
+data: "2024"
+pdf: "https://www.seu-e.cat/documents/3453157/18463316/Retribucions+any+2024/9e36a4e4-6d79-4ea0-8860-e3fde943a7d7"
+pagines: 2
+paraules: 831
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+vi
+v
+
+Ajuntament de
+Sant Iscle de Vallalta
+
+Carrer Escoles, núm. 2
+
+08359 Sant Iscle de Vallalta
+Tel. 93 794 61 28
+
+vvvvvv.santiscle.cat
+
+RETRIBUCIONS FERSONAL 2024
+
+P I Retr. Triennis / 12 120.00J C.Desti (C.C Com Product. Gratinie. CTresereria J C.
+Secretària-Interventora ).—17.080.00l c co: sol 2453854) ciiz04( 1025244 0.00 1ESDJI 0.00 EE 000l 33378412
+Aux administrativa 10 07400Í 3015.001T ESE CI ERC IS 185350 1755 Es 1.00 O00l OSO00lsl 3T4652B)
+Aux administrativa 10.074.00 IE GCI ESE TI ESC TI EET 0.00 0.00 0.00 ci620).— 22600.40
+Vigilant municipal D13cés) 21050) 944343) cie) die ds) De 410220 DO DIU 2708151
+Arquitecte 7 mesos 10.188.93 cool aasesal cecs) perces 0.00 0.00 0.00 0.00 3 623.489
+Hores extres I 5. 0D2,44 3.802.44/
+TOTAL 5148435) 10:417.53) 67/30150) 30.822.84/3204718)— 341632) — 868184) — 580244) — 585238) — 351644) 16185154)
+
+820 130.000 B20 130.02 / E20 1650.01 820 1300200 EO 1900202 TOTAL TOTAL TOTAL
+lo. PERSOMAL PRODUCTIV. TRENNIS cTRANST. J FE CIONS J— TREMMIS
+GT0226l —ase4) 301500 35.055,44 2015.00/ 3858044
+FER Edad) 200070 Z3 3082 106070Í 26.211,32
+Operari brigada 3103750 TE1E DA 2103780 TEIEDE) 22835,84/
+Operari brigada 2103780 FO ES 3103780 t5anesl 2962862
+Operari brigada 210370 138350 21 027,50 tieie0) 22.401,40
+Xofer— 28.305 0€ 380444 28.305.04 3Daes) 2859948
+Aux. administrativa SO TEDlEl Z'188 DE SO T EU FILAT CEUT EO) 28.436 64
+Fersonal neteja edif. IA 3E1E0 TO DG ES tieie0l 2133026
+Fersonal neteja edif. EET 0.00 EEES Gool 8388333
+Personal neteja edif. 10.066 66 i 204580). 2204206
+Encarregat pista poliespl.— 2103750 d.DU t1ss70l. 2220650)
+Personal neteja edif. : ESE EFIETFEI
+Conserge escola 271920 8115 G115l. 2383815
+Aux. administrativa E4E 4 507 EO
+Aux. administrativa Sa TE, 27048
+Operari brigada 103780) 418506 E
+Aux Biblioacses 7.438. T43850
+Aux. administrativa 763. EET) ETA 35 D55,44
+TOTAL) 366.51743) 14.286.30 000) 6.702.24) 4913./6).— 26866,07 000) 394.174,05
+Fersonal Laboral FIX 281 13.00 281 80.01 (251 130.02 TOTAL TOTAL TOTAL
+— RETRIBUCIONS TRIEMMIZ
+BENESTAR SOCIAL RETRIE DASIÓ. C.ESF.LLOCIC FERSOMAL FRODUCGTIV. j G.TRAMEIT. TRIERHIS
+Educadora social 2.330,14 I U,DO E. 30,14 D,00 8.330,14
+TOTAL) — 833014). — 000). — 0.00) — 000) — 000 000) — 833014 000) —/8.330.14
+Personal TEMPORAL 281 131.00 Del 0 EET VHC TOTAL TOTAL
+RETRIBUCIONS TRIEMHIZ TOTAL
+BEMESTAR SOCIAL RETRIE.BASIU. C.ESP.LLOC (C.FERSOMAL FRODUCTIV. / G.TRAMSIT. TRIEHHIS
+Treballadora social 31.220,/0 Í E62,72 M.D, rO 581,22 33883.37
+TOTALÍ 33320.70 vol — 0.00 00 — 00 sEi22l 3302010 63.22) — 3388392
+Fersonal Laboral FIX 320 122.000 EA 130.01 j 320 13300 DOP ASREIIAL 320 1300200 TOTAL TOTAL TOTAL
+RETRIBUCIONS TRIEMMIZ
+LLAR D'INFANTS RETRIE. BA SIG J CDRECCMÓ JC. FERSOMAL PRODUCTIV. ( LFARTIDA TRIENNIS
+Mestra 278078 187,01 1278026 197,81 EC
+TEI 1. 054,70 173054 10 054,75 170,54 20 804,37
+TEI 031,08 E57,25 EI, DE E57,25 24 388,31
+TEI 1101558) 205345 1359.5 Desa 1535532 Dreesl 15531.25
+TEI 11.015,58 1.015,5 D,00 11.315,
+TOTAL) —'66.126,34/ 208348 000 0.00) 135360 251542) T0.170.02 281542 T2.45,44
+
+<!-- pàgina 2 -->
+
+vi
+v
+
+Ajuntament de
+Sant Iscle de Vallalta
+
+Carrer Escoles, núm. 2
+
+08359 Sant Iscle de Vallalta
+Tel. 93 794 61 28
+
+vvvvvv.santiscle.cat
+
+Personal TEMPORAL 820 1510000 lerraraeal B20 131.038 820 151.01 /— B20 131.02 TOTAL TOTAL TOTAL
+RETRIBUCIONS TRIEMHMIS
+ADM BRIGMETEJA RETRIE.BA SG Pe rem PRODUCTIV.( C.TRANSIT.) —TRIEMNIS
+Operari brigada 21.037,80 21037,80 D,0O 21.037.80
+Operari brigada 21.037,80 q00 c00 21.027,80 O,0O 21037.801
+Operari neteja 0. 053,23 QDE15: 5.00 3383,33
+Aux. administratiu 2276219 sO108l "Z278216 al 336322)
+Tècnic Medi Ambient 1541442 251,06 1541442 201,06 15.536,05
+000 0.00 O00 0.00
+D00 hi ——
+COO OO al
+I TOTALÍ —90.235,53 0.00 0.00 0,00 0.00 88470). —/ 9023533 884,70) —/91.120.23
+Personal TEMPORAL d2013100 J 33 131.01 820 151.07 TOTAL
+LLAR D'INFANTS RETRIBEASIG Í CDRECCIÓ(C.PERSOMAL PRODUGTIV j LFARTIDA ( TRIENMIS
+Mestra 12.T80,28 305,62 13.185.10
+TE 11.015,54/ 705346 13595 75.63 1583f.25
+TE 1101555 115154
+TEI 3096 11. 015,54 1131334
+000
+TOTAL) —48.33330/ 208348 0.00 D00) 135360 61445) — 3365343
+TOTAL TOTAL
+IPersonal TEMPORAL 170 131.00 RE IRICUGIONE TIC ME TOTAL
+PUNT D'INFORMACIÓ (RETREBA:GÍ C.ESPLLOCÍIC.PERSOMAL PRODUCTIV.Í C.TRAMSIT.) —TREENHIS
+3.217,62 1217,62 DO, 00 3217.62
+TOTAL 317,62 000 0.00 000 0.00 0.00 34162 ú00 3.17.62
+

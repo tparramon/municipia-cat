@@ -9,66 +9,66 @@ url: "https://seu-e.cat/ca/web/guimera/govern-obert-i-transparencia/informacio-i
 data: "2019-10-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 251
+paraules: 402
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-Salvador Balcells Busquets
+Àrea de Govern
 
-Agricultura i Medi Ambient (1er tinent d’alcalde)
+Regidories
 
-Josep Maria Armengol Dalmau
+| Àrea | Reponsable | Correu-e |
+| --- | --- | --- |
+| Alcaldia | Salvador Balcells Busquets | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Agricultura i Medi Ambient (1er tinent d’alcalde) | Josep Maria Armengol Dalmau | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Finances, Promoció Turística i Noves Tecnologies (2on tinent d’alcalde) | Rosa Farré Florensa | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Esports i Sanitat (3er tinent d’alcalde) | Jordi Marimon Sans | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Obres i Serveis | Josep Roselló Minguell | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Festes i Joventut | Miquel Florensa Roca | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Cultura i Ensenyament | Marc Corbella Mota | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
-Finances, Promoció Turística i Noves Tecnologies (2on tinent d’alcalde)
+Tècnic/a
 
-Rosa Farré Florensa
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Marina Prenafeta Bourquin | Secretaria-Intervenció-Tresoreria | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
-Esports i Sanitat (3er tinent d’alcalde)
+Serveis Socials
 
-Jordi Marimon Sans
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+|  | Assistent Social (Consell Comarcal) |  |
 
-Obres i Serveis
+Urbanisme
 
-Josep Roselló Minguell
-
-Festes i Joventut
-
-Miquel Florensa Roca
-
-Cultura i Ensenyament
-
-Marc Corbella Mota
-
-Marina Prenafeta Bourquin
-
-Secretaria-Intervenció-Tresoreria
-
-|
- | |
- | |
-
-Antoni Albalate Bosquet
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Antoni Albalate Bosquet | Tècnic/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 Serveis Municipals
 
-Joan del Moral Valdivia
-
-Cap / Brigada
+| Nom | Funcions | Correu-e |
+| --- | --- | --- |
+| Joan del Moral Valdivia | Cap / Brigada | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Àrea | Reponsable | Correu-e |
-| Alcaldia | Salvador Balcells Busquets | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Agricultura i Medi Ambient (1er tinent d’alcalde) | Josep Maria Armengol Dalmau | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Finances, Promoció Turística i Noves Tecnologies (2on tinent d’alcalde) | Rosa Farré Florensa | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Esports i Sanitat (3er tinent d’alcalde) | Jordi Marimon Sans | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Obres i Serveis | Josep Roselló Minguell | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Festes i Joventut | Miquel Florensa Roca | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| Cultura i Ensenyament | Marc Corbella Mota | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Alcaldia | Salvador Balcells Busquets | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Agricultura i Medi Ambient (1er tinent d’alcalde) | Josep Maria Armengol Dalmau | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Finances, Promoció Turística i Noves Tecnologies (2on tinent d’alcalde) | Rosa Farré Florensa | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Esports i Sanitat (3er tinent d’alcalde) | Jordi Marimon Sans | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Obres i Serveis | Josep Roselló Minguell | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Festes i Joventut | Miquel Florensa Roca | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| Cultura i Ensenyament | Marc Corbella Mota | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Marina Prenafeta Bourquin | Secretaria-Intervenció-Tresoreria | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Marina Prenafeta Bourquin | Secretaria-Intervenció-Tresoreria | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Antoni Albalate Bosquet | Tècnic/a | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Antoni Albalate Bosquet | Tècnic/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |
-| Joan del Moral Valdivia | Cap / Brigada | [email protected] [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| --- | --- | --- |
+| Joan del Moral Valdivia | Cap / Brigada | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |

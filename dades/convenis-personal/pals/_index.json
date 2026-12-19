@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "17124",
+  "nom": "Pals",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "https://www.pals.cat/ca",
+  "slug_portal": "pals"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/pals/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2019-dff91a",
+   "titol": "Ajuntament de Pals, personal funcionari",
+   "data": "2019-04-16",
+   "url": "https://cido.diba.cat/convenis_collectius/12614",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_02_20070226_DOGC_20070226_024_032.pdf",
+   "fitxer": "documents/CV-2019-dff91a.md",
+   "pagines": 9,
+   "paraules": 12584,
+   "sha256": "c2a1e64e1f213279",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2019-f5519c",
+   "titol": "Ajuntament de Pals, personal laboral",
+   "data": "2019-03-21",
+   "url": "https://cido.diba.cat/convenis_collectius/12396",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_12_20061201_DOGC_20061201_096_103.pdf",
+   "fitxer": "documents/CV-2019-f5519c.md",
+   "pagines": 8,
+   "paraules": 10698,
+   "sha256": "325bc620966d52ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

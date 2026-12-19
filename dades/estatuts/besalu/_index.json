@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17019",
+  "nom": "Besalú",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "http://www.besalu.cat",
+  "slug_portal": "besalu"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/besalu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2006-c511d3",
+   "titol": "Estatuts de Besalú municipal, SL",
+   "data": "2006-03-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060313/BOPG_20060313_054_054.pdf&0a868c6e269a8338a16e840f65ddc8f44f1b32ae536f131493736e63e9152f63",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_03_20060313_BOPG_20060313_054_054.pdf",
+   "fitxer": "documents/ET-2006-c511d3.md",
+   "pagines": 1,
+   "paraules": 957,
+   "sha256": "e3ef72373e7688db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/177215"
+  },
+  {
+   "id": "ET-2006-1a4917",
+   "titol": "Estatuts de Besalú municipal, SL — Aprovació definitiva (BOPG 47)",
+   "data": "2006-03-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060308/BOPG_20060308_013_015.pdf&381db2612ab4d817d9028af7e453a5bac9b5a7394af7fc9392dcbfb1a1eceabc",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_03_20060308_BOPG_20060308_013_015.pdf",
+   "fitxer": "documents/ET-2006-1a4917.md",
+   "pagines": 3,
+   "paraules": 2914,
+   "sha256": "1a40a7156e2c0964",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/177215"
+  },
+  {
+   "id": "ET-2005-739dca",
+   "titol": "Estatuts de Besalú municipal, SL — Aprovació inicial i creació d'un ens (BOPG 217)",
+   "data": "2005-11-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/11/20051114/BOPG_20051114_020_020.pdf&fd308ab3a3313030214258709a87fd003861f74e181b1230be468a4ff6f43e57",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_11_20051114_BOPG_20051114_020_020.pdf",
+   "fitxer": "documents/ET-2005-739dca.md",
+   "pagines": 1,
+   "paraules": 909,
+   "sha256": "8962ce8f9c280154",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/177215"
+  }
+ ]
+}

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparenc
 data: "2026-10-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 249
+paraules: 246
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En els documents adjunts podeu consultar els decrets d'alcaldia fins al 2022 i a partir del 2023 els podeu consultar als corresponents enllaços següents:
 
@@ -92,5 +92,3 @@ En els documents adjunts podeu consultar els decrets d'alcaldia fins al 2022 i a
 - [Descarrega Donar_Compte_Ple_20220726](https://seu-e.cat/documents/3870802/5538458/Donar_Compte_Ple_20220726/5fe6bd19-1979-4e58-a717-56703bcc57ca)
 
 - [Descarrega Donar_Compte_Ple_20221025](https://seu-e.cat/documents/3870802/5538458/Donar_Compte_Ple_20221025/62ffefa5-e285-4296-9b50-462ce5bf9298)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santaceciliadevoltrega/indicadors-de-transparencia)

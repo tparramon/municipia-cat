@@ -8,10 +8,10 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/elsguiamets/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2024-04-03"
 pagines: 1
-paraules: 33
+paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Camió neteja | GOUPIL | G4 L | Elèctric | 2023 | 1 |  |

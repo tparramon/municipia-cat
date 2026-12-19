@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/santaceciliadevoltrega/govern-obert-i-transparenc
 data: "2022-12-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 No hi ha cap acte administratiu que hagi estat objecte de revisió en via administrativa
 
 Fins a la data no hi ha cap acte administratiu que hagi estat objecte de revisió en via administrativa.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santaceciliadevoltrega/indicadors-de-transparencia)

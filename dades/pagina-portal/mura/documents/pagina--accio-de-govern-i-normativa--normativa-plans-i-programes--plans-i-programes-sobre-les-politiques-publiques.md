@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 56
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 PLA INTERN D´IGUALTAT DE GÈNERE
 

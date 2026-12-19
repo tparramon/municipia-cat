@@ -4,7 +4,7 @@
   "nom": "Alins",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://alins.ddl.net",
+  "web": "https://alins.ddl.net",
   "slug_portal": "alins"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/alins/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 19,
   "amb_text": 13,
@@ -380,7 +380,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://alins.ddl.net/fotos/alins//noticies/MENJADOR.pdf (http://alins.ddl.net/fotos/alins//noticies/MENJADOR.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir http://alins.ddl.net/fotos/alins//noticies/MENJADOR.pdf (http://alins.ddl.net/fotos/alins//noticies/MENJADOR.pdf: HTTP Error 503: Service Unavailable)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

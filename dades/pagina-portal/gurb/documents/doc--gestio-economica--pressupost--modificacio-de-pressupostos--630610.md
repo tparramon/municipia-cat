@@ -1,0 +1,33 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--630610"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08100"
+titol: "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 2/21 (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3021064"
+data: "2021-03-12"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3021064"
+fitxa: "https://cido.diba.cat/normativa_local/11102927"
+pagines: 1
+paraules: 197
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN REFERÈNCIA SERVEIS ECONOMICS 1627-000001-2021 SIGNATURES 1.- JOSEP CASASSAS JORDA (TCAT) (Alcalde), 09/03/2021 09:51 
+
+DOCUMENT ANUNCI Codi Segur de Verificació: 399bcee1-fd02-42d7-bfc5-cf71c4bd31a5 Origen: Administració Identificador document original: ES_L01081000_2021_8587497 Data d'impressió: 09/03/2021 10:41:18 Pàgina 1 de 1 
+
+
+# **EDICTE** 
+
+_Aprovació inicial de la modificació de crèdit 2_2021_ 
+
+Aprovat inicialment per L’Ajuntament de Gurb, en sessió ordinària plenària de 8 de març de 2021, l’expedient de modificació 2_2021 del pressupost de l’any 2021, d’acord amb allò previst a l’article 177 del text refós de la Llei Reguladora de les Hisendes Locals ( Reial Decret Legislatiu 2/2004, de 5 de març) estarà exposat al públic a les oficines municipals durant el termini de 15 dies, comptats des del següent dia hàbil al de la publicació del present edicte al Butlletí Oficial de la província, per tal que pugui ser examinat i els interessats puguin presentar-hi reclamacions. 
+
+Si transcorregut aquest termini no s’ha presentat cap reclamació el pressupost es considerarà definitivament aprovat sense necessitat de nou acord. 
+
+Gurb, datat o signat electrònicament L’Alcalde i President, Josep Casassas i Jordà
+

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 120
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ORDENANÇA FISCAL NÚMERO 1 REGULADORA DE LA TAXA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS.
 

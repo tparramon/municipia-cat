@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25206",
+  "nom": "Soleràs",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.ajuntamentdelsoleras.cat",
+  "slug_portal": "elsoleras"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/elsoleras/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2024-6b3786",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament del Soleràs per a la itinerància de l'exposició Tota pedra fa paret. La pedra seca a Catalunya.",
+   "data": "2024-06-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1321/2024_5_1321_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1321/2024_5_1321_0.pdf",
+   "fitxer": "documents/CVL-2024-6b3786.md",
+   "pagines": 3,
+   "paraules": 1382,
+   "sha256": "e68e0ad6f5e5432a",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-1cb55d",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament del Soleràs per a la implantació del primer cicle de l'educació infantil a l'escola rural del Soleràs - ZER Garrigues Altes, 25004231.",
+   "data": "2023-03-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0754/2023_5_0754_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0754/2023_5_0754_0.pdf",
+   "fitxer": "documents/CVL-2023-1cb55d.md",
+   "pagines": 5,
+   "paraules": 2212,
+   "sha256": "c856c86617b0bf2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-83d238",
+   "titol": "Conveni de col·laboració entre l'Ajuntament del Soleràs i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE SOLERÀS).",
+   "data": "2021-07-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1486/2021_5_1486_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1486/2021_5_1486_0.pdf",
+   "fitxer": "documents/CVL-2021-83d238.md",
+   "pagines": 7,
+   "paraules": 2718,
+   "sha256": "8700e0c8fd1870be",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -27,7 +27,7 @@ Telèfon: 938 529 017 Fax: 938 529 142
 
 Web: [www.ajsantquirze.cat](http://www.ajsantquirze.cat/)
 
-Adreça electrònica : [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a0c9cec6cfe0c1cad3c1ced4d1d5c9d2dac58ec3c1d4)
+Adreça electrònica : [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#442d2a222b04252e37252a3035312d363e216a272530)
 
 Finalitat
 
@@ -53,7 +53,7 @@ El delegat de protecció de dades (DPD) és el garant del compliment de la norma
 
 Hi podeu contactar mitjançant:
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5d392d39733c372e3c33292c28342f27381d39343f3c733e3c29)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#89edf9eda7e8e3fae8e7fdf8fce0fbf3ecc9ede0ebe8a7eae8fd)
 
 Adreça: Servei d’Assistència Municipal i Suport Estratègic – DPD ENS LOCALS
 

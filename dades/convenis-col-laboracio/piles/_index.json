@@ -4,7 +4,7 @@
   "nom": "Piles",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.piles.altanet.org",
+  "web": "https://piles.altanet.org",
   "slug_portal": "lespiles"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/lespiles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "amb_text": 2,
@@ -42,7 +42,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-d90b34",
@@ -60,7 +61,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

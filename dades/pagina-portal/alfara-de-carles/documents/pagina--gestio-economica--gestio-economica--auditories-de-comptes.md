@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 480
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 No s'ha realitzat cap auditoria de comptes a l'Ajuntament d'Alfara de Carles
 

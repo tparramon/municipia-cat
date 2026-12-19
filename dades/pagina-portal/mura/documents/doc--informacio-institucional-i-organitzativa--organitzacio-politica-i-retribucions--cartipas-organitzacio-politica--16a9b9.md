@@ -1,0 +1,25 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--16a9b9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+municipi: "08139"
+titol: "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les tinències d'Alcaldia (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3675245"
+data: "2024-09-19"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3675245"
+fitxa: "https://cido.diba.cat/normativa_local/15775623"
+pagines: 1
+paraules: 411
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+DOCUMENT IDENTIFICADORS<br>ANUNCI (TD08-010):  ANUNCI_ANUNCI DELEGACIO<br>_17092024<br>ALTRES DADES El document ha estat signat per :SIGNATURES ESTAT SIGNAT<br>Codi per a validació:  A5TSO-7C1XY-LSJPU 1.- Canals Palau, Josep, Alcalde, de Ajuntament de Mura. Signat 17/09/2024 10:41 17/09/2024 10:41<br>Pàgina 1 de 1<br>Ajuntament de Mura<br>ANUNCI<br>Es fa públic, en compliment d'allò que preveu l'art. 44.2 del el Reial decret 2568/1986, de 28<br>de novembre, pel qual s’aprova el Reglament d’organització, funcionament i règim jurídic de<br>les entitats locals, el decret de l’Alcaldia de data 23 de maig de 2024, la part dispositiva del<br>qual es com segueix:<br>“Primer.  Delegar l’exercici de totes les atribucions corresponents a l’Alcaldia a la Sra. Glòria<br>Amigó Asó,  primera tinent d’alcalde de l’Ajuntament de Mura, durant el període comprès<br>entre dies 18 al 26 de setembre de 2024, ambdós inclosos.<br>Segon.  Notificar aquesta resolució a la regidora afectada, entenent-se acceptada la<br>delegació de manera tàcita si dins el termini de les 24 hores següents a la notificació no s’hi<br>manifesta en contra, o es fa ús de la delegació.<br>Tercer . Donar compte al Ple d’aquesta resolució en la primera sessió que tingui lloc i<br>publicar-ne el text al Butlletí Oficial de la Província, taulell d’anuncis i e-tauler municipal, tot<br>als efectes del seu general coneixement.<br>Quart.  De conformitat amb el que disposa l’article 44.2 del Reial decret 2568/1986, de 28 de<br>novembre, pel qual s’aprova el Reglament d’organització, funcionament i règim jurídic de les<br>entitats locals, aquesta resolució tindrà efectes des de l’endemà de la data del Decret.”<br>L’ Alcalde,<br>Signat i datat electrònicament<br>Aquesta és una còpia impresa del document electrònic (Ref.: 31596912 A5TSO-7C1XY-LSJPU 542908FF71BACEC67660D9F88F3C62E1306303E3) generada amb l'aplicació informàtica Firmadoc. El documento está SIGNAT. Mitjançant el codi de verificació<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+CODI DE L’EXPEDIENT: 455  NOM DE L’EXPEDIENT: 2024_455_DELEGACIO DE FUNCIONS DE L ALCALDIA<br>A LA PRIMERA TINENT D ALCALDE<br>Ajuntament de Mura  Pl. Ajuntament, s/n Mura 08278 Telèfon i fax 938317226 e-mai l mura@diba.cat C IF P0813800J<br><!-- End of picture text -->
+

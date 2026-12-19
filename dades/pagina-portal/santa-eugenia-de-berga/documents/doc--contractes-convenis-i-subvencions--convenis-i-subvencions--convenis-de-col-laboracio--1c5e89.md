@@ -1,0 +1,49 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1c5e89"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08246"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1195/2019_11_1195_0.pdf"
+data: "2019"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1195/2019_11_1195_0.pdf"
+pagines: 5
+paraules: 402
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN MEDI AMBIENT 
+
+REFERÈNCIA 2240-000013-2017 
+
+DOCUMENT CONV Codi Segur de Verificació: e09ad9c0-41a8-4006-9f78-c50b31c01f4c Origen: Administració Identificador document original: ES_L01081000_2019_4477071 Data d'impressió: 19/09/2019 14:14:54 Pàgina 1 de 5 
+
+SIGNATURES 1.- CPISR-1 C NÚRIA ARRANZ ALBÓ, 17/05/2019 14:35 2.- ANNA FRANQUESA ROCA - DNI (SIG), 12/06/2019 10:52 3.- CPISR-1 C Jaume Manau Terrés, 12/06/2019 17:06 4.- Joan Roca Tió - DNI (SIG), 12/06/2019 19:06
+
+<!-- pàgina 2 -->
+
+DOCUMENT CONV Codi Segur de Verificació: e09ad9c0-41a8-4006-9f78-c50b31c01f4c Origen: Administració Identificador document original: ES_L01081000_2019_4477071 Data d'impressió: 19/09/2019 14:14:54 Pàgina 2 de 5 
+
+SIGNATURES 1.- CPISR-1 C NÚRIA ARRANZ ALBÓ, 17/05/2019 14:35 2.- ANNA FRANQUESA ROCA - DNI SIG), 12/06/2019 10:52 3.- CPISR-1 C Jaume Manau Terrés, 12/06/2019 17:06 4.- Joan Roca Tió - DNI (SIG), 12/06/2019 19:06
+
+<!-- pàgina 3 -->
+
+DOCUMENT CONV Codi Segur de Verificació: e09ad9c0-41a8-4006-9f78-c50b31c01f4c Origen: Administració Identificador document original: ES_L01081000_2019_4477071 Data d'impressió: 19/09/2019 14:14:54 Pàgina 3 de 5 
+
+SIGNATURES 1.- CPISR-1 C NÚRIA ARRANZ ALBÓ, 17/05/2019 14:35 2.- ANNA FRANQUESA ROCA - DNI (SIG), 12/06/2019 10:52 3.- CPISR-1 C Jaume Manau Terrés, 12/06/2019 17:06 4.- Joan Roca Tió - DNI (SIG), 12/06/2019 19:06
+
+<!-- pàgina 4 -->
+
+DOCUMENT CONV Codi Segur de Verificació: e09ad9c0-41a8-4006-9f78-c50b31c01f4c Origen: Administració Identificador document original: ES_L01081000_2019_4477071 Data d'impressió: 19/09/2019 14:14:54 Pàgina 4 de 5 
+
+SIGNATURES 1.- CPISR-1 C NÚRIA ARRANZ ALBÓ, 17/05/2019 14:35 2.- ANNA FRANQUESA ROCA - DNI (SIG), 12/06/2019 10:52 3.- CPISR-1 C Jaume Manau Terrés, 12/06/2019 17:06 4.- Joan Roca Tió - DNI (SIG), 12/06/2019 19:06
+
+<!-- pàgina 5 -->
+
+DOCUMENT CONV Codi Segur de Verificació: e09ad9c0-41a8-4006-9f78-c50b31c01f4c Origen: Administració Identificador document original: ES_L01081000_2019_4477071 Data d'impressió: 19/09/2019 14:14:54 Pàgina 5 de 5 
+
+SIGNATURES 1.- CPISR-1 C NÚRIA ARRANZ ALBÓ, 17/05/2019 14:35 2.- ANNA FRANQUESA ROCA - DNI (SIG), 12/06/2019 10:52 3.- CPISR-1 C Jaume Manau Terrés, 12/06/2019 17:06 4.- Joan Roca Tió - DNI (SIG), 12/06/2019 19:06
+

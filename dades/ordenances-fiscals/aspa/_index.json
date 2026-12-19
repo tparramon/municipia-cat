@@ -4,7 +4,8 @@
   "nom": "Aspa",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://aspa.ddl.net"
+  "web": "https://www.aspa.cat",
+  "slug_portal": "aspa"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,79 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/aspa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 8,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-8ed503",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa de la recollida d'escombraries (BOPL 217)",
+   "data": "2024-11-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/217/202421709105.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/217/202421709105.pdf",
+   "fitxer": "documents/OF-2024-8ed503.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "d742b10a16a5035a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383621"
+  },
+  {
+   "id": "OF-2024-6c1d3f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, la taxa per recollida d'escombraries (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010967.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010967.pdf",
+   "fitxer": "documents/OF-2024-6c1d3f.md",
+   "pagines": 4,
+   "paraules": 1393,
+   "sha256": "ea637d956a5f5764",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383621"
+  },
+  {
+   "id": "OF-2026-130c98",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la prestació del servei de rellotges assistencials (BOPL 54)",
+   "data": "2026-03-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/54/20265401999.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/54/20265401999.pdf",
+   "fitxer": "documents/OF-2026-130c98.md",
+   "pagines": 3,
+   "paraules": 1163,
+   "sha256": "d9c149c3b9acf17e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21276266"
+  }
+ ]
 }

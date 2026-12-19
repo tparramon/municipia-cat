@@ -1,0 +1,327 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--40bf6c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43019"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/4301920002/2011/e3dea27d-30b7-4b6c-aa2a-28dc8aff18ba/2011-04-26.PLE.pdf"
+data: "2011-04-26"
+pdf: "https://media.seu-e.cat/acteca/4301920002/2011/e3dea27d-30b7-4b6c-aa2a-28dc8aff18ba/2011-04-26.PLE.pdf"
+pagines: 3
+paraules: 883
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n" 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ (Ribera d'Ebre)
+
+IDENTIFICACIÓ DE LA SESSIÓ
+
+Núm: 6/2011
+
+Dia: 26 d'abril de 2011
+Organ: Ple
+
+Hora: 13,45 a 14,18 hores
+Lloc: Ajuntament d'Ascó
+Caràcter: Extraordinària
+Convocatòria: Primera
+
+ASSISTENTS.
+Alcalde-president:
+
+Sr. Rafael Vidal Ibars
+Regidors:
+
+Sr. Josep Martínez Costa
+
+Sra. Angelines Gironés Sanz
+Sr. Serafin Daura Faiget
+
+Sr. Antonio Casanova Castelló
+Sra. Maria Teresa Faura Clua
+Sr. Pablo Mesa Hernàndez
+Sra. Maria Luisa Tarragó Grau
+No assisteix, però justifica la seva absència, el Sr. Pau Daniel Serrano de Yzaguirre.
+Secretari Acctal.:
+
+Sr. Josep Lluís Serra i Orensanz
+
+ORDRE DEL DIA PREVIST.
+
+1.- Sorteig dels Presidents i Vocals de les Eleccions Electorals per a les Eleccions Municipals a
+celebrar el dia 22 de maig de 2011.
+
+DESENVOLUPAMENT DE LA SESSIÓ.
+
+1.. SORTEIG DELS MEMBRES DE LA MESA ELECTORAL PER A LES ELECCIONS MAIG
+2011
+
+A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la vigent Llei
+Orgànica 5/1985, del règim electoral general, una vegada complertes totes les formalitats legals
+establertes, es procedeix al sorteig públic per a la formació de la mesa electoral que es
+constituirà el dia 22 de maig de 2011, per a les eleccions convocades mitjançant Reial Decret
+100/2004, resultant les persones que s'expressen i per als càrrecs que es detallen.
+
+SECCIÓ: 1
+MESA: A
+
+TITULARS:
+
+C/ Hospital, n" 2 - 43791 ASCÓ - Tel. 977 405006 - Fax 977406110 - E-mail: aj.asco Galtanet.org
+
+<!-- pàgina 2 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n. 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+(Ribera d'Ebre)
+
+PRESIDENT: JORNET DOMENECH, SALVADOR
+
+DNI 39823569N
+
+1R VOCAL: CABACES BIARNES, ROSANNA
+
+DNI 47856489R
+
+2N VOCAL: BRET SERRANO, JAUME
+
+DNI 7/884524S
+
+SUPLENTS:
+
+DEL PRESIDENT: AGEA MADICO, CRISTINA
+
+DNI 204/0123P
+
+DEL PRESIDENT: ARNAU BAYOD, TAMARA
+
+DNI 7/3084060L
+
+DEL 1R VOCAL: GRAU RIBES, ANTONIO
+
+DNIi 39824560Z
+
+DEL 1R VOCAL: FUERTES FRIGOLA, FRANCISCO JOSE
+
+DNI 18000720T
+
+DEL 2N VOCAL: CABALLERO PARRAMON, ENRIQUE
+
+DNI 39738834D
+
+DEL 2N VOCAL: ALFONSO CHICA LA, CARLOS
+
+DNI 478552632
+
+SECCIÓ: 1
+MESA: B
+
+NTULARS:
+
+PRESIDENT: SERRA GUILLEN, SANTIAGO
+
+DNI 39905068E
+
+1R VOCAL: SANS GRAU, DAVID
+
+DNI 77834901A
+
+2N VOCAL: MONZON ARINO, JORGE CARLOS
+
+DNI 30437397VV
+
+SUPLENTS:
+
+DEL PRESIDENT: NAVARRO LLOP, JORDINA
+
+DNI 77834831VV
+
+DEL PRESIDENT: MIRABAL INSA, MONTSERRAT
+
+DNI /7883817R
+
+DEL 1R VOCAL: PEREZ HIGUERA, MARIA ROSA
+
+DNI 7/8579623P
+
+DEL 1R VOCAL: VILLANUEVA ESTEBAN, ANTONIO
+
+DNI 36916715J
+
+DEL 2N VOCAL: VILA MONREAL, ESTHER
+
+DNI 53314331D
+
+DEL 2N VOCAL: RIBES VINES, CONCEPCIO
+
+DNI 39912869A
+
+SEGON.- Comunicar aquest acord a la Junta Electoral de Zona, mitjançant certificat acreditatiu
+
+del mateix.
+
+RESERVES ADDICIONALS:
+
+SECCIÓ: 1
+MESA: A
+
+DEL PRESIDENT: CID PINEIRO, GEMMA
+
+DNI 476/6083G
+
+DEL PRESIDENT: ARRUFAT VILA, ALFONSO
+
+DNI 37322545P
+
+DEL PRESIDENT: CUBERO ORELLANA, AMALIA DOLORES
+
+DNi 48007241P
+
+DEL PRESIDENT: FAIGET ANGOSTO, MARIA LUISA
+
+DNI 39880171B
+
+DEL PRESIDENT: FERNANDEZ DE LA REGUERA MEXIA, LUIS
+
+DNI 31141901Q
+
+DEL PRESIDENT: ALCOVERRO ROMAN, JUDIT
+
+DNi 7/835318Y
+
+DEL PRESIDENT: BERTRAN GRAU, ALBERTO
+
+DNI 778836492
+
+DEL 1R VOCAL: ALCOBER MOLINS, PEDRO
+
+DNI 18409357L
+
+C/ Hospital, n2 2 - 43791 ASCÓ
+
+- Tel. 977 405006 - Fax977 406110 - E-mail: aj.asco 8 altanet.org
+
+<!-- pàgina 3 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n" 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+(Ribera d'Ebre)
+
+DEL 1R VOCAL: BIARNES BIARNES, IGNACIO JAVIER DNI 39841872F
+
+DEL 1R VOCAL: DIAZ FENOLL, JOSE MANUEL DNI 74234237N
+DEL 1R VOCAL: FAIGET TARRAGO, SEBASTIAN DNI 39823747Y
+DEL 1R VOCAL: FUERTES DIEZ, MARC DNI 47826811J
+
+DEL 1R VOCAL: DOMENECH JORNET, ENRIC DNI 78579618A
+DEL 1R VOCAL: ALAMILLO JORDA, YOLANDA DNI 39901 299VV
+DEL 2N VOCAL: BORRELL SERRA, JOSEFA PAULINA DNI 39847684T
+
+DEL 2N VOCAL: BATISTE JORDA, ANA MARIA DNI 77834919R
+DEL 2N VOCAL: HERRERO JORNET, JOSE RAMON DNI 53314598T
+DEL 2N VOCAL: ALBERTON RIBES, MIQUEL ANGEL DNI 39693886A
+DEL 2N VOCAL: FAIGET ANGOSTO, AMELIA DNI 39865208R
+DEL 2N VOCAL: FONDEVILLA VALL, MANUEL DNI 78058867H
+DEL 2N VOCAL: JORNET BATISTE, CARMEN DNI 39840587X
+SECCIÓ: 1
+MESA: B
+
+DEL PRESIDENT: MONTE ROCABRUNA, MONTSERRAT
+
+DNI 46007 796E
+
+DEL PRESIDENT: PEREZ MORCILLO, ANA BELEN
+
+DNi 39889219C
+
+DEL PRESIDENT: VALLES RADUA, CARMEN
+
+DNI 39850112J
+
+DEL PRESIDENT: SERRA CAVALLE, RAUL JUAN
+
+DNI 44998527R
+
+DEL PRESIDENT: TERAN CASADO, MARIA LUISA
+
+DNi 13922663G
+
+DEL PRESIDENT: ZAMBRANO RADUA, MIREIA
+
+DNI 39912991X
+
+DEL PRESIDENT: SERRA ANGUERA, JOSEP MARIA
+
+DNI 39875801B
+
+DEL 1R VOCAL: SERRA ANGUERA, CLAUDI DNI 77834879G
+DEL 1R VOCAL: NICOLAU BORRAS, MONTSERRAT DNI 37658915A
+DEL 1R VOCAL: PLAZA GRAU, ISABEL DNi 39911052A
+
+DEL 1R VOCAL:
+
+SERRANO MONTANA, VICENTE
+
+DNI 77884519X
+
+DEL 1R VOCAL:
+
+VINES RIBES, MIGUEL
+
+DNI 39836262D
+
+DEL 1R VOCAL:
+
+SERRA MENDEZ, EVA
+
+DNI 39905034B
+
+DEL 1R VOCAL:
+
+RIUS BIARNES, MONTSERRAT
+
+DNI 77834924A
+
+DEL 2N VOCAL:
+
+PUIG SANCHO, VICENTA
+
+DNI 39863126D
+
+DEL 2N VOCAL:
+
+RADUA GIRONES, MARIA ANGELES
+
+DNI 77881396S
+
+DEL 2N VOCAL:
+
+PROS BIARNES, JOSEFA
+
+DNI 77881400L
+
+DEL 2N VOCAL: RIBES SERRA, MONTSERRAT DNI 39861623R
+DEL 2N VOCAL: MONZON GADEA, VICTORIA DNI 18413184M
+DEL 2N VOCAL: PERELLO JORNET, M. TERESA ROSA DNI 39849558B
+DEL 2N VOCAL: PUERTAS RIBES, EVA DNi 39905907X
+
+Visti Plau
+EL PRESIDENT
+
+El President aixeca la sessió, de la qual, com a Secretari Acctal, estenc aquesta acta.
+
+EL SECRETARI ACCTAL.
+
+C/ Hospital, ne 2 - 43791 ASCÓ
+
+. Tel. 977 405006 - Fax 977 406110 - E-mail: aj.asco Galtanet.org
+

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 91
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega agenda institucional gener i febrer 2017](https://seu-e.cat/documents/1222386/0/agenda+institucional+gener+i+febrer+2017/796cc44e-735e-417e-a53f-7454e428e2f2)
 

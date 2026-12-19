@@ -1,0 +1,40 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--179ac6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "25099"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 3/25 (BOPL 87)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/87/20258703651.pdf"
+data: "2025-05-08"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/87/20258703651.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/18639229"
+pagines: 1
+paraules: 175
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Golmés** 
+
+
+**( El Pla d’Urgell )** 
+
+# **AJUNTAMENT DE GOLMÉS Anunci aprovació inicial modificació de crèdit 3/2025** 
+
+El Ple de l’Ajuntament, en sessió extraordinària de data 29 d’abril de 2025, ha aprovat inicialment l'expedient de modificació de crèdit extraordinari núm. 3/2025 finançat amb baixes de crèdit d’altres aplicacions pressupostàries. 
+
+L’expedient de referència, s'exposa al públic a la Secretaria de l'Ajuntament, durant el termini de quinze dies hàbils des de la publicació al BOP, perquè es formulin les al·legacions que s'estimin pertinents. Així mateix, estarà a la disposició de les persones interessades a la seu electrònica d'aquest Ajuntament www.golmes.cat. 
+
+En el supòsit que no es presentin al·legacions o reclamacions, l'acord inicial esdevindrà definitiu. 
+
+Golmés, a la data de la signatura electrònica L’alcalde 
+
+
+C. Portal, 1 25241 - Golmés Telèfon: 973 601 501 - Fax: 973 711 013 E-mail: ajuntament@golmes.cat 
+
+Signat per: Diputació de Lleida 
+
+Document signat per JORDI CALVIS (R: P) en data 30/04/2025
+

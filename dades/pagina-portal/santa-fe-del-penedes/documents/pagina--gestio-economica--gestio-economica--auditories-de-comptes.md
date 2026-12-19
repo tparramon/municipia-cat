@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 274
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Per tal de garantir el dret de la ciutadania a saber com gestiona els diners l’Administració pública, aquesta té l’obligació legal de donar a conèixer els comptes anuals complets i els informes d’auditoria de comptes corresponents.
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 413
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega convocatòria 09-02-2017.pdf](https://seu-e.cat/documents/1222386/0/convocat%C3%B2ria+09-02-2017.pdf/34d58c48-81fb-427c-b83e-e8a3257ecff9)
 

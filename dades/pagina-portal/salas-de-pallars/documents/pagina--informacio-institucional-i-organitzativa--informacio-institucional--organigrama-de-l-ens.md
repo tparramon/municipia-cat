@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 381
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 [Organigrama de l'ens](https://seu-e.cat/documents/3605136/19323535/Organigrama_bo.pdf/5221c824-eb58-44df-930d-c6c669fe6cb5)
 

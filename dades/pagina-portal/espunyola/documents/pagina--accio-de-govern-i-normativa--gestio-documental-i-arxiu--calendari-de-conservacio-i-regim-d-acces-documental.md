@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 87
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Servei d’Arxiu Municipal de L’Espunyola és el servei de l'ajuntament destinat a l’organització, classificació, conservació i difusió del patrimoni documental local. El servei gestiona els documents que provenen de les oficines municipals i són d’utilitat per a l’administració municipal i per garantir els drets dels ciutadans, els documents de conservació permanent, i fons i col·leccions de particulars, entitats i organismes vinculats al municipi de L’Espunyola. L’Arxiu Municipal de L’Espunyola forma part de la [Xarxa d’Arxius Municipals (XAM)](https://www.diba.cat/es/web/opc/xam) de la Diputació de Barcelona des de l’any 2005.

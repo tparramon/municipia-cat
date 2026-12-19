@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 348
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El municipi d'Alfara de Carles és un ens local de l’organització territorial de Catalunya. El govern i l’administració municipals corresponen a l’ajuntament, format per l’alcalde o alcaldessa i els regidors.
 

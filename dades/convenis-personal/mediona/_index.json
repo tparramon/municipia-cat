@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08122",
+  "nom": "Mediona",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://mediona.cat",
+  "slug_portal": "mediona"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/mediona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 11,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2022-c869ce",
+   "titol": "Ajuntament de Mediona, empleats públics",
+   "data": "2022-03-10",
+   "url": "https://cido.diba.cat/convenis_collectius/13021950",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-c777e9",
+   "titol": "Ajuntament de Mediona, personal laboral",
+   "data": "2010-04-28",
+   "url": "https://cido.diba.cat/convenis_collectius/15727",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_04_20100428_B901_20100428_030_040.pdf",
+   "fitxer": "documents/CV-2010-c777e9.md",
+   "pagines": 11,
+   "paraules": 15282,
+   "sha256": "ab4eb619641696ae",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

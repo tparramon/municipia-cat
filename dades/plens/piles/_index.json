@@ -4,7 +4,7 @@
   "nom": "Piles",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.piles.altanet.org",
+  "web": "https://piles.altanet.org",
   "slug_portal": "lespiles"
  },
  "font": {
@@ -14,15 +14,15 @@
  },
  "revisat": "2026-12-18",
  "resum": {
-  "sessions": 154,
-  "amb_documents": 139,
-  "documents": 145,
+  "sessions": 155,
+  "amb_documents": 140,
+  "documents": 146,
   "amb_ordre_del_dia": 19,
   "sense_data": 1,
   "data_no_plausible": 0,
   "anys": {
    "sense-any": 1,
-   "2026": 4,
+   "2026": 5,
    "2025": 6,
    "2024": 9,
    "2023": 14,
@@ -43,6 +43,29 @@
  },
  "avisos": [],
  "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-12-18",
+   "any": "2026",
+   "hora": "17:00",
+   "lloc": "Sala de Plens",
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Convocatòria desembre2026",
+     "url": "https://seu-e.cat/documents/829069/0/Convocat%C3%B2ria+desembre2026/d6f9fb78-af01-4ffe-acc4-41b8e9dee0ce"
+    }
+   ],
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "titol_seccio": "Convocatòries de sessions del Ple",
+   "url": "https://seu-e.cat/ca/web/lespiles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
+   "id": "2026-12-18--ple"
+  },
   {
    "organ": "Ple",
    "numero": "2026/3",
@@ -106,7 +129,8 @@
     {
      "titol": "Acta del Ple ordinària del 8 de juny de 2026",
      "url": "https://media.seu-e.cat/acteca/4310550006/2026/b175dfc8-4db6-4b05-b2b4-749044b07e87/acta-ple-juny-2026.pdf",
-     "id": "AP-2026-a71df0"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--741a21",
+     "paraules": 25201
     }
    ],
    "origen": "actes",
@@ -175,7 +199,8 @@
     {
      "titol": "Acta del Ple ordinària del 11 de desembre de 2025",
      "url": "https://media.seu-e.cat/acteca/4310550006/2025/52bd72ad-a1a1-4d1b-a718-01a827e9ca88/actapilesdesembre2025.pdf",
-     "id": "AP-2025-928be3"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6dd61e",
+     "paraules": 20034
     }
    ],
    "origen": "actes",
@@ -194,7 +219,8 @@
     {
      "titol": "Acta del Ple ordinària del 3 de octubre de 2025",
      "url": "https://media.seu-e.cat/acteca/4310550006/2025/3b6a249f-b423-4fd9-91a6-20a6b272dcaa/actapiles20251003.pdf",
-     "id": "AP-2025-8a6932"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d6862d",
+     "paraules": 4379
     }
    ],
    "origen": "actes",
@@ -213,7 +239,8 @@
     {
      "titol": "Acta del Ple extraordinària del 1 de agost de 2025",
      "url": "https://media.seu-e.cat/acteca/4310550006/2025/4f6d6898-c115-4699-8024-5622a2a55b26/actapilesple20250801.pdf",
-     "id": "AP-2025-1107bf"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4326cd",
+     "paraules": 14562
     }
    ],
    "origen": "actes",
@@ -232,7 +259,8 @@
     {
      "titol": "Acta del Ple ordinària del 27 de juny de 2025",
      "url": "https://media.seu-e.cat/acteca/4310550006/2025/c1b353ab-bca9-4b41-8c08-d2cd72de51a0/acta-juny-piles.pdf",
-     "id": "AP-2025-ea72fb"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11ecec",
+     "paraules": 13247
     }
    ],
    "origen": "actes",
@@ -251,7 +279,8 @@
     {
      "titol": "Acta del Ple ordinària del 24 de març de 2025",
      "url": "https://media.seu-e.cat/acteca/4310550006/2025/25c1996b-81de-43ad-be34-dd77e543e7d9/actapiles20250324.pdf",
-     "id": "AP-2025-ca1cfe"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--83d6b1",
+     "paraules": 27905
     }
    ],
    "origen": "actes",
@@ -270,7 +299,8 @@
     {
      "titol": "Acta del Ple ordinària del 16 de desembre de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/431c8f36-b1a8-49d8-9bd3-549fd8bd5254/actadesembreordinariaple.pdf",
-     "id": "AP-2024-b38bd3"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--62941a",
+     "paraules": 13528
     }
    ],
    "origen": "actes",
@@ -289,7 +319,8 @@
     {
      "titol": "Acta del Ple extraordinària del 30 de octubre de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/0d5eda71-b788-4504-b85f-915b0fa4b7fd/actapilesoctubre2024.pdf",
-     "id": "AP-2024-6fcb60"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cb2430",
+     "paraules": 2733
     }
    ],
    "origen": "actes",
@@ -308,7 +339,8 @@
     {
      "titol": "Acta del Ple extraordinària del 27 de setembre de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/39509aff-ce84-4232-9b21-efdc5b2c6e59/20240927acta.pdf",
-     "id": "AP-2024-1e4db4"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--383e46",
+     "paraules": 16864
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -332,7 +364,8 @@
     {
      "titol": "Acta del Ple ordinària del 6 de setembre de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/19f1102c-3728-47b1-9198-f807c9890d7f/acta20240910.pdf",
-     "id": "AP-2024-79a598"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc0512",
+     "paraules": 20001
     }
    ],
    "origen": "actes",
@@ -351,7 +384,8 @@
     {
      "titol": "Acta del Ple ordinària del 7 de juny de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/83df7dfa-955d-4eda-bc42-37558e902243/actapleordinarijunypiles.pdf",
-     "id": "AP-2024-54f9db"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c80510",
+     "paraules": 25274
     }
    ],
    "origen": "actes",
@@ -370,7 +404,8 @@
     {
      "titol": "Acta del Ple extraordinària del 15 de maig de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/45d6a5b9-9725-4570-804b-2ad951401677/actamesespaeuropeupiles.pdf",
-     "id": "AP-2024-f71e4e"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ea0082",
+     "paraules": 1397
     }
    ],
    "origen": "actes",
@@ -389,7 +424,8 @@
     {
      "titol": "Acta del Ple extraordinària del 17 de abril de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/27d526dd-0868-43de-8d2f-133ee9596b80/actamesesparlamentpiles.pdf",
-     "id": "AP-2024-16bd34"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c76511",
+     "paraules": 1468
     }
    ],
    "origen": "actes",
@@ -408,7 +444,8 @@
     {
      "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/fda9c2bd-1003-41d0-9e42-2e0c0885a336/actalespilesextraoabril.pdf",
-     "id": "AP-2024-e471e3"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad87cd",
+     "paraules": 15209
     }
    ],
    "origen": "actes",
@@ -427,7 +464,8 @@
     {
      "titol": "Acta del Ple ordinària del 7 de març de 2024",
      "url": "https://media.seu-e.cat/acteca/4310550006/2024/22e9e42f-6c27-48f7-9d83-d0a486b1a1ec/acta20240307.pdf",
-     "id": "AP-2024-a2315b"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cf6464",
+     "paraules": 11677
     }
    ],
    "origen": "actes",
@@ -446,7 +484,8 @@
     {
      "titol": "Acta del Ple ordinària del 12 de desembre de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/56112a0e-4eda-4b6a-8014-3afdb9ac347f/ordianri%2020231212piles.pdf",
-     "id": "AP-2023-fca757"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--60b16c",
+     "paraules": 14182
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -470,7 +509,8 @@
     {
      "titol": "Acta del Ple extraordinària del 27 de octubre de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/c0ed6d4e-2db6-4ee1-98ac-cdefb44ff49d/extraordinari20231027.pdf",
-     "id": "AP-2023-a09dbf"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d3e2a1",
+     "paraules": 16831
     }
    ],
    "origen": "actes",
@@ -489,7 +529,8 @@
     {
      "titol": "Acta del Ple ordinària del 29 de setembre de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/c546591b-171c-40cd-8def-1c1692bec0a3/pleordinari20230909piles.pdf",
-     "id": "AP-2023-a65ea4"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ea17f5",
+     "paraules": 16967
     }
    ],
    "origen": "actes",
@@ -526,7 +567,8 @@
     {
      "titol": "Acta del Ple ordinària del 21 de juliol de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/d25ee8ce-04d9-4f43-aef9-3685c7ed1acc/pleorganitzaciopiles.pdf",
-     "id": "AP-2023-8b50ee"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--33ec98",
+     "paraules": 17928
     }
    ],
    "origen": "actes",
@@ -545,7 +587,8 @@
     {
      "titol": "Acta del Ple extraordinària del 28 de juny de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/7221bb88-abdf-49be-8fed-127dd1c0c9c1/meseselectoralspilesple.pdf",
-     "id": "AP-2023-194baa"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--46c370",
+     "paraules": 1224
     }
    ],
    "origen": "actes",
@@ -564,7 +607,8 @@
     {
      "titol": "Acta del Ple ordinària del 17 de juny de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/e569a12b-0010-41ef-83d2-2512d5a0bafc/plecosntituciopiles.pdf",
-     "id": "AP-2023-607297"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9c64e",
+     "paraules": 4680
     }
    ],
    "origen": "actes",
@@ -583,7 +627,8 @@
     {
      "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/202c64fc-84dc-4e4c-8efb-4b630dbc9b96/pletancamentpiles.pdf",
-     "id": "AP-2023-ce44a8"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f46500",
+     "paraules": 122
     }
    ],
    "origen": "actes",
@@ -602,7 +647,8 @@
     {
      "titol": "Acta del Ple ordinària del 26 de maig de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/9ac979b5-fb60-4d67-b136-6c3c8c09cc25/Actapilesi%2020230526.pdf",
-     "id": "AP-2023-b4d737"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7355fb",
+     "paraules": 5058
     }
    ],
    "origen": "actes",
@@ -621,7 +667,8 @@
     {
      "titol": "Acta del Ple extraordinària del 28 de abril de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/d62cdc52-0960-41d9-af28-43354cc79a99/Acordmeseselectoralspiles.pdf",
-     "id": "AP-2023-e99f63"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6bf763",
+     "paraules": 1152
     }
    ],
    "origen": "actes",
@@ -658,7 +705,8 @@
     {
      "titol": "Acta del Ple extraordinària del 21 de març de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/dc7fafc5-6e99-4688-91dc-88381902c148/actaple20230321.pdf",
-     "id": "AP-2023-68b0d5"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37d244",
+     "paraules": 8281
     }
    ],
    "origen": "actes",
@@ -695,7 +743,8 @@
     {
      "titol": "Acta del Ple ordinària del 3 de març de 2023",
      "url": "https://media.seu-e.cat/acteca/4310550006/2023/d89b06a6-0205-4dc4-8b26-2c7443179404/ACTAPLEPILESMAR%c72023_compressed.pdf",
-     "id": "AP-2023-9a29e3"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--47b09c",
+     "paraules": 26613
     }
    ],
    "origen": "actes",
@@ -732,7 +781,8 @@
     {
      "titol": "Acta del Ple ordinària del 2 de desembre de 2022",
      "url": "https://media.seu-e.cat/acteca/4310550006/2022/10239632-f54a-4014-8623-4ed3c8d4a15e/actapleLesPilesDesembre.pdf",
-     "id": "AP-2022-ec4ccc"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f11cb2",
+     "paraules": 5886
     }
    ],
    "origen": "actes",
@@ -769,7 +819,8 @@
     {
      "titol": "Acta del Ple ordinària del 14 de octubre de 2022",
      "url": "https://media.seu-e.cat/acteca/4310550006/2022/96d0ad9c-c1dd-4c11-adaa-715d12ef8bc5/actaplelespilesoctubre2022.pdf",
-     "id": "AP-2022-99e105"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--49f663",
+     "paraules": 8977
     },
     {
      "titol": "Acta del Ple ordinària del 14 de octubre de 2022",
@@ -788,7 +839,7 @@
    "hora": "20:00",
    "lloc": "Sala de Plens",
    "tipus": "ordinària",
-   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20220801'\nIdentificació de la sessió\nÒrgan: Ple\nSessió: Ordinària\nPresident/a: Llorenç Montalà Balcells\nSecretari/ària: Sílvia Pomés Roset\nDia: 2 d'agost de 2022\nHora d'inici: 20:00\nLloc: Sala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1. Ple extraordinari 20220506\n2. Ple ordinari 20220311\n3. Dació de compte dels decrets de la Presidència del núm. 28 al núm. 115 de 2022\n4. Adhesió al Consorci Local LOCALRET\n5. Donar compte de l'acord d' Adhesió al Consorci Leader de Desenvolupament\nRural del Camp\n6. Aprovar el Protocol de col·laboració entre la Diputació de Tarragona, els 22 ajuntaments i els consells comarcals del Tarragonès, l'Alt Camp, la Conca de Barberà, el Baix Penedès, de l’eix principal del Riu Gaià, per continuar la Taula del Gaià\n7. Aprovació projecte de Pavimentació i serveis a carrers de Les Piles i Guialmons\n8. MOCIÓ DE SUPORT ALS JUTGES DE PAU\n9. Conveni de col·laboració entre l'ajuntament de Les Piles i l'agrupació de defensa forestal de Les Piles.\n10. Proposta 'Aprovació calendari festes locals 2023'\nÀrea intervenció\n11. Aprovació Compte General 2021\n12. Dació de compte de l'informe de l'òrgan interventor d'adequació del Pla\nd'acció del control intern 2022\n13. Proposta d'aprovació inicial 'Modificació de crèdit per suplement 04/2022'\nPrecs i preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de\nla seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació",
+   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20220801'\nIdentificació de la sessió\nÒrgan:\nPle\nSessió:\nOrdinària\nPresident/a:\nLlorenç Montalà Balcells\nSecretari/ària:\nSílvia Pomés Roset\nDia:\n2 d'agost de 2022\nHora d'inici:\n20:00\nLloc:\nSala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1.\nPle extraordinari 20220506\n2.\nPle ordinari 20220311\n3.\nDació de compte dels decrets de la Presidència del núm. 28 al núm. 115 de 2022\n4.\nAdhesió al Consorci Local LOCALRET\n5.\nDonar compte de l'acord d' Adhesió al Consorci Leader de Desenvolupament\nRural del Camp\n6.\nAprovar el Protocol de col·laboració entre la Diputació de Tarragona, els 22 ajuntaments i els consells comarcals del Tarragonès, l'Alt Camp, la Conca de Barberà, el Baix Penedès, de l’eix principal del Riu Gaià, per continuar la Taula del Gaià\n7.\nAprovació projecte de Pavimentació i serveis a carrers de Les Piles i Guialmons\n8.\nMOCIÓ DE SUPORT ALS JUTGES DE PAU\n9.\nConveni de col·laboració entre l'ajuntament de Les Piles i l'agrupació de defensa forestal de Les Piles.\n10.\nProposta 'Aprovació calendari festes locals 2023'\nÀrea intervenció\n11.\nAprovació Compte General 2021\n12.\nDació de compte de l'informe de l'òrgan interventor d'adequació del Pla\nd'acció del control intern 2022\n13.\nProposta d'aprovació inicial 'Modificació de crèdit per suplement 04/2022'\nPrecs i preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de\nla seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -811,7 +862,8 @@
     {
      "titol": "Acta del Ple ordinària del 2 de agost de 2022",
      "url": "https://media.seu-e.cat/acteca/4310550006/2022/9e0e02e8-e240-4b78-9bde-37885ad9c7ae/actapiles20220802.pdf",
-     "id": "AP-2022-ac3a14"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f5f384",
+     "paraules": 19455
     }
    ],
    "origen": "actes",
@@ -825,7 +877,7 @@
    "hora": "20:00",
    "lloc": "Sala de Plens",
    "tipus": "extraordinària",
-   "ordre_del_dia": "Identificació de la sessió\nÒrgan: Ple\nSessió: Extraordinària\nPresident/a: Llorenç Montalà Balcells\nSecretari/ària: Sílvia Pomés Roset\nDia: 6 de maig de 2022\nHora d'inici: 20:00\nLloc: Sala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1. Proposta per aprovar l’Ordenança fiscal reguladora de l’impost sobre l’increment de valor dels terrenys de naturalesa urbana\n2. Proposta per aprovar un conveni de col·laboració entre l'Ajuntament de Les Piles i la societat limitada Niu Rural S.L.\nÀrea intervenció\n3. Dació de compte de la Liquidació del Pressupost 2021\n4. Donar compte de l'informe de morositat de l'exercici 2021\n5. Dació de compte del 'Pla anual de control financer 2022'\n6. Proposta d'aprovació inicial 'Modificació de crèdit per suplement 02/2022'",
+   "ordre_del_dia": "Identificació de la sessió\nÒrgan:\nPle\nSessió:\nExtraordinària\nPresident/a:\nLlorenç Montalà Balcells\nSecretari/ària:\nSílvia Pomés Roset\nDia:\n6 de maig de 2022\nHora d'inici:\n20:00\nLloc:\nSala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1.\nProposta per aprovar l’Ordenança fiscal reguladora de l’impost sobre l’increment de valor dels terrenys de naturalesa urbana\n2.\nProposta per aprovar un conveni de col·laboració entre l'Ajuntament de Les Piles i la societat limitada Niu Rural S.L.\nÀrea intervenció\n3.\nDació de compte de la Liquidació del Pressupost 2021\n4.\nDonar compte de l'informe de morositat de l'exercici 2021\n5.\nDació de compte del 'Pla anual de control financer 2022'\n6.\nProposta d'aprovació inicial 'Modificació de crèdit per suplement 02/2022'",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -848,7 +900,8 @@
     {
      "titol": "Acta del Ple extraordinària del 6 de maig de 2022",
      "url": "https://media.seu-e.cat/acteca/4310550006/2022/80ad4b8c-41f2-40fa-93c6-568be1d8c15d/actapleextro20220506.pdf",
-     "id": "AP-2022-1e066a"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f91f83",
+     "paraules": 16357
     }
    ],
    "origen": "actes",
@@ -862,7 +915,7 @@
    "hora": "20:00",
    "lloc": "Sala de Plens",
    "tipus": "ordinària",
-   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20220311'\nIdentificació de la sessió\nÒrgan: Ple\nSessió: Ordinària\nPresident/a: Llorenç Montalà Balcells\nSecretari/ària: Sílvia Pomés Roset\nDia: 11 de març de 2022\nHora d'inici: 20:00\nLloc: Sala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1. Propsta per aprovar el Ple ordinari 20211217\n2. Dació de compte dels decrets de la Presidència del núm. 173 de 2021 al núm. 27 de 2022\n3. Aprovació definitiva projecte de Pavimentació i serveis al Carrer Plantada de Biure de Gaià.\n4. Aprovació expedient i plec de clàusules. Pavimentació i serveis al Carrer Plantada de Biure de Gaià\n5. Addenda al Conveni de cooperació entre el Consell Comarcal de la Conca de Barberà i els ajuntaments de Sarral, Sta. Coloma de Queralt, Conesa, Les Piles, Savallà del Comtat, Llorac, Vallfogona de Riucorb, Forès i Passanant i Belltall, per a l’execució del projecte d’abastament d’aigua en alta amb connexió al Consorci d’Aigües de Tarragona\n6. Aprovació dels Estatuts de l’Associació de Micropobles de Catalunya.\n7. Resolució Conveni interadministratiu 'CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE LES PILES I EL CONSELL COMARCAL DE LA CONCA DE BARBERÀ PER A L’ASSISTÈNCIA TÈCNICA EN MATÈRIA DE TURISME'\n8. Resolució Conveni interadministratiu 'CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE LES PILES I EL CONSELL COMARCAL DE LA CONCA DE BARBERÀ PER A LA PRESTACIÓ DELS SERVEIS TÈCNICS MUNICIPALS.'\n9. Resolució Conveni interadministratiu 'CONVENI ENTRE EL CONSELL COMARCAL DE LA CONCA DE BARBERÀ I L’AJUNTAMENT DE LES PILES PER LA PRESTACIÓ DELS SERVEIS D’ASSISTÈNCIA TÈCNICA\nINFORMÀTICA I PER LA GESTIÓ I ADMINISTRACIÓ DE LA XARXA DE COMUNICACIONS'\nÀrea intervenció\n10. Proposta d'aprovació inicial 'Modificació crèdit extraordinari i suplem 01 /2022'\n11. Informe Proposta dació de compte de l’auditoria del registre de factures del exercici 2020\n12. Dació de compte informe de control de les despeses pendents d'aplicar a pressupost 2021\n13. Dació de compte del seguiment del Pla d'acció 2021\nPrecs i preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació.",
+   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20220311'\nIdentificació de la sessió\nÒrgan:\nPle\nSessió:\nOrdinària\nPresident/a:\nLlorenç Montalà Balcells\nSecretari/ària:\nSílvia Pomés Roset\nDia:\n11 de març de 2022\nHora d'inici:\n20:00\nLloc:\nSala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1.\nPropsta per aprovar el Ple ordinari 20211217\n2.\nDació de compte dels decrets de la Presidència del núm. 173 de 2021 al núm. 27 de 2022\n3.\nAprovació definitiva projecte de Pavimentació i serveis al Carrer Plantada de Biure de Gaià.\n4.\nAprovació expedient i plec de clàusules. Pavimentació i serveis al Carrer Plantada de Biure de Gaià\n5.\nAddenda al Conveni de cooperació entre el Consell Comarcal de la Conca de Barberà i els ajuntaments de Sarral, Sta. Coloma de Queralt, Conesa, Les Piles, Savallà del Comtat, Llorac, Vallfogona de Riucorb, Forès i Passanant i Belltall, per a l’execució del projecte d’abastament d’aigua en alta amb connexió al Consorci d’Aigües de Tarragona\n6.\nAprovació dels Estatuts de l’Associació de Micropobles de Catalunya.\n7.\nResolució Conveni interadministratiu 'CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE LES PILES I EL CONSELL COMARCAL DE LA CONCA DE BARBERÀ PER A L’ASSISTÈNCIA TÈCNICA EN MATÈRIA DE TURISME'\n8.\nResolució Conveni interadministratiu 'CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE LES PILES I EL CONSELL COMARCAL DE LA CONCA DE BARBERÀ PER A LA PRESTACIÓ DELS SERVEIS TÈCNICS MUNICIPALS.'\n9.\nResolució Conveni interadministratiu 'CONVENI ENTRE EL CONSELL COMARCAL DE LA CONCA DE BARBERÀ I L’AJUNTAMENT DE LES PILES PER LA PRESTACIÓ DELS SERVEIS D’ASSISTÈNCIA TÈCNICA\nINFORMÀTICA I PER LA GESTIÓ I ADMINISTRACIÓ DE LA XARXA DE COMUNICACIONS'\nÀrea intervenció\n10.\nProposta d'aprovació inicial 'Modificació crèdit extraordinari i suplem 01 /2022'\n11.\nInforme Proposta dació de compte de l’auditoria del registre de factures del exercici 2020\n12.\nDació de compte informe de control de les despeses pendents d'aplicar a pressupost 2021\n13.\nDació de compte del seguiment del Pla d'acció 2021\nPrecs i preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -885,7 +938,8 @@
     {
      "titol": "Acta del Ple ordinària del 11 de març de 2022",
      "url": "https://media.seu-e.cat/acteca/4310550006/2022/d0b8e913-228c-4a26-bd62-d5b3f0ba9cd6/actaple20220311.pdf",
-     "id": "AP-2022-fdfeec"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6b870c",
+     "paraules": 11742
     }
    ],
    "origen": "actes",
@@ -899,7 +953,7 @@
    "hora": "20:00",
    "lloc": "Sala de plens",
    "tipus": "ordinària",
-   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20211217'\nIdentificació de la sessió\nÒrgan: Ple\nSessió: Ordinària\nPresident/a: Llorenç Montalà Balcells\nSecretari/ària: Sílvia Pomés Roset\nDia: 17 de desembre de 2021\nHora d'inici: 20:00\nLloc: Sala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1. Ple ordinari 20210924\n2. Dació de compte dels decrets de la Presidència del núm. 127 al núm. 172 de 2021\n3. Aprovació de l’adhesió al Protocol de prevenció i atenció a les situacions de violència masclista de la Conca de Barberà\n4. Cost efectiu dels serveis 2020\n5. Proposta per aprovar inicialment el projecte de pavimentació i serveis del carrer de la Plantada de Biure de Gaià\n6. Aprovació inicial 'Pressupost 2022'\nPrecs i Preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació.",
+   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20211217'\nIdentificació de la sessió\nÒrgan:\nPle\nSessió:\nOrdinària\nPresident/a:\nLlorenç Montalà Balcells\nSecretari/ària:\nSílvia Pomés Roset\nDia:\n17 de desembre de 2021\nHora d'inici:\n20:00\nLloc:\nSala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1.\nPle ordinari 20210924\n2.\nDació de compte dels decrets de la Presidència del núm. 127 al núm. 172 de 2021\n3.\nAprovació de l’adhesió al Protocol de prevenció i atenció a les situacions de violència masclista de la Conca de Barberà\n4.\nCost efectiu dels serveis 2020\n5.\nProposta per aprovar inicialment el projecte de pavimentació i serveis del carrer de la Plantada de Biure de Gaià\n6.\nAprovació inicial 'Pressupost 2022'\nPrecs i Preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -922,7 +976,8 @@
     {
      "titol": "Acta del Ple ordinària del 17 de desembre de 2021",
      "url": "https://media.seu-e.cat/acteca/4310550006/2021/9af04fa3-3538-4e81-9c5d-d94eae71c233/Actaple20211217.pdf",
-     "id": "AP-2021-8efdb0"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bf7d7d",
+     "paraules": 8651
     }
    ],
    "origen": "actes",
@@ -936,7 +991,7 @@
    "hora": "19:00",
    "lloc": "Sala de plens",
    "tipus": "ordinària",
-   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20210924'\nIdentificació de la sessió\nÒrgan: Ple\nSessió: Ordinària\nPresident/a: Llorenç Montalà Balcells\nSecretari/ària: Sílvia Pomés Roset\nDia: 24 de setembre de 2021\nHora d'inici: 19:00\nLloc: Sala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1. Ple ordinari 20210628\n2. Dació de compte dels decrets de la Presidència del núm. 88 al núm. 126 de 2021\n3. Ajudes per llibres i material escolar pels alumnes de Les Piles curs 2021- 2022\n4. Aprovació calendari festes locals\n5. Proposta per aprovar inicialment la modificació de l'ordenança fiscal de la taxa per la prestacio del servei de piscina.\n6. Model de control intern per a la fiscalització i intervenció de la gestió econòmica i financera\n7. Aprovació del Compte General 2020\n8. Dació de la valoració per part de l’òrgan interventor de la formalització del Pla d'acció de control intern per l’exercici 2021.\n9. Conveni entre l'Ajuntament de Les Piles i l'AMPA de la Llar d'infants el Rossinyol de Santa Coloma de Queralt.\n10. Donar compte de les Línies Fonamentals del Pressupost 2022\n11. Proposta d'aprovació inicial 'Modificació crèdit extraordinari i suplem 06 /2021'\nPrecs i preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació.",
+   "ordre_del_dia": "Convocatòria de 'Ple ordinari 20210924'\nIdentificació de la sessió\nÒrgan:\nPle\nSessió:\nOrdinària\nPresident/a:\nLlorenç Montalà Balcells\nSecretari/ària:\nSílvia Pomés Roset\nDia:\n24 de setembre de 2021\nHora d'inici:\n19:00\nLloc:\nSala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1.\nPle ordinari 20210628\n2.\nDació de compte dels decrets de la Presidència del núm. 88 al núm. 126 de 2021\n3.\nAjudes per llibres i material escolar pels alumnes de Les Piles curs 2021- 2022\n4.\nAprovació calendari festes locals\n5.\nProposta per aprovar inicialment la modificació de l'ordenança fiscal de la taxa per la prestacio del servei de piscina.\n6.\nModel de control intern per a la fiscalització i intervenció de la gestió econòmica i financera\n7.\nAprovació del Compte General 2020\n8.\nDació de la valoració per part de l’òrgan interventor de la formalització del Pla d'acció de control intern per l’exercici 2021.\n9.\nConveni entre l'Ajuntament de Les Piles i l'AMPA de la Llar d'infants el Rossinyol de Santa Coloma de Queralt.\n10.\nDonar compte de les Línies Fonamentals del Pressupost 2022\n11.\nProposta d'aprovació inicial 'Modificació crèdit extraordinari i suplem 06 /2021'\nPrecs i preguntes\nRègim de recursos:\nSi es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu,en el termini de dos mesos a comptar de l'endemà de la seva notificació. Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació.",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -959,7 +1014,8 @@
     {
      "titol": "Acta del Ple ordinària del 24 de setembre de 2021",
      "url": "https://media.seu-e.cat/acteca/4310550006/2021/22462460-d721-42d8-9665-d3e9302ae22e/acta%20ple%20ordinari%2020210924.pdf",
-     "id": "AP-2021-36997a"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--788a64",
+     "paraules": 14924
     }
    ],
    "origen": "actes",
@@ -978,7 +1034,8 @@
     {
      "titol": "Acta del Ple ordinària del 29 de juny de 2021",
      "url": "https://media.seu-e.cat/acteca/4310550006/2021/fa1eb768-50b9-47ca-82f5-cd80da2ef902/Actaple20210629.pdf",
-     "id": "AP-2021-3cf196"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7db73b",
+     "paraules": 8227
     }
    ],
    "origen": "actes",
@@ -992,7 +1049,7 @@
    "hora": "21:00",
    "lloc": "Sala de plens",
    "tipus": "extraordinària",
-   "ordre_del_dia": "Àrea secretaria\n1. Conveni de col·laboració entre el Departament d’Interior de la Generalitat de Catalunya i l’Ajuntament de Les Piles per a la seva adhesió a la Xarxa de Radiocomunicacions d’Emergències i Seguretat de Catalunya (Rescat) per a la coordinació en matèria de protecció civil\n2. Baixa de l'ordenança fiscal que regula la taxa d'expedició de documents administratius.\n3. Proposta d'aprovació inicial 'Modificació crèdit extraordinari i suplem 01/2021\n4. Proposta per aprovar inicialment la modificació de l'ordenança fiscal de la taxa per la prestacio del servei de piscina",
+   "ordre_del_dia": "Àrea secretaria\n1.\nConveni de col·laboració entre el Departament d’Interior de la Generalitat de Catalunya i l’Ajuntament de Les Piles per a la seva adhesió a la Xarxa de Radiocomunicacions d’Emergències i Seguretat de Catalunya (Rescat) per a la coordinació en matèria de protecció civil\n2.\nBaixa de l'ordenança fiscal que regula la taxa d'expedició de documents administratius.\n3.\nProposta d'aprovació inicial 'Modificació crèdit extraordinari i suplem 01/2021\n4.\nProposta per aprovar inicialment la modificació de l'ordenança fiscal de la taxa per la prestacio del servei de piscina",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1015,7 +1072,8 @@
     {
      "titol": "Acta del Ple extraordinària del 14 de maig de 2021",
      "url": "https://media.seu-e.cat/acteca/4310550006/2021/293a2e1c-e5b0-4992-9423-fd3fb6492b53/acta%2020210514.pdf",
-     "id": "AP-2021-0f0b7b"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7073b5",
+     "paraules": 11970
     }
    ],
    "origen": "actes",
@@ -1029,7 +1087,7 @@
    "hora": "21:00",
    "lloc": "Sala de Plens",
    "tipus": "ordinària",
-   "ordre_del_dia": "Àrea de secretaria\n1. Proposta per aprovar el Ple ordinari 20201218\n2. Proposta per aprovar el Ple extraordinari per la designació dels membres de les meses electorals per les eleccions al parlament de Catalunya\n3. Dació de compte dels decrets de la Presidència del núm. 150 de 2020 al núm. 34 de 2021\n4. Aprovació definitiva projecte d' urbanització i serveis del carrer Torrent i Plaça de Dalt\n5. Aprovació inicial. Aprovació de l'ordenança de l'impost dels bens immobles\n6. Aprovació inicial. Ordenança de l'impost sobre construccions, instal·lacions i obres.\n7. Aprovació expedient de contractació d'obres d'urbanització i serveis del carrer Torrent i Plaça de Dalt.\n8. Acord de ple ordenació territori per possibles parcs fotovoltaics al municipi de Les Piles.\nÀrea de intervenció\n9. Conveni de col·laboració en màteria de joventut entre l'Ajuntament de Les Piles i el Consell Comarcal de la Conca de Barberà.\n10. Conveni de col·laboració entre l'ajuntament de Les Piles i l'agrupació de defensa forestal de Les Piles.\n11. Ajudes en l'àmbit de les activitats de restauració i d’allotjament rural\n12. Donar compte informe registre de factures 2019\n13. Donar compte del Pla anual de control financer 2021\n14. Donar compte de l'informe de morositat anual 2020\n15. Donar compte del Pla de Tresoreria 2021\n16. Donar compte de la liquidació del Pressupost 2021\nPrecs i Preguntes",
+   "ordre_del_dia": "Àrea de secretaria\n1.\nProposta per aprovar el Ple ordinari 20201218\n2.\nProposta per aprovar el Ple extraordinari per la designació dels membres de les meses electorals per les eleccions al parlament de Catalunya\n3.\nDació de compte dels decrets de la Presidència del núm. 150 de 2020 al núm. 34 de 2021\n4.\nAprovació definitiva projecte d' urbanització i serveis del carrer Torrent i Plaça de Dalt\n5.\nAprovació inicial. Aprovació de l'ordenança de l'impost dels bens immobles\n6.\nAprovació inicial. Ordenança de l'impost sobre construccions, instal·lacions i obres.\n7.\nAprovació expedient de contractació d'obres d'urbanització i serveis del carrer Torrent i Plaça de Dalt.\n8.\nAcord de ple ordenació territori per possibles parcs fotovoltaics al municipi de Les Piles.\nÀrea de intervenció\n9.\nConveni de col·laboració en màteria de joventut entre l'Ajuntament de Les Piles i el Consell Comarcal de la Conca de Barberà.\n10.\nConveni de col·laboració entre l'ajuntament de Les Piles i l'agrupació de defensa forestal de Les Piles.\n11.\nAjudes en l'àmbit de les activitats de restauració i d’allotjament rural\n12.\nDonar compte informe registre de factures 2019\n13.\nDonar compte del Pla anual de control financer 2021\n14.\nDonar compte de l'informe de morositat anual 2020\n15.\nDonar compte del Pla de Tresoreria 2021\n16.\nDonar compte de la liquidació del Pressupost 2021\nPrecs i Preguntes",
    "documents": [],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "titol_seccio": "Convocatòries de sessions del Ple",
@@ -1052,7 +1110,8 @@
     {
      "titol": "Acta del Ple ordinària del 26 de març de 2021",
      "url": "https://media.seu-e.cat/acteca/4310550006/2021/bac13171-ab40-4e2e-b35f-1382a46a1b19/acta%20ple%2020210326.pdf",
-     "id": "AP-2021-32bf9c"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--57634f",
+     "paraules": 37503
     }
    ],
    "origen": "actes",
@@ -1071,7 +1130,8 @@
     {
      "titol": "Acta del Ple extraordinària del 20 de gener de 2021",
      "url": "https://media.seu-e.cat/acteca/4310550006/2021/0cf0f052-0ed5-42c6-87cd-b2df9a0b089c/acta%2020210120.pdf",
-     "id": "AP-2021-c4feb8"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f26822",
+     "paraules": 481
     }
    ],
    "origen": "actes",
@@ -1113,7 +1173,8 @@
     {
      "titol": "Acta del Ple ordinària del 18 de desembre de 2020",
      "url": "https://media.seu-e.cat/acteca/4310550006/2020/a4ff472c-a91c-41b1-9954-f77474b02a7f/acta%2020201218.pdf",
-     "id": "AP-2020-b3ed66"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63af7a",
+     "paraules": 13792
     }
    ],
    "origen": "actes",
@@ -1132,7 +1193,8 @@
     {
      "titol": "Acta del Ple extraordinària del 20 de octubre de 2020",
      "url": "https://media.seu-e.cat/acteca/4310550006/2020/0fe5f3bd-980a-4fb6-94a4-5d5b55a9d668/acta%2020201020.pdf",
-     "id": "AP-2020-43e212"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--170c8a",
+     "paraules": 12376
     }
    ],
    "origen": "actes",
@@ -1151,7 +1213,8 @@
     {
      "titol": "Acta del Ple ordinària del 8 de setembre de 2020",
      "url": "https://media.seu-e.cat/acteca/4310550006/2020/68752df0-a785-436d-8ba8-cde8600459df/acta%2020200809.pdf",
-     "id": "AP-2020-6252f1"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a66a6b",
+     "paraules": 3015
     }
    ],
    "origen": "actes",
@@ -1195,7 +1258,8 @@
     {
      "titol": "Acta del Ple extraordinària del 12 de agost de 2020",
      "url": "https://media.seu-e.cat/acteca/4310550006/2020/878570a5-d51f-461f-ba84-b203d9dd3f5b/acta%20ple%2020200812.pdf",
-     "id": "AP-2020-102b7a"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5a8440",
+     "paraules": 5980
     }
    ],
    "origen": "actes",
@@ -1209,7 +1273,7 @@
    "hora": "20:00",
    "lloc": "SALA DE PLENS",
    "tipus": "ordinària",
-   "ordre_del_dia": "Convocatòria de 'ple 20200616'\nIdentificació de la sessió\nÒrgan: Ple\nSessió: Ordinària\nPresident/a: Llorenç Montalà Balcells\nSecretari/ària: Sílvia Pomés Roset\nDia: 16 de juny de 2020\nHora d'inici: 20:00\nLloc: Sala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1. Ple ordinari 20200320\n2. Dació de compte dels decrets de la Presidència del núm. 28 al núm. 63 de 2020\n3. Dació de compte d'aprovació d'anàlisis de riscos en materia de protecció de dades\n4. Dació de compte de la modificació Registre d’Activitats de Tractament de l’ Ajuntament de Les Piles. Versió 02.\n5. Acord de ple ordenació territori per possibles parcs eòlics al municipi de Les Piles\nÀrea d'intervenció\n6. Dació de compte al ple del Pla anual de control de financer 2020\n7. Dació de compte de l’informe de control de les despeses pendents d’aplicar\na pressupost 2019.\nPrecs i Preguntes\nRègim de recursos:\nContra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs",
+   "ordre_del_dia": "Convocatòria de 'ple 20200616'\nIdentificació de la sessió\nÒrgan:\nPle\nSessió:\nOrdinària\nPresident/a:\nLlorenç Montalà Balcells\nSecretari/ària:\nSílvia Pomés Roset\nDia:\n16 de juny de 2020\nHora d'inici:\n20:00\nLloc:\nSala de Plens\nConvocats\nSr. Joan Franco Coll\nSra. Carolina Aguirre Callejón\nSr. Jose Maria Valles Domingo\nSra. Nuria Miralles Custodi\nORDRE DEL DIA\nÀrea secretaria\n1.\nPle ordinari 20200320\n2.\nDació de compte dels decrets de la Presidència del núm. 28 al núm. 63 de 2020\n3.\nDació de compte d'aprovació d'anàlisis de riscos en materia de protecció de dades\n4.\nDació de compte de la modificació Registre d’Activitats de Tractament de l’ Ajuntament de Les Piles. Versió 02.\n5.\nAcord de ple ordenació territori per possibles parcs eòlics al municipi de Les Piles\nÀrea d'intervenció\n6.\nDació de compte al ple del Pla anual de control de financer 2020\n7.\nDació de compte de l’informe de control de les despeses pendents d’aplicar\na pressupost 2019.\nPrecs i Preguntes\nRègim de recursos:\nContra la present resolució, per tractar-se d’un acte administratiu de tràmit no qualificat, no procedeix la interposició de cap tipus de recurs",
    "documents": [
     {
      "titol": "CONVOCAT`RIA 2020",
@@ -1239,7 +1303,8 @@
     {
      "titol": "Acta del Ple ordinària del 16 de juny de 2020",
      "url": "https://media.seu-e.cat/acteca/4310550006/2020/754959d5-3366-4fd9-a9c3-d9c7b1091100/acta%20ple%2020200616.pdf",
-     "id": "AP-2020-67bf59"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--512e72",
+     "paraules": 9785
     }
    ],
    "origen": "actes",
@@ -1258,7 +1323,8 @@
     {
      "titol": "Acta del Ple ordinària del 30 de març de 2020",
      "url": "https://media.seu-e.cat/acteca/4310550006/2020/ed85f00d-c0ce-4d17-8174-0b5b1ea825d4/Acta%20ple%20mar%e7.pdf",
-     "id": "AP-2020-027b08"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0b63c6",
+     "paraules": 13194
     }
    ],
    "origen": "actes",
@@ -1277,7 +1343,8 @@
     {
      "titol": "Acta del Ple ordinària del 13 de desembre de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/05f8e9ec-1df7-46b7-bb97-84937cf48169/acta%20ple%20desembre%202019.pdf",
-     "id": "AP-2019-318e03"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--716dfc",
+     "paraules": 7114
     }
    ],
    "origen": "actes",
@@ -1296,7 +1363,8 @@
     {
      "titol": "Acta del Ple extraordinària del 15 de novembre de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/3bb2f82d-062f-494e-b540-a820617ec672/Acta%2020191115.pdf",
-     "id": "AP-2019-a26ec0"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--01f5f4",
+     "paraules": 3920
     }
    ],
    "origen": "actes",
@@ -1315,7 +1383,8 @@
     {
      "titol": "Acta del Ple extraordinària del 16 de octubre de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/288e8157-8eb1-483d-9208-38a9fd3d265b/acta%2020191016.pdf",
-     "id": "AP-2019-a790f1"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d1087",
+     "paraules": 2486
     }
    ],
    "origen": "actes",
@@ -1334,7 +1403,8 @@
     {
      "titol": "Acta del Ple extraordinària del 4 de octubre de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/b5445f1c-f940-4393-92e1-84415f9728c0/ACTA%2020191004.pdf",
-     "id": "AP-2019-21b8b9"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6fab41",
+     "paraules": 11015
     }
    ],
    "origen": "actes",
@@ -1353,7 +1423,8 @@
     {
      "titol": "Acta del Ple extraordinària del 5 de juliol de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/780ce1a4-f1df-48ae-ba2a-73d0e27dfa6a/Acta%20organitzaci%f3.pdf",
-     "id": "AP-2019-933b57"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f6375e",
+     "paraules": 8110
     }
    ],
    "origen": "actes",
@@ -1372,7 +1443,8 @@
     {
      "titol": "Acta del Ple extraordinària del 15 de juny de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/64e85ac0-1a26-444c-8b49-985a8730420d/acta%20ple%20constituci%f3.pdf",
-     "id": "AP-2019-3ff0c2"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5a4da6",
+     "paraules": 4237
     }
    ],
    "origen": "actes",
@@ -1391,7 +1463,8 @@
     {
      "titol": "Acta del Ple extraordinària del 12 de juny de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/2028e69a-9051-45e8-a32d-d6f72d91855e/acta%20ple%20de%20finalitzaci%f3.pdf",
-     "id": "AP-2019-8c1f0e"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63c2f9",
+     "paraules": 149
     }
    ],
    "origen": "actes",
@@ -1410,7 +1483,8 @@
     {
      "titol": "Acta del Ple extraordinària del 6 de juny de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/9994db9b-f03c-487b-98ad-c9eebc7eec05/acta%20sessi%f3%20extraordinaria%2020190606.pdf",
-     "id": "AP-2019-b1a3b6"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--462dfe",
+     "paraules": 4063
     }
    ],
    "origen": "actes",
@@ -1429,7 +1503,8 @@
     {
      "titol": "Acta del Ple extraordinària del 29 de abril de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/785c1d0d-8702-4c56-bff1-0ffa2bd40af5/acta%2029%20abril.pdf",
-     "id": "AP-2019-a2bc45"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4bc89b",
+     "paraules": 1036
     }
    ],
    "origen": "actes",
@@ -1448,7 +1523,8 @@
     {
      "titol": "Acta del Ple extraordinària del 3 de abril de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/9ed0940f-3b99-44f8-90ca-03349d478846/acta%20tres%20abril.pdf",
-     "id": "AP-2019-88a2ee"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--419bf7",
+     "paraules": 474
     }
    ],
    "origen": "actes",
@@ -1467,7 +1543,8 @@
     {
      "titol": "Acta del Ple ordinària del 1 de abril de 2019",
      "url": "https://media.seu-e.cat/acteca/4310550006/2019/4ad16000-ef71-46f0-80e0-fb358bd32d3f/acta%201%20d%27abril.pdf",
-     "id": "AP-2019-6473f4"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d68bd1",
+     "paraules": 9266
     }
    ],
    "origen": "actes",
@@ -1505,7 +1582,8 @@
     {
      "titol": "Acta del Ple extraordinària del 3 de desembre de 2018",
      "url": "https://media.seu-e.cat/acteca/4310550006/2018/008e4f21-b843-40a2-89fc-34f4f629ea9f/acta%20ple%20extraordinari.pdf",
-     "id": "AP-2018-944e86"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--afe448",
+     "paraules": 1476
     }
    ],
    "origen": "actes",
@@ -1524,7 +1602,8 @@
     {
      "titol": "Acta del Ple ordinària del 9 de octubre de 2018",
      "url": "https://media.seu-e.cat/acteca/4310550006/2018/db547d0d-3081-4c2d-b970-6d4215216350/acta.pdf",
-     "id": "AP-2018-45acdd"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d94f5",
+     "paraules": 8555
     }
    ],
    "origen": "actes",
@@ -1570,7 +1649,8 @@
     {
      "titol": "Acta del Ple ordinària del 26 de juny de 2018",
      "url": "https://media.seu-e.cat/acteca/4310550006/2018/77414bf2-140b-46b1-b1a7-aae0a32c420e/Acta%20ple%20juny.pdf",
-     "id": "AP-2018-59c870"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11f7ba",
+     "paraules": 5368
     }
    ],
    "origen": "actes",
@@ -1643,12 +1723,14 @@
     {
      "titol": "Acta del Ple ordinària del 20 de març de 2018",
      "url": "https://media.seu-e.cat/acteca/4310550006/2018/271b1df1-f7de-414e-9f98-073fbd0195af/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%20DEL%20PLE%201%20de%202018.pdf",
-     "id": "AP-2018-f2ece9"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--167f2b",
+     "paraules": 7838
     },
     {
      "titol": "Acta del Ple extraordinària del 20 de març de 2018",
      "url": "https://media.seu-e.cat/acteca/4310550006/2018/cfe5aa41-24c5-48a1-8a3a-e8f629528d69/ACTA%20DE%20LA%20SESSIO%20EXTRAORDIN%c0RIA%20DE%2028%20DE%20JUNY%20DE%202017.pdf",
-     "id": "AP-2018-58170c"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--da5765",
+     "paraules": 672
     }
    ],
    "origen": "actes",
@@ -1687,7 +1769,8 @@
     {
      "titol": "Acta del Ple ordinària del 21 de desembre de 2017",
      "url": "https://media.seu-e.cat/acteca/4310550006/2017/94cab6aa-7fda-4b32-923c-4873c75779cc/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%20DEL%20PLE%20DE%201.pdf",
-     "id": "AP-2017-324b00"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e3647a",
+     "paraules": 2221
     }
    ],
    "origen": "actes",
@@ -1758,7 +1841,8 @@
     {
      "titol": "Acta del Ple extraordinària del 24 de octubre de 2017",
      "url": "https://media.seu-e.cat/acteca/4310550006/2017/a4ed8579-7abb-465f-86e6-8e64c20f8091/acta.pdf",
-     "id": "AP-2017-19b1c5"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--94f324",
+     "paraules": 2664
     }
    ],
    "origen": "actes",
@@ -2257,7 +2341,8 @@
     {
      "titol": "Acta del Ple extraordinària del 1 de juny de 2016",
      "url": "https://media.seu-e.cat/acteca/4310550006/2016/1f390e61-a578-4e69-8851-fad1a775a2ff/Acta%2020160413.pdf",
-     "id": "AP-2016-526700"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--93e0f2",
+     "paraules": 9776
     }
    ],
    "origen": "actes",
@@ -2450,7 +2535,8 @@
     {
      "titol": "Acta del Ple ordinària del 22 de desembre de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/3fc6cf8e-918a-4402-9725-f8af936bda77/Acta%20ple%2020151222.pdf",
-     "id": "AP-2015-1f069d"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--68a27d",
+     "paraules": 1851
     }
    ],
    "origen": "actes",
@@ -2469,7 +2555,8 @@
     {
      "titol": "Acta del Ple extraordinària del 10 de desembre de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/ceb37806-85c4-4647-82f6-95941a66a4dc/Acta%20ple%2020151210.pdf",
-     "id": "AP-2015-fbf8f9"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f64f63",
+     "paraules": 1798
     }
    ],
    "origen": "actes",
@@ -2488,7 +2575,8 @@
     {
      "titol": "Acta del Ple extraordinària del 24 de novembre de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/893630ef-f4b7-4814-ae4e-2a1770f6e262/Acta%2020151124.pdf",
-     "id": "AP-2015-88cd3f"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08475f",
+     "paraules": 1069
     }
    ],
    "origen": "actes",
@@ -2507,7 +2595,8 @@
     {
      "titol": "Acta del Ple extraordinària del 13 de octubre de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/372a5abb-729d-4180-8c07-080f79b0d9bd/Acta%2020151013.pdf",
-     "id": "AP-2015-dab965"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0c32f",
+     "paraules": 358
     }
    ],
    "origen": "actes",
@@ -2526,7 +2615,8 @@
     {
      "titol": "Acta del Ple ordinària del 21 de setembre de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/0a5feedc-b3e1-44bc-aab3-12950e161251/Acta%20ple%2020150921.pdf",
-     "id": "AP-2015-acf4af"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c618d3",
+     "paraules": 1752
     }
    ],
    "origen": "actes",
@@ -2545,7 +2635,8 @@
     {
      "titol": "Acta del Ple extraordinària del 29 de agost de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/40d238cb-62cd-4333-8ed0-bd05f07759ec/Acta%2020150829.pdf",
-     "id": "AP-2015-bc9b10"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0ccaec",
+     "paraules": 559
     }
    ],
    "origen": "actes",
@@ -2564,7 +2655,8 @@
     {
      "titol": "Acta del Ple extraordinària del 6 de agost de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/941b1cb8-af71-47dd-baad-0f1dd162cacc/Acta%20ple%2020150806.pdf",
-     "id": "AP-2015-764f93"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4012b6",
+     "paraules": 3399
     }
    ],
    "origen": "actes",
@@ -2583,7 +2675,8 @@
     {
      "titol": "Acta del Ple extraordinària del 15 de juny de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/081eee44-82e7-4aeb-8e83-da26142b4a7f/Acta%2020150615.pdf",
-     "id": "AP-2015-a45188"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d6fde",
+     "paraules": 446
     }
    ],
    "origen": "actes",
@@ -2601,13 +2694,15 @@
    "documents": [
     {
      "titol": "Acta del Ple extraordinària del 13 de juny de 2015",
-     "url": "https://media.seu-e.cat/acteca/4310550006/2015/4c6724cb-6726-4171-adc6-e8dcac6f4a43/Acta%2020150610.pdf",
-     "id": "AP-2015-a1ad03"
+     "url": "https://media.seu-e.cat/acteca/4310550006/2015/a9a055e1-1b53-4f46-ab8f-763af2cb46e6/Acta%20constituci%f3%20Les%20Piles117.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9d5666",
+     "paraules": 800
     },
     {
      "titol": "Acta del Ple extraordinària del 13 de juny de 2015",
-     "url": "https://media.seu-e.cat/acteca/4310550006/2015/a9a055e1-1b53-4f46-ab8f-763af2cb46e6/Acta%20constituci%f3%20Les%20Piles117.pdf",
-     "id": "AP-2015-f5c4f8"
+     "url": "https://media.seu-e.cat/acteca/4310550006/2015/4c6724cb-6726-4171-adc6-e8dcac6f4a43/Acta%2020150610.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e81d22",
+     "paraules": 251
     }
    ],
    "origen": "actes",
@@ -2626,7 +2721,8 @@
     {
      "titol": "Acta del Ple extraordinària del 10 de juny de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/dc19931e-78ed-4f00-ab58-bcd722268efb/Acta%2020150610.pdf",
-     "id": "AP-2015-a34dee"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--378734",
+     "paraules": 252
     }
    ],
    "origen": "actes",
@@ -2645,7 +2741,8 @@
     {
      "titol": "Acta del Ple ordinària del 5 de maig de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/bb3533c6-bdae-46d3-94b6-d946d0c886f2/Acta%2020150505.pdf",
-     "id": "AP-2015-5d69ca"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--57d184",
+     "paraules": 1472
     }
    ],
    "origen": "actes",
@@ -2664,7 +2761,8 @@
     {
      "titol": "Acta del Ple ordinària del 17 de febrer de 2015",
      "url": "https://media.seu-e.cat/acteca/4310550006/2015/8a2444d8-6a53-4210-bcbd-1c73698ad526/Acta%2020150217.pdf",
-     "id": "AP-2015-6fbad9"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--41276d",
+     "paraules": 766
     }
    ],
    "origen": "actes",
@@ -2683,7 +2781,8 @@
     {
      "titol": "Acta del Ple ordinària del 25 de novembre de 2014",
      "url": "https://media.seu-e.cat/acteca/4310550006/2014/90126d2f-dfc5-4ad0-b086-1d0d7771755c/Acta%2020141125.pdf",
-     "id": "AP-2014-7497df"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--89f4bf",
+     "paraules": 1217
     }
    ],
    "origen": "actes",
@@ -2702,7 +2801,8 @@
     {
      "titol": "Acta del Ple ordinària del 22 de setembre de 2014",
      "url": "https://media.seu-e.cat/acteca/4310550006/2014/061f9ae9-462f-455b-aeff-5c66b36b8ce1/Acta%2020141222.pdf",
-     "id": "AP-2014-f3634c"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f8437",
+     "paraules": 1198
     }
    ],
    "origen": "actes",
@@ -2721,7 +2821,8 @@
     {
      "titol": "Acta del Ple ordinària del 9 de setembre de 2014",
      "url": "https://media.seu-e.cat/acteca/4310550006/2014/aa21f238-3694-475c-b329-38dec6902f64/Acta%2020140909.pdf",
-     "id": "AP-2014-f2f53c"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63f9e0",
+     "paraules": 2660
     }
    ],
    "origen": "actes",
@@ -2740,7 +2841,8 @@
     {
      "titol": "Acta del Ple ordinària del 6 de agost de 2014",
      "url": "https://media.seu-e.cat/acteca/4310550006/2014/80469eda-ec14-431d-a7d5-453356d287c4/Acta%2020140806.pdf",
-     "id": "AP-2014-b36214"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--071c0b",
+     "paraules": 3044
     }
    ],
    "origen": "actes",
@@ -2759,7 +2861,8 @@
     {
      "titol": "Acta del Ple ordinària del 13 de maig de 2014",
      "url": "https://media.seu-e.cat/acteca/4310550006/2014/8142e4a0-cd02-4d4b-8f4b-97bbdf3b9191/Acta%2020140513.pdf",
-     "id": "AP-2014-50f306"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--04bcf4",
+     "paraules": 1135
     }
    ],
    "origen": "actes",
@@ -2778,7 +2881,8 @@
     {
      "titol": "Acta del Ple ordinària del 18 de febrer de 2014",
      "url": "https://media.seu-e.cat/acteca/4310550006/2014/cedd4d6b-33dc-4f47-a455-315731bb355c/Acta%2020140218.pdf",
-     "id": "AP-2014-0e6f2b"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e95307",
+     "paraules": 468
     }
    ],
    "origen": "actes",
@@ -2797,7 +2901,8 @@
     {
      "titol": "Acta del Ple ordinària del 19 de novembre de 2013",
      "url": "https://media.seu-e.cat/acteca/4310550006/2013/5f7c8163-e725-4b24-a45e-6bb475791060/Acta%2020131119.pdf",
-     "id": "AP-2013-a96038"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7112b8",
+     "paraules": 556
     }
    ],
    "origen": "actes",
@@ -2816,7 +2921,8 @@
     {
      "titol": "Acta del Ple ordinària del 17 de setembre de 2013",
      "url": "https://media.seu-e.cat/acteca/4310550006/2013/e8795b3c-248d-487b-bcba-44df9197375c/Acta%2020130917.pdf",
-     "id": "AP-2013-a85399"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0d8d8",
+     "paraules": 4528
     }
    ],
    "origen": "actes",
@@ -2835,7 +2941,8 @@
     {
      "titol": "Acta del Ple ordinària del 6 de juliol de 2013",
      "url": "https://media.seu-e.cat/acteca/4310550006/2013/7b7a1b8d-d099-478d-8477-ce4bb39a27c8/Acta%2020130706.pdf",
-     "id": "AP-2013-c91e65"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f6fdf3",
+     "paraules": 690
     }
    ],
    "origen": "actes",
@@ -2854,7 +2961,8 @@
     {
      "titol": "Acta del Ple ordinària del 20 de abril de 2013",
      "url": "https://media.seu-e.cat/acteca/4310550006/2013/6b77e5a8-c802-482d-b9d7-b52ca38a0af2/Acta%2020130420.pdf",
-     "id": "AP-2013-44df43"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e79d7c",
+     "paraules": 704
     }
    ],
    "origen": "actes",
@@ -2873,7 +2981,8 @@
     {
      "titol": "Acta del Ple ordinària del 29 de gener de 2013",
      "url": "https://media.seu-e.cat/acteca/4310550006/2013/f22ea0a1-6c38-4220-a785-d8cfffeb5ff2/Acta%2020130129.pdf",
-     "id": "AP-2013-44d0c0"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fd1272",
+     "paraules": 511
     }
    ],
    "origen": "actes",
@@ -2892,7 +3001,8 @@
     {
      "titol": "Acta del Ple ordinària del 22 de desembre de 2012",
      "url": "https://media.seu-e.cat/acteca/4310550006/2012/f212b804-c937-4162-beff-c24aab4499d2/Acta%2020121222.pdf",
-     "id": "AP-2012-2740bd"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a838d",
+     "paraules": 618
     }
    ],
    "origen": "actes",
@@ -2911,7 +3021,8 @@
     {
      "titol": "Acta del Ple ordinària del 2 de octubre de 2012",
      "url": "https://media.seu-e.cat/acteca/4310550006/2012/a7202dde-57c8-4f74-b467-55e528615017/Acta%2020121002.pdf",
-     "id": "AP-2012-031fbe"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--abd3cd",
+     "paraules": 1215
     }
    ],
    "origen": "actes",
@@ -2930,7 +3041,8 @@
     {
      "titol": "Acta del Ple ordinària del 21 de juliol de 2012",
      "url": "https://media.seu-e.cat/acteca/4310550006/2012/27e61fd0-db02-45c6-ad1b-b9f466cd8bd4/Acta%2020120721.pdf",
-     "id": "AP-2012-9db1b2"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fd4284",
+     "paraules": 356
     }
    ],
    "origen": "actes",
@@ -2949,7 +3061,8 @@
     {
      "titol": "Acta del Ple ordinària del 5 de juny de 2012",
      "url": "https://media.seu-e.cat/acteca/4310550006/2012/ea0c29fa-c75e-46b3-a6e0-eb3e843ca038/Acta%2020120605.pdf",
-     "id": "AP-2012-8172f1"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--55d6bf",
+     "paraules": 1385
     }
    ],
    "origen": "actes",
@@ -2968,7 +3081,8 @@
     {
      "titol": "Acta del Ple ordinària del 7 de febrer de 2012",
      "url": "https://media.seu-e.cat/acteca/4310550006/2012/f2173c70-26e9-47fe-9960-ca1ebcd09e6e/Acta%2020120207.pdf",
-     "id": "AP-2012-d310bc"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8de116",
+     "paraules": 2486
     }
    ],
    "origen": "actes",
@@ -2987,7 +3101,8 @@
     {
      "titol": "Acta del Ple ordinària del 9 de novembre de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/c42a756a-aa66-4452-93ee-cf2040297ea6/Acta%2020111109.pdf",
-     "id": "AP-2011-c5c10d"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8e1a81",
+     "paraules": 301
     }
    ],
    "origen": "actes",
@@ -3006,7 +3121,8 @@
     {
      "titol": "Acta del Ple ordinària del 22 de octubre de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/df3088ac-7594-49ef-80ce-cfc54f88f9e5/Acta%2020111022.pdf",
-     "id": "AP-2011-7302c0"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--89d7b5",
+     "paraules": 480
     }
    ],
    "origen": "actes",
@@ -3025,7 +3141,8 @@
     {
      "titol": "Acta del Ple ordinària del 9 de agost de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/14065b26-1ba8-49af-b0e9-d7738a15c1ce/Acta%2020110809.pdf",
-     "id": "AP-2011-31b925"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1fbb11",
+     "paraules": 701
     }
    ],
    "origen": "actes",
@@ -3044,7 +3161,8 @@
     {
      "titol": "Acta del Ple ordinària del 5 de juliol de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/76a82c23-675a-428f-991c-a61525184079/Acta%2020110705.pdf",
-     "id": "AP-2011-954943"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5559d9",
+     "paraules": 654
     }
    ],
    "origen": "actes",
@@ -3063,17 +3181,20 @@
     {
      "titol": "Acta del Ple ordinària del 11 de juny de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/c4c268c3-297d-4624-804d-72e17a75aa2e/Actes%20Ple%20de%2011.06.2011%20a%2006.07.2013.pdf",
-     "id": "AP-2011-257897"
-    },
-    {
-     "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
-     "url": "https://media.seu-e.cat/acteca/4310550006/2011/de912547-02f5-46e0-9f2d-3e58aba88a8f/Acta%20constituci%f3%20Ajuntament.doc",
-     "id": "AP-2011-c7c609"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--de0563",
+     "paraules": 7559
     },
     {
      "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/5433266c-5230-4ac6-93cb-975358c62a47/Acta%2020110611.pdf",
-     "id": "AP-2011-d7c0fd"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c2183c",
+     "paraules": 810
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/4310550006/2011/de912547-02f5-46e0-9f2d-3e58aba88a8f/Acta%20constituci%f3%20Ajuntament.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--145543",
+     "paraules": 792
     }
    ],
    "origen": "actes",
@@ -3092,7 +3213,8 @@
     {
      "titol": "Acta del Ple extraordinària del 8 de juny de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/9cc8dc86-a289-4f32-a06d-616776baa8b0/Acta%2020110608.pdf",
-     "id": "AP-2011-a38121"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2bf2b",
+     "paraules": 246
     }
    ],
    "origen": "actes",
@@ -3111,7 +3233,8 @@
     {
      "titol": "Acta del Ple extraordinària del 16 de abril de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/c9fa8540-7ffb-4cd9-8e37-5fd47ac96cc4/Acta%2020110416.pdf",
-     "id": "AP-2011-c0a05d"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c99a12",
+     "paraules": 426
     }
    ],
    "origen": "actes",
@@ -3130,7 +3253,8 @@
     {
      "titol": "Acta del Ple extraordinària del 5 de març de 2011",
      "url": "https://media.seu-e.cat/acteca/4310550006/2011/13f1a0f3-ebbe-4a1c-b6d1-616cb20e8fc3/Acta%2020110305.pdf",
-     "id": "AP-2011-518d34"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9b3121",
+     "paraules": 581
     }
    ],
    "origen": "actes",
@@ -3149,7 +3273,8 @@
     {
      "titol": "Acta del Ple extraordinària del 4 de desembre de 2010",
      "url": "https://media.seu-e.cat/acteca/4310550006/2010/18e48103-2a2d-48d8-bd46-aa4769d5188d/Acta%2020101204.pdf",
-     "id": "AP-2010-2937dd"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1c84db",
+     "paraules": 319
     }
    ],
    "origen": "actes",
@@ -3168,7 +3293,8 @@
     {
      "titol": "Acta del Ple extraordinària del 25 de setembre de 2010",
      "url": "https://media.seu-e.cat/acteca/4310550006/2010/9c92723c-53d3-4567-b10f-cf8cd7a48803/Acta%2020100925.pdf",
-     "id": "AP-2010-990aec"
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5ed447",
+     "paraules": 422
     }
    ],
    "origen": "actes",

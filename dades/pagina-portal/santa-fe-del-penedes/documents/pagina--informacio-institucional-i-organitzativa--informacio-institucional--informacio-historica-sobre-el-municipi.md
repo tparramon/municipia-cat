@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 555
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Les primeres notícies documentals de Santa Fe del Penedès es remunten a l’any 1142, al testament d’Arbert, amb el nom de Sancta Fidem, com a alou de la catedral de Barcelona. Al 1189 apareix documentada la parròquia de Santa Fe i pocs anys més tard, el 1195, consta Santa Fe com a quadra ubicada a l’oest del castell del Mal Consell.
 

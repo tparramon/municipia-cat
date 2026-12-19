@@ -1,0 +1,606 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0478e9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08285"
+titol: "1 plaça de Tècnic mitjà d'informàtica — Bases específiques. Convocatòria. Temari (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3270839"
+data: "2022-07-13"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3270839"
+fitxa: "https://cido.diba.cat/oposicions/13573990"
+pagines: 21
+paraules: 9622
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÀREA D'ECONOMIA I HISENDA RECURSOS HUMANS Núm Exp:X2022008595 
+
+# **EDICTE** 
+
+Es fa públic per al general coneixement que en data d’avui l’alcalde ha dictat la resolució per la qual s’aprova la convocatòria del procés selectiu, mitjançant concurs-oposició lliure, per a l’accés a una plaça de tècnic/a mig d’informàtica, en règim de personal funcionari de carrera, així com les bases que han de regular aquesta convocatòria, les quals es transcriuen íntegrament a continuació: 
+
+“ **BASES ESPECÍFIQUES PER A L’ACCÉS, MITJANÇANT CONCURS-OPOSICIÓ LLIURE D’UNA PLAÇA DE TÈCNIC/A MIG D’INFORMÀTICA EN RÈGIM DE FUNCIONARI/ÀRIA DE CARRERA DE LA PLANTILLA DE FUNCIONARIS/ÀRIES DE L’AJUNTAMENT DE TORELLÓ I LA CONSTITUCIÓ D’UNA BORSA DE PERSONAL TÈCNIC MIG D’INFORMÀTICA.** 
+
+# **<u>Primera.- Objecte de la convocatòria</u>** 
+
+Aquestes bases tenen per objecte la regulació del procediment per a l’accés, a la plaça que es relaciona a continuació, inclosa a l’oferta pública d’ocupació de l’any 2022 i a la plantilla de personal funcionari d’aquesta Corporació, i la constitució d’una borsa de personal tècnic mig d’informàtica. La data aproximada prevista per a la realització de les proves es farà el proper mes de setembre, del present any 2022. 
+
+PERSONAL FUNCIONARI DE CARRERA 
+
+Denominació: Tècnic/a mig d’informàtica Núm. de places: 1 Escala: Administració Especial Subescala: Serveis Especials Subgrup: A2 Nivell de complement de destí: 16 Modalitat de selecció: Concurs-oposició lliure 
+
+# **<u>Segona.- Funcions del lloc de treball</u>** 
+
+Les funcions a realitzar són les establertes en la Relació de Llocs de Treball pel lloc  de treball de tècnic/a mig d’informàtica. 
+
+1. Analitzar i definir l’estructura dels sistemes d’informació i noves tecnologies adaptades a les necessitats de la corporació, juntament amb els objectius i les prioritats en aquesta matèria, en col·laboració amb el seu responsable. 
+
+2. Controlar, gestionar i vetllar per la correcta implantació i el manteniment de les aplicacions, programes i suports lògics usats per la corporació. 
+
+3. Desenvolupar i vetllar per la correcta aplicació i execució de les normatives en matèria de seguretat (Esquema Nacional de Seguretat, Esquema Nacional
+
+<!-- pàgina 2 -->
+
+d’Interoperabilitat, etc.) i de les polítiques de seguretat dels sistemes d’informació municipals. 
+
+4. Dissenyar, implantar i gestionar xarxes de comunicació municipals adreçades directament a la corporació municipal com també de cara a la ciutadania. 
+
+5. Assessorar, informar i valorar les necessitats de la corporació en l’àmbit dels sistemes d’informació municipals, tant a nivell de suports lògics com d’aplicacions i de servidors, formant i donant suport tècnic en aquest àmbit. 
+
+6. Identificar i avaluar les necessitats d’adquisició de productes i eines informàtiques i la viabilitat d’integrar en l’organització noves aplicacions, nous formats i llenguatges existents en el mercat. 
+
+7. Donar suport tècnic als usuaris en l’ús de programes o aplicacions informàtiques. 
+
+8. Instal·lar i fer el manteniment dels equips i aplicacions informàtiques en els llenguatges d’ús a l’Ajuntament, en funció de la planificació establerta i de les necessitats dels serveis. 
+
+9. Desenvolupar els programes i les aplicacions informàtiques que siguin necessàries per a l’activitat de la corporació (crear bases de dades i aplicacions o noves funcions en programes ja existents, ...) 
+
+10. Modificar la configuració del programari o maquinari que suposi una millora en el rendiment dels sistemes corporatius. 
+
+11. Donar atenció a les incidències informàtiques físiques i lògiques dels usuaris de la corporació. 
+
+12. I, en general, totes aquelles de caràcter similar que li siguin atribuïdes. 
+
+# **<u>Tercera .- Requisits específics de les persones aspirants</u>** 
+
+Per prendre part en aquesta convocatòria, les persones aspirants han de complir els requisits següents: 
+
+- a) Ser ciutadà/ana espanyol/a o tenir la nacionalitat d'algun dels estats membres de la Unió Europea o de qualsevol dels altres estats en els quals, en virtut dels tractats internacionals signats per la Unió Europea i ratificats per Espanya, els sigui d’aplicació la lliure circulació de treballadors en els termes en què s'hagi definit en el tractat constitutiu de la Unió Europea. 
+
+   - El que s’estableix en el paràgraf anterior també serà aplicable al cònjuge de les persones espanyoles i de les persones nacionals d’altres estats membres de la Unió Europea, sempre que no estiguin separades de dret, així com als seus descendents i als del seu cònjuge, sempre que no estiguin separades de dret, menors de 21 anys o majors d’aquesta edat que visquin al seu càrrec. En qualsevol cas, la persona aspirant que no tingui la nacionalitat espanyola ha d’acreditar documentalment la seva nacionalitat amb un document vigent. La pèrdua de qualsevol dels requisits que, d’acord amb el que preveu l’apartat 2 de l’article 1 de la Llei 17/1993, de 23 de desembre, habiliten per a l’accés a l’Administració pública, en igualtat de condicions amb les persones espanyoles, donarà lloc a la pèrdua de la condició de persona funcionària de carrera, tret que la persona interessada compleixi qualsevol altre dels requisits previstos en l’esmentat apartat. 
+
+- b) Tenir complerts els 16 anys d'edat i no superar l'edat establerta per a la jubilació forçosa. 
+
+- c) Estar en possessió del nivell de titulació d’un Grau en Enginyeria Informàtica o diplomatura en Enginyeria Tècnica informàtica o titulació equivalent.
+
+<!-- pàgina 3 -->
+
+- d) No patir cap malaltia ni estar afectades per cap limitació física o psíquica que impedeixi l'exercici normal de les funcions pròpies del lloc de treball o disminueixi les aptituds per desenvolupar-lo de forma permanent o transitòria. 
+
+- e) No estar inhabilitades per sentència judicial per a l'exercici de funcions publiques, ni estar separades mitjançant expedient disciplinari del servei de qualsevol Administració Pública, per sentència ferma. 
+
+- f) No estar inhabilitades per sentència judicial per a l'exercici de funcions publiques, ni estar separades mitjançant expedient disciplinari del servei de qualsevol Administració Pública, per sentència ferma. 
+
+- g) Estar en possessió del certificat de nivell de suficiència de català (nivell C1), lliurat per la Secretaria de Política Lingüística, superior o equivalent. Les persones aspirants que no ho acreditin en el moment de presentar la instancia hauran de realitzar la prova de català. 
+
+   - Es podrà donar compliment a aquest requisit acreditant documentalment trobarse en algun dels supòsits d’equivalència de la disposició addicional 1 del Decret 161/2002, d'11 de juny, sobre l’acreditació del coneixement del català i l’aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya. 
+
+- h) Les persones aspirants que no tinguin la nacionalitat espanyola, a banda d'acreditar el coneixement de la llengua catalana, hauran de demostrar un coneixement adequat de la llengua castellana, tant en l’expressió oral com en l'escrita, mitjançant la corresponent titulació o superant els exercicis que determini el tribunal de selecció. 
+
+   - Es podrà acreditar aquest coneixement presentant un dels documents següents: 
+
+      - Certificat conforme s'ha cursat la primària i/o la secundaria i/o el batxillerat a l'Estat espanyol 
+
+      - Diploma d'espanyol establert al RD. 1137/2002, de 31 d'octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l’obtenció d'aquest. 
+
+      - Certificat d'aptitud en espanyol per a estrangers expedit per les escoles oficials d'idiomes. 
+
+- i) Haver satisfet prèviament la taxa per a la participació en concurs-oposició en aquesta Corporació prevista a les Ordenances Fiscals, que per l’any 2022 estan fixades en 24 €. El document d’autoliquidació s’obté a l’adreça electrònica. https://bpm.ajtorello.cat/OAC/CdS.html seleccionant la taxa corresponent a la participació en un procés selectiu sense psicotècnic. 
+
+Tots els requisits anteriors han de complir-se l’últim dia de presentació de sol·licituds. En tots els casos, aquests requisits s’han de mantenir fins a la presa de possessió com a funcionaris/àries de carrera de les persones aspirants. 
+
+# **<u>Quarta.- Sol·licituds de participació</u>** 
+
+El termini de presentació de sol·licituds serà de (20) vint dies naturals comptadors a partir de l’endemà de la publicació de la convocatòria al Butlletí Oficial de l’Estat. Les bases i la convocatòria es publicaran íntegrament en el Butlletí Oficial de la Província i en extracte en el Diari Oficial de la Generalitat de Catalunya i en el Butlletí Oficial de l’Estat, on hi constarà el número i la data del Butlletí Oficial de la Província en el qual apareixen íntegrament publicades les bases de la convocatòria. 
+
+Els restants i successius anuncis de cada convocatòria es faran públics únicament en el tauler electrònic de la corporació i a la web municipal.
+
+<!-- pàgina 4 -->
+
+Les persones interessades que desitgin prendre part en les proves selectives hauran de presentar la instància normalitzada adreçada al Sr. Alcalde-President de l’Ajuntament de Torelló, al carrer Ges d’Avall, núm. 5 de Torelló. 
+
+El model normalitzat d’instància es podrà obtenir a les oficines municipals o a la ruta del catàleg de tràmits  de l’Ajuntament de Torelló: https://bpm.ajtorello.cat/OAC/CdS.html, a l’apartat de RRHH i processos selectius seleccionant el procés selectiu de la convocatòria:  tècnic/a mig d’informàtica. 
+
+Les sol licituds s'han de presentar: 
+
+- Preferentment a la seu electrònica de l’Ajuntament de Torelló, cercant al catàleg de tràmits que es troba a la mateixa adreça electrònica anterior, l’apartat RHH i processos selectius, seleccionant el procés selectiu de tècnic/a mig d’informàtica. (Quan s’ha finalitzat la presentació de la instància telemàtica cal assegurar-se que s’obté un número del registres d’entrada telemàtic, la qual cosa garanteix que la instància s’ha presentat correctament.) La responsabilitat d’assegurar que la instància ha estat entrada al registre electrònic és de la persona aspirant. 
+
+- També es pot presentar en el registre d’entrada d’aquest Ajuntament, al carrer Ges d’Avall, núm. 5 de Torelló. L’horari general d’oficines és de dilluns a divendres laborables de 9 del matí a 2 del migdia, i els dilluns de 4 a 6 de la tarda només dels mesos d’octubre a maig, excepte les setmanes de Nadal, Reis i Setmana Santa. Cal demanar cita prèvia per a ser atès/esa presencialment. 
+
+- O bé mitjançant el procediment de correu certificat en les oficines de correus que regula l'article 16.4 de la Llei 39/2015 d’1 d’octubre de 2015, del Procediment Administratiu Comú de les Administracions Públiques (en endavant LPAC). En aquest cas, dins del període establert de presentació de sol·licituds caldrà trametre un correu electrònic amb confirmació de rebuda a l’adreça següent (rrhh@ajtorello.cat), amb la indicació de les dades de la persona que ha presentat la sol·licitud, la forma de presentació i la data, i adjuntar la còpia de la sol·licitud i de la documentació presentada. La no comunicació complementària per aquest mitjà comportarà l’exclusió de la persona aspirant per raons organitzatives, ja que l’establiment de les persones admeses i excloses en un procés selectiu s’ha de poder tramitar amb agilitat, principi que es podria veure conculcat arran de la presentació per aquests mitjans, establerts a la normativa de procediment administratiu, que suposés la rebuda de les sol·licituds transcorregut sobradament el termini establert a aquests efectes i un cop dictada la resolució de persones aspirants admeses i excloses. 
+
+El model d’instància inclou els camps per complimentar: 
+
+- Les dades personals de la persona aspirant, d’acord amb el que estableix l’article 66 de la LPAC. 
+
+- Les dades de la plaça a la qual opta. 
+
+   - Sol·licitud per ser declarat/da exempt/a de l’acreditació del nivell de català, si escau. 
+
+Igualment, amb la presentació de la sol·licitud les persones aspirants:
+
+<!-- pàgina 5 -->
+
+- a) Declaren que compleixen totes i cadascuna de les condicions exigides en les bases específiques d’aquesta convocatòria, sempre referides a la data en què expira el termini assenyalat per a la presentació d’instàncies. 
+
+- b) Accepten mantenir vigent els carnets de conduir que consten com a  requisits a les bases, d’acord amb les condicions establertes a la legislació vigent. 
+
+- c) Donen el consentiment al tractament de les seves dades de caràcter personal necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés de selecció, d'acord amb la normativa vigent. 
+
+- d) Donen el seu consentiment perquè l'òrgan convocant i el Tribunal Qualificador facin les comprovacions i les acreditacions d'ofici, de manera que no hagin de presentar cap documentació, llevat que manifestin el contrari marcant la casella corresponent de la sol·licitud d'admissió en el procés de selecció. 
+
+- e) Atorguen l’autorització expressa per a que l’Ajuntament de Torelló demani, respecte a la persona interessada, els antecedents que d’aquesta puguin constar al Registre Central de Penats i Rebels. 
+
+- f) Declaren que totes les dades facilitades són certes, que han llegit els advertiments legals i que accepten les condicions particulars expressades, per la qual cosa sol·liciten que s’admeti a tràmit la seva sol·licitud. 
+
+Així mateix, amb la sol·licitud, les persones aspirants declaren responsablement: 
+
+- a) que no estan incloses en cap dels supòsits d'incompatibilitat que determina la legislació vigent, o bé que sol·licitaran l'autorització de compatibilitat o que exerciran l'opció que preveu a la base desena en el cas que siguin nomenades. 
+
+- b) que tenen la capacitat funcional per acomplir les tasques del cos convocat, i que no estan separades del servei de cap Administració Pública ni inhabilitades per ocupar càrrecs i desenvolupar funcions públiques. 
+
+Les dades personals de les persones aspirants s'incorporaran al fitxer "Convocatòries de selecció de personal", segons les especificacions següents: 
+
+Identificació del tractament: convocatòries de selecció de personal. Responsable del tractament: Ajuntament de Torelló. 
+
+Delegat de protecció de dades, contacte torello@ajtorello.cat Finalitat: Gestionar i tramitar els processos de selecció de personal Legitimació: missió en interès públic o exercici de poders públics. 
+
+Destinataris: no se cedeixen dades a tercers ni es fan transferències internacionals de dades, tret que hi hagi una obligació legal. 
+
+Drets de les persones interessades: D'accés, rectificació, supressió, portabilitat de les dades, limitació i d'oposició al tractament, adreçant-vos al correu electrònic torello@ajtorello.cat o al correu postal a l'Ajuntament a C/ Ges d'Avall 5, 08570, Torelló ( Barcelona ). 
+
+A la instància s’hi adjuntarà: 
+
+- Documentació en què es fonamenti la sol·licitud d’exempció de l’acreditació del nivell de català i/o castellà, si escau. 
+
+- Currículum, en què es farà constar els mèrits perquè es puguin valorar en el concurs.
+
+<!-- pàgina 6 -->
+
+ Dictamen mèdic facultatiu emès per l’òrgan tècnic de qualificació del grau de discapacitat, que acrediti de forma fefaent la/les deficiència/es permanents que hagin donat origen al grau de discapacitat reconeguda per tal que el tribunal pugui valorar la procedència o no de la concessió d’adaptació sol·licitada. (Només s’ha d’aportar aquest document en el cas que s’hagi demanat en la sol·licitud, l’adaptació de les proves per aquesta causa). 
+
+Les persones no hauran d’aportar cap altre document ni títol amb la sol·licitud, ja que aquesta consisteix en una declaració responsable de la persona aspirant en relació a la certesa de les dades recollides en aquesta, com també respecte al fet que compleix, en el moment de presentar la sol·licitud, amb les condicions exigides per a l’ingrés i les especialment assenyalades en la convocatòria, comprometent-se a provar les dades que consten en la sol·licitud quan li siguin requerides. 
+
+Pel que fa a l’acreditació del nivell de coneixements de català igual o superior a l’exigit a la convocatòria, les persones aspirants que desitgin no haver de realitzar la prova obligatòria de coneixements de català hauran d’adjuntar el document que acrediti el compliment d’aquesta condició en el moment de presentar la sol·licitud, tant si la sol·licitud es presenta de forma electrònica com presencial. En el cas que no s’acrediti estar en disposició d’aquest nivell de coneixements de llengua catalana, la persona aspirant haurà de realitzar la prova de català prevista en aquestes bases. El mateix per la llengua castellana pel cas de persones estrangeres. 
+
+Finalitzat el termini de presentació de sol·licituds, l’Alcaldia,  en el termini màxim d’un mes, dictarà una resolució en la qual declararà aprovada la llista provisional d’admesos/es i d’exclosos/es i d’exempts/es de fer l’exercici de coneixements de llengua catalana i, si s’escau, de llengua castellana.  La resolució esmentada es publicarà al tauler electrònic d’edictes i a la web de l’ajuntament https://torello.cat/. 
+
+Aquesta resolució incorporarà un llistat amb nom i cognoms complets i els quatre números del document nacional d’identitat o document equivalent d’acord amb els criteris establerts en matèria de protecció de dades segons estableix l’article 21.2 del Decret 8/2021, de 9 de febrer, sobre la Transparència i el Dret d’accés a la informació pública. Aquesta serà també la identificació de la resta d’anuncis i publicacions d’aquest procés selectiu. 
+
+Les persones aspirants disposaran d’un termini de deu dies hàbils, a partir de l’endemà de la publicació de la resolució indicada, per formular davant l’Alcaldia les reclamacions que creguin oportunes, amb la intenció d’esmenar els defectes que s’hagin pogut produir, o per adjuntar la documentació que es requereix a la convocatòria. 
+
+Una vegada finalitzat el termini previst a l’apartat anterior l’Alcaldia aprovarà mitjançant una resolució, que s’exposarà al tauler electrònic municipal d’anuncis i a la web, la llista definitiva de les persones admeses i excloses i de les exemptes de fer l’exercici de coneixements de llengua catalana i/o castellana si és el cas . 
+
+En el supòsit de persones que hagin presentat instàncies defectuoses que no hagin estat esmenades dins d’aquest  termini de 10 dies, aquestes quedaran excloses de la llista de persones admeses i s’arxivarà la seva petició, amb els efectes i d’acord amb el procediment previst a l’article 68 de la LPAC.
+
+<!-- pàgina 7 -->
+
+Les dades corresponents al domicili, telèfon i adreça electrònica que figurin en la sol·licitud es consideraran com les úniques vàlides a efectes de notificacions. Serà responsabilitat exclusiva de les persones aspirants els errors en la seva consignació i la comunicació a l’Ajuntament de Torelló de qualsevol canvi d’aquestes. A l'efecte d’admissió de les persones aspirants es tindrà en compte les dades que aquestes facin constar a la sol·licitud, sense perjudici que en qualsevol moment l'autoritat convocant o el tribunal de selecció pugui requerir-los l’acreditació dels requisits necessaris quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer les persones aspirants. 
+
+# **<u>Cinquena.- Drets d’examen</u>** 
+
+La presentació de la sol·licitud de participació requerirà el pagament de la taxa per drets d’examen, de forma que constitueix un requisit per a poder prendre part en el procés selectiu. D’acord amb el que preveu l’Ordenança fiscal núm. 6 sobre la Taxa per l’expedició de documents administratius de l’Ajuntament de Torelló, per inscriure’s a la convocatòria corresponent la persona aspirant ha de satisfer la taxa per “la participació en concurs, oposició i concurs - oposició per optar a una plaça en aquesta Corporació sense psicotècnic”, que per l’any 2022 té un import de 24 euros. 
+
+Per realitzar l’esmentat pagament cal fer-ho amb el document normalitzat d’autoliquidació que està disponible a la ruta de la pàgina web de l’Ajuntament de Torelló: https://bpm.ajtorello.cat/OAC/CdS.html, a l’apartat de RRHH i processos selectius, seleccionant el procés selectiu de la convocatòria:  tècnic/a mig d’informàtica. L’autoliquidació una vegada impresa es disposa de dos dies per fer el pagament per Servicaixa o a qualsevol oficina de la “La Caixa”. Altrament, el pagament també es podrà realitzar en efectiu o targeta, a les oficines d’atenció ciutadana de l’Ajuntament de Torelló, a l’adreça i a l’horari indicats a la disposició quarta d’aquestes bases per a la presentació presencialment d’instàncies de participació. 
+
+El pagament tanmateix, s’ha de realitzar dins el termini dels  20 dies de presentació d’instàncies. No caldrà que la persona interessada aporti el justificant de pagament atès que aquest informació la pot disposar de forma automàtica l’Ajuntament de Torelló. 
+
+En el cas que la persona aspirant hagi estat declarada provisionalment exclosa per no haver efectuat el pagament de la taxa per drets d’examen, durant el termini de 10 dies que s’atorga per esmenar deficiències, només es podrà esmenar el fet de l’acreditació de la justificació del pagament de la taxa efectuat dins del termini de presentació de sol·licituds, si per alguna raó no hagués quedat acreditada, però en cap cas es considerarà que s’obre un nou termini per poder efectuar el pagament durant el període de 10 dies per esmena d’instàncies. El pagament de la taxa no es pot realitzar més enllà del termini fixat de 20 dies per a la presentació de sol·licituds per ser admès/a en aquestes proves selectives. 
+
+El fet d’abonar els drets d’examen no eximeix de la presentació de la sol·licitud de participació en les proves selectives, la manca de la qual comportarà l’exclusió de la persona aspirant. 
+
+La regulació de bonificacions i devolució de la taxa és l’establerta a l’Ordenança Fiscal número 6 de l’Ajuntament de Torelló. 
+
+# **<u>Sisena.- Procés de selecció. Desenvolupament de la fase d’oposició</u>**
+
+<!-- pàgina 8 -->
+
+El procés selectiu serà el de concurs-oposició lliure. 
+
+El dia, l'hora i el lloc d'inici de les proves es publicarà conjuntament amb la llista nominal de membres del tribunal en el Decret pel qual s’aprovi la llista definitiva d’admesos/es i exclosos/es, i en la mesura del possible en la llista provisional. 
+
+Les proves selectives es duran a terme d’acord amb el calendari que s’estableixi en l’aprovació de la llista de persones admeses i excloses en funció del nombre de persones aspirants, el qual es farà públic a la web municipal. 
+
+El tribunal podrà determinar la realització de dos o més exercicis o proves en una sola sessió i la seva execució en l’ordre que consideri més adient. En aquest cas la correcció de l’exercici o prova posterior quedarà condicionada a la superació de totes les proves anteriors. 
+
+Durant la realització del procés selectiu els/les aspirants no podran fer ús de telèfons mòbils ni altres mitjans electrònics o de comunicació amb l’exterior, ni podran sortir del recinte on es dugui a terme la prova selectiva. L’incompliment d’aquestes normes o bé les actituds de falta de respecte o consideració envers la resta de persones del procés selectiu o envers el tribunal comportaran l’expulsió de l’aspirant en qüestió de forma immediata del procés selectiu, la qual cosa es farà constar de forma expressa en l’acta emesa pel tribunal. 
+
+Les persones que participin en l’oposició seran informades per l’òrgan convocant de manera expressa i antelació suficient de les mesures i recomanacions preventives que hauran de seguir contra la COVID-19, segons les vigents en el moment en què es realitzin les proves. 
+
+S’entén que cada persona participant assumeix i es responsabilitza tant de les mesures higièniques i sanitàries a complir, com dels riscos sanitaris inherents a la prova, especialment si és persona amb risc sensible a complicacions derivades de la COVID19. 
+
+L'ordre d'actuació de les persones aspirants, per a aquells exercicis que no puguin ferse conjuntament pel nombre de persones, la tipologia de la prova o la manca de recursos materials, s'establirà començant per la persona aspirant, el cognom de la qual comenci per la lletra E, de conformitat amb el sorteig  realitzat a la secretaria municipal per als processos selectius de l’any 2022, el dia 10 de gener de 2022. 
+
+La fase de concurs –que no tindrà caràcter eliminatori- serà posterior a la fase d’oposició. La puntuació obtinguda a la fase de concurs en cap cas no serà aplicada per superar la fase d’oposició, la superació de la qual s’ha de fer de forma independent. 
+
+Si el tribunal té coneixement que alguna de les persones aspirants no reuneix íntegrament els requisits per participar en la convocatòria, en qualsevol moment del procés selectiu podrà proposar, amb audiència prèvia a la persona interessada, la seva exclusió i, si escau, es posaran en coneixement de les autoritats pertinents les inexactituds o falsedats comprovades als efectes pertinents. 
+
+Les persones aspirants seran convocades per a cada exercici en una sola crida. La no presentació a qualsevol dels exercicis en el moment de ser cridades determinarà automàticament la pèrdua del seu dret a participar en els exercicis successius. Així la
+
+<!-- pàgina 9 -->
+
+persona opositora quedarà exclosa del procediment selectiu, llevat dels casos de força major, degudament acreditats i valorats lliurement pel tribunal, el qual podrà efectuar una nova crida quan ho consideri oportú. 
+
+# **<u>Setena.- Desenvolupament de la fase de concurs. Presentació de la documentació acreditativa dels mèrits</u>** 
+
+Tots els mèrits puntuables caldrà acreditar-los documentalment en el termini de 5 dies hàbils des de l’obertura d’aquesta fase per part del tribunal per a aquelles persones que hagin superat la fase d’oposició. Únicament accediran a la fase de concurs les persones aspirants que superin la d’oposició. 
+
+La documentació acreditativa dels mèrits s’adjuntarà a la instància normalitzada específica per a la presentació de mèrits. Aquesta es presentarà preferentment a la seu electrònica de l’Ajuntament de Torelló, cercant al catàleg de tràmits que es troba a l’adreça electrònica https://bpm.ajtorello.cat/OAC/CdS.html, apartat RRHH i  processos selectius, seleccionant el procés selectiu de tècnic/a mig d’informàtica i el document “instància de presentació de mèrits”. També es pot presentar en el registre d’entrada d’aquest Ajuntament, al carrer Ges d’Avall, núm. 5 de Torelló i per correu certificat en les mateixes condicions que s’informa per a la presentació de les instàncies en la base quarta. 
+
+El concurs no tindrà caràcter eliminatori i consistirà en la valoració dels mèrits aportats per les persones que hagin superat l’oposició d’acord amb el barem que consta en aquesta base. 
+
+En cap cas, la puntuació obtinguda en el concurs de mèrits podrà ser aplicada per aprovar la fase d’oposició. 
+
+La valoració dels serveis prestats en l’àmbit d’una Administració pública, en virtut d’un nomenament o d’un contracte de naturalesa laboral, es farà a través de la certificació de la secretaria o de l’òrgan competent en matèria de personal de l’Administració corresponent dels serveis prestats en l’òrgan públic corresponent, en el qual hi haurà de constar de forma clara i expressa el càrrec de l’òrgan que té la competència per expedir el certificat, o el de l’òrgan a qui delegui, i el grup, el règim jurídic, l’especialitat de les funcions, la jornada desenvolupada i el període concret de prestació dels serveis. A aquests efectes, es computarà un mes com a 30 dies naturals i, en els supòsits de dedicacions a temps parcial, la puntuació es computarà proporcionalment a la dedicació acreditada. 
+
+El tribunal farà pública la llista provisional de puntuacions que resulti de l’aplicació del barem de mèrits. Les persones aspirants, en el termini de 3 dies hàbils a partir de l’endemà d’aquella publicació podran presentar davant del tribunal les reclamacions que considerin oportunes contra la llista provisional de puntuacions. 
+
+Finalitzat el termini esmentat a la base anterior i resoltes les reclamacions es farà pública la llista definitiva del concurs. 
+
+El barem de mèrits és el següent: 
+
+a) _<u>Experiència professional a l’Administració Pública:</u>_ (puntuació màxima de 2 punts)
+
+<!-- pàgina 10 -->
+
+Per anys treballats a l’Administració central, Autonòmica o Local, desenvolupant funcions i continguts iguals o similars al lloc de treball objecte d’aquesta convocatòria en el subgrup A2: 1 punt per any sencer treballat. Les jornades inferiors i les fraccions es computaran proporcionalment a la puntuació anterior. Només seran computables els treballs realitzats per mitjà de nomenament o contracte laboral en una administració pública. 
+
+- b) _<u>Formació:</u>_ (fins un màxim de 2 punts)  Altres titulacions acadèmiques que no siguin exigides a la convocatòria i cursos de formació i perfeccionament relacionats amb el lloc de treball a cobrir,  segons el barem següent: 
+
+   - 1) Cursos o jornades de formació i perfeccionament realitzats amb aprofitament que es valoraran segons els paràmetres següents: -Per cursos d’una durada de 10 a 19 hores:  a raó de 0,30 punts cadascun -Per cursos d’una durada de 20 a 39 hores:  a raó de 0’50 punts cadascun. -Per cursos d’una durada de 40 a 59 hores:  a raó de 0,70 punts cadascun. -Per cursos a partir de 60 hores, màsters o postgrau:   a raó de 0,90 punts cadascun 
+
+   - 2) No puntuaran com a mèrits: 
+
+      - a) els títols de cursos que no acreditin el nombre d’hores. Les persones aspirants han d’acreditar documentalment la durada en hores dels cursos al·legats per tal que siguin valorats. 
+
+      - b) els cursos o jornades de menys de 10 hores lectives 
+
+      - c) els cursos o jornades relacionats amb l’aprenentatge d’idiomes 
+
+      - d) els cursos o jornades de preparació per a oposicions. 
+
+      - e) els cursos o jornades d’ ofimàtica (realitzats abans de l’any 2012). 
+
+   - 3) Els cursos relacionats amb les places a cobrir realitzats sense aprofitament es valoraran amb la meitat de la puntuació corresponent als cursos realitzats amb aprofitament. 
+
+- c) _Certificat de nivell B2 o superior d’una llengua estrangera_ segons el marc europeu comú de referència per a les llengües: 0,25 punts per cada llengua (només puntua com a màxim 0,50 punts). En el cas que es presenti una titulació equivalent a aquest sistema caldrà que vagi acompanyada de la corresponent acreditació de l’equivalència en una llengua oficial de la Comunitat Autònoma de Catalunya. En cas contrari no puntuarà. 
+
+- d) _Certificació ACTIC: (fins un màxim de 3 punts) per l’acreditació del certificat d’acreditació de_ competències en tecnologies de la informació i la comunicació (ACTIC), segons l’escala següent: 
+
+   - Certificat de nivell  mitjà ACTIC: 1,5 punt 
+
+   - Certificat de nivell  avançat ACTIC:  3 punts 
+
+# <u>Segona Fase: Entrevista (per contrastar la validesa, adequació i actualitat dels mèrits)</u> 
+
+Consistirà en mantenir un diàleg amb l'òrgan seleccionador sobre les competències per exercir el lloc de treball i que versarà, a més de la formació acadèmica i l'experiència
+
+<!-- pàgina 11 -->
+
+professional de la persona aspirant, sobre el domini professional i la recerca de solucions. 
+
+La qualificació màxima d'aquest exercici serà de 4 punts. 
+
+Tanmateix el Tribunal podrà decidir no realitzar aquest exercici en funció del desenvolupament del procés selectiu, si considera que no resultarà rellevant per al resultat de la selecció 
+
+La puntuació total de la fase de concurs no pot ser, en cap cas, superior a 11’50. 
+
+# **<u>Vuitena.- Exercicis de la fase d’oposició</u>** 
+
+# <u>Primera prova: Coneixement de la llengua catalana</u> 
+
+Exercici de caràcter obligatori i eliminatori. Consisteix en la realització d'exercicis de coneixements sintàctics i de comprensió de la llengua catalana equivalents als emprats per l’òrgan competent  de la Generalitat de Catalunya per al nivell de suficiència de català (C1), si escau, en la realització d'una entrevista amb una persona experta que permeti valorar-ne els coneixements orals. 
+
+Queden exemptes de realitzar aquesta prova les persones aspirants que acreditin documentalment, dins el termini de presentació de les sol·licituds, posseir el certificat de nivell de suficiència de català (C1) de la Direcció General de Política Lingüística del Departament de Cultura, superior o equivalent d’acord amb la normativa d’aplicació. 
+
+Així mateix, queden exemptes de realitzar aquesta prova les persones aspirants que en algun procés de selecció per a l’accés a la condició de funcionari públic, hagin superat una prova o un exercici de coneixements de llengua catalana del mateix nivell o superior al que s’esmenta, sempre que aportin la documentació que acrediti aquesta circumstància. Les persones aspirants que vulguin ser declarades exemptes cal que ho facin constar expressament en la sol·licitud. 
+
+Per realitzar aquestes proves, el tribunal ha de comptar amb l’assessorament de persones tècniques especialitzades en normalització lingüística. 
+
+La qualificació de les persones aspirants en aquest exercici serà la d’apte/a o no apte/a. 
+
+Les persones aspirants que hagin de realitzar la prova de llengua castellana, en aquest exercici s’ inclourà aquelles proves de llengua castellana tal  com s’especifica a la base tercera de les presents bases i d’acord amb allò que determina la base quarta i novena de les Bases Generals vigents, amb un nivell equivalent al nivell exigit de llengua catalana. 
+
+La qualificació de les persones aspirants en aquest exercici serà la d’apte/a o no apte/a. 
+
+# <u>Segona prova: Prova teòrica.</u> 
+
+De caràcter obligatori i eliminatori. Consistirà en respondre per escrit, en un termini màxim d’una hora, un qüestionari tipus test relacionat amb el temari de l’annex I que s’adjunta a aquestes bases. El número de preguntes serà de 50 amb quatre respostes alternatives. Es comptarà 0,30 punts per resposta correcta i  es descomptarà 0,075 punts per pregunta incorrecta, les no contestades no descomptaran.
+
+<!-- pàgina 12 -->
+
+L’exercici es qualificarà entre 0 i 15 punts i quedaran eliminades les persones aspirants que obtinguin una qualificació inferior a 7,5 punts. 
+
+# <u>Tercera prova: Prova pràctica.</u> 
+
+De caràcter obligatori i eliminatori. Es desenvoluparà per escrit, durant el període màxim d’una hora i mitja, i consistirà en el desenvolupament d’un o més casos pràctics entre els casos plantejats pel tribunal i relacionats amb les funcions a desenvolupar i en relació al temari de l’annex I que s’adjunta a les presents bases específiques. 
+
+En aquest exercici es valorarà la sistemàtica i coherència en el plantejament, el rigor i la precisió en el llenguatge, els coneixements aplicats, la capacitat de síntesi, analítica i deductiva, així com l’adequada aplicació de la normativa vigent. 
+
+L’exercici es valorarà de 0 a 20 punts i  quedaran eliminades les persones aspirants que obtinguin una qualificació inferior a 10 punts. 
+
+En tots els exercicis que es desenvolupin per escrit, el tribunal podrà acordar que la mateixa persona aspirant els llegeixi. En aquest cas, el tribunal podrà sol `・` licitar a la persona opositora tots aquells aclariments que consideri oportuns. 
+
+# <u>Quarta prova: Període de pràctiques</u> 
+
+El període de pràctiques és obligatori i eliminatori i la qualificació final serà d’apte/a o no apte/a. La persona aspirant  que hagi obtingut la millor puntuació de la suma dels sis primers exercicis de la fase d’oposició més la fase de concurs, serà nomenada funcionària en pràctiques i adscrita al lloc de treball de tècnic/a mig d’informàtica que determini la Corporació on desenvoluparà el període de pràctiques de 4 mesos. 
+
+En cas que la persona aspirant no superi satisfactòriament el període de pràctiques, restarà exclosa del procés selectiu, declarada no apta, es revocarà el seu nomenament i es procedirà a nomenar en pràctiques la següent persona aspirant a la llista, sempre que aquesta hagi superat les proves anteriors. 
+
+Per a la qualificació de cada persona aspirant, el tribunal comptarà amb l’assessorament de dos/dues tècnics/ques 
+
+que emetran dos informes independents avaluadors basats en ítems conductuals i predeterminats, bàsicament: els coneixements del treball, les habilitats socials i de comunicació, la disposició personal vers el treball, la responsabilitat, l’adaptació a l’organització, la iniciativa, la confiança en si mateix/a, el judici pràctic i l’orientació als resultats **.** 
+
+Els informes sobre les pràctiques realitzades hauran d'indicar si s'ha superat de forma satisfactòria i s’hauran d’emetre el darrer dia de les pràctiques. 
+
+Les persones avaluadores hauran de realitzar un seguiment de la persona aspirant amb un mínim d’una reunió  quan hagi transcorregut un mes des de l’inici del període, en la qual s’haurà de manifestar a la persona aspirant quina ha estat la seva actuació i la valoració d’aquesta. En l’esmentada reunió es comunicarà a la persona aspirant les actuacions i actituds que no siguin favorables, si és el cas, així com, els suggeriments i
+
+<!-- pàgina 13 -->
+
+advertiments que calguin per corregir les conductes o aspectes que no es considerin adients i que es podrien millorar. 
+
+En cas d’incapacitat laboral transitòria o similar de la persona aspirant en el decurs del període, les pràctiques es perllongaran per igual període fins que es compleixin els quatre mesos preestablerts. 
+
+# **<u>Novena.- Tribunal qualificador</u>** 
+
+El tribunal qualificador es constituirà de la manera següent: 
+
+President: La secretària de la Corporació o persona en qui delegui. Vocals: 
+
+- Dos/dues  tècnics/ques funcionaris/àries designats/des per l’alcalde que poden ser o no de la Corporació i els/les seus/ves suplents. 
+
+- Un/a membre proposat per l’Escola d’Administració Pública de Catalunya i el/la seu/va suplent. 
+
+- Un/a tècnic/a de RRHH de l’ajuntament i el seu suplent, funcionari/ària de nivell equivalent o superior a les places que es convoquen que actuarà com a secretari o secretària del tribunal. 
+
+Per a la constitució vàlida del tribunal i per a la seva actuació adequada a efectes de celebració de sessions, deliberacions i presa d’acords es requerirà la presència de la majoria dels seus membres, siguin titulars o suplents i, en tot cas, del president o presidenta i del secretari o secretària o de les persones que les substitueixen. 
+
+No poden formar part dels tribunals qualificadors els funcionaris o funcionàries que han impartit cursos o treballs per a la preparació d’aspirants a proves selectives els dos anys anteriors a la publicació de les convocatòries corresponents. 
+
+El tribunal haurà d’observar l’oportuna confidencialitat i el secret professional en tot el que fa referència a les qüestions tractades en les reunions que es duguin a terme. 
+
+El tribunal haurà de realitzar una declaració conforme no té conflicte d’interessos en el procés selectiu. 
+
+El tribunal adoptarà les mesures necessàries per garantir que les proves o els exercicis de la fase d’oposició que siguin escrits i no hagin de ser llegits davant d’ell, siguin corregits sense que es conegui la identitat de les persones aspirants que hi participen. Així mateix, no corregiran les proves o els exercicis d’aquells opositors on figuri el nom, marques o signes que permetin conèixer la seva identitat. 
+
+El tribunal resoldrà tots els dubtes que puguin sorgir en l’aplicació de les bases, així com el que calgui fer en els casos no previstos. 
+
+Les persones membres dels tribunals qualificadors han d’abstenir-se quan en elles concorrin les circumstàncies que preveuen els article 23 de la Llei 40/2015, d’1 d’octubre de Règim Jurídic del Sector Públic. Les persones aspirants poden recusar-les qual concorri qualsevol de les circumstàncies de l’article 24 de la mateixa norma. 
+
+De conformitat amb el RD 462/2002, de 4 de marc, el tribunal qualificador es classifica en la categoria segona.
+
+<!-- pàgina 14 -->
+
+# **<u>Desena. Qualificacions de les persones aspirants i proposta de nomenament.</u>** 
+
+No es podrà declarar superat en el procés selectiu un nombre de persones aspirants superior al de les places convocades. 
+
+Les qualificacions de cada exercici i les finals es faran públiques, un cop signades les actes pels membres del Tribunal, i s’exposaran al tauler d’anuncis electrònics de l’Ajuntament, que es pot consultar a través del web www.ajtorello.cat, a l’apartat d’ofertes públiques d’ocupació, dins del procés selectiu objecte de convocatòria, que es troba al mateix web municipal,  i al tauler d’edictes. 
+
+La qualificació final de cada aspirant s'obté sumant, a les qualificacions obtingudes a la fase d'oposició, les obtingudes a la fase de concurs. Les qualificacions que impliquin l’eliminació de la persona aspirant s’indicaran amb la valoració corresponent a l’acta del tribunal, si bé, l’edicte de publicitat de l’acta indicarà només apte/a o no apte/a de la prova eliminatòria. 
+
+La persona que hagi obtingut la major puntuació global, amb la suma de les puntuacions de la fase d’oposició i de concurs, serà proposada  pel tribunal per ser nomenada com a funcionària en pràctiques. 
+
+Realitzat el quart exercici, el Tribunal a la vista dels informes emesos pels tutors/es proposarà, si escau,  el nomenament de la persona aspirant que hagi superat la fase d'oposició, la fase de concurs i el període de pràctiques per ser nomenada funcionària de carrera. 
+
+L’Administració comprovarà d’ofici el compliment dels requisits de participació en el cas que consti l’autorització a la instància i farà pública sobre la persona aspirant de la qual no s’hagi pogut comprovar d’ofici en els registres corresponents els requisits per participar en el procés de selecció. 
+
+Aquest o si no ha autoritzat a l’administració per comprovar els requisits disposarà de 10 dies hàbils a comptar de la data de publicació de la llista per presentar la fotocòpia confrontada de la documentació requerida i, si escau, el dictamen corresponent. 
+
+No obstant l’anterior, l’òrgan convocant o el Tribunal Qualificador podran requerir, amb caràcter previ a la proposta de nomenament, l’acreditació dels requisits que no s’hagi pogut comprovar d’ofici. 
+
+Les persones que tinguin la condició de funcionaris/àries públics/ques estan exemptes de justificar documentalment els requisits que no requereixin actualització. Únicament hauran de presentar un certificat de l'organisme que custodiï el seu expedient personal i acreditar la seva condició i les altres circumstàncies de les quals no hi hagi constància si l’ajuntament no disposa de l’autorització per obtenir-lo. 
+
+Si dins del termini esmentat, i tret dels casos de força major, la persona aspirant proposada no presenta la documentació o no reuneix els requisits exigits, no podrà ser nomenada funcionària interina i quedaran anul·lades totes les seves actuacions, sens perjudici de la responsabilitat en què puguin haver incorregut per falsedat.
+
+<!-- pàgina 15 -->
+
+En aquest cas, se citarà per presentar la documentació pertinent a les següents persones aspirants per ordre de puntuació. 
+
+Les persones aspirants nomenades funcionàries disposen d’un mes des de l’endemà de la publicació del seu nomenament al Butlletí Oficial de la Província per fer el jurament o promesa establert en el Decret 359/1986, de 4 de desembre i prendre possessió del seu lloc, davant la secretària de la corporació. 
+
+La manca de jurament o promesa o de la presa de possessió, llevat dels casos de força major, que seran degudament comprovats i estimats per l’Administració, comporta la pèrdua de tots els drets. 
+
+# **<u>Onzena.- Constitució d’una borsa de treball</u>** 
+
+La resta de persones aspirants que hagin superat el concurs-oposició i no hagin estat seleccionades constituiran una borsa de treball per cobrir temporalment les vacants i/o substitucions dels llocs de treball de tècnic/a mig d’informàtica, que es puguin originar durant el termini de tres anys des de la fi del concurs oposició, sempre que l’ajuntament en determini la necessitat i sigui una causa que la normativa vigent permeti. 
+
+El Tribunal remetrà una còpia de l’acta del Tribunal a l’alcaldia amb els noms de les persones aspirants que passaran a formar part de la borsa de treball per a cobrir substitucions i/o baixes i vacants, per rigorós ordre de puntuació, contra la qual es podrà formular recurs d’alçada en el termini d’un mes. 
+
+Les relacions s’iniciaran tan aviat com la necessitat ho requereixi, seguint l’ordre de puntuació obtinguda. Ara bé, tot i que es respectarà l’ordre de puntuació de major a menor dels candidats/ates, per al seu nomenament el factor de disponibilitat immediata operarà sempre com a primer criteri selectiu quant les persones amb major puntuació no es puguin incorporar amb la immediatesa requerida. 
+
+La crida dels/de les candidats/es és realitzarà per telèfon o qualsevol altre mitjà assenyalat pel/ per la candidat/ata a la seva sol·licitud que permeti el contacte ràpid per comunicar la proposta de treball i la seva voluntat d’acceptació. 
+
+Si no es pogués comunicar amb el/la candidat/ata es reiterarà la trucada l’endemà en horari diferent i de no trobar-se s’enviarà un correu electrònic on s’indicarà l’oferta de treball i un termini màxim de 24 h per posar-se en contacte amb la corporació per comunicar la seva voluntat. Un cop transcorregut el termini assenyalat sense tenir notícies de la persona aspirant es passarà a contactar amb la següent persona de la llista. 
+
+En aquest cas la persona aspirant no contactada romandrà a la llista però situada en el següent lloc, si aquest mateix fet es repeteix una segona vegada, s’entendrà que la persona aspirant renuncia a formar part de la borsa de treball. 
+
+Si la persona que ha estat contactada refusa l’oferiment mantindrà el seu lloc dins la borsa si justifica que la renúncia es produeix per alguna de les causes següents: 
+
+- Permís de maternitat, paternitat, baixa motivada per embaràs o situació assimilada.
+
+<!-- pàgina 16 -->
+
+- Malaltia greu que impedeixi l'assistència al lloc de treball, sempre que s'acrediti fefaentment. 
+
+- Exercici de càrrec públic: representatiu que impossibiliti l'assistència al lloc de treball. 
+
+En cas contrari passarà al darrer lloc de la llista, i si es torna a produir una segona vegada sense que hi hagi alguna de les circumstàncies anteriors s’entendrà que renuncia a formar part de la borsa. 
+
+Mentre una persona integrant de la borsa tingui vigent un nomenament interí o contracte temporal, no se li oferirà cap altre nou nomenament que pugui generar-se encara que aquest sigui de durada superior. La persona que hagi conclòs el període de treball es reincorporarà a la llista en el lloc que originàriament li va correspondre en el procés selectiu. 
+
+En tot cas es podrà renunciar, per escrit, en qualsevol moment a formar part de la borsa de manera definitiva o durant un període limitat si ho justifica i ho demana mitjançant sol·licitud registrada indicant la data en què es dóna de baixa de la borsa de treball i data en què sol·licita ser inclosa de nou. En aquest cas quan la persona torni a incorporar-se a la borsa passa a ocupar l’últim lloc de la llista, sempre que aquesta encara estigui vigent. 
+
+De les gestions realitzades per contactar telefònicament amb les persones de la borsa per a la seva contractació, el funcionari o funcionària que les realitzi inclourà una diligència de les actuacions que ha fet a fi de deixar-ne constància. 
+
+Les persones integrants de la borsa de treball únicament seran titulars d’una expectativa de dret a ser nomenades temporalment, per ordre de puntuació, per a casos de substitucions, reforç o de vacants que ho necessitin i mentre no es dugui a terme un altre procediment selectiu per cobrir l’esmentat lloc de treball, d’acord amb les limitacions per als nomenaments i contractacions temporals que es preveuen a l’article 10 del TREBEP 
+
+Per tant, a les persones integrants de la borsa se les podrà tornar a cridar sempre que el nomenament interí que se’n derivi no impliqui la superació del període legal màxim establert per als nomenaments interins per programes.  En aquest supòsits, es cridarà a la següent persona aspirant de la borsa, respectant l’ordre de puntuació, sense que això afecti a l’ordre de la persona que no ha pogut ser cridada. 
+
+Aquesta borsa serà prioritària respecte altres borses de la mateixa categoria preexistents que s’aplicaran en segon terme si aquesta s’exhaureix o quedés deserta,  i encara fos vigent l’anterior respecte el termini màxim; i  finalitzarà en el termini màxim de tres anys des de l’endemà de la publicació de l’acta del Tribunal amb les persones aspirants que han superat el procés selectiu, o bé quan es convoqui una nova plaça amb caràcter permanent o una nova borsa de treball. 
+
+No obstant, quedarà sense efecte en el moment que ja no es disposi de persones candidates o es dugui a terme una nova convocatòria. 
+
+A banda de la regulació exposada anteriorment, seran criteris d’exclusió automàtica de la borsa:
+
+<!-- pàgina 17 -->
+
+- La separació del servei en casos de funcionaris/àries interins/es així com la pena principal o accessòria d’inhabilitació absoluta o especial per a càrrec públic amb caràcter ferm. 
+
+- La baixa voluntària de la persona que hagi estat nomenada per la present borsa. 
+
+# **<u>Dotzena .- Incidències i impugnacions</u>** 
+
+El tribunal queda facultat per resoldre els dubtes que es presentin i per prendre els acords que calguin per garantir el funcionament correcte del procés selectiu. 
+
+Contra el resultat final de les proves, la seva puntuació definitiva i la resolució declarant la relació d'aprovats/des podrà interposar-se recurs d'alçada davant l'alcaldia en el termini d’un mes i amb els efectes previstos en els articles 121 i 122 de la LPAC. Les presents bases i convocatòria podran ser impugnades de conformitat amb l'establert en la Llei 39/2015, del Procediment Administratiu Comú de les Administracions públiques. 
+
+Contra la convocatòria i les seves bases, que esgoten la via administrativa, es podrà interposar pels interessats/des recurs potestatiu de reposició davant l'Alcaldia en el termini d'un mes a comptar de l'endemà de la publicació de l'anunci d'aprovació de les Bases en el Diari Oficial de la Generalitat de Catalunya, o bé, directament recurs contenciós administratiu en el termini de dos mesos davant del Jutjat Contenciós Administratiu de Barcelona. 
+
+En tot allò no previst en les bases serà d’aplicació el Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el Text Refós de la Llei de l’Estatut Bàsic de l’empleat públic, el Decret Legislatiu 1/1997, de 31 d'octubre, pe qual s'aprova la refosa en un text únic de la Llei de la Funció Publica de l'Administració de la Generalitat de Catalunya, el Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei Municipal i de Regim Local de Catalunya, el Decret 214/1990, de 30 de juliol, pel qual s'aprova el Reglament del Personal al Servei de les Entitats Locals, el Decret 161/2002, d'11 de juny, sobre l’ Acreditació del Coneixement del Català i de la Arenés en els Processos de Selecció de Personal i Provisió de Llocs de Treball de les Administracions Publiques de Catalunya, la Llei 7/1985, de 2 d'abril, de les Bases del Regim Local; el Reial Decret Legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el text refós de les disposicions legals vigents en matèria de Regim Local i el Reial decret legislatiu 2/2015, de 23 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut dels treballadors. 
+
+# **ANNEX I : TEMARI** 
+
+Tema 1.- La Constitució Espanyola de 1.978. Estructura, contingut i principis generals. El Tribunal Constitucional: composició i competències. 
+
+Tema 2.- Els drets fonamentals, les llibertats públiques i els drets socials i econòmics en la Constitució Espanyola. La protecció i suspensió dels drets fonamentals. El/la defensor/a del poble. 
+
+Tema 3.- L'organització territorial de l'Estat en la Constitució: l'Administració Local. Ens que la integren. La regulació del règim local a Catalunya. 
+
+Tema 4.- L'Estatut d'Autonomia de Catalunya: contingut i valor normatiu.
+
+<!-- pàgina 18 -->
+
+Tema 5.- El dret administratiu. Concepte. Fonts del dret administratiu. Principis d’actuació de l’administració pública. Submissió de l’Administració a la Llei i al Dret. 
+
+Tema 6.- L'acte administratiu: concepte i classes. Elements de l'acte administratiu. La motivació i la forma. El silenci administratiu: el silenci positiu i els actes presumptes. Actes nuls i anul·lables. 
+
+Tema 7.- El procediment administratiu: concepte, principis i importància. Fases del procediment administratiu general. Còmput de terminis. 
+
+Tema 8.- La contractació administrativa: concepte i fonts. Principis bàsics de la Llei de contractes de les administracions públiques. Requisits per contractar amb l’Administració. Garanties. Tipus de contractes administratius. Procediments i formes d’adjudicació de contractes. 
+
+Tema 9.- La responsabilitat de les administracions públiques. Responsabilitat patrimonial. L'acció de responsabilitat. La responsabilitat de les autoritats i del personal al servei de les administracions públiques. 
+
+Tema 10.- El Municipi en el règim constitucional espanyol. Elements. Organització municipal, competències i funcionament. 
+
+Tema 11.- Les hisendes locals i els seus pressupostos. 
+
+Tema 12.- Ordenances i reglaments locals. Els bans. Procediment d'elaboració i aprovació. 
+
+Tema 13.- Dret i obligació de relacionar-se electrònicament amb les Administracions Públiques. 
+
+Tema 14.- Portals d’internet, Punt d’accés general electrònic , carpeta ciutadana i seus electròniques. 
+
+Tema 15.- Procediment administratiu per mitjans electrònics : Actuació administrativa automatitzada, sistemes d’autentificació, firma i verificació. 
+
+Tema 16.- Procediment administratiu per mitjans electrònics : Identificació electrònica de les administracions públiques i autentificació de l’exercici de la seva competència. 
+
+Tema 17.- Procediment administratiu per mitjans electrònics : Identificació i signatura de les persones interessades. 
+
+Tema 18.- Procediment administratiu per mitjans electrònics : Registres, comunicacions i notificacions electròniques. 
+
+Tema 19.- Expedient administratiu electrònic : document administratiu electrònic i còpies. 
+
+Tema 20 .- Expedient administratiu electrònic : Arxiu electrònic de documents. 
+
+Tema 21.- Col·laboració  entre les administracions públiques per l’actuació administrativa per mitjans electrònics.
+
+<!-- pàgina 19 -->
+
+Tema 22.- Transferència i ús compartit de tecnologies entre Administracions Públiques. 
+
+Tema 23.- La recuperació i conservació del document electrònic, d’acord  al Reial Decret 4/2010, de 8 de gener. 
+
+Tema 24.- Organització bàsica dels ordinadors: elements que els composen (processadors, memòries, discs, etc). Dispositius entrada/sortida. 
+
+Tema 25.- NUC (Unitat de computament). Concepte. Avantatges i desavantatges respecte un ordinador de sobretaula convencional. 
+
+Tema 26.- Sistemes gestors de bases de dades relacionals i no relacionals. Concepte, diferències i exemples. 
+
+Tema 27.- Consultes SQL. Sentències bàsiques de definició, manipulació i control. 
+
+Tema 28.- Enginyeria del Software. Cicle de vida d’un projecte informàtic. El model en cascada d’un projecte informàtic. 
+
+Tema 29.- PDF. Característiques i tipus. Lectors PDF. Sistema OCR. Signatura en PDF. PDF/A. 
+
+Tema 30.- Criptografia: definició i usos. Criptografia de clau simètrica i asimètrica. Encriptació d’un missatge de extrem a extrem. 
+
+Tema 31.- T-CAT, IdCat i IdCat mòbil. Concepte, diferències i casos d’ús. 
+
+Tema 32.- Solucions i avantatges del Cloud Computing en una organització. 
+
+Tema 33.- Programari lliure: definició i descripció. Avantatges i inconvenients. Diferències amb programari freeware. 
+
+Tema 34.- La virtualització: definició del concepte. Estat actual i tendència. Aplicacions, avantatges i inconvenients. La virtualització de servidors i d’escriptoris. 
+
+Tema 35.- Administrador de servidor de correu ZIMBRA. 
+
+Tema 36.- Configuració escriptori Windows. Entrar equip al domini. Configuració dels navegadors: IEplorer, Edge, Firefox, Chrome. Preparació perfil usuaris en els ordinadors. 
+
+Tema 37.- Seu electrònica. Que és. Principals funcions. Serveis a la Seu. La tramitació electrònica: Evolució i estat dels serveis de tramitació electrònica. 
+
+Tema 38.- El Consorci de l’Administració Oberta de Catalunya (AOC). Serveis i eines que ofereix a les administracions públiques. 
+
+Tema 39.- Atac Ransomware. Característiques de l’atac i tècniques de prevenció. 
+
+Tema 40.- Proxy, tallafocs i antivirus. Concepte i diferències. Configuració d’una zona desmilitaritzada (DMZ).
+
+<!-- pàgina 20 -->
+
+Tema 41.- Model OSI: Concepte i capes. 
+
+Tema 42.- Switch. Concepte. Switch no gestionable vs Switch gestionable. Funcions d’un switch gestionable. 
+
+Tema 43.- Gestió de xarxes virtuals (VLANs). 
+
+Tema 44.- Còpies de seguretat: incremental, diferencial i completa. Característiques i diferències. Programari disponible al mercat. 
+
+Tema 45.- Funcions d’un departament de sistemes d’informació d’una administració local: Explotació de recursos, manteniment del hardware i del software, implementació de projectes i suport tècnic. 
+
+Tema 46.- Xarxes LAN. Elements que la composen. Definició i funció que ocupen a la xarxa. 
+
+Tema 47.- Sistemes d’emmagatzematge de la informació. Sistemes DAS, SAN, NAS. Avantatges i inconvenients de cada sistema. 
+
+Tema 48.- Xarxes WIFI: Elements d’una xarxa sense fils, descripció i funció que fa a la xarxa. 
+
+Tema 49.- Sistemes operatius: Definició, tipus, funcions i característiques generals. 
+
+Tema 50.- Concepte i capes del model TCP/IP. Protocols de comunicacions: TCP, IP, UDP, DHCP, DNS, ARP. Ipv4 vs Ipv6, concepte i diferències. 
+
+Tema 51.- Ciutats intel·ligents: quina implicació tindrà la tecnologia 5G i el IoT en el futur de les ciutats. 
+
+Tema 52.- Configuració i manteniment de Directori Actiu i Usuaris de domini i locals en Windows Server. 
+
+Tema 53.- LOPD (Llei orgànica de protecció de dades 5/1999) i El Reglament General de Protecció de Dades (GDPR) (UE) 2016/679. 
+
+Tema 54.- Esquema nacional de seguretat (ENS). Reial Decret 3/2010 en l’àmbit de l’administració electrònica. 
+
+Tema 55.- Llenguatge HTML i CSS. Diferències i entorns on s’apliquen. 
+
+Tema 56.- Desenvolupament web front-end/back-end. Concepte i diferències. Desenvolupador Full-Stack. 
+
+Tema 57.- Frameworks en programació. Concepte i avantatges en el desenvolupament. 
+
+Tema 58.- App Mòbils: aplicacions natives vs WebApps. Avantatges, inconvenients i tendències d’aquestes dues alternatives. 
+
+Tema 59.- Connexió VPN: Descripció i funcionament. Exemples de casos d’ús.
+
+<!-- pàgina 21 -->
+
+Tema 60.- El Teletreball. Aspectes a tenir en compte, eines i sistemes necessaris. Avantatges i inconvenients. Riscos.” 
+
+Torelló, 7 de juliol de 2022 L’alcalde, Marçal Ortuño i Jolis
+

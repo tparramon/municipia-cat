@@ -8,12 +8,12 @@ titol: "Relació de proveïdors, adjudicataris i/o contractistes"
 url: "https://seu-e.cat/ca/web/bellaguarda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
 data: "2017-05-23"
 pagines: 1
-paraules: 496
+paraules: 508
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Nom de l'empresa | CIF | Any | Import de contractació | Número de contractes | Prioritat |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | BNP PARIBAS LEASE GROUP | W0013547E |  |  |  |  |
 | MANCOMUNITAT D'AIGÜES DE LES GARRIGUES | P2500001I |  |  |  |  |
 | CONSELL COMARCAL DE LES GARRIGUES | P7500004B |  |  |  |  |

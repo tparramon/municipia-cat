@@ -4,14 +4,14 @@
   "nom": "Tagamanent",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.tagamanent.cat",
+  "web": "https://tagamanent.cat",
   "slug_portal": "tagamanent"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 158,
@@ -2206,20 +2206,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2025/03/20250312_ACTA-DE-JUNTA-DE-GOVERN-2025-0004.pdf (https://www.tagamanent.cat/wp-content/uploads/2025/03/20250312_ACTA-DE-JUNTA-DE-GOVERN-2025-0004.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--46b64f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08276",
-   "titol": "Enllaç acta",
-   "url": "https://www.tagamanent.cat/wp-content/uploads/2025/03/20250311_ACTA-DE-JUNTA-DE-GOVERN-2025-0003.pdf",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2025/03/20250311_ACTA-DE-JUNTA-DE-GOVERN-2025-0003.pdf (https://www.tagamanent.cat/wp-content/uploads/2025/03/20250311_ACTA-DE-JUNTA-DE-GOVERN-2025-0003.pdf: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--88483c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2234,18 +2220,18 @@
    "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2025/03/20250307_ACTA-DE-JUNTA-DE-GOVERN-2025-0002.pdf (https://www.tagamanent.cat/wp-content/uploads/2025/03/20250307_ACTA-DE-JUNTA-DE-GOVERN-2025-0002.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--939cf8",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--46b64f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08276",
    "titol": "Enllaç acta",
-   "url": "https://www.tagamanent.cat/wp-content/uploads/2025/03/20250206_ACTA-DE-JUNTA-DE-GOVERN-2025-0001.pdf",
+   "url": "https://www.tagamanent.cat/wp-content/uploads/2025/03/20250311_ACTA-DE-JUNTA-DE-GOVERN-2025-0003.pdf",
    "data": "2025",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2025/03/20250206_ACTA-DE-JUNTA-DE-GOVERN-2025-0001.pdf (https://www.tagamanent.cat/wp-content/uploads/2025/03/20250206_ACTA-DE-JUNTA-DE-GOVERN-2025-0001.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2025/03/20250311_ACTA-DE-JUNTA-DE-GOVERN-2025-0003.pdf (https://www.tagamanent.cat/wp-content/uploads/2025/03/20250311_ACTA-DE-JUNTA-DE-GOVERN-2025-0003.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d4386d",
@@ -2512,6 +2498,20 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3580720/0/DECRETS+2023/13e4aa8b-ecc2-483f-8a07-8c661f7ce146"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--939cf8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08276",
+   "titol": "Enllaç acta",
+   "url": "https://www.tagamanent.cat/wp-content/uploads/2025/03/20250206_ACTA-DE-JUNTA-DE-GOVERN-2025-0001.pdf",
+   "data": "2025",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.tagamanent.cat/wp-content/uploads/2025/03/20250206_ACTA-DE-JUNTA-DE-GOVERN-2025-0001.pdf (https://www.tagamanent.cat/wp-content/uploads/2025/03/20250206_ACTA-DE-JUNTA-DE-GOVERN-2025-0001.pdf: HTTP Error 404: Not Found)"
   }
  ],
  "pendents": 23

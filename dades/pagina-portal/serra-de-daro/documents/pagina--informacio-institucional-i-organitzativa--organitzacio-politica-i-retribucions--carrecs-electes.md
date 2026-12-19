@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/serradedaro/govern-obert-i-transparencia/informac
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 63
+paraules: 196
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Alcalde:
 
@@ -27,4 +27,12 @@ Regidors de l'equip de govern:
 
 - Marta Barris Pi, regidora de Benestar Social, joventut, cultura, esport i sanitat; [[email protected]](http://mailto:martacultura@serradedaro.cat)
 
-- Gloria Marull Coll, regidora d'Hisenda, protecció civil i serveis municipals; [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9dfaf1f2eff4fcddeef8efeffcf9f8f9fceff2b3fefce9)
+- Gloria Marull Coll, regidora d'Hisenda, protecció civil i serveis municipals; [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8bece7e4f9e2eacbf8eef9f9eaefeeefeaf9e4a5e8eaff)
+
+| CARREC | NOM_REGIDOR | PARTIT | AREA | MUNICIPI_REPRESENTA | DATA_NOMENAMENT | E_MAIL | SEXE | ORDRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Regidor | MANEL SASTRE SAUMELL (Ind.) | CM |  |  | 17/06/2023 |  | H | 5 |
+| Regidor | JORDI MOLINAS CUFI (Ind.) | CM |  |  | 17/06/2023 |  | H | 2 |
+| Alcaldessa Presidenta | GLORIA MARULL COLL | CM |  |  | 17/06/2023 |  | D | 1 |
+| Regidor | DAVID BACH REIG (Ind.) | CM |  |  | 17/06/2023 |  | H | 4 |
+| Regidora | MARTA BARRIS PI (Ind.) | CM |  |  | 17/06/2023 |  | D | 3 |

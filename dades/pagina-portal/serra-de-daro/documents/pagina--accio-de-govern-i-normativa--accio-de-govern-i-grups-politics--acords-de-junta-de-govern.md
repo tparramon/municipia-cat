@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/serradedaro/govern-obert-i-transparencia/accio-de
 data: "2019-02-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 318
+paraules: 320
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2019
+
 [- Acta Junta Govern Local 01-02-2019](https://www.seu-e.cat/documents/2583486/9191712/JGL+01-02-19.xlsx/d6a37a49-e964-43f6-9033-cb0f80c32e34)
 
 [- Acta Junta Govern Local 25-01-2019](https://www.seu-e.cat/documents/2583486/9190778/JGL+25-01-19.xls/c014eb3a-142f-41e3-beaa-00e7d02d8ac2)
@@ -22,6 +24,8 @@ motor: "3"
 [- Acta Junta Govern Local 11-01-2019](https://www.seu-e.cat/documents/2583486/9191712/JGL+11-01-19.xls/07de547a-6c3a-45a7-843b-38efd3b8fd38)
 
 [- Acta Junta Govern Local 04-01-2019](https://www.seu-e.cat/documents/2583486/9191712/JGL+04-01-19.xls/784af4e8-bd2b-420a-942a-f50bb9e2d9c4)
+
+2018
 
 [- Acta Junta Govern Local 28-12-2018](https://www.seu-e.cat/documents/2583486/9190778/JGL+28-12-18.xls/a5927855-3ef3-4878-b189-05bb972ceeb4)
 

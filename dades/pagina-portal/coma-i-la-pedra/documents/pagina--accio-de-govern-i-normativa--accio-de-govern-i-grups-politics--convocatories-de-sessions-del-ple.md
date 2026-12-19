@@ -6,14 +6,15 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25163"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/lacomailapedra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-data: "2026-11-25"
+data: "2026-12-16"
 pagines: 1
-paraules: 8496
+paraules: 8584
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ple | 14/2026 | 21-12-2026 | 9h | Sala de Plens | Extraordinària | 1.- Expedient 376/2026. APROVACIÓ DE LA REVISIÓ DE L’INSTRUMENTD’ORDENACIÓ FORESTAL DE LES FORESTS D’UTILITAT PÚBLICA LESCOMARQUES I L’OBAGA NEGRA (CUP NÚM. 110 I 111) 2.- Exp. 387/2026. Reconeixement Extrajudicial de Crèdits 3.- Expedient 277/2026. AJDUDICACIÓ EXPEDIENT DE CONTRACTACIÓ DE L’OBRACONDICIONAMENT DE L’EDIFICI DE SERVEIS I PROMOCIÓ TURÍSTICA DEL’ÀREA DE LLEURE DE LES FONTS DEL CARDENER |  |
 | Ple | 13/2026 | 25-11-2026 | 19:30 | Sala de Plens | Ordinària | 1.- Aprovació de les actes de les sessions anteriors 2.- Expedient 301/2026. AJDUDICACIÓ EXPEDIENT DE CONTRACTACIÓ DE L’OBRAEN REFERÈNCIA AL “PROJECTE D'OBRES I INSTAL·LACIONS PER LA RENOVACIÓ I MILLORA DEL LOCAL MUNICIPAL DE LA COMA I LA PEDRA” 3.- Expedient 266/2026. ADJUDICACIÓ DE L’EXPEDIENT DE CONTRACTACIÓ DE SERVEIS DE MANTENIMENT ENLLUMENAT PÚBLIC 4.- Es dona compte de l’execució trimestral pressupostària del tercer trimestre de 2026 i elPMP del tercer trimestre de 2026 5.- Donar compte dels Decrets d'Alcaldia |  |
 | Ple | 12/2026 | 16-11-2026 | 9:00 | Sala de Plens | Extraordinària | 1.- Aprovació inicial Pressupost 2027 2.- Expedient 365/2026. APROVACIÓ DEL PLA DE PREVENCIÓ D’INCÈDISFORESTALS (PPI) 3.- Expedient 364/2026. AROVACIÓ DEL PLÀNOL DE DELIMITACIÓ DE MESURES DEPREVENCIÓ CONTRA INCENDIS FORESTALS |  |
 | Ple | 11/2026 | 02-11-2026 | 09:00 | Sala de Plens | Extraordinària | 1.- Sorteig membres per presidir la mesa electoral en motiu de les eleccions municipals de data 29 de novembre de 2026 |  |

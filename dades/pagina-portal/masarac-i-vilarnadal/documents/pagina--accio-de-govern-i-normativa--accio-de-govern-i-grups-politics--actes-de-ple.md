@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17100"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/masarac/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-17"
+data: "2026-12-18"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 486
@@ -52,8 +52,8 @@ motor: "6"
 | 2013-06-11T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/7aedc48a-9f9b-4833-a331-d8c5a77a1bdc/juny2013.pdf) | 7aedc48a-9f9b-4833-a331-d8c5a77a1bdc |
 | 2013-06-11T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/6ac7248a-2476-472f-9542-edb412ac864d/juny2013.pdf) | 6ac7248a-2476-472f-9542-edb412ac864d |
 | 2013-05-14T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/991e6bf2-1fab-42b6-9512-c801ef4e6ada/maig2013.pdf) | 991e6bf2-1fab-42b6-9512-c801ef4e6ada |
-| 2013-04-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/61fa89a8-1b21-4f2a-b92b-b870d57b9283/abril2013.pdf) | 61fa89a8-1b21-4f2a-b92b-b870d57b9283 |
 | 2013-04-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/6538cd1d-9de1-4a1f-826a-1b4a62ee4376/abril2013.pdf) | 6538cd1d-9de1-4a1f-826a-1b4a62ee4376 |
+| 2013-04-09T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/61fa89a8-1b21-4f2a-b92b-b870d57b9283/abril2013.pdf) | 61fa89a8-1b21-4f2a-b92b-b870d57b9283 |
 | 2013-03-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/f79460d5-3c8f-4aec-aa18-ada77f6f4750/marc2013.pdf) | f79460d5-3c8f-4aec-aa18-ada77f6f4750 |
 | 2013-02-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/2ad92298-daa8-4b8d-bb35-5d1f5b101d97/febrer2013.pdf) | 2ad92298-daa8-4b8d-bb35-5d1f5b101d97 |
 | 2013-01-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1710020002/2013/98afa1e1-e8da-4eed-82b5-6f93404aba43/gener2013.pdf) | 98afa1e1-e8da-4eed-82b5-6f93404aba43 |

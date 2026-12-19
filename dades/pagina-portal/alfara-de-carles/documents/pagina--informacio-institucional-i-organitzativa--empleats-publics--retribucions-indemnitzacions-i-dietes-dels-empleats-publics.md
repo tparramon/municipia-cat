@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 84
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega retribucions empleats públics 2019](https://seu-e.cat/documents/1222386/2734901/retribucions+empleats+p%C3%BAblics+2019/66418b4a-eabb-4f55-adea-aba383604849)
 

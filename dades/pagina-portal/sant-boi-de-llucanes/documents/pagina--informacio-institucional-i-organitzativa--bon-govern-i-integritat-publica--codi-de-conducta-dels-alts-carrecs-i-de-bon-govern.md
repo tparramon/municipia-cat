@@ -9,10 +9,14 @@ url: "https://seu-e.cat/ca/web/santboidellucanes/govern-obert-i-transparencia/in
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 27
+paraules: 54
 extraccio: "html"
 motor: "6"
 ---
 El Ple de la corproació en sessió del dia 25 d'octubre de 2016 va aprovar el codi ètic d'acord amb el document adjunt.
 
 - [Descarrega Codi ètic](https://seu-e.cat/documents/2516658/0/Codi+%C3%A8tic/617e69ea-2e69-48ce-8165-fee48a0837c9)
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi ètic | 2017-05-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6655584) |  |

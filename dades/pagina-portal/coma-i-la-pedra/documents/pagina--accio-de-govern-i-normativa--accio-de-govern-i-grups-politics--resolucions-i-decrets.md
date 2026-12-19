@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 78
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - Adhesió a l'acord entrre CCOO, UGT, ACM iFMC en relació als criteris generals a aplicar als processos d'estabilització derivats de la Llei 20/2021, de 28 de desembre, que resultin d'aplicació als ens locals de Catalunya que no disposin de representació legal dels seus empleats púlbics
 

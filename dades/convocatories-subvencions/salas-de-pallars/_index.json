@@ -1,0 +1,106 @@
+{
+ "municipi": {
+  "ine": "25190",
+  "nom": "Salàs de Pallars",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://www.salas.cat",
+  "slug_portal": "salasdepallars"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/salasdepallars/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 4,
+  "amb_text": 0,
+  "sense_document": 4,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CS-2023-4a55d6",
+   "titol": "Subvencions per a la restauració i rehabilitació de façanes, i per a la rehabilitació de teulades dels immobles, any 2023",
+   "data": "2023-05-11",
+   "url": "https://cido.diba.cat/subvencions/15273058",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-070f5a",
+   "titol": "Subvencions per a la restauració i rehabilitació de façanes, i per a la rehabilitació de teulades dels immobles, any 2022",
+   "data": "2022-08-01",
+   "url": "https://cido.diba.cat/subvencions/13775197",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2021-89ccba",
+   "titol": "Subvencions per a la restauració i rehabilitació de façanes, i per a la rehabilitació de teulades dels immobles, any 2021",
+   "data": "2021-09-24",
+   "url": "https://cido.diba.cat/subvencions/12079077",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2021-088fae",
+   "titol": "Ordenança general de subvencions",
+   "data": "2021-09-24",
+   "url": "https://cido.diba.cat/subvencions/12079101",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

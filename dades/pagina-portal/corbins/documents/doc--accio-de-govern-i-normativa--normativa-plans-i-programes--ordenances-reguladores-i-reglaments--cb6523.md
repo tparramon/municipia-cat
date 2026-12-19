@@ -1,0 +1,48 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cb6523"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "25078"
+titol: "Pla anual normatiu — Aprovació definitiva — 2026 (TA 0)"
+url: "https://seu-e.cat/documents/2209079/0/Pla+anual+normatiu+2026/fe50c640-3f47-4a68-889d-4dba7b923c76"
+data: "2026-02-10"
+pdf: "https://seu-e.cat/documents/2209079/0/Pla+anual+normatiu+2026/fe50c640-3f47-4a68-889d-4dba7b923c76"
+fitxa: "https://cido.diba.cat/normativa_local/22621649"
+pagines: 1
+paraules: 202
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Corbins** 
+
+## DECRET 
+
+## Aprovació del pla normatu pel 2026 i 
+
+L’article 132.1 de la Llei 39/2015, de procediment administratiu comú de les administracions públiques, estableix que anualment, aquestes han de fer públic un pla normatiu que contingui les iniciatives reglamentàries que s’hagin d’elevar per a la seva aprovació l’any següent. 
+
+Enguany, l’Ajuntament de Corbins es proposa aprovar les normes següents: 
+
+
+- 1) Normes anuals, com són les ordenances fiscals i les bases d’execució del pressupost. 
+
+- 2) Ordenança municipal reguladora del servei i ús del cementiri municipal. 
+
+- 3) Altres dels quals en aquests moment no n’hagi aparegut la necessitat, cas en què s’incorporarien al pla. 
+
+Per tant, en ús de les facultats que em confereix l’article 53.1 u) del text refós de la Llei municipal i de règim local de Catalunya, 
+
+RESOLC: 
+
+Primer .- Aprovar el pla normatiu de l’Ajuntament de Corbins per l’any 2026, que consta als antecedents. 
+
+Segon .- Publicar-lo al portal de la transparència (seu electrònica) de l’Ajuntament. 
+
+Corbins, a data de signatura electrònica L’Alcalde Jordi Verdú Paijà 
+
+
+**Ajuntament de Corbins** Plaça de la Vila s/n, CORBINS. 25137 (Lleida). Tel. 973190117. Fax: --
+

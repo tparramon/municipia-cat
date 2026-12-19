@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17100"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/masarac/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-17"
+data: "2026-12-18"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 32

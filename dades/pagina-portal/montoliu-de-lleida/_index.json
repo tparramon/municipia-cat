@@ -4,14 +4,14 @@
   "nom": "Montoliu de Lleida",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://montoliulleida.ddl.net",
+  "web": "https://montoliulleida.cat",
   "slug_portal": "montoliudelleida"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--d45c81",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
-   "ine": "25142",
-   "titol": "Descàrrega",
-   "url": "https://seu-e.cat/documents/4186840/0/PLA+DE+MILLORA+URBANA+3+URBANITZACI%C3%93+L%27ABELLA/80db64d9-26fd-4791-8c14-d4e12af1796d?version=1.0",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/4186840/0/PLA+DE+MILLORA+URBANA+3+URBANITZACI%C3%93+L%27ABELLA/80db64d9-26fd-4791-8c14-d4e12af1796d?version=1.0",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme",
-   "paraules": 15733,
-   "pagines": 46,
-   "extraccio": "mixt",
-   "sha256": "58b2bf325b790327129758ecb7f8fe7830dbd6c56ef01d5c50df9d94036e2c43",
-   "format": "pdf",
-   "avisos": "10 de 46 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--d45c81.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--8f223d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2247,7 +2228,26 @@
    "avisos": "13 de 28 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--055439.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--d45c81",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
+   "ine": "25142",
+   "titol": "Descàrrega",
+   "url": "https://seu-e.cat/documents/4186840/0/PLA+DE+MILLORA+URBANA+3+URBANITZACI%C3%93+L%27ABELLA/80db64d9-26fd-4791-8c14-d4e12af1796d?version=1.0",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/4186840/0/PLA+DE+MILLORA+URBANA+3+URBANITZACI%C3%93+L%27ABELLA/80db64d9-26fd-4791-8c14-d4e12af1796d?version=1.0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme",
+   "paraules": 15733,
+   "pagines": 46,
+   "extraccio": "mixt",
+   "sha256": "58b2bf325b790327129758ecb7f8fe7830dbd6c56ef01d5c50df9d94036e2c43",
+   "format": "pdf",
+   "avisos": "10 de 46 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--d45c81.md"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }

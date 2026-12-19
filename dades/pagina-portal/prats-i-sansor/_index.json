@@ -4,14 +4,14 @@
   "nom": "Prats i Sansor",
   "comarca": "Cerdanya",
   "provincia": "Lleida",
-  "web": "http://pratssansor.ddl.net",
+  "web": "https://pratssansor.ddl.net",
   "slug_portal": "pratsisansor"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-18",
  "motor": "6",
  "resum": {
   "total": 185,
@@ -2215,29 +2215,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fc8819.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--73911d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25175",
-   "titol": "modificacio POUPM",
-   "url": "https://seu-e.cat/documents/29328/0/modificacio+POUPM/c8709710-e552-47f7-bd29-87b28f0f812a",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/29328/0/modificacio+POUPM/c8709710-e552-47f7-bd29-87b28f0f812a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "seccions": [
-    "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-    "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
-   ],
-   "paraules": 1253,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "aabb680761e8fcf12c73552db933635ceb891a941ef3ff4080b1e053a6d1fa7c",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--73911d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--a836af",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2259,6 +2236,29 @@
    "avisos": "S'ha fet OCR de 150 pagines i 219 mes queden fora (topall de 150 pagines amb OCR per document).",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--a836af.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--73911d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25175",
+   "titol": "modificacio POUPM",
+   "url": "https://seu-e.cat/documents/29328/0/modificacio+POUPM/c8709710-e552-47f7-bd29-87b28f0f812a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/29328/0/modificacio+POUPM/c8709710-e552-47f7-bd29-87b28f0f812a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "seccions": [
+    "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+    "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+   ],
+   "paraules": 1253,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "aabb680761e8fcf12c73552db933635ceb891a941ef3ff4080b1e053a6d1fa7c",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--73911d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--8df1ee",
@@ -2481,24 +2481,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--957f1c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fbe7af",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25175",
-   "titol": "20210805_Acord_Provisió d'Alcaldia",
-   "url": "https://seu-e.cat/documents/29328/12105249/20210805_Acord_Provisi%C3%B3+d%27Alcaldia.pdf/42988e82-45de-46e2-8b6b-9fa0d1092590",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/29328/12105249/20210805_Acord_Provisi%C3%B3+d%27Alcaldia.pdf/42988e82-45de-46e2-8b6b-9fa0d1092590",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 523,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "596c5dba0138edd2c428f0be411bfe1d799d1addf60c44d3f3de83fd12c4aa9f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fbe7af.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--29deef",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2517,22 +2499,22 @@
    "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5dee72)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--9ebf22",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fbe7af",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
    "ine": "25175",
-   "titol": "20210805_Informe_Informe de Secretaria (1)",
-   "url": "https://seu-e.cat/documents/29328/12105249/20210805_Informe_Informe+de+Secretaria+%281%29.pdf/95677469-cdaf-49a0-be38-22b416c3892d",
+   "titol": "20210805_Acord_Provisió d'Alcaldia",
+   "url": "https://seu-e.cat/documents/29328/12105249/20210805_Acord_Provisi%C3%B3+d%27Alcaldia.pdf/42988e82-45de-46e2-8b6b-9fa0d1092590",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/29328/12105249/20210805_Informe_Informe+de+Secretaria+%281%29.pdf/95677469-cdaf-49a0-be38-22b416c3892d",
+   "pdf": "https://seu-e.cat/documents/29328/12105249/20210805_Acord_Provisi%C3%B3+d%27Alcaldia.pdf/42988e82-45de-46e2-8b6b-9fa0d1092590",
    "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 2277,
-   "pagines": 7,
+   "paraules": 523,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "8ce44c96700e8c9a46d1092c7140b77e7b9dd3950dad6eab983ecab9d15a7aa5",
+   "sha256": "596c5dba0138edd2c428f0be411bfe1d799d1addf60c44d3f3de83fd12c4aa9f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--9ebf22.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fbe7af.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6abb8",
@@ -2551,6 +2533,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6ca7e2)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--9ebf22",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25175",
+   "titol": "20210805_Informe_Informe de Secretaria (1)",
+   "url": "https://seu-e.cat/documents/29328/12105249/20210805_Informe_Informe+de+Secretaria+%281%29.pdf/95677469-cdaf-49a0-be38-22b416c3892d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/29328/12105249/20210805_Informe_Informe+de+Secretaria+%281%29.pdf/95677469-cdaf-49a0-be38-22b416c3892d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 2277,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "8ce44c96700e8c9a46d1092c7140b77e7b9dd3950dad6eab983ecab9d15a7aa5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--9ebf22.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c0cf1c",
@@ -2587,24 +2587,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fc13fb.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b4307e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25175",
-   "titol": "informe secretaria",
-   "url": "https://seu-e.cat/documents/29328/11779814/informe+secretaria/01454c21-4393-4210-8fd4-81d528ace6cf",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/29328/11779814/informe+secretaria/01454c21-4393-4210-8fd4-81d528ace6cf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 2933,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "e604349b1cd575880088d9e6df8d416bab21a63358e1fc85e07e936d99d3bb1d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b4307e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--bf3cbc",
@@ -2644,22 +2626,22 @@
    "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c661dc)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--7f8efb",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b4307e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
    "ine": "25175",
-   "titol": "PROPOSTA RESOLUCIO",
-   "url": "https://seu-e.cat/documents/29328/11168517/PROPOSTA+RESOLUCIO/1877d465-83e2-42fb-ae19-74ee70db5466",
+   "titol": "informe secretaria",
+   "url": "https://seu-e.cat/documents/29328/11779814/informe+secretaria/01454c21-4393-4210-8fd4-81d528ace6cf",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/29328/11168517/PROPOSTA+RESOLUCIO/1877d465-83e2-42fb-ae19-74ee70db5466",
+   "pdf": "https://seu-e.cat/documents/29328/11779814/informe+secretaria/01454c21-4393-4210-8fd4-81d528ace6cf",
    "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 905,
-   "pagines": 3,
+   "paraules": 2933,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "25b2e17341eaa94c17c4f1a23b30181d8497e7addc0797acaec191450afdf74c",
+   "sha256": "e604349b1cd575880088d9e6df8d416bab21a63358e1fc85e07e936d99d3bb1d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--7f8efb.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b4307e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d0df67",
@@ -2678,6 +2660,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--7f8efb)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--7f8efb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25175",
+   "titol": "PROPOSTA RESOLUCIO",
+   "url": "https://seu-e.cat/documents/29328/11168517/PROPOSTA+RESOLUCIO/1877d465-83e2-42fb-ae19-74ee70db5466",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/29328/11168517/PROPOSTA+RESOLUCIO/1877d465-83e2-42fb-ae19-74ee70db5466",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 905,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "25b2e17341eaa94c17c4f1a23b30181d8497e7addc0797acaec191450afdf74c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--7f8efb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--5cefb6",
@@ -2809,6 +2809,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--8e2c9c.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d7d3b8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25175",
+   "titol": "RESUM",
+   "url": "https://seu-e.cat/documents/29328/10970361/DOCUMENT+RESUM/3e2efa43-f3bb-4439-a1ed-19d5db05c759",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/29328/10970361/DOCUMENT+RESUM/3e2efa43-f3bb-4439-a1ed-19d5db05c759",
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb735",
+   "paraules": 1021,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "20612672463fdb002bc7c0c99bdab9cf27870046c5eb94e7a3a41ddf1f5e4bf2",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb735)."
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ae4ec4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2826,24 +2844,6 @@
    "avisos": "3 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ae4ec4.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d7d3b8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25175",
-   "titol": "RESUM",
-   "url": "https://seu-e.cat/documents/29328/10970361/DOCUMENT+RESUM/3e2efa43-f3bb-4439-a1ed-19d5db05c759",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/29328/10970361/DOCUMENT+RESUM/3e2efa43-f3bb-4439-a1ed-19d5db05c759",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb735",
-   "paraules": 1021,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "20612672463fdb002bc7c0c99bdab9cf27870046c5eb94e7a3a41ddf1f5e4bf2",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb735)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--764cc1",
@@ -2881,24 +2881,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f27aca.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--faf7fe",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25175",
-   "titol": "EDICTE APROVACIO DEFINITIVA",
-   "url": "https://seu-e.cat/documents/29328/10970361/EDICTE+APROVACIO+DEFINITIVA/b07c7558-2a32-4119-89a9-bd221c3e9112",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/29328/10970361/EDICTE+APROVACIO+DEFINITIVA/b07c7558-2a32-4119-89a9-bd221c3e9112",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 291,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6cf0b50eac8e36a20f36e42315858f5012ccc6ca71f5edb13f66bc75deb20aec",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--faf7fe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--60717b",
@@ -2972,6 +2954,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ca13fb)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--faf7fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25175",
+   "titol": "EDICTE APROVACIO DEFINITIVA",
+   "url": "https://seu-e.cat/documents/29328/10970361/EDICTE+APROVACIO+DEFINITIVA/b07c7558-2a32-4119-89a9-bd221c3e9112",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/29328/10970361/EDICTE+APROVACIO+DEFINITIVA/b07c7558-2a32-4119-89a9-bd221c3e9112",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 291,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6cf0b50eac8e36a20f36e42315858f5012ccc6ca71f5edb13f66bc75deb20aec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--faf7fe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4b75f6",
@@ -3157,5 +3157,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--eb2e6b.md"
   }
  ],
- "pendents": 10
+ "pendents": 0
 }

@@ -4,7 +4,8 @@
   "nom": "Talamanca",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.talamanca.cat"
+  "web": "https://www.talamanca.cat",
+  "slug_portal": "talamanca"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,117 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/talamanca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-18",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 120,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-35b6ce",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per la prestació del servei de piscina municipal (BOPB 0)",
+   "data": "2025-04-22",
+   "url": "http://bop.diba.cat/anunci/3759198",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3759198",
+   "fitxer": "documents/OF-2025-35b6ce.md",
+   "pagines": 1,
+   "paraules": 346,
+   "sha256": "548afb025d5115b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19310346"
+  },
+  {
+   "id": "OF-2025-8b5715",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per la prestació del servei de piscina municipal (DOGC 9398)",
+   "data": "2025-04-23",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1012315&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1012315&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-8b5715.md",
+   "pagines": 1,
+   "paraules": 369,
+   "sha256": "ab571156ee0d771f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19310346"
+  },
+  {
+   "id": "OF-2025-4119a7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la prestació del servei de piscina municipal (BOPB 0)",
+   "data": "2025-06-11",
+   "url": "http://bop.diba.cat/anunci/3781182",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3781182",
+   "fitxer": "documents/OF-2025-4119a7.md",
+   "pagines": 5,
+   "paraules": 1409,
+   "sha256": "34b98636f66ba550",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19310346"
+  },
+  {
+   "id": "OF-2025-a3350c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-27",
+   "url": "http://bop.diba.cat/anunci/3842592",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3842592",
+   "fitxer": "documents/OF-2025-a3350c.md",
+   "pagines": 2,
+   "paraules": 758,
+   "sha256": "ed1e65cae5f7d99f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20499111"
+  },
+  {
+   "id": "OF-2025-2c6215",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-15",
+   "url": "http://bop.diba.cat/anunci/3873508",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3873508",
+   "fitxer": "documents/OF-2025-2c6215.md",
+   "pagines": 111,
+   "paraules": 45178,
+   "sha256": "aa8317860fddd8aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (111 pàgines). S'ha transcrit el que fa referència a Talamanca (pàg. 1–111); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–111",
+   "pagines_text": 111,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20499111"
+  }
+ ]
 }

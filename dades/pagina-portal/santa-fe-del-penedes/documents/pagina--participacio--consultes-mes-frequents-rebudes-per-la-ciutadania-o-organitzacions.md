@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 53
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 La ciutadania pot dirigir-se a l'Ajuntament de Santa Fe del Penedès per presentar les seves consultes:
 

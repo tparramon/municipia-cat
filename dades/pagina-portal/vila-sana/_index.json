@@ -4,14 +4,14 @@
   "nom": "Vila-sana",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://vilasana.ddl.net",
+  "web": "https://vilasana.ddl.net",
   "slug_portal": "vila-sana"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 145,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d110e8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "25252",
-   "titol": "jg17022016",
-   "url": "https://seu-e.cat/documents/2961287/6789474/jg17022016.pdf/bff841c6-73a3-45c4-8c9c-5bc5ee3bd843",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2961287/6789474/jg17022016.pdf/bff841c6-73a3-45c4-8c9c-5bc5ee3bd843",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1210,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "4e5ff359c0109a47b6e2aabd8aca57758d8226f41e087c9cee1529fa3a3893ef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d110e8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--19b03a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--19b03a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d110e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "25252",
+   "titol": "jg17022016",
+   "url": "https://seu-e.cat/documents/2961287/6789474/jg17022016.pdf/bff841c6-73a3-45c4-8c9c-5bc5ee3bd843",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2961287/6789474/jg17022016.pdf/bff841c6-73a3-45c4-8c9c-5bc5ee3bd843",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1210,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4e5ff359c0109a47b6e2aabd8aca57758d8226f41e087c9cee1529fa3a3893ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d110e8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5fad8f",

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El municipi de La Palma d'Ebre no disposa de Responsable de Comunicació i Premsa, aquestes funcions les realitza l'Alcaldessa o el 1r tinent d'alcalde, depenent del tema del que es tracti.

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 72
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'organigrama polític per a la legislatua 2023-2027 és el següent:
 

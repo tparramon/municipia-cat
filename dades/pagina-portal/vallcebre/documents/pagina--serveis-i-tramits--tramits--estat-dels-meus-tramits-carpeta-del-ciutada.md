@@ -9,12 +9,14 @@ url: "https://seu-e.cat/ca/web/vallcebre/govern-obert-i-transparencia/serveis-i-
 data: "2025-03-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 28
+paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Des del següent enllaç podràs iniciar i fer seguiment dels teus tràmits personals amb l'Ajuntament de Vallcebre.
 
 [SEU ELECTRÒNICA - CARPETA CIUTADANA](https://vallcebre.eadministracio.cat/)
+
+Si vols consultar i fer seguiment dels teus tràmits amb altres administracions pots accedir al servei El Meu Espai del Consorci AOC.
 
 [CONSORCI AOC - EL MEU ESPAI](https://seu-e.cat/mygov/0829380001/inici)

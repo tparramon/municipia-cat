@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25007",
+  "nom": "Albatàrrec",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://albatarrec.cat",
+  "slug_portal": "albatarrec"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/albatarrec/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2016-01ebd6",
+   "titol": "Estatuts de Comercialitzadora Elèctrica d'Albatàrrec, SL",
+   "data": "2016-06-07",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_108_4017",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_108_4017",
+   "fitxer": "documents/ET-2016-01ebd6.md",
+   "pagines": 1,
+   "paraules": 145,
+   "sha256": "ab5070f839fbd182",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6428377"
+  }
+ ]
+}

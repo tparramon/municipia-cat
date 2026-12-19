@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Decrets 2025](https://seu-e.cat/documents/28653/20106844/Decrets+2025/146b78e5-d285-4c2d-9b68-a6d0c468b299)
 

@@ -9,28 +9,16 @@ url: "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/s
 data: "2016-09-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 89
+paraules: 73
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Factures electròniques ](https://efact.eacat.cat/bustia/?emisorId=707)Disponible a: Mapa administració electrònica Consorci AOC
 
 Codis DIR3
 
-L01431107
-
-Ajuntament de la Pobla de Massaluca
-
-L01431107
-
-Ajuntament de la Pobla de Massaluca
-
-L01431107
-
-Ajuntament de la Pobla de Massaluca
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lapoblademassaluca/indicadors-de-transparencia)
-
+|  |  |
+| --- | --- |
 | Codi oficina comptable: | L01431107 |
 | Oficina comptable: | Ajuntament de la Pobla de Massaluca |
 | Codi unitat tramitadora: | L01431107 |

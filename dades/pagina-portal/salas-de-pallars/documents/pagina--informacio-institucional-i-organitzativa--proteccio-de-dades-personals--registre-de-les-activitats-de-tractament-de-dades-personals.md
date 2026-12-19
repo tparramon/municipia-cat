@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 66
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 AJUNTAMENT DE SALÀS DE PALLARS aplica als tractaments de dades de caràcter personal les mesures de seguretat requerides per la normativa i disposa del Registre d’Activitats de Tractament (RAT).
 

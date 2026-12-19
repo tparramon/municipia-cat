@@ -4,7 +4,7 @@
   "nom": "Castellnou de Bages",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.castellnoudebages.cat",
+  "web": "https://www.castellnoudebages.cat",
   "slug_portal": "castellnoudebages"
  },
  "font": {
@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 4,
@@ -89,25 +89,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c73fd1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--dcc37e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08062",
-   "titol": "EDICTE RECTIFICACIÓ MODIFICACIÓ PRESSUPOST 1/2017",
-   "url": "https://castellnoudebages.eadministracio.cat/preview-document/08a905d8-5b4e-4147-938c-a88b14f8b6a1",
-   "data": null,
-   "dins_de": "https://castellnoudebages.eadministracio.cat/transparency/d20c6db1-1b74-4f30-9d0d-f1c6d7d750b2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 574,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "8f67879c31204a5b6e26b98d7b2f1a3df4e4b1197ce0f1b3c1beb36a3748ddde",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dcc37e.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--4f7a7c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -125,6 +106,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4f7a7c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--dcc37e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08062",
+   "titol": "EDICTE RECTIFICACIÓ MODIFICACIÓ PRESSUPOST 1/2017",
+   "url": "https://castellnoudebages.eadministracio.cat/preview-document/08a905d8-5b4e-4147-938c-a88b14f8b6a1",
+   "data": null,
+   "dins_de": "https://castellnoudebages.eadministracio.cat/transparency/d20c6db1-1b74-4f30-9d0d-f1c6d7d750b2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 574,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8f67879c31204a5b6e26b98d7b2f1a3df4e4b1197ce0f1b3c1beb36a3748ddde",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dcc37e.md"
   }
  ],
  "pendents": 0

@@ -1,0 +1,101 @@
+---
+id: "doc--serveis-i-tramits--serveis--atencio-ciutadana--7cc8fb"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "17094"
+titol: "DECRET 2026-0257 [03 Resolució d&#039;Alcaldia - aprovació projecte arranjament C. Bulloses-Angostrina-Calvera]"
+url: "https://llivia.eadministracio.cat/preview-document/e45ed479-3d7b-4dfa-bc48-fffd6da23ec5"
+pdf: "https://llivia.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjqG37FKCVVq0RLPv01Mytpi8UiPjX2qsq-8Tn6UgU7xK4bsW1zQIj3CByuxCpOHPWxBcahb6P1Bdm4H3A-xDMyBFQwvntNp_qZES45uPDJs5Dowfb4UdueWK9fldH2AfS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 4
+paraules: 859
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Ajuntament de la Vila de Llívia 
+
+## Expedient núm.: 685/2026 Resolució d’Alcaldia 
+
+Procediment: Aprovació del projecte d'obres per a l’arranjament dels Carrers Bulloses, Angostrina i d'En Calvera 
+
+Document signat per : L’Alcaldessa accidental 
+
+## RESOLUCIÓ D’ALCALDIA 
+
+
+## Antecedents 
+
+1. El 19 d’octubre de 2026 una provisió d’alcaldia incoava el procediment d’aprovació inicial del PROJECTE BÀSIC I EXECUTIU – ARRANJAMENT DE LA VIA PÚBLICA DELS CARRERS BULLOSES, ANGOSTRINA I CALVERA DE LLÍVIA, que sí està previst en el pressupost municipal exercici 2026. 
+
+El projecte ha estat redactat Tècnics redactors, Ignasi Miró Alsina (COAC 73704-6) i Mateu Miró Alsina (COAC 64909-0). 
+
+El seu pressupost total és de 178.108,43 euros de PEM, i 256.458,31 euros de PEC (IVA inclòs). En la provisió es demana que el Secretari-interventor emeti informe preceptiu previ sobre la legislació aplicable i el procediment a seguir. 
+
+2. Consta a l’expedient informe favorable de l’arquitecte municipal. 
+
+3. El 19 d’octubre de 2026 la secretària-interventora ha emès informe favorable sobre la legislació i el procediment aplicable. 
+
+Fonaments de dret 
+
+- 1.- Normativa aplicable 
+
+
+Carrer dels Forns, 10, 17527 Llívia. (La Cerdanya, Girona). Telèfon. 972.896011 
+
+Correu electrònic: <u>ajuntament@llivia.eu</u>
+
+<!-- pàgina 2 -->
+
+Ajuntament de la Vila de Llívia 
+
+
+1.1.- L’article 235.1 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, relatiu al contingut dels projectes d’obres. 
+
+1.2. L’article 36 del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals estableix sobre l’examen previ dels projectes d’obres locals ordinàries. 
+
+1.3. També són d’aplicació, d’una banda, els articles 231 i següents de la Llei 9/2017, de 8 de novembre, de contractes del sector públic, i de l’altra, els articles 121 i següents del Reial decret 1098/2001, de 12 d’octubre, pel qual s’aprova el Reglament general de la Llei de contractes de les administracions públiques. 
+
+2.- Procediment d’aprovació dels projectes d’obres locals ordinàries 
+
+2.1. L’article 235.2 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya. 
+
+2.2. L’article 37 del Decret 179/1995, de 13 de juny, sobre el procediment. 
+
+3. Competència d’aprovació dels projectes d’obres i quòrum de votació. 
+
+L’article 21.1.o) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del Règim Local atribueix a l’Alcalde «L’aprovació dels projectes d’obres i serveis quan sigui competent per contractar-los o concedir-los, i estiguin previstos en el pressupost». 
+
+De conformitat amb la disposició addicional segona de la Llei 9/2017, l’òrgan de contractació és l’Alcalde, ja que l’import del contracte no supera el 10% dels recursos ordinaris del Pressupost vigent de la corporació, que en l’exercici 2026 ascendeixen a 3.492.450,00 €. 
+
+Consta consignació pressupostària a l’aplicació 1532.61928 –  Arranjaments via pública, per a l’execució d’aquesta inversió.
+
+<!-- pàgina 3 -->
+
+RESOLC : 
+
+PRIMER.- APROVAR INICIALMENT el Projecte bàsic i executiu per a l’arranjament dels Carrers Bulloses, Angostrina i d'En Calvera, de Llívia, redactat pels Tècnics, Arquitectes Ignasi Miró Alsina (COAC 73704-6) i Mateu Miró Alsina (COAC 64909-0), amb un pressupost de 256.458,31 euros de PEC, més l’IVA corresponent. 
+
+SEGON. EXPOSAR al públic l’acord inicial durant el termini de trenta (30) dies hàbils, comptats des del dia següent al de la publicació de l’anunci d’exposició en el «Butlletí Oficial de la Província de Girona i en el tauler d’edictes electrònic de la corporació, per tots aquells que es considerin interessats a efectes de presentar al·legacions i suggeriments. 
+
+En cas de no presentar-se cap al·legació o suggeriment durant el termini d’informació pública, s’emeti informe-proposta de secretaria i es doni trasllat a aquesta Alcaldia de l'expedient per a la seva resolució. 
+
+TERCER. Aquest Decret s'ha d'inscriure al Llibre Registre de Decrets de l'Alcaldia obert a aquest efecte i del mateix se n'ha de donar compte al Ple de l'Ajuntament en la propera sessió que celebri. 
+
+QUART. DECLARAR el règim de recursos aplicables: 
+
+L’acord d’aprovació provisional no pot impugnar-se per tractar-se d’un acte administratiu de tràmit no qualificat. No obstant, els interessats poden efectuar les al·legacions que estimin convenients, per tal que puguin ser considerades en l’acord que posi fi al procediment. 
+
+Contra l’aprovació definitiva del projecte les persones interessades poden interposar recurs contenciós administratiu davant la Secció Contenciosa
+
+<!-- pàgina 4 -->
+
+Administrativa del Tribunal d’Instància de Girona, en el termini de dos mesos comptats a partir de l’endemà de la publicació de l’edicte de l’aprovació definitiva en el «Butlletí Oficial de la Província de Girona». 
+
+Així ho mano i signo. 
+
+Albert Cruïlles Ruaix Alcalde 
+
+DOCUMENT SIGNAT ELECTRÒNICAMENT
+
