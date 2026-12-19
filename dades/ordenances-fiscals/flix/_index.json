@@ -58,6 +58,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -93,6 +94,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -128,6 +135,13 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "6",
+      "6.14"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -163,6 +177,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "6.7"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -198,6 +218,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6.15"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -233,6 +259,13 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "6",
+      "6.8"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -268,6 +301,13 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "6",
+      "6.14"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -303,6 +343,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "6.7"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -338,6 +384,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6.15"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -373,6 +425,13 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "6",
+      "6.8"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -408,6 +467,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -443,6 +503,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -478,6 +544,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preu públic per les activitats de lleure",
@@ -507,11 +574,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18339890",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 1,
-    "confianca": 0.8,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preu públic pels cursos de natació de lleure",
@@ -547,6 +615,17 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6",
+      "6.11"
+     ],
+     "TX-GENERAL": [
+      "6",
+      "6.11"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -583,6 +662,17 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6",
+      "6.11"
+     ],
+     "TX-GENERAL": [
+      "6",
+      "6.11"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -618,6 +708,13 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "6",
+      "6.6"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -653,6 +750,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "6.6"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -688,6 +791,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics per la venda de banderoles ornamentades",
@@ -722,6 +826,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics pels serveis dels mitjans de comunicació local",
@@ -756,6 +861,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics pel llibre Mapes de memòria. Racons de paraules de Flix",
@@ -790,6 +896,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "6"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -825,6 +937,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
@@ -858,6 +971,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

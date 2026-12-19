@@ -56,6 +56,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -91,6 +92,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -127,6 +129,15 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -162,6 +173,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -195,6 +207,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -230,6 +243,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -265,6 +279,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

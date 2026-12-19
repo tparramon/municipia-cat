@@ -50,10 +50,42 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16269473",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1i"
+     ],
+     "IVTM": [
+      "2i"
+     ],
+     "ICIO": [
+      "5i"
+     ],
+     "TX-RESIDUS": [
+      "8t"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9t"
+     ],
+     "TX-DOCUMENTS": [
+      "6t"
+     ],
+     "TX-ESPORTS": [
+      "16t"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -89,6 +121,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "31p"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -118,10 +156,42 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16269473",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1i"
+     ],
+     "IVTM": [
+      "2i"
+     ],
+     "ICIO": [
+      "5i"
+     ],
+     "TX-RESIDUS": [
+      "8t"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9t"
+     ],
+     "TX-DOCUMENTS": [
+      "6t"
+     ],
+     "TX-ESPORTS": [
+      "16t"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -157,6 +227,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -192,6 +263,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "33p"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -227,6 +304,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "34t"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -257,11 +340,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16269473",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 1,
-    "confianca": 0.8,
+    "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -297,6 +381,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "34t"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -326,10 +416,51 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20508408",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1i"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8t"
+     ],
+     "TX-CEMENTIRI": [
+      "10t"
+     ],
+     "TX-DOCUMENTS": [
+      "6t"
+     ],
+     "TX-PARADES": [
+      "18t"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27t"
+     ],
+     "TX-ESPORTS": [
+      "16t"
+     ],
+     "TX-ESPECTACLES": [
+      "18t"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -359,10 +490,56 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20508408",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1i"
+     ],
+     "ICIO": [
+      "5",
+      "5i"
+     ],
+     "TX-RESIDUS": [
+      "8t"
+     ],
+     "TX-CEMENTIRI": [
+      "10t"
+     ],
+     "TX-DOCUMENTS": [
+      "6t"
+     ],
+     "TX-TAULES": [
+      "12t"
+     ],
+     "TX-PARADES": [
+      "18t"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27t"
+     ],
+     "TX-ESPORTS": [
+      "16t"
+     ],
+     "TX-ESPECTACLES": [
+      "18t"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -399,6 +576,15 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6t"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27t"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -434,6 +620,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6t"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

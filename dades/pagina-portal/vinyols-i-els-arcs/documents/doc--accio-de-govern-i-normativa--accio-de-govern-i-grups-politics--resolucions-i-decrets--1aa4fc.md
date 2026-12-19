@@ -1,0 +1,284 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--1aa4fc"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "43178"
+titol: "DECRET 2026-223"
+url: "https://seu-e.cat/documents/2353464/20458312/DECRET+2026-223/523f06ff-edfd-4eb4-a05a-5ee7402428f3"
+data: "2026"
+pdf: "https://seu-e.cat/documents/2353464/20458312/DECRET+2026-223/523f06ff-edfd-4eb4-a05a-5ee7402428f3"
+pagines: 8
+paraules: 3049
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Expedient: 4317850006-2026-0000934 Òrgan competent: Alcaldia 
+
+# **DECRET** 
+
+## **Ordenació de pagament de les relacions de factures 04/26 i 04/26-bis -** 
+
+## **Fets** 
+
+Es disposa de les relacions comptables de factures núm. **04/26** i **04/26-bis** per import de **95.411,40€** per ordenar el seu pagament. 
+
+Així mateix, s'acredita que l'objecte detallat de les relacions comptables han estat objecte del reconeixement de l’obligació pels acords de Junta de data 29 /04/2026. 
+
+## **Fonaments de dret** 
+
+- Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals. 
+
+- Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol I del Títol VI de la Llei 39/1988, de 28 de desembre, reguladora de les Hisendes Locals, en matèria de pressupostos. 
+
+- Reial decret 1619/2012, de 30 de novembre, pel qual s’aprova el Reglament pel qual es regulen les obligacions de facturació 
+
+- Llei 9/2017, de 8 de novembre, de contractes del sector públic. 
+
+- Llei 15/2010 que modifica la Llei 3/2004 de lluita contra la morositat en les operacions comercials. 
+
+- Llei 37/1992, de 28 de desembre, de l’Impost sobre el valor afegit. 
+
+- Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern a les entitats del sector públic local. 
+
+- Acord del ple de data.12/07/2018 pel qual s'aprova el règim de fiscalització i intervenció limitada prèvia a comprovar en funció de la 
+
+- naturalesa de l'expedient. 
+
+- Bases d’execució del pressupost de 2026 
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
+<!-- pàgina 2 -->
+
+L’article 187 del TRLRHL i l’article 65.2 del Reial Decret 500/1990, disposen que l’expedició d’ordres de pagament ha d’acomodar-se al pla de disposició de fons de la tresoreria que s’estableixi pel president de la Corporació aprovat per a 2026 per decret de data 16/04/2026. 
+
+## **En conseqüència, RESOLC:** 
+
+**PRIMER.-** Aprovar l’ordenació comptable de pagaments d’acord amb el següent detall: 
+
+## A.  Factures domiciliades 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|397|25/03/2026|SECOMSA ABONAMENT PARCIAL FACTURA<br>FEBRER|-1.998,00|934/26|
+|432|07/04/2026|SIEMENRS RENTING FOTOCOPADORES- ABR|99,22|934/26|
+|445|31/03/2026|HERMES<br>EL<br>PUNT-<br>LES<br>CIUTATS<br>SON<br>CAPITALS- MARÇ|86,97|934/26|
+|448|02/04/2026|SOC ESTATAL CORREOS - SERVEI POSTAL<br>MARÇ|170,78|934/26|
+|450|13/04/2026|COMERCIA GLOBAL - SERVEIS D'ADQUIRENCIA<br>03/2026|5,76|934/26|
+|458|17/04/2026|ENDESA - EPU - LLEDONERS- MARÇ|205,37|934/26|
+|459|17/04/2026|ENDESA - EPU - PZ FONTSERE - MARÇ|154,65|934/26|
+|460|17/04/2026|ENDESA - - LLAR SOCIAL MARÇ|917,77|934/26|
+|461|17/04/2026|ENDESA - EPU - AV ERES - MARÇ|119,81|934/26|
+|462|17/04/2026|ENDESA - EPU - ARNAU RENART- MARÇ|412,43|934/26|
+|463|17/04/2026|ENDESA - EPU - EL CENTRE- LLAR INF- MARÇ|240,39|934/26|
+|464|17/04/2026|ENDESA - ESOCLA STA CATERINA- MARÇ|817,81|934/26|
+|465|17/04/2026|ENDESA - EPU - AV BERNAT ARCS - MARÇ|423,05|934/26|
+|466|17/04/2026|ENDESA - EPU - AV ESLGESIA- MARÇ|532,69|934/26|
+|467|17/04/2026|ENDESA - EPU - RAVAL SANT JOAN|658,91|934/26|
+|468|17/04/2026|ENDESA - EPU - CAMI VELL REUS- MARÇ|277,50|934/26|
+|469|17/04/2026|ENDESA -EPU - POMPEU FABRA - MARÇ|478,56|934/26|
+|517|20/04/2026|EADOP-DOGC-<br>ORDENAÇA<br>I<br>REGALMENT<br>DEFINITIUS|227,25|934/26|
+|||**TOTAL**|**3.830,92**||
+
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
+<!-- pàgina 3 -->
+
+## B) Factures amb pagament per transferència o fons de caixa efectiu 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|394|23/03/2026|ARIADNA<br>FABREGAS-CASA<br>GUASCH-<br>5<br>BANDERES|335,17|934/26|
+|395|23/03/2026|SISTEMAS OFI INTEGRA- CANON- COPIES MARÇ|136,38|934/26|
+|395|23/03/2026|SISTEMAS OFI INTEGRA- CANON- COPIES MARÇ|261,23|934/26|
+|398|25/03/2026|AILNOGUES-<br>ZONES<br>VERDES<br>LOT-1<br>M.<br>AVALL+340- MARÇ|1.265,45|934/26|
+|399|25/03/2026|AILNOGUES-<br>ZONES<br>VERDES<br>LOT-2<br>-<br>FONTOCOBERTA- MARÇ|1.210,00|934/26|
+|400|27/03/2026|WURHT - GUANTS- BRIDES- LINTERNA|381,88|934/26|
+|401|27/03/2026|ELISABET FERRANT CARTELL PET FRIENDLY|14,52|934/26|
+|402|27/03/2026|PLANA FABREGA SEGURETAT - C/ CARME- JOVES|248,76|934/26|
+|403|27/03/2026|BEEKO Gestio flotas GPS - MARÇ|72,60|934/26|
+|404|27/03/2026|AMBIENT SERVEI- DESRATITZACIO- PANEROLES<br>-1T26|1.242,67|934/26|
+|405|27/03/2026|AMBIENT SERVEI - DESINSECTACIO MOSCA<br>COMU -GEN-FEB|300,69|934/26|
+|406|27/03/2026|ICARIA - DINAMITZACO ESPAI JOVE - MARÇ|600,00|934/26|
+|407|30/03/2026|AUTOCARS LLOSA- CAP NEN SENSE NEDAR<br>PISCINA - MARÇ|297,00|934/26|
+|408|31/03/2026|FACTOR ENERGIA- CEMENTRI- FEB|19,00|934/26|
+|409|31/03/2026|FACTOR ENERGIA- FOLCH-TORRES, 1, OFI MOLI<br>AV. FEB|34,78|934/26|
+|410|31/03/2026|FACTOR ENERGIA- PZ ESGLESIA- METGE- FEB|67,29|934/26|
+|411|31/03/2026|FACTOR ENERGIA- POL 2. PARC 34 NAU<br>BRIGADA- FEB|137,65|934/26|
+|412|31/03/2026|FACTOR ENERGIA- FOLCH-TORRES, 5 JUBILATS-<br>FEB|61,40|934/26|
+|413|31/03/2026|FACTOR ENERGIA- c/ CARME, 3. COOPERATIVA|15,59|934/26|
+|414|31/03/2026|FACTOR ENERGIA- MAJOPR, 2 AJUNTAMENT- FEB|689,00|934/26|
+|415|31/03/2026|FACTOR ENERGIA- C/MAJOR, 2 DUPLIC - FEB|30,26|934/26|
+|416|31/03/2026|VODAFONE Serveis Mòbils- MARÇ|146,89|934/26|
+|418|31/03/2026|CONSELL ESPORTIU- GESTIO PAVELLO - MARÇ|3.116,66|934/26|
+|419|31/03/2026|L'AGULLA-<br>DETALLS<br>FLORALS<br>FESTIV.<br>PRIMAVERA RITMIC|379,50|934/26|
+|420|31/03/2026|SERNET- NETEJA EDIFICIS - MARÇ|207,00|934/26|
+|420|31/03/2026|SERNET- NETEJA EDIFICIS - MARÇ|138,00|934/26|
+|420|31/03/2026|SERNET- NETEJA EDIFICIS - MARÇ|5.175,07|934/26|
+|420|31/03/2026|SERNET- NETEJA EDIFICIS - MARÇ|1.380,02|934/26|
+
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
+<!-- pàgina 4 -->
+
+|420|31/03/2026|SERNET- NETEJA EDIFICIS - MARÇ|793,51|934/26|
+|---|---|---|---|---|
+|421|01/04/2026|SCHINDLER - MANTENIMENT ASCENSOR 1T-26|208,97|934/26|
+|422|01/04/2026|FERRETERIA MARTI - IDX PERMO|10,61|934/26|
+|423|01/04/2026|EYSA- GESTIO ZONA BLAVA 2025 - MARÇ|10.132,06|934/26|
+|424|01/04/2026|TRAMIAPP- SERVEI FIXATGES - Digital Plus|53,24|934/26|
+|425|02/04/2026|WURTH - PILA-ALCALINA|71,39|934/26|
+|426|02/04/2026|MAUSA<br>-SUBMINISTRAMENT<br>rcilla<br>expandida<br>LATERLITE|400,03|934/26|
+|427|01/04/2026|UTE NOVA CUCUT- GESTIO LLAR INFANTS- MARÇ|7.636,66|934/26|
+|428|02/04/2026|CINMAQ - MATERIAL NETEJA|494,79|934/26|
+|429|07/04/2026|SEGURIDAD LEON- RONDES DIAMIQUES - març|1.318,90|934/26|
+|430|07/04/2026|NOVA<br>COMERCIAL-VAS<br>BAMBOO<br>15,5<br>CM<br>COLORS|9,00|934/26|
+|433|07/04/2026|ADAMO - SERV TELEFONIA FIXA- MARÇ|296,26|934/26|
+|434|07/04/2026|PEDRASTORE- Triturat cantera fosc|253,63|934/26|
+|435|07/04/2026|TRACTOMECANIC - LLOGUERS ahoyador|54,45|934/26|
+|436|08/04/2026|BENITO URBAN - REPOSICIÓ PILONES CARRERS|1.479,83|934/26|
+|437|08/04/2026|CONSELL COMARCAL- PLA LOCAL JOVENTUT-<br>2023-24-25|1.500,00|934/26|
+|438|09/04/2026|GERARD VILATA -EPU escoles velles PROJECTE|3.055,25|934/26|
+|439|09/04/2026|GERARD VILALTA Direcció obra reasfaltar varis carr|2.662,00|934/26|
+|440|09/04/2026|ALFREDO MESALLES - LOSETES ROCDROM escola|637,67|934/26|
+|441|09/04/2026|L'AGULLA TRACTAMENT FITOSANITARI MORRUT<br>- MARÇ|794,97|934/26|
+|442|31/03/2026|FACTOR ENERGIA- EPU VGE MONTSERRAT- FEB|210,88|934/26|
+|443|31/03/2026|FACTOR ENERGIA- C/CARME, 1 -JOVES- FEB|43,60|934/26|
+|444|31/03/2026|FACTOR ENERGIA- EPU- C/ MALLA 1000- FEB|118,03|934/26|
+|447|02/04/2026|VIVERS GASSO- SUBSTRAT JARDINERES|490,05|934/26|
+|449|10/04/2026|JARDICAMP - LLOGUER HT75+ AS920|283,85|934/26|
+|451|13/04/2026|GEFA PREVEN- PRL+VIGILANCIA SALUT-1T26|478,95|934/26|
+|453|15/04/2026|JARDI MORTUORI BAIX CAMP- Gat mort per<br>incinerar|99,00|934/26|
+|454|16/04/2026|CONSELL COM BC- servei de transport adaptat 1T|506,76|934/26|
+|455|16/04/2026|V I V E R S<br>G A S S O -<br>AGAPANTHUS+CORRETKA+SIVELLA+TUTORS|456,62|934/26|
+|470|18/04/2026|OCA GLOBAL -Inspec periódica EPU-FONTSER-<br>CN340-VGE|364,53|934/26|
+|471|18/04/2026|PLANA FABREGA- PRROGADA ALRMA 115D|248,76|934/26|
+|472|18/04/2026|FERRER&OJEDA Zurich - RC GENERAL|5.247,39|934/26|
+|473|20/04/2026|TRACTOMECANIC - Lloguer minigiratoria U27|1.331,91|934/26|
+|474|20/04/2026|AILNOGUES- RECOLLIDA BIG BAGS- -ABR|114,95|934/26|
+|475|21/04/2026|DAVID MOLINA Concert benèfic 18/04|363,00|934/26|
+|476|21/04/2026|NEWENERGIES- PETROCAT- GASOIL B ESCOLA|1.290,63|934/26|
+
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
+<!-- pàgina 5 -->
+
+|477|31/03/2026|ANTONIETA FREIXAS- KM CALDES MONTBUI|71,24|934/26|
+|---|---|---|---|---|
+|479|25/03/2026|EUGENIA MONTALVO - DETALLS DE PASQUA|80,00|934/26|
+|480|25/03/2026|EUGENIA MONTALVO - DECORACIO FESTIVAL<br>PRIMAVERA|225,00|934/26|
+|481|31/03/2026|FICSER GESTORIA MARÇ|302,50|934/26|
+|483|07/04/2026|APARCAMENTS BAIX CAMP- LLOGER PK MAQ<br>ESCOMBR- 2T|254,10|934/26|
+|484|07/04/2026|COMASLAQ - BARNIS TORRETES C/ CENTRE|191,74|934/26|
+|486|09/04/2026|VIGIRMAR- CONTROL OBRES - MARÇ|217,80|934/26|
+|487|09/04/2026|LA BOTIGUETA - jubilats arcs- mona|30,81|934/26|
+|488|09/04/2026|LA BOTIGUETA - PREMI CARNAVAL 26|150,00|934/26|
+|489|09/04/2026|LA BOTIGUETA - VARIS ACTES|46,23|934/26|
+|490|09/04/2026|LA BOTIGUETA - SOPAR REIS|59,20|934/26|
+|492|22/04/2026|LABELLA MANTENIMENT INT - NETJA VIA PUBLICA|1.452,00|934/26|
+|493|22/04/2026|LABELLA MANTENIM. INT - OPERARI JARDNIERIA|1.534,28|934/26|
+|494|22/04/2026|LABELLA MANTENIMENT INT - PEO D'OBRES|1.694,00|934/26|
+|495|10/04/2026|CONSENUR - DESTRUCIO PAPER x2 ESCOLA|76,14|934/26|
+|496|10/04/2026|SyG - BOMBETES FANALS|21,48|934/26|
+|498|10/04/2026|AILNOGUES- ARBRE TRENCAT PER VENT|485,31|934/26|
+|499|10/04/2026|FERRETERIA<br>CAMBRILS<br>-<br>COLA+TORNILLO+TACO+BUSTIA|248,50|934/26|
+|500|13/04/2026|MERCADONA- MENJAR COLONIES GATS- MARÇ|185,00|934/26|
+|501|13/04/2026|LOPEZ DE ASSO- PILONES OBRES CARRERS|3.604,59|934/26|
+|502|13/04/2026|EUGENIA<br>MONTALVO<br>-<br>MARC<br>FEDERACIO<br>CATALANA FUTBOL|45,00|934/26|
+|504|17/04/2026|FLORS LES PINS- FX SOLER -BEGONIES PÇ PR.<br>COMPANY1|328,86|934/26|
+|505|14/04/2026|HIDROTARRACO- MATERIAL MANT JARDINS|52,31|934/26|
+|506|14/04/2026|HIDRO TARRACO - MANGUITOS+ VALVOLA|21,61|934/26|
+|507|14/04/2026|SALTOKI- BOMBETES FANALS|139,74|934/26|
+|508|15/04/2026|LA BOPTIGUETA- PREMI CAMPANYA COMERÇ|50,00|934/26|
+|509|15/04/2026|LOPEZ DE ASSO -TREURE REDUCTORS I POSAR<br>PILONES FC|1.062,38|934/26|
+|510|15/04/2026|LOPEZ DE ASSO- REPARAR JARDINERA LLAR INF|863,94|934/26|
+|511|16/04/2026|GARDEN CORT- JERRO+ FLORS JUBILACIO<br>ELVIRA|97,49|934/26|
+|512|16/04/2026|MONTSE MONTALVO- SOPAR COLABORADORS<br>REIS|1.224,25|934/26|
+|513|16/04/2026|FUN ESCLEROSI MULTIPLE- SOPAR SOLIDARI|45,00|934/26|
+|514|17/04/2026|AUTOMATISMOS<br>MARTOS-<br>MANT<br>PORTA<br>PARQUING- 2T|115,92|934/26|
+|516|20/04/2026|MIGUEL LOPEZ DE ASSO-FORMIGO PARED<br>RENTA MANS LLAR|594,11|934/26|
+|518|20/04/2026|ANICURA- VETERINARI-eutanasia|66,00|934/26|
+
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
+<!-- pàgina 6 -->
+
+|519|20/04/2026|ANICURA- VETERINARI - eutanasia + ANALISI|111,50|934/26|
+|---|---|---|---|---|
+|520|20/04/2026|ANICURA- VETERINARI 2 CASTACIONS + 2<br>ORQUIDECTOMIA|220,00|934/26|
+|521|24/04/2026|M PILAR ALONSO- CLASSES CATA ADULTS - abril|1.350,00|934/26|
+|523|22/04/2026|SOLER SANZ- ELS PINS- FLORS JARDINERES|335,12|934/26|
+|524|22/04/2026|CDMON-<br>A0DENCEHISPARD<br>-<br>DOMINI<br>VINYOLSIELSARCS-CAT|24,87|934/26|
+|525|23/04/2026|AUTOMATISMOS MARTOS - 4 COMANDAMENTS<br>PORTA|132,24|934/26|
+|528|23/04/2026|CANON- SIST OFINCA- COPIES ABRIL|177,45|934/26|
+|528|23/04/2026|CANON- SIST OFINCA- COPIES ABRIL|241,84|934/26|
+|529|23/04/2026|ELISABET FERRANT Vinil TORRETES FLORIM|129,47|934/26|
+|530|24/04/2026|ESTER VIDAL- cementir 1t+ primavera+riudoms+jubilt|516,60|934/26|
+|530|24/04/2026|ESTER VIDAL- cementir 1t+ primavera+riudoms+jubilt|210,00|934/26|
+|530|24/04/2026|ESTER VIDAL- cementir 1t+ primavera+riudoms+jubilt|5,90|934/26|
+|531|24/04/2026|DONES CATERINES- llibres SANT JORDI + FESTA<br>SANT|320,00|934/26|
+|532|27/04/2026|SEGUR-MON - PANYS ELECTRONICS-CEMENTIR-<br>MAGATZEM-|2.157,53|934/26|
+|533|27/04/2026|C2026000420 / INSTAL.LAR CAMERA A LA<br>DEIXALLERIA|718,20|934/26|
+|534|27/04/2026|JOSEP BARTOLI- INFLABLES FLORIM- TEMPS DE<br>CURES|1.597,20|934/26|
+|535|27/04/2026|JOSEP<br>BARTOLI-<br>CERTIFCAT<br>MUNTATGE<br>INFLEBLES FLORIM|302,50|934/26|
+|537|27/04/2026|DAVID CALLAU -MATERIAL INFANTIL FESTIVAL<br>PRIMAVERA|220,00|934/26|
+|538|27/04/2026|LA BOTIGUETA -BOTELLES AIGUA 33cc I 1L|163,00|934/26|
+|539|27/04/2026|LA BOTIGUETA - LLAR INFANTS|3.050,76|934/26|
+|540|27/04/2026|CARME<br>BUQUERAS-MILRATLLES<br>-<br>DETALLS<br>DINAR GENT GR|1.360,00|934/26|
+|478|31/01/2026|EURO BAZAR - material reis|22,50|934/26|
+|482|01/04/2026|FNMT- CERETIFCAT PERSONA JURIDICA|16,94|934/26|
+|503|17/04/2026|SyG - BOMBETES FANALS|214,73|934/26|
+|536|27/04/2026|GABRIELA RESA- SOPA SOLIDARI-CORAL-DONES<br>CATERINES|162,50|934/26|
+|||**TOTAL**|**90.873,97**||
+
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
+<!-- pàgina 7 -->
+
+## C) Targeta de Prepagament 
+
+|NUM.<br>REGISTRE<br>DE<br>FACTURES|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|497|10/04/2026|RAJAPACK- CAIXES AUTO CIERRE|89,90|934/26|
+|515|20/04/2026|QUICK-FTINESS-<br>CORRETJA<br>MAQUINA<br>GIMNAS|35,58|934/26|
+|522|22/04/2026|AMAZON - ,ICROONES OF. MOLI AVALL|49,90|934/26|
+|526|23/04/2026|AMAZON - MOSQUIETRA GIMNAS PAVELLO|13,99|934/26|
+|527|23/04/2026|AMAZON - 2 MALETINS PER PORTAILS|37,98|934/26|
+|||**TOTAL**|**227,35**||
+
+
+## D.  Embargaments 
+
+|NUM.<br>REGISTRE<br>DE|DATA<br>REGISTRE|DESCRIPCIÓ|IMPORT|EXPEDIENT<br>ACTIO|
+|---|---|---|---|---|
+|FACTURES|||||
+|485|09/04/2026|L'ESCURÇO VIGILANCIA RURAL - MARÇ|479,16|934/26|
+|||**TOTAL**|**479,16**||
+
+
+En la present relació comptable s’han tingut en compte les retencions judicials que afecten a les  factures presentades per L'ESCURÇO -VIGILANCIA RURAL  atesa la petició de la AEAT amb diligència 432323470008R 
+
+**SEGON** - Practicar les anotacions comptables corresponents a la present ordenació de pagaments a fi que es faci efectiu el pagament ordenat. 
+
+## **Règim de recursos:** 
+
+Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu, en el termini de 2 mesos des de la notificació, davant el Tribunal d'Instància de Reus, Secció contenciosa administrativa. 
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
+<!-- pàgina 8 -->
+
+Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació 
+
+## **L'alcalde, Arnau Guasch Girona** 
+
+Transcripció del decret número 2026-0000223 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 08/05/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 08/05/2026 a les 12:26:24`
+
