@@ -1,0 +1,387 @@
+---
+id: "RP-2026-d4decc"
+tipus: "resultats-personal"
+municipi: "08902"
+titol: "1 plaça d'Auxiliar d'esports. Pla Local d'Ocupació 2026 — Bases específiques. Convocatòria (BOPB 0)"
+data: "2026-05-20"
+font:
+  url: "http://bop.diba.cat/anunci/3945261"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3945261"
+  format: "pdf"
+  finestra: null
+  pagines_text: 11
+  pagines: 11
+  sha256: "d41e1df387df655a"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/21610244"
+---
+
+<!-- pàgina 1 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+## ANUNCI 
+
+Per Resolució d'Alcaldia núm. 2024-0406 de data 12/05/2026 s'han aprovat les bases i la convocatòria del procés de selecció per proveir una plaça de personal de suport a l’àrea d’esports corresponent al Pla Local d’Ocupació 2026, finançat per la Diputació de Barcelona en el Marc del Pla de Concertació de la Xarxa de Governs Locals 2025-2027, mitjançant sistema de concurs. 
+
+El termini de presentació de sol·licituds, serà de 10 dies hàbils a comptar des de l'endemà de la publicació d'aquest anunci en el Butlletí Oficial de la Província de Barcelona (BOPB). 
+
+S'adjunten les bases reguladores que regiran la convocatòria: 
+
+“BASES REGULADORES DEL PROCÉS DE SELECCIÓ PER COBRIR UN LLOC DE TREBALL DE PERSONAL DE SUPORT A L’ÀREA D’ESPORTS, DEL PLA LOCAL D’OCUPACIO 2026, FINANÇAT PER LA DIPUTACIO DE BARCELONA EN EL MARC DEL PLA DE CONCERTACIÓ DE LA XARXA DE GOVERNS LOCALS 2025-2027 I CONSTITUCIÓ D’UNA BORSA DE TREBALL 
+
+## PRIMERA. Objecte de la convocatòria 
+
+L'objecte de la present convocatòria és la selecció d’un lloc de treball de personal de suport a l’àrea d’esports, finançat per la Diputació de Barcelona, en el marc del Pla de concertació de la Xarxa de Governs Locals 2025-2027 on s’inclou el fons de prestació “Plans Locals d’Ocupació”, i constitució d’una borsa de treball. 
+
+Les dades bàsiques del lloc de treball a proveir son les següents: 
+
+|Denominació del lloc de treball|Auxiliar d’esports|
+|---|---|
+|Subgrup de classificació|AP|
+|Ubicació del lloc de treball|Zona esportiva|
+|Dedicació horària setmanal|35 hores setmanals|
+|Retribucions brutes anuals|20.246,52 euros bruts|
+|Modalitat contractual|Contracte laboral temporal de 6 mesos|
+|Titulació exigible|Sense requisit de titulació (D.A. 6a (TREBEP)|
+|Sistema de selecció|Concurs de mèrits|
+
+
+## SEGONA. Funcions 
+
+## Les funcions del lloc de treball són les descrites: 
+
+1. Àrea Administrativa: Controlar el pas dels usuaris pels torns instal·lats, resoldre incidències amb les targetes d'accés, i elaborar les fitxes de les persones abonades del gimnàs utilitzant el programa informàtic pertinent. 
+
+2. <u>Registre i Manteniment: Registre de dades de manteniment dels camps de futbol 11, 7 i Pista</u> Coberta (ronda de manteniment) i realització de reparacions d'avaria bàsiques. 
+
+3. Logística i Neteja: Neteja bàsica perimetral dels camps, grades, canaletes, zones de pas i repàs de vestidors els caps de setmana.
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+4. <u>Supervisió i Assistència: Recepció, assistència, supervisió i control dels partits federats i</u> amistosos als camps de futbol i/o al pavelló , així com realitzar operacions auxiliars de prevenció d'accidents (senyals d'emergència i farmaciola). 
+
+I, en general, totes aquelles funcions de caràcter similar que li siguin atribuïdes. 
+
+## TERCERA. Condicions d'Admissió d'Aspirants 
+
+Per formar part en les proves de selecció, serà necessari reunir els requisits establerts en l'article 56 del Text Refós de la Llei de l'Estatut Bàsic de l'Empleat públic, aprovat per Reial decret Legislatiu 5/2015, de 30 d'octubre: 
+
+- a. Nacionalitat: Tenir la nacionalitat espanyola o ser membre d’algun Estat de la Unió Europea o d’algun estat al qual, en virtut dels tractats internacionals subscrits per la UE i ratificats per Espanya, li sigui aplicable la lliure circulació dels treballadors, sempre amb els termes i d’acord amb l’article 57 de la Llei 7/2007, de 12 d’abril. 
+
+- b. Haver complert 16 anys i no excedir de l’edat de jubilació forçosa. 
+
+- c. Posseir la titulació mínima exigida. Sense requisit de titulació, segons què determina la disposició addicional sisena de l’EBEP. 
+
+- d. Ser demandant d’ocupació i està inscrit al Servei d’Ocupació de Catalunya. 
+
+- e. No ser cotitzant de cap règim de la Seguretat Social. 
+
+- f. No incórrer en cap causa d’incapacitat segons la normativa vigent. 
+
+- g. No estar inhabilitat/da per sentència ferma per a l’exercici de les funcions públiques ni haver estat separat/a o acomiadat/a mitjançant expedient disciplinari del servei de qualsevol de les administracions públiques. 
+
+- h. Posseir la capacitat física i psíquica necessària per a l’exercici de les funcions corresponents. Aquest compliment s’entén referit al fet de no patir cap malaltia o defecte físic que impedeixi l’exercici de les funcions pròpies de la plaça a proveir. 
+
+- i. Acreditar, en el seu cas, el pagament de la taxa per participar en el procés selectiu d’acord amb l’ordenança fiscal vigent. 
+
+- j. Acreditar el coneixement adequat, oral i escrit, de la llengua catalana, i en concret, amb el nivell Bàsic de català (A2), d’acord amb el que estableix l'Ordre VCP/491/2009, de 12 de novembre, per la qual es refonen i s'actualitzen els títols, diplomes i certificats equivalents als certificats de coneixements de català de la Secretaria de Política Lingüística o Certificat d'haver superat una prova de nivell igual o superior al requerit en un procés de selecció convocat per l’Ajuntament de Vilanova del Vallès dins del mateix any o haver participat i obtingut plaça en processos anteriors en què hi hagi establerta una prova de català de nivell igual o superior al requerit. 
+
+Aquelles aspirants que no acreditin el coneixement adequat, oral i escrit, de la llengua catalana, i en concret, amb el nivell de Bàsic de català (A2), hauran de realitzar un exercici obligatori i eliminatori, que consisteix en la realització d’exercicis de coneixements gramaticals i de comprensió escrita i oral que acreditin el coneixement de la llengua catalana amb el nivell exigit, d’acord amb els criteris emprats per la Secretaria de Política Lingüística de la Generalitat de Catalunya. La qualificació de les persones aspirants en aquest exercici és la d'apte o no apte. 
+
+- k. Les persones aspirants admeses en el procés selectiu que no tinguin la nacionalitat espanyola han d'acreditar el coneixement de la llengua castellana, tant en l'expressió oral com en
+
+<!-- pàgina 3 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+l'escrita, amb un nivell adequat segons el perfil lingüístic exigit per a cada plaça en concret, tal i com es detalla a continuació: 
+
+-‘Agrupacions professionals’ sense requisit de titulació: Nivell intermedi de coneixements de llengua castellana. 
+
+Als efectes de l'exempció, les persones aspirants a places corresponents a Agrupacions Professionals sense requisits de titulació hauran d'acreditar documentalment una de les dues opcions següents: 
+
+➢ Haver cursat la primària i la secundària a Espanya. 
+
+➢ Diploma d'espanyol (nivell intermedi) que estableix el Reial decret 1137/2002, de 31 d'octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l'obtenció d'aquest. 
+
+➢ Certificat d'aptitud en espanyol per a persones estrangeres expedit per les escoles oficials d'idiomes. 
+
+Les persones aspirants que no comptin amb el certificat o títols esmentats, hauran de realitzar una prova de llengua castellana de caràcter obligatori i eliminatori, la qual es qualificarà d'apte/a o no apte/a. Aquesta prova consistirà en un exercici de comprensió oral i un altre de caràcter escrit equivalent al nivell requerit. 
+
+## QUARTA. Forma i Termini de Presentació d'Instàncies 
+
+Les sol·licituds requerint prendre part en les corresponents procés de selecció, en les quals les persones aspirants faran constar que reuneixen les condicions exigides a les presents bases generals, per a la plaça que s'opti es dirigiran a la Sra. Alcaldessa d'aquest Ajuntament i es presentaran en el Registre Electrònic General d'aquest Ajuntament o en algun dels llocs previstos en l'article 16.4 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, en el termini de 10 dies hàbils comptats a partir de l'endemà al de la publicació de l'anunci de la convocatòria en el Butlletí Oficial de la Província de Barcelona (en endavant BOPB). 
+
+Les bases íntegres es publicaran en el BOPB i al Tauler d’anuncis del web municipal. 
+
+Les sol·licituds hauran d’anar acompanyades de: 
+
+I.- Currículum Vitae. 
+
+II.- Fotocòpia DNI, NIE. 
+
+III.- Fotocòpia del títol acadèmic exigit per a la convocatòria. 
+
+IV.- Declaració Responsable (Annex I) emplenada i signada. 
+
+V.- Fotocòpia de la documentació acreditativa dels mèrits al·legats en el currículum i valorables en la fase de concurs. Un cop finalitzat el termini de presentació de sol·licituds, no s’acceptarà cap document als efectes del còmput de mèrits. 
+
+VI. Certificat acreditatiu dels coneixements de català i en el cas de persones aspirants que no tinguin nacionalitat espanyola, de la certificació de coneixements de castellà, establerts per a cada convocatòria.
+
+<!-- pàgina 4 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+Si alguna de les sol·licituds no adjuntés la documentació preceptiva per formar part de la convocatòria -excepte aquella prevista a l’apartat V- es requerirà a la persona aspirant per tal que en el termini de 3 dies ho esmeni i acompanyi els documents. Si no ho fes es podrà procedir, sense cap altre tràmit, a l’arxiu de la sol·licitud i serà exclosa del procés de selecció. 
+
+## CINQUENA. Admissió d'Aspirants 
+
+Un cop finalitzat el termini de presentació de sol·licituds, l’Alcaldia dictarà resolució en el termini màxim de 3 dies declarant aprovada la llista de persones aspirants admeses i excloses. Aquesta resolució, que es publicarà al Tauler d’anuncis del web municipal. 
+
+Les persones aspirants disposaran d’un termini de 5 dies hàbils, a partir de l’endemà de la publicació d’aquesta resolució a la pàgina web municipal, per formular reclamacions davant l’Alcaldia, o per esmenar defectes o errors en la presentació de la sol·licitud que n’hagin determinat l’exclusió. 
+
+Les aspirants que no esmenin o rectifiquin dins d’aquest termini els defectes o errors que hagin motivat la seva exclusió, quedaran definitivament excloses de la convocatòria. 
+
+Les reclamacions seran resoltes en un termini màxim de 2 dies des de la finalització del termini per a la seva presentació. Transcorregut aquest termini sense haver-se dictat resolució, les al·legacions s’entendran desestimades. 
+
+Si no es presenten esmenes a la llista provisional d’aspirants admeses i excloses, aquesta es considerarà definitiva i no caldrà tornar-la a publicar. Si s’accepta alguna reclamació, es notificarà a la recurrent i es publicarà l’esmena de la llista al Tauler d’anuncis del web municipal. 
+
+## SISENA. Tribunal Qualificador 
+
+Els tribunals qualificadors dels processos selectius estaran constituïts per un nombre senar de membres, no inferior a tres, amb els respectius suplents. En la composició del tribunal es vetllarà pel compliment del principi d’imparcialitat i de professionalitat dels seus membres, perquè la meitat més un dels membres del tribunal tingui la titulació adequada als diversos coneixements que s’exigeixen a les proves i perquè tots els vocals tinguin una titulació acadèmica de nivell igual o superior a l'exigida a les persones aspirants. Es tendirà, també, a la paritat entre home i dona. 
+
+La composició del tribunal vindrà determinada de la manera següent: 
+
+- Presidència: ho serà un/a funcionari/ària de carrera o personal laboral fix de la Corporació. 
+
+- Vocalies: ho seran funcionari/àries de carrera o personal laboral fix de les Administracions Públiques que compleixin els requisits de professionalitat i d’imparcialitat per poder formar part d’un òrgan de selecció. 
+
+- Secretaria: d'entre els vocals es nomenarà el/la secretari/ària del tribunal, que tindrà veu i vot. 
+
+Tanmateix, el tribunal qualificador podrà disposar, si així ho creu convenient, la incorporació de personal tècnic especialista o assessor que col·labori en el disseny, administració i correcció de les proves. En cas que en alguna prova participi aquest personal tècnic podrà emetre els informes que correspongui i disposarà de veu davant de l’òrgan tècnic de selecció, però no de vot.
+
+<!-- pàgina 5 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+Les persones membres del tribunal qualificador es poden abstenir i les persones aspirants poden recusar-les, si concorre algun dels motius dels articles 23 i 24 de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic (en endavant LRJSP), en qualsevol moment del procés selectiu. La possibilitat de recusació és extensiva als membres assessors del tribunal des del moment de la seva incorporació. 
+
+El tribunal no podrà constituir-se ni actuar sense l’assistència de la meitat de les persones membres, siguin titulars o suplents i, en tot cas, la de la presidència i la secretaria. Les decisions del tribunal s’adoptaran per majoria de vots de les presents, resolent, en cas d’empat, el vot de qualitat de la presidència. 
+
+El tribunal de selecció podrà excloure del procés selectiu qualsevol persona participant que realitzi alguna conducta contrària a la bona fe o orientada a desvirtuar els principis d’equitat i igualtat o altres comportaments que alterin el normal desenvolupament de qualsevol de les fases establertes en la convocatòria. 
+
+SETENA. Sistema de Selecció i Desenvolupament del Procés 
+
+El procediment de selecció és el de concurs i entrevista, que consisteix a valorar, d'acord amb el barem inclòs a la convocatòria, determinades condicions de formació, mèrits i nivells d'experiència, relacionats amb les característiques de la plaça que es cobreix. 
+
+## <u>Barem de mèrits</u> 
+
+Es valoraran els mèrits aportats per les persones aspirants de la forma que segueix: 
+
+## **a)** Formació: 
+
+La formació, que s’acreditarà mitjançant fotocòpia de les titulacions o certificats formatius emesos pel centre corresponent en els quals constarà la denominació del centre emissor i la formació realitzada, el nombre d’hores, el programa formatiu si escau. 
+
+- Per cursos de formació o perfeccionament, impartits per centres oficials o homologats que tinguin relació directa amb les tasques a desenvolupar (màxim 3 punts) 
+
+   - Per cursos de durada de inferior a 26 hores, per cadascun 0,20 punts. 
+
+   - Per cursos de durada de 26 hores a 40 hores, per cadascun 0,30 punts. 
+
+   - Per cursos de durada de 41 hores i 100 hores, per cadascun 0,40 punts. 
+
+   - Per cursos de més de 100 hores, per cadascun 0,50 punts. 
+
+- Per titulació de formació reglada superior a la requerida per prendre part de la convocatòria (màxim 1 punt): 
+
+   - Graduat escolar, ESO 0,5 punts 
+
+   - FP1, grau mig o estudis superiors 1 punt 
+
+   - FP1, grau mig o estudis superiors 
+
+- **b)** Experiència: fins a un màxim de 4 punts. 
+
+|De 1 a 6 mesos d’experiència relacionada amb el lloc de treball|1 punt|
+|---|---|
+
+<!-- pàgina 6 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+|Entre 6 mesos i 1 any d’experiència relacionada amb el lloc de treball|2 punts|
+|---|---|
+|Més d’1 any d’experiència relacionada amb el lloc de treball|4 punts|
+
+
+Per poder acreditar els serveis prestats, caldrà adjuntar tota la documentació a la que es fa referència en cadascuns dels apartats que tot seguit es relacionen. En cas contrari, no podran ser tinguts en compte: 
+
+<u>Per serveis prestats a les Administracions Públiques s’acreditarà mitjançant:</u> 
+
+- Informe de vida laboral actualitzada i Certificat de serveis prestats emès per l’administració competent, amb indicació expressa de la categoria professional desenvolupada, període de temps i règim de dedicació. 
+
+<u>Per serveis prestats a l’empresa privada s’acreditarà mitjançant:</u> 
+
+- Informe de vida laboral actualitzada i còpia del/s contracte/s de treball o, enlloc de la còpia del/s contracte/s, Certificat d’empresa que indiqui categoria professional, període de temps, règim de dedicació i experiència adquirida. 
+
+<u>Per serveis prestats com a treballador/a autònom s’acreditarà mitjançant:</u> 
+
+- Informe de vida laboral actualitzada, fotocòpia de la llicència fiscal (model 036 o 037 de l’Agència Tributària) i el Certificat de cotització en el règim autònom (RETA) o, enlloc d’aquests darrers dos documents, el Certificat del període d’alta a l’impost d’activitats econòmiques (IAE). 
+
+En cas d'empat en la fase de concurs, s'estarà al que es disposa en l'article 44 del Reial decret 364/1995, de 10 de març, que estableix que en cas d'empat en la puntuació s'acudirà per dirimirho a l'atorgada als mèrits enunciats a l'apartat primer de l’esmentat article, segons l'ordre establert. 
+
+En cas d'empat en la fase de concurs, s'estarà al que es disposa en l'article 44 del Reial decret 364/1995, de 10 de març, que estableix que en cas d'empat en la puntuació s'acudirà per dirimirho a l'atorgada als mèrits enunciats a l'apartat primer d'aquesta base segons l'ordre establert. 
+
+## **c)** Entrevista (2 punts) 
+
+El tribunal realitzarà entrevista amb les 10 persones aspirants que hagin obtingut la major puntuació en la fase de concurs, amb la finalitat d’avaluar o formular preguntes relacionades amb el currículum, els coneixements específics i la trajectòria professional, per tal d’obtenir una informació més exacte de les aptituds, coneixements i experiència de la candidatura. 
+
+Els factors a valorar en l'entrevista son els següents, referits a les característiques de la plaça a ocupar: 
+
+- Control emocional. 
+
+- Flexibilitat i polivalència. 
+
+- Coneixements i experiència per al desenvolupament de les funcions de la plaça a la qual s'opta. 
+
+- Trajectòria i motivació professional. 
+
+- Capacitat aprenentatge i presa de decisions.
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Vilanova del Vallès** 
+
+
+- Capacitat integració en equips de treball. 
+
+Aquesta prova en cap cas serà eliminatòria. 
+
+La puntuació màxima serà fins a 2 punts. 
+
+## **d)** Prova de coneixements de català 
+
+Consistirà en un exercici que tindrà per objecte l’avaluació del coneixement de la llengua catalana del nivell bàsic A2 de la Junta Permanent de Català, mitjançant les proves disposades per l’òrgan de selecció amb l’assessorament de tècnics competents en matèria de normalització lingüística. 
+
+Restaran exempts de la realització d’aquesta prova les persones aspirants que tinguin el certificat del nivell requerit o superior de la Junta Permanent de Català, o un altre certificat o titulació equivalent o superior. També estan exempts les persones aspirants que hagin participat en anteriors processos de selecció de personal per accedir a l’administració local en què s’hagi establert una prova de català del mateix nivell o superior. 
+
+Aquesta prova es qualificarà d’Apta o No Apta, quedant excloses del procés selectiu les persones aspirants que obtinguin una qualificació de No Apta. 
+
+## VUITENA. Llista d’aspirants aprovades i proposta de contractació 
+
+Un cop establerta la puntuació final de cada aspirant el Tribunal redactarà una acta on hi consti les puntuacions obtingudes per les persones aspirants, el resultat del procés selectiu s’obté de la suma de les puntuacions obtingudes a la fase d’oposició, sempre que es superi, i a la fase de concurs. 
+
+No es podrà declarar superat en el procés selectiu un nombre d’aspirants superior al de les places convocades. 
+
+La persona aspirant proposada haurà de presentar a l’àrea de recursos humans, en el termini màxim de 5 dies hàbils, els documents acreditatius de les condicions exigides a la base tercera d’aquesta convocatòria. 
+
+Si dins del termini esmentat, i tret dels casos de força major, la persona aspirant proposada no presenta la documentació o no reuneix els requisits exigits, no podrà ser contractada i quedaran anul·lades totes les seves actuacions, sens perjudici de la responsabilitat en què puguin haver incorregut per falsedat. 
+
+A la vista de la proposta del tribunal i de la documentació presentada per l'aspirant, sempre que siguin conformes amb el que disposen aquestes bases, l’Alcaldia resoldrà motivadament el procés selectiu, per a la contractació de l’aspirant proposada. 
+
+La persona aspirant seleccionada haurà de superar un període de prova d’un mes. 
+
+Durant el període de prova es realitzarà una avaluació per part d'una persona responsable del servei on hagi estat destinada, que tindrà en compte l’aplicació de coneixements pràctics i de la formació, la capacitat per a la realització de tasques i grau de fiabilitat en aquestes, disposició de complir o acceptar suggeriments i indicacions, la relació i integració en equips de treball i col·laboració amb la resta d’empleats, capacitat d’assumir tasques encomanades i acceptar com a propis els resultats, capacitat de prendre decisions i el nivell de dedicació efectiva al compliment de les seves funcions.
+
+<!-- pàgina 8 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+El període de prova és obligatori i eliminatori, i la qualificació final serà d'Apta o no Apta Si no es supera el període de prova es produirà el cessament de la persona contractada. 
+
+## NOVENA. Constitució i Funcionament de la borsa de treball, 
+
+La resta de persones aspirants formaran part d’una borsa de treball que serà constituïda per casos de vacants, substitucions o altres circumstàncies de les persones titulars de lloc de treball de l’àrea d’esports, així com per contractacions temporals que es puguin necessitar a l’àrea, si escau. 
+
+Les persones aspirants que siguin cridades i no acceptin la seva contractació, passaran a ocupar l'últim lloc de la llista, i es procedirà a realitzar la crida de la següent aspirant, per ordre de puntuació. 
+
+La renúncia inicial a una oferta de treball, o la renúncia durant la vigència del contracte, no donaran lloc a l'exclusió de la Borsa de Treball, però ocasionarà un canvi de posició dins d'aquesta, passant a ocupar l'últim lloc de treball com a integrant de la Borsa. 
+
+Són causes que justifiquen la renúncia a una oferta de treball i que impliquen el manteniment dins de la Borsa de Treball: 
+
+— Estar en situació d'ocupat/da, prestant serveis a l'Ajuntament com a personal contractat, en qualsevol de les formes admeses en dret, laboral o funcionari interí. 
+
+— Estar en situació de suspensió per accident, baixa per malaltia, intervenció quirúrgica, internament hospitalari, maternitat, embaràs d'alt risc i situació de risc o necessitat acreditada per facultatiu que exigeixi la lactància natural de menors de nou mesos. L'acreditació documentada de la finalització de tal circumstància donarà lloc a la reposició en aquest lloc de l'ordre de llista en les Borses de Treball en què es trobarà la persona afectada. 
+
+Les persones incloses en la Borsa de Treball hauran de presentar dades personals suficients que permetin la seva ràpida localització, sent responsables de què estiguin actualitzades en tot moment. 
+
+Una vegada realitzat l'intent de localització per mitjà de la comunicació telefònica o via correu electrònic, si no fos possible el contacte en vint-i-quatre hores s'acudirà a la persona següent. Si s'opta per la comunicació telefònica, es realitzaran un mínim de dos intents de contacte. 
+
+La persona integrant de la Borsa de Treball que rebi proposta d'oferta de treball, en els termes descrits anteriorment, haurà de procedir a l'acceptació o rebuig d'aquesta, en un període màxim de 24 hores, tret que per circumstàncies excepcionals o de força major. 
+
+Aquesta Borsa de Treball tindrà una vigència màxima de dos anys. 
+
+## DESENA. Incidències i recursos 
+
+Mentre estigui constituït, el tribunal qualificador està facultat per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que corresponguin en tots els supòsits no previstos en elles per tal de facilitar el desenvolupament normal del procés selectiu, els quals podran ser objecte de recurs d’alçada davant de l’Alcaldia, en el termini màxim d’un mes a comptar des de l’endemà a la data de la seva notificació o publicació. Abans de la constitució del tribunal i després que aquest hagi efectuat la seva proposta, aquesta facultat correspondrà a l’Alcaldia.
+
+<!-- pàgina 9 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+Les presents bases i convocatòria podran ser impugnades de conformitat amb allò que s'ha fixat en la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+Així mateix, la Jurisdicció competent per resoldre les controvèrsies en relació amb els efectes i resolució del contracte laboral serà la Jurisdicció Social. 
+
+Contra la convocatòria i les seves bases, que esgoten la via administrativa, els interessats podran interposar demanda davant els jutjats socials de Granollers en el termini de dos mesos comptats des del dia següent al d’aquesta notificació, a quina demanda s’haurà d’adjuntar còpia d’aquestes bases amb una altra còpia de tot per a la part demandada, d’acord a allò que estableix l’article 69, núm. 1 de la Llei 36/2011, de 10 d’octubre, reguladora de la jurisdicció social, en la seva redacció donada per la Llei 39/2015, d’1 d’octubre. 
+
+Per tot allò que no preveuen les bases serà d’aplicació el Decret Legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la Refosa en un text únic de la Llei de la Funció Pública de l’Administració de la Generalitat de Catalunya, el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del Personal al Servei de les Entitats Locals, el Reial Decret Legislatiu 5/2015, del 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic, el Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, la Llei 7/1985, de 2 d’abril, de Bases del Règim Local; el Reial Decret Legislatiu 781/1986, de 18 d’abril, pel qual s’aprova el Text Refós de les disposicions legals vigents en matèria de Règim Local, Reial Decret Legislatiu 2/2015, del 23 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut dels Treballadors i la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat a l'ocupació pública. 
+
+Per la mera concurrència als processos selectius s'entén que la persona aspirant accepta íntegrament aquestes bases, tret que, prèviament, hagi exercit el seu dret a impugnar-les. 
+
+## ONZENA. Custòdia de la documentació 
+
+Tota la documentació del procés selectiu quedarà sota la custòdia de l’Ajuntament i no se’n podrà disposar fora d’aquest àmbit. 
+
+Una vegada sigui ferma la resolució dels processos i la contractació del personal, les persones aspirants que hi hagin participat tindran un termini de tres mesos per retirar la documentació aportada. Les actes del tribunal qualificador es conservaran a l’expedient corresponent. 
+
+## DOTZENA. Tractament de dades personals 
+
+Les dades personals dels/de les aspirants es tractaran d’acord amb allò establert a la legislació sobre protecció de dades personals i transparència. 
+
+Identificació del tractament: convocatòries de selecció de personal. Responsable del tractament: Ajuntament de Vilanova del Vallès. 
+
+Finalitat del tractament: la gestió dels processos selectius i de recursos humans de l’Ajuntament de Vilanova del Vallès. Legitimació: Missió realitzada en interès públic. Destinataris: no es preveu la cessió de dades a tercers ni transferències internacionals de dades, tret que hi hagi una obligació legal.
+
+<!-- pàgina 10 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+Drets de les persones interessades: Sol·licitar l’accés, rectificació o supressió de les dades, i la limitació o oposició al tractament. Cal utilitzar la següent adreça de contacte de l’Ajuntament <u>ddp@vilanovadelvalles.cat.</u> 
+
+## TRETZENA. Disposició addicional 
+
+En allò que no estigui previst a les bases, es procedirà d’acord amb l’establert a la normativa vigent. 
+
+Les bases de la convocatòria es publicaran íntegrament al Butlletí Oficial de la Província i al tauler d’anuncis. 
+
+## ANNEX 1. DECLARACIÓ RESPONSABLE 
+
+Jo, __________________________________, amb DNI número _____________ 
+
+## DECLARO: 
+
+- Complir els requisits de la convocatòria del procés de selecció per a la cobertura d’una plaça de _______________________________________________________ 
+
+- No haver estat separat/da mitjançant expedient disciplinari del servei de qualsevol de les administracions públiques o dels òrgans constitucionals o estatutaris de les comunitats autònomes ni trobar-me en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial, per a l'accés al cos o escala de funcionari, o per exercir funcions similars a les que desenvolupaven en el cas del personal laboral, en què hagi estat separat/da o inhabilitat/da. 
+
+- Donar el meu consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, d’acord amb la normativa vigent i en els termes previstos a la base 12. 
+
+- No estar inclòs/osa en cap dels supòsits d'incompatibilitat que determina la legislació vigent, si bé sol·licitaré l'autorització de compatibilitat o exerciré l'opció que preveu l'article 10 de la Llei 21/1987, de 26 de novembre, d'incompatibilitats del personal al servei de l'Administració de la Generalitat, en el cas que sigui contractat/da-nomenat/da. 
+
+- Tenir la capacitat funcional per acomplir les tasques pròpies de la plaça convocada. 
+
+- No estar separada/da del servei de cap Administració pública ni inhabilitat/da per ocupar càrrecs i desenvolupar funcions públiques. 
+
+## Signatura 
+
+Lloc ____________________________  Data _________”
+
+<!-- pàgina 11 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+Roser Colomé Soler Alcaldessa Vilanova del Vallès, 15 de maig de 2026
