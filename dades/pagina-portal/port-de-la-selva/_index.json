@@ -2281,7 +2281,7 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2315,7 +2315,7 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2348,7 +2348,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2381,7 +2381,7 @@
      "IVTM"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -2414,7 +2414,7 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2447,7 +2447,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2477,18 +2477,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2847cc.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
      "TX-OVP-GENERAL": [
-      "6"
-     ],
-     "TX-GENERAL": [
       "6"
      ]
     },
@@ -2517,7 +2513,7 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -2550,7 +2546,7 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -2583,7 +2579,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2616,7 +2612,7 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2649,7 +2645,7 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2682,7 +2678,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2711,11 +2707,10 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10d4a1.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2748,7 +2743,7 @@
      "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2781,7 +2776,7 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2814,7 +2809,7 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -2847,7 +2842,7 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -2880,7 +2875,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -2910,10 +2905,11 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17e93b.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS"
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "detall": "OF núm. 20 Preu públic prestació servei obertura i manteniment franja de prevenció d'incendis forestals"
@@ -2941,7 +2937,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "detall": "OF núm 22 Preu públic prestació servei de deixalleria municipal"
@@ -2969,7 +2965,7 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -3020,7 +3016,7 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {

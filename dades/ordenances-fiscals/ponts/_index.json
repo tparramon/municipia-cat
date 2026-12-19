@@ -57,7 +57,7 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -102,7 +102,7 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -153,7 +153,7 @@
      "TX-ENSENYAMENT"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -220,11 +220,10 @@
      "TX-GRUA",
      "TX-ESCOLA-BRESSOL",
      "TX-ENSENYAMENT",
-     "TX-ESPECTACLES",
      "PP-ESPORTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -286,7 +285,7 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "exercici": 2026,
@@ -323,7 +322,7 @@
      "TX-PARADES"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -366,11 +365,10 @@
     "codis": [
      "TX-RESIDUS",
      "TX-PARADES",
-     "TX-ESPECTACLES",
      "PP-ESPORTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -415,7 +413,6 @@
    "classificacio": {
     "codis": [
      "ICIO",
-     "OGGIR",
      "TX-RESIDUS",
      "TX-OVP-MATERIALS",
      "TX-ESCOLA-BRESSOL",
@@ -424,18 +421,16 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "ICIO": [
       "5"
      ],
-     "OGGIR": [
-      "33"
-     ],
      "TX-RESIDUS": [
-      "10"
+      "10",
+      "33"
      ],
      "TX-OVP-MATERIALS": [
       "16"

@@ -4053,7 +4053,7 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4087,7 +4087,7 @@
      "OGGIR"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
@@ -4116,7 +4116,7 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4150,7 +4150,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4184,7 +4184,7 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4215,11 +4215,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c88405.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 5 REGULADORA DE L’IMPOST SOBRE INSTAL·LACIONS, CONSTRUCCIONS I OBRES"
    }
   },
@@ -4246,7 +4253,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4280,7 +4287,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4314,7 +4321,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4348,7 +4355,7 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4382,7 +4389,7 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4416,7 +4423,7 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4450,7 +4457,7 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -4484,7 +4491,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4518,7 +4525,7 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4552,7 +4559,7 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -4586,7 +4593,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4620,7 +4627,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4654,7 +4661,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -4726,7 +4733,7 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {

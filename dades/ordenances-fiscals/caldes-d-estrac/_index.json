@@ -64,7 +64,7 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -137,7 +137,7 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -200,7 +200,7 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -241,7 +241,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -281,7 +281,7 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -319,13 +319,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18288167",
    "classificacio": {
     "codis": [
+     "OGGIR",
      "TX-ESPORTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
+     "OGGIR": [
+      "30"
+     ],
      "TX-ESPORTS": [
       "30"
      ]
@@ -360,14 +364,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18288167",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
-     "TX-ESPORTS": [
+     "PP-GENERAL": [
       "30"
      ]
     },
@@ -409,7 +413,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -458,11 +462,13 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Tarifes del servei públic d'aparcament municipal del Parc Joan Maragall",
@@ -497,7 +503,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -546,7 +552,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -590,7 +596,7 @@
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -631,7 +637,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -671,7 +677,7 @@
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -708,17 +714,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
-    "numeros": {
-     "TX-ESPORTS": [
-      "30"
-     ]
-    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -749,14 +750,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
-     "TX-ESPORTS": [
+     "PP-GENERAL": [
       "30"
      ]
     },
@@ -790,14 +791,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20482565",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
     "contingut": "annex",
     "numeros": {
-     "TX-ESPORTS": [
+     "PP-GENERAL": [
       "30"
      ]
     },
@@ -833,7 +834,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2027,

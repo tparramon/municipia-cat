@@ -6710,7 +6710,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -6753,7 +6753,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2026,
@@ -6786,7 +6786,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -6829,7 +6829,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2026,
@@ -6860,7 +6860,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2026,
@@ -6891,7 +6891,7 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -6923,7 +6923,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2026,
@@ -6954,7 +6954,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -6991,7 +6991,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7028,7 +7028,7 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -7060,7 +7060,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -7091,7 +7091,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2026,
@@ -7124,7 +7124,7 @@
      "ICIO"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -7167,7 +7167,7 @@
      "IEET"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7202,7 +7202,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2025,
@@ -7231,7 +7231,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2025,
@@ -7261,7 +7261,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2025,
@@ -7290,7 +7290,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2025,
@@ -7321,7 +7321,7 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2025,
@@ -7349,18 +7349,14 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/24/2025240747.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/24/2025240747.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "TX-OVP-GENERAL": [
-      "13"
-     ],
-     "TX-GENERAL": [
       "13"
      ]
     },
@@ -7393,7 +7389,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7430,7 +7426,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7465,7 +7461,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7502,7 +7498,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7536,18 +7532,14 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/63/20256302585.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/63/20256302585.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "TX-OVP-GENERAL": [
-      "13"
-     ],
-     "TX-GENERAL": [
       "13"
      ]
     },
@@ -7580,7 +7572,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7617,7 +7609,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7654,7 +7646,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7689,7 +7681,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7724,7 +7716,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2025,
@@ -7755,7 +7747,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7792,7 +7784,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -7829,7 +7821,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2025,
@@ -7860,7 +7852,7 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2025,
@@ -7891,7 +7883,7 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2025,
@@ -7937,10 +7929,11 @@
      "TX-GRUA",
      "TX-PUBLICITAT",
      "TX-ESCOLA-BRESSOL",
-     "TX-EQUIPAMENTS"
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -7961,6 +7954,10 @@
      ],
      "CE": [
       "7"
+     ],
+     "OGGIR": [
+      "1",
+      "16"
      ],
      "TX-RESIDUS": [
       "8"
@@ -7988,6 +7985,9 @@
      ],
      "TX-EQUIPAMENTS": [
       "23"
+     ],
+     "TX-ESPECTACLES": [
+      "21"
      ]
     },
     "exercici": 2026,

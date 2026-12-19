@@ -3296,7 +3296,7 @@
      "TX-GUALS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -3576,7 +3576,6 @@
      "IVTM",
      "ICIO",
      "IIVTNU",
-     "OGGIR",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-CEMENTIRI",
@@ -3591,7 +3590,7 @@
      "TX-ESPECTACLES"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -3644,7 +3643,6 @@
       "17"
      ],
      "TX-ESPECTACLES": [
-      "14",
       "16"
      ]
     },
@@ -3677,7 +3675,6 @@
      "IVTM",
      "ICIO",
      "IIVTNU",
-     "OGGIR",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-CEMENTIRI",
@@ -3692,7 +3689,7 @@
      "TX-ESPECTACLES"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -3745,7 +3742,6 @@
       "17"
      ],
      "TX-ESPECTACLES": [
-      "14",
       "16"
      ]
     },
@@ -3776,7 +3772,7 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -3817,7 +3813,7 @@
      "TX-GUALS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -3866,7 +3862,7 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -3902,7 +3898,7 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -3937,7 +3933,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -8585,7 +8581,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2026
@@ -9486,7 +9482,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2023
@@ -9778,7 +9774,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "detall": "Ordenances_Fiscals_exercici2022"

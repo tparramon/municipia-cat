@@ -6130,11 +6130,10 @@
      "TX-PARADES",
      "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -6161,9 +6160,6 @@
      ],
      "TX-ESPORTS": [
       "16t"
-     ],
-     "TX-ESPECTACLES": [
-      "18t"
      ]
     },
     "exercici": 2026,
@@ -6205,11 +6201,10 @@
      "TX-PARADES",
      "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -6240,9 +6235,6 @@
      ],
      "TX-ESPORTS": [
       "16t"
-     ],
-     "TX-ESPECTACLES": [
-      "18t"
      ]
     },
     "exercici": 2026,
@@ -6279,7 +6271,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -6323,7 +6315,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -6370,7 +6362,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -6429,7 +6421,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -6476,7 +6468,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -6535,7 +6527,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "exercici": 2024,
@@ -6571,14 +6563,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
-    "numeros": {
-     "TX-AIGUA": [
-      "33p"
-     ]
-    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -6612,7 +6599,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -6653,7 +6640,7 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "exercici": 2024,
@@ -6689,7 +6676,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {

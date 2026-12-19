@@ -60,10 +60,11 @@
      "OGGIR",
      "TX-RESIDUS",
      "TX-CEMENTIRI",
-     "TX-URBANISME"
+     "TX-URBANISME",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -79,9 +80,6 @@
      "IIVTNU": [
       "4"
      ],
-     "OGGIR": [
-      "25"
-     ],
      "TX-RESIDUS": [
       "9"
      ],
@@ -90,6 +88,9 @@
      ],
      "TX-URBANISME": [
       "26"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
      ]
     },
     "exercici": 2025,
@@ -129,10 +130,11 @@
      "OGGIR",
      "TX-RESIDUS",
      "TX-CEMENTIRI",
-     "TX-URBANISME"
+     "TX-URBANISME",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -148,10 +150,6 @@
      "IIVTNU": [
       "4"
      ],
-     "OGGIR": [
-      "4",
-      "25"
-     ],
      "TX-RESIDUS": [
       "9"
      ],
@@ -160,6 +158,9 @@
      ],
      "TX-URBANISME": [
       "26"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
      ]
     },
     "exercici": 2025,
@@ -195,7 +196,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2025,
@@ -231,7 +232,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "exercici": 2025,
@@ -267,7 +268,7 @@
      "TX-GENERAL"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.7,
     "contingut": "anunci",
     "exercici": 2026,
@@ -306,10 +307,11 @@
      "ICIO",
      "OGGIR",
      "TX-RESIDUS",
-     "TX-URBANISME"
+     "TX-URBANISME",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -330,6 +332,9 @@
      ],
      "TX-URBANISME": [
       "26"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
      ]
     },
     "exercici": 2026,
@@ -365,7 +370,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -406,7 +411,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -448,7 +453,7 @@
      "CE"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -497,10 +502,11 @@
      "TX-ACTIVITATS",
      "TX-TAULES",
      "TX-GRUA",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -539,6 +545,9 @@
      ],
      "TX-ESPORTS": [
       "20"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
      ]
     },
     "exercici": 2027,
