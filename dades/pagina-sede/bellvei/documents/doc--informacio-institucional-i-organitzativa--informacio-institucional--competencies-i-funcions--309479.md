@@ -1,0 +1,49 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--309479"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43024"
+titol: "ABRIL 2022"
+url: "https://bellvei.eadministracio.cat/preview-document/a2f73517-c3b9-4a05-bf67-c4292f3bbd38"
+pdf: "https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkL_2u5Gy5UUbnzyF9Hb5aBZWoyWuK8CxsYRVv8xOEPQdn4jX0HruVXx9yDHV4mpIGxBcahb6P1Bdm4H3A-xDMzxyJ0Ak8fOWuSUpixOzoIvtyPwF6a7B3OWmznFDD3xDUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 236
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Bellvei** 
+
+
+# **<u>AGENDA D'ACTES I REUNIONS  ANY 2022</u>** 
+
+abr.-22 
+
+# **DATA HORA ASSUMPTE** 
+
+
+|04/04/22|09:30:00 REUNIÓ EMPRESA DEL MUNICIPI<br>11:00:00 REUNIÓ MESURES PENALS<br>11:30:00 REUNIÓ REGIDORA SONIA<br>17:30:00 REUNIÓ VEÏNA DEL MUNICIPI<br>|
+|---|---|
+|06/04/22|10:00:00 REUNIÓ ENTITAT VEÏNS BARONIA DE MAR<br>11:00:00 REUNIÓ EMPRESA AGBAR<br>19:00:00 REUNIÓ CONSELL D’ALCALDES<br>|
+|07/04/22|16:00:00 REUNIÓ DIPUTACIÓ DE TARRAGONA<br>17:30:00 REUNIÓ ENTITAT BALL DE BASTONS<br>|
+|08/04/22|11:00:00 REUNIÓ SINDICAT TREBALLADORS|
+
+
+      - REUNIÓ TELEMÀTICA MODEL TEXT REFÓS 
+
+   - 12:00:00 URBANISME 
+
+- 11/04/22 10:00:00 REUNIÓ DIRECCIÓ LLAR INFANTS 
+
+- 19/04/22 16:00:00 REUNIÓ BELLVEI NEGRE 20/04/22 11:00:00 PROVA VIBRACIONS C. ARBOÇ 21/04/22 11:00:00 REUNIÓ EMPRESA LEMONIUM 11:30:00 ESQUADRES VALLS REUNIÓ AMB EL SECRETARI I REGIDOR 
+
+- 25/04/22 10:00:00 D’HISENDA 19:00:00 PLE MUNICIPAL REUNIÓ AMB EL CONSORCI D’AIGÜES DE 
+
+- 27/04/22 09:30:00 TARRAGONA 28/04/22 09:30:00 REUNIÓ  INSPECTOR LLAR D’INFANTS SESSIÓ ASPECTES LEGALS VIDEOVIGILÀNCIA 
+
+- 13:30:00 RESIDUS 17:00:00 REUNIÓ ENTITAT GRALLERS DE BELLVEI 
+
+- 29/04/22 10:00:00 CONSTITUCIÓ MESA NEGOCIACIÓ 13:00:00 REUNIÓ DELEGAT TERRITORIAL
+
