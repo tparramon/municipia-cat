@@ -1,0 +1,208 @@
+{
+ "municipi": {
+  "ine": "17086",
+  "nom": "Jonquera",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.lajonquera.cat",
+  "slug_portal": "lajonquera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lajonquera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 5,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-f85f73",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 14, taxa recepció obligatòria de recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPG 213)",
+   "data": "2024-11-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309599.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309599.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309599.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa recepció obligatòria de recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c0cd72",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 14, taxa recepció obligatòria de recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPG 247)",
+   "data": "2024-12-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011420.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011420.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011420.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa recepció obligatòria de recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d10a2c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (BOPG 211)",
+   "data": "2025-11-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109923.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109923.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109923.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2025-48b3c9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPG 245)",
+   "data": "2025-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011883.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011883.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2d8c0a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 4, impost sobre béns immobles (BOPG 214)",
+   "data": "2026-11-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409682.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409682.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409682.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,628 @@
+---
+id: "CVL-2024-eef23f"
+tipus: "convenis-col-laboracio"
+municipi: "08181"
+titol: "Conveni de col·laboració per a l'any 2024 entre l'Ajuntament de la Roca del Vallès i l'Escola La Torreta."
+data: "2024-11-28"
+font:
+  url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1183/2024_5_1183_0.pdf"
+  pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1183/2024_5_1183_0.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 12
+  pagines: 12
+  sha256: "80e342833d66305e"
+  extraccio: "ocr"
+  fitxa: null
+---
+
+<!-- pàgina 1 -->
+
+Ajuntament de la Roca del Vallès
+Carrer de Catalunya, 24
+08430 La Roca del Vallès
+
+Ajuntament de Tel:93 8422016
+ajuntamentQllaroça. cat
+la Roca del Vallès ar
+
+CONVENI DE COL-LABORACIÓ PER A L'ANY 2024
+ENTRE L'AJUNTAMENT DE LA ROCA DEL VALLÈS
+Il L'ESCOLA LA TORRETA
+
+La Roca del Vallès, 28 de novembre de 2024
+REUNITS
+
+D'una part, la Sra. Marta Pujol i Armengol, Alcaldessa de l'Ajuntament de la Roca del
+Vallès, amb domicili a ia Roca del Vallès, carrer Catalunya, núm. 24, NIF P0818000-B,
+actuant en nom i representació d'aquest, exercint les atribucions que li confereix la
+legislació de règim local vigent.
+
+l de l'altra, la Sra Maribel Lupiàfiez Fernàndez, directora de l'escola La Torreta (en
+endavant "l'escola"), amb NIF i domicili al carrer Josep Torelló, 6 — 08430 La
+Roca del Vallès.
+
+Actuen davant meu, Sr. , el secretari accidental de l'Ajuntament
+de la Roca del Vallès, exercint les funcions de fe pública que em venen atribuides per
+l'article 2 i 3 del Reial Decret 128/2018, de 16 de març, del Règim Jurídic de Funcionaris
+d'Administració Local amb Habilitació de Caràcter Nacional.
+
+ANTECEDENTS
+
+1.- Àmbit competencial i motivació: les competències municipals són les atribucions que té
+el municipi en matèria d'educació i són promogudes per imperatiu legal —a Catalunya, per
+la Llei municipal i de règim local i la Llei d'educació.
+
+Segons l'article 286 de la Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local
+(LRBRL) que diu literal "Els municipis poden realitzar activitats complementàries de les
+pròpies d'altres Administracions públiques i, en concret, les relatives a l'educació, la
+cultura, la promoció de la dona, la vivenda, la sanitat i la protecció del medi ambient"
+
+El Decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei municipal
+i de règim local de Catalunya, LCAT 2003/380, a l'article 71 apartat a: "per a a la gestió
+dels seus interessos, el municipi també pot exercir activitats complementàries de les
+pròpies d'altres administracions públiques i, en particular, les relatives a: a) L'educació."
+
+Així mateix, com a desplegament de l'Estatut en matèria educativa tenim la Llei 12/2009,
+del 10 de juliol, d'educació de Catalunya, que dona competències als ajuntaments segons
+els articles 159, 160 i 161.
+
+<!-- pàgina 2 -->
+
+Ajuntament de Tel 93 842 2016
+la Roca del Vallès Eurtamentelaraça cat
+
+Per coresponsabilitat entenem totes aquelles accions endegades des del municipi amb la
+voluntat d'acostar a la ciutadania les polítiques educatives de la Generalitat de Catalunya
+i comporta l'establiment de línies de col-laboració i finançament entre els ens locals i el
+Departament d'Educació per tal de desenvolupar les polítiques educatives del Govern de
+la Generalitat.
+
+Els ajuntaments, per tradició i per voluntat pròpia, han actuat en l'àmbit educatiu malgrat
+que aquesta no sigui una competència transferida a l'Administració local.
+
+L'equip de Govern de l'Ajuntament de la Roca del Vallès té en l'educació una de les seves
+prioritats de govern i per aquest motiu, es posen tots els mitjans adients per garantir que
+els projectes educatius del municipi puguin executar-se en benefici de la comunitat
+educativa i una de les funcions municipals en educació és la gestió de les actuacions
+complementàries a les del Departament d'Educació per reforçar la qualitat de l'educació,
+i, per tant, els projectes liderats per les escoles del municipi són de la incumbència de
+l'Ajuntament i per aquest motiu s'emmarca el citat conveni de col-laboració en la promoció
+de projectes educatius a la comunitat educativa del municipi.
+
+2.- Marc legal: de conformitat amb el que disposa l'article 25.1 de la Llei 7/1985, de 2
+d'abril, reguladora de les bases de règim local, el municipi, per la gestió dels seus
+interessos i en l'àmbit de les seves competències, pot promoure activitats i prestar tots
+aquells serveis públics que contribueixin a satisfer les necessitats i aspiracions de la
+ciutadania o comunitat veinal d'acord amb els termes previstos en el mateix article.
+
+Les subvencions es regulen en la Llei 38/2003, de 17 de novembre, General de
+Subvencions (en endavant LGS), i el seu Reglament de desenvolupament, aprovat pel
+Reial decret 887/2006, de 21 de juliol, (en endavant RLGS) així com als articles 118 a 129
+del Reglament d'Obres Activitats i Serveis dels Ens Locals de Catalunya aprovat pel Decret
+179/1995, de 13 de juny (en endavant ROAS).
+
+El Ple de l'Ajuntament de la Roca del Vallès, en sessió de data 31 de gener de 2019, va
+aprovar inicialment la modificació total de l'Ordenança general reguladora de la concessió
+de subvencions de l'Ajuntament de la Roca del Vallès (en endavant l'Ordenança), la qual
+va ser elevada a definitiva mitjançant la seva publicació integre al Butlletí Oficial de la
+Provincia de Barcelona de data 14 de juny de 2019.
+
+Aquesta Ordenança estableix al seu articie 18 els supòsits que habiliten a concedir
+subvencions, concretant a l'apartat 1b) del citat article la concessió de subvencions pel
+procediment de concessió directe, de conformitat amb allò previst a l'article 22.2 de la Llei
+General de Subvencions.
+
+El Decret legislatiu 2/2003, pel qual s'aprova el text refós de la Llei 8/1987, de 15 d'abril,
+municipal i de règim local de Catalunya, recull en el seu article 240 que els ens locals
+poden atorgar subvencions i ajuts de contingut econòmic d'altra naturalesa a favor
+
+<!-- pàgina 3 -->
+
+Ajuntament de Tel: 93 842 20 16
+p. ajuntamentOllaroca.cat
+la Roca del Vallès http:/Avmn laroca.cat
+
+d'entitats públiques o privades de particulars que facin activitats que complementen o
+supleixen les competències locals.
+
+L'Ajuntament de la Roca del Vallès en l'exercici de les seves competències (art. 47 de la
+Llei 40/2015 d'1 d'octubre, de Règim Jurídic del sector públic) estableix relacions d'ajut,
+suport i cooperació amb les entitats del municipi, i amb aquesta finalitat presta el seu suport
+perquè puguin organitzar activitats d'assistència i ajuts econòmics.
+
+En el cas concret objecte de sol-licitud, es donen les circumstàncies previstes a l'apartat
+b.1) de l'article 18 de l'Ordenança per tal que es pugui procedir a la concessió d'una
+subvenció per concessió directa, per estar consignada en el Pressupost General de
+l'Ajuntament de la Roca del Vallès. El primer paràgraf de l'article 28 LGS habilita a que
+aquestes subvencions s'instrumentin mitjançant conveni i l'article 16 de la Llei 38/2003, de
+17 de novembre, general de subvencions i l'article 65.3 del Reial Decret 887/2006, de 21
+de juliol, pel qual s'aprova el reglament de la Llei 38/2003, estableix el procediment de
+conveni de col-laboració.
+
+Tanmateix s'han de tenir present les normes imperatives previstes a la Llei 40/2015, d'1
+d'octubre, de règim jurídic del sector públic, respecte les relacions de col-laboració entre
+administracions públiques.
+
+8.- Marc econòmic: el Ple de l'Ajuntament de la Roca del Vallès, en sessió extraordinària
+celebrada el dia 27 de febrer de 2024, va adoptar l'acord d'aprovació inicial del Pressupost
+General per a l'exercici de 2024. Durant el termini d'exposició pública no s'ha formulat cap
+reclamació o al-legació, per la qual cosa l'acord d'aprovació inicial esmentat anteriorment
+ha quedat elevat a definitiu, de conformitat amb el que estableix l'article 169.1 del Reial
+decret legislatiu 2/2004, de 5 de març, i de l'acord adoptat pel Ple de l'Ajuntament de la
+Roca del Vallès.
+
+Que en el pressupost general de l'Ajuntament per aquest any 2024, consta l' aplicació
+pressupostària 08-320-48003 ESCOLA LA TORRETA- PROJECTE amb el crèdit màxim
+corresponent de 12.250€
+
+4.- Incoació de l'expedient: en data 31-10-2024, i amb Número de Registre d'Entrada
+ENTRA 2024-13039, la direcció de l'escola va presentar petició per tal que li sigui
+concedida una subvenció nominal per dur a terme els projecte seguents:
+
+En l'expedient consta la providència de la regidora d'Educació indicant que s'iniciin els
+tràmits administratius per a l'atorgament de la subvenció nominal a l'escola per l'exercici
+2024.
+
+Per tot l'exposat, ambdues parts, de comú acord, i reconeixent-se plena capacitat per a
+aquest acte, formalitzen el present conveni, que es regirà pels segúents:
+
+<!-- pàgina 4 -->
+
+Ajuntament de Tel: 93842 20 16
+ajuntamentQlaroca, cat
+la Roca del Vallès rares
+
+ACORDS
+Primer.- OBJECTE
+
+Aquest conveni té per objecte regular el règim derivat del projecte presentat per l'escola
+per a l'exercici 2024.
+
+Així mateix, regular les normes per les quals es regirà l'ajut econòmic, infraestructural i
+organitzatiu, si escau, que l'Ajuntament de la Roca del Vallès proporcionarà a l'escola, per
+tal de portar a terme els projectes presentat per a desenvolupar durant el període que
+s'estipula en el quadre-resum de l'acord segon.
+
+Segon.- COMPROMISOS MUNICIPALS I APORTACIÓ DINERÀRIA
+
+L'Ajuntament de la Roca del Vallès subvenciona els imports seguents dels projectes
+educatius seguents i d'acord amb les memòries presentades i que consten a l'expedient:
+
+PROJECTES SUBVENCIONATS 2024 IMPORT
+ESCOLA LA TORRETA SUBVENCIONAT
+Termini d'execució: de l'1 de gener al 31 de desembre de
+
+2024
+
+Millora i dotació dels espais de treball-aules i passadissos, / 6.316,07€
+zones d'esbarjo interiors i "racons de la calma".
+
+Foment de la cohesió social mitjançant l'organització del —5952,80€
+celebracions i activitats diverses del municipi
+
+Projecte musical Perfeulele 4.000,00€
+Projecte Anem al Teatre 23-24 1.168,63€
+Projecte Cantània 23-24 212,50€
+
+Total, / 12.250,00€
+
+El destí dels imports de cada projecte no podrà alterar-se en cap cas per part del beneficiari
+i cadascun és independent de l'altra, en quan a objecte i import subvencionat i en cap cas
+la manca de justificació d'un projecte podrà ser compensat per un altra.
+
+<!-- pàgina 5 -->
+
+Ajuntament de Tel: 93 842 20 16
+
+la Roca del Vallès P croIaaamn
+
+El pagament de la quantia prevista en aquest conveni es farà efectiu en un pagament únic,
+avançat a la justificació d'aquest conveni, tal i com permet com a situació d'excepció
+l'article 34 de la Llei 38/2003, de 17 de novembre així com l'article 21 de l'Ordenança
+general reguladora de la concessió de subvencions de l'Ajuntament de la Roca del Vallès.
+
+L'abonament es farà mitjançant transferència al compte bancari indicat per l'escola al
+document de sol-licitud de la subvenció.
+
+Tercer.- DESPESES SUBVENCIONABLES I PERÍODE D'EXECUCIÓ
+
+Es consideren despeses subvencionables aquelles que de manera indubtable responguin
+a la naturalesa de l'activitat subvencionada, siguin estrictament necessàries i es portin a
+terme en el termini establert pel present conveni. En tot cas, restaran excloses de l'objecte
+de la subvenció les seguents despeses:
+
+a) Dietes de col-laboradors o socis
+
+b) Nòmines de personal
+
+63) Begudes alcohòliques
+
+d) Begudes i menjars no justificats per l'execució de l'activitat
+
+e) Sancions administratives i penals, així com les despeses de procediments judicials
+B Els impostos indirectes (IVA) quan siguin susceptibles de recuperació o
+compensació i els impostos personals sobre la renda (IRPF)
+
+g) Despeses d'entrades o tiquets de visites culturals o turístiques
+
+h) Les despeses de protocol com rams de flors o altres obsequis a tercers
+
+1) Despeses d'arrendaments d'immobles, de contractació de serveis externs, factures
+de subministraments (aigua, gas, electricitat, telefonia e internet...) i/o d'altres despeses
+que no siguin imprescindibles per a l'execució de l'activitat subvencionada
+
+En cap cas el cost de les despeses justificatives podrà ser superior al valor de mercat.
+L'Ajuntament de la Roca del Vallès podrà comprovar el valor de mercat de les despeses
+subvencionables utilitzant els criteris recollits a l'article 33 de la Ley 38/2003, de 17 de
+noviembre, General de Subvenciones.
+
+Tindrà la consideració de despesa subvencionable aquella que hagi estat efectivament
+pagada per l'escola amb anterioritat a l'acabament del període de vigència d'aquest
+conveni i/o el període d'execució del projecte subvencionat.
+
+L'Ajuntament de la Roca del Vallès no admetrà en cap cas, com a justificants de les
+despeses, aquelles factures d'activitats que hagin estat contractades per l'Ajuntament.
+
+En el cas que els documents presentats com a justificació fossin incorrectes o incomplerts,
+es comunicarà a l'interessat/da la necessitat d'esmenar les anomalies detectades en un
+termini màxim improrrogable de deu dies hàbils, a comptar de l'endemà que sigui notificat,
+amb l'advertiment que de no fer-ho es procedirà a la revocació o a la reducció de la
+subvenció segons correspongui.
+
+<!-- pàgina 6 -->
+
+Ajuntament de Tel:83 842 2016
+ajuntamentOblaroca, cat
+la Roca del Vallès RE
+
+Es considera aquesta subvenció compatible amb l'obtenció d'altres subvencions o ajudes
+per a la mateixa finalitat procedents de qualsevol escola pública o privada, nacional o
+internacional. El beneficiari de la subvenció té l'obligació d'incloure en la documentació
+justificativa una relació de totes els despeses i ingressos corresponents a l'activitat
+subvencionada.
+
+No seran subvencionables les despeses que suposin un cost indirecte, en tant el
+pressupost presentat per l'associació en el moment de la sol-licitud no s'ha contemplat
+aquesta despesa. Si que es podran presentar factures justificatives en relació a despeses
+de menjar, sempre que el projecte reculli com a necessària la despesa d'aliments per
+trobar-se inclosa entre el desenvolupament de les activitats subvencionades.
+
+Les factures justificatives del projecte hauran de correspondre amb dates que es trobin
+incloses dins del període d'execució del projecte.
+
+Quart.- OBLIGACIONS DE L'ESCOLA BENEFICIÀRIA DE LA SUBVENCIÓ
+
+L. L'escola, en virtut del present conveni, accepta la subvenció regulada mitjançant
+
+aquest document i es compromet a executar els projectes subvencionats que son objecte
+d'aquest conveni i que s'executaran duran el període establert seguent:
+
+PROJECTES SUBVENCIONATS 2024 IMPORT
+ESCOLA LA TORRETA SUBVENCIONAT
+Termini d'execució: de l'1 de gener al 31 de desembre de
+
+2024
+
+Millora i dotació dels espais de treball-aules i passadissos, / 6.316,07€
+zones d'esbarjo interiors i "racons de la calma".
+
+Foment de la cohesió social mitjançant l'organització de /—7952,80€
+celebracions i activitats diverses del municipi
+
+Projecte musical Perteulele 4.000,00€
+Projecte Anem al Teatre 23-24 1.168,63€
+Projecte Cantània 23-24 212,50€
+
+Total, / 12.250,00€
+
+<!-- pàgina 7 -->
+
+Ajuntament de Tel: 93 842 20 16
+ajuntamentQliaroca.cat
+la Roca del Vallès inm—é———n
+
+II. L'Ajuntament de la Roca del Vallès no es farà responsable en cap cas de possibles
+incidències, accidents o perjudicis que es puguin produir amb ocasió del desenvolupament
+de les activitats pròpies de l'escola i subvencionades mitjançant el present conveni.
+
+UB L'Ajuntament de la Roca del Vallès no serà en cap cas responsable dels actes o
+actuacions derivades de l'execució del projecte i serà l'escola a qui correspondrà la plena
+responsabilitat com a promotora de les activitats d'acord amb la legislació general i
+tanmateix d'acord amb la normativa específica i, si escau, caldrà demanar els permisos
+corresponents a qui correspongui, per a executar l'acció subvencionable. En cap cap,
+l'atorgament de la subvenció i/o la formalització del conveni eximeix aquesta la tramitació
+dels permisos, llicències i/o autoritzacions per part de les autoritats competents.
+
+IV. S'estableix en el present conveni l'obligació per part de l'escola de reintegrar
+l'import entregar amb la subvenció en el supòsit d'incompliment dels requisits i obligacions
+establertes per a la concessió i la justificació i, en tot cas, en els supòsits regulats en l'article
+37 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, i en els articles 91
+a 93 del Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de
+la Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+
+V. L'escola satisfarà les quotes corresponents a les liquidacions practicades en
+concepte de drets d'autor referents a les activitats que poguessin estar afectades per la
+Llei de Propietat Intel-lectual.
+
+VI. L'escola valorarà i justificarà a l'Ajuntament de la Roca del Vallès les activitats per
+a les quals obté ajut econòmic, i a aquest efecte aportarà la documentació requerida per a
+informar i demostrar-ho.
+
+Cinquè.- JUSTIFICACIÓ ECONÒMICA I TÈCNICA DE LA SUBVENCIÓ REBUDA
+
+TERMINI DE PRESENTACIÓ DE LA JUSTIFICACIÓ: la data màxima per presentar la
+justificació de la subvenció serà, com a màxim, 3 mesos després de la finalització del
+període d'execució dels projectes.
+
+La justificació presentada per l'escola s'adequarà a l'establert a l'Ordenança General
+reguladora de la concessió de subvencions de l'Ajuntament de la Roca del Vallès, i a tot
+allò recollit en el present conveni.
+
+La justificació del compliment de les condicions imposades, o de la consecució dels
+objectius previstos a l'acord de la concessió d'una subvenció, es tramitarà mitjançant la
+presentació de factures i la resta de documents de valor probatori i amb validesa al tràfic
+jurídic mercantil o amb eficàcia administrativa, davant de l'òrgan que determina la
+justificació d'acord amb l'Ordenança municipal i el present conveni.
+
+Els requeriments exigibles respecte els documents de la justificació econòmica seran els
+seguents:
+
+<!-- pàgina 8 -->
+
+Ajuntament de Tel: 93 842 20 16
+ajuntamentOBlaroca.cat
+la Roca del Vallès III
+
+1, Les factures hauran de reunir els requisits expressats al Real Decret 1496/2003,
+de 28 de novembre, pel qual es regula el deure d'expedició i lliurament de factures.
+2. Podran acreditar-se les despeses mitjançant factures electròniques, sempre i quan
+
+aquestes compleixen els requisits exigits per la seva acceptació segons les normes legals
+de l'àmbit tributari.
+
+3. En l'acord de convocatòria es podrà preveure la possibilitat d'establir despeses
+subvencionables en la forma prevista a l'article 31 de la Llei General de Subvencions.
+4. El beneficiari presentarà la memòria justificativa de la subvenció a partir del model
+
+d'imprès establert a l'efecte i disponible al vveb municipal, al qual acompanyarà els
+documents justificants corresponents, tal i com s'exposa a continuació.
+
+Per a cada projecte subvencionat cal presentar:
+
+a) MEMÒRIA JUSTIFICATIVA DETALLADA de la realització de la totalitat del projecte
+o activitat conforme al projecte presentat amb la sol-licitud, amb expressa menció dels
+resultats obtinguts i les possibles desviacions. En cas de serveis, la memòria contindrà, en
+un apartat "annex" que s'entendrà només per aquesta finalitat, la relació nominal de
+persones usuàries del mateix. Aquesta informació serà custodiada per l'Ajuntament,
+d'acord amb la Llei orgànica de protecció de dades de caràcter personal. Aquesta memòria
+de l'activitat contindrà un balanç econòmic de l'activitat subvencionada.
+
+b) EXEMPLARS I/O PROVES GRÀFIQUES JUSTIFICATIVES del material de difusió
+i publicitat dut a terme respecte l'activitat subvencionada, donant compliment a allò que es
+demana en el correlatiu seguent del present conveni. L'incompliment d'aquesta obligació
+de justificació podrà donar lloc a l'anul-lació de la subvenció i al reintegrament de la
+quantitat atorgada.
+
+C) DECLARACIÓ JURADA conforme les actuacions realitzades que han estat
+finançades amb la subvenció, i el seu cost total, amb el desglossament de cada una de les
+despeses en què han incorregut.
+
+d) DOCUMENT AMB EL DETALL DE LA JUSTIFICACIÓ ECONÒMICA: indicant
+específicament la totalitat de l'import del projecte i la part subvencionada que haurà d'estar
+justificat amb factures o d'altres documents acceptat segons els requeriments recollits en
+la present clàusula, el qual haurà de ser per un import igual o superior al cost total de
+l'activitat, i s'haurà d'adequar als conceptes i preus aproximats assenyalats al pressupost
+desglossat que s'hagi acompanyat amb la sol-licitud de la subvenció.
+
+e) ELS ORIGINALS DE LES FACTURES O REBUTS (o documents substitutius), els
+quals hauran de complir amb els requeriments establerts en l'article 6 del Real Decreto
+1619/2012, de 30 de noviembre, por el que se aprueba el Reglamento por el que se
+regulan las obligaciones de facturación. En el cas que l'escola desitgi retirar els originals,
+es farà constar "concepte subvencionat per l'Ajuntament de la Roca i data d'atorgament",
+i se substituiran per fotocòpies compulsades dels originals invalidats.
+
+<!-- pàgina 9 -->
+
+Ajuntament de Tel Sa Br22D IS
+la Roca del Vallès aa RN
+
+ij) LES FACTURES SIMPLIFICADES O TIQUETS DE COMPRA, les quals hauran de
+complir amb els requeriments establerts a l'article del Real Decreto 1619/2012, de 30 de
+noviembre, por el que se aprueba el Reglamento por el que se regulan las obligaciones de
+facturación, i hauran de contenir de forma expressa els conceptes als quals fan referència
+ila seva data.
+
+g) SI ES JUSTIFIQUEN DESPESES DE PERSONAL, els rebuts de nòmina hauran
+de reunir els requisits establerts a l'Ordre Ministerial 27/12/94.
+
+h) SI ES JUSTIFIQUEN HONORARIS DE SERVEIS PROFESSIONALS EXTERNS,
+es justificaran amb les minutes d'honoraris corresponents, que hauran de contenir la
+retenció respecte de l'IRPF, així com la repercussió de l'IVA, si escau.
+
+Aspectes a tenim en compte:
+
+. Només es subvencionaran despeses directes d'aliments si es consideren
+necessàries per a la realització d'alguna activitat vinculada al projecte i s'acredita
+degudament la coincidència de l'àpat amb la data de l'activitat. En cap cas es
+subvencionaran despeses de begudes alcohòliques.
+
+. Caldrà aportar qualsevol altra documentació que a requeriment de l'Ajuntament
+s'estimi oportuna per a la correcta fiscalització de la despesa i així es demani en el
+document de memòria justificativa.
+
+. Totes les justificacions de despeses contindran una declaració de la persona
+beneficiària o de qui el representi, en la que es faci constar que l'IVA suportat i inclòs en
+els documents justificatius no ha estat objecte de deducció.
+
+. L'òrgan competent de l'Ajuntament, a l'hora de valorar la justificació presentada,
+tindrà en consideració la sol-licitud inicial de subvenció, el programa presentat per l'escola
+O persona en el moment d'efectuar la sollicitud, i la congruència dels conceptes de
+despesa presentats com a justificació respecte l'activitat/s que es continguin en el projecte
+indicat en aquesta sol'licitud..
+
+. L'Ajuntament podrà comprovar i reguerir, en qualsevol moment i pels mitjans que
+cregui oportuns, que es justifiqui el destí de les quantitats atorgades en relació amb les
+seves finalitats.
+
+. Els beneficiaris de les subvencions hauran de facilitar lliure accés a la comptabilitat
+de l'escola (llibres i registres comptables) si així ho requereix l'Ajuntament, així com omplir
+els documents annexes recollits a la memòria justificativa de la subvenció.
+
+. La documentació justificativa del projecte presentat se sotmetrà a la valoració dels
+tècnics responsables de les subvencions, els quals emetran un informe de valoració de la
+justificació i de l'execució del projecte pel qual s'ha sol licitat la subvenció.
+
+. En el cas que no es justifiqui degudament l'import de la subvenció en el termini
+estipulat, l'Ajuntament de la Roca del Vallès tramitarà d'ofici la revocació de la subvenció
+atorgada això com el reintegrament del seu import pels procediments legalment establerts.
+
+Sisè.- PUBLICITAT
+
+<!-- pàgina 10 -->
+
+Ajuntament de Tel: 93 842 20 16
+ajuntamentgllaroca. cat
+la Roca del Vallès III
+
+En les activitats del projecte subvencionat mitjançant el present conveni, l'escola farà
+constar de manera visible en els material de difusió i mitjans de publicitat escrita, pàgina
+vveb, xarxes socials o altres elements de difusió, la col-laboració que manté amb
+l'Ajuntament de la Roca del Vallès per el desenvolupament d'aquestes activitats, incloent
+en aquest material de difusió la frase "Amb el suport de l'Ajuntament de la Roca del Vallès",
+així com reproduint amb fidelitat la imatge corporativa municipal vigent (anagrama i nom
+de l'Ajuntament de La Roca del Vallès).
+
+L'incompliment d'aquesta obligació per part de l'escola podrà donar lloc a la revocació de
+la subvenció i a l'inici del procediment de reintegrament de la quantitat atorgada.
+
+Setè.- ENCARREGATS DEL SEGUIMENT
+
+En aplicació d'allò que recull l'article 49.f) de la Ley 40/2015, de 1 de octubre, de Régimen
+Jurídico del Sector Público, els tècnic/s responsables de cada departament de
+l'Ajuntament han de dur a terme el seguiment, vigilància i control de la correcta execució
+del conveni i els drets i obligacions adquirits pels signants.
+
+Aquesta tasca de cada departament estarà tutelada en tot moment pel Regidor/a
+corresponent de cada àrea, i es podrà comptar també amb el suport addicional del Tècnic
+de Participació Ciutadana respecte als dubtes i consultes que puguin aparèixer sobre el
+present conveni les normes legals d'aplicació que el vinculen.
+
+En tot moment la persona responsable del compliment del conveni per part de l'escola
+serà el seu director/a, el qual també serà la persona de contacte que podrà plantejar davant
+l'Ajuntament els dubtes o questions que se li pugin presentar respecte el contingut del
+present conveni.
+
+Vuitè.- VIGÈNCIA
+
+La vigència d'aquest conveni s'iniciarà a partir de la data de la signatura, i tindrà un durada
+que coincidirà amb el període d'execució dels projectes subvencionats.
+
+Les parts del present conveni podran establir els pactes addicionals que siguin necessaris
+per a recollir-hi les condicions d'execució de l'activitat durant l'any que correspongui.
+
+El present conveni es pot rescindir per acord de les parts, o bé a iniciativa d'una de les
+parts amb el motiu del no compliment d'alguna de les obligacions especificades en aquest
+conveni. La voluntat de rescindir el conveni s'haurà de manifestar per escrit i comunicar a
+l'altre part en un termini màxim de deu dies des del moment de la fermesa de la decisió.
+En els casos de resolució del conveni per incompliment, aquesta causa comportarà la
+indemnització dels danys i perjudicis causats, d'acord amb allò que s'estableix a l'article
+51 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+
+El termini per a presentar la justificació dels projectes serà, com a màxim, de 3 mesos a
+partir de la finalització del període d'execució.
+
+<!-- pàgina 11 -->
+
+Ajuntament de Tel: 93842 20 16
+Di ajuntamentQllaroca. cat
+la Roca del Vallès SEAT
+
+Novè.- FORMES D'EXTINCIÓ
+
+Aquest conveni es pot extingir per les causes segúents:
+
+a) per la realització de les activitats incloses al projecte
+
+b) per resolució anticipada per causa d'incompliment de les obligacions i compromisos
+recollits en aquest conveni per part de qualsevol de les parts signatàries
+
+C) per el transcurs del termini de vigència del conveni sense haver-se acordat la
+pròrroga del mateix
+
+d) per acord unànime de tots els signants
+
+e) per decisió judicial declaratòria de la nul-litat del conveni
+
+i) per qualsevol altra causa diferent de les anteriors prevista en el conveni o en altres
+normes legals d'aplicació
+
+Desè.- MODIFICACIÓ DEL CONVENI
+
+El present conveni podrà ser objecte de modificació per acord unànime establert entre
+l'Ajuntament de la Roca del Vallès i l'escola, mitjançant la signatura de les corresponents
+addendes.
+
+Onzè.- DADES PERSONALS I TRANSPARÈNCIA
+
+Les parts signants del present conveni manifesten el seu consentiment per tal que les
+dades personals que hi consten, així com la resta de les especificacions contingudes en
+aquest, puguin ser publicats al Portal de la Transparència de l'Ajuntament de la Roca del
+Vallès.
+
+Dotzè.- PROTECCIÓ DE DADES
+
+Les parts signants del present conveni parts s'obliguen al compliment de tot allò establert
+al Reglamento (UE) 2016/679 del Pariamento Europeo y del Consejo, de 27 de abril de
+2016, relativo a la protección de las personas físicas en la que respecta al tratamiento de
+datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva
+95/46/CE (Reglamento general de protección de datos), essent que tota la informació de
+caràcter personal continguda en el present conveni està subjecta a les disposicions de les
+normes legals vigents en matèria de protecció de dades, i només serà utilitzada amb les
+finalitats previstes per aquest conveni. El tractament de dades és necessari per a
+l'execució d'aquest conveni, en el qual l'interessat és part (article 6.1.c RGPD). La
+normativa estatal d'aplicació és la Ley Orgànica 3/2018, de 5 de diciembre, de Protección
+de Datos Personales y garantía de los derechos digitales.
+
+La política de protecció de dades de l'Ajuntament de la Roca del Vallès es pot consultar al
+vveb municipal al seguent enllaç: http://laroca.cat/altres-continguts/proteccio-de-dades .
+
+Tretzè.- RÈGIM JURÍDIC Il RESOLUCIÓ DE CONTROVÈRSIES
+
+<!-- pàgina 12 -->
+
+Ajuntament de Tel: 93 842 20 16
+la Roca del Vallès —————ln
+
+Totes les questions que puguin sorgir en ordre a la interpretació i execució d'aquest
+conveni seran resoltes per l'Ajuntament de la Roca del Vallès de comú acord amb
+representants de l'escola i en tots els aspectes no contemplats en aquest conveni, les parts
+es declaren sotmeses a la legislació que sigui d'aplicació.
+
+Aquest conveni té caràcter interadministratiu, i ha de complir l'estipulat en el capítol Vi Dels
+convenis de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic, i alhora, al
+instrumentalitzar una subvenció, també ha de complir el que preveuen la Llei 38/2003, de
+17 de novembre, General de Subvencions, i la normativa autonòmica de desplegament
+que, si s'escau, sigui aplicable.
+
+Les parts acorden que, en el cas de ser necessari recavar l'auxili judicial per a resoldre un
+conflicte existent en relació al present conveni, les mateixes es sotmeten a la jurisdicció
+territorial corresponent conforme es regula a l'art. 14 de la Ley 29/1998, de 13 de julio,
+reguladora de la Jurisdicción Contencioso-administrativa.
+
+Els acords, contractes o convenis que cadascuna de les parts pugui formalitzar amb
+tercers durant la vigència d'aquest conveni seran del tot aliens a l'altre i al mateix conveni,
+
+l en prova de conformitat amb el contingut del present conveni, les parts el signen per
+duplicat exemplar i a un sol efecte, així com també el Secretari municipal donant fe de
+l'acte de la signatura, en el lloc i data esmentats a l'encapçalament, entregant una còpia
+al representant de l'escola i una còpia a l'Ajuntament, la qual incorpora a l'expedient n"
+2024-4252.
+
+Sra. Marta Pujol Armergol Sra. Maribel Lupiàfiez Fernàndez
+Alcaldessa Directora Escola La Torreta
+Ajuntament de La Roca del Vallès
+
+Sr.
+Secretari accidental
+Ajuntament de La Roca del Vallès
