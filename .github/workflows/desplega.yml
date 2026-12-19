@@ -152,6 +152,13 @@ jobs:
             echo "::warning::La cau no portava l'índex global de la cerca."
           fi
 
+      # Una cau d'abans de la issue #60 porta l'índex global amb un fitxer per
+      # porció (unes 5.000) i el desplegament passaria del topall de fitxers.
+      # Això el posa en paquets en uns segons; si ja hi és, no fa res.
+      - name: Empaqueta les porcions de la cerca global
+        if: steps.fresc.outputs.salta != 'si'
+        run: node scripts/empaqueta-porcions.mjs
+
       - name: Build
         if: steps.fresc.outputs.salta != 'si'
         run: npm run build
