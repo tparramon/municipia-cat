@@ -1,0 +1,31 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5c36de"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43055"
+titol: "AGENDA ALCADLE MES DE MARÇ"
+url: "https://falset.eadministracio.cat/preview-document/93a5ba5c-25cd-4e83-a3c8-f83fa2d1e09b"
+pdf: "https://falset.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJphkdSV8RZpTmFlDg8tCPX0PjsOSzxnEqtJBozMvcyfxprlyXEmbKS292sYMDSWxeWxBcahb6P1Bdm4H3A-xDMx2q9DVUuQmNU326qzlb2cfjLdQNh7l_Ghz45qG33D9S9h17ddfua6U6mEBIh4woEM.pdf"
+pagines: 1
+paraules: 290
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>AGENDA D’ACTES DE L’ALCALDE CARLOS BRULL FORNT, MES DE MARÇ</u>** 
+
+
+|DILLUNS|DIMARTS|DIMECRES|DIJOUS|DIVENDRES|DISSABTE|DIUMENGE|
+|---|---|---|---|---|---|---|
+|||||1|2|3|
+|4|5|6|7|8|9|10|
+|9.00 H COMPANYIA PRESTA SERVEI TELEFONIA<br>I INTERNET AJUNTAMENT|||9.00 H PRIORAT<br>ENOTURISME|9.30 H DIRECTORA<br>INCAVI<br>14.30 H DEPARTAMENT<br>URBANISME|19.00 H<br>INAUGURA<br>CIÓ<br>CAMPUS<br>EXTENS||
+|11|12|13|14|15|16|17|
+|9.30 H VI NOVELL<br>11.00 H ENGINYERIA<br>12.30 H VEÍ FALSET<br>13.30 H SERVEI D’OCUPACIÓ DE CATALUNYA<br>18.00 H REUNIÓ DE GRUP|18.00 H JUNTA DE<br>GOVERN LOCAL|9.00 H SECRETARIA DE MOBILITAT I<br>INFRAESTRUCTURES DE LA GENERALITAT<br>10.30 H RESPONSABLE DISSENY FIRA DEL<br>VI<br>13.00  H CONSORCI DE RESIDUS|||||
+|18|19|20|21|22|23|24|
+|9.00 H DIRECTORA D’ECONOMIA<br>11.00 H SERVEI D’OCUPACIÓ DE CATALUNYA<br>12.30 H UNIÓ DE PAGESOS<br>16.30 H IRMU<br>18.00 H REUNIÓ DE GRUP||12.00 H VISITA BARRANC DE LA VILA<br>13.00 H DEPARTAMENT D’URBANISME<br>18.00 H COLLA GEGANTERA DE FALSET<br>19.00 H DO MONTSANT|||||
+|25|26|27|28|29|30|31|
+|9.30 H CAMBRA DE COMERÇ DE REUS<br>12.00 H ÀREA DE MOBILITAT I SEGURETAT<br>18.00 H REUNIÓ DE GRUP|18.00 H JUNTA DE<br>GOVERN LOCAL|9.15 H TOURISLAB<br>10.00 H REUNIÓ RESPONSABLES<br>SUBVENCIÓ ACD SABORS<br>11.00 H ÀREA D’HISENDA|9.30 H RESPONSABLE<br>DISSENY FIRA DEL VI|**FESTIU**|||
+

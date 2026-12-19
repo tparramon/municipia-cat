@@ -284,21 +284,21 @@
  "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
-  "total": 353,
+  "total": 409,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 353,
-  "documents_text": 280,
+  "documents": 409,
+  "documents_text": 321,
   "sense_text": 1,
   "errors": 3,
-  "paraules": 2267717,
+  "paraules": 2720783,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 5109
+  "pagines_pdf": 6129
  },
  "documents": [
   {
@@ -340,6 +340,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b3b14e.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f9bfc",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25051",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c033ac75-782f-442a-80ba-08f252d74dea",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6215a323-f996-4c25-af15-74286bb1e38a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 317,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2db5f3939def8e7b5e04eb97907656f7e1caa737f9939d49159b44e81c84efb8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f9bfc.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d81bb",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -359,23 +378,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d81bb.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f9bfc",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c3795",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25051",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c033ac75-782f-442a-80ba-08f252d74dea",
+   "titol": "ACTA PATRONAT 2023-0001 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c6e971e1-8334-4055-8afa-fa4835db36ed",
    "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6215a323-f996-4c25-af15-74286bb1e38a/",
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d40a39b9-1a32-4ca6-850c-73af2df57715/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 317,
-   "pagines": 2,
+   "paraules": 1548,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "2db5f3939def8e7b5e04eb97907656f7e1caa737f9939d49159b44e81c84efb8",
+   "sha256": "3c16213648259a727ac1778c367031b22d7dd92bc23fc707c139c31538074daa",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f9bfc.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c3795.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d342e9",
@@ -644,25 +663,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bcc0e9.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--28c046",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25051",
-   "titol": "ACTA PATRONAT 2026-0001 [Esborrany d&#039;acta] (Anul·lat)",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/5a30deed-6026-42f9-84c7-a19fdcd255dc",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d40a39b9-1a32-4ca6-850c-73af2df57715/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 22980,
-   "pagines": 60,
-   "extraccio": "text-natiu",
-   "sha256": "fe9e50a6faa08a13cde67c0001fc3788876d9970e3fe293d7251faa20f2a72a1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--28c046.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9c7a7b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -680,6 +680,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9c7a7b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--28c046",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25051",
+   "titol": "ACTA PATRONAT 2026-0001 [Esborrany d&#039;acta] (Anul·lat)",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/5a30deed-6026-42f9-84c7-a19fdcd255dc",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d40a39b9-1a32-4ca6-850c-73af2df57715/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 22980,
+   "pagines": 60,
+   "extraccio": "text-natiu",
+   "sha256": "fe9e50a6faa08a13cde67c0001fc3788876d9970e3fe293d7251faa20f2a72a1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--28c046.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c222a7",
@@ -883,36 +902,13 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 1.- REGULADORA DE L’IMPOST SOBRE BÉNS IMMOBLES"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--495be0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25051",
-   "titol": "ORDENANÇA FISCAL NÚM. 2.- IMPOST SOBRE ACTIVITATS ECONÒMIQUES",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/13a6555a-55c8-4b5d-a0a8-e1e3fd027f5b",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/0b62f48e-d249-4c0b-8710-571cf9d03abb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3927,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "dce555f9ecc318f9be54a95954ca3a64bd10e3abfc0459bc4fbd801c3a6584ce",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--495be0.md",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0,
-    "detall": "ORDENANÇA FISCAL NÚM. 2.- IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
    }
   },
   {
@@ -941,6 +937,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 3.- REGULADORA DE L’IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
    }
   },
@@ -968,7 +970,13 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 1,
-    "confianca": 1.0
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    }
    }
   },
   {
@@ -996,6 +1004,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 5.- REGULADORA DE L'IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
@@ -1024,6 +1038,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 6.- REGULADORA DE LA TAXA PER L'EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS I REALITZACIÓ D'ACTIVITATS JURÍDIC I ADMINISTRATIVES DE COMPETÈNCIA MUNICIPAL"
    }
   },
@@ -1053,6 +1073,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 7 .- REGULADORA DE LA TAXA PER LES LLICENCIES RELATIVES A AUTOTAXIS i ALTRES VEHICLES DE LLOGUER"
    }
   },
@@ -1081,6 +1107,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 8.- REGULADORA DE LA TAXA PER LLICÈNCIES URBANÍSTIQUES"
    }
   },
@@ -1110,6 +1142,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 9 .- REGULADORA DE LA TAXA PER LLICÈNCIA D'OBERTURA D'ESTABLIMENTS"
    }
   },
@@ -1138,6 +1176,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM.10.- REGULADORA DE LES TAXES DEL CEMENTIRI MUNICIPAL"
    }
   },
@@ -1167,6 +1211,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 11 .- REGULADORA DE LA TAXA PER CLAVEGUERAM"
    }
   },
@@ -1195,6 +1245,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 12.- REGULADORA DE LA TAXA PER RECOLLIDA D'ESCOMBRARIES"
    }
   },
@@ -1224,6 +1280,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 13 .- REGULADORA DE LA TAXA PER L’ÚS DE LA SALA DE VETLLA I SALA POLIVALENT DEL TANATORI MUNICIPAL DE BELLVER DE CERDANYA"
    }
   },
@@ -1253,6 +1315,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 14 .- REGULADORA DE LA TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O DE FORMA ABUSIVA A LA VIA PUBLICA."
    }
   },
@@ -1282,6 +1350,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "15"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 15 .-GENERAL REGULADORA DELS PREUS PÚBLICS I ANNEXOS RELATIUS A LES TARIFES DELS PREUS IMPOSATS"
    }
   },
@@ -1312,6 +1386,15 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ],
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 17 .- REGULADORA DE LA TAXA PER LA INSTAL·LACIÓ DE QUIOSCOS EN LA VIA PUBLICA"
    }
   },
@@ -1341,6 +1424,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "18"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 18 .- REGULADORA DE LA TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RUNES, TANQUES, PUNTALS, BASTIDES, GRUES I ALTRES INSTAL·LACIONS ANÀLOGUES."
    }
   },
@@ -1370,6 +1459,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "19"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 19 .- REGULADORA DE LA TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB TAULES, CADIRES, TRIBUNES, TAULELLS I ALTRES ELEMENTS SIMILARS AMB FINALITAT LUCRATIVA"
    }
   },
@@ -1401,6 +1496,18 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "20"
+     ],
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 20.- REGULADORA DE LA TAXA PER PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS SITUATS EN TERRENYS D’US PÚBLIC I INDÚSTRIES DEL CARRER I AMBULANTS I RODATGES CINEMATOGRÀFICS I ACTIVITATS ESPORTIVES"
    }
   },
@@ -1430,6 +1537,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "21"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM. 21.- REGULADORA DE LATAXA PER LES ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES I LES RESERVES DE VIA PUBLICA PER A APARCAMENT, CARREGA I DESCARREGA DE MERCADERIES DE QUALSEVOL MENA"
    }
   },
@@ -1516,6 +1629,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "35"
+     ]
+    },
     "detall": "ORDENANÇA REGULADORA DE PREUS PÚBLICS PER LA PRESTACIÓ DEL SERVEI DE RECÀRREGA DE VEHICLES ELÈCTRICS ALS PUNTS DE RECÀRREGA DE TITULARITAT MUNICIPAL"
    }
   },
@@ -2685,23 +2804,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d8fbc9.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c3795",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c39aa1",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "25051",
-   "titol": "ACTA PATRONAT 2023-0001 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c6e971e1-8334-4055-8afa-fa4835db36ed",
+   "titol": "PUBLICACIÓ ANUNCI DIARI SEGRE - SUSPENSIÓ LO - 0501catala",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/8ab75d07-a4d9-4b4b-aa7a-a4a69d9c9c42",
    "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d40a39b9-1a32-4ca6-850c-73af2df57715/",
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/f10fc420-1cfe-47fb-b155-9c46db836665/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1548,
-   "pagines": 5,
+   "paraules": 1167,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "3c16213648259a727ac1778c367031b22d7dd92bc23fc707c139c31538074daa",
+   "sha256": "b9de811f5e194b7f5f9320785006f45f337d100fd9ecf1fcf5b78b4768b6a6da",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c3795.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c39aa1.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--46fc88",
@@ -3163,9 +3282,15 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "3.- ANUNCI CONSULTA PÚBLICA PRÈVIA"
    }
   },
@@ -3194,6 +3319,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ PROVISIONAL PLUSVÀLUA"
    }
@@ -3218,12 +3344,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81091b.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Certificat d'acord"
    }
   },
@@ -3250,6 +3381,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 27.- 892 -10.02.2026"
    }
@@ -3279,6 +3411,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true
    }
@@ -3306,6 +3444,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 61.- 2324 -30.03.2026"
    }
@@ -3332,9 +3471,15 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "22"
+     ]
+    },
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA DEL SERVEI PÚBLIC D’ABASTAMENT D’AIGUA."
    }
   },
@@ -3360,9 +3505,15 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "detall": "INFORME DE SECRETARIA 2025-0406 [5.- INFORME DE SECRETARIA SOBRE LA CONSULTA PÚBLICA PRÈVIA DE L'ORDENANÇA]"
    }
@@ -3390,6 +3541,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026
    }
   },
@@ -3418,6 +3570,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA PRÈVIA A LA MODIFICACIÓ DE L’ORDENANÇA REGULADORA DE LA TAXA PER LA UTILITZACIÓ D’ESPAIS D’EQUIPAMENTS I EDIFICIS MUNICIPALS"
@@ -3445,9 +3603,15 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "exercici": 2025,
     "detall": "INFORME DE SECRETARIA 2025-0409 [5.- Informe de secretaria sobre la consulta pública prèvia de l'Ordenança Fiscal]"
    }
@@ -3472,11 +3636,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af24b6.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ PROVISIONAL TAXA UTILITZACIÓ D'ESPAIS"
    }
@@ -3501,12 +3671,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--556e7f.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "detall": "Certificat d'acord"
    }
   },
@@ -3533,6 +3708,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026
    }
   },
@@ -3556,12 +3732,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85d958.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
     "fase": "definitiva",
     "detall": "ANUNCI DE L APROVACIÓ DEFINITIVA"
    }
@@ -3591,6 +3772,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA PRÈVIA A LA MODIFICACIÓ DE L'ORDENANÇA REGULADORA DEL CEMENTIRI MUNICIPAL"
@@ -3618,9 +3805,15 @@
     "codis": [
      "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "detall": "5.- INFORME DE SECRETARIA SOBRE LA CONSULTA PÚBLICA PRÈVIA DE L'ORDENANÇA"
    }
   },
@@ -3643,13 +3836,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d9f5b.md",
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI",
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-text",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Certificat d'acord"
    }
   },
@@ -3678,6 +3869,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ PROVISIONAL ORDENANÇA CEMENTIRI"
    }
@@ -3705,6 +3902,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026
    }
   },
@@ -3733,6 +3931,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "11.- ANUNCI DE L’APROVACIÓ DEFINITIVA DE LA MODIFICACIÓ L’ORDENANÇA FISCAL NÚMERO 10, REGULADORA DE LES TAXES DEL CEMENTIRI MUNICIPAL."
@@ -3761,6 +3965,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 57.- 2195 -23.04.2026"
    }
@@ -3919,12 +4124,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f0beb.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "26"
+     ]
+    },
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA"
    }
   },
@@ -3950,9 +4160,15 @@
     "codis": [
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "26"
+     ]
+    },
     "exercici": 2026,
     "detall": "CERTIFICAT 2026-0028 [5.- CERTIFICAT DE SECRETARIA DE LES AL·LEGACIONS PRESENTADES]"
    }
@@ -3976,12 +4192,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4824f.md",
    "classificacio": {
-    "codis": [
-     "PP-ESPORTS"
-    ],
-    "metode": "regla-text",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.0,
+    "contingut": "resum",
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA"
    }
   },
@@ -4010,6 +4225,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Anunci sobre la consulta pública prèvia a la modificació de l’ordenança fiscal núm. 31, reguladora del preu públic per a la prestació de serveis a la piscina municipal"
@@ -4040,6 +4256,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "detall": "Aprovació inicial de la modificació ORDENANÇA FISCAL NÚM. 31, REGULADORA DEL PREU PÚBLIC PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL de Bellver de Cerdanya"
@@ -4064,12 +4281,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ac8a1.md",
    "classificacio": {
-    "codis": [
-     "PP-ESPORTS"
-    ],
-    "metode": "regla-text",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.0,
+    "contingut": "base",
     "detall": "Certificat d'acord"
    }
   },
@@ -4096,9 +4312,10 @@
     "codis": [
      "PP-ESPORTS"
     ],
-    "metode": "regla-text",
+    "metode": "regla-cos",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "exercici": 2026,
     "detall": "BOP 98-4201-26.05.2026"
    }
@@ -4126,6 +4343,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2026,
     "detall": "BOP 163-7243-26.08.2026"
    }
@@ -4152,9 +4370,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ INICIAL"
    }
@@ -4182,6 +4406,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci BOP"
    }
   },
@@ -4207,9 +4432,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ INICIAL_1047"
    }
@@ -4237,6 +4468,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci BOP"
    }
   },
@@ -4262,9 +4494,15 @@
     "codis": [
      "TX-RESIDUS"
     ],
-    "metode": "regla-text",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "fase": "inicial",
     "detall": "ANUNCI D'APROVACIÓ INICIAL_1039"
    }
@@ -4292,6 +4530,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Anunci BOP"
    }
   },
@@ -6409,91 +6648,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ec74dd.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--365640",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "25051",
-   "titol": "ANNEX III",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/fb91f49b-cade-4502-afbe-815ead6a0c65",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6fae16d7-9fe3-4f25-9127-590e6ddd0337/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--2fea3d",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "25051",
-   "titol": "ANNEX I.- SOL·LICITUD DE L&#039;INTERESSAT",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/48664d58-9b7e-4fcd-a0c4-d35fbd8d743a",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6fae16d7-9fe3-4f25-9127-590e6ddd0337/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--254930",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "25051",
-   "titol": "ANNEX II.- ACREDITACIÓ DELS REQUISITS",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f9990e5b-65b7-42f7-8fe2-3d08b0b3ee83",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6fae16d7-9fe3-4f25-9127-590e6ddd0337/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--590f0b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--200c58",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25051",
-   "titol": "J-2022-05-17 (09)",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c957f138-cfbb-4554-9e29-6c9e8753427a",
+   "titol": "JGL.2024.2.- Acta de la Junta de Govern Local del dia 22 de gener de 2024",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/a28d9ee8-31a3-4fd2-8591-5fca85a0635d",
    "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/b842f879-7a4c-4b84-b095-408ab8d119c9/",
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/090c0a8f-8b58-4c42-98e3-147699f93ece/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 0,
-   "pagines": 43,
-   "extraccio": "text-natiu",
-   "sha256": "88607f9aae523b46b5489c786f61f8fe3638bfc52272f22aca5108ac1116a290",
+   "paraules": 14659,
+   "pagines": 36,
+   "extraccio": "ocr",
+   "sha256": "373aa5ba73daefaf627e95c2c09b45a81b28c8b05e07efeeff964a72e94576fb",
    "format": "pdf",
-   "avisos": "Document gran (43 pàgines, plànols o imatges): 43 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c39aa1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25051",
-   "titol": "PUBLICACIÓ ANUNCI DIARI SEGRE - SUSPENSIÓ LO - 0501catala",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/8ab75d07-a4d9-4b4b-aa7a-a4a69d9c9c42",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/f10fc420-1cfe-47fb-b155-9c46db836665/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1167,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b9de811f5e194b7f5f9320785006f45f337d100fd9ecf1fcf5b78b4768b6a6da",
-   "format": "pdf",
+   "avisos": "36 de 36 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c39aa1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--200c58.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a526a8",
@@ -6649,24 +6821,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4eeb6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--200c58",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7ac001",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25051",
-   "titol": "JGL.2024.2.- Acta de la Junta de Govern Local del dia 22 de gener de 2024",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/a28d9ee8-31a3-4fd2-8591-5fca85a0635d",
+   "titol": "ACTA DE JUNTA DE GOVERN 2024-0011",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/21feb597-eb78-4212-b7ec-477c986a5e21",
    "data": null,
    "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/090c0a8f-8b58-4c42-98e3-147699f93ece/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 14659,
-   "pagines": 36,
+   "paraules": 11590,
+   "pagines": 26,
    "extraccio": "ocr",
-   "sha256": "373aa5ba73daefaf627e95c2c09b45a81b28c8b05e07efeeff964a72e94576fb",
+   "sha256": "c3a72227e8bbecb7c6a3c55e21180c89f580918a262bf8de66160d40eb117c50",
    "format": "pdf",
-   "avisos": "36 de 36 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "26 de 26 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--200c58.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7ac001.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--83d80f",
@@ -6802,26 +6974,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--985502.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7ac001",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2024-0011",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/21feb597-eb78-4212-b7ec-477c986a5e21",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/090c0a8f-8b58-4c42-98e3-147699f93ece/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 11590,
-   "pagines": 26,
-   "extraccio": "ocr",
-   "sha256": "c3a72227e8bbecb7c6a3c55e21180c89f580918a262bf8de66160d40eb117c50",
-   "format": "pdf",
-   "avisos": "26 de 26 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7ac001.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--54b6de",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6879,25 +7031,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--df8f8d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d31658",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2025-0003 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/ac620538-f28a-4184-ba71-52cbf66a3a26",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6694,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "9237d02ff53ca3b85a4a252cb34b5da31e6e4f1d369e5f2a66b0948b2d7c04e0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d31658.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f92338",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6917,23 +7050,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f92338.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--28d73b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d31658",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2025-0005 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/a3f34e71-8c63-44f0-96de-5436edd585ec",
+   "titol": "ACTA DE JUNTA DE GOVERN 2025-0003 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/ac620538-f28a-4184-ba71-52cbf66a3a26",
    "data": null,
    "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 8778,
-   "pagines": 25,
+   "paraules": 6694,
+   "pagines": 21,
    "extraccio": "text-natiu",
-   "sha256": "e179f0f746d5fc48b3bfff43a2103819e51f2ffb17362c9654658983353694d5",
+   "sha256": "9237d02ff53ca3b85a4a252cb34b5da31e6e4f1d369e5f2a66b0948b2d7c04e0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--28d73b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d31658.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8e4612",
@@ -6955,6 +7088,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8e4612.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--28d73b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2025-0005 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/a3f34e71-8c63-44f0-96de-5436edd585ec",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8778,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "e179f0f746d5fc48b3bfff43a2103819e51f2ffb17362c9654658983353694d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--28d73b.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b10d3f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6972,25 +7124,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b10d3f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c8424",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2025-0008 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/8668ae71-c24a-4628-95d7-0464412ccf75",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 10584,
-   "pagines": 26,
-   "extraccio": "text-natiu",
-   "sha256": "49da6dac7641ae884c713af1ff83bed02e2fd845a0760e7d150b33696cfc465c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c8424.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51af33",
@@ -7012,6 +7145,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51af33.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c8424",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2025-0008 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/8668ae71-c24a-4628-95d7-0464412ccf75",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 10584,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "49da6dac7641ae884c713af1ff83bed02e2fd845a0760e7d150b33696cfc465c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c8424.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12e58a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7031,25 +7183,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12e58a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98522e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2025-0012 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/3b1b9846-3ad9-4544-86ae-682140787558",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2493,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "f2912fbfb6efd5371d288ef6ad5143a168effab0d595a979021ee76a266f92fb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98522e.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ae63e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7067,6 +7200,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ae63e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98522e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2025-0012 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/3b1b9846-3ad9-4544-86ae-682140787558",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2493,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "f2912fbfb6efd5371d288ef6ad5143a168effab0d595a979021ee76a266f92fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98522e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--60eec2",
@@ -7126,6 +7278,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--13f745.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd294b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2025-0016 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/8d131a21-6172-4d09-b292-f40d8f57d5f8",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 13296,
+   "pagines": 35,
+   "extraccio": "text-natiu",
+   "sha256": "6e9c45fba06190cfe0f10cfade75b67920700b428ae945c2f7f6b5aa003721e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd294b.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--234434",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7164,25 +7335,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--289174.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd294b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2025-0016 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/8d131a21-6172-4d09-b292-f40d8f57d5f8",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 13296,
-   "pagines": 35,
-   "extraccio": "text-natiu",
-   "sha256": "6e9c45fba06190cfe0f10cfade75b67920700b428ae945c2f7f6b5aa003721e8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd294b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f125b5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7219,6 +7371,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--13b66d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2f0e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2025-0021 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f924a980-9431-4041-b58a-0cb5fb83f6a8",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9568,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "a60e4fb10fd24027c59e52b31aeb48b6819bed7587a8f16ac8c99cfad98ae52f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2f0e0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7ac497",
@@ -7392,23 +7563,23 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d1dc5e)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2f0e0",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1a757c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2025-0021 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f924a980-9431-4041-b58a-0cb5fb83f6a8",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0010 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/88ff5ca2-92f9-450a-ad6e-f7eaa4c37ca2",
    "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/56a451ca-41e6-4636-9dcf-6a50ddaca1f3/",
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/01b719c5-cf08-4a85-b32b-35bb878079a7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 9568,
-   "pagines": 25,
+   "paraules": 10430,
+   "pagines": 29,
    "extraccio": "text-natiu",
-   "sha256": "a60e4fb10fd24027c59e52b31aeb48b6819bed7587a8f16ac8c99cfad98ae52f",
+   "sha256": "44ae1bdcb518ddad9fe27ca6af27d0e74767161afcafa44db88ee910181ce869",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2f0e0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1a757c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6cf53f",
@@ -7525,25 +7696,6 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d8f53)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1a757c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25051",
-   "titol": "ACTA DE JUNTA DE GOVERN 2026-0010 [Esborrany d&#039;acta]",
-   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/88ff5ca2-92f9-450a-ad6e-f7eaa4c37ca2",
-   "data": null,
-   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/01b719c5-cf08-4a85-b32b-35bb878079a7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 10430,
-   "pagines": 29,
-   "extraccio": "text-natiu",
-   "sha256": "44ae1bdcb518ddad9fe27ca6af27d0e74767161afcafa44db88ee910181ce869",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1a757c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--022d41",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7562,10 +7714,1562 @@
    "avisos": "30 de 30 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--022d41.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--365640",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "25051",
+   "titol": "ANNEX III",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/fb91f49b-cade-4502-afbe-815ead6a0c65",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6fae16d7-9fe3-4f25-9127-590e6ddd0337/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--2fea3d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "25051",
+   "titol": "ANNEX I.- SOL·LICITUD DE L&#039;INTERESSAT",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/48664d58-9b7e-4fcd-a0c4-d35fbd8d743a",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6fae16d7-9fe3-4f25-9127-590e6ddd0337/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--254930",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "25051",
+   "titol": "ANNEX II.- ACREDITACIÓ DELS REQUISITS",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f9990e5b-65b7-42f7-8fe2-3d08b0b3ee83",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6fae16d7-9fe3-4f25-9127-590e6ddd0337/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--590f0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "J-2022-05-17 (09)",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c957f138-cfbb-4554-9e29-6c9e8753427a",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/b842f879-7a4c-4b84-b095-408ab8d119c9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "88607f9aae523b46b5489c786f61f8fe3638bfc52272f22aca5108ac1116a290",
+   "format": "pdf",
+   "avisos": "Document gran (43 pàgines, plànols o imatges): 43 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--495be0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ORDENANÇA FISCAL NÚM. 2.- IMPOST SOBRE ACTIVITATS ECONÒMIQUES",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/13a6555a-55c8-4b5d-a0a8-e1e3fd027f5b",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/0b62f48e-d249-4c0b-8710-571cf9d03abb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3927,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "dce555f9ecc318f9be54a95954ca3a64bd10e3abfc0459bc4fbd801c3a6584ce",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--495be0.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "ORDENANÇA FISCAL NÚM. 2.- IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--23a31a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0020 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/054def1a-e1f9-4a1b-92ef-8fff777773da",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a22ba7",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6322,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "965fa885da6dbfa3f7334583577f906c0b572a54b30d5d8363be2fff795dfa73",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a22ba7)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1c6a66",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0021 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f23b18d9-a4f5-4fb9-b567-32006b9081ca",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--958294",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12746,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "beb15a35a22e6fb096f6b09aabacb910078bf564322481026dd744e5ac171e37",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--958294)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e2a43c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0022 [Esborrany d&#039;acta]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/e22990ca-68bc-40d6-a4b0-e834551efad4",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--13a42c",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 22352,
+   "pagines": 61,
+   "extraccio": "text-natiu",
+   "sha256": "5c2b8fef3b6ddc65d3a93a4d939f10d15f1d6fa73f5bbc5b3f24c9678cf49d77",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--13a42c)."
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--971c7a",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25051",
+   "titol": "22-7180-DOC 2. PLÀNOLS_signat",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/bc16dc5f-f155-493b-b65b-f9dd27516234",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/4493cdda-4f9e-4c72-9fab-75291a3c4f5e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 44576,
+   "pagines": 66,
+   "extraccio": "text-natiu",
+   "sha256": "f5041299e87b8d4301a0c1c01725b46250e6d2bc0af8bc39eb9016a20c348162",
+   "format": "pdf",
+   "avisos": "Document gran (66 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--971c7a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--833257",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25051",
+   "titol": "22-7180-DOC 4. PRESSUPOST_signat",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/649415c7-dbe5-46e6-8efe-80cb9a6275ba",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/4493cdda-4f9e-4c72-9fab-75291a3c4f5e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 34720,
+   "pagines": 73,
+   "extraccio": "mixt",
+   "sha256": "6af3d97408eb63ac02b5a787c355d9d020f4aa5311e8b6dd1314536e0fd51c67",
+   "format": "pdf",
+   "avisos": "5 de 73 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--833257.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--7266da",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25051",
+   "titol": "22-7180 ANNEX 2 -CÀLCUL ESTRUCTURAL MURS_signat",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/ab042424-9326-40d3-8bed-2e7cef428c3b",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/4493cdda-4f9e-4c72-9fab-75291a3c4f5e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 10966,
+   "pagines": 37,
+   "extraccio": "text-natiu",
+   "sha256": "458010cddf7a83748e93f006bd16b2a2af675ae4db6d50b10e29531a9403d3e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--7266da.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--5f8551",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25051",
+   "titol": "22-7180-DOC 1. Memoria_signat",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/81ebf7e1-301f-4ae2-b657-91161e520bc3",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/4493cdda-4f9e-4c72-9fab-75291a3c4f5e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 14305,
+   "pagines": 91,
+   "extraccio": "text-natiu",
+   "sha256": "c757f19caed695e129542b2f46bbad95e83c42963811ae9bfd5c114dfacda6d0",
+   "format": "pdf",
+   "avisos": "Document gran (91 pàgines, plànols o imatges): 2 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--5f8551.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--363480",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25051",
+   "titol": "22-7180-DOC 3. PLEC DE CONDICIONS_signat",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/6dc4731e-cb12-470d-a825-a6a0e5faf174",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/4493cdda-4f9e-4c72-9fab-75291a3c4f5e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 105646,
+   "pagines": 233,
+   "extraccio": "text-natiu",
+   "sha256": "89a1f2ece6468a771c52fa690a4613eac59a939e1ea3352aee074645873cc482",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--363480.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--e49b9c",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25051",
+   "titol": "ANUNCI DIARI SEGRE",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/1fdfdf44-4120-4ab8-8e2e-946cc3e1ed4c",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/4493cdda-4f9e-4c72-9fab-75291a3c4f5e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 654,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c243f758105a6989325c020c6d98678121124403e3858166c171f3be008d0caf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--e49b9c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cace96",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25051",
+   "titol": "20250423_PEU_MISSERPI_AVANC_sign_LOPD",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/b1f43703-4516-4936-a693-f38e82b4ef7b",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/123b06b0-cbf1-4186-afed-749d3b094063/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8165,
+   "pagines": 54,
+   "extraccio": "mixt",
+   "sha256": "f5eb767ff91bb5529671795834a78461bee7619124724d5ab300662747696e1b",
+   "format": "pdf",
+   "avisos": "6 de 54 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cace96.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e1fb3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "CERTIFICAT 2024-0149 [Certificat d&#039;acord]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/7b8b6bc2-e6fd-4dc2-9b41-aceaef788895",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6b106c74-6cea-4fe5-aee1-eeb79628c656/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 832,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "918c55836830c8831cd0bfb9f5bfb8acb62782c9604438abd5e6ed3f3f8d1a0f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e1fb3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2024,
+    "detall": "CERTIFICAT 2024-0149 [Certificat d'acord]"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e716a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "7.-ANUNCI D&#039;APROVACIÓ INICIAL",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/012b1e18-9850-4bc9-9897-69925b14beab",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6b106c74-6cea-4fe5-aee1-eeb79628c656/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 394,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a03564f25de795bb5d73348b4f6d4af8b4b320f9d66becd5a21f7e10ec7ffc9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e716a3.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "fase": "inicial",
+    "detall": "7.-ANUNCI D'APROVACIÓ INICIAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97ab3f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "BOP 217 de 11.11.2024",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/6bd5bfc7-4e14-40a2-a057-d0e9665ee63a",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d60dac",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 410,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "76896faeac27c043a1af2437a14ae7cc18e2c53f8dd2d9f97e2342c894c4861a",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d60dac).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2024,
+    "detall": "BOP 217 de 11.11.2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9893b9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "DOGC 9288.- 12.11.24",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/9ed0bf48-57af-4b48-b3b0-af69f5845c84",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6b106c74-6cea-4fe5-aee1-eeb79628c656/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 394,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "98207dde950a9fc7724ec82044ed9e0129fce7f47b7e2df2a976c1152a152c8d",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9893b9.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "DOGC 9288.- 12.11.24"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--102cab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "DOGC 9290.- 14.11.24",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/b6f0c443-13dc-4d7e-8796-79fcb9595559",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29f1ee",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 375,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "58006ff4a8b7af4375162c23312ef6b0f802a80ecbee8d3cb51338e8c552d8f9",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29f1ee).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "DOGC 9290.- 14.11.24"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--48e5b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "DOGC 9319 de 30.12.2024",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/3a44ceab-8a7b-49b0-8fa7-303b68e99930",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fe963",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1548,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0b0c9ba7f0c730350afa8b44ea346c03aeedfd5634c0a47b98df1030c23db9bb",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fe963).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2024,
+    "detall": "DOGC 9319 de 30.12.2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab4043",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "Bop 249 de 30.12.2024",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/4875c95a-6d15-4343-b2e0-d46a96a31bf9",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbf71b",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1484,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7d28d559187ea9fe0edf4949cd356bbdc69b9b192936aefd1d68d142b15a13a0",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbf71b).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2024,
+    "detall": "Bop 249 de 30.12.2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8b645",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "CERTIFICAT 2024-0194 [8.- CERTIFICAT DE SECRETARIA]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/9ef98687-53df-4817-b7dc-ffe8977ca09e",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6b106c74-6cea-4fe5-aee1-eeb79628c656/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 261,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d17348ce4f9730b8040407726df4681af22b03ca2fe5ffafb7437da7aa778d6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8b645.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "CERTIFICAT 2024-0194 [8.- CERTIFICAT DE SECRETARIA]"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e447b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ORDENANÇA FISCAL NÚM. 12 DEFINITIVA A 30.12.2024",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f4c08d01-93b0-4680-b874-ffa8e3f1f57f",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6b106c74-6cea-4fe5-aee1-eeb79628c656/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1235,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6308bd765eb3423fa4d11ebcf4efdd7ef00285d680c5a6a3bb9eaacbf9ebe9b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e447b.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "ORDENANÇA FISCAL NÚM. 12 DEFINITIVA A 30.12.2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc8621",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "10.- ANUNCI D&#039;APROVACIÓ DEFINITIVA",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/2a2252c5-c42c-4cbd-822f-6fa33f46240d",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/6b106c74-6cea-4fe5-aee1-eeb79628c656/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1466,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "559f481630b754de30147b83b7ed6b089ee9dc35bd078d8c5148504dc4ae386e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc8621.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "10.- ANUNCI D'APROVACIÓ DEFINITIVA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--850408",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "4.- ANUNCI AL PORTAL WEB DE L&#039;AJUNTAMENT DE LA CONSULTA PÚBLICA",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/ae9d8a6e-2dac-448c-a33a-20d8a3335013",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/9acc4661-6206-44ae-b667-b0bad912248a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 347,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "26de0024c2f2b31323361db919bc7f648c9fabaa20559a8b9db80904403e113d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--850408.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cb2c0e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/5e05b97c-b51c-405d-9a14-d680d7cd3acb",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/9acc4661-6206-44ae-b667-b0bad912248a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4351,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "acc9ede39c7ec807d34df758db3da79115bd6b0b46afec4db503593d3b44b630",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cb2c0e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--275d30",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ANUNCI D’APROVACIÓ INICIAL",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/937daf7d-57c6-4587-ae73-9ce7d79765a8",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/9acc4661-6206-44ae-b667-b0bad912248a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 310,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4fae52bde08b2f3d2b269c87379404fe28f273a01d65c91fbfaefe3382646441",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--275d30.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--631d80",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "BOP 28 de 11.02.25",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/1dd96590-fdef-48a3-a10a-bab652a5dd62",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322955",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 326,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b6bce7c7abcfd69fa77fc01942c637797db5dd97bec0b76d617b43f56f1dd6a6",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322955)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ed523",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "CERTIFICAT 2025-0034 [9.- CERTIFICAT DE SECRETARIA QUE ACREDITA L&#039;ELEVACIÓ A DEFINITIVA DE L&#039;APROVACIÓ INICIAL]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/ff4808f5-d70f-4890-9eb0-ce2c1e3ecf7e",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/9acc4661-6206-44ae-b667-b0bad912248a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 260,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d74d0b1e45549e373f3361c6968a52a18bf2b7a226629574edb0e65584274604",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ed523.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ff9dbe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "10.- ANUNCI D&#039;APROVACIÓ DEFINITIVA DEL REGLAMENT REGULADOR DEL SERVEI DE GUÀRDIA MUNICIPAL DE BELLVER DE CERDANYA.",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/af6dc233-57fc-4332-9b21-d3f63cdcecb0",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/9acc4661-6206-44ae-b667-b0bad912248a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4361,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "6d60fe6d0f7b772ac5e84d06d735ff219acb767a8191fe333de0fa03b64d0d15",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ff9dbe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5bed4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "BOP 61 de 28.03.2025",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c5f27f69-fa9f-48c7-8683-d98d8a1af723",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ee5b2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4333,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "6cda3a9e9a98f4bf0fd269cbdbe0e947fc1bf08163182136ad8863d32b3523f5",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ee5b2)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a7eaf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "4.- ANUNCI AL PORTAL WEB DE L&#039;AJUNTAMENT DE LA CONSULTA PÚBLICA",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/cfacc2a5-d79a-41c7-a246-9de0a234315f",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/c468d377-7316-4e4f-aa1c-fb79f212ae89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 526,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a2103b00264958d7af771f52940aca58e7e1b78ffd80317314391a75e85fd6a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a7eaf.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--7f529f",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25051",
+   "titol": "22-7180 ANNEX 1 - ESS_signat",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/a61bde42-de58-4be5-90f3-71f827dc5034",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/4493cdda-4f9e-4c72-9fab-75291a3c4f5e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 99586,
+   "pagines": 268,
+   "extraccio": "text-natiu",
+   "sha256": "9ac1b79f5585982cc28b184976afc88c0de1871e7fee46125d3aad06fa520968",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--7f529f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7d4741",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "BOP 225 de 21.11.2024",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/563c1ae6-5b98-43ae-89ed-c94b644ac5af",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08d2eb",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8613,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "a5d3a2cb991d31c157ee2468379a8450db88a56e23ef4141837921c20f0c96d0",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08d2eb)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06e26e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "DOGC 9296.- 22.11.24.- Aprovació definitiva ordenança circulació",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/8a7241e0-e194-4a47-8c00-521bad067b5f",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd777d",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8675,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "f2ec5f6f46b11d9b8f303a45dac7ac967e033dc8fc40d95aa7c6f1a68269703d",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd777d)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f1ae97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ANUNCI D&#039;APROVACIÓ DEFINITIVA",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/900b1426-c3ed-450b-9091-9c8643d32d78",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/7eb625ef-3980-4512-a67f-ab0d1e7a2cb4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8582,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "b4798a183b61d028b51128e3889500fcfb5009599d2f7cb3038a10f86831c59d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f1ae97.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d8e72",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/565dc541-00c9-4c13-805b-fce8af99b50d",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d3bbb19b-8719-4a28-af02-b146f8198198/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3729,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "fe6ea6b7ddb73d6f1271db87fd30537e0805ab129d55302239201cea9dbfb1ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d8e72.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--412a70",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "BOP 240 de 13.12.2024",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/6b63e8a3-e15d-4f53-bed3-d173dc4a4ec0",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11cabd",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 242,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cd32d517486e95ec32442a9487caf0daed640a54209266e2b248ee067820b7ea",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11cabd)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--14a9fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "DOGC 9313.- 18.12.24",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/9fe17227-514b-442f-b3ed-cf4a4257f2ad",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c337a5",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 298,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6429cd797ac2a5463762edff7c87f04310b79cb708f227ca74e148f8d8f84047",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c337a5)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5018fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "CERTIFICAT 2025-0017 [6.- CERTIFICAT DE SECRETARIA DE LES AL·LEGACIONS PRESENTADES]",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/bc0ac0c9-8b00-48d4-b872-233de58426b7",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d3bbb19b-8719-4a28-af02-b146f8198198/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 258,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "53a05f936108c884f9d13cb953c0fca36be6f4e4fdc6545c07eaaa75db807610",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5018fe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ca1d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "5.- ANUNCI D&#039;APROVACIÓ PROVISIONAL",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/3b6529cf-f0e1-42d1-9692-20da5001aaba",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d3bbb19b-8719-4a28-af02-b146f8198198/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 312,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "bdbbcc8b612dffb3962d0017eeec2dcf1f0a483e37b75c67cdb9ffc216915c8b",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ca1d6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e9ee38",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "BOP 26.1040 de 07.02.2025",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/876fda46-162c-4cce-8312-0622001dc450",
+   "data": null,
+   "dins_de": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8a5ad",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1767,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "82038edd688dedc40a930cf06b9b2f2506147a16e1e945ce04da580ed658b3ca",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8a5ad)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25a623",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI INICIAL O.F. 4",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/de04383e-10f6-45b7-94a0-cd80f88a96da",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/155c3e15-7995-45f1-aded-2889a247d902/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 253,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "90ec683a657d20236304a6d0e30decbaef90961dfe4b7cad8d70b478dd1305e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25a623.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "ANUNCI INICIAL O.F. 4"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5b91fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25051",
+   "titol": "ANUNCI D&#039;APROVACIÓ DEFINITIVA",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f9b7dfb0-0d4e-4ad7-bc0c-32962800ce4a",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/d3bbb19b-8719-4a28-af02-b146f8198198/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1751,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9bef3c24c7fc8f4a6e0be0772cecec2ef9b3431162486565799b3a7fb587aff9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5b91fb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f2478",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "BOP 30 de 13.02.2025",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/39fc2563-8d10-4300-a492-e42573e0ee08",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64fbc2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5957,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "8a3ed2fcd4eecae4f899bd905648d6d49fc87bb640578ea6cfacf492d4accf80",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64fbc2).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2025,
+    "detall": "BOP 30 de 13.02.2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6220c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "4.- INFORME DE SECRETARIA SOBRE LA CONSULTA PÚBLICA PRÈVIA DE L&#039;ORDENANÇA FISCAL 4",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/3edc9fc7-dd6c-4591-a3fa-c6245081f130",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/155c3e15-7995-45f1-aded-2889a247d902/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 365,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5424f411c9256c94833ca1c54ccd8fe5d0f7af73bd18751d5e74c1f8e3181e9b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6220c6.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "4.- INFORME DE SECRETARIA SOBRE LA CONSULTA PÚBLICA PRÈVIA DE L'ORDENANÇA FISCAL 4"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d362c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI APROVACIÓ DEFINITIVA",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/e488ad10-c20b-4175-812c-22dd78037956",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/155c3e15-7995-45f1-aded-2889a247d902/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5942,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "8a38e3f2472c19e8e932431ae43048aa87be5947caa4d830623333da3ca2f631",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d362c.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "ANUNCI APROVACIÓ DEFINITIVA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b964be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI INICIAL O.F. 5",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/6a111483-87f3-457c-bcb4-e2a4425ffcd6",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/411c0ae2-99e7-4d08-a5a5-3c071cb221c2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 245,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "de9acd9459c658605cded83f679efb85d0fdaca531394265dcba958fa805e412",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b964be.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "ANUNCI INICIAL O.F. 5"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--033e9b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI APROVACIÓ DEFINITIVA OF5",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/746306f7-984a-4f13-a828-8f8400a47d26",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/411c0ae2-99e7-4d08-a5a5-3c071cb221c2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3188,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "15cb6ec826815745367ddb425899da77406690f80031e109f70a9caa84f5878a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--033e9b.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "ANUNCI APROVACIÓ DEFINITIVA OF5"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--503765",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/2deb2859-5c42-4086-9410-1a2e4064a757",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/411c0ae2-99e7-4d08-a5a5-3c071cb221c2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6643,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "ad6d086432df758ba7927186a2cb14792c2c3f4eaf3f3d8e3b5bad4cfe3924d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--503765.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Certificat d'acord"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc5b58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI INICIAL O.F. 6",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/91380c17-e402-46b0-bedc-569154096206",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/0ac59c24-b436-4fd1-bf38-21167b519ea6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 257,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "40eec35cadf2ea311add6c23fd2d38ca1fe3373ba932ffd503f0a45bac18ce82",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc5b58.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "detall": "ANUNCI INICIAL O.F. 6"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4b2c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI APROVACIÓ DEFINITIVA OF6",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/5bde6d28-604d-4dc9-8984-bfaa0237c383",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/0ac59c24-b436-4fd1-bf38-21167b519ea6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1566,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fdbac9d07ca934884e044ec02508f07f432d4d22617c3e9afb2d66b3e51b4ead",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4b2c4.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "ANUNCI APROVACIÓ DEFINITIVA OF6"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--93ba09",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI INICIAL O.F. 8",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/f021830e-8b1a-4fa8-be63-ff4e9b2287f9",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/2282783f-1820-491b-a3f1-6cf812bfc56e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 233,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "329755aaa03cb80f76566b1c7ee97f1a0ab6b5d826430e62234a706176c78fb2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--93ba09.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
+    "detall": "ANUNCI INICIAL O.F. 8"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77e7e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/656ca08c-03d5-4fb3-8aa8-3782e2e217ce",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/0ac59c24-b436-4fd1-bf38-21167b519ea6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3443,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "d93a8263fe5cf8c8dca144d01d658f75bcf2988dec92098d71a9ed7c8cfb8a77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77e7e6.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "detall": "Certificat d'acord"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd66f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/9c443a1e-7e90-4311-a058-870f93d6dc4e",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/2282783f-1820-491b-a3f1-6cf812bfc56e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3356,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "250452b5a15a0ad0c59120b615200941473213bd369094a231dda6f35856bee9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd66f6.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
+    "detall": "Certificat d'acord"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--680839",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI APROVACIÓ DEFINITIVA OF8",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/c7595b46-b716-431e-a465-ddaac4694b36",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/2282783f-1820-491b-a3f1-6cf812bfc56e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1612,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "35c8dc9bc0bbaf1c865700e7f8cce3e4074bb9832a74295f180b09cab56924be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--680839.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "ANUNCI APROVACIÓ DEFINITIVA OF8"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53b604",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI INICIAL O.F 26",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/908df88b-e797-4bfc-9cff-4a9700d5f0b9",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/3e59ee9b-d226-4622-a45d-40e6a070c1c6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 255,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "387bd0598bf1216548c108b5e3e98e673ab6179a2d302e56c5ad72dfdd268427",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53b604.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "26"
+     ]
+    },
+    "detall": "ANUNCI INICIAL O.F 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d402f1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "A) No hi ha al·legacions: Anunci d&#039;aprovació definitiva",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/479f995d-fbea-46d3-88a0-f111e838c01c",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/3e59ee9b-d226-4622-a45d-40e6a070c1c6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 858,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b5608ca171b93da601d91b4e3ea85cded3ef2295f66c7ba80b79f13f345fafb0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d402f1.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "26"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "A) No hi ha al·legacions: Anunci d'aprovació definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--980db5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/4ac96ef9-de1b-42e9-8db0-16e2f1658fd4",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/3e59ee9b-d226-4622-a45d-40e6a070c1c6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1158,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2a293b483a9c09d839548b7ad59e700755046478618c077d6e5f4ebe32b6b7e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--980db5.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "26"
+     ]
+    },
+    "detall": "Certificat d'acord"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e47454",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25051",
+   "titol": "ANUNCI INICIAL O.F. 30",
+   "url": "https://bellverdecerdanya.eadministracio.cat/preview-document/99315984-19d7-410d-93c1-b5e2baf4c183",
+   "data": null,
+   "dins_de": "https://bellverdecerdanya.eadministracio.cat/transparency/9142d48b-579c-4489-8513-525fde5c5e42/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 257,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "92ea1fe0110fc01b8537ea6406f9bfb7ce49b21f47476ef95a119f0722f73f2e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e47454.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "30"
+     ]
+    },
+    "detall": "ANUNCI INICIAL O.F. 30"
+   }
   }
  ],
- "pendents": 73,
+ "pendents": 17,
  "avisos": [
-  "bellver-de-cerdanya: 70 dels 130 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "bellver-de-cerdanya: 14 dels 74 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

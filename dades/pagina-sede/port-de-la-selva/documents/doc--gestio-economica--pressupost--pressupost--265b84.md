@@ -1,0 +1,49 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--265b84"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17140"
+titol: "2022 - ANNEX DE L&#039;ESTAT DEL DEUTE"
+url: "https://elportdelaselva.eadministracio.cat/preview-document/4aac4760-8bdb-4ab2-ad07-75cfe39ca8c4"
+pdf: "https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjUc3X_9Ng_cETXLn8el_xSvPMRPLej4DhzIDfqcHXiBom_WuLehTJsynFbmSKVJjGxBcahb6P1Bdm4H3A-xDMzBg5EsfmBoKRYLOXQ0dD73_pRo5ThPOa-TEdI2B6AB04ySOwSGAX2fzTd2-aCZBl0.pdf"
+pagines: 2
+paraules: 199
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
+
+**Expedient núm.:** 990/2021 **Annex de l'Estat del Deute Procediment:** Elaboració i Aprovació del Pressupost **Data d'iniciació:** 01/10/2020 
+
+# **ANNEX DE L'ESTAT DEL DEUTE** 
+
+## **1. Préstecs a llarg termini.** 
+
+
+Al pressupost d’aquest exercici de 2022, no hi ha prevista la concertació d’operacions d’endeutament a llarg termini. 
+
+C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DEL PORT DE LA SELVA CAP DE CREUS – ALT EMPORDÀ 
+
+## **2. Préstecs a curt termini (Operacions de tresoreria).** 
+
+L’Ajuntament no té concertada cap línia de crèdit, ni hi ha cap previsió de concertar-la en l’exercici de 2022. 
+
+## **3. Avals i garanties concedides.** 
+
+L’Ajuntament no té cap aval concedit, ni executat, ni reintegrat. 
+
+## **4. Altra informació:** 
+
+L’Ajuntament no té cap deute amb garantia real, ni deutes impagats, ni cap derivat financer, ni altres operacions que afectin al passiu financer. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+C/Mar, 1 – CP 17489 – Telfs. 972 387 025 – 972 387 073 – 972 387 413 ajuntament@elportdelaselva.cat – NIF P-1714900-F
+
