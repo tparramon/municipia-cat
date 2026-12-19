@@ -61,7 +61,7 @@ d'aquests actius i d'aquesta paleta.
 
 `dades/<tipus>/<municipi>/` és la font de veritat dels documents. Es versiona al
 repositori perquè cada canvi de transcripció sigui revisable en un diff. La web
-i el MCP són índexs derivats que es poden reconstruir sempre.
+i el text pla per a agents són índexs derivats que es poden reconstruir sempre.
 
 ```
 dades/
@@ -415,7 +415,7 @@ una llista global d'URLs: el graf és per municipi.
 web/        Vue 3 + Vite, directori public
             web/public/dades/ arbre, resums, estadístiques i taules (generat)
             web/public/text/  catàlegs i índexs de cerca (generat; el text ve de dades/)
-mcp/        servidor MCP stdio (@municipia/mcp)
+mcp/        servidor local en stdio, eina de desenvolupament (decisió 58)
 dades/      municipis.json i documents transcrits, versionats
             planejament-rpuc/_compartits/  text compartit dels plans, una sola còpia
 functions/  Pages Functions (proxy de PDF i servei de /text/)
@@ -429,15 +429,15 @@ tests/      tests de node
 ## Comandes
 
 ```bash
-npm install                  # instal·la web i mcp
+npm install                  # instal·la web i el servidor local
 npm run dev                  # Vite a http://localhost:5173
 npm run build                # build estatic a web/dist (4,6 s)
-npm test                     # tests de dades, text, cerca, portal i MCP
+npm test                     # tests de dades, text, cerca, portal i servidor local
 npm run indexa               # regenera l'arbre de la web des de dades/
 npm run publica              # catàleg del corpus i text pla a web/public/
 npm run cerca                # índex invertit de cada municipi
 npm run cerca:global         # índex invertit de tot el corpus
-npm run estadistiques        # xifres de la portada i de /mcp
+npm run estadistiques        # xifres de la portada i de /agents
 npm run identitat            # logotips, icones i imatge social
 npm run deploy               # tots els derivats, build i Cloudflare Pages
 
@@ -473,12 +473,23 @@ a la cerca», mira primer quan va passar l'última passada de `Mètriques`.
 
 ## Com ho fa servir un agent
 
-Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
+MunicipIA no és un servidor MCP ni un xat: és un corpus obert que ha de poder
+llegir qualsevol model de llenguatge (decisió 58). La fase 2, un model de
+llenguatge al damunt que respongui preguntes amb la font citada, es treballa a
+part. Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
 (`dades/`). Tria la que et vagi bé:
 
-1. **MCP en stdio** (`npm run mcp`, o la configuració de `/mcp`). És la via
-   còmoda des d'un client d'agent: eines amb esquema, paginació i text retallat.
-   Ordre recomanat:
+1. **Text pla HTTP**, la porta principal, per a qualsevol agent o cercador, a
+   `https://municipia.cat`: `/text/index.json`, `/text/<ine>/index.json`,
+   `/text/<ine>/<id>.md` i `/llms.txt`. Cada entrada de catàleg porta `url` (la
+   font oficial) i `fitxer`. Si reps un 403 amb `error code: 1010`, és la
+   protecció anti-bot de `pages.dev` i no el corpus (el domini propi no la té):
+   envia un `User-Agent` identificatiu o llegeix el mateix text a
+   `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
+2. **Els JSON derivats** (`web/public/dades/`), si treballes dins del repositori.
+3. **El servidor local de desenvolupament** (`npm run mcp`), si tens un clon
+   amb `dades/` i un client d'agent que parli MCP. Eines amb esquema, paginació
+   i text retallat. Ordre recomanat:
    - `municipia_cercar` per trobar l'INE; `municipia_portal` per veure què hi ha
      i en quin estat.
    - `municipia_documents` per llistar; `municipia_document` per llegir (accepta
@@ -486,14 +497,6 @@ Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
    - `municipia_cerca_documents` per buscar dins d'un municipi.
    - `municipia_taula` per pressupost, plantilla i càrrecs (files i columnes).
    - `municipia_font` per citar la font i la llicència.
-2. **Text pla HTTP**, per a un agent sense MCP o per a un cercador, a
-   `https://municipia.cat`: `/text/index.json`, `/text/<ine>/index.json`,
-   `/text/<ine>/<id>.md` i `/llms.txt`. Cada entrada de catàleg porta `url` (la
-   font oficial) i `fitxer`. Si reps un 403 amb `error code: 1010`, és la
-   protecció anti-bot de `pages.dev` i no el corpus (el domini propi no la té):
-   envia un `User-Agent` identificatiu o llegeix el mateix text a
-   `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
-3. **Els JSON derivats** (`web/public/dades/`), si treballes dins del repositori.
 
 Regles per a un agent que respongui amb aquest corpus:
 
@@ -511,7 +514,7 @@ Regles per a un agent que respongui amb aquest corpus:
 ## Convencions
 
 - JavaScript pla, sense TypeScript. Vue 3 amb SFC i CSS amb custom properties.
-- Tests amb `node --test`. El MCP es testa arrencant-lo de veritat.
+- Tests amb `node --test`. El servidor local es testa arrencant-lo de veritat.
 - Noms de codi i de dades en català, sense accents als identificadors.
 - Els textos de la interfície es tracten com a contingut de disseny: descriptius,
   en veu activa, sense farciment.

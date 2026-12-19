@@ -26,8 +26,8 @@ const meta = directori.meta
         <RouterLink to="/cerca" :aria-current="route.name === 'cerca' ? 'page' : null">
           Cerca
         </RouterLink>
-        <RouterLink to="/mcp" :aria-current="route.name === 'mcp' ? 'page' : null">
-          MCP
+        <RouterLink to="/agents" :aria-current="route.name === 'agents' ? 'page' : null">
+          Per a la IA
         </RouterLink>
       </nav>
     </div>
@@ -49,9 +49,9 @@ const meta = directori.meta
         llicència del seu portal.
       </p>
       <p>
-        Per a agents i cercadors: <a href="/llms.txt">llms.txt</a>,
+        Per a agents d’IA i cercadors: <a href="/llms.txt">llms.txt</a>,
         <a href="/text/index.json">corpus en text pla</a> i
-        <RouterLink to="/mcp">servidor MCP</RouterLink>.
+        <RouterLink to="/agents">com s’hi accedeix</RouterLink>.
       </p>
       <p class="mono">
         descarregat {{ meta.descarregat }} · {{ meta.total_municipis }} municipis ·
