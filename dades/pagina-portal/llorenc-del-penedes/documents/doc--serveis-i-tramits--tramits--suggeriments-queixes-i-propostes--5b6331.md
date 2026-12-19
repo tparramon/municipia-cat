@@ -1,0 +1,196 @@
+---
+id: "doc--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes--5b6331"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
+municipi: "43074"
+titol: "Queixes i suggeriments 2023"
+url: "https://seu-e.cat/documents/1286230/18646552/Queixes+i+suggeriments+2023/742ddace-55db-4088-aa0e-c2cb6f91e3a8"
+data: "2023"
+pdf: "https://seu-e.cat/documents/1286230/18646552/Queixes+i+suggeriments+2023/742ddace-55db-4088-aa0e-c2cb6f91e3a8"
+pagines: 1
+paraules: 190
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+QUEIXES I SUGGERIMENTS
+
+2023
+
+GENER
+
+ESTIMADES
+
+DESESTIMADES
+
+TOTAL
+
+FEBRER
+
+MARÇ
+
+ABRIL
+
+o
+
+MAIG
+
+JUNY
+
+JULIOL
+
+oJjJo)Jo
+
+AGOST
+
+o
+
+SETEMBRE
+
+OCTUBRE
+
+NOVEMBRE
+
+NVjEjo
+
+DESEMBRE
+
+TOTAL
+
+QUE
+
+MATÈRIA
+
+VIA PÚBLICA
+
+IXES Il SUGGERIMENTS
+
+ESTIMADES
+
+DESESTIMADES
+
+TOTAL
+
+TRÀNSIT
+
+SEGURETAT CIUTADANA
+
+BROSSA
+
+URBANISME
+
+LI
+
+EQUIPAMENT MUNICIPAL
+
+SONORITAT
+
+N
+
+OJOoOJOoJNIJjoJo
+
+ENSENYAMENT
+
+ENLLUMENAT
+
+BN
+
+PARCS I JARDINS
+
+N
+
+SUBMINISTRAMENT D'AIGUA
+
+oJojo)JjJo
+
+TINENÇA D'ANIMALS
+
+o
+
+PAGAMENTS
+
+RINJOJNJEINIiIèNIER
+
+TOTAL
+
+71
+
+Es)
+Bb
+
+4 0
+
+21 06
+
+14 2023 4 DESESTIMADES El ESTIMADES
+
+12
+
+10
+
+8
+
+6
+
+4
+
+Mal
+
+- Ú
+
+ra pa Fr. s LS Y — v ss ri pa
+fs DÒ £
+
+2023 EM ESTIMADES 4 DESESTIMADES
+
+PAGAMENTS (2
+TINENÇA D'ANIMALS ME
+
+SUBMINISTRAMENT D'AIGUA IE
+PARCS l JARDINS IH
+
+ENLLUMENAT
+ENSENYAMENT Tu
+
+SONORITAT Mn
+EQUIPAMENT MUNICIPAL HH
+URBANISME IME
+BROSSA Mann
+SEGURETAT CIUTADANA MES
+
+TRÀNSIT. I
+VIA PÚBLICA.
+
+0 2 4 6 8 10 12 14 16 18 20
+
+VIA PÚBLICA
+3 06
+
+a TRÀNSIT
+
+4 SEGURETAT CIUTADANA
+El BROSSA
+
+El URBANISME
+
+4 EQUIPAMENT MUNICIPAL
+tu SONORITAT
+
+se ENSENYAMENT
+
+ds ENLLUMENAT
+
+8 PARCS I JARDINS
+
+ml SUBMINISTRAMENT D'AIGUA
+El TINENÇA D'ANIMALS
+
+Em PAGAMENTS
+
+3 06
+
+1 90
+4 00
+

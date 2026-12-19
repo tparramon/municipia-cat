@@ -1,0 +1,94 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--789544"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "25172"
+titol: "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial de modificació — Activitats singulars promogudes pel Patronat Municipal d'Iniciatives de Ponts (BOPL 220)"
+url: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_220_8907"
+data: "2021-11-15"
+pdf: "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_220_8907"
+fitxa: "https://cido.diba.cat/normativa_local/12501944"
+pagines: 2
+paraules: 541
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Número 220 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dilluns, 15 de novembre de 2021 
+
+
+Número de registre 9018 
+
+# **AJUNTAMENT DE PONTS** 
+
+_Anunci aprovació provisional ordenances 2022_ 
+
+## ANUNCI 
+
+L’Ajuntament de Ponts, en sessió extraordinària del Ple de 10 de novembre de 2021, ha adoptat, entre altres, els acords següents: 
+
+“Aprovar provisionalment per a l’exercici 2022 i següents la modificació de les ordenances fiscals reguladores dels impostos, taxes i preus públics que han de regir a partir de l’1 de gener de 2022 i que a continuació es relacionen: 
+
+Ordenança fiscal núm.1. Impost sobre béns immobles. 
+
+Ordenança fiscal núm. 5. Impost sobre construccions, instal·lacions i obres. 
+
+Ordenança fiscal núm. 6. Taxa per expedició de documents administratius. 
+
+Ordenança fiscal núm. 8. Taxa per la prestació dels serveis de prevenció i control ambiental de les activitats. 
+
+Ordenança fiscal núm. 9. Taxa de clavegueram. 
+
+Ordenança fiscal núm. 10. Taxa per recollida d’escombraries. 
+
+Ordenança fiscal núm. 14. Taxa per l’ocupació de terrenys d’ús públic amb taules i cadires amb finalitat lucrativa. 
+
+Ordenança fiscal núm. 15. Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena “Guals”. 
+
+Ordenança fiscal núm. 16. Taxa per l’ocupació d’ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues. 
+
+Ordenança fiscal núm. 17. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny d’ús públic. 
+
+Ordenança fiscal núm. 20. Taxa per la prestació del servei "escola municipal de música". 
+
+Ordenança fiscal núm. 21. Taxa per la prestació del servei Llar d’infant municipal. 
+
+Ordenança fiscal núm. 22. Preu públic per a la prestació de serveis en les piscines i altres instal·lacions esportives. 
+
+Ordenança fiscal núm. 23. Ordenança reguladora prestació patrimonial de caràcter públic per a la realització d’activitats singulars promogudes per l’organisme autònom de l’Ajuntament de Ponts “Patronat municipal d’iniciatives de Ponts”. 
+
+Administració Local 
+
+33
+
+<!-- pàgina 2 -->
+
+Número 220 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dilluns, 15 de novembre de 2021 
+
+
+Ordenança fiscal núm. 27. Ordenança de policia, bon govern i de circulació. 
+
+Ordenança fiscal núm. 31. Ordenança reguladora de les bases i preu públic per a la prestació del servei de menjador i menjar a domicili. 
+
+De conformitat amb allò que preveuen els articles 49.b) de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local; 17.1 Text refós de la Llei d’hisendes locals aprovat per RDL 2/2004, de 5 de març, els acords provisionals aprovats estaran exposats al públic en el tauler d’anuncis, a la seu electrònica https://ponts.eadministracio.cat durant 30 dies hàbils comptadors des de l’endemà de la publicació d’aquest anunci al Butlletí Oficial de la Província de Lleida, perquè els interessats puguin examinar l’expedient i presentar-hi les reclamacions que considerin oportunes. 
+
+En el cas de no haver-hi cap reclamació, l’acord provisional esdevindrà definitiu.” 
+
+Ponts, 11 de novembre de 2021 L’alcaldessa, Solés Carabasa Closa 
+
+Digitally signed by e- BOP Date: 2021.11.12 12:26:35 CET Reason: Location: es_ca 
+
+Administració Local 
+
+34
+

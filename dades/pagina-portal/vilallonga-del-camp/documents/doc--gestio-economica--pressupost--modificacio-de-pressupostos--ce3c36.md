@@ -1,0 +1,42 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ce3c36"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43166"
+titol: "Pressupost i plantilla per a l'any 2018 — Informació pública del compte general (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191213&anyp=2019&num=11029&v=i"
+data: "2019-12-13"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191213&anyp=2019&num=11029&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/7466237"
+pagines: 1
+paraules: 140
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de
+VILALLONGA DEL CAMP - TARRAGONÈS
+
+ANUNCI
+
+La Comissió Especial de Comptes ha informat favorablement el Compte General de
+l'exercici 2018.
+
+L'expedient del Compte General estarà exposat al públic a la secretaria de l'Ajuntament
+per un termini de quinze dies hàbils. Durant aquest termini i vuit dies més, les persones
+interessades hi poden formular les objeccions i observacions que considerin oportunes.
+
+Vilallonga del Camp, a data de la signatura electrònica
+
+L'Alcaldessa, Gemma Benaiges Vidal
+
+Fecha: 2019.12.04 08:39:25
+H01'00:
+
+Plaça de l'Església, 1 : 43141 VILALLONGA DEL CAMP (Tarragonès) : Tel. 977 84 O1 O1 : Fax 977 84 23 82
+vvvv.vilallongadelcamp.cat
+
+GBOP T Butlletí Oficial de la Província de Tarragona J Data 13-12-2019/ CVE 2019-11029 J/—— Pàg. 1-1 1 https://dipta.cat/ebop/ A DiputacióTarragona
+
