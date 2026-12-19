@@ -399,7 +399,10 @@ async function desem(camins, clauInicial) {
   // abans de començar la següent. Sense això el heap pujava ~10 MB per pila i
   // amb 1.300 piles no arribava ni a la meitat del corpus.
   postings.clear()
-  if (gc) gc()
+  // Només quan el heap passa de `PIC_GC`: un recollit complet costa uns 100 ms
+  // amb el manifest viu, i amb ~5.000 lots forçar-lo sempre eren 5-15 minuts
+  // de la segona passada.
+  if (gc && process.memoryUsage().heapUsed > PIC_GC) gc()
   if (MEMORIA) {
     console.log(`  ${clauInicial}: ${(process.memoryUsage().heapUsed / 1048576).toFixed(0)} MB de heap`)
   }
