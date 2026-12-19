@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25119",
+  "nom": "Juneda",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.juneda.cat",
+  "slug_portal": "juneda"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/juneda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 16,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CVL-2019-8a5fd4",
+   "titol": "Conveni de col·laboració entre els Ajuntaments organitzadors de la campanya 'Barris Antics. Molt per descobrir. Molt per oferir' amb l'objectiu de donar-li continuïtat, organitzar altres accions conjuntes que puguin sorgir en el marc de la promoció comercial, turística i cultural, i constituir la Xarxa de Barris Antics amb Projectes.",
+   "data": "2019-04-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2658/2019_11_2658_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2658/2019_11_2658_0.pdf",
+   "fitxer": "documents/CVL-2019-8a5fd4.md",
+   "pagines": 9,
+   "paraules": 3759,
+   "sha256": "cecd1c158562bd63",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-c07a1a",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament de Juneda, per a la donació de dos vehicles policials.",
+   "data": "2016-11-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0247/2016_5_0247_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0247/2016_5_0247_0.pdf",
+   "fitxer": "documents/CVL-2016-c07a1a.md",
+   "pagines": 2,
+   "paraules": 124,
+   "sha256": "6acdea09b85c857f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-0e5b00",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Juneda i l'Institut Català de les Empreses Culturals en el marc de la campanya 'Escena 25'.",
+   "data": "2016-10-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0109/2016_5_0109_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0109/2016_5_0109_0.pdf",
+   "fitxer": "documents/CVL-2016-0e5b00.md",
+   "pagines": 5,
+   "paraules": 2302,
+   "sha256": "b9f0ad8b8e4ee160",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

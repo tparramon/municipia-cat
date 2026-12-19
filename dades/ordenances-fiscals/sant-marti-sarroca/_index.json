@@ -52,10 +52,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18364942",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "OGGIR": [
+      "30"
+     ],
+     "TX-AIGUA": [
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -91,6 +115,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -126,6 +156,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -161,6 +197,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics del concert de l'Escolania de Montserrat",
@@ -195,6 +232,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -224,10 +267,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18364942",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -263,6 +314,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics de l'esdeveniment Sarrocatast",
@@ -297,6 +349,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -326,10 +384,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586218",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IAE",
+     "ICIO",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-PARADES",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "OGGIR": [
+      "30"
+     ],
+     "TX-AIGUA": [
+      "19"
+     ],
+     "TX-PARADES": [
+      "12"
+     ],
+     "TX-ESPECTACLES": [
+      "12"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -359,10 +445,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586218",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
@@ -397,6 +491,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -432,6 +532,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -461,10 +567,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586218",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -497,9 +611,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
+    "metode": "regla-cos",
     "versio_cataleg": 1,
-    "confianca": 0.75,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -535,6 +655,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -564,10 +690,34 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22444676",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-AIGUA",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 1,
-    "confianca": 0.0,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "19"
+     ],
+     "TX-URBANISME": [
+      "13"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -603,6 +753,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2027,
     "fase": "definitiva",
     "detall": "Preu públic per l'espectacle Cançó d'amor i de guerra",
