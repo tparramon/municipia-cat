@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "17169",
+  "nom": "Sant Julià de Ramis",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "https://www.santjuliaderamis.cat",
+  "slug_portal": "santjuliaderamis"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santjuliaderamis/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2016-590647",
+   "titol": "Ajuntament de Sant Julià de Ramis, empleats públics",
+   "data": "2016-11-10",
+   "url": "https://cido.diba.cat/convenis_collectius/7368384",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/7368384 (https://ssl4.ddgi.cat/bopV1/pdf/2016/215/201621509237.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
