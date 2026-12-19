@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "17167",
+  "nom": "Sant Joan de les Abadesses",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "https://santjoandelesabadesses.cat",
+  "slug_portal": "santjoandelesabadesses"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santjoandelesabadesses/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-6483d2",
+   "titol": "Ajuntament de Sant Joan de les Abadesses, empleats públics",
+   "data": "2023-12-20",
+   "url": "https://cido.diba.cat/convenis_collectius/16574322",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/16574322 (https://ssl4.ddgi.cat/bopV1/pdf/2023/242/2023242010670.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
