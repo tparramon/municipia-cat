@@ -7390,6 +7390,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "derogacio",
     "detall": "OF núm. 11, preu públic del servei d'escorxador",
@@ -7422,6 +7423,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -7455,6 +7462,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -7488,6 +7501,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -7521,6 +7540,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "7"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -7554,6 +7579,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "derogacio",
     "detall": "OF núm. 11, preu públic del servei d'escorxador",
@@ -7587,6 +7613,15 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -7615,11 +7650,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20600986",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CASAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "46"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "OF núm. 46, taxa per la celebració de bodes civils a l'Ajuntament",
@@ -7647,11 +7688,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20600986",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-CASAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "46"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 46, taxa per la celebració de bodes civils a l'Ajuntament",
@@ -7685,6 +7732,15 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -7718,6 +7774,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "derogacio",
     "detall": "OF núm. 13, taxa per la prestació de serveis de cementiri, conducció de cadàvers i altres serveis funeraris de caràcter local",
@@ -7750,6 +7812,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -7783,6 +7846,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -7816,6 +7880,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -7849,6 +7919,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -7880,6 +7956,7 @@
     "metode": "cap",
     "versio_cataleg": 1,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Llar d'infants municipal",
@@ -7912,6 +7989,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "10"
+     ]
+    },
     "exercici": 2025,
     "fase": "derogacio",
     "detall": "OF núm. 10, taxa pel subministrament municipal d'aigua potable",
@@ -7948,6 +8031,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "detall": "Preu públic per la prestació del servei de recàrrega de vehicles elèctrics i/o híbrids endollables al municipi",
@@ -7980,6 +8064,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -8013,6 +8103,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -8046,6 +8142,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preu públic per la prestació del servei de recàrrega de vehicles elèctrics i/o híbrids endollables al municipi",
@@ -8078,6 +8175,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "butlleti": {
      "nom": "DOGC",
@@ -8112,6 +8210,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -8145,6 +8249,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8178,6 +8288,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8212,6 +8328,15 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -8246,6 +8371,15 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -8279,6 +8413,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 1,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -12712,5 +12852,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--accacf.md"
   }
  ],
- "pendents": 345
+ "pendents": 828,
+ "en_curs": true
 }
