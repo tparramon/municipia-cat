@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17036",
+  "nom": "Campdevànol",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "https://campdevanol.cat",
+  "slug_portal": "campdevanol"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/campdevanol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 12,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2017-385dde",
+   "titol": "Ajuntament de Campdevànol, empleats públics",
+   "data": "2017-09-27",
+   "url": "https://cido.diba.cat/convenis_collectius/7282458",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/7282458 (https://ssl4.ddgi.cat/bopV1/pdf/2017/185/201718507929.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2003-0f041c",
+   "titol": "Ajuntament de Campdevànol, personal laboral",
+   "data": "2003-04-29",
+   "url": "https://cido.diba.cat/convenis_collectius/9046",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_04_20030429_DOGC_20030429_054_059.pdf",
+   "fitxer": "documents/CV-2003-0f041c.md",
+   "pagines": 6,
+   "paraules": 8237,
+   "sha256": "a7334fc94466f305",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2003-a7a2c1",
+   "titol": "Ajuntament de Campdevànol, personal funcionari",
+   "data": "2003-03-24",
+   "url": "https://cido.diba.cat/convenis_collectius/8883",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_03_20030324_DOGC_20030324_038_043.pdf",
+   "fitxer": "documents/CV-2003-a7a2c1.md",
+   "pagines": 6,
+   "paraules": 8099,
+   "sha256": "80d3c7fd567e1d65",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

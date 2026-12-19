@@ -1,0 +1,72 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f3d9a"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43024"
+titol: "MAIG 2026"
+url: "https://bellvei.eadministracio.cat/preview-document/581af4aa-bb8f-446b-8851-f91a4e3c6013"
+pdf: "https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlaXhWXQAKZFvRnQEGqlMIHux4JWgRjLnNGzDy1eKIn4W_LTJAFV7WUbyMl2TCLWSmxBcahb6P1Bdm4H3A-xDMzxyJ0Ak8fOWuSUpixOzoIvtyPwF6a7B3OWmznFDD3xDUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 383
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Bellvei** 
+
+
+|**05/2026**|**_A_**|**_GENDA D'ACTES  i  REUNIONS  DE L'ALCALDE_**|
+|---|---|---|
+|**DATA**|**HORA**|**ASSUMPTE**|
+|04/05/26|10:00:00|ENTREVISTA RADIO<br>|
+||12:00:00|REUNIÓ PLATER|
+|05/05/26|09:30:00|RADIO BELLVEI<br>|
+||12:00:00|REUNIÓ VEÍ DEL MUNICIPI( GATS)|
+|06/05/26|08:00:00|REUNIÓ EMPRESA MARANAI|
+||09:30:00|TALLER EXPERIÈNCIA TAXACAT|
+|07/05/26|11:00:00|REUNIÓ ECO ESTUDI|
+||12:00:00|REUNIÓ EMPRESA MARANAI|
+||13:00:00|REUNIÓ PERSONAL|
+|08/05/26|08:30:00|REUNIÓ MAWIS<br>|
+|09/05/26|10:00:00|REUNIÓ VEÍ BARONIA DE MAR|
+|11/05/26|08:30:00|REUNIÓ MODELATGE EXPEDIENT LIQUIDACIÓ TAXES|
+||10:00:00|REUNIÓ CONSELL COMARCAL|
+||12:00:00|REUNIÓ EXPEDIENTS DISCIPLINA|
+|12/05/26|09:00:00|REUNIÓ/VISITA OBRES CAMP DE FUTBOL<br>|
+||12:30:00|REUNIÓ RLT / FITXES|
+|13/05/26|12:00:00|REUNIÓ Q.V|
+|14/05/26|11:00:00|CAPIOL|
+||13:00:00|REUNIÓ J.C PÀRQUING CARAVANES|
+||13:00:00|REUNIÓ PERSONAL|
+||17:00:00|REUNIÓ CONSELL ESPORTIU|
+|15/05/26|08:00:00|REUNIÓ LLAR D’INFANTS RLT|
+|16/05/26|07:00:00|DOMINÓ PAVELLÓ|
+|19/05/26|18:00:00|REUNIÓ CONSELL D’ALCALDIA<br>|
+|20/05/26|10:30:00|REUNIÓ CARRETERES|
+|21/05/26|09:00:00|REUNIÓ ESCOLA|
+||12:00:00|REUNIÓ VEÍ DEL MUNICIPI|
+|25/05/26|11:00:00|REUNIÓ AJUNTAMENT DEL VENDRELL( TOUR 2026)|
+||12:30:00|VISITA OBRES C/ GARDÈNIA|
+||14:00:00|BELLVEI/ CARRETERES<br>MM|
+|26/05/26|13:00:00|REUNIÓ X.C<br>XZP7|
+|27/05/26|10:30:00|REUNIÓ CONSELL COMARCAL<br>JDK6|
+||11:30:00|REUNIÓ RESIDUS<br>H9N9|
+|28/05/29|10:30:00|REUNIÓ VEÍ DEL MUNICIPI<br>RZEJ|
+||12:00:00|REUNIÓ VEÍ DEL MUNICIPI<br>TDLD|
+||13:00:00|REUNIÓ GESTIONA MODUL TAXES<br>ó: A2J|
+||18:30:00|GJ<br>daci|
+||19:00:00|REUNIÓ POLÍGON SECTOR 8 I 13<br>i Vali|
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Bellvei** 
+
+|**05/2026**|**_AG_**|**_ENDA D'ACTES  i  REUNIONS  DE L'ALCALDE_**|
+|---|---|---|
+|29/05/26|10:00:00|REUNIÓ TAULA DE NEGOCIACIÓ RLT<br>|
+||12:00:00|REUNIÓ TREBALLADOR|
+||13:00:00|REUNIÓ X. COOPERATIVA|
+||14:00:00|TEATRE ARBOÇ|
+

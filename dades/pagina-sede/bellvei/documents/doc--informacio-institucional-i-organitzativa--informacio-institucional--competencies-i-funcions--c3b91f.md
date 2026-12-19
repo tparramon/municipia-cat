@@ -1,0 +1,83 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b91f"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43024"
+titol: "SETEMBRE 2022"
+url: "https://bellvei.eadministracio.cat/preview-document/ef9d5938-e9d2-426c-b69c-b0f03c8d1040"
+pdf: "https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmxfU61tEwsNbttmT8GfGcwXKG25wJRkLD0L75HV6b3YPQ1WJFOMqALxO4JV2DpBDWxBcahb6P1Bdm4H3A-xDMzxyJ0Ak8fOWuSUpixOzoIvtyPwF6a7B3OWmznFDD3xDUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 261
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Bellvei** 
+
+AGENDA D'ACTES I REUNIONS  ANY 2022 
+
+set.-22 
+
+## **DATA** 
+
+## **HORA ASSUMPTE** 
+
+01/09/22 10:00:00 REUNIÓ EMPRESA VETS AND WILDLIFE 12:00:00 REUNIÓ EMPRESA PEPS ESPAIS 18:30:00 REUNIÓ JOVES I DE BELLVEI 
+
+- REUNIÓ TAULA DE CONTRACTACIÓ 
+
+
+- 07/09/22 10:00:00 ENLLUMENAT FASE II 
+
+   - 12:30:00 REUNIÓ ENGINYERIA C.C.B.P 
+
+- 08/09/22 12:00:00 REUNIÓ SECTOR LA PIERA 
+
+   - 18:30:00 REUNIÓ COMISSIÓ ESPECIAL DE COMPTES 
+
+- 09/09/22 09:30:00 REUNIÓ EMPRESA ALPHANET 
+
+   - 11:00:00 REUNIÓ CONSELL COMARCAL 
+
+- 10/09/22 20:00:00 DIADA COMARCAL 
+
+- 12/09/22 09:30:00 REUNIÓ CAT TARRAGONA 18:00:00 CERRAJERIA PASTOR C.C. LA MUGA 
+
+- 13/09/22 17:00:00 REUNIÓ BELLVEI NEGRE 
+
+- 14/09/22 19:00:00 REUNIÓ CONSELL D’ALCALDES 
+
+- 16/09/22 12:00:00 VISITA DE CLAUSTRE A L’EXPOSICIÓ 
+
+   - 18:45:00 REUNIÓ EMPRESA CERRAJERIA PASTOR 
+
+- 19/09/22 12:00:00 REUNIÓ EMPRESA REDOASFALT 
+
+- 20/09/22 09:00:00 REUNIÓ AGBAR / CAT TARRAGONA 
+
+   - 13:30:00 REUNIÓ ENDESA 
+
+      - REUNIÓ AUTOCARS PENEDES A SANTA 
+
+- 21/09/22 12:30:00 OLIVA REUNIÓ ENSENYAMENT CONSELL 
+
+   - 20:00:00 COMARCAL 
+
+- 22/09/22 09:30:00 REUNIÓ VEINA DEL MUNICIPI 
+
+   - 17:00:00 REUNIÓ BELLVEI NEGRE 
+
+- 28/09/22 10:30:00 
+
+   - 11:30:00 REUNIÓ MESURES PENALS 
+
+13:00:00 CONCENTRACIÓ HOSPITAL 
+
+- 30/09/22 09:00:00 REUNIÓ ESCOLA LA MUNTANYETA 
+
+   - 11:00:00 REUNIÓ TELEMÀTICA BBVA 
+
+   - 12:30:00 REUNIÓ VEGUERIA DEL PENEDES
+
