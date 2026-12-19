@@ -61,10 +61,10 @@
      "TX-PARADES",
      "TX-ESTACIONAMENT",
      "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -93,8 +93,8 @@
      "TX-ESPORTS": [
       "26"
      ],
-     "TX-ESPECTACLES": [
-      "16"
+     "TX-EQUIPAMENTS": [
+      "26"
      ]
     },
     "exercici": 2025,
@@ -129,17 +129,16 @@
     "codis": [
      "IBI",
      "IIVTNU",
-     "OGGIR",
      "TX-RESIDUS",
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
      "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -148,9 +147,6 @@
      ],
      "IIVTNU": [
       "3"
-     ],
-     "OGGIR": [
-      "25"
      ],
      "TX-RESIDUS": [
       "11",
@@ -171,8 +167,8 @@
      "TX-ESPORTS": [
       "26"
      ],
-     "TX-ESPECTACLES": [
-      "16"
+     "TX-EQUIPAMENTS": [
+      "26"
      ]
     },
     "exercici": 2025,
@@ -210,11 +206,13 @@
      "TX-RESIDUS",
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
+     "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -234,10 +232,16 @@
      "TX-ACTIVITATS": [
       "9"
      ],
+     "TX-PARADES": [
+      "16"
+     ],
      "TX-ESTACIONAMENT": [
       "24"
      ],
      "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
@@ -273,7 +277,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "exercici": 2025,
@@ -308,7 +312,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "exercici": 2025,
@@ -343,7 +347,7 @@
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -383,7 +387,7 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "exercici": 2025,
@@ -418,7 +422,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "exercici": 2025,
@@ -453,7 +457,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -494,7 +498,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -529,7 +533,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -570,7 +574,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -611,7 +615,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -652,7 +656,7 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -687,7 +691,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "exercici": 2026,
@@ -722,7 +726,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -755,7 +759,7 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -795,7 +799,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -836,7 +840,7 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "exercici": 2026,
@@ -871,7 +875,7 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -904,7 +908,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -942,7 +946,7 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -982,7 +986,7 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -1020,7 +1024,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "exercici": 2027,
@@ -1056,10 +1060,10 @@
      "TX-PARADES",
      "TX-ESTACIONAMENT",
      "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -1070,13 +1074,14 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
+      "18",
       "24"
      ],
      "TX-ESPORTS": [
       "26"
      ],
-     "TX-ESPECTACLES": [
-      "16"
+     "TX-EQUIPAMENTS": [
+      "26"
      ]
     },
     "exercici": 2027,

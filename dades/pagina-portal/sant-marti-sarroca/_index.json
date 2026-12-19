@@ -4926,7 +4926,7 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4960,7 +4960,7 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -4994,7 +4994,7 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5028,7 +5028,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5062,7 +5062,7 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5096,7 +5096,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5130,7 +5130,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -5163,7 +5163,7 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5197,7 +5197,7 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -5231,7 +5231,7 @@
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5262,18 +5262,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7bd2b.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
      "TX-OVP-GENERAL": [
-      "11"
-     ],
-     "TX-GENERAL": [
       "11"
      ]
     },
@@ -5300,18 +5296,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--618ba4.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "TX-PARADES": [
-      "12"
-     ],
-     "TX-ESPECTACLES": [
       "12"
      ]
     },
@@ -5341,7 +5333,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5376,7 +5368,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5410,7 +5402,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5445,7 +5437,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5479,7 +5471,7 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5513,7 +5505,7 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5547,7 +5539,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5582,7 +5574,7 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5616,7 +5608,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "exercici": 2016,
@@ -5645,7 +5637,7 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -5680,7 +5672,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -5714,7 +5706,7 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -5749,7 +5741,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -5795,12 +5787,11 @@
      "ICIO",
      "OGGIR",
      "TX-AIGUA",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
-    "metode": "regla-cos",
-    "versio_cataleg": 1,
-    "confianca": 0.85,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "IAE": [
@@ -5816,9 +5807,6 @@
       "19"
      ],
      "TX-PARADES": [
-      "12"
-     ],
-     "TX-ESPECTACLES": [
       "12"
      ]
     },
@@ -5860,7 +5848,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -5900,7 +5888,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -5941,7 +5929,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -5981,9 +5969,9 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
      "ICIO": [
@@ -6022,9 +6010,9 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-cos",
-    "versio_cataleg": 1,
-    "confianca": 0.85,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
      "ICIO": [
@@ -6064,7 +6052,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -6114,7 +6102,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -6170,7 +6158,7 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2027,
@@ -6209,7 +6197,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -6258,7 +6246,7 @@
      "TX-GUALS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -6299,7 +6287,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -6340,7 +6328,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2025,
@@ -6375,7 +6363,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -6417,7 +6405,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -6459,7 +6447,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2025,

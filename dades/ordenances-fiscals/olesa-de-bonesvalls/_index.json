@@ -60,7 +60,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -110,7 +110,7 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -152,7 +152,7 @@
      "OGGIR"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "exercici": 2025,
@@ -185,18 +185,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18247384",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
      "TX-PARADES": [
-      "22"
-     ],
-     "TX-ESPECTACLES": [
       "22"
      ]
     },
@@ -230,18 +226,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18247384",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
      "TX-PARADES": [
-      "22"
-     ],
-     "TX-ESPECTACLES": [
       "22"
      ]
     },
@@ -283,7 +275,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -341,7 +333,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -397,7 +389,7 @@
      "IIVTNU"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {

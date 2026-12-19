@@ -54,7 +54,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2025,
@@ -88,7 +88,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2025,
@@ -122,7 +122,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2026,
@@ -156,7 +156,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2026,
@@ -191,7 +191,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -231,7 +231,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -271,7 +271,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -311,7 +311,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -351,7 +351,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -389,14 +389,14 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
-     "TX-GENERAL": [
+     "TX-ENSENYAMENT": [
       "22"
      ]
     },
@@ -433,7 +433,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2026,
@@ -466,15 +466,19 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20592416",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL"
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "TX-ESCOLA-BRESSOL": [
       "23"
+     ],
+     "TX-ENSENYAMENT": [
+      "22"
      ]
     },
     "exercici": 2026,
@@ -504,14 +508,14 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
-     "TX-GENERAL": [
+     "TX-ENSENYAMENT": [
       "22"
      ]
     },
@@ -548,7 +552,7 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -586,15 +590,19 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20592416",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL"
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "TX-ESCOLA-BRESSOL": [
       "23"
+     ],
+     "TX-ENSENYAMENT": [
+      "22"
      ]
     },
     "exercici": 2026,
@@ -625,7 +633,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2027,

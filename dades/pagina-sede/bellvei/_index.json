@@ -4835,7 +4835,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -4935,7 +4935,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -5026,7 +5026,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -5122,10 +5122,11 @@
      "TX-PARADES",
      "TX-PUBLICITAT",
      "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
      "TX-ESPECTACLES"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
@@ -5609,7 +5610,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "resum",
     "exercici": 2020,

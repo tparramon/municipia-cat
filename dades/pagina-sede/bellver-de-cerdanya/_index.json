@@ -900,7 +900,7 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -935,7 +935,7 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -969,7 +969,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1002,7 +1002,7 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1036,7 +1036,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1071,7 +1071,7 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1105,7 +1105,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1140,7 +1140,7 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1174,7 +1174,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1209,7 +1209,7 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1243,7 +1243,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1278,7 +1278,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1313,7 +1313,7 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1345,14 +1345,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a8fb2.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "OGGIR"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "PP-GENERAL": [
+     "OGGIR": [
       "15"
      ]
     },
@@ -1380,18 +1380,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9731ef.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
      "TX-OVP-GENERAL": [
-      "17"
-     ],
-     "TX-GENERAL": [
       "17"
      ]
     },
@@ -1422,7 +1418,7 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1457,7 +1453,7 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1490,21 +1486,14 @@
    "classificacio": {
     "codis": [
      "TX-PARADES",
-     "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "TX-PARADES": [
-      "20"
-     ],
-     "TX-ESPORTS": [
-      "20"
-     ],
-     "TX-ESPECTACLES": [
       "20"
      ]
     },
@@ -1535,7 +1524,7 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -1627,7 +1616,7 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -3283,7 +3272,7 @@
      "IIVTNU"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -3317,7 +3306,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "fase": "inicial",
@@ -3347,7 +3336,7 @@
      "IIVTNU"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -3379,7 +3368,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2026,
@@ -3409,7 +3398,7 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -3442,7 +3431,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2026,
@@ -3469,14 +3458,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9896c7.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
     "contingut": "anunci",
     "numeros": {
-     "TX-AIGUA": [
+     "PP-GENERAL": [
       "22"
      ]
     },
@@ -3503,14 +3492,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72ed50.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
     "contingut": "base",
     "numeros": {
-     "TX-AIGUA": [
+     "PP-GENERAL": [
       "22"
      ]
     },
@@ -3539,7 +3528,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2026
@@ -3568,7 +3557,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -3604,7 +3593,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -3638,9 +3627,9 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
      "TX-EQUIPAMENTS": [
@@ -3674,7 +3663,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -3706,7 +3695,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2026
@@ -3735,7 +3724,7 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -3770,7 +3759,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -3806,7 +3795,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -3838,7 +3827,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "Certificat d'acord"
@@ -3867,7 +3856,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -3900,7 +3889,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2026
@@ -3929,7 +3918,7 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -3963,7 +3952,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2026,
@@ -4127,7 +4116,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -4161,7 +4150,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -4192,11 +4181,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4824f.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "31"
+     ]
+    },
     "detall": "4.- ANUNCI SOBRE LA CONSULTA PÚBLICA"
    }
   },
@@ -4223,7 +4219,7 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "fase": "modificacio",
@@ -4254,7 +4250,7 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "fase": "inicial",
@@ -4281,11 +4277,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ac8a1.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
     "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "31"
+     ]
+    },
     "detall": "Certificat d'acord"
    }
   },
@@ -4313,7 +4316,7 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "exercici": 2026,
@@ -4341,7 +4344,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2026,
@@ -4371,7 +4374,7 @@
      "IBI"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -4404,7 +4407,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "Anunci BOP"
@@ -4433,7 +4436,7 @@
      "ICIO"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -4466,7 +4469,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "Anunci BOP"
@@ -4495,7 +4498,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -4528,7 +4531,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "Anunci BOP"
@@ -7804,11 +7807,10 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--495be0.md",
    "classificacio": {
     "codis": [
-     "IAE",
-     "OGGIR"
+     "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
@@ -8032,11 +8034,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e1fb3.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "exercici": 2024,
     "detall": "CERTIFICAT 2024-0149 [Certificat d'acord]"
    }
@@ -8064,7 +8068,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -8097,7 +8101,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2024,
@@ -8128,7 +8132,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -8160,7 +8164,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "DOGC 9290.- 14.11.24"
@@ -8187,7 +8191,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2024,
@@ -8215,7 +8219,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2024,
@@ -8245,7 +8249,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -8280,7 +8284,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -8316,7 +8320,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -8694,7 +8698,7 @@
      "IIVTNU"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -8745,7 +8749,7 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
     "exercici": 2025,
@@ -8775,7 +8779,7 @@
      "IIVTNU"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -8809,7 +8813,7 @@
      "IIVTNU"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -8844,7 +8848,7 @@
      "ICIO"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -8878,7 +8882,7 @@
      "ICIO"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -8913,7 +8917,7 @@
      "ICIO"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -8947,7 +8951,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -8981,7 +8985,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -9016,7 +9020,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -9050,7 +9054,7 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -9084,7 +9088,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -9118,7 +9122,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -9153,7 +9157,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -9187,7 +9191,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -9222,7 +9226,7 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
@@ -9256,7 +9260,7 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {

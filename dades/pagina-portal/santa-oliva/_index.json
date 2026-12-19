@@ -8164,7 +8164,7 @@
      "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "detall": "https://www.seu-e.cat/documents/2029193/10757434/ORDENAN%C3%87A+FISCAL+TAXA+PER+A+LA+PRESTACI%C3%93+DEL+SERVEI+COL%C2%B7LECTIU+DE+TRANSPORT+URBA+DE+VIATGERS/5e8a1681-3f68-4bae-9466-2b814f455428"
@@ -8194,11 +8194,12 @@
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
-     "TX-SUBMINISTRAMENTS"
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "TX-RESIDUS": [
@@ -8214,6 +8215,9 @@
       "16"
      ],
      "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
       "6"
      ]
     },
@@ -8250,12 +8254,11 @@
      "IBI",
      "TX-ACTIVITATS",
      "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
-    "metode": "regla-cos",
-    "versio_cataleg": 1,
-    "confianca": 0.85,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -8268,9 +8271,6 @@
       "18"
      ],
      "TX-PARADES": [
-      "17"
-     ],
-     "TX-ESPECTACLES": [
       "17"
      ]
     },
@@ -8325,7 +8325,7 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -8366,7 +8366,7 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -8422,10 +8422,10 @@
      "TX-GRUA",
      "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
@@ -8483,8 +8483,9 @@
      "TX-ESPORTS": [
       "10"
      ],
-     "TX-ESPECTACLES": [
-      "17"
+     "TX-EQUIPAMENTS": [
+      "6",
+      "15"
      ]
     },
     "exercici": 2025,
@@ -8534,10 +8535,10 @@
      "TX-GRUA",
      "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -8592,8 +8593,8 @@
      "TX-ESPORTS": [
       "10"
      ],
-     "TX-ESPECTACLES": [
-      "17"
+     "TX-EQUIPAMENTS": [
+      "6"
      ]
     },
     "exercici": 2026,
@@ -8778,10 +8779,10 @@
      "TX-GRUA",
      "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -8839,8 +8840,9 @@
      "TX-ESPORTS": [
       "10"
      ],
-     "TX-ESPECTACLES": [
-      "17"
+     "TX-EQUIPAMENTS": [
+      "6",
+      "15"
      ]
     },
     "exercici": 2025,

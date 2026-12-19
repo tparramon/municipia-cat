@@ -60,7 +60,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -113,7 +113,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -151,14 +151,14 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-GUALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "TX-GENERAL": [
+     "TX-GUALS": [
       "8"
      ]
     },
@@ -195,7 +195,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2025,
@@ -230,7 +230,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -271,7 +271,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-cos",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
@@ -312,7 +312,7 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2025,
@@ -347,7 +347,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -389,12 +389,11 @@
      "ICIO",
      "OGGIR",
      "TX-AIGUA",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
-    "metode": "regla-cos",
-    "versio_cataleg": 1,
-    "confianca": 0.85,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "IAE": [
@@ -410,9 +409,6 @@
       "19"
      ],
      "TX-PARADES": [
-      "12"
-     ],
-     "TX-ESPECTACLES": [
       "12"
      ]
     },
@@ -449,7 +445,7 @@
      "TX-AIGUA"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
@@ -489,7 +485,7 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -530,7 +526,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
@@ -570,9 +566,9 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-numero",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
      "ICIO": [
@@ -611,9 +607,9 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-cos",
-    "versio_cataleg": 1,
-    "confianca": 0.85,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
      "ICIO": [
@@ -653,7 +649,7 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
@@ -694,11 +690,12 @@
      "IBI",
      "IVTM",
      "ICIO",
+     "IIVTNU",
      "TX-AIGUA",
      "TX-URBANISME"
     ],
     "metode": "regla-numero",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
@@ -710,6 +707,9 @@
      ],
      "ICIO": [
       "5"
+     ],
+     "IIVTNU": [
+      "4"
      ],
      "TX-AIGUA": [
       "19"
@@ -751,7 +751,7 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "exercici": 2027,
