@@ -1,0 +1,158 @@
+{
+ "municipi": {
+  "ine": "08198",
+  "nom": "Sant Antoni de Vilamajor",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.santantonidevilamajor.cat",
+  "slug_portal": "santantonidevilamajor"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "auto",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/organitzacio-interna/convocatories-de-personal"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/organitzacio-interna/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/normativa"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/normativa/bonificacions-i-exempcions-dels-tributs-municipals"
+   }
+  ]
+ },
+ "revisat": "2026-12-19",
+ "motor": "6",
+ "resum": {
+  "total": 5,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 5,
+  "documents_text": 5,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 31632,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 64
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--19f183",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08198",
+   "titol": "anunci",
+   "url": "https://www.santantonidevilamajor.cat/media/repository/normativa/BOPB_4912.2025_13-8-26.pdf",
+   "data": null,
+   "pdf": "https://www.santantonidevilamajor.cat/media/repository/normativa/BOPB_4912.2025_13-8-26.pdf",
+   "dins_de": "https://www.santantonidevilamajor.cat/ajuntament/normativa/normativa-en-tramit-daprovacio",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 325,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "117f0025809c4d7d7beb2694c131c8bca8763147daabdaf34bd1a4bfd34fa12e",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--19f183.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f65572",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08198",
+   "titol": "Memòria justificativa",
+   "url": "https://www.santantonidevilamajor.cat/media/repository/projectes_municipals_en_tramit/Proejectes_aprovats/Normativa_en_tramit_d_arpovacio/20260610_-_Memoria.pdf",
+   "data": null,
+   "pdf": "https://www.santantonidevilamajor.cat/media/repository/projectes_municipals_en_tramit/Proejectes_aprovats/Normativa_en_tramit_d_arpovacio/20260610_-_Memoria.pdf",
+   "dins_de": "https://www.santantonidevilamajor.cat/ajuntament/normativa/normativa-en-tramit-daprovacio",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 765,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5a7fa2b2428cf1102d16b9659039cdfe40ad75301eba6c1128d9d8199c15b2d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f65572.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0f9c95",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08198",
+   "titol": "Projecte d'establiment",
+   "url": "https://www.santantonidevilamajor.cat/media/repository/projectes_municipals_en_tramit/Proejectes_aprovats/Normativa_en_tramit_d_arpovacio/20260610_-_Projecte__amb_planols_annex.pdf",
+   "data": null,
+   "pdf": "https://www.santantonidevilamajor.cat/media/repository/projectes_municipals_en_tramit/Proejectes_aprovats/Normativa_en_tramit_d_arpovacio/20260610_-_Projecte__amb_planols_annex.pdf",
+   "dins_de": "https://www.santantonidevilamajor.cat/ajuntament/normativa/normativa-en-tramit-daprovacio",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1616,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "562c42642477e0f1ed73724624967ca421107518b598a52584ceb88924997df0",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0f9c95.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e25d4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08198",
+   "titol": "Conveni laboral",
+   "url": "https://www.santantonidevilamajor.cat/media/repository/documents_oficials/Convenis/Acord_mixt_de_condicions_de_treball_dels_empleats_publics_de_l_Ajuntament_de_Sant_Antoni_de_Vilamajor_per_als_anys_2019-2022.pdf",
+   "data": "2022",
+   "pdf": "https://www.santantonidevilamajor.cat/media/repository/documents_oficials/Convenis/Acord_mixt_de_condicions_de_treball_dels_empleats_publics_de_l_Ajuntament_de_Sant_Antoni_de_Vilamajor_per_als_anys_2019-2022.pdf",
+   "dins_de": "https://www.santantonidevilamajor.cat/ajuntament/organitzacio-interna/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24768,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "cdb1ca1e60e55ed4b7b3b527191ed97f10cd4bceb2abcc8a2886c96b065051ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e25d4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38307f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08198",
+   "titol": "Reglament d'ús del servei públic de recàrrega de vehicles elèctric i/o híbrids endollables al municipi de Sant Antoni de Vilamajor",
+   "url": "https://www.santantonidevilamajor.cat/media/repository/projectes_municipals_en_tramit/Proejectes_aprovats/Normativa_en_tramit_d_arpovacio/20260611_-_Reglament__per_aprovacio___1_.pdf",
+   "data": null,
+   "pdf": "https://www.santantonidevilamajor.cat/media/repository/projectes_municipals_en_tramit/Proejectes_aprovats/Normativa_en_tramit_d_arpovacio/20260611_-_Reglament__per_aprovacio___1_.pdf",
+   "dins_de": "https://www.santantonidevilamajor.cat/ajuntament/normativa/normativa-en-tramit-daprovacio",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4158,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "79b276c0825ca38b76a9d6edbfa3d6d6842e17a595dcd55049d69c0a283e816c",
+   "format": "pdf",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38307f.md"
+  }
+ ],
+ "pendents": 0
+}
