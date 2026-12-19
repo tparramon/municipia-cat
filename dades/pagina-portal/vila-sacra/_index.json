@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 142,
@@ -2210,6 +2210,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b482d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--a8ddfe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17230",
+   "titol": "Mas Moner.rar",
+   "url": "https://seu-e.cat/documents/773393/6765809/Mas+Moner.rar/80b6ec75-bda8-4e25-8bd3-78d31cdeb48f",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/773393/6765809/Mas+Moner.rar/80b6ec75-bda8-4e25-8bd3-78d31cdeb48f"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--e95469",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
@@ -2228,20 +2242,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--e95469.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--a8ddfe",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17230",
-   "titol": "Mas Moner.rar",
-   "url": "https://seu-e.cat/documents/773393/6765809/Mas+Moner.rar/80b6ec75-bda8-4e25-8bd3-78d31cdeb48f",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/773393/6765809/Mas+Moner.rar/80b6ec75-bda8-4e25-8bd3-78d31cdeb48f"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--37b2a0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2254,24 +2254,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/773393/6764979/El+Quint%C3%A0.rar/454093b7-44bd-4736-9539-29cc5805d71e"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "17230",
-   "titol": "plantilla de personal 2016",
-   "url": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
-   "data": "2016",
-   "pdf": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "paraules": 102,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "16d8eb8ae5517507ffd886f0ca892f5cbf613dc8a07d1344af350b8fad504867",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--f3df50",
@@ -2308,7 +2290,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--270270)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "17230",
+   "titol": "plantilla de personal 2016",
+   "url": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "paraules": 102,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "16d8eb8ae5517507ffd886f0ca892f5cbf613dc8a07d1344af350b8fad504867",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a.md"
   }
  ],
- "pendents": 4
+ "pendents": 2
 }

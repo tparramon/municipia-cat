@@ -4,7 +4,7 @@
   "nom": "Santa Maria de Martorelles",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.santamariademartorelles.cat",
+  "web": "https://www.santamariademartorelles.cat",
   "slug_portal": "santamariademartorelles"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santamariademartorelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 165,
   "amb_text": 163,
@@ -255,25 +255,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-0c5034",
-   "titol": "Acta del Ple extraordinària del 9 de octubre de 2023",
-   "data": "2023-10-09",
-   "url": "https://media.seu-e.cat/acteca/825670005/2023/8e98fc2d-4c7d-4977-b28f-bc262d44c323/Acta%20ple%2009-10-2023%201ª.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/825670005/2023/8e98fc2d-4c7d-4977-b28f-bc262d44c323/Acta%20ple%2009-10-2023%201ª.pdf (https://media.seu-e.cat/acteca/825670005/2023/8e98fc2d-4c7d-4977-b28f-bc262d44c323/Acta%20ple%2009-10-2023%201ª.pdf: HTTP Error 404: Not Found)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-72298f",
    "titol": "Acta del Ple extraordinària del 9 de octubre de 2023",
    "data": "2023-10-09",
@@ -286,6 +267,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/825670005/2023/b5b9b33a-c093-4dbd-be35-7629841af07a/Acta%20ple%2009-10-2023%202ª.pdf (https://media.seu-e.cat/acteca/825670005/2023/b5b9b33a-c093-4dbd-be35-7629841af07a/Acta%20ple%2009-10-2023%202ª.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-0c5034",
+   "titol": "Acta del Ple extraordinària del 9 de octubre de 2023",
+   "data": "2023-10-09",
+   "url": "https://media.seu-e.cat/acteca/825670005/2023/8e98fc2d-4c7d-4977-b28f-bc262d44c323/Acta%20ple%2009-10-2023%201ª.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/825670005/2023/8e98fc2d-4c7d-4977-b28f-bc262d44c323/Acta%20ple%2009-10-2023%201ª.pdf (https://media.seu-e.cat/acteca/825670005/2023/8e98fc2d-4c7d-4977-b28f-bc262d44c323/Acta%20ple%2009-10-2023%201ª.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
