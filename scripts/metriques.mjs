@@ -17,7 +17,7 @@
 //   node scripts/metriques.mjs            # els 947
 //   node scripts/metriques.mjs --compta   # només quant triga, sense escriure
 
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { carregaContext, metriques, slug } from './lib/cronologia.mjs'
@@ -27,14 +27,22 @@ const DADES = process.env.MUNICIPIA_CAT ? join(process.env.MUNICIPIA_CAT, 'dades
 const DESTI = process.env.MUNICIPIA_WEB_DADES ?? join(ARREL, 'web', 'public', 'dades')
 const NOMES_COMPTA = process.argv.includes('--compta')
 
+// La carpeta de cada municipi a `web/public/dades/` la decideix `indexa-web`
+// (és la de `dades/`, no el nom passat per `slug()`). Si no s'hi escriu al
+// mateix lloc, la fitxa demana un fitxer que no existeix i la SPA respon amb
+// l'HTML de la portada.
+const MAPA = join(DESTI, 'index.json')
+const carpetes = existsSync(MAPA) ? JSON.parse(readFileSync(MAPA, 'utf8')) : {}
+
 const inici = performance.now()
 const ctx = carregaContext(DADES)
 let escrites = 0
 
 for (const m of ctx.municipis) {
+  if (carpetes[m.ine]) m.carpeta = carpetes[m.ine]
   const d = metriques(ctx, m)
   if (NOMES_COMPTA) continue
-  const cartera = join(DESTI, slug(m.nom))
+  const cartera = join(DESTI, m.carpeta ?? slug(m.nom))
   mkdirSync(cartera, { recursive: true })
   writeFileSync(join(cartera, 'metriques.json'), JSON.stringify(d) + '\n')
   escrites += 1
