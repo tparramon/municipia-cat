@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "08249",
+  "nom": "Santa Fe del Penedès",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.santafepenedes.cat",
+  "slug_portal": "santafedelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santafedelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 79,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-6b4ab2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 04, impost sobre l'increment de valor dels terrenys de naturalesa urbana, OF núm. 11, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3692237",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692237",
+   "fitxer": "documents/OF-2024-6b4ab2.md",
+   "pagines": 1,
+   "paraules": 377,
+   "sha256": "e4430ed683c3ac39",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365059"
+  },
+  {
+   "id": "OF-2024-e4e70a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 04, impost sobre l¿increment de valor dels terrenys de naturalesa urbana, OF núm. 11, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3713716",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713716",
+   "fitxer": "documents/OF-2024-e4e70a.md",
+   "pagines": 42,
+   "paraules": 28231,
+   "sha256": "1057a4f5001d5d54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (42 pàgines). S'ha transcrit el que fa referència a Santa Fe del Penedès (pàg. 1–42); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–42",
+   "pagines_text": 42,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365059"
+  },
+  {
+   "id": "OF-2025-7b51bb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-29",
+   "url": "http://bop.diba.cat/anunci/3841287",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3841287",
+   "fitxer": "documents/OF-2025-7b51bb.md",
+   "pagines": 1,
+   "paraules": 360,
+   "sha256": "d4c44860f58ee072",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515847"
+  },
+  {
+   "id": "OF-2025-cf3446",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3876252",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876252",
+   "fitxer": "documents/OF-2025-cf3446.md",
+   "pagines": 35,
+   "paraules": 22188,
+   "sha256": "2bb929c7fc1e9b2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (35 pàgines). S'ha transcrit el que fa referència a Santa Fe del Penedès (pàg. 1–35); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–35",
+   "pagines_text": 35,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515847"
+  }
+ ]
+}

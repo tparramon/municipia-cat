@@ -1,0 +1,70 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--908a2b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "25033"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — 1/24 (BOPL 232)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/232/202423209886.pdf"
+data: "2024-12-02"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/232/202423209886.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/16669952"
+pagines: 1
+paraules: 400
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Anunci** 
+
+El Ple de l’Ajuntament d’Artesa de Lleida, en sessió 23 de setembre de 2024 ha aprovat inicialment l'expedient de modificació de crèdit núm. 1/2024, mitjançant suplement de crèdit, que cal finançar mitjançant nous i majors ingressos i amb romanent líquid de tresoreria. 
+
+L’expedient ha estat sotmès a informació pública mitjançant edicte publicat al BOP de Lleida núm. 209 de 29 d’octubre de 2024 i a l’e_tauler municipal del mateix dia. 
+
+Durant el termini de 15 dies hàbils d’exposició pública de l’expedient no s’han presentat al·legacions. 
+
+Per aquest motiu els acords provisionals es consideren definitivament aprovats amb data 21 de novembre de 2024, a l’empara de l’acord adoptat pel Ple de l’Ajuntament en sessió de 20 de març de 2024 i de l’article 38 del Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol I del Títol Sisè de la Llei 39/1988, de 28 de desembre, reguladora de les hisendes locals. 
+
+Contra la present resolució, que posa fi a la via administrativa, es pot interposar recurs contenciós administratiu davant el Jutjat Contenciós-Administratiu de Lleida, en el termini de dos mesos, a comptar des del dia següent de la seva publicació d’acord amb l’article 10 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa. 
+
+D’acord amb el que disposa l'article 20.3 del Reial Decret 500/1990, de 20 d’abril en relació amb l’article 38.1 del mateix reglament, es procedeix a la publicació del pressupost resultant, resumit per capítols: 
+
+|**Despeses**|**2024**|
+|---|---|
+|Capítol 1|542.624,00|
+|Capítol 2|989.976,86|
+|Capítol 3|26.095,00|
+|Capítol 4|26.550,00|
+|Capítol 5|0|
+|Capítol 6|257.484,00|
+|Capítol 7|0|
+|Capítol 9|95.900,00|
+|**Total**|**1.938.629,86**|
+
+
+|**Ingressos**|**2024**|
+|---|---|
+|Capítol 1|481.490,96|
+|Capítol 2|31.000,00|
+|Capítol 3|306.838,00|
+|Capítol 4|744.473,00|
+|Capítol 5|24.000,00|
+|Capítol 6|0|
+|Capítol 7|257.481,00|
+|Capítol 8|93.346,90 €|
+|Capítol 9|-   €|
+|**Total**|**1.938.629,86 €**|
+
+
+Artesa de Lleida, document signat electrònicament a la data que consta al marge 
+
+# L’Alcaldessa 
+
+Mariona Rebull Berengué 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per MARIONA REBULL BERENGUÉ -  (FIRMA) en data 27/11/2024
+

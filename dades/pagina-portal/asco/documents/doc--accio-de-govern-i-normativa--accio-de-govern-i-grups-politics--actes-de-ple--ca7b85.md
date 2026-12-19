@@ -1,0 +1,321 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ca7b85"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43019"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/4301920002/2016/335529fc-5a53-4c1d-a0a3-31a92f6d7c65/2016-05-30.PLE.pdf"
+data: "2016-05-30"
+pdf: "https://media.seu-e.cat/acteca/4301920002/2016/335529fc-5a53-4c1d-a0a3-31a92f6d7c65/2016-05-30.PLE.pdf"
+pagines: 4
+paraules: 784
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+NO 971292 E
+
+IDENTIFICACIÓ DE LA SESSIÓ
+
+Núm.: 04/2016
+
+Dia: 830 de maig de 2016
+Organ: Ple
+
+Hora: De 12:00 a 12:30 hores
+Lloc: Ajuntament d'Ascó
+Caràcter: Extraordinària
+Convocatòria: Primera
+
+ASSISTENTS
+
+President:
+
+Sr. José M. Buixeda Ruana
+Regidors:
+
+Sr. José Jaimot Jiménez
+
+Sr. Salvador Florido Florido
+Sr. Ramon Plaza Doménech
+Sra. Montserrat Lerma Díaz
+Sra. Margarita Daura Biarnés
+Sr. Josep Serra Serra
+
+Sra. Cristina Serra Cavallé
+Sr. Miquel Àngel Ribes Jornet
+Secretari Acctal.:
+
+Sr. Joan M. Monté Ferrús
+
+ORDRE DEL DIA PREVIST.
+
+1.- Sorteig dels Presidents i Vocals de les Meses Electorals per a les Eleccions a
+Corts Generals a celebrar el 26 de juny de 2016.
+
+DESENVOLUPAMENT DE LA SESSIÓ.
+
+1.- SORTEIG DELS PRESIDENTS I VOCALS DE LES MESES ELECTORALS PER
+A LES ELECCIONS A CORTS GENERALS A CELEBRAR EL 26 DE JUNY DE
+2016.
+
+A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la vigent
+Llei Orgànica 5/1985, del règim electoral general, una vegada complertes totes les
+formalitats legals establertes, es procedeix al sorteig públic per a la formació de la
+mesa electoral que es constituirà el dia 26/06/2016, per a les eleccions
+convocades mitjançant Reial Decret 100/2004, resultant les persones que
+s'expressen i per als càrrecs que es detallen.
+
+130
+
+<!-- pàgina 2 -->
+
+NÒ 971293 E
+
+SECCIÓ: 1
+
+MESA: A
+TITULARS:
+
+PRESIDENT: DNI
+BIELSA BALAGUER, JOAQUIN 17713895P
+1r VOCAL: DNI
+
+JUAN GARCIA, SERGI 3990681 9VV
+2n VOCAL: DNI
+BIARNES GAIG, TOMAS 39472356D
+SUPLENTS:
+
+DEL PRESIDENT: DNI
+BIARNES SANZ, JOSEP MIQUEL 78577297M
+DEL PRESIDENT: DNI
+FRANCO TRIGO, JOSE CARLOS 46114947Q
+DEL 1r VOCAL: DNI
+BIARNES MASIP, MIQUEL 39906704VV
+DEL 1r VOCAL: DNI
+CABALLERO PARRAMON, CESAR 39738833P
+DEL 2n VOCAL: DNI
+BAIGES MONTANA, FRANCISCO 39642115M
+DEL 2n VOCAL: DNI
+AGUILERA FIGUEROA, HUGO JAVIER. /41029236L
+
+SECCIÓ: 1 - MESA: A
+
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: ESPANA SALVADOR, ISABEL
+
+DNI 38063327Y
+
+DEL PRESIDENT: GRAU PI, JORDI
+
+DNI 39866183F
+
+DEL PRESIDENT: LLORET TURLAN, JUAN ANTONIO
+
+DNI 17995348X
+
+DEL PRESIDENT: ALABART ALCOBER, JOSE MARIA
+
+DNI 77834054F
+
+DEL PRESIDENT: ESTRAMPES BLANCH, JORDI
+
+DNI 40915922A
+
+DEL PRESIDENT: FRANQUET SERRA, JORDI
+
+DNI 39887859V
+
+DEL 1r VOCAL: JORDA GARCIA, M ISABEL
+
+DNI 77834847H
+
+DEL 1r VOCAL: ALBERTON RIBES, SERGI
+
+DNI 39738503T
+
+DEL 1r VOCAL: BIARNES BIARNES, JOSE MARIA
+
+DNI 39850118L
+
+DEL 1r VOCAL: ALVAREZ MUNOZ, ANTONIO
+
+DNI 25927368C
+
+DEL 1r VOCAL: LOPEZ CAMPO, MARTIN
+
+DNI 12203963VV
+
+DEL 2n VOCAL: CONTRERAS JORDA, NADIA
+
+DNI 77834870H
+
+DEL 2n VOCAL: JORDA CABACES, JOSE ANTONIO
+
+DNI 39836484R
+
+DEL 2n VOCAL: CASTAN PROS, GEMMA
+
+DNI 47858974E
+
+131
+
+<!-- pàgina 3 -->
+
+No 9/1294 E
+
+DEL 2n VOCAL: GRAU BORRELL, M PILAR
+
+DNI 77834941C
+
+DEL 2n VOCAL: GRACIA DELGADO, CARMEN
+
+DNI 18410924E
+
+DEL 2n VOCAL: LLOP CABRE, JOSE MARIA
+
+DNI 39830692M
+
+DNI 39905019L
+
+DEL 2n VOCAL: FONDEVILLA PLA, MARTA
+
+SECCIÓ: 1
+
+MESA: B
+
+TITULARS:
+
+PRESIDENT: DNI
+TARRAGO GRAU, MARIANO 78579593R
+1r VOCAL: DNI
+SERRA GALINDO, RUBEN 47856991V
+2n VOCAL: DNI
+
+VELA BONELL, SONIA 39903490P
+SUPLENTS:
+
+DEL PRESIDENT: DNI
+SALVADOR RUBIO, ENRIC 35054589J
+DEL PRESIDENT: DNI
+PINDADO LOPEZ, VICTOR 47856234L
+DEL 1r VOCAL: DNI
+SERRA RIBES, M DOLORS 39835189V
+DEL 1r VOCAL: DNI
+
+RIBES SERRES, ANGEL 39907736E
+DEL 2n VOCAL: DNI
+MARTINEZ COSTA, JOSEP 78064259M
+DEL 2n VOCAL: DNI
+SERRA GRAU, MARIA CARMEN —/39011129R
+
+SECCIÓ: 1 - MESA: B
+
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: RIUS BIARNES, MONTSERRAT
+
+DNI 77834924A
+
+DEL PRESIDENT: SERRA RIBES, ANTONIO
+
+DNI 77884508E
+
+DEL PRESIDENT: VALLES RADUA, CARMEN
+
+DNI 39850112J
+
+DEL PRESIDENT: TARRAGO GRAU, M LUISA
+
+DNI 39855362L
+
+DEL PRESIDENT: SERRA JORDA, NURIA
+
+DNI 77834857M
+
+DEL PRESIDENT: RIBES SERRA, JOAN
+
+DNI 39857992G
+
+DEL PRESIDENT: SERRA CAVALLE, RAUL JUAN
+
+
+DEL 1r VOCAL: MARTINEZ LOSILLA, ANTONIO
+
+DNI 39864553X
+
+132
+
+<!-- pàgina 4 -->
+
+DEL 1r VOCAL: SANS MONTORNES, ROSA
+
+
+DEL 1r VOCAL: SANCHEZ CALDERON, M DEL CARMEN
+
+DNI 77112490E
+
+DEL 1r VOCAL: MORCILLO BORRELL, ALBERT
+
+DNI 47857655Z
+
+DEL 1r VOCAL: RADUA MOYA, SILVIA
+
+DNI 39892594Z
+
+DEL 1r VOCAL: PUERTAS RIBES, EVA
+
+DNI 39905907X
+
+DEL 1r VOCAL: MARTINEZ FONT, ADRIA
+
+DNI 47857667A
+
+DEL 2n VOCAL: ROIGE MONTORNES, NURIA
+
+DNI 39919940J
+
+DEL 2n VOCAL: SERRA JORDA, LLUIS
+
+DNI 778348678
+
+DEL 2n VOCAL: MONTANA SERRANO, MONTSERRAT
+
+DNI 39852025V
+
+DEL 2n VOCAL: MARGALEF POLL, ROSA ANA
+
+DNI 40927 750D
+
+DEL 2n VOCAL: SERRANO BORRELL, JOSE MIGUEL
+
+DNI 398608558
+
+DEL 2n VOCAL: MARTINEZ COSTA, ANGEL
+
+DNI 40875291J
+
+No 9/1295 E
+
+SEGON.- Comunicar aquest Decret a la Junta Electoral de Zona, mitjançant
+
+certificat acreditatiu del mateix.
+
+El President aixeca la sessió, de la qual, com a Secretari Acctal. estenc aquesta acta.
+
+Visti Pla EL SECRETARI ACCTAL.
+
+EL PRESIDENT
+
+DILIGÈNCIA.- Per a fer constar que la present acta consta de 4 folis, del núm.
+971.292 E al núm. 971.295 E, del timbre comunitari i del núm. 130 al núm. 133, del
+
+de la Corporació Municipal.
+
+EL SECRETARI ACCTAL.
+
+133
+

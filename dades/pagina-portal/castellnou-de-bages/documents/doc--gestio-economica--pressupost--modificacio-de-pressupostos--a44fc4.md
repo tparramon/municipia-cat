@@ -1,0 +1,122 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a44fc4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08062"
+titol: "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000222.pdf&533f4641e9259a6c2b85a38977e1b4ea4100c81e54568fc0cd6eda36a5ad98b9"
+data: "2013-01-16"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000222.pdf&533f4641e9259a6c2b85a38977e1b4ea4100c81e54568fc0cd6eda36a5ad98b9"
+fitxa: "https://cido.diba.cat/normativa_local/397050"
+pagines: 2
+paraules: 929
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dimecres, 16 de gener de 2013 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Castellnou de Bages** 
+
+## _EDICTE d'aprovació inicial d’un expedient de modificació de crèdits_ 
+
+El Ple de l’Ajuntament de Castellnou de Bages, en sessió ordinària celebrada el dia 20 de desembre de 2012, acorda l’aprovació inicial de l’expedient de suplement de crèdits i de crèdit extraordinari finançat mitjançant anul·lacions o baixes de crèdits d’altres partides i mitjançant el romanent líquid en tresoreria, amb el següent resum per capítols: 
+
+## 1.- SUPLEMENT DE CRÈDITS 
+
+|PARTIDA|NOM<br>C|ONSIGNACIÓ<br>INICIAL|PROPOSTA<br>D'INCREMENT<br>|CONSIGNACIÓ<br>DEFINITIVA|
+|---|---|---|---|---|
+|920/12004|RETRIBUCIONS BÀSIQUES SOUS FUNCIONARIS GRUP C2<br>|31.000|3.700|34.700|
+|920/12006|RETRIBUCIONS BÀSIQUES TRIENNIS FUNCIONARIS<br>|700|1.600|2.300|
+|920/12009|ALTRES RETRIBUCIONS BÀSIQUES<br>|48.000|400|48.400|
+|920/12100|RETRIBUCIONS COMPLEMENTARIES FUNCIONARIS COMPLEMENT DESTÍ|21.000|1.600|22.600|
+|155/131|PERSONAL LABORAL INDEFINIT NO FIX (BRIGADA I NETEJA)|31.000|54.000|85.000|
+|231/16000|SEGURETAT SOCIAL|80.000|22.000|102.000|
+|920/205|LLOGUER DE MOBILIARI I ESTRIS|600|4.000|4.600|
+|920/22000|MATERIAL D'OFICINA NO INVENTARIABLE|3.000|2.000|5.000|
+|165/22100|ELECTRICITAT ENLLUMENAT PÚBLIC|30.000|12.000|42.000|
+|920/22100|ELECTRICITAT AJUNTAMENT I EDIFICI SERVEIS|32.500|8.000|40.500|
+|920/22113|MANUTENCIÓ D'ANIMALS RECOLLIDA GOSSOS|300|800|1.100|
+|334/22200|TELÈFON PUNT D'INFORMACIÓ|600|600|1.200|
+|920/22602|PUBLICITAT I PROPAGANDA (COPISTERIA SARRIÓ)<br>|900|500|1.400|
+|920/22706|ESTUDIS I TREBALLS TÈCNICS|31.300|6.000|37.300|
+|920/461|CONSELL ESPORTIU DEL BAGES (SOCORRISTA)|9.000|1.000|10.000|
+|337/462|TÈCNIC DE JOVENTUT<br>|2.500|1.000|3.500|
+|920/465|CONSELL COMARCAL (INFORMÀTICA,PROTECCIÓ CIVIL,TRANSPORTS, CEMENTIRI)|4.460|300|4.760|
+|323/479|SUBVENCIONS ESCOLES (RIU D'OR, IES D'AURO, L'OLIVAR, LLISSACH)<br>|6.600|600|7.200|
+|231/48|ATENCIÓ DOMICILIÀRIA (SAD)|18.000|2.000|20.000|
+|232/48|A FAMÍLIES DESFAVORIDES|4.000|2.000|6.000|
+|321/48|BENESTAR SOCIAL COLÒNIES I BEQUES ESCOLA|3.500|500|4.000|
+|155/609|1ªFASE URBANITZACIÓ PASSATGE ESCOLA|3.400|26.000|29.400|
+|TOTAL||362.360,00|150.600,00|512.960,00|
+
+
+## 2.- CRÈDITS EXTRAORDINARIS 
+
+|PARTIDA|NOM|PROPOSTA DE CONSIGNACIÓ|
+|---|---|---|
+|920/206|RENTING MULTIFUNCIONES ES5461(FAX)|411,35|
+|TOTAL||411,35|
+
+
+## TOTAL DESPESES PER FINANÇAR: 151.011,35. 
+
+## FINANÇAMENT QUE ES PROPOSA 
+
+## 1.- ANUL·LACIONS O BAIXES DELS CRÈDITS DE PARTIDES DE DESPESES 
+
+|PARTIDA|NOM|CONSIGNACIÓ<br>INICIAL|PROPOSTA A<br>LA BAIXA<br>|CONSIGNACIÓ<br>DEFINITIVA|
+|---|---|---|---|---|
+|920/131|PERSONAL LABORAL INDEFINIT NO FIX (OFICINES)<br>|50.000|10.000|40.000|
+|920/203|ARRENDAMENTS RENTING MAQUINÀRIA I UTILLATGE (ESCOMBRADORA DUMPER)|12.752,28|2.000|10.752,28|
+|132/204|ARRENDAMENTS RENTING VEHICLE MUNICIPAL<br>|9.219,12|2.600|6.619,12|
+|334/212|SALA POLIVALENT (PLAFÓ DECORACIÓ)|2.000|2.000|0|
+|920/22002|MATERIAL INFORMÀTIC NO INVENTARIABLE (SOFTWARE I ALTRES)|3.000|2.000|1.000|
+|161/22101 <br>|REBUTS D'AIGUA<br>|1.000|1.000|0|
+|312/22200|TELÈFON DISPENSARI|700|500|200|
+|920/224<br>|PRIMES D'ASSEGURANCES<br>|14.000|7.000|7.000|
+|920/22603|PUBLICACIÓ EN DIARIS OFICIALS I PERIÒDICS (BOP, DOG, REGIO7)|4.000|2.500|1.500|
+|920/22604 <br>|ASSESSORAMENT JURÍDIC REGISTRE DE LA PROP. I NOTARI<br>|4.100|3.000|1.100|
+|912/23000|DIETES CÀRRECS ELECTIUS|3.500|1.000|2.500|
+|920/23020|DIETES DEL PERSONAL AJUNTAMENT|1.200|1.000|200|
+|233/48|ARRENJAMENT EN DOMICILI(GENT GRAN)|1.500|1.500|0|
+|324/48|DINAMITZACIÓ INFANTIL (SUBVENCIÓ ESCOLA BRESSOL)|10.500|5.500|5.000|
+|912/48|PREVISIÓ PER ATENDRE ALTRES(XEC-SERVEI)<br>|1.200|900|300|
+|155/619|CAMÍ DE BALSARENY A CASTELLNOU|5.900|5.900|0|
+
+
+1
+
+<!-- pàgina 2 -->
+
+|||Dimecres, 16 de gener de 2013||||
+|---|---|---|---|---|---|
+|PARTIDA|NOM|C|ONSIGNACIÓ<br>INICIAL<br>PRO|POSTA A<br>LA BAIXA|<br>CONSIGNACIÓ<br>DEFINITIVA|
+|321/623|TUBS DES<br>|AIGUA CARRER RIERA-TERRES ESCOLA<br>|3.100|3.100|0|
+|920/623|MILLORA X|ARXA D'AIGUA (AIGÜES DE MANRESA)|6.500|3.000|3.500|
+|920/629|ALTRES INV|ERSIONS NOVES ASSOCIADES AL FUNCIONAMENT OPERATIU DELS SERVEIS|42.000|30.000|12.000|
+|169/633|PALA LLEV<br>|ANEUS<br>|7.500|7.500|0|
+|338/635|DECORACI|Ó SALA DE PLENS(PLAFÓ ESCUT CASTELLNOU)|1.000|1.000|0|
+|TOTAL|||184.671,40|93.000,00|91.671,40|
+|2.- ROM|ANENT LÍ|QUID DE TRESORERIA<br>ROMANENT LÍQUID DE TRESORERIA NO AFECTAT I DISPONIBL|E<br>58.011,35|||
+|||TOTAL|58.011,35|||
+
+
+TOTAL FINANÇAMENT: 151.011,35 
+
+I en compliment de l’establert en l’article 169.1, per remissió del 177.2, del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals, es sotmet l’expedient a exposició pública pel termini de quinze dies a comptar des del dia següent de la inserció d’aquest anunci en el Butlletí Oficial de la Província, perquè els interessats puguin examinar l’expedient i presentar les reclamacions que estimin oportunes. 
+
+Si transcorregut el citat termini no s’haguessin presentat al·legacions, es considerarà aprovat definitivament l’Acord. 
+
+Castellnou de Bages, 3 de gener de 2013 L’alcalde, Francesc Martínez i Vilaseca 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002 
+
+2
+

@@ -4,7 +4,7 @@
   "nom": "Albesa",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://albesa.cat",
+  "web": "https://www.albesa.cat",
   "slug_portal": "albesa"
  },
  "font": {
@@ -69,7 +69,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 36,
@@ -145,25 +145,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--630642",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25008",
-   "titol": "Anunci BOP desistiment convocatòria provisió interina lloc de treball de Secretaria-Intervenció (SIAL) de l’Ajuntament d’Albesa",
-   "url": "https://albesa.eadministracio.cat/preview-document/442f6575-bad9-4bd8-9ac2-1d950a42120f",
-   "data": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/d9afbde9-f094-4a99-815b-f37461a5d72f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 461,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ede9c688c8933300c15e4504834b1600c7338e3a858bb13dc5e76b4f3707088f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--630642.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--ab0f66",
@@ -316,6 +297,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--fe1ed8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--630642",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25008",
+   "titol": "Anunci BOP desistiment convocatòria provisió interina lloc de treball de Secretaria-Intervenció (SIAL) de l’Ajuntament d’Albesa",
+   "url": "https://albesa.eadministracio.cat/preview-document/442f6575-bad9-4bd8-9ac2-1d950a42120f",
+   "data": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/d9afbde9-f094-4a99-815b-f37461a5d72f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 461,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ede9c688c8933300c15e4504834b1600c7338e3a858bb13dc5e76b4f3707088f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--630642.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0b902c",
@@ -489,25 +489,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1305b8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--e6cfc9",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25008",
-   "titol": "anunci aprov inicial pressupost 26",
-   "url": "https://albesa.eadministracio.cat/preview-document/e5c7f58a-9617-4ccf-95b7-d71d37faa423",
-   "data": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/7768734e-4f66-4187-be42-c86c99a16c37/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 189,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "046413bbc2d485931d2143f5c6f50575333c079d645221a42aaa0a1f025accf1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e6cfc9.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--eb8bd4",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -525,6 +506,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--eb8bd4.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e6cfc9",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25008",
+   "titol": "anunci aprov inicial pressupost 26",
+   "url": "https://albesa.eadministracio.cat/preview-document/e5c7f58a-9617-4ccf-95b7-d71d37faa423",
+   "data": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/7768734e-4f66-4187-be42-c86c99a16c37/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 189,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "046413bbc2d485931d2143f5c6f50575333c079d645221a42aaa0a1f025accf1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e6cfc9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--7e53d8",
@@ -736,6 +736,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fcabf6.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25008",
+   "titol": "CTES ANUALS_MEMORIA 2025",
+   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--80833c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -753,22 +769,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--80833c.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25008",
-   "titol": "CTES ANUALS_MEMORIA 2025",
-   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 1

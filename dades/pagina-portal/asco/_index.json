@@ -4,14 +4,14 @@
   "nom": "Ascó",
   "comarca": "Ribera d'Ebre",
   "provincia": "Tarragona",
-  "web": "http://www.asco.cat",
+  "web": "https://www.asco.cat",
   "slug_portal": "asco"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 798,
@@ -14166,5 +14166,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28942/3670372/20200122Entitats.xls/986a31e8-7951-4b66-88d5-805b0beb83ce"
   }
  ],
- "pendents": 1545
+ "pendents": 1745,
+ "en_curs": true
 }
