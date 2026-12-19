@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25034",
+  "nom": "Artesa de Segre",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.artesadesegre.cat",
+  "slug_portal": "artesadesegre"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/artesadesegre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 14,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CVL-2023-801522",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament d'Artesa de Segre per al Pla educatiu d'entorn.",
+   "data": "2023-10-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1493/2023_5_1493_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1493/2023_5_1493_0.pdf",
+   "fitxer": "documents/CVL-2023-801522.md",
+   "pagines": 7,
+   "paraules": 3979,
+   "sha256": "a90a2c97287d5423",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-1ad604",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament d'Artesa de Segre, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Artesa de Segre en un context de control dels rebrots de la malaltia.",
+   "data": "2021-04-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1705/2021_5_1705_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1705/2021_5_1705_0.pdf",
+   "fitxer": "documents/CVL-2021-1ad604.md",
+   "pagines": 7,
+   "paraules": 4207,
+   "sha256": "71804648c2372b5b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

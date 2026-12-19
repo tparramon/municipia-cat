@@ -1,0 +1,76 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7ae91d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43020"
+titol: "2024-0087 Decret de la convocatòria PLN2024-04.pdf"
+url: "https://seu-e.cat/documents/2677587/17043040/2024-0087+Decret+de+la+convocat%C3%B2ria+PLN2024-04.pdf/3e6e3368-bdb6-4573-be4a-849f25690229"
+data: "2024-04-16"
+pdf: "https://seu-e.cat/documents/2677587/17043040/2024-0087+Decret+de+la+convocat%C3%B2ria+PLN2024-04.pdf/3e6e3368-bdb6-4573-be4a-849f25690229"
+pagines: 2
+paraules: 256
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+|**Expedient núm.**|**Òrgan col·legiat**|
+|---|---|
+|PLN/2024/4|El ple|
+
+
+## **Amadeu Benach Miquel, EN QUALITAT DE PRESIDENT D’AQUEST ÒRGAN, DISPOSO:** 
+
+**PRIMER.** Que es convoqui la propera sessió d’aquest òrgan col·legiat: 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+## **Tipus de convocatòria:** 
+
+## Extraordinària 
+
+Motiu: «Sorteig públic per designació dels membres de les Meses Electorals amb motiu de les Eleccions al Parlament de Catalunya que s'han de celebrar en data 12 de maig de 2024 i resolució de les al·legacions presentades al Pressupost General de l'exercici 2024.» 
+
+## **Data i hora:** 
+
+16 / d’abril / 2024 a les 20:00 
+
+## **Lloc:** 
+
+Sala de Plens 
+
+## **Participació a distància:** 
+
+No admet participació a distància 
+
+**SEGON.** Que es duguin a terme els tràmits legals oportuns per a efectuar la convocatòria i la notificació als membres d’aquest òrgan col·legiat. 
+
+**TERCER.** Fixar l’ordre del dia següent: 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  Expedient 431/2024. Sorteig públic de designació dels membres de les Meses Electorals amb motiu de les Eleccions al Parlament de Catalunya que s'han de celebrar el dia 12 de maig de 2024 
+
+2.  Expedient 1276/2023. Resolució de les al·legacions presentades contra l'acord d'aprovació inicial del Pressupost General de l'exercici 2024 i acordar la seva aprovació definitiva
+
+<!-- pàgina 2 -->
+
+3.  Entrega de pins als regidors i regidores nous de la legislatura 2023-2027 
+
+4.  Manifest de l'Alcalde 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+No hi ha assumptes 
+
+## **C) PRECS I PREGUNTES** 
+
+No hi ha assumptes 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+
