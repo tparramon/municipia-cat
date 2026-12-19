@@ -24,8 +24,11 @@
       property="og:description"
       content="Les dades oficials de cada ajuntament i, aviat, la documentacio dels seus portals de transparencia."
     />
-    <link rel="canonical" href="https://municipia.cat/" />
-    <meta property="og:url" content="https://municipia.cat/" />
+    <!-- El canonical i og:url els posa el router a cada ruta (router.js). Aquí
+         no n'hi ha cap: és el mateix HTML per a totes les rutes, i un canonical
+         fix a la portada declarava les 947 fitxes duplicats de `/`. Google
+         demana que, si el canonical es posa amb JavaScript, l'HTML no en porti
+         un altre de diferent. -->
     <meta property="og:image" content="https://municipia.cat/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
