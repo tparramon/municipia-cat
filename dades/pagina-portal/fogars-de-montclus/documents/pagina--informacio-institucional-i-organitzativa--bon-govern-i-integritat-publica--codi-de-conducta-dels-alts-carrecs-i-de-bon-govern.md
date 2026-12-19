@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/fogarsdemontclus/govern-obert-i-transparencia/inf
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 346
+paraules: 377
 extraccio: "html"
 motor: "6"
 ---
@@ -50,3 +50,7 @@ Els principis establerts a la llei són una llista de caràcter obert que permet
 Des de la Xarxa de Governs Transparents s'ha elaborat aquest model de codi de conducta dels alts càrrecs dels ens locals, i una guia per a l'aplicació del model de codi. També s'han elaborat models de registre de regals, invitacions a àpats i esdeveniments, viatges i entrevistes i reunions per donar compliment al codi de conducta.
 
 [MODEL CODI DE CONDUCTA](https://seu-e.cat/documents/17153459/0/Anunci+BOPB+aprovacio+definitiva+codi+etic+i+de+bon+govern.pdf/f1ce3c4b-2761-465b-928f-94abcdae5f85)
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi ètic i de bon govern | 2024-06-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17248047) |  |
