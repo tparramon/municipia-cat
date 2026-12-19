@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08064",
+  "nom": "Castellterçol",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "https://www.castelltersol.cat",
+  "slug_portal": "castelltercol"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/castelltercol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 10,
+  "ocr": 2
+ },
+ "documents": [
+  {
+   "id": "CV-2025-3936de",
+   "titol": "Ajuntament de Castellterçol, empleats públics",
+   "data": "2025-08-22",
+   "url": "https://cido.diba.cat/convenis_collectius/19975356",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-a1d6f2",
+   "titol": "Ajuntament de Castellterçol, personal laboral",
+   "data": "2010-04-15",
+   "url": "https://cido.diba.cat/convenis_collectius/15643",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_04_20100415_B901_20100415_017_021.pdf",
+   "fitxer": "documents/CV-2010-a1d6f2.md",
+   "pagines": 5,
+   "paraules": 7056,
+   "sha256": "5d204ac972793a49",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-6be6f5",
+   "titol": "Ajuntament de Castellterçol, personal funcionari",
+   "data": "2010-04-15",
+   "url": "https://cido.diba.cat/convenis_collectius/15642",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_04_20100415_B901_20100415_013_017.pdf",
+   "fitxer": "documents/CV-2010-6be6f5.md",
+   "pagines": 5,
+   "paraules": 7141,
+   "sha256": "214ca84896220f51",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
