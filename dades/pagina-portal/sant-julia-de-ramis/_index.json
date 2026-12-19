@@ -4,14 +4,14 @@
   "nom": "Sant Julià de Ramis",
   "comarca": "Gironès",
   "provincia": "Girona",
-  "web": "http://www.santjuliaderamis.cat",
+  "web": "https://www.santjuliaderamis.cat",
   "slug_portal": "santjuliaderamis"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "motor": "6",
  "resum": {
   "total": 335,
@@ -5697,5 +5697,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   }
  ],
- "pendents": 577
+ "pendents": 736,
+ "en_curs": true
 }
