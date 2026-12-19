@@ -11,7 +11,7 @@ font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 138
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Relació factures gener 2020](https://seu-e.cat/documents/1222386/11446353/Relaci%C3%B3+factures+gener+2020/d7019dbe-db28-4125-9ce4-2928dfc036dc)
 

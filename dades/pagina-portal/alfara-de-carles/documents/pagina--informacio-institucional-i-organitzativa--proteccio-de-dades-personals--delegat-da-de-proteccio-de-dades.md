@@ -11,13 +11,13 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Les dades de contacte del delegat de protecció de dades a publicar són:
 
 Nom: Diputació de Tarragona - Unitat de Protecció de dades i Transparència
 
-Correu electrònic: [p](https://seu-e.cat/cdn-cgi/l/email-protection#3d4e5c50134d4f5249585e5e5452595c59584e7d59544d495c135e5c49)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+Correu electrònic: [p](https://seu-e.cat/cdn-cgi/l/email-protection#c8bba9a5e6b8baa7bcadababa1a7aca9acadbb88aca1b8bca9e6aba9bc)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Telèfon: [977.29.66.99](callto:977.29.66.99)
 

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 198
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega relació de decrets gener 2017](https://seu-e.cat/documents/1222386/0/relaci%C3%B3+de+decrets+gener+2017/ae64d8a8-c12d-4f7d-8110-b013810fb8a4)
 

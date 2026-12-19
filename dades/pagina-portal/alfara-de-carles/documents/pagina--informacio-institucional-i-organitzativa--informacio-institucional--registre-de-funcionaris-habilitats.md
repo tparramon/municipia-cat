@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "43008"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/alfaradecarles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
-data: "2026-12-11"
+data: "2026-12-19"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 57
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 |  |  |  |  |
 | --- | --- | --- | --- |

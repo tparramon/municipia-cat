@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 En l'actualitat, només hi ha una persona amb contracte temporal i una interí a l'Ajuntament d’Alfara de Carles.
 

@@ -1,0 +1,144 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--631a4a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08285"
+titol: "Borsa de treball de places d'Auxiliar de biblioteca — Llista d'admesos i exclosos. Tribunal. Data de la prova — Canvi data de la 1a prova. Data anterior: 09/06/2023 (TA 0)"
+url: "https://torello.cat/wp-content/uploads/2023/06/edicte-llista-definitiva-borsa-auxiliars-biblioteca-3211.pdf"
+data: "2023-06-08"
+pdf: "https://torello.cat/wp-content/uploads/2023/06/edicte-llista-definitiva-borsa-auxiliars-biblioteca-3211.pdf"
+fitxa: "https://cido.diba.cat/oposicions/15331891"
+pagines: 4
+paraules: 1434
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN RECURSOS HUMANS 
+
+DOCUMENT ANUNCI Codi Segur de Verificació: 274d8d41-7fb1-48e2-bc5a-6b8fec8217c6 Origen: Administració Identificador document original: ES_L01010014_2023_16381198 Data d'impressió: 08/06/2023 09:05:35 Pàgina 1 de 4 
+
+EXPEDIENT X2023003211 
+
+SIGNATURES 1.- Marçal Ortuño Jolis (TCAT) (Alcalde en funcions), 07/06/2023 13:39 
+
+
+ÀREA D'ECONOMIA I HISENDA RECURSOS HUMANS Núm Exp:X2023003211 
+
+# **EDICTE** 
+
+Es fa públic per al general coneixement que en data d’avui l’Alcalde ha dictat la resolució que es transcriu íntegrament a continuació: 
+
+# **“RELACIÓ DE FETS** 
+
+Primer.- Per resolució de l’alcalde 2023DECR001300 de data 24 d’abril de 2023 es van aprovar les bases específiques i la convocatòria del procés selectiu, per a la constitució d’una borsa de treball d’auxiliars de biblioteca de l’Ajuntament de Torelló, en règim de personal laboral temporal, mitjançant concurs-oposició lliure 
+
+Segon.- Les bases específiques es van publicar al tauler d’edictes de la Corporació i a la pàgina web municipal en data 25 de d’abril de 2023, i al Butlletí Oficial de la Província de Barcelona de data 28 d’abril de 2023. 
+
+Tercer.- Es va obrir un termini per a la presentació de sol·licituds que havia de transcórrer entre els dies 2 i 22 de maig de 2023, ambdós inclosos. 
+
+Quart.- Per resolució de l’alcalde 2023DECR001692 de data 26 de maig de 2023 es va aprovar la llista provisional de persones admeses i excloses en aquest procés selectiu, on constava l’exempció o no exempció de la realització de la prova de coneixement de llengua catalana per part de les persones aspirants presentades. 
+
+Cinquè.- L’esmentada resolució es va publicar al tauler d’edictes de la Corporació i a la pàgina web municipal en data 26 de maig de 2023 i es va obrir un termini de cinc dies hàbils per a la presentació d’esmenes de les sol·licituds. 
+
+Sisè.- El termini de presentació d’esmenes ha transcorregut entre els dies 29 de maig i 2 de juny de 2023, ambdós inclosos, i s’ha presentat l’esmena següent: 
+
+|**DATA**|**NOM**|**DNI**<br>**CODIFICAT**|**DOCUMENTACIÓ PRESENTADA**|
+|---|---|---|---|
+|01/06/2023|CORRAL MARTIN,<br>AUREA|***5248**|Justificació de la situació d’atur.|
+
+
+Setè.- La Sra. Georgina Solà i Muntadas va presentar instància genèrica en data 7 de maig de 2023, la qual no va ser tinguda en compte en la llista provisional a causa d’un error i, per tant, no es va atorgar el termini per la seva esmena. Una vegada constatat i esmenat s’ha admès a tràmit la sol·licitud. 
+
+# **FONAMENTS DE DRET** 
+
+1. Les bases específiques del procediment selectiu, per a la constitució d’una borsa de treball d’auxiliars de biblioteca de l’Ajuntament de Torelló, en règim de personal laboral temporal, mitjançant concurs-oposició lliure, aprovades per resolució de l’alcalde 2023DECR001300 de data 24 d’abril de 2023.
+
+<!-- pàgina 2 -->
+
+DOCUMENT ANUNCI Codi Segur de Verificació: 274d8d41-7fb1-48e2-bc5a-6b8fec8217c6 Origen: Administració Identificador document original: ES_L01010014_2023_16381198 Data d'impressió: 08/06/2023 09:05:35 Pàgina 2 de 4 
+
+
+SIGNATURES 1.- Marçal Ortuño Jolis (TCAT) (Alcalde en funcions), 07/06/2023 13:39 
+
+
+2. L’article 21 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques (LPAC) disposa que l’Administració està obligada a dictar resolució expressa i notificar-la en tots els procediments sigui quina sigui la seva forma d’iniciació. 
+
+3. Considerant allò previst en el decret de l’alcaldia de data 21 de juny de 2019 de delegació de competències en els regidors i regidores de l’Ajuntament. 
+
+Per tot l’exposat anteriorment, i de conformitat amb les atribucions que em confereix l’article 21 de la Llei 7/1985 de bases de règim local legislació vigent en matèria de règim local, i l’article 53 del decret legislatiu 2/2003 pel que s’aprova el text refós de la llei municipal de règim local de Catalunya. 
+
+# **RESOLC:** 
+
+Primer.- Aprovar la llista definitiva de persones admeses i excloses següent: 
+
+# **PERSONES ADMESES** 
+
+|**NOM**|**DNI**<br>**CODIFICAT**|**PROVA DE**<br>**CATALÀ**|
+|---|---|---|
+|SOLA I MUNTADAS, GEORGINA|***3915**|EXEMPTA|
+|ALSINA COMPANY, JOAN|***4371**|NO EXEMPT|
+|BRAVO MONGE, JUDIT|***5156**|EXEMPTA|
+|PARLADÉ MOLIST, CARLA|***5930**|EXEMPTA|
+|BATLLE JULIA, HELENA|***2170**|EXEMPTA|
+|CORRAL MARTIN, AUREA|***5248**|EXEMPTA|
+|RODRÍGUEZ FARRÉ, SUSAGNA|***3559**|EXEMPTA|
+|COLLELLMIR I PÉREZ, IRIS|***1766**|EXEMPTA|
+|BONET SANCHEZ, NEIDA|***4420**|EXEMPTA|
+|TORRENTGENEROS PRAT, RAMON|***3396**|EXEMPT|
+|VILANOVA PRAT, IRENE|***5406**|EXEMPTA|
+|MOLAS IBORRA, JULIA|***4407**|EXEMPTA|
+
+<!-- pàgina 3 -->
+
+DOCUMENT ANUNCI Codi Segur de Verificació: 274d8d41-7fb1-48e2-bc5a-6b8fec8217c6 Origen: Administració Identificador document original: ES_L01010014_2023_16381198 Data d'impressió: 08/06/2023 09:05:35 Pàgina 3 de 4 
+
+
+SIGNATURES 1.- Marçal Ortuño Jolis (TCAT) (Alcalde en funcions), 07/06/2023 13:39 
+
+
+ALABART ROIG, ZOE ***4765** EXEMPTA PUJOL BOIX, ALBERT ***1227** EXEMPT 
+
+# **PERSONES EXCLOSES** 
+
+|**NOM**|**DNI**<br>**CODIFICAT**|**CAUSA QUE MOTIVA L’EXCLUSIÓ**|**PROVA DE**<br>**CATALÀ**|
+|---|---|---|---|
+|JARY JAIFA, MERYEM|***8719**|Manca de pagament de la taxa._Base_<br>_cinquena de les bases específiques._|NO<br>EXEMPTA|
+|HERNANDEZ GONZALEZ,<br>GEMMA|***7896**|Manca de pagament de la taxa._Base_<br>_cinquena de les bases específiques._|NO<br>EXEMPTA|
+|CAMARA<br>LOSCOS,<br>ROBERTO|***9596**|Manca de pagament de la taxa._Base_<br>_cinquena de les bases específiques._|NO EXEMPT|
+|ABREU<br>PACHECO,<br>DANIELA|***7895**|Manca de pagament de la taxa._Base_<br>_cinquena de les bases específiques._|EXEMPTA|
+|COROMINAS<br>SERRAT,<br>NURIA|***4827**|Manca de pagament de la taxa._Base_<br>_cinquena de les bases específiques._|NO<br>EXEMPTA|
+|PAREDES<br>LOPEZ,<br>CAROLINA|***8681**|Manca de pagament de la taxa._Base_<br>_cinquena de les bases específiques._|NO<br>EXEMPTA|
+|CAJIDE<br>GUTIERREZ,<br>MARIA GORETTI|***4653**|Manca de pagament de la taxa._Base_<br>_cinquena de les bases específiques._|EXEMPTA|
+
+
+Segon.- Nomenar els membres del Tribunal pendents de designar: 
+
+Vocals: Titular: Sra. Montserrat Arnedo Gómez, a proposta de l’Escola d’Administració Pública de Catalunya. Suplent: Sr. Miquel Colom Canal, a proposta de l’Escola d’Administració Pública de Catalunya. 
+
+Tercer.- Convocar el tribunal per via telemàtica per procedir a la seva constitució el dia **8 de juny de 2023** , a les **09:00 hores del matí** . 
+
+Quart.- Convocar les persones aspirants admeses per a la realització del primer exercici (prova de coneixement de la llengua catalana) de la fase d’oposició el dia **12 de juny de 2023** , a les **11:30 hores del matí** , a l’edifici de La Cooperativa (C/ Enric Prat de la Riba, 17-19) de Torelló. Per a totes les proves les persones interessades han de portar el DNI per a la seva identificació. 
+
+Cinquè.- Convocar les persones aspirants per realitzar el segon exercici (prova tipus test) i tercer exercici (prova pràctica) de la fase d’oposició el dia **13 de juny de 2023** , a les **09:00 hores del matí** , a l’Hotel d’Entitats Josep Bardolet (Plaça Nova, 11) de Torelló. 
+
+Sisè.- La correcció de l’exercici o proves posteriors quedarà condicionada a la superació de les proves anteriors.
+
+<!-- pàgina 4 -->
+
+DOCUMENT ANUNCI Codi Segur de Verificació: 274d8d41-7fb1-48e2-bc5a-6b8fec8217c6 Origen: Administració Identificador document original: ES_L01010014_2023_16381198 Data d'impressió: 08/06/2023 09:05:35 Pàgina 4 de 4 
+
+
+SIGNATURES 1.- Marçal Ortuño Jolis (TCAT) (Alcalde en funcions), 07/06/2023 13:39 
+
+
+Setè.- Donar publicitat d’aquesta resolució a la pàgina web municipal i al tauler electrònic d’edictes de la Corporació. 
+
+Vuitè.- Per a les persones aspirants que han resultat excloses, aquest és un acte de tràmit qualificat, per la qual cosa aquesta resolució no esgota la via administrativa. No obstant, al tractar-se d’un acte de tràmit que decideix sobre el fons de l’assumpte, podeu interposar recurs de reposició davant l'òrgan que l'ha dictat, en el termini d'un mes a comptar des del dia següent a la publicació d’aquest acte administratiu, de conformitat amb el que disposa l’article 112 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques (LPAC). 
+
+En la resta de casos, aquest és un acte de tràmit no definitiu en via administrativa, per tant no és susceptible de recurs, i això sense perjudici que pugueu exercitar qualsevol que estimeu procedent, de conformitat amb el que disposa l’article 40.2 de la LPAC. Si es vol impugnar aquest acte, caldrà fer-ho dins el procediment que se segueixi contra l’acte definitiu que posi fi a aquest procés selectiu. 
+
+No obstant això, podreu interposar-ne qualsevol altre si ho considereu convenient.”
+

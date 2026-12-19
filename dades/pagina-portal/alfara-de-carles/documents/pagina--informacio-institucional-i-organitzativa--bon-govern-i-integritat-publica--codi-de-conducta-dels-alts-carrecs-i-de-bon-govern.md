@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Codi conducta alts càrrecs](https://seu-e.cat/documents/1222386/2382392/Codi+conducta+alts+c%C3%A0rrecs/5cca590e-3c5c-4fa6-95c2-353ecf121d95)
 
