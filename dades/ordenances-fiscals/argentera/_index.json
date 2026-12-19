@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18320351"
+   "fitxa": "https://cido.diba.cat/normativa_local/18320351",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2024-cf3979",
@@ -67,7 +81,21 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18320351"
+   "fitxa": "https://cido.diba.cat/normativa_local/18320351",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2025-f4b5be",
@@ -86,7 +114,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20592314"
+   "fitxa": "https://cido.diba.cat/normativa_local/20592314",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 2 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-f91473",
@@ -105,7 +147,20 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20592314"
+   "fitxa": "https://cido.diba.cat/normativa_local/20592314",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   },
   {
    "id": "OF-2026-acde4d",
@@ -124,7 +179,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20592314"
+   "fitxa": "https://cido.diba.cat/normativa_local/20592314",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per activitats culturals, turístiques i festives",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
   }
  ]
 }

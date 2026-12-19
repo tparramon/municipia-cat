@@ -46,7 +46,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18232524"
+   "fitxa": "https://cido.diba.cat/normativa_local/18232524",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 199
+    }
+   }
   },
   {
    "id": "OF-2024-948ef5",
@@ -65,7 +81,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18232524"
+   "fitxa": "https://cido.diba.cat/normativa_local/18232524",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 218
+    }
+   }
   },
   {
    "id": "OF-2024-26163e",
@@ -84,7 +117,24 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18232524"
+   "fitxa": "https://cido.diba.cat/normativa_local/18232524",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
   },
   {
    "id": "OF-2024-610abc",
@@ -103,7 +153,20 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18232524"
+   "fitxa": "https://cido.diba.cat/normativa_local/18232524",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 30/12/2024",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 250
+    }
+   }
   },
   {
    "id": "OF-2025-74fe5f",
@@ -122,7 +185,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18232524"
+   "fitxa": "https://cido.diba.cat/normativa_local/18232524",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 12
+    }
+   }
   }
  ]
 }

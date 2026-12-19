@@ -343,7 +343,17 @@
    "sha256": "cc4505f7694ab34febea3ababc4510e1f2b3c286952d1786d3045ca286bd031e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--22c0b9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--22c0b9.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Ordenança fiscal_llar d'infants"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--501704",
@@ -438,7 +448,16 @@
    "sha256": "a980b33bf8610cc8afda5c615cf6b7f310167603ee84d111fec0a6bba3a74a4f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b539f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b539f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "Ordenança Fiscal núm. 2 Reguladora de la Taxa per l'ús de la Sala Polivalent"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7daa2",
@@ -495,7 +514,16 @@
    "sha256": "ea7d296ec0d3da6fabca2ae1cf855139aca27607c6dfa8d18432f2c0939564d5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4d8e9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4d8e9.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "text ordenança fiscal reguladora taxa ús instal·lacions solars fotovoltaiques municipals"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aef77e",

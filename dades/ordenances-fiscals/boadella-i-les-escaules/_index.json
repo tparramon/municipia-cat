@@ -48,7 +48,24 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació del servei de recollida, tractament i eliminació d'escombraries i altres residus urbans i OF núm. 10, taxa per l'expedició de documents jurídics-administratius i d'altres serveis generals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 198
+    }
+   }
   },
   {
    "id": "OF-2024-4595bf",
@@ -67,7 +84,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 231
+    }
+   }
   },
   {
    "id": "OF-2025-b83d1d",
@@ -86,7 +116,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 7, taxa de cementiris",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 151
+    }
+   }
   },
   {
    "id": "OF-2025-ee74a8",
@@ -105,7 +150,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 7, taxa de cementiris",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 188
+    }
+   }
   },
   {
    "id": "OF-2025-7c11fd",
@@ -124,7 +184,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "3 ordenances fiscals sobre taxes (11, 12 i 17)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 223
+    }
+   }
   },
   {
    "id": "OF-2025-de0e84",
@@ -143,7 +216,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 13, taxa per la prestació del servei de menjador escolar i OF núm. 15, taxa per l'entrada de matèria orgànica a la planta de compostatge de Boadella i les Escaules",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2025-0fbaeb",
@@ -162,7 +250,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 11, taxa d'utilització privativa o aprofitament del domini públic municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2026-28aec6",
@@ -181,7 +285,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 11, taxa d'utilització privativa o aprofitament del domini públic municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 12
+    }
+   }
   },
   {
    "id": "OF-2026-6de160",
@@ -200,7 +320,18 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 20
+    }
+   }
   },
   {
    "id": "OF-2026-d06ec2",
@@ -219,7 +350,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 13, taxa per la prestació del servei de menjador escolar i OF núm. 15, taxa per l'entrada de matèria orgànica a la planta de compostatge de Boadella i les Escaules",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 57
+    }
+   }
   },
   {
    "id": "OF-2026-b1c629",
@@ -238,7 +384,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 162
+    }
+   }
   }
  ]
 }

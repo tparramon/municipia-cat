@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213287"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213287",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 197
+    }
+   }
   },
   {
    "id": "OF-2024-167c2f",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18213287"
+   "fitxa": "https://cido.diba.cat/normativa_local/18213287",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa pel subministrament d¿aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 228
+    }
+   }
   },
   {
    "id": "OF-2025-796dd9",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20488500"
+   "fitxa": "https://cido.diba.cat/normativa_local/20488500",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa d'accés i/o ús d'espais públics i elements de logística i recursos complementaris",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 203
+    }
+   }
   },
   {
    "id": "OF-2026-e23d4e",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20488500"
+   "fitxa": "https://cido.diba.cat/normativa_local/20488500",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa de l'accés i/o ús de lloguer d'espais públics i elements de logística i recursos complementaris",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 54
+    }
+   }
   },
   {
    "id": "OF-2026-959594",
@@ -124,7 +188,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20488500"
+   "fitxa": "https://cido.diba.cat/normativa_local/20488500",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa de l'accés i/o ús de lloguer d'espais públics i elements de logística i recursos complementaris",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 106
+    }
+   }
   }
  ]
 }

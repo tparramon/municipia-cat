@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18320445"
+   "fitxa": "https://cido.diba.cat/normativa_local/18320445",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, aparcament i pernocta d'autocaravanes i vehicles habitatge a l'àrea de servei d'autocaravanes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
   },
   {
    "id": "OF-2024-adab1e",
@@ -67,7 +81,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18320445"
+   "fitxa": "https://cido.diba.cat/normativa_local/18320445",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
   },
   {
    "id": "OF-2024-0edcac",
@@ -86,7 +116,24 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18320445"
+   "fitxa": "https://cido.diba.cat/normativa_local/18320445",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESTACIONAMENT",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 10, aparcament i pernocta d'autocaravanes i vehicles habitatge a l'àrea de servei d'autocaravanes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2024-72cad5",
@@ -105,7 +152,21 @@
    "finestra": null,
    "pagines_text": 33,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18320445"
+   "fitxa": "https://cido.diba.cat/normativa_local/18320445",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   },
   {
    "id": "OF-2025-2ba1b3",
@@ -124,7 +185,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458955"
+   "fitxa": "https://cido.diba.cat/normativa_local/20458955",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels rellotges assistencials per a la gent gran",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 199
+    }
+   }
   },
   {
    "id": "OF-2026-aa0f65",
@@ -143,7 +219,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458955"
+   "fitxa": "https://cido.diba.cat/normativa_local/20458955",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic pel subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 74
+    }
+   }
   }
  ]
 }

@@ -48,7 +48,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19301707"
+   "fitxa": "https://cido.diba.cat/normativa_local/19301707",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics festival Gar Gar",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 75
+    }
+   }
   },
   {
    "id": "OF-2025-72b068",
@@ -67,7 +82,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19301707"
+   "fitxa": "https://cido.diba.cat/normativa_local/19301707",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny d'ús públic i indústries del carrer i ambulants i rodatges cinematogràfics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 75
+    }
+   }
   },
   {
    "id": "OF-2025-ca8847",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19301707"
+   "fitxa": "https://cido.diba.cat/normativa_local/19301707",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per la prestació del servei de piscines",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 75
+    }
+   }
   },
   {
    "id": "OF-2025-611f44",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19301707"
+   "fitxa": "https://cido.diba.cat/normativa_local/19301707",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per la prestació del servei de piscines",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 109
+    }
+   }
   },
   {
    "id": "OF-2025-92e3dc",
@@ -124,7 +188,24 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19301707"
+   "fitxa": "https://cido.diba.cat/normativa_local/19301707",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny d'ús públic i indústries del carrer i ambulants i rodatges cinematogràfics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 109
+    }
+   }
   },
   {
    "id": "OF-2025-27f40a",
@@ -143,7 +224,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602084"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602084",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2025-b050d6",
@@ -162,7 +259,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602084"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602084",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per les visites guiades a Penelles, a l'església Sant Joan Baptista, al cinema Kursaal, la sala B i sala immersiva església vella",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 241
+    }
+   }
   },
   {
    "id": "OF-2025-64a341",
@@ -181,7 +294,23 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602084"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602084",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2026-5cda87",
@@ -200,7 +329,23 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20602084"
+   "fitxa": "https://cido.diba.cat/normativa_local/20602084",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per les visites guiades a Penelles, a l'església Sant Joan Baptista, al cinema Kursaal, la sala B i sala immersiva església vella",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 54
+    }
+   }
   }
  ]
 }

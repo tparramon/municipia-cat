@@ -46,7 +46,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20594220"
+   "fitxa": "https://cido.diba.cat/normativa_local/20594220",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2025-1412c1",
@@ -65,7 +82,24 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20594220"
+   "fitxa": "https://cido.diba.cat/normativa_local/20594220",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2026-5b0251",
@@ -84,7 +118,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20594220"
+   "fitxa": "https://cido.diba.cat/normativa_local/20594220",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Sentència d'anul·lació de l'article 4 de l'Ordenança fiscal de la Taxa per l¿aprofitament especial del domini públic local de les instal·lacions de transport d¿energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 10
+    }
+   }
   }
  ]
 }

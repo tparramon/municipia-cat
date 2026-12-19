@@ -5678,7 +5678,21 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22469709",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609706.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609706.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609706.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609706.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos (1, 2 i 3)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 216
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cbe323",
@@ -5693,7 +5707,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20589949",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010171.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010171.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010171.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010171.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa pel servei de recollida, transport i tractament de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 213
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb1dea",
@@ -5708,7 +5738,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20589949",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011961.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011961.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011961.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011961.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa pel servei de recollida, transport i tractament de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fbd08",
@@ -5723,7 +5769,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18306921",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809406.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809406.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809406.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809406.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxes per la recollida de residus i pel servei cementiri municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 208
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76eee3",
@@ -5738,7 +5801,24 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18306921",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011212.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011212.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011212.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011212.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa de recollida de residus, article 6 i OF núm. 7, taxa per la prestació de servei de Cementiri Municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 244
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d8ca4",

@@ -202,7 +202,16 @@
    "node": "sede",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL 19 Taxa per la prestació del servei de la llar d'infants"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84c8aa",
@@ -218,7 +227,16 @@
    "node": "sede",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "ORDENANÇA FISCAL 27 Taxa per l’ensenyament a l’Aula Municipal de Música"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b4051",
@@ -237,7 +255,16 @@
    "sha256": "6344b039b976e9b6d83e88bfbc86064b75ce2ca5a5db98ca927e744cb9981dba",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b4051.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b4051.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "ORDENANÇA FISCAL REGULADORA DEL PREU PÚBLIC DELS ÀPATS DE LA FESTA MAJOR"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--da2a98",

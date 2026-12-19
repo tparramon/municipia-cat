@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17272563"
+   "fitxa": "https://cido.diba.cat/normativa_local/17272563",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de cementiris",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 78
+    }
+   }
   },
   {
    "id": "OF-2024-9ba16f",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17272563"
+   "fitxa": "https://cido.diba.cat/normativa_local/17272563",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de cementiris",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 112
+    }
+   }
   },
   {
    "id": "OF-2025-ff83a6",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18866451"
+   "fitxa": "https://cido.diba.cat/normativa_local/18866451",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per la utilització del espais de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 24
+    }
+   }
   }
  ]
 }

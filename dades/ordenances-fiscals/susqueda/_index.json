@@ -50,7 +50,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics; Inclou derogació de 2 ordenances fiscals (12 i 16)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 207
+    }
+   }
   },
   {
    "id": "OF-2024-647f6f",
@@ -69,7 +83,21 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics; Inclou derogació de 2 ordenances fiscals (12 i 16)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
   },
   {
    "id": "OF-2025-7f2576",
@@ -88,7 +116,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 23/12/2024 / Taxa per la prestació del servei de recollida i tractament de deixalles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 7
+    }
+   }
   },
   {
    "id": "OF-2025-250a9b",
@@ -107,7 +150,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 201
+    }
+   }
   },
   {
    "id": "OF-2025-06bbc1",
@@ -126,7 +185,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de residus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 242
+    }
+   }
   },
   {
    "id": "OF-2026-fda3f5",
@@ -145,7 +220,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 65
+    }
+   }
   },
   {
    "id": "OF-2026-4b6805",
@@ -164,7 +255,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 100
+    }
+   }
   },
   {
    "id": "OF-2026-8413a1",
@@ -183,7 +290,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 109
+    }
+   }
   },
   {
    "id": "OF-2026-675995",
@@ -202,7 +325,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 151
+    }
+   }
   },
   {
    "id": "OF-2026-b8c9ab",
@@ -221,7 +360,20 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 7/8/2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 165
+    }
+   }
   },
   {
    "id": "OF-2026-4dc509",
@@ -240,7 +392,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa del cementiri",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 195
+    }
+   }
   },
   {
    "id": "OF-2026-314b72",
@@ -259,7 +427,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa del cementiri",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 231
+    }
+   }
   },
   {
    "id": "OF-2026-c2e4e6",
@@ -278,7 +462,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 232
+    }
+   }
   }
  ]
 }

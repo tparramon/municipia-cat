@@ -50,7 +50,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16127636"
+   "fitxa": "https://cido.diba.cat/normativa_local/16127636",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 192
+    }
+   }
   },
   {
    "id": "OF-2023-a6fddf",
@@ -69,7 +85,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16127636"
+   "fitxa": "https://cido.diba.cat/normativa_local/16127636",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 228
+    }
+   }
   },
   {
    "id": "OF-2024-09a3c0",
@@ -88,7 +120,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18604956"
+   "fitxa": "https://cido.diba.cat/normativa_local/18604956",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa per la prestació de serveis de caràcter lúdic, cultural, esportiu, d'entreteniment i similars",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 241
+    }
+   }
   },
   {
    "id": "OF-2025-84ebdb",
@@ -107,7 +155,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18604956"
+   "fitxa": "https://cido.diba.cat/normativa_local/18604956",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa per la prestació de serveis de caràcter lúdic, cultural, esportiu, d'entreteniment i similars",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 30
+    }
+   }
   },
   {
    "id": "OF-2026-c2616b",
@@ -126,7 +190,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22445005"
+   "fitxa": "https://cido.diba.cat/normativa_local/22445005",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 65, taxa per aprofitament especial pels particulars dels serveis, materials i béns de propietat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2026-1619ed",
@@ -145,7 +226,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22445005"
+   "fitxa": "https://cido.diba.cat/normativa_local/22445005",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa pel servei de llar d'infants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2026-2b50a3",
@@ -164,7 +261,23 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22445005"
+   "fitxa": "https://cido.diba.cat/normativa_local/22445005",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Taxa per utilització privativa o aprofitament especial del domini públic local de les empreses de transport d'energia",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   }
  ]
 }

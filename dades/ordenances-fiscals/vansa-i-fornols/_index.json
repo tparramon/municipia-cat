@@ -48,7 +48,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per a l'ocupació de terrenys amb materials de construcció i taxa per a la retirada de vehicles abandonats",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 97
+    }
+   }
   },
   {
    "id": "OF-2024-1af4e0",
@@ -67,7 +84,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 97
+    }
+   }
   },
   {
    "id": "OF-2024-6dce48",
@@ -86,7 +117,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 141
+    }
+   }
   },
   {
    "id": "OF-2024-a3a424",
@@ -105,7 +150,21 @@
    "finestra": null,
    "pagines_text": 30,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17455772"
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 141
+    }
+   }
   },
   {
    "id": "OF-2024-41a8f5",
@@ -124,7 +183,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190941"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190941",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Impost sobre Bens Immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 194
+    }
+   }
   },
   {
    "id": "OF-2024-2cd8e0",
@@ -143,7 +217,22 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18190941"
+   "fitxa": "https://cido.diba.cat/normativa_local/18190941",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 1, Impost sobre Béns Immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
   }
  ]
 }

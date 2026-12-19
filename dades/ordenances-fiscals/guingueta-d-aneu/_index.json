@@ -46,7 +46,22 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21733168"
+   "fitxa": "https://cido.diba.cat/normativa_local/21733168",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per la utilització dels equipaments municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 109
+    }
+   }
   },
   {
    "id": "OF-2026-3b2d71",
@@ -65,7 +80,22 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21733168"
+   "fitxa": "https://cido.diba.cat/normativa_local/21733168",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la utilització dels equipaments municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 138
+    }
+   }
   },
   {
    "id": "OF-2026-2168f7",
@@ -84,7 +114,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21733168"
+   "fitxa": "https://cido.diba.cat/normativa_local/21733168",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la utilització privativa o l'aprofitament especial del domini públic local per les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 141
+    }
+   }
   }
  ]
 }

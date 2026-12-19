@@ -50,7 +50,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18372276"
+   "fitxa": "https://cido.diba.cat/normativa_local/18372276",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7 taxa per la prestació del servei de gestió de residus municipals i OF núm. 8, taxa del servei de llar d'infants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   },
   {
    "id": "OF-2024-ff1824",
@@ -69,7 +86,24 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18372276"
+   "fitxa": "https://cido.diba.cat/normativa_local/18372276",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7 taxa per la prestació del servei de gestió de residus municipals i OF núm. 8, taxa del servei de llar d'infants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
   },
   {
    "id": "OF-2025-ba16d2",
@@ -88,7 +122,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593023"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593023",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel servei de banys, dutxes, piscines, instal·lacions esportives i altres serveis semblants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
   },
   {
    "id": "OF-2025-a97957",
@@ -107,7 +157,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593023"
+   "fitxa": "https://cido.diba.cat/normativa_local/20593023",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel servei de banys, dutxes, piscines, instal·lacions esportives i altres serveis semblants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
   },
   {
    "id": "OF-2026-7ed9b6",
@@ -126,7 +192,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22469629"
+   "fitxa": "https://cido.diba.cat/normativa_local/22469629",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa pel servei de recollida d'escombraries i OF núm. 10, taxa pel servei de bany, dutxes, piscines, instal·lacions esportives i altres serveis semblants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
   }
  ]
 }

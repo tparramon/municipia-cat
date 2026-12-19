@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de prestació del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 218
+    }
+   }
   },
   {
    "id": "OF-2024-343e3d",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de prestació del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
   },
   {
    "id": "OF-2025-82ed9c",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 65
+    }
+   }
   },
   {
    "id": "OF-2025-9707a4",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18392180"
+   "fitxa": "https://cido.diba.cat/normativa_local/18392180",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 98
+    }
+   }
   },
   {
    "id": "OF-2026-d0208c",
@@ -124,7 +188,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21750396"
+   "fitxa": "https://cido.diba.cat/normativa_local/21750396",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2018-01, taxa per l'aprofitament especial del domini públic local per instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 111
+    }
+   }
   },
   {
    "id": "OF-2026-d48676",
@@ -143,7 +223,23 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21750396"
+   "fitxa": "https://cido.diba.cat/normativa_local/21750396",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2018-01, taxa per l'aprofitament especial del domini públic local per instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 144
+    }
+   }
   }
  ]
 }

@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350155"
+   "fitxa": "https://cido.diba.cat/normativa_local/18350155",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
   },
   {
    "id": "OF-2024-af907d",
@@ -67,7 +81,21 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350155"
+   "fitxa": "https://cido.diba.cat/normativa_local/18350155",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
+    }
+   }
   },
   {
    "id": "OF-2025-34eee9",
@@ -86,7 +114,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350155"
+   "fitxa": "https://cido.diba.cat/normativa_local/18350155",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa de prestació del servei de piscina, poliesportiu i altres instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 83
+    }
+   }
   },
   {
    "id": "OF-2025-c716e1",
@@ -105,7 +149,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350155"
+   "fitxa": "https://cido.diba.cat/normativa_local/18350155",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa de prestació del servei de piscina, poliesportiu i altres instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 114
+    }
+   }
   },
   {
    "id": "OF-2025-54494a",
@@ -124,7 +184,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350155"
+   "fitxa": "https://cido.diba.cat/normativa_local/18350155",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 26, taxa per a la utilització de l'àrea privada de caça L-10.198",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 118
+    }
+   }
   },
   {
    "id": "OF-2025-b26290",
@@ -143,7 +219,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350155"
+   "fitxa": "https://cido.diba.cat/normativa_local/18350155",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 26, taxa per a la utilització de l'àrea privada de caça L-10.198",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 162
+    }
+   }
   },
   {
    "id": "OF-2025-b12dc2",
@@ -162,7 +254,22 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20642316"
+   "fitxa": "https://cido.diba.cat/normativa_local/20642316",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per a la prestació del servei de rellotges assistencials per la gent gran",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 221
+    }
+   }
   }
  ]
 }

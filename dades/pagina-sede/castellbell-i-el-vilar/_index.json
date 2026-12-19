@@ -1309,7 +1309,16 @@
    "sha256": "09c51cb42f456bae4a9086151db4bf970e59cb831efe4756b005dbfb3fe70dcc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c420f3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c420f3.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "detall": "Certificat d'acord"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e9a0e",
@@ -1328,7 +1337,17 @@
    "sha256": "f86f4f404fc3d94f0775f7bbea16ea105f9bc74490abb8fcb93e1ae36ea87b4b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e9a0e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e9a0e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-text",
+    "versio_cataleg": 1,
+    "confianca": 0.75,
+    "exercici": 2025,
+    "detall": "ORDENANCES I REGLAMENTS 2025-0002 [ORDENANÇA REGULADORA PRESTACIÓ PATRIMONIAL DE CARÀCTER PÚBLIC NO TRIBUTARI, SERVEI MUNICIPAL SUBM AIGUA 2025]"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fe49b7",
@@ -1480,7 +1499,18 @@
    "sha256": "09c51cb42f456bae4a9086151db4bf970e59cb831efe4756b005dbfb3fe70dcc",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c420f3)."
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c420f3).",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Certificat d'acord aprovació inicial modificació ordenança fiscal num 30. Preu públic per la prestació de serveis a la Piscina Municipal"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7de6d",

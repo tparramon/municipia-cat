@@ -2279,7 +2279,18 @@
    "sha256": "aeca58c728fd1654730147da6174b89ac4cf59938e8d5ecd393f5179a40e682b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--909d81.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--909d81.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Modificació ordenança 15 subministrament aigua potable"
+   }
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--305bb1",

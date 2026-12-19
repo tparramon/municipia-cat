@@ -2405,7 +2405,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.1%20IBI%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.1%20IBI%202015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.1%20IBI%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.1%20IBI%202015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal núm. 2.1 Impost sobre béns immobles"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd9fdb",
@@ -2419,7 +2428,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.2%20IAE%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.2%20IAE%202015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.2%20IAE%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.2%20IAE%202015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal núm. 2.2 Impost sobre Activitats Econòmiques"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4cea19",
@@ -2433,7 +2451,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.3%20IVTM%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.3%20IVTM%202015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.3%20IVTM%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.3%20IVTM%202015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal núm. 2.3 Impost sobre vehicles de tracció mecànica"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0df633",
@@ -2447,7 +2474,14 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.4%20ICIO%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.4%20ICIO%202015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.4%20ICIO%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.4%20ICIO%202015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "detall": "Ordenança fiscal núm. 2.4 Impost sobre construccions, instal•lacions i obres"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86777a",
@@ -2461,7 +2495,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.5%20IVTNU%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.5%20IVTNU%2015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.5%20IVTNU%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.5%20IVTNU%2015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "Ordenança fiscal núm. 2.5 Impost Municipal sobre l'increment del valor dels terrenys de naturalesa urbana"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c14df",
@@ -2475,7 +2518,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.01_efdp.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.01_efdp.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.01_efdp.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.01_efdp.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.1) Preu públic per prestació del servei de l'escola d'adults"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1a190",
@@ -2489,7 +2541,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.02_instal_esport.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.02_instal_esport.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.02_instal_esport.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.02_instal_esport.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "4.2) Preu públic pel servei d'us d'instal•lacions esportives"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c13dd3",
@@ -2503,7 +2564,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.03_act_esport.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.03_act_esport.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.03_act_esport.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.03_act_esport.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "4.3) Preu públic pel servei d'activitats esportives"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac428a",
@@ -2517,7 +2587,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.04.Residuscomercials15.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.04.Residuscomercials15.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.04.Residuscomercials15.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.04.Residuscomercials15.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.4) Preu públic pel servei de recollida de residus d'activitats econòmiques"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26d66a",
@@ -2531,7 +2610,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.05_trans_social.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.05_trans_social.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.05_trans_social.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.05_trans_social.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.5) Preu públic pel servei de transport social"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8aa034",
@@ -2545,7 +2633,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.06_publicacions.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.06_publicacions.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.06_publicacions.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.06_publicacions.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.6) Preu públic per l'edició i venda de publicacions d'interès municipal"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519720",
@@ -2559,7 +2656,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.08.Teleassistencia.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.08.Teleassistencia.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.08.Teleassistencia.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.08.Teleassistencia.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.8) Preu públic per prestació del servei de teleassistència domiciliària"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7049b3",
@@ -2573,7 +2679,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.09.TrebExterns.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.09.TrebExterns.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.09.TrebExterns.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.09.TrebExterns.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.9) Preu públic per treballs externs"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7f1793",
@@ -2587,7 +2702,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.10_act_ludiques.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.10_act_ludiques.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.10_act_ludiques.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.10_act_ludiques.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.10) Preu públic pel serveis d'activitats lúdiques"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--379e2b",
@@ -2601,7 +2725,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.11_CGG.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.11_CGG.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.11_CGG.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.11_CGG.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.11)Preu públic pel serveis del Casal d'avis"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a4432",
@@ -2615,7 +2748,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.12%20PP%20ACTIVITATS%20CASAL%20DE%20LA%20GENT%20GRAN.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.12%20PP%20ACTIVITATS%20CASAL%20DE%20LA%20GENT%20GRAN.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.12%20PP%20ACTIVITATS%20CASAL%20DE%20LA%20GENT%20GRAN.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.12%20PP%20ACTIVITATS%20CASAL%20DE%20LA%20GENT%20GRAN.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.12)Preu públic per les activitats del Casal de la Gent Gran"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4acf0",
@@ -2629,7 +2771,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.13_EA.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.13_EA.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.13_EA.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.13_EA.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.13) Preu públic per la prestació de serveis a l'espai associatiu"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d20405",
@@ -2643,7 +2794,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.14_publi_radio.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.14_publi_radio.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.14_publi_radio.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.14_publi_radio.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.14) Preu públic per la prestació del servei de publicitat a l'emissora municipal de radio"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28c7e2",
@@ -2657,7 +2817,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.15_impressions_bmmm.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.15_impressions_bmmm.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.15_impressions_bmmm.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.15_impressions_bmmm.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.15) Preu públic per les targetes multifunció al complex cultural"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4b526",
@@ -2671,7 +2840,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.16_runes.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.16_runes.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.16_runes.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.16_runes.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.16) Preu públic pel subministrament i eliminació de sacs i de contenidors de runa que provingui d'obres d'enderrocament, construcció i excavació"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6f677b",
@@ -2685,7 +2863,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.30%20PP%20Sala%20Casal.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.30%20PP%20Sala%20Casal.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.30%20PP%20Sala%20Casal.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/precios/cat/4.30%20PP%20Sala%20Casal.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "4.30) Preu públic per la utilització de les sales del casal municipal"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1eb203",
@@ -2699,7 +2886,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.00.Taxes13.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.00.Taxes13.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.00.Taxes13.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.00.Taxes13.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.-Ordenança reguladora de les taxes de l'Ajuntament de Cunit"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34cf60",
@@ -2713,7 +2909,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.01%20juridics%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.01%20juridics%2015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.01%20juridics%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.01%20juridics%2015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.1) Taxa per a la realització d'activitats juridico-administratives de competència local."
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89bd62",
@@ -2727,7 +2932,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.02%20Serveis%20%20Urbanistics.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.02%20Serveis%20%20Urbanistics.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.02%20Serveis%20%20Urbanistics.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.02%20Serveis%20%20Urbanistics.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.2) Taxa per la prestació de serveis urbanístics"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd8ca2",
@@ -2741,7 +2955,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.03%20activitats.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.03%20activitats.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.03%20activitats.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.03%20activitats.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.3) Taxa prestació de serveis d'intervenció de l'administració en activitats"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc7c20",
@@ -2755,7 +2978,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.04%20Escut%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.04%20Escut%2015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.04%20Escut%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.04%20Escut%2015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.4) Taxa per a la utilització de l'escut, nom i logotip del municipi en plaques, patents i altres distintius"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17ce25",
@@ -2769,7 +3001,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.05%20Escom%20Clav%2013.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.05%20Escom%20Clav%2013.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.05%20Escom%20Clav%2013.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.05%20Escom%20Clav%2013.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.5) Taxa per escomesa en el servei de clavegueram"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a18fcf",
@@ -2783,7 +3024,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.06%20Policia%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.06%20Policia%2014.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.06%20Policia%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.06%20Policia%2014.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.6) Taxa per prestació de serveis de la Policia Local, acompanyaments, vigilància i protecció de les vies i espais públics"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--827fcf",
@@ -2797,7 +3047,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.07%20Grua%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.07%20Grua%2014.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.07%20Grua%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.07%20Grua%2014.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.7) Taxa per la retirada de vehicles estacionats defectuosament a la via pública. Aixecaments d'immobilitzacions, retirada de gènere i trasllat i permanència en el dipòsit municipal"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e63353",
@@ -2811,7 +3070,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.08%20Gossos%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.08%20Gossos%2014.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.08%20Gossos%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.08%20Gossos%2014.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.8) Taxa per retirada dels animals de la via pública i manteniment dels gossos a la gossera"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16b1ad",
@@ -2825,7 +3093,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.09%20Llar%20Infants%20curs%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.09%20Llar%20Infants%20curs%2015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.09%20Llar%20Infants%20curs%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.09%20Llar%20Infants%20curs%2015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.9) Taxa per la prestació del servei de la llar d'infants"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40a783",
@@ -2839,7 +3116,17 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.10%20ocupacions%20via%20publica%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.10%20ocupacions%20via%20publica%2015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.10%20ocupacions%20via%20publica%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.10%20ocupacions%20via%20publica%2015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.10) Taxa per utilitzacions privatives o aprofitaments especials del domini públic local"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f59d09",
@@ -2853,7 +3140,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.11%20Empreses%20Explot%2011.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.11%20Empreses%20Explot%2011.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.11%20Empreses%20Explot%2011.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.11%20Empreses%20Explot%2011.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.11) Taxa pels aprofitaments especials del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4244e5",
@@ -2867,7 +3163,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.12%20Cementiri%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.12%20Cementiri%2014.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.12%20Cementiri%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.12%20Cementiri%2014.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.12) Taxa per prestació del servei del cementiri municipal"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--396f34",
@@ -2881,7 +3186,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.13%20Residus%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.13%20Residus%2015.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.13%20Residus%2015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.13%20Residus%2015.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.13) Taxa per la prestació del servei de recollida de residus sòlids urbans"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc4c3a",
@@ -2895,7 +3209,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.14%20Gual%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.14%20Gual%2014.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.14%20Gual%2014.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.14%20Gual%2014.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.14) Taxa per entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrega de mercaderies de qulasevol mena"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00186b",
@@ -2909,7 +3232,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.15.Aigua11.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.15.Aigua11.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.15.Aigua11.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.15.Aigua11.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.15) Taxa pel subministrament d'aigua potable"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13e75f",
@@ -2923,7 +3255,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.16.Claveg12.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.16.Claveg12.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.16.Claveg12.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.16.Claveg12.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.16) Taxa per prestació del servei de clavegueram"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--92f228",
@@ -2937,7 +3278,17 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.17.Casaments12.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.17.Casaments12.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.17.Casaments12.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.17.Casaments12.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.17) Taxes per aprofitament especial de la sala polivalent del centre cívic Cal Cego"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6bd32",
@@ -2951,7 +3302,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.18.Rases12.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.18.Rases12.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.18.Rases12.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.18.Rases12.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "detall": "3.18) Taxes per aprofitament especial de l'espai públic per obertura de rases i cates en terrenys d'ús públic"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae11f8",
@@ -2965,7 +3325,16 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.19.Prestacio%20serveis%20obres.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.19.Prestacio%20serveis%20obres.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.19.Prestacio%20serveis%20obres.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/tasas/cat/3.19.Prestacio%20serveis%20obres.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 0.8,
+    "detall": "3.19) Taxa per la prestació del serveis d’obres"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25d740",

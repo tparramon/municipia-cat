@@ -48,7 +48,21 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374969"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374969",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
   },
   {
    "id": "OF-2024-80c6da",
@@ -67,7 +81,21 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374969"
+   "fitxa": "https://cido.diba.cat/normativa_local/18374969",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 1,
+    "confianca": 0.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
   },
   {
    "id": "OF-2025-f67f2d",
@@ -86,7 +114,24 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20556792"
+   "fitxa": "https://cido.diba.cat/normativa_local/20556792",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació del servei de gestió de residus municipals i OF núm. 21, taxa per la prestació dels serveis de la llar d'infants municipal Sol Solet",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
   },
   {
    "id": "OF-2026-48c33e",
@@ -105,7 +150,24 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20556792"
+   "fitxa": "https://cido.diba.cat/normativa_local/20556792",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació del servei de gestió de residus municipals i OF núm. 21, taxa per la prestació dels serveis de la llar d'infants municipal Sol Solet",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 9
+    }
+   }
   }
  ]
 }

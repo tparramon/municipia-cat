@@ -46,7 +46,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17296210"
+   "fitxa": "https://cido.diba.cat/normativa_local/17296210",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per ocupacions del subsòl, el sòl i la volada de la via pública, en l¿àmbit de les empreses explotadores de serveis de subministraments",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 81
+    }
+   }
   },
   {
    "id": "OF-2024-56deca",
@@ -65,7 +81,23 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17296210"
+   "fitxa": "https://cido.diba.cat/normativa_local/17296210",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per ocupacions del subsòl, el sòl i la volada de la via pública, en l'àmbit de les empreses explotadores de serveis de subministraments",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 119
+    }
+   }
   }
  ]
 }

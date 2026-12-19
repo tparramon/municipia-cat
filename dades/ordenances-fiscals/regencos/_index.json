@@ -48,7 +48,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6.05, taxa prestació servei recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 194
+    }
+   }
   },
   {
    "id": "OF-2024-ce9eba",
@@ -67,7 +83,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6.05, taxa prestació servei recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
   },
   {
    "id": "OF-2024-afc005",
@@ -86,7 +118,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per utilització dels punts de recàrrega de vehicles elèctrics i similars, de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 237
+    }
+   }
   },
   {
    "id": "OF-2025-25a4c1",
@@ -105,7 +153,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per utilització dels punts de recàrrega de vehicles elèctrics i similars, de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 31
+    }
+   }
   },
   {
    "id": "OF-2025-43655c",
@@ -124,7 +188,20 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18189828"
+   "fitxa": "https://cido.diba.cat/normativa_local/18189828",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9357
+    }
+   }
   },
   {
    "id": "OF-2025-e3e9da",
@@ -143,7 +220,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 15, taxa per la cessió temporal de quotes de participació en les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
   },
   {
    "id": "OF-2026-7694c8",
@@ -162,7 +254,22 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 15, taxa per la cessió temporal de quotes de participació en les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 25
+    }
+   }
   },
   {
    "id": "OF-2026-f06f6f",
@@ -181,7 +288,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per la prestació del servei de cementiri",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 27
+    }
+   }
   },
   {
    "id": "OF-2026-071b36",
@@ -200,7 +323,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6.05, taxa per la prestació del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 124
+    }
+   }
   },
   {
    "id": "OF-2026-c0677f",
@@ -219,7 +358,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per la prestació del servei de cementiri",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 153
+    }
+   }
   },
   {
    "id": "OF-2026-246f98",
@@ -238,7 +393,23 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 1,
+    "confianca": 1.0,
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6.05, taxa per la prestació del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 160
+    }
+   }
   }
  ]
 }
