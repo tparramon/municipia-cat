@@ -39,7 +39,7 @@ const MODES = {
   // `estadistiques` llegeix `resum.json`, que el deixa `indexa`: per això va a
   // la segona onada i no a la primera. És una passa de dècimes de segon, i si
   // no hi fos el desplegament ràpid deixaria `estadistiques.json` sense
-  // generar i les rutes /dades i /mcp de la web petarien en carregar.
+  // generar i les rutes /dades i /agents de la web petarien en carregar.
   rapid: [['indexa'], ['publica', 'estadistiques']],
   // Els índexs de cerca només necessiten el que ha deixat `publica` a
   // `web/public/text`, o sigui que aquest mode s'ha de llançar amb aquesta

@@ -1478,3 +1478,35 @@ fan servir l'índex, les estadístiques i les vistes). `coberturaDe()` queda com
 dada de context i només compta `amb_dades`: el percentatge de seccions cobertes
 no és el rànquing. El planejament del RPUC continua fora de la puntuació (el
 tenen tots els municipis) i té el seu agregat a part.
+
+## 58. MunicipIA no és un servidor MCP: és un corpus per a models de llenguatge
+
+**El problema.** Des del principi el projecte es va presentar com «un servidor
+MCP»: la pàgina `/mcp`, l'enllaç «MCP» del menú, el `llms.txt` i la primera
+porta d'`AGENTS.md`. Era una confusió de concepte. El que es vol és que la
+informació dels ajuntaments la pugui llegir i citar una intel·ligència
+artificial, perquè un secretari, un interventor, un regidor o un periodista hi
+pugui preguntar «quines ordenances fiscals em falten», «a quants plens ha
+assistit aquesta persona» o «quin dia es va parlar del pla d'igualtat». Això és
+un model de llenguatge amb recuperació de documents al damunt del corpus, no un
+protocol. I el servidor MCP que hi ha llegeix `dades/` d'un clon local de 6 GB:
+cap usuari final no el pot fer servir.
+
+**Decisió.**
+
+- **Fase 1, ara: el corpus.** La prioritat és rastrejar els 947 municipis, tenir
+  gairebé el 100 % del que publiquen, ordenat i al dia. La porta per a la IA és
+  el text pla sense autenticació (`/llms.txt`, `/text/`), que qualsevol model
+  pot llegir.
+- **Fase 2, després: el model de llenguatge.** Preguntes i respostes amb la font
+  citada (web, bot de missatgeria). Es treballa en una issue pròpia.
+- La pàgina `/mcp` passa a ser `/agents` («Per a la IA») i explica el text pla i
+  la fase 2. `/mcp` redirigeix a `/agents` perquè hi ha enllaços fora.
+- `mcp/` es queda com a **eina de desenvolupament**: és la manera més ràpida de
+  provar el corpus des d'un client d'agent i té tests que arrenquen el servidor
+  de veritat. No surt a la web ni es presenta com el producte. Si a la fase 2 es
+  decideix oferir un connector remot, partirà d'aquí; si no, s'esborra.
+
+**Què no s'ha tocat.** Les decisions anteriors que parlen del MCP (37 i altres)
+expliquen el que es va fer en el seu moment i no es reescriuen. El paquet
+`@municipia/mcp`, `npm run mcp` i el job de CI continuen igual.
