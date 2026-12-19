@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08210",
+  "nom": "Sant Feliu de Codines",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.santfeliudecodines.cat",
+  "slug_portal": "santfeliudecodines"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santfeliudecodines/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 14,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2011-36a43f",
+   "titol": "Ajuntament de Sant Feliu de Codines, personal laboral",
+   "data": "2011-06-21",
+   "url": "https://cido.diba.cat/convenis_collectius/11105",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2005_07_20050713_DOGC_20050713_043_049.pdf",
+   "fitxer": "documents/CV-2011-36a43f.md",
+   "pagines": 7,
+   "paraules": 9891,
+   "sha256": "bb06d3b0a7a02f57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2011-47f0ef",
+   "titol": "Ajuntament de Sant Feliu de Codines, personal funcionari",
+   "data": "2011-06-20",
+   "url": "https://cido.diba.cat/convenis_collectius/11094",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2005_07_20050708_DOGC_20050708_019_025.pdf",
+   "fitxer": "documents/CV-2011-47f0ef.md",
+   "pagines": 7,
+   "paraules": 10132,
+   "sha256": "a41b2f7969879730",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
