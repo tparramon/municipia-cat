@@ -52,10 +52,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18358363",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +101,27 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18358363",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +155,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 31/12/2024 / OF núm. 11, taxa per la prestació del servei de gestió de la recollida de residus",
@@ -152,10 +191,30 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20538482",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -185,10 +244,32 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20538482",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "8",
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -218,10 +299,46 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22461957",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "13"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

@@ -56,8 +56,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 20, taxa per la prestació del servei de recollida, transport i tractament de residus domèstics",
@@ -90,8 +96,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -125,8 +137,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 20, a taxa per la prestació del servei de recollida, transport i tractament de residus domèstics",
@@ -159,8 +177,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -194,8 +218,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -229,8 +259,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -264,8 +300,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -299,8 +336,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -334,8 +377,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -369,8 +418,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -404,8 +459,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Taxa per la prestació de serveis i la realització d'activitats esportives",
@@ -438,8 +499,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -470,11 +537,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20592735",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -508,8 +581,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -540,11 +619,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20592735",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "21"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -578,8 +663,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -613,8 +704,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,
@@ -648,8 +745,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "18"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,
@@ -683,8 +786,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,
@@ -718,8 +827,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "5"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,

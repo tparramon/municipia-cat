@@ -50,10 +50,27 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16332927",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "13",
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -84,11 +101,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16332927",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-AIGUA"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -118,10 +141,27 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16332927",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "13",
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -151,10 +191,27 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16332927",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "13",
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -185,11 +242,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16332927",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-AIGUA"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -220,12 +283,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16332927",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-ESPORTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "exercici": 2024,
     "butlleti": {
      "nom": "DOGC",
@@ -256,8 +324,9 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics pel servei piscina municipal descoberta",

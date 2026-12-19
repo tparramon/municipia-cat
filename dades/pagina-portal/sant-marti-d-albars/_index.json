@@ -194,10 +194,46 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9112b.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -228,10 +264,46 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d90d7.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
@@ -261,10 +333,30 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c80352.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -295,10 +387,19 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8fa20.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "OGGIR",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -328,10 +429,38 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67e746.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -362,10 +491,35 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bdb6e.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,

@@ -4396,9 +4396,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança Fiscal 1"
    }
   },
@@ -4421,12 +4427,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97733f.md",
    "classificacio": {
     "codis": [
-     "IAE",
-     "ICIO"
+     "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Ordenança Fiscal 2"
    }
   },
@@ -4451,9 +4462,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Ordenança Fiscal 3"
    }
   },
@@ -4478,9 +4495,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "detall": "Ordenança Fiscal 4"
    }
   },
@@ -4503,11 +4526,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ee360.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "Ordenança Fiscal 5"
    }
   },
@@ -4532,9 +4561,10 @@
     "codis": [
      "CE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Ordenança Fiscal 6"
    }
   },
@@ -4557,13 +4587,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ced28e.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-RASES",
-     "TX-EQUIPAMENTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "7"
+     ]
+    },
     "detall": "Ordenança Fiscal 7"
    }
   },
@@ -4586,13 +4620,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6f0996.md",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-RASES",
-     "TX-EQUIPAMENTS"
+     "TX-CLAVEGUERAM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
     "detall": "Ordenança Fiscal 8"
    }
   },
@@ -4615,14 +4653,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b321be.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-OVP-MATERIALS",
-     "TX-RASES"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
     "detall": "Ordenança Fiscal 9"
    }
   },
@@ -4645,12 +4686,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13ee51.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI",
-     "TX-EQUIPAMENTS"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
     "detall": "Ordenança Fiscal 10"
    }
   },
@@ -4673,12 +4719,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a9663.md",
    "classificacio": {
     "codis": [
-     "TX-GUALS",
-     "TX-EQUIPAMENTS"
+     "TX-GUALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "11"
+     ]
+    },
     "detall": "Ordenança Fiscal 11"
    }
   },
@@ -4703,9 +4754,15 @@
     "codis": [
      "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
     "detall": "Ordenança Fiscal 12"
    }
   },
@@ -4729,12 +4786,20 @@
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
-     "TX-OVP-MATERIALS",
-     "TX-EQUIPAMENTS"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "13"
+     ]
+    },
     "detall": "Ordenança Fiscal 13"
    }
   },
@@ -4757,13 +4822,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef1b93.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "14"
+     ]
+    },
     "detall": "Ordenança Fiscal 14"
    }
   },
@@ -4786,13 +4855,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0306b7.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
      "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    },
     "detall": "Ordenança Fiscal 15"
    }
   },
@@ -4815,12 +4892,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d7bde.md",
    "classificacio": {
     "codis": [
-     "TX-CASAMENTS",
-     "TX-EQUIPAMENTS"
+     "TX-CASAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "16"
+     ]
+    },
     "detall": "Ordenança Fiscal 16"
    }
   },
@@ -4843,13 +4925,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd2155.md",
    "classificacio": {
     "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
      "TX-URBANISME"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "17"
+     ]
+    },
     "detall": "Ordenança Fiscal 17"
    }
   },
@@ -4872,13 +4958,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc7bfc.md",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ]
+    },
     "detall": "Ordenança Fiscal 18"
    }
   },
@@ -4901,12 +4991,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a89786.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "19"
+     ]
+    },
     "detall": "Ordenança Fiscal 19"
    }
   },
@@ -4929,12 +5024,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25ad0d.md",
    "classificacio": {
     "codis": [
-     "TX-AIGUA",
-     "TX-EQUIPAMENTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ]
+    },
     "detall": "Ordenança Fiscal 20"
    }
   },
@@ -4957,11 +5057,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--581395.md",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Ordenança Fiscal 21"
    }
   },
@@ -4984,12 +5085,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c1e9f.md",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS",
      "PP-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "22"
+     ]
+    },
     "detall": "Ordenança Fiscal 22"
    }
   },

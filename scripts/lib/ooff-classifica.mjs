@@ -78,12 +78,20 @@ function coincideix(entrada, text) {
 }
 
 const CUES_NATURALESA = [
-  ['preu-public', /\bpreus? publics?\b/],
+  ['preu-public', /\bpreus? publics?\b|\bprestacions? patrimonials?\b/],
   ['taxa', /\btaxa\b|\btaxes\b|\btaxas\b|\btasa\b|\btasas\b|\btarifa\b|\btarifes\b/],
   ['impost', /\bimposts?\b/],
   ['contribucio', /contribucions especials/],
   ['general', /gestio,? inspeccio i recaptacio/],
 ]
+
+// Quan nomes hi ha calaixos de sastre, es prefereix el generic que diu alguna
+// cosa («altres ocupacions del domini public») al calaix pur («altres taxes»).
+function triaGeneric(candidats) {
+  const generics = candidats.filter((e) => e.generic)
+  const noCalaix = generics.filter((e) => !e.calaix)
+  return noCalaix.length ? noCalaix : generics
+}
 
 export function senyalNaturalesa(text) {
   let millor = null
@@ -94,15 +102,17 @@ export function senyalNaturalesa(text) {
   return millor ? millor[1] : null
 }
 
-function resol(entrades, text) {
-  let coincidencies = entrades.filter((e) => coincideix(e, text))
+function resol(entrades, text, senyalPerDefecte = null) {
+  const coincidencies = entrades.filter((e) => coincideix(e, text))
   if (!coincidencies.length) return []
-  const senyal = senyalNaturalesa(text)
+  const senyal = senyalNaturalesa(text) ?? senyalPerDefecte
   if (senyal) {
-    coincidencies = coincidencies.filter((e) => e.naturalesa === senyal)
-    const especifiques = coincidencies.filter((e) => !e.generic)
-    if (especifiques.length) return especifiques
-    return coincidencies.filter((e) => e.generic)
+    const perSenyal = coincidencies.filter((e) => e.naturalesa === senyal)
+    if (perSenyal.length) {
+      const especifiques = perSenyal.filter((e) => !e.generic)
+      if (especifiques.length) return especifiques
+      return triaGeneric(perSenyal)
+    }
   }
   const naturals = new Set(coincidencies.map((e) => e.naturalesa))
   if (
@@ -113,10 +123,10 @@ function resol(entrades, text) {
     const especifiques = coincidencies.filter((e) => !e.generic)
     if (especifiques.length) return especifiques
   }
-  coincidencies = coincidencies.filter((e) => !['taxa', 'preu-public'].includes(e.naturalesa))
-  const especifiques = coincidencies.filter((e) => !e.generic)
+  const senseTaxes = coincidencies.filter((e) => !['taxa', 'preu-public'].includes(e.naturalesa))
+  const especifiques = senseTaxes.filter((e) => !e.generic)
   if (especifiques.length) return especifiques
-  return coincidencies.filter((e) => e.generic)
+  return triaGeneric(senseTaxes.length ? senseTaxes : coincidencies)
 }
 
 const PACK = /\b(?:2|3|4|5|6|7|8|9|\d{2,})\s+ordenances?\b|\b\d+\s+sobre\s+(?:impostos|taxes|preus)\b/
@@ -125,13 +135,14 @@ const PACK = /\b(?:2|3|4|5|6|7|8|9|\d{2,})\s+ordenances?\b|\b\d+\s+sobre\s+(?:im
 // d'ordenances i, si el titol enllaca ordenances, resol tambe cada clau.
 function resolTitol(entrades, norm) {
   if (PACK.test(norm)) return []
+  const senyalPrincipal = senyalNaturalesa(norm)
   const base = resol(entrades, norm)
   const especifiques = new Set(base.filter((e) => !e.generic).map((e) => e.codi))
   const extra = new Set()
   const claus = norm.split(/\s+i\s+/)
   if (claus.length > 1) {
     for (const clau of claus) {
-      for (const e of resol(entrades, clau)) {
+      for (const e of resol(entrades, clau, senyalPrincipal)) {
         if (!e.generic) extra.add(e.codi)
       }
     }

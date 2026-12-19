@@ -2587,8 +2587,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "17"
+     ]
+    },
     "detall": "Taxa per expedició de documents administratius"
    }
   },
@@ -2615,8 +2621,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "4"
+     ]
+    },
     "detall": "Taxa de cementiri municipal"
    }
   },
@@ -2640,11 +2652,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8c9117.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Preu públic per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfics"
    }
   },
@@ -2668,11 +2681,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b15006.md",
    "classificacio": {
     "codis": [
+     "TX-OVP-GENERAL",
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "15e"
+     ]
+    },
     "detall": "Preu públic per l'ocupació de terrenys d'ús públic amb mercaderies, materials de contrucció, runes, tanques"
    }
   },
@@ -2699,8 +2719,14 @@
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "12"
+     ]
+    },
     "detall": "Preu públic per la prestació dels serveis de cases de banys, dutxes, piscines i instal.lacions anàlogues"
    }
   },
@@ -2727,8 +2753,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "Preu públic per la prestació del servei de veu pública"
    }
   },
@@ -2752,11 +2779,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14ecb1.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Preu públic pel subministrament d'aigua, gas i electricitat"
    }
   },
@@ -2783,8 +2811,9 @@
      "ICIO"
     ],
     "metode": "difus",
-    "versio_cataleg": 1,
-    "confianca": 0.99,
+    "versio_cataleg": 2,
+    "confianca": 0.6,
+    "contingut": "base",
     "detall": "Impost sobre construccions, instal.lacions i obres"
    }
   },
@@ -2811,8 +2840,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Impost IAE"
    }
   },
@@ -2835,10 +2865,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3b4da.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament exclusiu, càrrega i descàrrega de mercaderies de qualsevol classe"
    }
   },
@@ -2858,8 +2891,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2007,
     "detall": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_12_20071218_BOPT_20071218_047_049"
    }

@@ -11603,8 +11603,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'Impost sobre béns immobles"
    }
   },
@@ -11630,8 +11631,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Ordenança fiscal reguladora de l'Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -11657,8 +11664,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'Impost sobre activitats econòmiques"
    }
   },
@@ -11684,8 +11692,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
     "detall": "Ordenança fiscal reguladora de l'Impost sobre construccions, instal·lacions i obres"
    }
   },
@@ -11711,8 +11725,9 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de l'Impost sobre l'increment del valor dels terrenys urbans"
    }
   },
@@ -11738,8 +11753,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa pel subministrament d'aigua"
    }
   },
@@ -11765,8 +11781,9 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa pel clavegueram"
    }
   },
@@ -11792,8 +11809,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per recollida d'escombraries o residus sòlidus urbans"
    }
   },
@@ -11819,8 +11837,9 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per l'expedició de documents administratius"
    }
   },
@@ -11846,8 +11865,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa de serveis urbanístics"
    }
   },
@@ -11873,8 +11893,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per la prestació del servei de llar d'infants municipals de Puigpelat"
    }
   },
@@ -11900,8 +11921,9 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per la prestació de serveis a la piscina municipal, instal·lacions esportives i altres serveis anàlegs"
    }
   },
@@ -11924,12 +11946,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e890fb.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per l'ocupació de terrenys d'ús públic amb parades, barraques, casetes de venda, espectacles, atraccions o esbarjo situats en terrenys d'ús públic local així com indústries de carrer."
    }
   },
@@ -11955,8 +11977,9 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança reguladora de la Taxa per la llicència d'autotaxi i/o altres vehicles de lloguer al municipi de Puigpelat"
    }
   },
@@ -11982,8 +12005,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per la utilització del Casal municipal de Puigpelat"
    }
   },
@@ -12009,8 +12033,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local"
    }
   },
@@ -12036,8 +12061,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora dels Preus Públics"
    }
   },
@@ -12063,8 +12089,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la Taxa pel subministrament d'aigua a la urbanització de Ruanes de Puigpelat"
    }
   },
@@ -12087,11 +12114,13 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24ba36.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS"
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial del domini públic local per empreses subministradores o entitats explotadores de serveis de subministrament"
    }
   },

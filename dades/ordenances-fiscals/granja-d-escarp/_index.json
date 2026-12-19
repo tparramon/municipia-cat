@@ -50,10 +50,18 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18320445",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "10"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -84,12 +92,37 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18320445",
    "classificacio": {
     "codis": [
-     "IAE",
-     "IVTM"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -119,13 +152,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18320445",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS",
-     "TX-ESTACIONAMENT",
-     "TX-ESPECTACLES"
+     "TX-ESTACIONAMENT"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "10"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "OF núm. 10, aparcament i pernocta d'autocaravanes i vehicles habitatge a l'àrea de servei d'autocaravanes",
@@ -154,10 +191,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18320445",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -188,11 +253,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20458955",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics pels rellotges assistencials per a la gent gran",
@@ -222,11 +288,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20458955",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic pel subministrament d'aigua potable",

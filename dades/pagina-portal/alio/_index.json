@@ -4787,9 +4787,10 @@
     "codis": [
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "detall": "Plusvalia"
    }
   },

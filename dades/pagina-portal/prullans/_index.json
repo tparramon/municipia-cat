@@ -2285,8 +2285,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
     "fase": "modificacio",
     "modificacio": true,
     "detall": "Modificació ordenança 15 subministrament aigua potable"

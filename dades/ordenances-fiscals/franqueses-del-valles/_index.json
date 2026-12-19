@@ -52,10 +52,22 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-PUBLICITAT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "33"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "34"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +97,68 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-PUBLICITAT": [
+      "33"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "34"
+     ],
+     "TX-ESPECTACLES": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +192,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 27/12/2024 / OF núm. 1, impost sobre béns immobles",
@@ -153,11 +229,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "34"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -188,11 +270,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "34"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -223,11 +311,35 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IAE",
+     "OGGIR",
+     "TX-GUALS",
+     "TX-CASAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-CASAMENTS": [
+      "7"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "5"
+     ],
+     "PP-ACTIVITATS": [
+      "8"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -257,10 +369,29 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-PUBLICITAT": [
+      "27",
+      "28",
+      "29"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "30"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "modificacio": true,
@@ -294,8 +425,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -325,10 +462,68 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "26"
+     ],
+     "TX-PUBLICITAT": [
+      "29"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "30"
+     ],
+     "TX-ESPECTACLES": [
+      "8"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "modificacio": true,
@@ -361,9 +556,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 31/12/2025",
@@ -396,8 +597,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -428,11 +635,18 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
    "classificacio": {
     "codis": [
+     "OGGIR",
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "17"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -463,11 +677,35 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
    "classificacio": {
     "codis": [
+     "IAE",
+     "OGGIR",
+     "TX-GUALS",
+     "TX-CASAMENTS",
+     "TX-SERVEIS-SOCIALS",
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "OGGIR": [
+      "17"
+     ],
+     "TX-CASAMENTS": [
+      "7"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "5"
+     ],
+     "PP-ACTIVITATS": [
+      "3",
+      "8"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -497,10 +735,28 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22345995",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "CE",
+     "OGGIR",
+     "TX-PUBLICITAT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "CE": [
+      "5"
+     ],
+     "TX-PUBLICITAT": [
+      "29",
+      "30"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "31"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

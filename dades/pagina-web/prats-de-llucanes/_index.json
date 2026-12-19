@@ -70,8 +70,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "ORDENANCA IBI"
    }
   },
@@ -99,8 +105,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "02. ORDENANCES FISCALS IAE"
    }
   },
@@ -127,9 +139,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Ordenanca Fiscal 3"
    }
   },
@@ -154,12 +172,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37eb7.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "ORDENANCA FISCAL num 4"
    }
   },
@@ -187,8 +210,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "05. ORDENANCA FISCAL ICIO"
    }
   },
@@ -213,12 +242,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b747a.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
     "detall": "06. ORDENANCA FISCAL TAXA OCUPACIO SUBSOL SOL I VOLADA DE LA VIA PUBLICA"
    }
   },
@@ -246,8 +280,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "exercici": 2022,
     "detall": "Of7. taxa per aprofitaments especials del domini public a favor dempreses explotadores de serveis de subministrament interes general. 2022"
    }
@@ -273,12 +313,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--696c09.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
     "detall": "09. ORDENANCA FISCAL TAXA OCUPACIO TERRENYS MATERIAL CONSTRUCCIO"
    }
   },
@@ -303,11 +348,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be71b7.md",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ]
+    },
     "detall": "10. ORDENANCA FISCAL TAXA GUAL"
    }
   },
@@ -335,8 +387,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ]
+    },
     "detall": "11. ORDENANCA FISCAL TAULES I CADIRES"
    }
   },
@@ -365,8 +423,17 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "12"
+     ],
+     "TX-GENERAL": [
+      "12"
+     ]
+    },
     "detall": "12. ORDENANCA FISCAL TAXA INSTAL. QUIOSCOS A VIA PUBLICA"
    }
   },
@@ -394,8 +461,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
     "detall": "13. ORDENANCA FISCAL TAXA ATRACCIONS I PARADES AMBULANTS"
    }
   },
@@ -417,8 +490,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "Ordenança Fiscal núm 16"
    }
   },
@@ -446,8 +520,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "detall": "18. ORDENANCA FISCAL TAXA LLICENCIA AUTOTAXI"
    }
   },
@@ -475,8 +555,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "detall": "20. ORDENANCA FISCAL TAXA LLICENCIES O COMUNICACIONS EN MATERIA URBANISME"
    }
   },
@@ -504,8 +590,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
     "exercici": 2022,
     "detall": "Of21. taxa per la prestacio dels serveis intervencio administrativa en activitats dels ciutadans i les empreses. 2022"
    }
@@ -532,12 +624,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--636af6.md",
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL",
-     "TX-SERVEIS-SOCIALS"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "ANUNCI APROVACIO DEFINITIVA MODIFICACIO ORDENANCA FISCAL 24 EB LA PITOTA"
@@ -567,8 +664,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
     "detall": "26. ORDENANCA FISCAL TAXA CEMENTIRI"
    }
   },
@@ -596,8 +699,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
     "detall": "28. ORDENANCA FISCAL TAXA GESTIO RESIDUS MUNICIPALS"
    }
   },
@@ -625,8 +734,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "34"
+     ]
+    },
     "detall": "34. ORDENANCA FISCAL TAXA INSPECCIO I CONTROL SANITARI ESTABLIMENTS ALIMENTARIS"
    }
   },
@@ -654,8 +769,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "37"
+     ]
+    },
     "detall": "OF37. Ordenança general reguladora de contribucions especials"
    }
   },
@@ -679,8 +800,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-ESPORTS": [
+      "41"
+     ]
+    },
     "detall": "ORDENANÇA FISCAL NÚM 41 TAXA PRESTACIÓ SERVEIS PISCINA MUNICIPAL"
    }
   },
@@ -708,8 +835,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "50"
+     ]
+    },
     "detall": "50. ORDENANCA FISCAL TAXA UTILITZACIO ESPAIS MUNICIPALS"
    }
   },
@@ -737,8 +870,14 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "51"
+     ]
+    },
     "detall": "51. ORDENANCA FISCAL TAXA TINENCA GOSSOS"
    }
   },
@@ -766,8 +905,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "52"
+     ]
+    },
     "detall": "52. ORDENANCA FISCAL TAXA SAIAR"
    }
   },
@@ -791,8 +936,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
     "detall": "54. TAXA GESTIÓ RESIDUS DE LA CONSTRUCCIÓ I DEMOLICIÓ 1"
    }
   },
@@ -814,8 +960,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ORDENANÇA NÚMERO 55"
    }
   },
@@ -837,8 +984,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "ORDENANÇA FISCAL NÚM 58 1"
    }
   },
@@ -865,9 +1013,10 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "00. ORDENANCA GENERAL"
    }
   },
@@ -895,8 +1044,9 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenanca mercats venda no sedentaria"
    }
   },
@@ -924,8 +1074,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenanca recollida residus"
    }
   },
@@ -949,13 +1100,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f2f4d2.md",
    "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-SERVEIS-SOCIALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "1"
    }
   },
@@ -983,8 +1132,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "Ordenanca general preus publics"
    }
   },
@@ -1006,8 +1156,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "detall": "ORDENANÇA FISCAL NÚM PROMO INSTAL FOTOVOLTAIQUES AUTOCONSUM"
    }
   },
@@ -1032,11 +1183,13 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--069381.md",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANCA SERVEI NETEJA PAVELLO"
    }
   },
@@ -1064,8 +1217,9 @@
      "TX-ANIMALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "ORDENANCA SOBRE TINENCA PROTECCIO I CONTROL DELS ANIMALS"
    }
   },
@@ -1089,12 +1243,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd62dc.md",
    "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "3676290"
    }
   },
@@ -1118,10 +1271,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4a695.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
     "detall": "022020014338"
    }
   },
@@ -1145,10 +1301,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb519c.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
     "detall": "REGLAMENT US TEATRE ORIENT"
    }
   },
@@ -1172,13 +1331,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dde959.md",
    "classificacio": {
-    "codis": [
-     "PP-ESPORTS",
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament us pavello"
    }
   },
@@ -1202,12 +1359,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01439e.md",
    "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament sala polivalent"
    }
   },
@@ -1231,12 +1387,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1006bf.md",
    "classificacio": {
-    "codis": [
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament us espais"
    }
   },
@@ -1262,8 +1417,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament regulador de lus de lequipament municipal lespai"
    }
   },
@@ -1289,8 +1445,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament regulador de lesiap de coworking"
    }
   },
@@ -1316,8 +1473,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "3613381"
    }
   },
@@ -1339,8 +1497,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament participació"
    }
   },
@@ -1364,12 +1523,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d81d4a.md",
    "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "REGLAMENT TAULA IGUALTAT"
    }
   },
@@ -1395,8 +1553,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "REGLAMENT NOMENCLATOR"
    }
   },
@@ -1422,8 +1581,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "3145007"
    }
   },
@@ -1447,10 +1607,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf8112.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "detall": "Reglament SAIAR"
    }
   },
@@ -1476,8 +1639,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament regim intern espai obert"
    }
   },
@@ -1503,8 +1667,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "022018019123"
    }
   },
@@ -1530,8 +1695,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament consell escolar municipal"
    }
   },
@@ -1555,12 +1721,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b32ad2.md",
    "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament consell municipal joventut"
    }
   },
@@ -1584,15 +1749,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be9784.md",
    "classificacio": {
-    "codis": [
-     "TX-ENSENYAMENT",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Reglament casal jovent"
    }
   },
@@ -1616,12 +1777,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--045486.md",
    "classificacio": {
-    "codis": [
-     "TX-RASES"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "REGLAMENT ARXIU PR"
    }
   },
@@ -1649,8 +1809,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "0"
+     ]
+    },
     "exercici": 2016,
     "detall": "0. ORDENANCA GENERAL PREUS PUBLICS 2016"
    }
@@ -1676,11 +1842,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6878d7.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IBI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "1. PREU PUBLIC VENDA LLIBRES EDITATS PER LA CORPORACIO 1"
    }
   },
@@ -1708,8 +1880,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2016,
     "detall": "1.1. PREU PUBLIC VENDA DE LLIBRES 2016"
    }
@@ -1735,11 +1908,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7cc73.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IBI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2016,
     "detall": "1.2. PREU PUBLIC PER A LA VENDA DE LLIBRE ERMITES DEL LLUCANES 2016"
    }
@@ -1765,11 +1944,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--173825.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-AUTOTAXI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "exercici": 1939,
     "detall": "1.3. PREU PUBLIC LLIBRE LA GUERRA CIVIL DUN PRADENC 2936 1939 2017"
    }
@@ -1798,8 +1983,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2021,
     "detall": "1.4. PREU PUBLIC PER LLIBRERIES GUERRA CIVIL I REPRESSIO A PRATS DE LLUCANES 2021"
    }
@@ -1828,8 +2014,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2019,
     "detall": "1.5. PREU PUBLIC LLIBRES GUERRA CIVIL I REPRESSIO 2019"
    }
@@ -1858,8 +2045,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2022,
     "detall": "1.6. PREU PUBLIC LLIBRE GALZERAN 2022"
    }
@@ -1888,8 +2076,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2020,
     "detall": "1.7. PREU PUBLIC CATALEG ARTE GUILLOTINA 2020"
    }
@@ -1918,8 +2107,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2024,
     "detall": "1.8 PREU PUBLIC LLIBRE ROSER FLUVIA UNA PRADENCA A RAVENSBRUCK 2024"
    }
@@ -1945,11 +2135,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b7074.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "2"
+     ]
+    },
     "detall": "2. PREU PUBLIC PER A LA REALITZACIO DE FOTOCOPIES"
    }
   },
@@ -1974,11 +2170,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2846e4.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IVTM"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2016,
     "detall": "3. PREU PUBLIC PER A LA REALITZACIO DE DIVERSOS CURSOS I TALLER 2016"
    }
@@ -2007,8 +2209,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2022,
     "detall": "3.1. PREU PUBLIC TALLER INFORMATICA 2022"
    }
@@ -2037,8 +2240,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2022,
     "fase": "modificacio",
     "modificacio": true,
@@ -2069,8 +2273,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2021,
     "detall": "4.1 PREU PUBLIC BERENAR ESPAI SOCIAL 2021"
    }
@@ -2096,11 +2301,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ff629.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "exercici": 2018,
     "detall": "4.2. PREU PUBLIC RUTES SALUDABLES 100 CAP ALS 100 2018"
    }
@@ -2129,8 +2335,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2023,
     "detall": "4.3 PREU PUBLIC ACTIVITATS ESPAI SOCIAL 2023"
    }
@@ -2156,11 +2363,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b540a3.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "5"
+     ]
+    },
     "detall": "5. PREU PUBLIC PER PUBLICITAT A DIVERSOS ACTES ORGANITZATS PER LAJUNTAMENT"
    }
   },
@@ -2188,8 +2401,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2024,
     "detall": "6. PREU PUBLIC CONCERTS 2024"
    }
@@ -2215,11 +2429,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--15ef86.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "exercici": 2023,
     "detall": "6.1. PREU PUBLIC ENTRADA CAP DANY 2023"
    }
@@ -2245,11 +2460,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--194df0.md",
    "classificacio": {
     "codis": [
+     "TX-SUBMINISTRAMENTS",
      "PP-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "exercici": 2018,
     "detall": "7. PREU PUBLIC LLOGUER PISTA DE PADEL 2018"
    }
@@ -2278,8 +2500,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2024,
     "detall": "8. PREU PUBLIC JUGUEM A PRATS 2024"
    }
@@ -2305,11 +2528,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6fa364.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-GUALS",
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
     "exercici": 2023,
     "detall": "9. PREU PUBLIC BOSSES COMPOSTABLES CONTENIDOR ORGANICA CONTENIDORS PODA 2023"
    }
@@ -2335,11 +2568,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9190c1.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
     "exercici": 2016,
     "detall": "11. PREU PUBLIC FIBROCIMENT 2016"
    }
@@ -2368,8 +2607,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2016,
     "detall": "12. PREU PUBLIC GOTS FESTA MAJOR 2016"
    }
@@ -2398,8 +2638,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "16"
+     ]
+    },
     "exercici": 2016,
     "detall": "12.1. PREU PUBLIC BEGUDES TASTAQMARCA 2016"
    }
@@ -2429,8 +2675,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2021,
     "detall": "12.2 PREU PUBLIC GOT TASTAQMARCA I TALLER VERMUT 2021"
    }
@@ -2459,8 +2706,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2016,
     "detall": "12.3. PREU PUBLIC SOPAR DEL CAP DE SETMANA JOVE 2016"
    }
@@ -2489,8 +2737,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2019,
     "detall": "12.4. PREU PUBLIC ACTES CAP DE SETMANA JOVE 2019"
    }
@@ -2516,11 +2765,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a5822.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-CEMENTIRI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
     "exercici": 2018,
     "detall": "12.5. PREU PUBLIC BARRES CAP DE SETMANA JOVE 2018"
    }
@@ -2549,8 +2804,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2024,
     "detall": "12.6. PREU PUBLIC DINAR CARNESTOLTES 2024"
    }
@@ -2579,8 +2835,9 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "exercici": 2023,
     "detall": "12.7 PREU PUBLIC ENTRADA ESPECTACLE FESTA MAJOR 2023"
    }
@@ -2609,8 +2866,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "12.8"
+     ]
+    },
     "exercici": 2023,
     "detall": "12.8. PREU PUBLIC PROGRAMACIO CULTURAL FAMILIAR 2023"
    }
@@ -2639,8 +2902,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2019,
     "detall": "12.11. PREU PUBLIC DINAR INFANTIL FM ST VICENC 2019"
    }
@@ -2669,8 +2933,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "detall": "12.13. PREU PUBLIC SANTA AGATA"
    }
   },
@@ -2698,8 +2963,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "12.14"
+     ]
+    },
     "exercici": 2021,
     "detall": "12.14. PREU PUBLIC CIRC ESPECTACLE FIL 2021"
    }
@@ -2728,8 +2999,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2020,
     "detall": "12.15. PREU PUBLIC ENTRADES TEATRE 360 GRAMS 2020"
    }
@@ -2758,8 +3030,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2022,
     "detall": "12.16. PREU PUBLIC FUNCIO ESCOLAR CENTRE EDUCATIU 2022"
    }
@@ -2788,8 +3061,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "12.17"
+     ]
+    },
     "exercici": 2022,
     "detall": "12.17. PREU PUBLIC FESTIVAL ITINERANCIES 2022"
    }
@@ -2818,8 +3097,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2023,
     "detall": "12.18. PREU PUBLIC SARDANES SANTA AGATA 2023"
    }
@@ -2848,8 +3128,14 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "12.19"
+     ]
+    },
     "exercici": 2023,
     "detall": "12.19. PREU PUBLIC PROGRAMACIO CULTURAL 2023"
    }
@@ -2875,11 +3161,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b0036.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "13"
+     ]
+    },
     "exercici": 2016,
     "detall": "13. PREU PUBLIC LLOGUER DE TAULES I CADIRES 2016"
    }
@@ -2908,8 +3200,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2024,
     "fase": "derogacio",
     "detall": "14. DEROGACIO I APROVACIO PREU PUBLIC COMANDAMENT PILONES DACCES PASSEIG I C MAJOR 2024"
@@ -2939,8 +3232,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2019,
     "detall": "15. PREU PUBLIC MAPA CIRCUIT FIX ORIENTACIO 2019"
    }
@@ -2969,8 +3263,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2023,
     "detall": "16. PREU PUBLIC AUTOBUS SORTIDA BARCELONA 2023"
    }
@@ -2999,8 +3294,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2019,
     "detall": "17.1. PREU PUBLIC TALLER ENVELLIMENT ACTIU 2019"
    }
@@ -3026,11 +3322,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0413ff.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-AUTOTAXI"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "detall": "18. PREU PUBLIC BANDERA PRATS AMB ESCUT"
    }
   },
@@ -3058,8 +3360,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2019,
     "detall": "19. PREU PUBLIC BOSSA COTO FIRA SANTA LLUCIA 2019"
    }
@@ -3088,8 +3391,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
     "exercici": 2019,
     "detall": "19.1. PREU PUBLIC ESMORZAR FIRA ST.LLUCIA 2019"
    }
@@ -3115,11 +3419,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--475dbd.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-URBANISME"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2018,
     "detall": "20. PREU PUBLIC LLOGUER COWORKING I SALES ESPAI 2018"
    }
@@ -3145,11 +3455,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8506e.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
     "exercici": 2024,
     "detall": "21. PREU PUBLIC TALLER CENTRES NADAL 2024"
    }
@@ -3178,8 +3494,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2024,
     "detall": "22. PREU PUBLIC SAMARRETES FM ST JOAN 2024"
    }

@@ -6192,10 +6192,46 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d609f1.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "9"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "18"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ],
+     "TX-ACTIVITATS": [
+      "6"
+     ]
+    },
     "exercici": 2027,
     "fase": "modificacio",
     "modificacio": true,
@@ -6225,10 +6261,42 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47b2f1.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "modificacio": true,
@@ -6262,8 +6330,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 24/12/2025 / Impost sobre béns immobles",
@@ -6293,10 +6362,44 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a9c52.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-ENSENYAMENT",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "modificacio": true,
@@ -6326,12 +6429,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71e31d.md",
    "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 21/1/2026",
@@ -6360,10 +6462,71 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0ce1f.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "9"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "18"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ],
+     "TX-ACTIVITATS": [
+      "6"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -6394,10 +6557,76 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2816b0.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "9"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "18"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ],
+     "TX-ACTIVITATS": [
+      "6"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -6427,10 +6656,13 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--343889.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 20/12/24",

@@ -826,8 +826,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Ordenança fiscal Núm. 2, reguladora de l'impost sobre vehicles de tracció mecànica"
    }
   },
@@ -854,8 +860,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
     "detall": "Ordenança fiscal Núm. 6 reguladora de les contribucions especials"
    }
   },
@@ -883,8 +895,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
     "detall": "Ordenança fiscal Num. 7 reguladora de la taxa per serveis al cementiri municipal"
    }
   },

@@ -2213,8 +2213,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "O.F. 1 Impost sobre Béns Immobles"
    }
   },
@@ -2240,8 +2246,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "OF2 Impost sobre activitats econòmiques"
    }
   },
@@ -2267,8 +2279,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "OF4 Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
@@ -2294,8 +2312,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "23"
+     ]
+    },
     "detall": "OF23 Ordenança general reguladora de contribucions especials"
    }
   },
@@ -2321,8 +2345,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "OF3 Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -2348,8 +2378,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
     "detall": "OF6 Taxa per expedició de documents administratius"
    }
   },
@@ -2375,8 +2411,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
     "detall": "OF7 Taxa per prestació del servei de cementiri"
    }
   },
@@ -2401,9 +2443,10 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "O8 PPPNT pel subministrament d'aigua"
    }
   },
@@ -2429,8 +2472,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
     "detall": "OF9 Taxa pel servei de clavegueram"
    }
   },
@@ -2456,8 +2505,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "10"
+     ]
+    },
     "detall": "OF10 Taxa per llicències o la comprovació activitats comunicades en matèra urbanisme"
    }
   },
@@ -2483,8 +2538,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "11"
+     ]
+    },
     "detall": "OF11 Taxa pel servei de mercat"
    }
   },
@@ -2510,8 +2571,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
     "detall": "OF12 Taxa del servei de Llar d'infants"
    }
   },
@@ -2537,8 +2604,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "24"
+     ]
+    },
     "detall": "OF24 Preu Públic del Centre Públic de Coworking"
    }
   },
@@ -2564,8 +2637,14 @@
      "TX-GRUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
     "detall": "OF13 Taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública"
    }
   },
@@ -2591,8 +2670,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ]
+    },
     "detall": "OF14 Taxa per aprof esp del domini públic local a favor d'empreses explot de serveis de subministrament d'interés general"
    }
   },
@@ -2618,8 +2703,14 @@
      "TX-RASES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "15"
+     ]
+    },
     "detall": "OF15 Taxa per obertura de sondatges o rases en terrenys ús públic i qualsevol remoguda en la via pública del paviment"
    }
   },
@@ -2642,12 +2733,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d71fc.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "OF16 Taxa per l'extracció de sorra i altres materials de la construcció en terrenys de domini públic local"
    }
   },
@@ -2670,11 +2766,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76bdac.md",
    "classificacio": {
     "codis": [
+     "TX-OVP-GENERAL",
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ],
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "OF 17 Taxa pel trànsit de bestiar sobre les vies públiques"
    }
   },
@@ -2700,8 +2806,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "18"
+     ]
+    },
     "detall": "OF18 1 Taxa ocupació de terrenys ús públic amb mercaderies materials de construcció runes tanques puntals estíntols basti"
    }
   },
@@ -2728,8 +2840,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "OF5 Impost sobre construccions, instal·lacions i obres"
    }
   },
@@ -2755,8 +2873,14 @@
      "TX-TAULES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "20"
+     ]
+    },
     "detall": "OF20 Taxa ocupació terrenys ús públic amb taules i cadires"
    }
   },
@@ -2782,8 +2906,14 @@
      "TX-AUTOTAXI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "21"
+     ]
+    },
     "detall": "OF21 Taxa per llicència autotaxi"
    }
   },
@@ -2809,8 +2939,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "22"
+     ]
+    },
     "detall": "OF22 Preu Públic menjador escolar"
    }
   },
@@ -2833,12 +2969,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61a1fd.md",
    "classificacio": {
     "codis": [
-     "TX-PARADES",
-     "TX-ESPECTACLES"
+     "TX-PARADES"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "19"
+     ]
+    },
     "detall": "OF19 Parades, Barraques, Casetes de venda, Espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic"
    }
   },
@@ -2864,8 +3005,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "25"
+     ]
+    },
     "detall": "OF25 Preu públic del servei de l'estació d'autocaravanes"
    }
   },
@@ -2888,11 +3035,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbb716.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "26"
+     ]
+    },
     "detall": "OF26 Taxa per l'ús d'equipaments socioculturals i la cessió d'eines i materials"
    }
   },

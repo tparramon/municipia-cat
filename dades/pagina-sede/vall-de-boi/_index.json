@@ -346,12 +346,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--22c0b9.md",
    "classificacio": {
     "codis": [
-     "TX-PUBLICITAT",
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Ordenança fiscal_llar d'infants"
    }
   },
@@ -454,8 +454,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "2"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 2 Reguladora de la Taxa per l'ús de la Sala Polivalent"
    }
   },
@@ -517,11 +523,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4d8e9.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
     "detall": "text ordenança fiscal reguladora taxa ús instal·lacions solars fotovoltaiques municipals"
    }
   },

@@ -52,10 +52,59 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18315120",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "22",
+      "35"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "37"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-PUBLICITAT": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -85,10 +134,60 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18315120",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "22",
+      "35"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "37"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-PUBLICITAT": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -122,8 +221,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "73"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -153,10 +258,31 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20409605",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -190,8 +316,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "75"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "OF núm. 75, taxa pel Servei d'Atenció Integral a la Gent Gran en l'Àmbit Rural (SAIAR)",
@@ -220,10 +352,36 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20409605",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -257,8 +415,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "75"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 75, taxa pel Servei d'Atenció Integral a la Gent Gran en l'Àmbit Rural (SAIAR)",
@@ -291,8 +455,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "75"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -322,10 +492,39 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22297127",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73",
+      "75"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -355,10 +554,40 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22297127",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73",
+      "75"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

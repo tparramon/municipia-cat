@@ -3111,12 +3111,30 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9818e2.md",
    "classificacio": {
     "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
      "TX-RESIDUS",
      "TX-ESPORTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
     "exercici": 2024,
     "detall": "Ordenances Fiscals 2024"
    }

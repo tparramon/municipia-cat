@@ -2211,12 +2211,47 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc0ee4.md",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
-     "IIVTNU"
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "30"
+     ],
+     "TX-PARADES": [
+      "31"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "13"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "27"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenances fiscals vigents a 9.9.2026"
    }

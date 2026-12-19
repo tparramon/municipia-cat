@@ -2283,11 +2283,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--889694.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IIVTNU"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "26"
+     ]
+    },
     "fase": "inicial",
     "butlleti": {
      "nom": "BOPT",
@@ -2318,8 +2324,14 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "25"
+     ]
+    },
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPT",
@@ -2344,8 +2356,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "fase": "inicial",
     "butlleti": {
      "nom": "BOPT",
@@ -2370,8 +2383,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPT",
@@ -2402,8 +2416,9 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "butlleti": {
@@ -2435,8 +2450,9 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "butlleti": {
@@ -2465,11 +2481,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4c33d.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "definitiva",
     "modificacio": true,
     "butlleti": {
@@ -2501,8 +2523,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "butlleti": {
@@ -2534,8 +2557,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "butlleti": {
@@ -2567,8 +2591,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "butlleti": {
@@ -2600,8 +2625,9 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "fase": "inicial",
     "modificacio": true,
     "butlleti": {
@@ -2629,8 +2655,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "30"
+     ]
+    },
     "exercici": 2023,
     "fase": "inicial",
     "detall": "OF núm. 30, taxa per la prestació de serveis d'ús del Centre Polivalent",
@@ -2659,8 +2691,9 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "inicial",
     "detall": "OF núm. 31, preu públic per la venda de tiquets per a dinars i/o sopars, dins dels actes de les Festes Majors o altres actes organitzats per l'Ajuntament",
@@ -2686,11 +2719,12 @@
    "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221227&anyp=2022&num=12014&v=i",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "inicial",
     "detall": "OF núm. 32, preu públic per la utilització del Centre de Dia",
@@ -2719,8 +2753,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "inicial",
     "modificacio": true,
@@ -2750,8 +2785,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "30"
+     ]
+    },
     "exercici": 2023,
     "fase": "definitiva",
     "detall": "OF núm. 30, taxa per la prestació de serveis d'ús del Centre Polivalent",
@@ -2780,8 +2821,9 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "definitiva",
     "modificacio": true,
@@ -2811,8 +2853,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "definitiva",
     "modificacio": true,
@@ -2842,8 +2885,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "inicial",
     "modificacio": true,
@@ -2873,8 +2917,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "definitiva",
     "detall": "Preu públic per a l'assistència a l'activitat sobre la batalla de l'Ebre, juliol",
@@ -2900,11 +2945,12 @@
    "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230531&anyp=2023&num=04551&v=i",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2023,
     "fase": "definitiva",
     "modificacio": true,
@@ -2934,8 +2980,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "modificacio": true,
@@ -2965,8 +3012,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -2996,8 +3044,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "modificacio": true,
@@ -3027,8 +3076,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "definitiva",
     "modificacio": true,
@@ -3058,8 +3108,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "inicial",
     "detall": "Preu públic per la prestació de l'esplai d'estiu",
@@ -3088,8 +3139,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2022,
     "fase": "definitiva",
     "detall": "Preu públic per la prestació de l'esplai d'estiu",
@@ -3118,8 +3170,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2021,
     "fase": "inicial",
     "modificacio": true,
@@ -3149,8 +3202,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2021,
     "fase": "definitiva",
     "modificacio": true,
@@ -3180,8 +3234,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "5"
+     ]
+    },
     "exercici": 2020,
     "fase": "definitiva",
     "modificacio": true,
@@ -3211,8 +3271,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2020,
     "fase": "definitiva",
     "detall": "Preu públic per a visites a les Coves",
@@ -3241,8 +3302,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "inicial",
     "modificacio": true,
@@ -3274,8 +3336,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "inicial",
     "detall": "Taxa per l'entrada de vehicles a través de les voreres (Guals) i preu públic pel lloguer d'elements, mobiliari i materials municipals",
@@ -3304,8 +3367,9 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "inicial",
     "modificacio": true,
@@ -3335,8 +3399,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "definitiva",
     "detall": "Preu públic pel lloguer d'elements, mobiliari i materials municipals",
@@ -3362,11 +3427,13 @@
    "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180823&anyp=2018&num=07334&v=i",
    "classificacio": {
     "codis": [
+     "TX-OVP-GENERAL",
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "definitiva",
     "detall": "Preu públic per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
@@ -3395,8 +3462,9 @@
      "TX-GUALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "definitiva",
     "detall": "Taxa per l'entrada de vehicles a través de les voreres (Guals)",
@@ -3425,8 +3493,9 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "definitiva",
     "modificacio": true,
@@ -3457,8 +3526,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2017,
     "fase": "inicial",
     "modificacio": true,
@@ -3489,8 +3559,9 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2017,
     "fase": "definitiva",
     "modificacio": true,
@@ -3517,11 +3588,12 @@
    "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170619&anyp=2017&num=04919&v=i",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2017,
     "fase": "inicial",
     "detall": "OF núm. 27, preu públic a pagar per la publicitat al llibre de festes i en les edicions de material turístic",
@@ -3550,8 +3622,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2017,
     "fase": "definitiva",
     "modificacio": true,
@@ -3578,11 +3651,12 @@
    "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170811&anyp=2017&num=06751&v=i",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2017,
     "fase": "definitiva",
     "detall": "OF núm. 27, preu públic a pagar per la publicitat al llibre de festes i en les edicions de material turístic",
@@ -3611,8 +3685,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2017,
     "fase": "definitiva",
     "modificacio": true,
@@ -3642,8 +3717,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "26"
+     ]
+    },
     "exercici": 2017,
     "fase": "derogacio",
     "detall": "OF núm. 26, impost d'increment del valor dels terrenys de naturalesa urbana",
@@ -3670,8 +3751,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2017,
     "fase": "correccio",
     "detall": "Anunci 22/12/2016",
@@ -3700,8 +3782,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "26"
+     ]
+    },
     "exercici": 2017,
     "fase": "derogacio",
     "detall": "OF núm. 26, impost d'increment del valor dels terrenys de naturalesa urbana",
@@ -3728,8 +3816,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2016,
     "fase": "inicial",
     "modificacio": true,
@@ -3759,8 +3848,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2016,
     "fase": "inicial",
     "modificacio": true,
@@ -3790,8 +3880,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2016,
     "fase": "definitiva",
     "modificacio": true,
@@ -3821,8 +3912,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2016,
     "fase": "definitiva",
     "modificacio": true,
@@ -3852,8 +3944,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2016,
     "fase": "inicial",
     "modificacio": true,
@@ -3883,8 +3976,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2016,
     "fase": "definitiva",
     "modificacio": true,
@@ -3914,8 +4008,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2015,
     "fase": "inicial",
     "modificacio": true,
@@ -3942,12 +4037,12 @@
    "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141107&anyp=2014&num=11425&v=i",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2015,
     "fase": "inicial",
     "modificacio": true,
@@ -3977,8 +4072,9 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2015,
     "fase": "definitiva",
     "modificacio": true,
@@ -4005,11 +4101,21 @@
    "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141219&anyp=2014&num=13278&v=i",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "25"
+     ],
+     "TX-EQUIPAMENTS": [
+      "25"
+     ]
+    },
     "exercici": 2015,
     "fase": "definitiva",
     "detall": "OF núm. 25, taxa per utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica gas, aigua i hidrocarburs",
@@ -4038,8 +4144,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2015,
     "fase": "inicial",
     "modificacio": true,
@@ -4069,8 +4176,9 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2015,
     "fase": "definitiva",
     "modificacio": true,
@@ -4100,8 +4208,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2015,
     "fase": "inicial",
     "modificacio": true,
@@ -4131,8 +4240,9 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2015,
     "fase": "definitiva",
     "modificacio": true,
@@ -4160,8 +4270,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2014,
     "fase": "inicial",
     "modificacio": true,
@@ -4189,8 +4300,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2014,
     "fase": "definitiva",
     "modificacio": true,
@@ -4218,8 +4330,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2013,
     "fase": "inicial",
     "modificacio": true,
@@ -4247,8 +4360,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2013,
     "fase": "definitiva",
     "modificacio": true,
@@ -4279,11 +4393,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a19ef4.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
     "exercici": 2009,
     "fase": "inicial",
     "modificacio": true,
@@ -4313,11 +4428,16 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b02d8f.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2009,
     "fase": "definitiva",
     "modificacio": true,
@@ -4346,12 +4466,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--371579.md",
    "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2008,
     "fase": "inicial",
     "butlleti": {
@@ -4380,12 +4499,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40e481.md",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2008,
     "fase": "definitiva",
     "butlleti": {

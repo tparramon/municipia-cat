@@ -62,11 +62,24 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "ICIO"
+     "ICIO",
+     "TX-RESIDUS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3a"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Edicte BOP aprovacio definitiva modificació ordenances fiscals"

@@ -255,9 +255,10 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
     "detall": "Document Word OF_GESTIO LIQUIDACIO INSPECCIO I RECAPTACIO"
    }
   },
@@ -281,8 +282,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Document Word OF01_IMPOST BENS IMMOBLES"
    }
   },
@@ -306,8 +313,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Document Word OF02_IMPOST SOBRE ACTIVITATS ECONOMIQUES"
    }
   },
@@ -331,8 +344,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Document Word OF03_IMPOST SOBRE VEHICLES TRACCIO MECANICA"
    }
   },
@@ -353,12 +372,17 @@
    "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F04_IMPOST_INCRMENT_VALOR_TERRENYS_URBANS.doc",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Document Word OF04_IMPOST INCRMENT VALOR TERRENYS URBANS"
    }
   },
@@ -381,9 +405,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Document Word OF05_IMPOST CONSTRUCCIONS OBRES"
    }
   },
@@ -403,11 +433,17 @@
    "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/OF07_TAXA_APROFITAMENTS_ESPECIALS.pdf",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
     "detall": "OF07_TAXA APROFITAMENTS ESPECIALS"
    }
   },
@@ -428,12 +464,17 @@
    "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2027/ORDEN_F11_TAXA_OCUPACIO_TERRENYS.DOCX",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-TAULES"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ]
+    },
     "detall": "Document Word OF11_TAXA OCUPACIO TERRENYS"
    }
   },
@@ -457,8 +498,14 @@
      "TX-PARADES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
     "detall": "Document Word OF13_TAXA PARADES"
    }
   },
@@ -482,8 +529,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "detall": "Document Word OF16_TAXA EXPEDICIO DOCUMENTS"
    }
   },
@@ -507,8 +560,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "detall": "Document Word OF20_TAXA LLICENCIES URBANISTIQUES"
    }
   },
@@ -532,8 +591,14 @@
      "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
     "detall": "Document Word OF21_TAXA ACTIVITATS"
    }
   },
@@ -557,8 +622,14 @@
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
     "detall": "Document Word OF24_TAXA ESCOLA BRESSOL, TELECENTRE I LUDOTECA"
    }
   },
@@ -582,8 +653,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "detall": "Document Word OF25_TAXA PISCINA"
    }
   },
@@ -607,8 +684,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
     "detall": "Document Word OF26_TAXA CEMENTIRI"
    }
   },
@@ -632,8 +715,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "27"
+     ]
+    },
     "detall": "Document Word OF27_TAXA CLAVEGUERAM"
    }
   },
@@ -657,8 +746,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
     "detall": "Document Word OF28_TAXA RESIDUS"
    }
   },
@@ -682,8 +777,14 @@
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "31"
+     ]
+    },
     "detall": "Document Word OF31_TAXA LLOGUER LOCAL MATERIAL"
    }
   },
@@ -706,8 +807,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "34"
+     ]
+    },
     "detall": "OF34_TAXA INSPECCIO ESTABLIMENTS VENDA CARN FRESCA"
    }
   },
@@ -728,11 +835,17 @@
    "pdf": "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_AIGUA_21032024.doc",
    "classificacio": {
     "codis": [
-     "TX-AIGUA"
+     "PP-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "41"
+     ]
+    },
     "detall": "Document Word O41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_SERVEI_AIGUA"
    }
   },
@@ -756,8 +869,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
     "detall": "Document Word ORDEN_F50_PREU PUBLIC PUNT RECARREGA VEHICLES ELECTRICS"
    }
   },

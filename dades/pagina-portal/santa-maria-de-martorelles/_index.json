@@ -2386,9 +2386,15 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
     "detall": "O.F. núm. 1, de gestió, liquidació, inspecció i recaptació dels ingressos del dret públic municipals"
    }
   },
@@ -2414,8 +2420,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
     "detall": "O.F. núm. 2, reguladora de l'Impost sobre bens immobles"
    }
   },
@@ -2441,8 +2453,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
     "detall": "O.F. núm. 3 reguladora de l'Impost sobre activitats econòmiques"
    }
   },
@@ -2468,8 +2486,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "4"
+     ]
+    },
     "detall": "O.F. núm. 4, reguladora de l'impost sobre vehicles de tracció mecànica"
    }
   },
@@ -2495,8 +2519,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "O.F. núm. 5, reguladora de l'Impost sobre construccions, instal·lacions i obres"
    }
   },
@@ -2518,8 +2548,14 @@
      "CE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "CE": [
+      "7"
+     ]
+    },
     "detall": "O.F. núm. 7 reguladora contribucions especials"
    }
   },
@@ -2541,8 +2577,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
     "detall": "O.F. núm. 8, reguladora de la taxa per utilitzar plaques, patents i altres distintius anàlegs, l'escut del municipi"
    }
   },
@@ -2568,8 +2610,14 @@
      "IIVTNU"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "6"
+     ]
+    },
     "detall": "O.F. núm. 6, reguladora de l'Impost sobre l'increment del valor dels terrenys de naturalesa urbana"
    }
   },
@@ -2595,8 +2643,14 @@
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
     "detall": "O.F. núm. 9, reguladora de la taxa per llicències urbanístiques"
    }
   },
@@ -2618,8 +2672,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
     "detall": "O.F. núm. 15, reguladora de la taxa per expedició de documents"
    }
   },
@@ -2638,12 +2698,17 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/4760432/0/O.F.+n%C3%BAm.+16%2C+reguladora+de+la+taxa+pere+ocupacions+del+subs%60%2Bol%2C+el+s%C3%B2l+i+la+volada+de+la+via+p%C3%BAblica/d09d7349-79df-46cf-a039-aa99a70d4bb6",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
     "detall": "O.F. núm. 16, reguladora de la taxa pere ocupacions del subs`+ol, el sòl i la volada de la via pública"
    }
   },
@@ -2670,8 +2735,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "10"
+     ]
+    },
     "detall": "O.F. núm. 10, reguladora de la taxa per la sol·licitud i emissió d'informes urbanístics"
    }
   },
@@ -2693,8 +2764,14 @@
      "TX-RASES"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-RASES": [
+      "18"
+     ]
+    },
     "detall": "O.F. núm. 18, reguladora de la taxa per l'obertura de sondatges o rases en terrenys d'ús públic i qualsevol remoguda en la via pública del paviment de les voreres"
    }
   },
@@ -2720,8 +2797,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ]
+    },
     "detall": "O.F. núm. 17, reguladora de la taxa pels aprofitaments especials a favor d'empreses explotadores de subministraments que afectin a la geneeralitat del veïnat"
    }
   },
@@ -2740,11 +2823,18 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/4760432/0/O.F.+n%C3%BAm.+20+reguladora+de+la+taxa+per+les+entrades+de+vehicles+a+trav%C3%A9s+d+eles+voreres+i+reserva+de+via+p%C3%BAblica+per+a+l%27aparcament%2C+c%C3%A0rrega+i+desc%C3%A0rrega+de+mercaderies+de+qualsevol+mena/52ddc833-a290-47be-8c47-68e054c49ce0",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-ESTACIONAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    },
     "detall": "O.F. núm. 20 reguladora de la taxa per les entrades de vehicles a través d eles voreres i reserva de via pública per a l'aparcament, càrrega i descàrrega de mercaderies de qualsevol mena"
    }
   },
@@ -2763,11 +2853,17 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/4760432/0/O.F.+n%C3%BAm.+28%2C+reguladora+de+la+taxa+per+la+prestaci%C3%B3+de+serveis+mitjan%C3%A7ant+la+utilitzaci%C3%B3+d%27instal%C2%B7lacions+municipals/0fe93b29-547e-4379-96e7-41a53d60ea86",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "28"
+     ]
+    },
     "detall": "O.F. núm. 28, reguladora de la taxa per la prestació de serveis mitjançant la utilització d'instal·lacions municipals"
    }
   },
@@ -2793,8 +2889,14 @@
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "19"
+     ]
+    },
     "detall": "O.F. núm. 19, reguladora de la taxa per l'ocupació de terrenys d'ús públic amb mercaderies, amterials de construcció, runes, tanques, puntals, estíntols, bastides i d'altres instal·lacions anàlogues"
    }
   },
@@ -2820,8 +2922,14 @@
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "31"
+     ]
+    },
     "detall": "O.F. núm. 31, reguladora de la taxa pel servei de teleassistència"
    }
   },

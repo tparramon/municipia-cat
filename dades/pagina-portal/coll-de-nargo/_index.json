@@ -2211,11 +2211,30 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db4228.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "20"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
     "detall": "Ordenances 5, 10,11,12,15,19,20 (iivtnu, llar infants, menjador escolar, museu, expedició de documents, drets examen, piscina)"
    }
   },

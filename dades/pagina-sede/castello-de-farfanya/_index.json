@@ -816,8 +816,14 @@
      "IBI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 1 reguladora de l'Impost sobre béns immobles"
    }
   },
@@ -844,8 +850,14 @@
      "IVTM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 2 reguladora de l'Impost sobre vehicles de tracció mecànica"
    }
   },
@@ -872,8 +884,14 @@
      "ICIO"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 3 reguladora de l'Impost sobre construccions, instal·lacions i obres"
    }
   },
@@ -897,11 +915,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9786e.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "5"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 5 reguladora de la taxa per atorgament de les llicències d'obertura establiments"
    }
   },
@@ -928,8 +952,14 @@
      "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "6"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 6 reguladora de la taxa de cementiris locals i altres serveis fúnebres de caràcter local"
    }
   },
@@ -956,8 +986,14 @@
      "TX-CLAVEGUERAM"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
     "detall": "Ordenança Fiscal núm 7 reguladora de la taxa per serveis de clavegueram"
    }
   },
@@ -984,8 +1020,14 @@
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 8 reguladora de la taxa per recollida de residus sòlids urbans, tractament i eliminació dels mateixos"
    }
   },
@@ -1012,8 +1054,14 @@
      "IAE"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "9"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 9 reguladora de l'Impost sobre activitats econòmiques"
    }
   },
@@ -1037,12 +1085,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--444ed4.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "10"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 10 reguladora de la taxa per ocupacions del subsòl, el sòl i la volada i de la via pública"
    }
   },
@@ -1069,8 +1122,14 @@
      "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 11 reguladora de la taxa per aprofitaments especials a favor d'empreses explotadores de subministraments que afectin a la generalitat del veïnat"
    }
   },
@@ -1097,8 +1156,14 @@
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 12 Reguladora de la taxa per a la prestació dels serveis de la piscina municipal"
    }
   },
@@ -1125,8 +1190,14 @@
      "TX-AIGUA"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 13 reguladora de la taxa per subministrament d'aigua"
    }
   },
@@ -1153,8 +1224,14 @@
      "TX-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 14 reguladora de la taxa per l'ús de la bàscula municipal"
    }
   },
@@ -1181,8 +1258,14 @@
      "TX-DOCUMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 15 reguladora de la taxa per a l'expedició de documents administratius"
    }
   },
@@ -1207,8 +1290,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "annex",
     "detall": "Ordenança Fiscal núm. 17 reguladora de l'impost municipal sobre despeses sumptuàries de l'àrea de caça LL-10388 de Castelló de Farfanya"
    }
   },
@@ -1233,8 +1317,9 @@
    "classificacio": {
     "codis": [],
     "metode": "cap",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Ordenança Fiscal núm. 18 reguladora dels camins municipals"
    }
   },
@@ -1258,11 +1343,17 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e2137.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "TX-GENERAL"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
     "detall": "Ordenança Fiscal núm. 19 per a la creació de fitxers de dades de caràcter personal de titularitat de l'Ajuntament de Castelló de Farfanya"
    }
   },
@@ -1286,11 +1377,12 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03ef07.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "TX-ANIMALS"
     ],
-    "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 1.0,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
     "detall": "Ordenança Fiscal núm. 20 reguladora de la ordenació de les activitats ramaderes, de la gestió de fems i purins i altres del terme municipal d eCastelló de Farfanya"
    }
   },
@@ -1313,12 +1405,11 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af65f9.md",
    "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "Ordenança Fiscal núm. 21 reguladora de la creació i funcionament de la seu electrònica de l'Ajuntament de Castelló de Farfanya"
    }
   },
@@ -1345,8 +1436,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "annex",
     "detall": "Ordenança Fiscal núm. 22 reguladora del preu públic per la realització de comunicacions veïnals (pregons) a través de megafonia i de forma digital"
    }
   },

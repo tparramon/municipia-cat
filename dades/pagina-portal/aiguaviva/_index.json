@@ -2428,10 +2428,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd7e42.md",
    "classificacio": {
     "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
      "TX-CLAVEGUERAM",
+     "TX-AIGUA",
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-URBANISME",
+     "TX-ACTIVITATS",
      "TX-OVP-MATERIALS",
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
@@ -2440,12 +2450,88 @@
      "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS",
      "TX-AUTOTAXI",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "10"
+     ],
+     "OGGIR": [
+      "22"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11",
+      "26"
+     ],
+     "TX-AIGUA": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "14",
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "19",
+      "28"
+     ],
+     "TX-URBANISME": [
+      "27"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-OVP-MATERIALS": [
+      "19"
+     ],
+     "TX-PARADES": [
+      "23"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "9"
+     ],
+     "TX-RASES": [
+      "18"
+     ],
+     "TX-PUBLICITAT": [
+      "24"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "25",
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "23",
+      "24"
+     ],
+     "TX-AUTOTAXI": [
+      "32"
+     ],
+     "TX-EQUIPAMENTS": [
+      "46"
+     ]
+    },
     "exercici": 2026,
     "detall": "Llibre Ordenances Fiscals 2026"
    }
@@ -2469,11 +2555,30 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--35c760.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-RASES",
+     "TX-AUTOTAXI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-RASES": [
+      "33"
+     ],
+     "TX-AUTOTAXI": [
+      "31"
+     ]
+    },
     "exercici": 2026,
     "detall": "Ordenances (no fiscals) i Reglaments 2026"
    }

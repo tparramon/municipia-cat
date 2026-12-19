@@ -236,9 +236,15 @@
     "codis": [
      "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    },
     "detall": "Descarregar PDF (677 Kb.)"
    }
   },
@@ -277,9 +283,15 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "detall": "Descarregar PDF (219 Kb.)"
    }
   },
@@ -302,9 +314,15 @@
     "codis": [
      "IBI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "detall": "Descarregar PDF (617 Kb.)"
    }
   },
@@ -325,11 +343,17 @@
    "pdf": "https://www.taradell.cat/documents/ordenanca-fiscal-num.-21-taxa-per-activitats-26012024-104105.pdf",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
     "detall": "Descarregar PDF (478 Kb.)"
    }
   },
@@ -350,11 +374,12 @@
    "pdf": "https://www.taradell.cat/documents/ordenanca-fiscal-num.-25-preu-public-per-la-prestracio-de-serveis-a-lespai-daigua-i-salut-19012026-173746.pdf",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS"
+     "TX-AIGUA"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Descarregar PDF (712 Kb.)"
    }
   },
@@ -377,9 +402,15 @@
     "codis": [
      "TX-CEMENTIRI"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
     "detall": "Descarregar PDF (656 Kb.)"
    }
   },
@@ -402,9 +433,15 @@
     "codis": [
      "IVTM"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "detall": "Descarregar PDF (513 Kb.)"
    }
   },
@@ -425,12 +462,17 @@
    "pdf": "https://www.taradell.cat/documents/ordenanca-fiscal-num.-4.-impost-sobre-lincrement-de-valor-dels-terrenys-de-naturalesa-urbana-17012025-142356.pdf",
    "classificacio": {
     "codis": [
-     "IBI",
      "IIVTNU"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "detall": "Descarregar PDF (614 Kb.)"
    }
   },
@@ -451,11 +493,12 @@
    "pdf": "https://www.taradell.cat/documents/ordenanca-fiscal-num.-48-ordenanca-fiscal-general-de-preus-publics-19012026-174848.pdf",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "OGGIR"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "Descarregar PDF (604 Kb.)"
    }
   },
@@ -478,9 +521,15 @@
     "codis": [
      "ICIO"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
     "detall": "Descarregar PDF (784 Kb.)"
    }
   },

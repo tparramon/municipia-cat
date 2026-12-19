@@ -53,11 +53,51 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18190372",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "23"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -87,13 +127,123 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18190372",
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
+     "IVTM",
      "ICIO",
-     "IIVTNU"
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33",
+      "36",
+      "37"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "13"
+     ],
+     "TX-PARADES": [
+      "15",
+      "22"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-PUBLICITAT": [
+      "26",
+      "29",
+      "30",
+      "34"
+     ],
+     "TX-ESTACIONAMENT": [
+      "16"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-ENSENYAMENT": [
+      "20",
+      "21"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-ANIMALS": [
+      "35"
+     ],
+     "TX-EQUIPAMENTS": [
+      "23",
+      "28",
+      "31"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -126,8 +276,9 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Ordenança general dels preus públics, annex 2025_1, preus públics de l'escola bressol municipal",
@@ -160,8 +311,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "derogacio",
     "detall": "Preu públic del servei de residència Sant Bernabé",
@@ -190,10 +342,26 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18190372",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-ENSENYAMENT": [
+      "20"
+     ],
+     "TX-EQUIPAMENTS": [
+      "31"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -224,11 +392,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18190372",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics de l'Escola Municipal de Música",
@@ -258,11 +427,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18190372",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "Preus públics, tarifació social a l'alumnat de l'Escola Municipal de Música",
@@ -291,10 +461,123 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20432007",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33",
+      "36",
+      "37"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "13"
+     ],
+     "TX-PARADES": [
+      "15",
+      "21",
+      "22"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-PUBLICITAT": [
+      "26",
+      "29",
+      "30",
+      "34"
+     ],
+     "TX-ESTACIONAMENT": [
+      "16"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-ENSENYAMENT": [
+      "20",
+      "21"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-ANIMALS": [
+      "31",
+      "35"
+     ],
+     "TX-EQUIPAMENTS": [
+      "22",
+      "23",
+      "28",
+      "31"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -328,8 +611,9 @@
      "PP-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic, servei de recàrrega energètica de vehicles elèctrics als punts de recàrrega municipals",
@@ -358,10 +642,121 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20432007",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "13"
+     ],
+     "TX-PARADES": [
+      "15",
+      "21"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-PUBLICITAT": [
+      "26",
+      "29",
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "16"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "27"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-ENSENYAMENT": [
+      "20"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-ANIMALS": [
+      "31"
+     ],
+     "TX-EQUIPAMENTS": [
+      "22",
+      "23",
+      "28",
+      "31"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -394,9 +789,15 @@
     "codis": [
      "IAE"
     ],
-    "metode": "regla-text",
-    "versio_cataleg": 1,
-    "confianca": 0.75,
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 23/12/2025",
@@ -429,8 +830,9 @@
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics per les entrades de l'espectacle Electrobacasis de Camerata Bacasis",
@@ -463,8 +865,9 @@
      "PP-GENERAL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 0.8,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics pel servei de guarda objectes",
@@ -497,8 +900,9 @@
      "PP-ESCOLA-BRESSOL"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
+    "versio_cataleg": 2,
     "confianca": 1.0,
+    "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic per la prestació del servei de l'escola bressol municipal Flor de Neu",
@@ -528,11 +932,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20432007",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
-    "versio_cataleg": 1,
-    "confianca": 0.8,
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic de l'Escola Municipal de Música",
@@ -561,10 +966,38 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22442757",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -594,10 +1027,42 @@
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22442757",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 1,
-    "confianca": 0.0,
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
