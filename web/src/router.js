@@ -36,6 +36,11 @@ export const router = createRouter({
       component: () => import('./views/Cerca.vue'),
     },
     {
+      path: '/ordenances-fiscals',
+      name: 'ordenances-fiscals',
+      component: () => import('./views/Matriu.vue'),
+    },
+    {
       path: '/agents',
       name: 'agents',
       component: () => import('./views/Agents.vue'),

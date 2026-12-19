@@ -29,10 +29,18 @@ import {
   tipusDominant,
 } from '../web/src/lib/tipus.js'
 import { puntuacioDe } from '../web/src/lib/puntuacio.js'
+import { carregaCataleg, classifica } from './lib/ooff-classifica.mjs'
+import {
+  OOFF_SECCIO,
+  catalegPublic,
+  construeixVistaOoff,
+  construeixMatriu,
+} from './lib/ooff-vista.mjs'
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
 const DESTI = resolve(ARREL, 'web/public/dades')
+const CATALEG_OOFF = carregaCataleg()
 
 
 // El nom visible d'un tipus surt de NOMS_TIPUS; si no hi es, del nom de la
@@ -243,6 +251,37 @@ const normalitza = (doc, tipus, origen) => {
     expedient: doc.expedient ?? null,
     extern: Boolean(doc.extern),
   }
+  // Classificacio d'ordenances fiscals: la porta l'index (la va posar
+  // `municipia.classifica`); si falta en un document d'OOFF es calcula aqui
+  // amb el mateix cataleg. Es desa nomes el que la vista necessita.
+  if (doc.classificacio) {
+    const c = doc.classificacio
+    net.classificacio = {
+      codis: c.codis ?? [],
+      metode: c.metode ?? 'cap',
+      versio_cataleg: c.versio_cataleg,
+      ...(c.confianca != null ? { confianca: c.confianca } : {}),
+      ...(c.fase ? { fase: c.fase } : {}),
+      ...(c.modificacio ? { modificacio: true } : {}),
+      ...(c.butlleti ? { butlleti: c.butlleti } : {}),
+    }
+  } else if (
+    doc.classe !== 'pagina' &&
+    (tipus === 'ordenances-fiscals' ||
+      doc.seccio === OOFF_SECCIO ||
+      (doc.seccions ?? []).includes(OOFF_SECCIO))
+  ) {
+    const c = classifica(doc.titol, null, CATALEG_OOFF)
+    net.classificacio = {
+      codis: c.codis ?? [],
+      metode: c.metode ?? 'cap',
+      versio_cataleg: c.versio_cataleg,
+      ...(c.confianca != null ? { confianca: c.confianca } : {}),
+      ...(c.fase ? { fase: c.fase } : {}),
+      ...(c.modificacio ? { modificacio: true } : {}),
+      ...(c.butlleti ? { butlleti: c.butlleti } : {}),
+    }
+  }
   // Els buits no es desen: amb el planejament del RPUC són 210.000 documents
   // més i cada camp nul repetit (ruta, pagines, paraules, dins_de, rpuc…) són
   // centenars de milers de bytes que el navegador també ha de baixar. Un camp
@@ -347,6 +386,7 @@ await mkdir(DESTI, { recursive: true })
 const cataleg = JSON.parse(await readFile(CATALEG, 'utf8'))
 const mapa = {}
 const resums = {}
+const vistesOoff = {}
 let totalDocs = 0
 
 for (const [ine, dadesMunicipi] of municipis) {
@@ -678,7 +718,7 @@ for (const [ine, dadesMunicipi] of municipis) {
           else if (font) datesExternes.push(actualitzat)
         }
 
-        seccions.push({
+        const seccioSortida = {
           id: seccio.id,
           slug: slugDe(seccio.id),
           nom: seccio.nom,
@@ -703,7 +743,19 @@ for (const [ine, dadesMunicipi] of municipis) {
             .filter((t) => t.taula)
             .sort((a, b) => (ORDRE_TAULA[a.id] ?? 50) - (ORDRE_TAULA[b.id] ?? 50))
             .map((t) => ({ id: t.id, nom: t.nom })),
-        })
+        }
+        // Vista estandarditzada de les ordenances fiscals: taula per codi del
+        // cataleg (IBI, IVTM, taxes...) amb el seu estat i el document, a
+        // mes del registre original quan n'hi ha (les 37 posicions de Balenya).
+        if (seccio.id === OOFF_SECCIO) {
+          const vista = construeixVistaOoff(
+            grups.flatMap((g) => g.documents),
+            CATALEG_OOFF
+          )
+          vistesOoff[ine] = vista
+          if (vista.entrades.length || vista.registre.length) seccioSortida.ooff = vista
+        }
+        seccions.push(seccioSortida)
       }
       blocs.push({
         id: bloc.id,
@@ -823,6 +875,19 @@ for (const [ine, dadesMunicipi] of municipis) {
 }
 
 await writeFile(resolve(DESTI, 'index.json'), `${JSON.stringify(mapa, null, 2)}\n`, 'utf8')
+// Cataleg public (sense expressions regulars) i matriu «qui te que» de tot
+// Catalunya: un fitxer petit amb INE -> indices de `codis` que te publicats.
+const matriuOoff = construeixMatriu(vistesOoff, CATALEG_OOFF)
+await writeFile(resolve(DESTI, 'ooff-matriu.json'), `${JSON.stringify(matriuOoff)}\n`, 'utf8')
+await writeFile(
+  resolve(DESTI, 'ooff-cataleg.json'),
+  `${JSON.stringify(catalegPublic(CATALEG_OOFF))}\n`,
+  'utf8'
+)
+console.log(
+  `Ordenances fiscals: vista estandarditzada en ${Object.keys(vistesOoff).length} municipis, ` +
+    `matriu amb ${Object.keys(matriuOoff.municipis).length} municipis i ${matriuOoff.codis.length} codis.`
+)
 // Resum per municipi per als llistats i els badges del directori.
 await writeFile(
   resolve(ARREL, 'web/public/dades/resum.json'),
