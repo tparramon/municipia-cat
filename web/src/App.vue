@@ -26,6 +26,12 @@ const meta = directori.meta
         <RouterLink to="/cerca" :aria-current="route.name === 'cerca' ? 'page' : null">
           Cerca
         </RouterLink>
+        <RouterLink
+          to="/ordenances-fiscals"
+          :aria-current="route.name === 'ordenances-fiscals' ? 'page' : null"
+        >
+          Ordenances
+        </RouterLink>
         <RouterLink to="/agents" :aria-current="route.name === 'agents' ? 'page' : null">
           Per a la IA
         </RouterLink>

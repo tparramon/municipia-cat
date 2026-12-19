@@ -94,8 +94,12 @@ fiscals i planejament, transcrites a mà) conviuen amb el model nou.
 
 Regles:
 
-1. **Les 37 posicions existeixen sempre.** Una ordenanca que no es troba no és un
-   forat: és un fitxer amb el motiu i on s'ha buscat.
+1. **Les ordenances fiscals tenen catàleg canònic.** Cada document d'ordenances
+   fiscals porta una `classificacio` amb els codis de `cataleg/ooff.yaml`, i la
+   vista estandarditzada surt d'aquí (vegeu «Ordenances fiscals: catàleg i
+   classificació»). El registre antic de Balenyà conserva les seves 37 posicions
+   (`OF-01`…`OF-37`): una ordenanca que no es troba no és un forat, és un fitxer
+   amb el motiu i on s'ha buscat.
 2. **Cada document porta la seva font**: url del portal, fitxer, pagines i hash
    quan n'hi hagi.
 3. **Cap PDF al repositori.** Nomes text i metadades.
@@ -109,6 +113,55 @@ Regles:
 8. **El motor d'extracció té versió.** `MOTOR` a `ingest/municipia/extraccio.py`
    (a ops) s'apuja quan canvia el parser; la sincronització torna a processar el que ja
    tenia text. Si no canvia el resultat, no es toca (estalvia hores de CI).
+
+### Ordenances fiscals: catàleg i classificació
+
+Les ordenances fiscals tenen una capa comuna que no depèn de com les publiqui
+cada ajuntament (issue #75):
+
+- **`cataleg/ooff.yaml`** és l'única font de veritat del catàleg (IBI, IAE,
+  IVTM, ICIO, IIVTNU, IEET, contribucions especials, ordenança general de
+  gestió i les taxes i preus públics amb codi específic). Cada entrada porta
+  `codi`, `nom`, `naturalesa` (`impost`, `taxa`, `preu-public`, `contribucio`,
+  `general`), `familia`, `obligatori`, `base_legal` (articles del TRLRHL
+  verificats al BOE o la llei que correspongui), `ordre`, `alias` i `exclou`
+  (expressions regulars sobre el títol normalitzat) i, si és un calaix de
+  sastre, `generic: true` (`TX-GENERAL`, `PP-GENERAL`, `TX-OVP-GENERAL`).
+- El classificador és `ingest/municipia/classifica.py` a `municipia-cat-ops`
+  i té un mirall fi en JavaScript a `scripts/lib/ooff-classifica.mjs` perquè
+  els tests de la CI puguin comprovar el mateix joc d'or sense Python
+  (`tests/fixtures/ooff-or.json`, precisió ≥95 % i cobertura ≥85 %). Els dos
+  han de donar el mateix resultat.
+- La classificació es desa a **l'entrada del `_index.json`** (`classificacio:
+  {codis, metode, versio_cataleg, confianca, fase, exercici, ...}`), mai al
+  `.md` de transcripció. L'ingest la calcula en escriure cada índex
+  (`ingesta.py`, `portal.py`, `web.py`, `espublico.py`).
+- **Quan canvia el catàleg o una regla**, s'apuja `versio` a
+  `cataleg/ooff.yaml` i es refactoritza tot el corpus des de
+  `municipia-cat-ops`:
+
+  ```bash
+  npm run classifica           # python -m municipia.classifica --tots
+  npm run classifica:comprova  # ha de dir 0 desactualitzats
+  ```
+
+  L'ordre és: catàleg i regles → `npm run classifica` al repo d'operació amb
+  `MUNICIPIA_CAT` apuntant al checkout públic → tests (`npm test` als dos
+  repositoris) → PR. El test `tests/ooff-classificacio-dades.test.js` falla si
+  algun document d'OOFF porta una `versio_cataleg` antiga: és la xarxa que
+  detecta un refactor a mitges.
+- **Vista i matriu (issue #76).** `scripts/indexa-web.mjs` construeix
+  `seccio.ooff` a l'`index.json` de cada municipi a partir de la classificació:
+  una fila per codi amb l'estat (`publicada`, `dins-anunci`,
+  `nomes-modificacio`, `no-publicada`) i els documents que l'acompanyen, més el
+  `registre` original quan n'hi ha (Balenyà). `TaulaOoff.vue` la pinta a la
+  secció i `Matriu.vue` (ruta `/ordenances-fiscals`) llegeix
+  `web/public/dades/ooff-matriu.json` (INE → codis publicats) i
+  `ooff-cataleg.json`. La matriu només compta codis específics: els genèrics
+  són calaixos de sastre i no diuen quina ordenança és.
+- El mateix patró (catàleg versionat + classificació a l'índex + refactor amb
+  `--tots` + vista estandarditzada + matriu) és el que caldrà estendre a les
+  altres seccions quan toqui (issue #77).
 
 ### Estats d'una posicio
 
@@ -265,6 +318,9 @@ transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
   renderitza (`web/src/lib/markdown.js`).
 - `taules/<tipus>.json` amb les taules grans, carregades només en obrir la
   secció.
+- `seccio.ooff` dins de l'`index.json` de cada municipi, `ooff-matriu.json` i
+  `ooff-cataleg.json` per a la vista estandarditzada i la matriu «qui té què»
+  d'ordenances fiscals.
 
 El `resum` de cada municipi porta també el que necessita un agent per
 orientar-se sense llegir el corpus: `per_tipus` (documents amb text de cada
@@ -426,10 +482,10 @@ mcp/        servidor local en stdio, eina de desenvolupament (decisió 58)
 dades/      municipis.json i documents transcrits, versionats
             planejament-rpuc/_compartits/  text compartit dels plans, una sola còpia
 functions/  Pages Functions (proxy de PDF i servei de /text/)
-cataleg/    transparencia.json: 6 famílies i 135 seccions
+cataleg/    transparencia.json (6 famílies i 135 seccions) i ooff.yaml (catàleg OOFF)
 supabase/   schema.sql
 docs/       arquitectura, decisions, graf de portals i cua d'OCR
-scripts/    generadors i derivadors
+scripts/    generadors, derivadors i lib/ooff-classifica.mjs + lib/ooff-vista.mjs
 tests/      tests de node
 ```
 
@@ -440,7 +496,7 @@ npm install                  # instal·la web i el servidor local
 npm run dev                  # Vite a http://localhost:5173
 npm run build                # build estatic a web/dist (4,6 s)
 npm test                     # tests de dades, text, cerca, portal i servidor local
-npm run indexa               # regenera l'arbre de la web des de dades/
+npm run indexa               # regenera l'arbre de la web des de dades/ (inclou OOFF)
 npm run publica              # catàleg del corpus i text pla a web/public/
 npm run cerca                # índex invertit de cada municipi
 npm run cerca:global         # índex invertit de tot el corpus
