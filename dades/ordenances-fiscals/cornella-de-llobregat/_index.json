@@ -1,0 +1,502 @@
+{
+ "municipi": {
+  "ine": "08073",
+  "nom": "Cornellà de Llobregat",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "http://www.aj-cornella.cat",
+  "slug_portal": "cornella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/cornella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 138,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-bc1399",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 11, taxa per la prestació del servei de gestió dels residus municipals (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692182",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692182",
+   "fitxer": "documents/OF-2024-bc1399.md",
+   "pagines": 13,
+   "paraules": 6970,
+   "sha256": "97ef31a219b56cf3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349944",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 11, taxa per la prestació del servei de gestió dels residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-1e0efe",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 17 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692289",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692289",
+   "fitxer": "documents/OF-2024-1e0efe.md",
+   "pagines": 71,
+   "paraules": 4784,
+   "sha256": "472c1cee67c4ca0d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (71 pàgines). S'ha transcrit el que fa referència a Cornellà de Llobregat (pàg. 1, 12–16, 64–67, 70–71); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 12–16, 64–67, 70–71",
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349944",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 17 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-df3071",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics i tarifes (BOPB 0)",
+   "data": "2024-12-17",
+   "url": "http://bop.diba.cat/anunci/3708099",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3708099",
+   "fitxer": "documents/OF-2024-df3071.md",
+   "pagines": 30,
+   "paraules": 11410,
+   "sha256": "7bb8a3a85f9832f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349944",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics i tarifes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-99599c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 12 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3714229",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714229",
+   "fitxer": "documents/OF-2024-99599c.md",
+   "pagines": 34,
+   "paraules": 2727,
+   "sha256": "85602ba0113a09d7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (34 pàgines). S'ha transcrit el que fa referència a Cornellà de Llobregat (pàg. 1, 6–7, 31–34); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 6–7, 31–34",
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349944",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 12 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c87275",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3715529",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715529",
+   "fitxer": "documents/OF-2024-c87275.md",
+   "pagines": 15,
+   "paraules": 7508,
+   "sha256": "1958c6a8e7deff5e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349944",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8880da",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 04/11/2024 - OF núm. 8 (BOPB 0)",
+   "data": "2025-01-21",
+   "url": "http://bop.diba.cat/anunci/3721718",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3721718",
+   "fitxer": "documents/OF-2025-8880da.md",
+   "pagines": 1,
+   "paraules": 266,
+   "sha256": "508d17e30907d66e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349944",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 04/11/2024 — OF núm. 8",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ebdba7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 18 sobre taxes (BOPB 0)",
+   "data": "2025-10-31",
+   "url": "http://bop.diba.cat/anunci/3844741",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3844741",
+   "fitxer": "documents/OF-2025-ebdba7.md",
+   "pagines": 68,
+   "paraules": 2901,
+   "sha256": "fc3d9a9f875df979",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (68 pàgines). S'ha transcrit el que fa referència a Cornellà de Llobregat (pàg. 1, 29–30, 61–64, 67–68); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 29–30, 61–64, 67–68",
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549255",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 18 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-54cf7e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 18 sobre taxes (BOPB 0)",
+   "data": "2025-12-24",
+   "url": "http://bop.diba.cat/anunci/3877602",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877602",
+   "fitxer": "documents/OF-2025-54cf7e.md",
+   "pagines": 33,
+   "paraules": 2691,
+   "sha256": "a985ab3acf5d110d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (33 pàgines). S'ha transcrit el que fa referència a Cornellà de Llobregat (pàg. 1, 13–15, 29–30, 32–33); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 13–15, 29–30, 32–33",
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549255",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 18 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5d0a01",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3877271",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877271",
+   "fitxer": "documents/OF-2025-5d0a01.md",
+   "pagines": 28,
+   "paraules": 10334,
+   "sha256": "1316c21f0ff35319",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549255",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fa22e8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, impost de construccions, instal·lacions o obres (BOPB 0)",
+   "data": "2026-05-08",
+   "url": "http://bop.diba.cat/anunci/3937131",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3937131",
+   "fitxer": "documents/OF-2026-fa22e8.md",
+   "pagines": 2,
+   "paraules": 838,
+   "sha256": "cdd07936eead600f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549255",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost de construccions, instal·lacions o obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ae35c1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, impost de construccions, instal·lacions o obres (BOPB 0)",
+   "data": "2026-07-20",
+   "url": "http://bop.diba.cat/anunci/3969848",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3969848",
+   "fitxer": "documents/OF-2026-ae35c1.md",
+   "pagines": 2,
+   "paraules": 681,
+   "sha256": "49a4042cd04f3ed7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549255",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost de construccions, instal·lacions o obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c53d18",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics de l'establiment d'elements determinants dels preus públics municipals i preu públic X per la prestació de serveis a l'Escola municipal Roser Cabanas (BOPB 0)",
+   "data": "2026-12-01",
+   "url": "http://bop.diba.cat/anunci/4022900",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4022900",
+   "fitxer": "documents/OF-2026-c53d18.md",
+   "pagines": 11,
+   "paraules": 3780,
+   "sha256": "00fe38f8392b9ac3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549255",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics de l'establiment d'elements determinants dels preus públics municipals i preu públic X per la prestació de serveis a l'Escola municipal Roser Cabanas",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

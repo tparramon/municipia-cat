@@ -1,0 +1,466 @@
+{
+ "municipi": {
+  "ine": "08307",
+  "nom": "Vilanova i la Geltrú",
+  "comarca": "Garraf",
+  "provincia": "Barcelona",
+  "web": "https://www.vilanova.cat",
+  "slug_portal": "vilanovailageltru"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vilanovailageltru/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 197,
+  "publicacions": 7,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-1d139a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 17 sobre taxes i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-24",
+   "url": "http://bop.diba.cat/anunci/3688663",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3688663",
+   "fitxer": "documents/OF-2024-1d139a.md",
+   "pagines": 3,
+   "paraules": 963,
+   "sha256": "3f2c37efb2de0fcd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295555",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "9",
+      "10"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ],
+     "TX-ANIMALS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 17 sobre taxes i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f831ae",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 17 sobre taxes i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3711406",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711406",
+   "fitxer": null,
+   "pagines": 126,
+   "paraules": 46237,
+   "sha256": "860e626a16798004",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (126 pàgines). S'ha transcrit el que fa referència a Vilanova i la Geltrú (pàg. 1–126); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–126",
+   "pagines_text": 126,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295555",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 17 sobre taxes i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7d09fa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 15, taxa per l'estacionament regulat de vehicles (BOPB 0)",
+   "data": "2025-04-23",
+   "url": "http://bop.diba.cat/anunci/3758844",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3758844",
+   "fitxer": "documents/OF-2025-7d09fa.md",
+   "pagines": 1,
+   "paraules": 329,
+   "sha256": "4204b3703b29063a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295555",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per l'estacionament regulat de vehicles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-805af5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 17 sobre taxes, Ordenança reguladora dels preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-10",
+   "url": "http://bop.diba.cat/anunci/3829802",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3829802",
+   "fitxer": "documents/OF-2025-805af5.md",
+   "pagines": 3,
+   "paraules": 857,
+   "sha256": "ff09a55888932433",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409368",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "9",
+      "10"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ],
+     "TX-ANIMALS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 17 sobre taxes, Ordenança reguladora dels preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bf985f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 17 sobre taxes, Ordenança reguladora dels preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-09",
+   "url": "http://bop.diba.cat/anunci/3871150",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3871150",
+   "fitxer": "documents/OF-2025-bf985f.md",
+   "pagines": 146,
+   "paraules": 16466,
+   "sha256": "9f53e55a1ccd8d39",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (146 pàgines). S'ha transcrit el que fa referència a Vilanova i la Geltrú (pàg. 5–9, 24–25, 35–36, 41–42, 44–45, 57–63, 65–75, 77–80, 87–88, 106–108, 115–116, 128–137, 140–141, 145–146); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "5–9, 24–25, 35–36, 41–42, 44–45, 57–63, 65–75, 77–80, 87–88, 106–108, 115–116, 128–137, 140–141, 145–146",
+   "pagines_text": 56,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409368",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "3",
+      "17",
+      "26"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 17 sobre taxes, Ordenança reguladora dels preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-266997",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 16 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-09",
+   "url": "http://bop.diba.cat/anunci/3999070",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3999070",
+   "fitxer": "documents/OF-2026-266997.md",
+   "pagines": 3,
+   "paraules": 971,
+   "sha256": "d1970b2c12464ac7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22307268",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "9",
+      "10"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ],
+     "TX-ANIMALS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "20"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 16 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d2b2c1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Exposició al públic — OF núm. 2, impost sobre béns immobles - Interpretació (BOPB 0)",
+   "data": "2026-12-17",
+   "url": "http://bop.diba.cat/anunci/4029209",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029209",
+   "fitxer": "documents/OF-2026-d2b2c1.md",
+   "pagines": 5,
+   "paraules": 1911,
+   "sha256": "cb4aa06d2d98cb02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22307268",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "exposicio",
+    "detall": "OF núm. 2, impost sobre béns immobles — Interpretació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
