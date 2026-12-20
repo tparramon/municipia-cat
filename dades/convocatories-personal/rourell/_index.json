@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 6,
-  "sense_document": 8,
+  "total": 16,
+  "amb_text": 7,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 80,
+  "pagines": 81,
   "ocr": 0,
-  "pendents": 16
+  "pendents": 14
  },
- "pendents": 16,
+ "pendents": 14,
  "documents": [
   {
    "id": "CP-2025-e211df",
@@ -293,6 +293,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16625585"
+  },
+  {
+   "id": "CP-2023-cb8956",
+   "titol": "1 plaça de Peó de serveis múltiples — Oferta pública (BOPT 0)",
+   "data": "2023-12-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231229&anyp=2023&num=11664&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231229&anyp=2023&num=11664&v=i",
+   "fitxer": "documents/CP-2023-cb8956.md",
+   "pagines": 1,
+   "paraules": 154,
+   "sha256": "d2cf511c1a285652",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16625585"
+  },
+  {
+   "id": "CP-2023-ee43de",
+   "titol": "1 plaça de Peó de serveis múltiples",
+   "data": "2023-04-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=423632&idens=4313460009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

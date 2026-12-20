@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 28,
+  "total": 31,
   "amb_text": 21,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 240,
+  "pagines": 245,
   "ocr": 0,
-  "pendents": 4
+  "pendents": 1
  },
- "pendents": 4,
+ "pendents": 1,
  "documents": [
   {
    "id": "OR-2026-fea640",
@@ -559,6 +559,63 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/280043"
+  },
+  {
+   "id": "OR-2007-f50225",
+   "titol": "Reglament regulador de les condicions d'accés i d'ús dels mitjans d'informació i difusió municipal per als regidors i grups municipals — Aprovació inicial (BOPB 300)",
+   "data": "2007-12-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071215/B901_20071215_115_115.pdf&7486f7b76f357d83194ac6f6502c2cf6741d57de3d6afab07ee1ae418690a7be",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_12_20071215_B901_20071215_115_115.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1106,
+   "sha256": "38258d3127f04a83",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/280043"
+  },
+  {
+   "id": "OR-2006-a96336",
+   "titol": "Ordenança municipal reguladora de la tinença d'animals domèstics o de companyia — Aprovació definitiva (BOPB 136)",
+   "data": "2006-06-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060608/BOPB_20060608_066_068.pdf&81a597d382a91326fcc164b2d7978e3cf9abbe3498d5cfb56610cadf0f4c2e2e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_06_20060608_BOPB_20060608_066_068.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 3386,
+   "sha256": "5bb2e79b5c902f95",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/205497"
+  },
+  {
+   "id": "OR-2006-0a3141",
+   "titol": "Ordenança municipal reguladora de la tinença d'animals domèstics o de companyia — Aprovació inicial (BOPB 94)",
+   "data": "2006-04-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/04/20060420/BOPB_20060420_050_050.pdf&95553037a2a9fcd283973a1d7f81f0c6033aec596c59f219b75a7b864acf6ba7",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_04_20060420_BOPB_20060420_050_050.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1044,
+   "sha256": "1d8c8ff4001de51d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/205497"
   }
  ]
 }

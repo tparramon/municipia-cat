@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 5,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 19,
   "ocr": 0,
-  "pendents": 38
+  "pendents": 37
  },
- "pendents": 38,
+ "pendents": 37,
  "documents": [
   {
    "id": "CP-2026-df4464",
@@ -280,6 +280,25 @@
    "titol": "1 plaça de Netejador",
    "data": "2023-11-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=463602&idens=807900000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-b3d07c",
+   "titol": "1 plaça de Peó de comeses múltiples",
+   "data": "2023-05-22",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=429422&idens=807900000",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 7,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 21,
+  "pagines": 22,
   "ocr": 0,
-  "pendents": 11
+  "pendents": 10
  },
- "pendents": 11,
+ "pendents": 10,
  "documents": [
   {
    "id": "RP-2025-ccf432",
@@ -312,6 +312,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2021-021d0c",
+   "titol": "Borsa de treball de places d'Operari de la brigada municipal — Anunci de referència (DOGC 8431)",
+   "data": "2021-06-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=903585&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=903585&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-021d0c.md",
+   "pagines": 1,
+   "paraules": 164,
+   "sha256": "79f7141204b86ce1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11816754"
   }
  ]
 }

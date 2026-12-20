@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 70,
+  "pagines": 78,
   "ocr": 0,
-  "pendents": 18
+  "pendents": 17
  },
- "pendents": 18,
+ "pendents": 17,
  "documents": [
   {
    "id": "CVL-2026-0f56db",
@@ -272,6 +272,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-6a6e0f",
+   "titol": "Conveni de col·laboració entre la Diputació de Barcelona i l'Ajuntament de l'Estany per a la prestació del servei de lectura mitjançant un bibliobús.",
+   "data": "2023-03-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0513/2023_11_0513_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0513/2023_11_0513_0.pdf",
+   "fitxer": "documents/CVL-2023-6a6e0f.md",
+   "pagines": 8,
+   "paraules": 2645,
+   "sha256": "0b362feb0f565fe0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }

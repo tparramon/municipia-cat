@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 26,
-  "amb_text": 19,
+  "total": 29,
+  "amb_text": 22,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 84,
+  "pagines": 122,
   "ocr": 0,
-  "pendents": 25
+  "pendents": 22
  },
- "pendents": 25,
+ "pendents": 22,
  "documents": [
   {
    "id": "RP-2025-672dc8",
@@ -521,6 +521,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/14921693"
+  },
+  {
+   "id": "RP-2022-3e2588",
+   "titol": "1 plaça d'Administratiu — Convocatòria (BOE 307)",
+   "data": "2022-12-23",
+   "url": "https://www.boe.es/boe/dias/2022/12/23/pdfs/BOE-A-2022-22050.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/23/pdfs/BOE-A-2022-22050.pdf",
+   "fitxer": "documents/RP-2022-3e2588.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "d303a372bf32cd0d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13383930"
+  },
+  {
+   "id": "RP-2022-55ca25",
+   "titol": "1 plaça d'Administratiu — Convocatòria (DOGC 8815)",
+   "data": "2022-12-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=945680&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=945680&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-55ca25.md",
+   "pagines": 2,
+   "paraules": 388,
+   "sha256": "167663f809fb46d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13383930"
+  },
+  {
+   "id": "RP-2022-108253",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2022-12-14",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221214&anyp=2022&num=10827&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221214&anyp=2022&num=10827&v=i",
+   "fitxer": "documents/RP-2022-108253.md",
+   "pagines": 35,
+   "paraules": 12770,
+   "sha256": "9d7350ab2cad26a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 35,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13383930"
   }
  ]
 }
