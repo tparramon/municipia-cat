@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 11,
+  "amb_text": 2,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 13,
+  "pagines": 23,
   "ocr": 0,
-  "pendents": 48
+  "pendents": 47
  },
- "pendents": 48,
+ "pendents": 47,
  "documents": [
   {
    "id": "CP-2026-c03206",
@@ -217,6 +217,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2026-82d1e0",
+   "titol": "1 plaça d'Operari de neteja — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2026-06-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361184",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361184",
+   "fitxer": "documents/CP-2026-82d1e0.md",
+   "pagines": 10,
+   "paraules": 5362,
+   "sha256": "853b70b830af7c4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21775851"
   }
  ]
 }
