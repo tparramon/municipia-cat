@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "17026",
+  "nom": "Borrassà",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.borrassa.cat",
+  "slug_portal": "borrassa"
+ },
+ "font": {
+  "datasets": [
+   "agn-ag-actes-de-ple"
+  ],
+  "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+  "portal": "https://seu-e.cat/ca/web/borrassa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 21,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "AP-2026-0c8a12",
+   "titol": "Acta del Ple extraordinària del 2 de juny de 2026",
+   "data": "2026-06-02",
+   "url": "https://media.seu-e.cat/acteca/1702680001/2026/20500d8f-fb9a-4190-9547-5be085f6becf/ACTA_PLE%20ACTA%2002.06.2026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/20500d8f-fb9a-4190-9547-5be085f6becf/ACTA_PLE%20ACTA%2002.06.2026.pdf",
+   "fitxer": "documents/AP-2026-0c8a12.md",
+   "pagines": 3,
+   "paraules": 887,
+   "sha256": "9b8e804678fd3cce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2026-817d3b",
+   "titol": "Acta del Ple ordinària del 14 de abril de 2026",
+   "data": "2026-04-14",
+   "url": "https://media.seu-e.cat/acteca/1702680001/2026/b4b153ef-a105-4a4f-9d72-bd830afa6ccf/ACTA_PLE%20ORDINARI%2014.04.2026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/b4b153ef-a105-4a4f-9d72-bd830afa6ccf/ACTA_PLE%20ORDINARI%2014.04.2026.pdf",
+   "fitxer": "documents/AP-2026-817d3b.md",
+   "pagines": 4,
+   "paraules": 937,
+   "sha256": "f8d729d18b9e50db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2026-0eb9be",
+   "titol": "Acta del Ple ordinària del 10 de febrer de 2026",
+   "data": "2026-02-10",
+   "url": "https://media.seu-e.cat/acteca/1702680001/2026/d3bc4d3c-3178-43a8-8150-b3568edec3dd/ACTA_PLE%20ORDINARI%2010.02.2026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/d3bc4d3c-3178-43a8-8150-b3568edec3dd/ACTA_PLE%20ORDINARI%2010.02.2026.pdf",
+   "fitxer": "documents/AP-2026-0eb9be.md",
+   "pagines": 6,
+   "paraules": 1982,
+   "sha256": "c75b7333ad12391b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2021-8e00a0",
+   "titol": "Acta del Ple ordinària del 22 de febrer de 2021",
+   "data": "2021-02-22",
+   "url": "https://media.seu-e.cat/acteca/1702680001/2021/5eb54bec-5de8-48ef-a43e-7bf3503d1b64/03.%20sessi%f3%20ordinaria%2022022021.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1702680001/2021/5eb54bec-5de8-48ef-a43e-7bf3503d1b64/03.%20sessi%f3%20ordinaria%2022022021.pdf",
+   "fitxer": "documents/AP-2021-8e00a0.md",
+   "pagines": 8,
+   "paraules": 2775,
+   "sha256": "ef06288ce37fff3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

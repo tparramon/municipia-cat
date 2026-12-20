@@ -1,0 +1,201 @@
+{
+ "municipi": {
+  "ine": "17026",
+  "nom": "Borrassà",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.borrassa.cat",
+  "slug_portal": "borrassa"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/borrassa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2025
+  ],
+  "pagines": 0,
+  "publicacions": 4,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2024,
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-8187bb",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes i 1 sobre preus públics (1, 2, 5, 7, 10 i 14) (BOPG 223)",
+   "data": "2023-11-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309804.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309804.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309804.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes i 1 sobre preus públics (1, 2, 5, 7, 10 i 14)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 223
+    }
+   }
+  },
+  {
+   "id": "OF-2024-08218a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes i 1 sobre preus públics (1, 2, 5, 7, 10 i 14) (BOPG 14)",
+   "data": "2024-01-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140241.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140241.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140241.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes i 1 sobre preus públics (1, 2, 5, 7, 10 i 14)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 14
+    }
+   }
+  },
+  {
+   "id": "OF-2024-cb04fb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per recollida d'escombraries i OF núm. 15, preus públics per la utilització dels espais municipals i els recursos materials de l'Ajuntament (BOPG 214)",
+   "data": "2024-11-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409745.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409745.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per recollida d'escombraries i OF núm. 15, preus públics per la utilització dels espais municipals i els recursos materials de l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2024-14bbe1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa per recollida d'escombraries i OF núm. 15, preus públics per la utilització dels espais municipals i els recursos materials de l'Ajuntament (BOPG 248)",
+   "data": "2024-12-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011538.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011538.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011538.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per recollida d'escombraries i OF núm. 15, preus públics per la utilització dels espais municipals i els recursos materials de l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
+  }
+ ]
+}

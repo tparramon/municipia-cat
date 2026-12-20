@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25093",
+  "nom": "Fondarella",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.fondarella.cat",
+  "slug_portal": "fondarella"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/fondarella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 17,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2026-f6ff5d",
+   "titol": "1 plaça de Mestre de la llar d'infants",
+   "data": "2026-05-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/101/202610104230.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/101/202610104230.pdf",
+   "fitxer": "documents/RP-2026-f6ff5d.md",
+   "pagines": 1,
+   "paraules": 157,
+   "sha256": "2c297b994519e3ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21272240"
+  },
+  {
+   "id": "RP-2026-d0abe5",
+   "titol": "1 plaça de Mestre de la llar d'infants — Bases específiques. Convocatòria. Temari (BOPL 53)",
+   "data": "2026-03-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/53/20265301953.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/53/20265301953.pdf",
+   "fitxer": "documents/RP-2026-d0abe5.md",
+   "pagines": 16,
+   "paraules": 5814,
+   "sha256": "f34d22d94b7ea8e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21272240"
+  }
+ ]
+}
