@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 9,
-  "sense_document": 6,
+  "total": 19,
+  "amb_text": 12,
+  "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 34,
+  "pagines": 49,
   "ocr": 0,
-  "pendents": 24
+  "pendents": 20
  },
- "pendents": 24,
+ "pendents": 20,
  "documents": [
   {
    "id": "CP-2026-ced378",
@@ -295,6 +295,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/10469174"
   },
   {
+   "id": "CP-2020-e74490",
+   "titol": "1 plaça d'Auxiliar administratiu — Data de la prova (TA 0)",
+   "data": "2020-01-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=236644&idens=2523980001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2020-69eaa2",
    "titol": "1 plaça d'Auxiliar administratiu",
    "data": "2020-01-21",
@@ -312,6 +331,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2019-fb7ab5",
+   "titol": "1 plaça d'Auxiliar administratiu — Convocatòria (DOGC 8017)",
+   "data": "2019-12-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=863325&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=863325&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2019-fb7ab5.md",
+   "pagines": 1,
+   "paraules": 234,
+   "sha256": "354b54552c591f77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9287514"
+  },
+  {
+   "id": "CP-2019-e5f45b",
+   "titol": "1 plaça d'Auxiliar administratiu — Convocatòria (BOE 284)",
+   "data": "2019-11-26",
+   "url": "https://www.boe.es/boe/dias/2019/11/26/pdfs/BOE-A-2019-16982.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2019/11/26/pdfs/BOE-A-2019-16982.pdf",
+   "fitxer": "documents/CP-2019-e5f45b.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "a652ae450bc13b2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9287514"
+  },
+  {
+   "id": "CP-2019-042e18",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPL 22)",
+   "data": "2019-11-14",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_220_7890",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_220_7890",
+   "fitxer": "documents/CP-2019-042e18.md",
+   "pagines": 13,
+   "paraules": 6293,
+   "sha256": "2d7e4ab57cf30511",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9287514"
   }
  ]
 }

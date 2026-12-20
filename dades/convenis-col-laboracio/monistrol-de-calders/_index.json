@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 39,
+  "pagines": 43,
   "ocr": 0,
-  "pendents": 24
+  "pendents": 22
  },
- "pendents": 24,
+ "pendents": 22,
  "documents": [
   {
    "id": "CVL-2026-7d5f34",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-887ea8",
+   "titol": "Addenda del Conveni de col·laboració entre el Consell Comarcal del Moianès i l'Ajuntament de Monistrol de Calders per a regular l'encomana de gestió de l'assistència tècnica dels serveis arquitectura, arquitectura tècnica i enginyeria.",
+   "data": "2024-01-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0975/2024_11_0975_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0975/2024_11_0975_0.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "6b6035334da67dcd",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-2f41c8",
+   "titol": "Addenda al Conveni entre el Consell Comarcal del Moianès i l'Ajuntament de Monistrol de Calders per a l'establiment de mecanismes de cooperació tècnica, en el marc dels programes de foment d'ocupació i la constitució de borses de treball comarcals, per al període 2022-2026, per tal d'establir les condicions i característiques de les tasques d'auxiliar de serveis a l'Ajuntament de Monistrol de Calders (desembre 2023).",
+   "data": "2023-12-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2656/2023_11_2656_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2656/2023_11_2656_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "2294cf9196fbdb95",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

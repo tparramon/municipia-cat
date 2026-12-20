@@ -1,0 +1,81 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--105f93"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43012"
+titol: "Acords JGL 2015-2019"
+url: "https://seu-e.cat/documents/2264907/3859330/Acords+JGL+2015-2019/f1cada32-467b-46a6-9863-b599053817ec"
+data: "2015"
+pdf: "https://seu-e.cat/documents/2264907/3859330/Acords+JGL+2015-2019/f1cada32-467b-46a6-9863-b599053817ec"
+pagines: 4
+paraules: 2687
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Acords de la Junta de Govern Local** 
+
+## **Mandat 2015 - 2019** 
+
+|**Data**|**Sessió**|**Concepte**|
+|---|---|---|
+|(…)|(…)|(…)|
+|11/12/2017|Ordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 17/11/2017.<br>2. Aprovació de l'adjudicació del contracteper laprestació del servei "Poda d'arbratpúblic".|
+|17/11/2017|Extraordinària|1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 09/10/2017.<br>2. Aprovació de la relació classificada de les empreses presentades per a la contractació del servei "Poda d'arbrat<br>públic".|
+|09/10/2017|Ordinària|1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 18/09/2017.<br>2. Aprovació amb caràcter definitiu del projecte "Cementiri".<br>3. Aprovació de l'expedient de contractació delprojecte bàsic i executiu "Arxiu i biblioteca municipals".|
+|18/09/2017|Ordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 04/09/2017.<br>2. Aprovació amb caràcter definitiu delprojecte bàsic i executiu "Arxiu i biblioteca municipals".|
+|04/09/2017|Extraordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 28/07/2017.<br>2. Aprovació de la relació classificada pel contracte de serveis "Cuina in situ i catering llars infants i servei a<br>domicili gent gran".|
+|||3. Aprovació expedient contractació i plec de clàusules administratives i tècniques de la contractació del servei<br>"Poda arbratpúblic".|
+|28/07/2017|Extraordinària|1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 10/07/2017.<br>2. Aprovació de l'adjudicació del contracte administratiu especial per a l'explotació del servei  "Bar-Restaurant La<br>Violeta".<br>3. Aprovació de l'oferta presentada per BBVA Autorenting S.A. d'arrendament amb opció de compra de vehicle<br>destinat a la Policia Local.<br>4. Aprovació amb caràcter definitiu del projecte d'urbanització del subsector PP2 "Els Munts".<br>5. Aprovació amb caràcter inicial delprojecte "Cementiri".|
+|10/07/2017|Ordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 19/06/2017.<br>2. Aprovació amb caràcter inicial del projecte bàsic i executiu "Arxiu i biblioteca municipals".<br>3. Aprovació de l'oferta presentada per l'empresa BBVA Autorenting SA sobre l'encàrrec de provisió derivat de<br>l'acord marc pel subministrament, en modalitat d'arrendament amb opció de compra, d'un vehicle destinat als<br>serveis policials d'aquesta entitat local, a través de la central de compres de l'ACM.<br>4. Aprovació de l'adquisició d'un camió Nissan NT400 amb volquet i grua, a través de l'acord marc del<br>subministrament de maquinària tècnica i elements de transport adjudicat pel CCDL i l'ACM.<br>5. Aprovació de la relació classificada i valorada corresponent al procediment obert per a l'explotació del servei<br>"Bar-Restaurant La Violeta".|
+|19/06/2017|Extraordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 31/05/2017.<br>2. Aprovació de l'expedient de contractació dels serveis de cuina in situ a la llar d'infants Hort de Pau, càtering a la<br>llar d'infants Francesc Blanch i càtering pel servei de menjar a domicili de la gent gran.<br>3. Aprovació de l'adjudicació del contracte administratiu especial per a l'explotació dels serveis de temporada a les<br>platges d'Altafulla 2017-2021.|
+|31/05/2017|Extraordinària|1. Aprovació de l'acta de la sessió extraordinària urgent de la Junta de Govern Local del dia 16/05/2017.<br>2. Aprovació de l'adjudicació del contracte del servei "Redacció del projecte bàsic i executiu del gimnàs de La<br>Portalada".<br>3. Aprovació de la relació classificada i valorada corresponent al procediment obert del contracte administratiu<br>especialper a l'explotació dels serveis de temporada a lesplatges d'Altafulla 2017-2021|
+|16/05/2017|Extraordinària<br>urgent|.<br>1. Aprovació de la ratificació de la sessió extraordinària urgent.<br>2. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 08/05/2017.<br>3. Aprovació de la relació classificada i valorada corresponent al procediment obert per a l'adjudicació del<br>contracte del servei "Redacció del projecte bàsic i executiu de la remodelació del Casal La Violeta".|
+|08/05/2017|Ordinària|1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 10/04/2017.|
+
+<!-- pàgina 2 -->
+
+## **Mandat 2015 - 2019** 
+
+|**Data**|**Sessió**|**Concepte**<br>2. Aprovació de la relació classificada i valorada corresponent al procediment obert per a l'adjudicació del<br>contracte del servei "Redacció del projecte bàsic i executiu del gimnàs de La Portalada".|
+|---|---|---|
+|10/04/2017|Ordinària|1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 13/03/2016.<br>2. Aprovació del plec de condicions que ha de regir l'atorgament d'una llicència d'ús comú especial per l'explotació<br>del trenet turístic al terme d'Altafulla.<br>3. Aprovació del plec de clàusules administratives i del plec de prescripcions tècniques per al contracte<br>administratiu especial per l'explotació dels serveis de temporada a les platges d'Altafulla per al període 2017-2021.|
+|||4. Donar compte de l'expedient de modificació de crèdit número 1/2017 del pressupost propi de l'Ajuntament<br>d'Altafulla corresponent a l'exercici 2017.|
+|13/03/2017|Ordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 28/12/2016.<br>2. Aprovació de l'expedient de contractació i dels plecs de clàusules administratives i tècniques per a l'explotació<br>del servei "Bar-Restaurant del casal La Violeta", mitjançant procediment obert.<br>3. Aprovació de l'adhesió de l'Ajuntament d'Altafulla als acords marc del servei d'assegurances (exp. 2015.04) i del<br>servei de mediació d'assegurances (exp. 2015.01) del Consorci Català pel Desenvolupament Local (CCDL) i<br>l'Associació Catalana de Municipi i Comarques (ACM)|
+|28/12/2016|Extraordinària|.<br>1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 12/12/2016.<br>2. Aprovació de l'expedient de contractació i dels plecs de clàusules administratives i tècniques per a la<br>contractació, mitjançant procediment obert, de la redacció del projecte bàsic i executiu, de l'estudi de seguretat i<br>salut, del projecte d'ampliació de la llicència ambiental i del projecte d'instal·lacions elèctriques d'un gimnàs<br>municipal per a l'espola CEIP La Portalada, del T.M. d'Altafulla.|
+|12/12/2016|Ordinària|<br>1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 10/10/2016.<br>2. Aprovació amb caràcter inicial del projecte "Urbanització subsector PP2 Els Munts".<br>3. Aprovació de l'expedient de contractació i dels plecs de clàusules administratives i tècniques per a la<br>contractació, mitjançant procediment obert, de l'arrendament d'una nau industrial destinada a magatzem de la<br>Brigada Municipal.|
+|29/07/2016|Extraordinària|<br>1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 04/07/2016.<br>2. Aprovació de la prórroga per a la finalització del contracte relatiu a l'execució de les obres corresponents al<br>projecte "Adequació rotonda minimització afectacions produïdes per les pluges entorn Conca de la Rasa".<br>3. Aprovació, amb caràcter inicial, de l'estudi de detall d'un solar situat a la Plaça dels Munts núm. 1 d'Altafulla.<br>4. Donar compte del decret d'alcaldia sobre l'aprovació de la relació classificada i valorada corresponent a la<br>contractació de la prestació dels serveis de "Migració a web del registre general, implantació registre telemàtic i<br>gestor electrònic expedients, actes i resolucions" pel compliment de la Llei 39/2015.|
+|||5. Aprovació de l'adjudicació del contracte de serveis de "Migració a web del registre general, implantació registre<br>telemàtic i gestor electrònic expedients, actes i resolucions" pel compliment de la Llei 39/2015.|
+|04/07/2016|Extraordinària|1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 13/06/2016.<br>2. Aprovació de l'expedient de contractació i dels plecs de clàusules administratives i tècniques per a l'adjudicació<br>del contracte de serveis "Migració a web del registre general, implantació registre telemàtic i gestor electrònic<br>expedients, actes i resolucions"pel compliment de la Llei 39/2015.|
+|13/06/2016|Ordinària|<br>1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 02/05/2016.<br>2. Donar compte del decret d'alcaldia sobre l'aprovació de la relació classificada i valorada corresponent a la<br>contractació de la prestació del servei de "Prevenció, vigilància, salvament i socorrisme a la piscina municipal i a la<br>platja d'Altafulla".<br>3. Donar compte del decret d'alcaldia sobre l'adjudicació del contracte per la prestació del servei de "Prevenció,<br>vigilància, salvament i socorrisme a la piscina municipal i a la platja d'Altafulla".<br>4. Donar compte del decret d'alcaldia sobre l'aprovació de la relació classificada i valorada corresponent a la<br>contractació de la prestació del servei de "Bar piscina municipal".<br>5. Donar compte del decret d'alcaldia sobre l'adjudicació del contracte per a la prestació del servei de "Bar piscina<br>"|
+|02/05/2016|Extraordinària|municipal.<br>1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 14/03/2016.<br>2. Donar compte dels decrets de l'alcaldia, de dates 22 de març i 4 d'abril de 2016, relatius al cessament i<br>nomenament de membre de la Junta de Govern Local.|
+
+<!-- pàgina 3 -->
+
+## **Mandat 2015 - 2019** 
+
+|**Data**|**Sessió**|**Concepte**|
+|---|---|---|
+|||3. Donar compte del decret d'alcaldia relatiu a l'aprovació de la relació classificada i valorada, per ordre decreixent<br>de puntuació, corresponent a la contractació del servei de suport a l'órgan interventor en la realització dels<br>treballs d'auditories de regularitat financera i de compliment de l'Empresa Mixta d'Aigües d'Altafulla, S.A.|
+|||4. Aprovació, si s'escau, de l'adjudicació del contracte per a la prestació del servei de suport a l'órgan interventor<br>en la realització dels treballs d'auditories de regularitat financera i de compliment de l'Empresa Mixta d'Aigües<br>d'Altafulla, S.A.|
+|14/03/2016|Ordinària|<br>1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 29/02/2016.<br>2. Aprovació de l'expedient de contractació i obertura de la licitació pública per a la contractació de la prestació<br>del servei "Prevenció, vigilància, salvament i socorrisme a la piscina municipal i a la platja d'Altafulla".|
+|||3. Aprovació de l'expedient de contractació i obertura de la licitacio pública per a la contractació de la prestació<br>del servei "Barpiscina municipal".|
+|29/02/2016|Extraordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 29/12/2015.<br>2. Donar compte del decret d'alcaldia sobre l'aprovació de la relació classificada i valorada corresponent al<br>procediment negociat per a l'adjudicació de l'execució de les obres del projecte "Rehabilitació pallissa pedra seca<br>C/ Vinyet 7-B".<br>3. Aprovació de l'adjudicació del contracte per a l'execució de les obres del projecte "Rehabilitació pallissa pedra<br>seca C/ Vinyet 7-B".<br>4. Donar compte del decret d'alcaldia sobre l'aprovació de la relació classificada i valorada corresponent a la<br>licitació del contracte de serveis de redacció del projecte i direcció d'obra del projecte "Urbanització Via Augusta".|
+|||5. Aprovació de l'adjudicació del contracte de serveis de redacció del projecte i direcció d'obra del projecte<br>"Urbanització Via Augusta".<br>6. Aprovació de l'expedient de contractació i dels plecs de clàusules administratives i tècniques del contracte de<br>servei de suport a l'órgan interventor en la realització dels treballs d'auditories de regularitat financera i de<br>compliment de l'Empresa Mixta d'Aigües d'Altafulla,S.A.|
+|29/12/2015|Extraordinària|1. Aprovació de l'acta de la sessió extraordinària de la Junta de Govern Local del dia 23/11/2015.<br>2. Donar compte del decret d'alcaldia sobre l'aprovació de la relació classificada i valorada corresponent al<br>procediment obert per a la realització de les obres del projecte "Adequació rotonda minimització afectacions<br>produïdes per les pluges entorn Conca de la Rasa".<br>3. Aprovació de l'adjudicació del contracte per a l'execució de les obres del projecte "Adequació rotonda<br>minimització afectacionsroduïdeser leslues entorn Conca de la Rasa"|
+|23/11/2015|Extraordinària|p p pg.<br>1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 19/10/2015.<br>2. Aprovació de l'expedient de contractació i obertura de la licitació pública per a l'adjudicació de l'execució de les<br>obres del projecte "Rehabilitació pallissa pedra seca C/ Vinyet 7-B".<br>3. Aprovació de l'estimació de les al·legacions formulades per la Delegació de Tarragona del Col·legi Arquitectes de<br>Catalunya als plecs de clàusules administratives per a la licitació del contracte de serveis de redacció del projecte i<br>direcció d'obra del projecte "Urbanització Via Augusta".<br>4. Aprovació de l'adquisició de la màquina de neteja viària a través del sistema de contractació centralitzada del<br>Ci Ctlàl dlt ll d l'Aiió Ctl d Miii|
+|19/10/2015|Ordinària|onsorc aape esenvoupamen oca e ssocac aaana e uncps.<br>1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 14/09/2015.<br>2. Donar compte del decret d'alcaldia sobre l'aprovació del Pla de Seguretat i Salut presentat per l'empresa<br>adjudicatària per a l'execució de les obres del projecte "Urbanització C/ Martí Ardenya".<br>3. Aprovació amb caràcter definitiu del projecte bàsic i d'execució "Rehabilitació pallissa pedra seca C/ Vinyet 7-B".|
+|||4. Aprovació de l'expedient de contractació i obertura de la licitació pública per a l'adjudicació de l'execució de les<br>obres del projecte "Adequació rotonda minimització afectacions produïdes per les pluges entorn Conca de la<br>Rasa".<br>5. Aprovació de l'expedient de contractació i obertura de la licitació pública per a l'adjudicació del contracte relatiu<br>a la redacció de l'avantprojecte, el projecte bàsic, el projecte executiu, l'estudi de Seguretat i Salut i la posterior<br>direcció d'obra delprojecte "Urbanització Via Augusta".|
+|14/09/2015|Ordinària|1. Aprovació de l'acta de la sessió ordinària de la Junta de Govern Local del dia 13/07/2015.<br>2.Donar compte del decret d'alcaldia sobre l'aprovació de la relació classificada i valorada efectuada per la mesa<br>de contractació en relació a les propostes presentades per a l'adjudicació del contracte d'execució de les obres<br>"Urbanització C/ Martí Ardenya".|
+
+<!-- pàgina 4 -->
+
+## **Mandat 2015 - 2019** 
+
+|**Data**|**Sessió**|**Concepte**|
+|---|---|---|
+|13/07/2015|Ordinària|1. Donar compte de l'acord adoptat pel Ple en sessió extraordinària del 23/06/2015 sobre creació de la Junta de<br>Govern Local.<br>2. Donar compte del decret d'alcaldia del 30/06/2015 sobre la designació dels membres integrants de la Junta de<br>Govern Local i pressa de possessió dels seus càrrecs.<br>3. Donar compte del decret d'alcaldia del 30/06/2015 sobre la delegació d'atribucions en la Junta de Govern Local.|
+|||4. Aprovació amb caràcter definitiu del projecte "Adequació rotonda minimització afectacions produïdes per les<br>pluges entorn Conca de la Rasa".|
+
