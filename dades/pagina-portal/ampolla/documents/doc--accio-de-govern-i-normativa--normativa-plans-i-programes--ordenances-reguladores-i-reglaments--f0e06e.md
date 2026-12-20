@@ -1,0 +1,264 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0e06e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43906"
+titol: "Reglament de zones d'estacionament amb horari limitat (zona blava) i del pàrking municipal del Barranc de Cervera — Aprovació definitiva (BOPT 148)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=08250&ebop_any=2012"
+data: "2012-06-27"
+pdf: "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/42021"
+fitxa: "https://cido.diba.cat/normativa_local/403436"
+pagines: 5
+paraules: 3344
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+
+<mark>Dimecres, 27 de juny de 2012 - Número 148</mark> 
+
+# **Administració Local** 
+
+# **2012-07195** 
+
+# **Ajuntament de l’Ampolla** 
+
+# Edicte 12-36 
+
+L’Ajuntament de l’Ampolla, en sessió plenària del dia 16 de març de 2012 va aprovar inicialment el Reglament regulador de zones d’estacionament amb horari limitat (zona blava) del municipi de l’Ampolla i del pàrking municipal del barranc de Cervera, i en acord adoptat per la Junta de Govern del dia 30 d’abril de 2012 la seva modificació. 
+
+Aqust acord es va exposar al públic pel termini de trenta dies mitjançant edicte publicat al BOP núm. 108 del dia 10 de maig de 2012 i al tauler d’anuncis de la coporació, la modificació de l’ordenança, durants els quals no s’ha presentat cap al·legació, per la qual cosa l’acord ha esdevingut definitiu. Es transcriu tot seguit el text definitiu del Reglament aprovat: 
+
+# L’Ampolla, 20 de juny de 2012. 
+
+Signat i rubricat, l’alcalde, Francesc Arasa Pascual 
+
+REGLAMENT REGULADORA DE ZONES D’ESTACIONAMENT AMB HORARI LIMITAT (ZONA BLAVA) DEL MUNICIPI DE L’AMPOLLA I DEL PÀRKING MUNICIPAL DEL BARRANC DE CERVERA 
+
+# Article 1.- Objecte i competència 
+
+L’objecte d’aquest reglament és la regulació del funcionament del servei municipal d’estacionament controlat de vehicle a la via pública (aparcament – horari) i al pàrking municipal del Barranc de Cervera, per temps limitat i sota control horari, per tal d’afavorir la rotació de vehicles estacionats. 
+
+La gestió del servei es realitzarà per qualsevol de les formes de gestió de serveis i activitats establertes a la normativa vigent que resulti d’aplicació. 
+
+L’Ajuntament de l’Ampolla elabora el present reglament en ús de les competències que li atorguen els articles 7 i 38.4 del Text refós de la Llei sobre Trànsit, circulació de vehicles a motor i seguretat viària, aprovada pel RD legislatiu 339/1990, de 2 de març, en la seva redacció donada per la Llei 1972001, de 19 de desembre i la Llei 17/2005, de 19 de juliol, així com el RD 1428/2003, de 21 de novembre, pel qual s’aprova el Reglament General de Circulació, dels usos de les vies urbanes, en allò que es refereix a la parada i estacionament de vehicles, fent compatible l’equitativa distribució dels estacionaments entre tots els usuaris, amb la necessitat de fluïdesa del trànsit rodat i amb l’ús dels carrers pels vianants, així com l’establiment de mesures d’estacionament limitat, amb la finalitat de garantir la rotació dels estacionaments. Així com també, en ús de les competències que li atribueix l’article 25.2 b) de la Llei 7/85 de bases de règim local, i 66.3 b) del DL 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la llei municipal i de règim local de Catalunya. 
+
+# Article 2.- Àmbit d’aplicació. 
+
+Les normes del present reglament seran d’aplicació dintre del terme municipal de l’Ampolla, en tots aquells llocs en què l’Ajuntament estableixi el règim de parada i estacionament que aquí es regula, i obligaran a tots els usuaris dels esmentats espais, considerant-ne com a tals els conductors o titulars que figuren en el Registre de vehicles, sense perjudici de la deguda identificació per aquests dels conductors, coma responsables també del seu ús adequat. Les àrees, zones o espais subjectes a limitació horària objecte del present reglament, consistiran en els espais de la via pública o del pàrking municipal del Barranc de Cervera degudament delimitats mitjançant senyalització vertical i horitzontal, en els quals l’estacionament dels vehicles no es podrà perllongar més enllà del temps preestablert, amb tarifes i marge temporal diferents, segons es tracti de vehicles que paguin l’IVTM a l’Ampolla i les que ho paguin en una altra localitat. 
+
+La competències per a determinar les zones subjectes a l’àmbit d’aplicació dels present reglament serà del Ple de l’Ajuntament de l’Ampolla, i sense perjudici de la seva modificació posterior, es delimiten els següents (conforme al plànol annex I): 
+
+C/ Ventura Gassol C/ Sant Jordi C/ Codines 
+
+<mark>1</mark>
+
+<!-- pàgina 2 -->
+
+**<mark>BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA</mark>** 
+
+
+C/ Tarragona C/ Girona Avda. Barceloneta C/ Barcelona Avda. Marítima Ramon Pous Ronda de Mar Joaquim Pàfila Vista Alegre Lleida Banys Mar Plaça dels Països Catalans Plaça Mossèn Francisco Pàrking municipal del Barranc de Cervera 
+
+L’ampliació o reducció d’aquestes zones no requerirà la modificació d’aquest reglament i podrà efectuar-se per acord de la Junta de Govern local. 
+
+# Article 3.- Funcionament del servei en les vies urbanes integrades dins l’anomenada zona blava. 
+
+El funcionament del servei consisteix en el control de l’estacionament de vehicles en les zones de la via pública detallades en l’article 2 anterior i a l’aparcament municipal del Barranc de Cervera, en les quals l’estacionament de vehicles està sotmès a un règim especial d’utilització privativa. 
+
+L’estacionament dels vehicles en les zones de les vies públiques de l’Ampolla i durant l’horari que a continuació es dirà estarà limitat a un màxim de 3 hores d’estacionament transcorregut el qual el vehicle haurà de ser retirat pel seu propietari o conductor. 
+
+Els horaris de funcionament del servei d’estacionament limitat a la zona blava de les vies públiques indicades serà tots els dies de la setmana de dilluns a diumenge ambdós inclosos, i des del 15 de juny fins al 15 de setembre, de 10 a 14 i de 17 a 21 hores. 
+
+Durant les hores que regeixi l’estacionament o aparcament limitat, en zona blava, només hi podran estacionar automòbils, turismes i furgonetes mixtes i queda prohibit, per tant, als camions, les camionetes, remolcs i als semiremolcs, les motocicletes hauran d’estacionar en els llocs habilitats a tal efecte. 
+
+Els dies i hores assenyalats podran ser modificats per acord de la Junta de govern local, la qual donarà l’oportuna publicitat, sense perjudici de la corresponent senyalització. 
+
+# Article 4.- Zones de càrrega i descàrrega. 
+
+Per la realització de la càrrega i descàrrega, i sense més duració que el temps absolutament imprescindible, s’utilitzaran les zones reservades per l’ajuntament i d’acord amb la limitació horària que s’estableixi. 
+
+La càrrega i descàrrega es durà a terme d’acord amb les normes següents: 
+
+a) Només es permetran aquestes operacions en les zones reservades a aquest efecte per l’autoritat municipal. b) En cap cas no es podrà fer en aquelles zones on està prohibit l’estacionament. 
+
+c) Les mercaderies romandran el mínim possible al terra i seran immediatament traslladades a l’establiment. 
+
+d) L’operació es realitzarà per la banda més propera a la vorera, i s’hauran d’utilitzar els mitjans necessaris per a causar les mínimes molèsties a la circulació dels vianants. 
+
+Per Decret de l’alcaldia o acord de la Junta de Govern es podran modificar o autoritzar noves zones de càrrega i descàrrega, les quals estaran degudament senyalitzades. 
+
+En aquestes zones es podran aturar també els vehicles que realitzin transport de viatgers. 
+
+# Article 5.- Funcionament del servei pel que fa al pàrking barranc de Cervera. 
+
+El present reglament s’aplicarà també al funcionament del pàrking municipal del barranc de Cervera en el període comprès entre el 15 de juny i el 15 de setembre, i per al nombre de places que es destinin a estacionament per rotació. 
+
+L’Ajuntament podrà acordar adjudicar l’ús privatiu del nombre de places que estimi adient mitjançant concessió administrativa, el règim d’aquesta concessió tindrà una regulació pròpia i específica i només se li aplicarà el present reglament en allò que no s’oposi al règim que li sigui propi i específic. 
+
+L’estacionament de vehicles en qualsevol de les 115 places del pàrking del barranc de Cervera, o del nombre inferior que en cada moment s’hi destinin per acord municipal, es realitzarà mitjançant rotació. Atribuint-se les places
+
+<!-- pàgina 3 -->
+
+**<mark>BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA</mark>** 
+
+# <mark>Dimecres, 27 de juny de 2012 - Número 148</mark> 
+
+d’aparcament als vehicles per ordre d’arribada. A l’aparcament es destinaran únicament vehicles tipus turisme amb la limitació de les dimensions següents: 
+
+- Longitud màxima: 4500 mm. 
+
+- Alçada màxima: 1800 mm. 
+
+- Amplada màxima: 1600 mm. 
+
+Els horaris de funcionament del servei d’estacionament limitat al pàrking municipal Barranc de Cervera serà tots els dies de la setmana de dilluns a diumenge ambdós inclosos, i des del 15 de juny fins al 15 de setembre, de 10 a 14, i de 17 a 21 hores. Durant la resta de les hores del dia en què no es limita la durada de l’estacionament s’hi podrà aparcar lliurement, si hi ha places disponibles, a l’igual com en la resta de vies públiques municipals. Això serà sens perjudici d’admetre l’aparcament durant tot el dia sense interrupció, en horari màxim entre les 10 h. del matí a les 19 h. de la tarda, i una tarifa única. 
+
+El pàrking serà regulat, tot i que podrà disposar de càmeres de videovigilància. 
+
+Per entrar, circular i estacionar dins l’aparcament, els usuaris hauran de tenir en compte el següent: 
+
+- a) La velocitat màxima de circulació a l’interior de l’aparcament i a la ses seves rampes d’accés serà de 10 km/hora. b) No es permeten avançaments de vehicles llevat que es tracti d’avançar un vehicles aturat i la circulació ho permeti. c) La marxa enrere només es permet en les maniobres necessàries per a estacionar i en casos excepcionals i justificats. 
+
+- d) Quan el vehicle estigui aparcat, el conductor aturarà el motor i deixarà posat el fre de mà. Quan es disposi a marxar, limitarà la rotació del motor en punt mort al mínima necessari per a engegar. 
+
+- e) En cas d’avaria, l’usuari haurà de deixar el vehicles de forma que no destorbi la circulació normal. 
+
+- f) En tot cas dins l’aparcament i els seus accessos l’usuari haurà de respectar degudament les normes del codi de circulació, la senyalització de trànsit tant vertical com horitzontal indicadora de tota mena d’informació. 
+
+# Article 6.- Drets i deures dels usuaris. 
+
+Per usuaris i usuàries del servei s’entén les persones majors d’edat que disposin del permís de conduir i utilitzin privadament la via pública i/o el pàrking del barranc de Cervera subjectes a control d’horari per a l’estacionament del vehicles, i tindran dret a fer-ho en les zones sotmeses a control per un període màxim de 3 hores (a excepció de la possibilitat del tiquet diari al pàrking) prèvia l’obtenció del corresponent tiquet a les màquines expenedores de la via pública o de l’aparcament. 
+
+DRETS Són drets dels usuaris / usuàries: 
+
+- 1.- Estacionar el vehicles en una plaça disponible senyalitzada a tal fi. 
+
+- 2.- Obtenir el comprovant del pagament amb indicació de la durada del servei utilitzat. 
+
+- 3.- Obtenir l’ajut i assistència durant l’horari de funcionament del servei, del personal que s’hi destini, si es requereix. 
+
+# OBLIGACIONS dels usuaris/usuàries de la zona blava. 
+
+- 1.- Adquirir el tiquet d’estacionament i col·locar-lo en lloc visible a l’interior del vehicle. 
+
+- 2.- Utilitzar una única plaça d’estacionament, respectant la senyalització col·locada a l’efecte. 
+
+- 3.- Utilitzar les màquines expenedores amb la deguda correcció. 
+
+- 4.- Retirar els vehicles una vegada expirat el període màxim d’estacionament. 
+
+- 5.- Respectar les ordres donades per la Guàrdia urbana municipal o en el seu cas pels vigilants dels parquímetres referent a les normes sobre aquest servei. 
+
+- 6.- Respectar les zones de càrrega i descàrrega durant el temps que s’indiqui, i en el seu defectes, les 24 hores del dia. 
+
+OLIGACIONS ADDICIONALS dels usuaris/usuàries de l’apartament del Barranc de Cervera. 
+
+- 1.- Usar l’aparcament de forma que no impedeixi l’ús dels altres usuaris, tant en els accessos exteriors, com en passos inferior i en la mateixa plaça d’aparcament. 
+
+- 2.- Estacionar el vehicle exactament dins la plaça assenyalada a terra, de tal manera que no s’impedeixi l’accés, obertura de portes o la sortida d’altres vehicles. 
+
+- 3.- Obtenir el comprovant del pagament amb indicació de la durada del servei utilitzat. 
+
+- 4.- Vetllar per la seguretat col·lectiva, no deixar cap brutícia, deixalla o altres objectes dins el pàrking, o les coses de valor dins el vehicle en un lloc visible. 
+
+- 5.- Abandonar la plaça d’aparcament, i deixar-los en les condicions en les quals s’han trobat a l’entrar i estacionar el vehicle, respectant les normes establertes.
+
+<!-- pàgina 4 -->
+
+**<mark>BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA</mark>** 
+
+
+- 6.- Denunciar qualsevol incident, accident o negligència percebuda d’altres conductors, que dins el recinte de l’aparcament públic, produeixin danys a tercers o al mateix aparcament i/o els seus elements constitutius. 
+
+- 7.- No deixar el vehicle obert. 
+
+- 8.- No deixar a vistes objectes dins del vehicle. 
+
+# Article 7.- Pagament i enganxines de vehicles domiciliats a l’Ampolla. 
+
+L’estacionament dels vehicles en les zones sotmeses a control estarà subjecte al pagament de la taxa i/o preu públic estipulat per l’ajuntament, com a contraprestació pecuniària per a la utilització privativa de la via pública o del pàrking municipal. Els imports o tarifes es determinarà per l’ordenança fiscal aprovada pel Ple de l’Ajuntament. 
+
+El control del compliment de la limitació horària es verificarà mitjançant papereta o tiquet que la persona usuària haurà de col·locar en lloc visible des de l’exterior, a la part interna del parabrises davanter del vehicle, prèvia la seva obtenció en els expenedors instal·lats a l’efecte. 
+
+Tots els titulats de vehicles que paguin l’IVTM a l’Ampolla i que estiguin al corrent de pagament d’aquest impost, podran obtenir, previ abonament de la taxa corresponent, un enganxina que els permetrà l’estacionament en les zones delimitades com a zona blava de la via pública, sense cost. Aquesta enganxina tindrà la durada d’un any i s’haurà de posar pegada a la marge interior dret del vidre davanter del vehicle. Per facilitar la rotació però, s’haurà de retirar dels corresponents expenedors el tiquet, el qual tindrà una durada màxima de 3 hores. 
+
+L’Ajuntament de l’Ampolla podrà directament per acord municipal o per conveni amb l’associació d’empresaris determinar situacions especials de la forma d’utilització de la zona regulada per aquest reglament i determinats aspectes del seu règim tarifari. 
+
+# Article 8.-Responsabilitats. 
+
+La corporació i, si s’escau el gestor de serveis, resten exempts de qualsevol responsabilitat derivada de danys soferts en els vehicles estacionats, ja sigui per robatori, incendi, accident o qualsevol altra circumstància aliena a l’objecte del servei que aquí es regula. Els danys que es causin als vehicles o a les instal·lacions seran d’exclusiva responsabilitat de la persona que les cua, la qual estarà obligada a donar-ne compte, immediatament, a l’administració, en aquest últim cas. 
+
+# Article 9.- Estacionament fora de l’horari regulat o sobrepassant el màxim de temps autoritzat. 
+
+Els vehicles que, fora de l’horari regulat, s’estacionin en aquests espais, hauran de ser retirats en iniciar-se el règim d’horari limitat, a menys que prèviament s’hagi abonat l’import corresponent al període que es prevegi mantenir-lo estacionat, sense que, en cap cas, superi el màxim autoritzat. 
+
+Els conductors que, havent estacionat el vehicles en una d’aquestes zones, que no sobrepassin el 50% del l’horari màxim autoritzat, i hagin estat denunciats per sobrepassar el límit d’horari indicat en el comprovant, podran treure el comprovant especial que anul·larà els efectes de la denúncia mitjançant la presentació d’aquesta juntament amb el comprovant especial que anul·la els efectes de la denúncia. 
+
+# Article 10.- Infraccions. 
+
+A més a més de l’incompliment de qualsevol de les obligacions anteriorment previstes en aquest reglament, seran infraccions administratives les següents: 
+
+# De caràcter lleu: 
+
+a/ Romandre el vehicle a l’estacionament sobrepassant el període assenyalat amb un màxim de 60 minuts. b/ No col·locar en lloc visible el tiquet o justificant del pagament, o en el seu cas l’enganxina identificativa de vehicle que consti al padró municipal de l’IVTM. 
+
+c/ Qualsevol altre incompliment de les obligacions del present reglament que no s’hagi tipificat com a sanció greu. 
+
+# De caràcter greu: 
+
+d/ Manca de tiquet i/o utilitzar l’estacionament sense abonar cap tarifa, si es el cas. 
+
+e/ Romandre els vehicles a l’estacionament sobrepassant el període assenyalat en el tiquet en més de 60 minuts. f/ Tenir el vehicle estacionat, en la mateix plaça, durant més del temps del màxim seguit autoritzat en funció de les modalitats existents. 
+
+g/ Utilitzar de forma indeguda o fraudulenta les targes especials per als vehicles que figuren el padró de l’IVTM de l’Ampollla. 
+
+h/ Desobeir de forma reiterada les ordres i/o instruccions de la Guàrdia Urbana Municipal o del personal encarregat d ela vigilància i el funcionament de l’estacionament. 
+
+i/ Col·locar el vehicle indegudament en lloc no autoritzat o senyalitzat, o en zona de càrrega i descàrrega.
+
+<!-- pàgina 5 -->
+
+**<mark>BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA</mark>** 
+
+
+j/ Promoure altercat amb el personal encarregat del servei o altres usuaris. 
+
+k/ Dipositar caixes, escombraries, residus que obstaculitzin l’accés a les places senyalitzades o que impedeixin la sortida del pàrking municipal. 
+
+l/ Estacionar vehicles no turismes. 
+
+m/ Estacionar un vehicle no autoritzat. 
+
+Les infraccions del present reglament seran objecte de denúncia, bé efectuada pels agents de la guàrdia urbana municipal o pel personal adscrit al servei públic de control de les àrees d’estacionament limitat determinades en l’article 2. 
+
+# Article 11.- Sancions. 
+
+La competència sancionadora correspon a l’alcalde i té el caràcter de delegable. 
+
+El procediment s’iniciarà mitjançant denúncia i el seu tràmit s’ajustarà al contingut del Reial Decret 320/1994, de 25 de febrer, pel qual s’aprova el Reglament de procediment sancionador en matèria de trànsit, circulació de vehicles a motor i seguretat vial. 
+
+# MULTES 
+
+Les infraccions lleus es sancionaran amb una multa de 50,00 € Les infraccions greus es sancionaran amb un multa de 60,00 € 
+
+Aixecament de sancions. Quan la sanció sigui a causa de sobrepassar el temps màxim autoritzat, la persona usuària podrà evitar l’inici de l’expedient sancionador mitjançant l’abonament en el acte i utilitzant els expenedors de tiquets, un tiquet d’anul·lació de denúncia per import de 6,00 €. Aquest import es podrà modificar, sense necessitat de modificar el present reglament, a través de la modificació de l’ordenança fiscal corresponent. 
+
+# RETIRADA DEL VEHICLE 
+
+La permanència del vehicle a la zona regulada, una vegada s’ha sobrepassat el doble del temps autoritzat; així com l’estacionament sense obtenció del tiquet, comportarà de conformitat amb allò que disposa l’article 71 del RDL 339/1990, de 2 de març, pel que s’aprova el text articulat de la llei de seguretat viària i a més de la sanció que en cada cas correspongui, incórrer en una circumstància que habilita a la Guàrdia Municipal per a retirar vehicles de la via pública, mitjançant els serveis corresponents. 
+
+Retirat el vehicle i dipositat al lloc habilitat a l’efectes, serà retornat a qui n’ostenti la titularitat, previ el pagament de la taxa municipal establerta a l’efecte, i sens perjudici de la sanció que correspongui, que serà imposada d’acord amb el procediment establert. 
+
+En tot allò que no estigui previst en el present reglament s’aplicarà el que disposa el Reial Decret Legislatiu 339/1990, de 2 de març, text articulat de la Llei de Trànsit, Circulació de Vehicles a Motor i Seguretat Viària, així com pel Reial Decret 1427/2003, de 21 de novembre, pel qual s’aprova el Reglament General de Circulació. 
+
+L’Ampolla, 28 de febrer de 2012.” 
+
+<mark>BOP de Tarragona DL: T.610-1977</mark> 
+
+<mark>https://www.dipta.cat/ebop/</mark>
+
