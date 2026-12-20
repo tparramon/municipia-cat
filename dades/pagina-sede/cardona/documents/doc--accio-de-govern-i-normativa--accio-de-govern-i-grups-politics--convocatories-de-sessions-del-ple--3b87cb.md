@@ -1,0 +1,117 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3b87cb"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08047"
+titol: "Anunci de la convocatòria"
+url: "https://cardona.eadministracio.cat/preview-document/833bbaea-b242-4f2b-8fd9-803ea9329810"
+pdf: "https://cardona.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpicnrtLrbIN3wx_R5OYpIu-ctN5Je3n5w3BOByoIZrK7ECbRQ5eRbo-U4ep-I0gl2xBcahb6P1Bdm4H3A-xDMxXwSjznNoIyfkAUUD0ji_YSj8iIeJd_BrAjnpxGqX3UmXTjqn65D4aBnxhY4aPo7A.pdf"
+pagines: 2
+paraules: 464
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|Oscar Campos Planes (1 de 1)<br>Secretari-Interventor<br>Data Signatura: 23/10/2017<br>HASH: e411ef66fcfe1fad35c15cbd6a508376|
+|---|
+
+
+|**ANUNCI**|
+|---|
+
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|JGL/2017/43|LA JUNTA DE GOVERN LOCAL|
+|**DAD**|**ES DE LA CONVOCATÒRIA**|
+|**Tipus de convocatòria**|Ordinària|
+|**Data i hora**|24 d’octubre de 2017 a les 13:00|
+|**Lloc**|Sala de reunions de l'Ajuntament de Cardona<br>No admet participació a distància|
+
+
+|**ASSUMPTES DE LA CONVOCATÒRIA**|
+|---|
+
+
+|**A) PART RESOLUTIVA**|
+|---|
+
+
+|1. APROVACIÓ DE L'ACTA NÚM. 42 CORRESPONENT A LA SESSIÓ|
+|---|
+|ANTERIOR CELEBRADA EL DIA 17 D'OCTUBRE DE 2017.|
+
+
+|2. EXPEDIENT 1887/2017. CONCESSIO NOMINATIVA DE SUBVENCIO<br>|
+|---|
+|AMB CONVENI AMB L’ASSOCIACIÓ DE VEINS DE LA COROMINA PER|
+|AL FINANÇAMENT DE LES DESPESES OCASIONADES PER LES|
+|DIFERENTS FESTES TRADICIONALS I ESDEVENIMENTS CULTURALS<br>2017.|
+
+
+|3. EXPEDIENT 1890/2017. CONCESSIO NOMINATIVA DE SUBVENCIO|
+|---|
+|AMB CONVENI AMB CARITAS PARROQUIAL DE CARDONA, PER A<br>|
+|FINANÇAMENT DE LES DESPESES DEL PROJECTE D’ATENCIÓ SOCIAL|
+|D’ACOLLIDA I ACOMPANYAMENT A LES PERSONES 2017.|
+
+
+|4. EXPEDIENT 1871/2017. APROVACIÓ DE L'ADDENDA DE PRÒRROGA|
+|---|
+|LA CONVENI MARC DE COL·LABORACIÓ AMB LA FUNDACIÓ BANCARIA|
+|“LA CAIXA” EN EL MARC DEL PROGRAMA D'INTERCULTURALITAT I|
+|COHESIÓ SOCIAL.|
+
+
+|5. EXPEDIENT 1882/2017. APROVACIÓ DE LA DESPESA I|
+|---|
+|RECONEIXEMENT DE L'OBLIGACIO PEL PAGAMENT DEL SERVEIS<br>PRESTATS EN CONCEPTE DE VIGILÀNCIA DE L'EXPOSICIÓ "ROSTRES<br>DE GUERRA".|
+
+
+|6. EXPEDIENT 1876/2017.|CONCESSIÓ D'AJUTS DE SERVEIS SOCIALS|
+|---|---|
+|<br>24.10.2017.||
+
+
+|7. EXPEDIENT 1889/2017. CONCESSIÓ TARGETA D'APARCAMENT PER A|
+|---|
+
+
+|Codi Validació: 777D5KAT7C4NQE26LXMJGHJP6 | Verificació: http://cardona.eadministracio.cat/<br>Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 1 de 2|
+|---|
+
+<!-- pàgina 2 -->
+
+|PERSONES AMB DISMINUCIÓ NUM. TC/016/2017.|
+|---|
+
+
+|8. EXPEDIENT 1376/2017. COMUNICAR A BRAHIM BENALLA BENALLA LA<br>FINALITZACIO DEL SEU CONTRACTE COM A PEÓ A LA BRIGADA|
+|---|
+|D'OBRES.|
+
+
+|9. EXPEDIENT 1880/2017. APROVACIÓ DEL CONVENI PR A LA|
+|---|
+|FORMACIÓ PRÀCTICA EN CENTRES DE TREBALL A FAVOR DE|
+|L'ALUMNA KAREN SOTO GUERRERO.|
+
+
+|10.<br>EXPEDIENT 459/2017. APROVACIÓ DE LES DESPESES I<br>RECONEIXEMENT DE LES OBLIGACIONS CORRESPONENTS A LA<br>RELACIÓ DE FACTURES NÚM. F/2017/28.|
+|---|
+|11.<br>EXPEDIENT 1885/2017. AUTORITZAR A LA SRA. GLORIA SALA<br>VILAJOSANA, PER A LA UTILIZACIÓ DE LA SALA DE PLENS DE<br>L'AJUNTAMENT DE CARDONA PER A LA CELEBRACIÓ D'UN CASAMENT<br>CIVIL EL DIA 25 DE NOVEMBRE DE 2017.|
+|12.<br>EXPEDIENT 663/2017. ACCEPTACIÓ CANVI DE TITULARITAT DE<br>NÍNXOL NÚM. 39 DE LA SECCIÓ NORD I NUM. 32 DE LA SECCIÓ EST<br>DEL CEMENTERI MUNICIPAL DE CARDONA.|
+
+
+|**B) ACTIVITAT DE CONTROL**|
+|---|
+|13.<br>RELACIÓ DE DECRETS DEL TINENT D'ALCALDE DELEGAT<br>D'URBANISME, OBRES PÚBLIQUES I HABITATGE.|
+|**C) ASSUMPTES SOBREVINGUTS.**|
+|**D) PRECS I PREGUNTES.**|
+
+
+|**DOCUMENT SIGNAT ELECTRÒNICAMENT**|
+|---|
+
