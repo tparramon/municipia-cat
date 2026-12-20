@@ -4,7 +4,7 @@
   "nom": "Castellbell i el Vilar",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.castellbellielvilar.cat",
+  "web": "https://www.castellbellielvilar.cat",
   "slug_portal": "castellbellielvilar"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castellbellielvilar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 234,
   "amb_text": 174,
@@ -4169,25 +4169,6 @@
    "fitxa": null
   },
   {
-   "id": "RP-2019-ebe568",
-   "titol": "1 plaça de Peó de brigada municipal (PFO) — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "data": "2019-05-10",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=204635&idens=805380001",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "RP-2019-ea5de4",
    "titol": "1 plaça de Peó de brigada municipal (PFO) — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "data": "2019-05-10",
@@ -4205,6 +4186,25 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8696304"
+  },
+  {
+   "id": "RP-2019-ebe568",
+   "titol": "1 plaça de Peó de brigada municipal (PFO) — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2019-05-10",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=204635&idens=805380001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "RP-2019-41d604",
