@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 5,
+  "total": 15,
+  "amb_text": 6,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 45,
+  "pagines": 46,
   "ocr": 0,
-  "pendents": 26
+  "pendents": 25
  },
- "pendents": 26,
+ "pendents": 25,
  "documents": [
   {
    "id": "RP-2026-69130e",
@@ -291,6 +291,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13461014"
+  },
+  {
+   "id": "RP-2024-994247",
+   "titol": "2 places de Monitor de menjador — Modificació — Titulació (BOPL 219)",
+   "data": "2024-11-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/219/202421909373.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/219/202421909373.pdf",
+   "fitxer": "documents/RP-2024-994247.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "b191daa3efdd8fbb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13461014"
   }

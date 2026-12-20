@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 5,
+  "total": 15,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 53,
+  "pagines": 65,
   "ocr": 4,
-  "pendents": 27
+  "pendents": 25
  },
- "pendents": 27,
+ "pendents": 25,
  "documents": [
   {
    "id": "CVL-2026-0479f7",
@@ -272,6 +272,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-eca993",
+   "titol": "Conveni d'encomana de gestió per a la realització de determinades actuacions en matèria de joventut entre el Consell Comarcal del Pla de l'Estany i l'Ajuntament d'Esponellà.",
+   "data": "2024-03-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2951/2024_11_2951_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2951/2024_11_2951_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "2ac1a35895b88a9c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-ee6666",
+   "titol": "Addenda primera de modificació del Conveni de cooperació per a la delegació de les facultats de prestació del servei de jardineria, manteniment d'espais verds, manteniment de recs i franges perimetrals contra incendis de l'Ajuntament d'Esponellà al Consell Comarcal del Pla de l'Estany.",
+   "data": "2024-03-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3062/2024_11_3062_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3062/2024_11_3062_0.pdf",
+   "fitxer": "documents/CVL-2024-ee6666.md",
+   "pagines": 3,
+   "paraules": 874,
+   "sha256": "ff9a4e08fc1f79ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": null
   }

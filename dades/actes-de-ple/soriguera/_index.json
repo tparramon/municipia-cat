@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 265,
+  "pagines": 278,
   "ocr": 0,
-  "pendents": 47
+  "pendents": 46
  },
- "pendents": 47,
+ "pendents": 46,
  "documents": [
   {
    "id": "AP-2026-abd911",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2017-276633",
+   "titol": "Acta del Ple extraordinària del 11 de octubre de 2017",
+   "data": "2017-10-11",
+   "url": "https://media.seu-e.cat/acteca/2520810007/2017/300da8fd-b5eb-4c7b-b863-3028adcbd4f1/ACTA%20DEL%20PLE%20extrordonari%20octubre.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2520810007/2017/300da8fd-b5eb-4c7b-b863-3028adcbd4f1/ACTA%20DEL%20PLE%20extrordonari%20octubre.pdf",
+   "fitxer": "documents/AP-2017-276633.md",
+   "pagines": 13,
+   "paraules": 4912,
+   "sha256": "9e918ae202fb6ff9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": null
   }

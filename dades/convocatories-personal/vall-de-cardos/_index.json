@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
+  "total": 14,
   "amb_text": 4,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 43,
   "ocr": 0,
-  "pendents": 37
+  "pendents": 36
  },
- "pendents": 37,
+ "pendents": 36,
  "documents": [
   {
    "id": "CP-2026-69130e",
@@ -261,6 +261,25 @@
    "titol": "2 places de Monitor de menjador — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "data": "2025-01-13",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=542898&idens=2590100000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-b8493f",
+   "titol": "2 places de Monitor de menjador — Llista d'admesos i exclosos (TA 0)",
+   "data": "2024-12-24",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=541032&idens=2590100000",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

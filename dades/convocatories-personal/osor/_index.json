@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 1,
-  "sense_document": 7,
+  "total": 15,
+  "amb_text": 2,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 4,
-  "pagines": 15,
+  "pagines": 16,
   "ocr": 0,
-  "pendents": 18
+  "pendents": 16
  },
- "pendents": 18,
+ "pendents": 16,
  "documents": [
   {
    "id": "CP-2026-63084d",
@@ -274,6 +274,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2024-02f8a8",
+   "titol": "1 plaça d'Administratiu de secretaria — Llista d'admesos i exclosos (TA 0)",
+   "data": "2024-09-12",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=518578&idens=1711690004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-d129e0",
+   "titol": "1 plaça d'Administratiu de secretaria — Convocatòria (DOGC 9217)",
+   "data": "2024-08-01",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=991742&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=991742&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2024-d129e0.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "baa33e01a8b9c830",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17705458"
   }
  ]
 }
