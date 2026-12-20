@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25156",
+  "nom": "Os de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.osbalaguer.cat",
+  "slug_portal": "osdebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/osdebalaguer/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 16,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2025-6bc6af",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament d'Os de Balaguer, l'Entitat Municipal Descentralitzada de Gerb i el Centre de Telecomunicacions i Tecnologies de la Informació (CTTI) de la Generalitat de Catalunya relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 28 de juny de 2021 (n. conveni: 50421C101). (CE Os de Balaguer - Gerb - Camarasa).",
+   "data": "2025-02-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0057/2025_5_0057_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0057/2025_5_0057_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "e09bd7ce6c644c50",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-152803",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Os de Balaguer, l'Entitat Municipal Descentralitzada de Gerb i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions. (CE Os de Balaguer - Gerb - Camarasa).",
+   "data": "2021-06-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1057/2021_5_1057_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1057/2021_5_1057_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "52c42de2bc022a32",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-98e574",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament d'Os de Balaguer, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Os de Balaguer en un context de control dels rebrots de la malaltia.",
+   "data": "2021-05-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1709/2021_5_1709_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1709/2021_5_1709_0.pdf",
+   "fitxer": "documents/CVL-2021-98e574.md",
+   "pagines": 8,
+   "paraules": 4235,
+   "sha256": "513db36b690e84f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

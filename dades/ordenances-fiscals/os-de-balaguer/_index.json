@@ -1,0 +1,246 @@
+{
+ "municipi": {
+  "ine": "25156",
+  "nom": "Os de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.osbalaguer.cat",
+  "slug_portal": "osdebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/osdebalaguer/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2026
+  ],
+  "pagines": 11,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2024,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-477837",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — 3 ordenances fiscals sobre taxes (12, 15 i 20) (BOPL 51)",
+   "data": "2024-03-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/51/20245102025.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/51/20245102025.pdf",
+   "fitxer": "documents/OF-2024-477837.md",
+   "pagines": 1,
+   "paraules": 303,
+   "sha256": "6666b79d3eabf6e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17042139",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "3 ordenances fiscals sobre taxes (12, 15 i 20)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 51
+    }
+   }
+  },
+  {
+   "id": "OF-2024-32399e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — 3 ordenances fiscals sobre taxes (12, 15 i 20) (BOPL 87)",
+   "data": "2024-05-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/87/20248703651.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/87/20248703651.pdf",
+   "fitxer": "documents/OF-2024-32399e.md",
+   "pagines": 2,
+   "paraules": 749,
+   "sha256": "d768bcd4ed849e34",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17042139",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "3 ordenances fiscals sobre taxes (12, 15 i 20)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 87
+    }
+   }
+  },
+  {
+   "id": "OF-2025-71fe4c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPL 213)",
+   "data": "2025-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309175.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309175.pdf",
+   "fitxer": "documents/OF-2025-71fe4c.md",
+   "pagines": 1,
+   "paraules": 257,
+   "sha256": "b149dd9c2e5fd0f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583609",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3cef74",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPL 216)",
+   "data": "2025-11-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/216/202521609151.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/216/202521609151.pdf",
+   "fitxer": "documents/OF-2025-3cef74.md",
+   "pagines": 1,
+   "paraules": 257,
+   "sha256": "004dae5ceadafaac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583609",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2025-865750",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010747.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010747.pdf",
+   "fitxer": "documents/OF-2025-865750.md",
+   "pagines": 6,
+   "paraules": 4041,
+   "sha256": "0ddeadda9f505a8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583609",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  }
+ ]
+}
