@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 12,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 94,
+  "pagines": 100,
   "ocr": 8,
-  "pendents": 18
+  "pendents": 17
  },
- "pendents": 18,
+ "pendents": 17,
  "documents": [
   {
    "id": "CVL-2026-dfead3",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-f712c3",
+   "titol": "Conveni per a la delegació de competències i la prestació d'assistència tècnica en matèria d'enginyeria i arquitectura entre el Consell Comarcal del Pla de l'Estany i l'Ajuntament de Vilademuls amb la finalitat d'executar l'acció consistent en la construcció d'una àrea tancada/microdeixalleria per a la recollida de residus municipals a Sant Esteve de Guialbes.",
+   "data": "2022-09-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2796/2022_11_2796_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2796/2022_11_2796_0.pdf",
+   "fitxer": "documents/CVL-2022-f712c3.md",
+   "pagines": 6,
+   "paraules": 2424,
+   "sha256": "69d0320fb145dd02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }

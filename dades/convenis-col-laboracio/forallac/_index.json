@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 104,
+  "pagines": 111,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-6ecf36",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-046a5d",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Forallac per al desenvolupament del Programa Treball i Formació Baix Empordà Transforma 2017-2018",
+   "data": "2018-03-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0165/2018_11_0165_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0165/2018_11_0165_0.pdf",
+   "fitxer": "documents/CVL-2018-046a5d.md",
+   "pagines": 3,
+   "paraules": 1334,
+   "sha256": "a60627a97bf8c78e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-64bd5e",
+   "titol": "Conveni de col.laboració entre el Consell Comarcal del Baix Empordà i els Ajuntaments de  Mont-ras, Vall-llobrega i Forallac, de continuïtat del projecte tècnic compartit de joventut per a l'any 2017",
+   "data": "2016-11-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0433/2016_11_0433_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0433/2016_11_0433_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "43553f75e9571075",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

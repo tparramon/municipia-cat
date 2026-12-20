@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 22,
-  "amb_text": 8,
+  "total": 24,
+  "amb_text": 9,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 5,
-  "pagines": 8,
+  "errors": 6,
+  "pagines": 9,
   "ocr": 0,
-  "pendents": 10
+  "pendents": 8
  },
- "pendents": 10,
+ "pendents": 8,
  "documents": [
   {
    "id": "RP-2026-65ca78",
@@ -445,6 +445,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19104647"
+  },
+  {
+   "id": "RP-2025-106ef2",
+   "titol": "1 plaça d'Administratiu de Serveis generals — Convocatòria (DOGC 9381)",
+   "data": "2025-03-28",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1010176&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1010176&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2025-106ef2.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "90366f0008fb5896",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19104647"
+  },
+  {
+   "id": "RP-2025-724bda",
+   "titol": "1 plaça d'Administratiu de Serveis generals — Bases específiques. Convocatòria. Temari (BOPG 56)",
+   "data": "2025-03-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/56/20255602369.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/56/20255602369.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/56/20255602369.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

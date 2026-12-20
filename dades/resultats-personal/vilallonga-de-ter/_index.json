@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
+  "total": 22,
   "amb_text": 7,
-  "sense_document": 7,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 6,
+  "errors": 7,
   "pagines": 8,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2023-2bd493",
@@ -407,6 +407,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12649192"
+  },
+  {
+   "id": "RP-2021-7e335a",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPG 242)",
+   "data": "2021-12-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/242/2021242010669.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/242/2021242010669.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/242/2021242010669.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2021-f41073",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (TA 0)",
+   "data": "2021-12-16",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1722400000_200305&idens=1722400000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
