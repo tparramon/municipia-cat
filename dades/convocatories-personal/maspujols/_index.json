@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 46,
+  "pagines": 48,
   "ocr": 0,
-  "pendents": 39
+  "pendents": 38
  },
- "pendents": 39,
+ "pendents": 38,
  "documents": [
   {
    "id": "CP-2026-9f51ff",
@@ -274,6 +274,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2025-035463",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples — Llista d'admesos i exclosos (BOPT 0)",
+   "data": "2025-09-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350766",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350766",
+   "fitxer": "documents/CP-2025-035463.md",
+   "pagines": 2,
+   "paraules": 618,
+   "sha256": "d0f76cecd0219f5d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20073477"
   }
  ]
 }

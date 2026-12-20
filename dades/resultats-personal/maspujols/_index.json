@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 44,
+  "pagines": 47,
   "ocr": 0,
-  "pendents": 16
+  "pendents": 15
  },
- "pendents": 16,
+ "pendents": 15,
  "documents": [
   {
    "id": "RP-2026-8b9bdf",
@@ -274,6 +274,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2024-e03211",
+   "titol": "Borsa de treball de places d'Operari de neteja de dependències municipals — Llista d'admesos i exclosos (BOPT 0)",
+   "data": "2024-10-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09498&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09498&v=i",
+   "fitxer": "documents/RP-2024-e03211.md",
+   "pagines": 3,
+   "paraules": 608,
+   "sha256": "adb79a071264f482",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18110008"
   }
  ]
 }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 16,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 607,
+  "pagines": 693,
   "ocr": 0,
-  "pendents": 73
+  "pendents": 71
  },
- "pendents": 73,
+ "pendents": 71,
  "documents": [
   {
    "id": "AP-2026-95ba62",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 140,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-2686e9",
+   "titol": "Acta del Ple urgent del 12 de novembre de 2024",
+   "data": "2024-11-12",
+   "url": "https://media.seu-e.cat/acteca/2515170005/2024/c97720d9-72d1-4c30-8dd6-2f3117755c78/20241113_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0008%20[ACTA%20PLE%20EXTRAORDINARI%20I%20URGENT%2010%202024%2012112024].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2515170005/2024/c97720d9-72d1-4c30-8dd6-2f3117755c78/20241113_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0008%20[ACTA%20PLE%20EXTRAORDINARI%20I%20URGENT%2010%202024%2012112024].pdf",
+   "fitxer": "documents/AP-2024-2686e9.md",
+   "pagines": 18,
+   "paraules": 5091,
+   "sha256": "9a4ad62ac7ed78f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-a37202",
+   "titol": "Acta del Ple ordinària del 30 de juliol de 2024",
+   "data": "2024-07-30",
+   "url": "https://media.seu-e.cat/acteca/2515170005/2024/f2d82c50-3e6b-47c1-819c-4fe678ad3648/ACTA%20DEL%20PLE%202024-0007_30072024_compressed.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2515170005/2024/f2d82c50-3e6b-47c1-819c-4fe678ad3648/ACTA%20DEL%20PLE%202024-0007_30072024_compressed.pdf",
+   "fitxer": "documents/AP-2024-a37202.md",
+   "pagines": 68,
+   "paraules": 21263,
+   "sha256": "3254de6f20027a29",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 68,
    "motor": "3",
    "fitxa": null
   }

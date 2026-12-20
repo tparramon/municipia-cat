@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 16,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 550,
+  "pagines": 566,
   "ocr": 0,
-  "pendents": 23
+  "pendents": 21
  },
- "pendents": 23,
+ "pendents": 21,
  "documents": [
   {
    "id": "AP-2022-58b4a8",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 18,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2018-2600ec",
+   "titol": "Acta del Ple urgent del 8 de octubre de 2018",
+   "data": "2018-10-08",
+   "url": "https://media.seu-e.cat/acteca/1703070005/2018/34728597-dd24-4252-b52d-437a9ae02302/08%20de%202018%20urgent%20de%208%20octubre.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1703070005/2018/34728597-dd24-4252-b52d-437a9ae02302/08%20de%202018%20urgent%20de%208%20octubre.pdf",
+   "fitxer": "documents/AP-2018-2600ec.md",
+   "pagines": 4,
+   "paraules": 980,
+   "sha256": "f9c933f8b9e13b2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2018-8611cc",
+   "titol": "Acta del Ple extraordinària del 6 de agost de 2018",
+   "data": "2018-08-06",
+   "url": "https://media.seu-e.cat/acteca/1703070005/2018/b993f774-95b2-4545-8f79-b4d0f40fd9b4/07%20de%202018%20extraordin%e0ria%20de%206%20agost.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1703070005/2018/b993f774-95b2-4545-8f79-b4d0f40fd9b4/07%20de%202018%20extraordin%e0ria%20de%206%20agost.pdf",
+   "fitxer": "documents/AP-2018-8611cc.md",
+   "pagines": 12,
+   "paraules": 3645,
+   "sha256": "ed2885fae7fd60d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
    "motor": "3",
    "fitxa": null
   }

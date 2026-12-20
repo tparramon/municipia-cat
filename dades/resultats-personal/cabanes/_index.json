@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 2,
-  "sense_document": 7,
+  "total": 16,
+  "amb_text": 3,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 4,
-  "pagines": 2,
+  "pagines": 3,
   "ocr": 0,
-  "pendents": 4
+  "pendents": 1
  },
- "pendents": 4,
+ "pendents": 1,
  "documents": [
   {
    "id": "RP-2026-5e1f3c",
@@ -274,6 +274,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2021-8a07ba",
+   "titol": "1 plaça de Secretari interventor",
+   "data": "2021-03-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1703070005_128323&idens=1703070005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2021-ced2a7",
+   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-02-15",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1703070005_123582&idens=1703070005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2020-917719",
+   "titol": "1 plaça de Secretari interventor — Convocatòria (DOGC 8303)",
+   "data": "2020-12-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=889755&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=889755&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2020-917719.md",
+   "pagines": 1,
+   "paraules": 219,
+   "sha256": "3772848adcfe5157",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11028450"
   }
  ]
 }
