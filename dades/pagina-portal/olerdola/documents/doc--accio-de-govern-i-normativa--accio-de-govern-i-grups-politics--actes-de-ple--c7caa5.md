@@ -1,0 +1,579 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c7caa5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08145"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/814580001/2019/8a2ddb2c-f160-46f1-9417-26b49985b79f/ACTA%20PLE%20ORD%2002122019.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/814580001/2019/8a2ddb2c-f160-46f1-9417-26b49985b79f/ACTA%20PLE%20ORD%2002122019.pdf"
+pagines: 60
+paraules: 4860
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 1 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 2 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 3 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 4 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 5 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 6 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 6 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 7 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 8 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 9 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 10 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 11 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 11 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 12 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 13 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 13 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 14 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 14 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 15 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 16 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 17 de 60 
+
+# 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 18 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 19 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 20 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 21 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 21 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 22 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 22 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 23 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 23 de 60 
+
+# 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 24 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 24 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 25 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 25 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 26 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 26 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 27 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 27 de 60 
+
+# 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 28 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 28 de 60 
+
+# 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 29 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 29 de 60 
+
+# 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 30 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 30 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 31 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 31 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 32 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 32 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 33 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 33 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 34 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 34 de 60 
+
+# 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 35 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 35 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 36 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 36 de 60 
+
+# 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 37 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 37 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 38 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 38 de 60 
+
+# 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 39 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 39 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 40 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 40 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 41 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 41 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 42 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 42 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 43 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 43 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 44 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 44 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 45 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 45 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 46 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 46 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 47 -->
+
+ÒRGAN ALCALDIA 
+
+REFERÈNCIA 1032-000030-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 47 de 60 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 48 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 48 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 49 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 49 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 50 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 50 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 51 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 51 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 52 -->
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 52 de 60 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 53 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 53 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 54 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 54 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 55 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 55 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 56 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 56 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 57 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 57 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 58 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 58 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 59 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 59 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
+<!-- pàgina 60 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 7466a7dd-34dc-4bfc-b774-05d1e17eacd6 Origen: Administració Identificador document original: ES_L01081000_2020_5834137 Data d'impressió: 01/06/2020 14:32:17 Pàgina 60 de 60 
+
+ÒRGAN REFERÈNCIA ALCALDIA 1032-000030-2019 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 06/02/2020 05:03 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:04 
+
+- 3.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 06/02/2020 11:05
+
