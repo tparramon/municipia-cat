@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 15,
+  "total": 20,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 134,
-  "ocr": 12,
-  "pendents": 2
+  "pagines": 145,
+  "ocr": 13,
+  "pendents": 1
  },
- "pendents": 2,
+ "pendents": 1,
  "documents": [
   {
    "id": "CVL-2025-c23a6d",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-ee13da",
+   "titol": "Conveni de col·laboració per a l'elaboració  d'un  pla  estratègic comarcal en l'àmbit del  desenvolupament  econòmic i d'ocupació, per tal de presentarse a la convocatòria 2016 del Departament de Treball, Afers Socials i Família.",
+   "data": "2016-09-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0245/2016_11_0245_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0245/2016_11_0245_0.pdf",
+   "fitxer": "documents/CVL-2016-ee13da.md",
+   "pagines": 11,
+   "paraules": 3930,
+   "sha256": "be54c9bc0dfc3073",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
    "motor": "3",
    "fitxa": null
   }

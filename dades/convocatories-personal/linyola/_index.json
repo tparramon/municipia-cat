@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 11,
+  "total": 12,
   "amb_text": 2,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 2,
   "ocr": 0,
-  "pendents": 21
+  "pendents": 20
  },
- "pendents": 21,
+ "pendents": 20,
  "documents": [
   {
    "id": "CP-2026-e3bcba",
@@ -236,6 +236,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16840016"
+  },
+  {
+   "id": "CP-2024-8454ea",
+   "titol": "1 plaça de Peó de la brigada municipal — Resolució de la convocatòria — Nomenament (TA 0)",
+   "data": "2024-03-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=483589&idens=2512290004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
