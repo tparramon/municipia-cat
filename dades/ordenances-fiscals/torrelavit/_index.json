@@ -1,0 +1,446 @@
+{
+ "municipi": {
+  "ine": "08287",
+  "nom": "Torrelavit",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.torrelavit.cat",
+  "slug_portal": "torrelavit"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torrelavit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 140,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-ebf5c4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3693771",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693771",
+   "fitxer": "documents/OF-2024-ebf5c4.md",
+   "pagines": 3,
+   "paraules": 912,
+   "sha256": "f2bbfd0f06050cd7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365280",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-73d87d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3713835",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713835",
+   "fitxer": "documents/OF-2024-73d87d.md",
+   "pagines": 45,
+   "paraules": 12256,
+   "sha256": "38f543df7c204d75",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (45 pàgines). S'ha transcrit el que fa referència a Torrelavit (pàg. 1–45); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–45",
+   "pagines_text": 45,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365280",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-56fd74",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 21, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2025-02-28",
+   "url": "http://bop.diba.cat/anunci/3737558",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3737558",
+   "fitxer": "documents/OF-2025-56fd74.md",
+   "pagines": 11,
+   "paraules": 3210,
+   "sha256": "ffdda9755db54ae3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365280",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-04a838",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 21, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2025-04-23",
+   "url": "http://bop.diba.cat/anunci/3758803",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3758803",
+   "fitxer": "documents/OF-2025-04a838.md",
+   "pagines": 9,
+   "paraules": 2689,
+   "sha256": "70a8204405f8d0f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18365280",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3f04da",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 15, taxa per la prestació de serveis en la piscina municipal i en les instal·lacions esportives (BOPB 0)",
+   "data": "2025-10-08",
+   "url": "http://bop.diba.cat/anunci/3822251",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3822251",
+   "fitxer": "documents/OF-2025-3f04da.md",
+   "pagines": 8,
+   "paraules": 1803,
+   "sha256": "aab4f6cffee00a98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20390617",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per la prestació de serveis en la piscina municipal i en les instal·lacions esportives",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a7b7d3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "data": "2025-10-10",
+   "url": "http://bop.diba.cat/anunci/3827895",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3827895",
+   "fitxer": "documents/OF-2025-a7b7d3.md",
+   "pagines": 28,
+   "paraules": 8064,
+   "sha256": "8d4c093d845174fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20390617",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c0b569",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 15, taxa per la prestació de serveis en la piscina municipal i en les instal·lacions esportives (BOPB 0)",
+   "data": "2025-11-26",
+   "url": "http://bop.diba.cat/anunci/3863295",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3863295",
+   "fitxer": "documents/OF-2025-c0b569.md",
+   "pagines": 6,
+   "paraules": 1352,
+   "sha256": "35e2417d53e6830a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20390617",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per la prestació de serveis en la piscina municipal i en les instal·lacions esportives",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9ea094",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "data": "2025-11-26",
+   "url": "http://bop.diba.cat/anunci/3864608",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3864608",
+   "fitxer": "documents/OF-2025-9ea094.md",
+   "pagines": 27,
+   "paraules": 7694,
+   "sha256": "e774d5d6c427aa9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20390617",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-209833",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-10-30",
+   "url": "http://bop.diba.cat/anunci/4008669",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008669",
+   "fitxer": "documents/OF-2026-209833.md",
+   "pagines": 3,
+   "paraules": 844,
+   "sha256": "071e5644a503aeaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22413846",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
