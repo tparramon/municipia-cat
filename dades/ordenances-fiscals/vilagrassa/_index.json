@@ -1,0 +1,427 @@
+{
+ "municipi": {
+  "ine": "25244",
+  "nom": "Vilagrassa",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.vilagrassa.cat",
+  "slug_portal": "vilagrassa"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vilagrassa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 23,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-a0a2be",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes (12 i 14) (BOPL 214)",
+   "data": "2024-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421408868.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421408868.pdf",
+   "fitxer": "documents/OF-2024-a0a2be.md",
+   "pagines": 1,
+   "paraules": 325,
+   "sha256": "c25a1898849450fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18367044",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (12 i 14)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8e2a97",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes (12 i 14) (BOPL 246)",
+   "data": "2024-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010737.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010737.pdf",
+   "fitxer": "documents/OF-2024-8e2a97.md",
+   "pagines": 3,
+   "paraules": 1412,
+   "sha256": "6521230b5c9cb426",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18367044",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (12 i 14)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2025-eca472",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 14, taxes per la prestació del servei de gestió de residus municipals (BOPL 204)",
+   "data": "2025-10-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/204/202520408695.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/204/202520408695.pdf",
+   "fitxer": "documents/OF-2025-eca472.md",
+   "pagines": 1,
+   "paraules": 305,
+   "sha256": "d502865462dd9b93",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498922",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 204
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a6c140",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 14, taxes per la prestació del servei de gestió de residus municipals (BOPL 241)",
+   "data": "2025-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/241/2025241010485.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/241/2025241010485.pdf",
+   "fitxer": "documents/OF-2025-a6c140.md",
+   "pagines": 10,
+   "paraules": 4639,
+   "sha256": "202ff229b7b4e915",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498922",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 241
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a8cf25",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa de clavegueram i OF núm. 24, taxa pel subministrament d'aigua, gas, electricitat (BOPL 25)",
+   "data": "2026-02-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/25/2026250923.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/25/2026250923.pdf",
+   "fitxer": "documents/OF-2026-a8cf25.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "f0dc2000e0864b1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498922",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "13"
+     ],
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa de clavegueram i OF núm. 24, taxa pel subministrament d'aigua, gas, electricitat",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 25
+    }
+   }
+  },
+  {
+   "id": "OF-2026-bd28e3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 13, taxa de clavegueram i OF núm. 24, taxa pel subministrament d'aigua, gas, electricitat (BOPL 60)",
+   "data": "2026-03-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/60/20266002209.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/60/20266002209.pdf",
+   "fitxer": "documents/OF-2026-bd28e3.md",
+   "pagines": 3,
+   "paraules": 1602,
+   "sha256": "79c7b42b3ec0db8b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498922",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "13"
+     ],
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa de clavegueram i OF núm. 24, taxa pel subministrament d'aigua, gas, electricitat",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 60
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fec5d9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 19, preu públic, servei de recàrrega de vehicles elèctrics i/o híbrids a l'estació municipal de càrrega lenta (BOPL 105)",
+   "data": "2026-06-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/105/202610504597.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/105/202610504597.pdf",
+   "fitxer": "documents/OF-2026-fec5d9.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "73a4b2e49883528d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498922",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 19, preu públic, servei de recàrrega de vehicles elèctrics i/o híbrids a l'estació municipal de càrrega lenta",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 105
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e2d70f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 19, preu públic, servei de recàrrega de vehicles elèctrics i/o híbrids a l'estació municipal de càrrega lenta (BOPL 108)",
+   "data": "2026-06-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/108/202610804773.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/108/202610804773.pdf",
+   "fitxer": "documents/OF-2026-e2d70f.md",
+   "pagines": 2,
+   "paraules": 589,
+   "sha256": "423d1a0a6eb457f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498922",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, preu públic, servei de recàrrega de vehicles elèctrics i/o híbrids a l'estació municipal de càrrega lenta",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 108
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3815d2",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes i l'Ordenança de preus públics (BOPL 211)",
+   "data": "2026-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109211.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109211.pdf",
+   "fitxer": "documents/OF-2026-3815d2.md",
+   "pagines": 1,
+   "paraules": 406,
+   "sha256": "1b3cbece62f0b0db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22438011",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-AIGUA": [
+      "24"
+     ],
+     "TX-CEMENTIRI": [
+      "17"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes i l'Ordenança de preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
+  }
+ ]
+}

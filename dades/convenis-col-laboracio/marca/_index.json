@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43076",
+  "nom": "Marçà",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://marca.altanet.org",
+  "slug_portal": "marca"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/marca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 35,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2023-647b3c",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Marçà, per a la implantació del primer cicle de l'educació infantil a l'escola rural Anicet Villar - ZER Les Vinyes, amb codi 43001383.",
+   "data": "2023-05-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0789/2023_5_0789_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0789/2023_5_0789_0.pdf",
+   "fitxer": "documents/CVL-2023-647b3c.md",
+   "pagines": 5,
+   "paraules": 2257,
+   "sha256": "72d67f639c52071a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-0d1bda",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Marçà.",
+   "data": "2022-05-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3893/2022_11_3893_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3893/2022_11_3893_0.pdf",
+   "fitxer": "documents/CVL-2022-0d1bda.md",
+   "pagines": 11,
+   "paraules": 4752,
+   "sha256": "7cbc1dcfda7f9b4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-5b7bb9",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Priorat i l'Ajuntament de Marçà en matèria de serveis socials, altres programes relatius al benestar social i polítiques d'igualtat.",
+   "data": "2021-04-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4087/2021_11_4087_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4087/2021_11_4087_0.pdf",
+   "fitxer": null,
+   "pagines": 19,
+   "paraules": 0,
+   "sha256": "e82f7c407e6e1d63",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 19 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

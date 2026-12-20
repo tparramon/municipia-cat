@@ -1,0 +1,239 @@
+{
+ "municipi": {
+  "ine": "08178",
+  "nom": "Rajadell",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.rajadell.cat",
+  "slug_portal": "rajadell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/rajadell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2026,
+   2027
+  ],
+  "pagines": 26,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-a55bae",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles tracció mecànica i OF núm. 28, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2025-10-24",
+   "url": "http://bop.diba.cat/anunci/3840991",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3840991",
+   "fitxer": "documents/OF-2025-a55bae.md",
+   "pagines": 1,
+   "paraules": 346,
+   "sha256": "a6bbd5a3b8135998",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489963",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles tracció mecànica i OF núm. 28, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-31507e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles tracció mecànica i OF núm. 28, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3877857",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877857",
+   "fitxer": "documents/OF-2025-31507e.md",
+   "pagines": 17,
+   "paraules": 7136,
+   "sha256": "8ae75566b79c14a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489963",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles tracció mecànica i OF núm. 28, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-628013",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 29, taxa per les visites al Museu de Rajadell (BOPB 0)",
+   "data": "2026-03-26",
+   "url": "http://bop.diba.cat/anunci/3913582",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3913582",
+   "fitxer": "documents/OF-2026-628013.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "9bd56c648284a69c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489963",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 29, taxa per les visites al Museu de Rajadell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0e6b86",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 29, taxa per les visites al Museu de Rajadell (BOPB 0)",
+   "data": "2026-06-01",
+   "url": "http://bop.diba.cat/anunci/3947122",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3947122",
+   "fitxer": "documents/OF-2026-0e6b86.md",
+   "pagines": 5,
+   "paraules": 1397,
+   "sha256": "f67368b5b7d1bfa7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489963",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 29, taxa per les visites al Museu de Rajadell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2a4027",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (2, 20 i 29) (BOPB 0)",
+   "data": "2026-11-13",
+   "url": "http://bop.diba.cat/anunci/4015437",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4015437",
+   "fitxer": "documents/OF-2026-2a4027.md",
+   "pagines": 2,
+   "paraules": 410,
+   "sha256": "cc079d6ebdd8330a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22489305",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (2, 20 i 29)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
