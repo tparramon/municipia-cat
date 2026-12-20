@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 9,
   "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 504,
+  "pagines": 444,
   "ocr": 0,
-  "pendents": 150
+  "pendents": 151
  },
- "pendents": 150,
+ "pendents": 151,
  "documents": [
   {
    "id": "AP-2026-57f332",
@@ -117,25 +117,6 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 67 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 0,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "AP-2025-81d973",
-   "titol": "Acta del Ple ordinària del 14 de juliol de 2025",
-   "data": "2025-07-14",
-   "url": "https://media.seu-e.cat/acteca/4306400000/2025/625c71b2-8233-4c57-80a9-51b83c2f4af2/20251230162459.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/4306400000/2025/625c71b2-8233-4c57-80a9-51b83c2f4af2/20251230162459.pdf",
-   "fitxer": null,
-   "pagines": 60,
-   "paraules": 0,
-   "sha256": "a4e2f3074077ee96",
-   "extraccio": "text-natiu",
-   "estat": "pendent-ocr",
-   "error": "Passada ràpida: 60 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

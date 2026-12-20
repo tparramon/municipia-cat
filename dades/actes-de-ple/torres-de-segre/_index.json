@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 122,
+  "pagines": 143,
   "ocr": 0,
-  "pendents": 123
+  "pendents": 121
  },
- "pendents": 123,
+ "pendents": 121,
  "documents": [
   {
    "id": "AP-2023-4deec6",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-80bace",
+   "titol": "Acta del Ple ordinària del 29 de desembre de 2022",
+   "data": "2022-12-29",
+   "url": "https://media.seu-e.cat/acteca/2523260009/2022/96e38d01-8e1e-4764-983e-c4a8cc4102db/Acta%208-2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2523260009/2022/96e38d01-8e1e-4764-983e-c4a8cc4102db/Acta%208-2022.pdf",
+   "fitxer": "documents/AP-2022-80bace.md",
+   "pagines": 13,
+   "paraules": 5105,
+   "sha256": "102e4cc693ebe2f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-fd244e",
+   "titol": "Acta del Ple ordinària del 21 de novembre de 2022",
+   "data": "2022-11-21",
+   "url": "https://media.seu-e.cat/acteca/2523260009/2022/8e332ed3-822c-4c04-b5a1-cad22567493d/ACTA%20PLE%2007_2022%20DE%2021.11.2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2523260009/2022/8e332ed3-822c-4c04-b5a1-cad22567493d/ACTA%20PLE%2007_2022%20DE%2021.11.2022.pdf",
+   "fitxer": "documents/AP-2022-fd244e.md",
+   "pagines": 8,
+   "paraules": 2479,
+   "sha256": "19859fcfe9f81a91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }

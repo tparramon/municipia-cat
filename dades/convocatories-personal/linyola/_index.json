@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 11,
+  "amb_text": 2,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 2,
   "ocr": 0,
-  "pendents": 22
+  "pendents": 21
  },
- "pendents": 22,
+ "pendents": 21,
  "documents": [
   {
    "id": "CP-2026-e3bcba",
@@ -217,6 +217,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16840034"
+  },
+  {
+   "id": "CP-2024-b3d8ac",
+   "titol": "1 plaça de Peó de la brigada municipal",
+   "data": "2024-03-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/49/20244901928.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/49/20244901928.pdf",
+   "fitxer": "documents/CP-2024-b3d8ac.md",
+   "pagines": 1,
+   "paraules": 187,
+   "sha256": "35b96235d00d7e6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16840016"
   }
  ]
 }

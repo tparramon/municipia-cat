@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 12,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 292,
+  "pagines": 342,
   "ocr": 0,
-  "pendents": 119
+  "pendents": 117
  },
- "pendents": 119,
+ "pendents": 117,
  "documents": [
   {
    "id": "AP-2026-7c7b15",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-ec06b7",
+   "titol": "Acta del Ple ordinària del 13 de març de 2025",
+   "data": "2025-03-13",
+   "url": "https://media.seu-e.cat/acteca/1718510007/2025/9293125c-0eb9-4593-ae3e-2c396c856880/ACTA_PLE_ORDINARI_13032025_SIGNADA.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1718510007/2025/9293125c-0eb9-4593-ae3e-2c396c856880/ACTA_PLE_ORDINARI_13032025_SIGNADA.pdf",
+   "fitxer": "documents/AP-2025-ec06b7.md",
+   "pagines": 37,
+   "paraules": 13766,
+   "sha256": "23531ca64abf65db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-d28b3e",
+   "titol": "Acta del Ple ordinària del 16 de gener de 2025",
+   "data": "2025-01-16",
+   "url": "https://media.seu-e.cat/acteca/1718510007/2025/947f38e5-9455-45f7-8499-2e45c8dfcc9f/ACTA_PLE_ORDINARI_16012025_SIGNADA.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1718510007/2025/947f38e5-9455-45f7-8499-2e45c8dfcc9f/ACTA_PLE_ORDINARI_16012025_SIGNADA.pdf",
+   "fitxer": "documents/AP-2025-d28b3e.md",
+   "pagines": 13,
+   "paraules": 5231,
+   "sha256": "a3bca1242116b92e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": null
   }
