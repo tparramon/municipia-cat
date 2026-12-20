@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/santmartidecentelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/santmartidecentelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "222",
+   "nom": "SANT MARTÍ DE CENTELLES",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 100,
-  "publicacions": 7,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "pagines": 163,
+  "publicacions": 15,
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -464,6 +470,287 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-535e1d",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-535e1d.md",
+   "pagines": 11,
+   "paraules": 7036,
+   "sha256": "535e1d8dd17cdad4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-597540",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-597540.md",
+   "pagines": 6,
+   "paraules": 3406,
+   "sha256": "59754045619944fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-f0bf41",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-f0bf41.md",
+   "pagines": 13,
+   "paraules": 6858,
+   "sha256": "f0bf412b62924b05",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-75c5ac",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-75c5ac.md",
+   "pagines": 6,
+   "paraules": 3791,
+   "sha256": "75c5ac57e7d65ee7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-0980f9",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 17,
+   "paraules": 0,
+   "sha256": "0980f902dc2e2ef1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 17 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-4f6450",
+   "titol": "Taxa per servei de clavegueram — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-4f6450.md",
+   "pagines": 3,
+   "paraules": 1294,
+   "sha256": "4f6450dc6dfc499f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "10"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-adec21",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "adec218d12385ee8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-18df09",
+   "titol": "Taxa per entrada de vehicles-guals — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "18df09cbcb298cdc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "222",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
    }
   }
  ]

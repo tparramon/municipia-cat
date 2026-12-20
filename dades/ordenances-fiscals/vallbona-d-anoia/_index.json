@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/vallbonadanoia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/vallbonadanoia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "292",
+   "nom": "VALLBONA D'ANOIA",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2020
+  }
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 114,
-  "publicacions": 22,
-  "publicacions_text": 22,
-  "amb_text": 22
+  "pagines": 180,
+  "publicacions": 32,
+  "publicacions_text": 31,
+  "amb_text": 31
  },
  "exercicis": [
   2025,
@@ -922,6 +928,369 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-e15299",
+   "titol": "Impost sobre béns immobles urbans — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-e15299.md",
+   "pagines": 11,
+   "paraules": 7014,
+   "sha256": "e15299230825b14e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-1e6f59",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-1e6f59.md",
+   "pagines": 7,
+   "paraules": 3590,
+   "sha256": "1e6f597040b3b411",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-d2a524",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-d2a524.md",
+   "pagines": 9,
+   "paraules": 6235,
+   "sha256": "d2a524b88174b268",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-ebb4e9",
+   "titol": "Impost sobre construccions, instal.lacions i obres — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 4198,
+   "sha256": "ebb4e91999d3b816",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-0ae0c0",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-0ae0c0.md",
+   "pagines": 8,
+   "paraules": 3851,
+   "sha256": "0ae0c0d16de91c2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "16"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-d7f78b",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-d7f78b.md",
+   "pagines": 6,
+   "paraules": 2657,
+   "sha256": "d7f78bf2ef23977c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-3241e4",
+   "titol": "Taxa per servei de clavegueram — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-3241e4.md",
+   "pagines": 3,
+   "paraules": 1011,
+   "sha256": "3241e49825ebb74c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "15"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-4ddfba",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-4ddfba.md",
+   "pagines": 3,
+   "paraules": 819,
+   "sha256": "4ddfba605398516f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-3c24c8",
+   "titol": "Taxa per entrada de vehicles-guals — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-3c24c8.md",
+   "pagines": 5,
+   "paraules": 1673,
+   "sha256": "3c24c8a98629c22e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "7"
+     ]
+    },
+    "exercici": 2020
+   }
+  },
+  {
+   "id": "OF-ORGT-2020-9e6336",
+   "titol": "Taxa per aprofitaments especials — Ordenances fiscals 2020",
+   "data": "2020-01-01",
+   "any": 2020,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2020-9e6336.md",
+   "pagines": 5,
+   "paraules": 2330,
+   "sha256": "9e6336428bc9b25c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "292",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2020
    }
   }
  ]
