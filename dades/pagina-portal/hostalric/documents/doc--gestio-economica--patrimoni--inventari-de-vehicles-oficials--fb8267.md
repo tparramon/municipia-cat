@@ -1,0 +1,32 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--fb8267"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+municipi: "17083"
+titol: "Inventari de vehicles de l'Ajuntament"
+url: "https://www.seu-e.cat/documents/7738142/13200925/INVENTARI+VEHICLES+2021/618d52fd-1efb-415d-b004-5a7da8d0bade"
+data: "2021"
+pdf: "https://www.seu-e.cat/documents/7738142/13200925/INVENTARI+VEHICLES+2021/618d52fd-1efb-415d-b004-5a7da8d0bade"
+pagines: 1
+paraules: 86
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**TIPUS DE VEHICLE**|**MARCA**|**MODEL**|**ANY ADQUISICIÓ**|**DEPARTAMENT**|
+|---|---|---|---|---|
+|TURISME|DACIA|DUSTER||POLICIA LOCAL|
+|TURISME|DACIA|DUSTER||POLICIA LOCAL|
+|QUAD|YAMAHA|KODIAK||POLICIA LOCAL|
+|MOTOCICLETA|HONDA|SH 125CC||POLICIA LOCAL|
+|CAMIONET|DFSK|ESC C31|2017|BRIGADA MUNICIPAL|
+|FURGONETA|FORD|TRANSIT CONNECT|2006|BRIGADA MUNICIPAL|
+|FURGONETA|FORD|TRANSIT CONNECT|2006|BRIGADA MUNICIPAL|
+|FURGONETA|NISSAN|E-NV200|2019|BRIGADA MUNICIPAL|
+|FURGONETA|NISSAN|KUBISTAR|EMBARGAMENT ?|BRIGADA MUNICIPAL|
+|CAMIONET|NISSAN|CABSTAR 3513|2008|BRIGADA MUNICIPAL|
+|FURGONETA|MERCEDES|SPRINTER|2019 ?|BRIGADA MUNICIPAL|
+|MAQUINA ESCOMBRAR|HAKO|CITYMASTER 1600|2021|BRIGADA MUNICIPAL|
+
