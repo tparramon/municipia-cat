@@ -1,0 +1,553 @@
+{
+ "municipi": {
+  "ine": "08245",
+  "nom": "Santa Coloma de Gramenet",
+  "comarca": "Barcelonès",
+  "provincia": "Barcelona",
+  "web": "https://www.gramenet.cat/challenge",
+  "slug_portal": "santacolomadegramenet"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santacolomadegramenet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 60,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-f126cc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-18",
+   "url": "http://bop.diba.cat/anunci/3686240",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3686240",
+   "fitxer": "documents/OF-2024-f126cc.md",
+   "pagines": 1,
+   "paraules": 236,
+   "sha256": "d908bd36189958e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255080",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-daf71a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 22, taxa per la prestació del servei de recollida de residus municipals d'origen domèstic (BOPB 0)",
+   "data": "2024-10-30",
+   "url": "http://bop.diba.cat/anunci/3691170",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691170",
+   "fitxer": "documents/OF-2024-daf71a.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "020cd633ffc77099",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255080",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per la prestació del servei de recollida de residus municipals d'origen domèstic",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-11d8dc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3713045",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713045",
+   "fitxer": "documents/OF-2024-11d8dc.md",
+   "pagines": 252,
+   "paraules": 6980,
+   "sha256": "2a2d5f40323dba12",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (252 pàgines). S'ha transcrit el que fa referència a Santa Coloma de Gramenet (pàg. 1–2, 26–27, 33–34, 93–94, 181–184, 214–215, 227–232, 242–243); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 26–27, 33–34, 93–94, 181–184, 214–215, 227–232, 242–243",
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255080",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ],
+     "TX-GRUA": [
+      "11"
+     ],
+     "TX-ESTACIONAMENT": [
+      "6",
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3e7c13",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos 4 sobre taxes 1 sobre preus públics (BOPB 0)",
+   "data": "2025-10-23",
+   "url": "http://bop.diba.cat/anunci/3839956",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3839956",
+   "fitxer": "documents/OF-2025-3e7c13.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "3ec4c059ad74b18e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos 4 sobre taxes 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b6efbf",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa per ocupació i aprofitament de la via pública (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3845480",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3845480",
+   "fitxer": "documents/OF-2025-b6efbf.md",
+   "pagines": 1,
+   "paraules": 270,
+   "sha256": "546d47b61a3473f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per ocupació i aprofitament de la via pública",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-36dd97",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos 4 sobre taxes 1 sobre preus públics (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3877991",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877991",
+   "fitxer": "documents/OF-2025-36dd97.md",
+   "pagines": 257,
+   "paraules": 6622,
+   "sha256": "0ee44c35e681dd5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (257 pàgines). S'ha transcrit el que fa referència a Santa Coloma de Gramenet (pàg. 1–2, 26–27, 33–34, 96–97, 118–119, 184–187, 218–219, 233–236, 247–248); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 26–27, 33–34, 96–97, 118–119, 184–187, 218–219, 233–236, 247–248",
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos 4 sobre taxes 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a6453d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 2, preus públics, Escola Municipal de Música (BOPB 0)",
+   "data": "2026-05-29",
+   "url": "http://bop.diba.cat/anunci/3949164",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3949164",
+   "fitxer": "documents/OF-2026-a6453d.md",
+   "pagines": 1,
+   "paraules": 319,
+   "sha256": "cc288faf42bb632b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "2"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, preus públics, Escola Municipal de Música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c7ff6a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 2, preus públics, Escola Municipal de Música (DOGC 9677)",
+   "data": "2026-06-02",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045796&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045796&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-c7ff6a.md",
+   "pagines": 1,
+   "paraules": 322,
+   "sha256": "77fcd986dc21bf0e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "2"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, preus públics, Escola Municipal de Música",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9677
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f4e927",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 2, preus públics, Escola Municipal de Música (BOPB 0)",
+   "data": "2026-07-29",
+   "url": "http://bop.diba.cat/anunci/3974357",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3974357",
+   "fitxer": "documents/OF-2026-f4e927.md",
+   "pagines": 7,
+   "paraules": 2392,
+   "sha256": "d483f80fb8ba4018",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "2"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, preus públics, Escola Municipal de Música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-58ff36",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 2, preus públics, Escola Municipal de Música (DOGC 9723)",
+   "data": "2026-08-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1051961&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1051961&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-58ff36.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "611df4a3210530ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "2"
+     ]
+    },
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9723
+    }
+   }
+  },
+  {
+   "id": "OF-2026-92eae6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, venda de les figures de goma que reprodueixen el gegant Genís (BOPB 0)",
+   "data": "2026-09-07",
+   "url": "http://bop.diba.cat/anunci/3987156",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3987156",
+   "fitxer": "documents/OF-2026-92eae6.md",
+   "pagines": 1,
+   "paraules": 292,
+   "sha256": "9f25a0ecaaad0d33",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482532",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic, venda de les figures de goma que reprodueixen el gegant Genís",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-18dc7b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Ordenances fiscals i preus públics (BOPB 0)",
+   "data": "2026-10-28",
+   "url": "http://bop.diba.cat/anunci/4007678",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007678",
+   "fitxer": "documents/OF-2026-18dc7b.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "23ca764456be300c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398633",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenances fiscals i preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

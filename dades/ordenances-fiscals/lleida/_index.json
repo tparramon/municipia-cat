@@ -1,0 +1,837 @@
+{
+ "municipi": {
+  "ine": "25120",
+  "nom": "Lleida",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.paeria.cat",
+  "slug_portal": "lleida"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lleida/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 376,
+  "publicacions": 14,
+  "publicacions_text": 14,
+  "amb_text": 14
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-227c02",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 16 sobre taxes i 4 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPL 204)",
+   "data": "2024-10-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/204/202420408491.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/204/202420408491.pdf",
+   "fitxer": "documents/OF-2024-227c02.md",
+   "pagines": 2,
+   "paraules": 634,
+   "sha256": "7685fff6cacd2f16",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18286050",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IVTM": [
+      "1.03"
+     ],
+     "ICIO": [
+      "1.04"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "TX-RESIDUS": [
+      "2.05"
+     ],
+     "TX-CEMENTIRI": [
+      "2.07"
+     ],
+     "TX-ACTIVITATS": [
+      "2.03",
+      "2.04"
+     ],
+     "TX-GRUA": [
+      "2.08"
+     ],
+     "TX-PUBLICITAT": [
+      "2.03"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.15"
+     ],
+     "TX-ANIMALS": [
+      "2.13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.05"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 16 sobre taxes i 4 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 204
+    }
+   }
+  },
+  {
+   "id": "OF-2024-db60ff",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 16 sobre taxes i 4 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249011001.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249011001.pdf",
+   "fitxer": "documents/OF-2024-db60ff.md",
+   "pagines": 178,
+   "paraules": 66872,
+   "sha256": "f968d0840c550e24",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 178,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18286050",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01",
+      "1.1"
+     ],
+     "IVTM": [
+      "1.03",
+      "1.3"
+     ],
+     "ICIO": [
+      "1.04",
+      "1.4"
+     ],
+     "IIVTNU": [
+      "1.05",
+      "1.5"
+     ],
+     "TX-RESIDUS": [
+      "2.05",
+      "2.5",
+      "4.2"
+     ],
+     "TX-CEMENTIRI": [
+      "2.07",
+      "2.7"
+     ],
+     "TX-ACTIVITATS": [
+      "2.03",
+      "2.04",
+      "2.3",
+      "2.4"
+     ],
+     "TX-GRUA": [
+      "2.08",
+      "2.8"
+     ],
+     "TX-PUBLICITAT": [
+      "2.03",
+      "2.3"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.15"
+     ],
+     "TX-ANIMALS": [
+      "2.13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.05",
+      "3.5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 16 sobre taxes i 4 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bf4a82",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 30/12/2024 (BOPL 1)",
+   "data": "2025-01-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/1/20251011149.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/1/20251011149.pdf",
+   "fitxer": "documents/OF-2025-bf4a82.md",
+   "pagines": 1,
+   "paraules": 95,
+   "sha256": "bc1c8048af76b0f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18286050",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 30/12/2024",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 1
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2444c7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques i aparcaments soterrats municipals i OF núm. 4.7, preu públic del servei de recàrrega de vehicles elèctrics en estacions de recàrrega de titularitat municipal (BOPL 23)",
+   "data": "2025-02-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/23/2025230891.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/23/2025230891.pdf",
+   "fitxer": "documents/OF-2025-2444c7.md",
+   "pagines": 1,
+   "paraules": 414,
+   "sha256": "a37282b248de3f8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18286050",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "2.15"
+     ],
+     "PP-EQUIPAMENTS": [
+      "4.7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques i aparcaments soterrats municipals i OF núm. 4.7, preu públic del servei de recàrrega de vehicles elèctrics en estacions de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 23
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a970c5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2.15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques i aparcaments soterrats municipals i OF núm. 4.7, preu públic del servei de recàrrega de vehicles elèctrics en estacions de recàrrega de titularitat municipal (BOPL 60)",
+   "data": "2025-03-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/60/20256002506.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/60/20256002506.pdf",
+   "fitxer": "documents/OF-2025-a970c5.md",
+   "pagines": 10,
+   "paraules": 3762,
+   "sha256": "11c353fa8c2fa7b9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18286050",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "2.15"
+     ],
+     "PP-EQUIPAMENTS": [
+      "4.7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques i aparcaments soterrats municipals i OF núm. 4.7, preu públic del servei de recàrrega de vehicles elèctrics en estacions de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 60
+    }
+   }
+  },
+  {
+   "id": "OF-2025-130aee",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.5, taxa per a la recollida, transport i tractaments de residus domiciliària i assimilats (BOPL 63)",
+   "data": "2025-04-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/63/20256302634.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/63/20256302634.pdf",
+   "fitxer": "documents/OF-2025-130aee.md",
+   "pagines": 1,
+   "paraules": 324,
+   "sha256": "7b9af60854286188",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18286050",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2.5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.5, taxa per a la recollida, transport i tractaments de residus domiciliària i assimilats",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 63
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a8b645",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 2.5, taxa per a la recollida, transport i tractaments de residus domiciliària i assimilats (BOPL 107)",
+   "data": "2025-06-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/107/202510704739.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/107/202510704739.pdf",
+   "fitxer": "documents/OF-2025-a8b645.md",
+   "pagines": 10,
+   "paraules": 4414,
+   "sha256": "2d5bc9fb298f9698",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18286050",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESTACIONAMENT",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2.5"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.15"
+     ],
+     "PP-EQUIPAMENTS": [
+      "4.7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 2.5, taxa per a la recollida, transport i tractaments de residus domiciliària i assimilats",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 107
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c121ef",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 16 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPL 200)",
+   "data": "2025-10-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/200/202520008526.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/200/202520008526.pdf",
+   "fitxer": "documents/OF-2025-c121ef.md",
+   "pagines": 2,
+   "paraules": 663,
+   "sha256": "bc5858eebad97004",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467120",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IVTM": [
+      "1.03"
+     ],
+     "TX-RESIDUS": [
+      "2.05"
+     ],
+     "TX-CEMENTIRI": [
+      "2.07"
+     ],
+     "TX-ACTIVITATS": [
+      "2.03",
+      "2.04"
+     ],
+     "TX-GUALS": [
+      "3.02"
+     ],
+     "TX-PARADES": [
+      "2.09"
+     ],
+     "TX-GRUA": [
+      "2.08"
+     ],
+     "TX-PUBLICITAT": [
+      "2.03"
+     ],
+     "TX-ANIMALS": [
+      "2.13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.05"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 16 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 200
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3858c3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 2.6, taxa per clavegueres (BOPL 210)",
+   "data": "2025-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521009007.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521009007.pdf",
+   "fitxer": "documents/OF-2025-3858c3.md",
+   "pagines": 1,
+   "paraules": 317,
+   "sha256": "8abfcdb861bb2f2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467120",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "2.6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.6, taxa per clavegueres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0cdc6e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 16 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010947.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010947.pdf",
+   "fitxer": "documents/OF-2025-0cdc6e.md",
+   "pagines": 164,
+   "paraules": 51327,
+   "sha256": "e2d8d98380514e8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 164,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467120",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01",
+      "1.1"
+     ],
+     "IVTM": [
+      "1.03",
+      "1.3"
+     ],
+     "TX-RESIDUS": [
+      "2.05",
+      "2.5",
+      "4.2"
+     ],
+     "TX-CEMENTIRI": [
+      "2.07",
+      "2.7"
+     ],
+     "TX-ACTIVITATS": [
+      "2.03",
+      "2.04",
+      "2.3",
+      "2.4"
+     ],
+     "TX-GUALS": [
+      "3.02",
+      "3.2"
+     ],
+     "TX-PARADES": [
+      "2.09",
+      "2.9"
+     ],
+     "TX-GRUA": [
+      "2.08",
+      "2.8"
+     ],
+     "TX-PUBLICITAT": [
+      "2.03",
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "2.13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.05",
+      "3.5",
+      "4.3"
+     ],
+     "PP-EQUIPAMENTS": [
+      "4.7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 16 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-68b052",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 2.6, taxa per clavegueres (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010948.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010948.pdf",
+   "fitxer": "documents/OF-2025-68b052.md",
+   "pagines": 2,
+   "paraules": 352,
+   "sha256": "b68f693b7c40455f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467120",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "2.6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.6, taxa per clavegueres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2026-bdd078",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1.1, impost sobre béns immobles (BOPL 42)",
+   "data": "2026-03-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/42/20264201547.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/42/20264201547.pdf",
+   "fitxer": "documents/OF-2026-bdd078.md",
+   "pagines": 1,
+   "paraules": 329,
+   "sha256": "a05c0cb09f52e063",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467120",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1.1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 42
+    }
+   }
+  },
+  {
+   "id": "OF-2026-24bc67",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1.1, impost sobre béns immobles (BOPL 77)",
+   "data": "2026-04-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/77/20267703099.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/77/20267703099.pdf",
+   "fitxer": "documents/OF-2026-24bc67.md",
+   "pagines": 1,
+   "paraules": 455,
+   "sha256": "117c71c486a6c24a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20467120",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1.1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 77
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0f92f3",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 8 ordenances fiscals sobre impostos, 1 sobre taxes i 2 sobre preus públics (BOPL 201)",
+   "data": "2026-10-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/201/202620108785.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/201/202620108785.pdf",
+   "fitxer": "documents/OF-2026-0f92f3.md",
+   "pagines": 2,
+   "paraules": 643,
+   "sha256": "f40957bac55dd513",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22360872",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "ICIO": [
+      "1.4"
+     ],
+     "IIVTNU": [
+      "1.5"
+     ],
+     "TX-RESIDUS": [
+      "2.5",
+      "4.2"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "8 ordenances fiscals sobre impostos, 1 sobre taxes i 2 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 201
+    }
+   }
+  }
+ ]
+}

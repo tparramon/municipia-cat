@@ -12,18 +12,24 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/castellardelriu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/castellardelriu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "049",
+   "nom": "CASTELLAR DEL RIU",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2022
+  }
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 1,
   "exercicis": [
    2027
   ],
-  "pagines": 1,
-  "publicacions": 1,
-  "publicacions_text": 1,
-  "amb_text": 1
+  "pagines": 58,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2027
@@ -63,6 +69,223 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-9f30b2",
+   "titol": "Impost sobre béns immobles urbans — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-9f30b2.md",
+   "pagines": 14,
+   "paraules": 6455,
+   "sha256": "9f30b2630bb59ed0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "049",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2022
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-c85bcf",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-c85bcf.md",
+   "pagines": 8,
+   "paraules": 3279,
+   "sha256": "c85bcf17733ddb15",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "049",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2022
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-1297b1",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-1297b1.md",
+   "pagines": 15,
+   "paraules": 6548,
+   "sha256": "1297b1cb58c5c0d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "049",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2022
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-2a8d3d",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-2a8d3d.md",
+   "pagines": 10,
+   "paraules": 4043,
+   "sha256": "2a8d3d2ddf75879a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "049",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2022
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-3f341b",
+   "titol": "Taxa per subministrament d'aigua — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-3f341b.md",
+   "pagines": 4,
+   "paraules": 1355,
+   "sha256": "3f341b4bd6ac6881",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "049",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "16"
+     ]
+    },
+    "exercici": 2022
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-fd1312",
+   "titol": "Taxa per aprofitaments especials: telecomunicacions — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-fd1312.md",
+   "pagines": 6,
+   "paraules": 2201,
+   "sha256": "fd1312c85514a7c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "049",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2022
    }
   }
  ]
