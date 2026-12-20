@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 96,
+  "pagines": 125,
   "ocr": 0,
-  "pendents": 23
+  "pendents": 21
  },
- "pendents": 23,
+ "pendents": 21,
  "documents": [
   {
    "id": "CVL-2025-eb7ade",
@@ -181,6 +181,25 @@
    "fitxa": null
   },
   {
+   "id": "CVL-2023-329858",
+   "titol": "Pròrroga del Conveni de col·laboració entre el Consell Comarcal del Bages i l'Ajuntament de Castellfollit del Boix per a la implantació a la comarca de la codificació comuna de les edificacions aïllades del Sistema d'Informació Geogràfica d'Emergències i Seguretat de Catalunya.",
+   "data": "2023-05-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0891/2023_11_0891_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0891/2023_11_0891_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 10,
+   "sha256": "12ea1677e554874b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CVL-2023-fd306b",
    "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Bages i l'Ajuntament de Castellfollit del Boix per a la coordinació, suport i prestació de diversos serveis de l'Àrea d'Atenció Social Especialitzada vinculats a la inclusió social, l'acollida i l'envelliment, per als anys 2023 al 2025.",
    "data": "2023-05-04",
@@ -196,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-cf3358",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Bages i l'Ajuntament de Castellfollit del Boix per a la coordinació, la prestació i el finançament dels Serveis Socials Bàsics i Polítiques d'Igualtat, 2022-2025.",
+   "data": "2023-05-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1590/2023_11_1590_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1590/2023_11_1590_0.pdf",
+   "fitxer": null,
+   "pagines": 26,
+   "paraules": 217,
+   "sha256": "1baafecb76ce5109",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 26 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
    "motor": "3",
    "fitxa": null
   },

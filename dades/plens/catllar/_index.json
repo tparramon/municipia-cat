@@ -10,19 +10,19 @@
  "font": {
   "plataforma": "seu-e",
   "tipus": "plens",
-  "origen": "taules"
+  "origen": "actes+taules"
  },
  "revisat": "2026-12-20",
  "resum": {
-  "sessions": 245,
-  "amb_documents": 205,
-  "documents": 210,
+  "sessions": 255,
+  "amb_documents": 215,
+  "documents": 220,
   "amb_ordre_del_dia": 52,
   "sense_data": 0,
   "data_no_plausible": 0,
   "anys": {
-   "2026": 19,
-   "2025": 24,
+   "2026": 25,
+   "2025": 28,
    "2024": 25,
    "2023": 28,
    "2022": 13,
@@ -141,7 +141,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 23.07.2026 (8)",
-     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ord.+23.07.2026+%288%29/1f0c0a32-4d60-4da0-9c49-04f5f8db9dbb"
+     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ord.+23.07.2026+%288%29/1f0c0a32-4d60-4da0-9c49-04f5f8db9dbb",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0b2f97",
+     "paraules": 21841
     }
    ],
    "hora_fi": "10:55",
@@ -214,7 +216,9 @@
    "documents": [
     {
      "titol": "Acte del Ple ext.02.07.2026 (6)",
-     "url": "https://seu-e.cat/documents/1121585/20975500/Acte+del+Ple+ext.02.07.2026+%286%29/35bc958a-d55e-49c8-833a-a713ae5dd279"
+     "url": "https://seu-e.cat/documents/1121585/20975500/Acte+del+Ple+ext.02.07.2026+%286%29/35bc958a-d55e-49c8-833a-a713ae5dd279",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b63144",
+     "paraules": 4617
     }
    ],
    "hora_fi": "10:48",
@@ -252,6 +256,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-07-02",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 2 de juliol de 2026",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2026/e6025313-b9d8-4daf-960a-41bac024e910/20260723_Acta_ACTA%20DEL%20PLE%202026-0004%20[Acta%20Ple%20extaodinari%2002.07.2026].pdf",
+     "id": "AP-2026-29eb64"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-07-02--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2026.06.04(5)",
    "data": "2026-06-04",
    "any": "2026",
@@ -262,7 +285,9 @@
    "documents": [
     {
      "titol": "Acte del ple ext.04.06.2026(5)",
-     "url": "https://seu-e.cat/documents/1121585/20975500/Acte+del+ple+ext.04.06.2026%285%29/c3f7ef6e-eca7-4640-a6d1-2b0cf137529a"
+     "url": "https://seu-e.cat/documents/1121585/20975500/Acte+del+ple+ext.04.06.2026%285%29/c3f7ef6e-eca7-4640-a6d1-2b0cf137529a",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3ba43d",
+     "paraules": 1277
     }
    ],
    "hora_fi": "09:29",
@@ -300,6 +325,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-06-04",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 4 de juny de 2026",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2026/d84ae8af-95ed-4743-ab56-cca18261ab13/20260723_Acta_ACTA%20DEL%20PLE%202026-0005%20[Acta%20Ple%20extraoridinari%2004.06.2026.].pdf",
+     "id": "AP-2026-9658e3"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-06-04--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2026.05.21 (4)",
    "data": "2026-05-21",
    "any": "2026",
@@ -310,7 +354,9 @@
    "documents": [
     {
      "titol": "Acta del ple ord. 21.05.2026 (4)",
-     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+ple+ord.+21.05.2026+%284%29/91703d9a-7d5c-48cc-b069-5cccc09a2787"
+     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+ple+ord.+21.05.2026+%284%29/91703d9a-7d5c-48cc-b069-5cccc09a2787",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9dc5f5",
+     "paraules": 20743
     }
    ],
    "hora_fi": "19:32",
@@ -348,6 +394,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-05-21",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de maig de 2026",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2026/8d209cce-319a-4702-8997-1ca1a1873c8c/20260723_Acta_ACTA%20DEL%20PLE%202026-0006%20[Acta%20Ple%20ordinari%2021.05.2026].pdf",
+     "id": "AP-2026-250f4e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-05-21--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2026.04.29 (3)",
    "data": "2026-04-29",
    "any": "2026",
@@ -358,7 +423,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ext. urg. 29.04.2026 (3)",
-     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ext.+urg.+29.04.2026+%283%29/1d1215fb-1b08-46af-81b1-def68efc78ad"
+     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ext.+urg.+29.04.2026+%283%29/1d1215fb-1b08-46af-81b1-def68efc78ad",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2801e1",
+     "paraules": 6657
     }
    ],
    "hora_fi": "08:48",
@@ -396,6 +463,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-04-29",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 29 de abril de 2026",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2026/a8c031a0-8182-4ef2-b318-f70903866f01/20260522_Acta_ACTA%20DEL%20PLE%202026-0002%20[Acta%20Ple%20extraordinari%20urgent%20de%2029.04.2026].pdf",
+     "id": "AP-2026-d8c46a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-04-29--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2026.03.19 (2)",
    "data": "2026-03-19",
    "any": "2026",
@@ -406,7 +492,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 19.03.2026 (2)",
-     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ord.+19.03.2026+%282%29/af1881a0-e872-4866-8038-9321c8622297"
+     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ord.+19.03.2026+%282%29/af1881a0-e872-4866-8038-9321c8622297",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2aaae5",
+     "paraules": 24346
     }
    ],
    "hora_fi": "19:55",
@@ -444,6 +532,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-03-19",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de març de 2026",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2026/28840ddb-ba4c-47bd-bd9a-77633cb3e948/20260522_Acta_ACTA%20DEL%20PLE%202026-0003%20[Acta%20Ple%20Ordinari%20de%2019.03.2026]%20(1).pdf",
+     "id": "AP-2026-e803c1"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-03-19--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2026.01.15 (1)",
    "data": "2026-01-15",
    "any": "2026",
@@ -454,7 +561,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 15.01.2026 (1)",
-     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ord.+15.01.2026+%281%29/845b1e9d-ad4c-4809-b048-8625cea11441"
+     "url": "https://seu-e.cat/documents/1121585/20975500/Acta+del+Ple+ord.+15.01.2026+%281%29/845b1e9d-ad4c-4809-b048-8625cea11441",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ccca73",
+     "paraules": 10673
     }
    ],
    "hora_fi": "19:28",
@@ -492,6 +601,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-01-15",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de gener de 2026",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2026/bd89d12e-1038-4843-90da-06761b789dd0/20260320_Acta_ACTA%20DEL%20PLE%202026-0001%20[Acta%20Ple%2015.01.2026]%20(1).pdf",
+     "id": "AP-2026-da0300"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-01-15--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2025.12.11 (12)",
    "data": "2025-12-11",
    "any": "2025",
@@ -502,7 +630,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ext. 11.12.2025 (12)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+11.12.2025+%2812%29/55524de6-f755-4f34-978f-28c98ed88aab"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+11.12.2025+%2812%29/55524de6-f755-4f34-978f-28c98ed88aab",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb709c",
+     "paraules": 138071
     }
    ],
    "hora_fi": "10:37",
@@ -540,6 +670,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2025-12-11",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de desembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2025/16e11300-7d74-4ebb-becb-fe433db8b451/20260116_Acta_ACTA%20DEL%20PLE%202025-0011%20[Acta%20Ple%20Extraordinari%2011.12.2025.].pdf",
+     "id": "AP-2025-e6d9ce"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-12-11--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2025.11.13 (11)",
    "data": "2025-11-13",
    "any": "2025",
@@ -550,7 +699,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 13.11.2025 (11)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+13.11.2025+%2811%29/9834f8a3-3287-4816-84fd-085129d6144e"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+13.11.2025+%2811%29/9834f8a3-3287-4816-84fd-085129d6144e",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--51ab6a",
+     "paraules": 146742
     }
    ],
    "hora_fi": "20:05",
@@ -588,6 +739,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2025-11-13",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 13 de novembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2025/6368db3d-eb65-48c3-b4ba-585c8baa0d41/20260116_Acta_ACTA%20DEL%20PLE%202025-0012%20[Acta%20Ple%20Ordinari%2013.11.2025.]%20(1).pdf",
+     "id": "AP-2025-012e9b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-11-13--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2025.10.04 (10)",
    "data": "2025-10-04",
    "any": "2025",
@@ -598,7 +768,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ext. 04.10.2025 (10)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+04.10.2025+%2810%29/3a3ed58f-5dad-40c7-b866-349600c9267f"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+04.10.2025+%2810%29/3a3ed58f-5dad-40c7-b866-349600c9267f",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1513e4",
+     "paraules": 1208
     }
    ],
    "hora_fi": "12:35",
@@ -636,6 +808,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2025-10-04",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 4 de octubre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2025/021c4528-31a0-4739-8744-bbb5a1ab005f/Acta%20del%20Ple%20ext.%2004.10.2025%20(10).pdf",
+     "id": "AP-2025-fe3c2a"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-10-04--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2025.10.01 (9)",
    "data": "2025-10-01",
    "any": "2025",
@@ -646,7 +837,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ext. 01.10.2025 (9)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+01.10.2025+%289%29/99faf159-0325-4bd1-aae8-7345ac4dcf57"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+01.10.2025+%289%29/99faf159-0325-4bd1-aae8-7345ac4dcf57",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d71a38",
+     "paraules": 471
     }
    ],
    "hora_fi": "13:30",
@@ -684,6 +877,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2025-10-01",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 1 de octubre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4304300000/2025/5ac7e650-8c1e-4f38-9f21-bf65d5097bdd/Acta%20del%20Ple%20ext.%2001.10.2025%20(9).pdf",
+     "id": "AP-2025-d469ec"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-10-01--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "AP2025.09.18 (8)",
    "data": "2025-09-18",
    "any": "2025",
@@ -694,7 +906,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 18.09.2025 (8)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+18.09.2025+%288%29/1af258cd-b3d5-4b6a-8b6c-6a11bd98110d"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+18.09.2025+%288%29/1af258cd-b3d5-4b6a-8b6c-6a11bd98110d",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b551b",
+     "paraules": 115594
     }
    ],
    "hora_fi": "10:29",
@@ -742,7 +956,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 10.07.2025 (7)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+10.07.2025+%287%29/45d2e53d-db8d-45b2-afd0-c9ddd198a222"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+10.07.2025+%287%29/45d2e53d-db8d-45b2-afd0-c9ddd198a222",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fdb2e3",
+     "paraules": 17348
     }
    ],
    "hora_fi": "11:25",
@@ -790,7 +1006,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord 8.5.2025 (6)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord+8.5.2025+%286%29/ee285e18-cbbe-4438-ab34-f6d4c8371a3a"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord+8.5.2025+%286%29/ee285e18-cbbe-4438-ab34-f6d4c8371a3a",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--72c1a6",
+     "paraules": 24840
     }
    ],
    "hora_fi": "20:23",
@@ -838,7 +1056,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ext. urg. 24.04.2025 (5)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+urg.+24.04.2025+%285%29/4484a9c8-4e9a-4d74-85bc-d36b14d981fb"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ext.+urg.+24.04.2025+%285%29/4484a9c8-4e9a-4d74-85bc-d36b14d981fb",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--80398f",
+     "paraules": 7456
     }
    ],
    "hora_fi": "18:34",
@@ -886,7 +1106,9 @@
    "documents": [
     {
      "titol": "Acta Ple ext. 03.04.2025 (4)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+Ple+ext.+03.04.2025+%284%29/296b5b2b-e939-49a1-8fca-f679de3beff3"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+Ple+ext.+03.04.2025+%284%29/296b5b2b-e939-49a1-8fca-f679de3beff3",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e50c09",
+     "paraules": 541
     }
    ],
    "hora_fi": "18:57",
@@ -934,7 +1156,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 13.03.2025 (3)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+13.03.2025+%283%29/a6755747-b30b-4df4-a9c4-bb01fc3e61c9"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+ord.+13.03.2025+%283%29/a6755747-b30b-4df4-a9c4-bb01fc3e61c9",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f4d1a7",
+     "paraules": 9974
     }
    ],
    "hora_fi": null,
@@ -982,7 +1206,9 @@
    "documents": [
     {
      "titol": "Acta del Ple Extr. 06.02.2025 (2)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+Extr.+06.02.2025+%282%29/7a04e3db-f3f2-4832-bb79-710cd2424b02"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+Extr.+06.02.2025+%282%29/7a04e3db-f3f2-4832-bb79-710cd2424b02",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e11338",
+     "paraules": 5135
     }
    ],
    "hora_fi": null,
@@ -1030,7 +1256,9 @@
    "documents": [
     {
      "titol": "Acta del Ple Ord. 09.01.2025 (1)",
-     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+Ord.+09.01.2025+%281%29/837613b9-7ee3-46ea-81d3-d77144d210d7"
+     "url": "https://seu-e.cat/documents/1121585/19078515/Acta+del+Ple+Ord.+09.01.2025+%281%29/837613b9-7ee3-46ea-81d3-d77144d210d7",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ff0f36",
+     "paraules": 13561
     }
    ],
    "hora_fi": null,
@@ -1078,7 +1306,9 @@
    "documents": [
     {
      "titol": "Acta del Ple Extr. 23.12.2024 (13)",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Extr.+23.12.2024+%2813%29/6146c06e-2eed-4fa4-a765-ac5bc2bde52a"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Extr.+23.12.2024+%2813%29/6146c06e-2eed-4fa4-a765-ac5bc2bde52a",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3387cf",
+     "paraules": 16127
     }
    ],
    "hora_fi": null,
@@ -1126,7 +1356,9 @@
    "documents": [
     {
      "titol": "Acta del Ple Ord. 14.11.2024 (12)",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Ord.+14.11.2024+%2812%29/f7ce83b3-466d-4cb4-8ba4-fa4f6ce96013"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Ord.+14.11.2024+%2812%29/f7ce83b3-466d-4cb4-8ba4-fa4f6ce96013",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--67572f",
+     "paraules": 11795
     }
    ],
    "hora_fi": null,
@@ -1151,7 +1383,9 @@
    "documents": [
     {
      "titol": "Acta del Ple Extr. 24.10.2024 (11)",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Extr.+24.10.2024+%2811%29/a043b201-b4b8-4f1f-8faf-82e0ea6dea51"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Extr.+24.10.2024+%2811%29/a043b201-b4b8-4f1f-8faf-82e0ea6dea51",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--531003",
+     "paraules": 1350
     }
    ],
    "hora_fi": "08:10",
@@ -1199,7 +1433,9 @@
    "documents": [
     {
      "titol": "Acta del Ple Ord. 12.09.2024 (10)",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Ord.+12.09.2024+%2810%29/4056ca4b-be29-419e-ac3e-663a4dc200d8"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Ord.+12.09.2024+%2810%29/4056ca4b-be29-419e-ac3e-663a4dc200d8",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9ce763",
+     "paraules": 135196
     }
    ],
    "hora_fi": "11:05",
@@ -1247,7 +1483,9 @@
    "documents": [
     {
      "titol": "Acta del Ple extr. 05.09.2024 (9)",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+extr.+05.09.2024+%289%29/d0018329-1efd-4026-a1ca-4afae44987e8"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+extr.+05.09.2024+%289%29/d0018329-1efd-4026-a1ca-4afae44987e8",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--617a51",
+     "paraules": 928
     }
    ],
    "hora_fi": "18:39",
@@ -1295,7 +1533,9 @@
    "documents": [
     {
      "titol": "Acta del Ple extr. 02.09.2024",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+extr.+02.09.2024/05505fa3-0e3f-45cb-ba98-80ea4e3b6d43"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+extr.+02.09.2024/05505fa3-0e3f-45cb-ba98-80ea4e3b6d43",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--063481",
+     "paraules": 420
     }
    ],
    "hora_fi": "12:18",
@@ -1343,7 +1583,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 11.07.2024 (7)",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+ord.+11.07.2024+%287%29/fb668adf-b208-4697-95f6-2d78b6af0056"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+ord.+11.07.2024+%287%29/fb668adf-b208-4697-95f6-2d78b6af0056",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--910001",
+     "paraules": 19692
     }
    ],
    "hora_fi": "11:00",
@@ -1391,7 +1633,9 @@
    "documents": [
     {
      "titol": "Acta del Ple 06.06.2024 (6)",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+06.06.2024+%286%29/d412cb2a-9ada-4201-bb91-6b04d0eab1ec"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+06.06.2024+%286%29/d412cb2a-9ada-4201-bb91-6b04d0eab1ec",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--147e50",
+     "paraules": 2003
     }
    ],
    "hora_fi": "08:31",
@@ -1439,7 +1683,9 @@
    "documents": [
     {
      "titol": "Acta del Ple Extr. 14.05.2024",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Extr.+14.05.2024/1ed3df50-644c-4b90-8309-d8a674800f78"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+Extr.+14.05.2024/1ed3df50-644c-4b90-8309-d8a674800f78",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db73ba",
+     "paraules": 2785
     }
    ],
    "hora_fi": "08:15",
@@ -1535,7 +1781,9 @@
    "documents": [
     {
      "titol": "Acta del Ple extr. 16.04.2024",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+extr.+16.04.2024/8e24d4a3-e2e1-434b-8fae-8782c21fa54d"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+extr.+16.04.2024/8e24d4a3-e2e1-434b-8fae-8782c21fa54d",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d52b85",
+     "paraules": 2744
     }
    ],
    "hora_fi": null,
@@ -1583,7 +1831,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 14.03.2024",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+ord.+14.03.2024/3dc02e6c-56ad-44bd-b61f-ef3ddf5ad3a8"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+ord.+14.03.2024/3dc02e6c-56ad-44bd-b61f-ef3ddf5ad3a8",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a7141b",
+     "paraules": 92012
     }
    ],
    "hora_fi": null,
@@ -1631,7 +1881,9 @@
    "documents": [
     {
      "titol": "Acta del Ple ord. 11.01.2024",
-     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+ord.+11.01.2024/399c349a-b074-47d7-a9cc-1ed48cc97cfe"
+     "url": "https://seu-e.cat/documents/1121585/17341716/Acta+del+Ple+ord.+11.01.2024/399c349a-b074-47d7-a9cc-1ed48cc97cfe",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d35378",
+     "paraules": 56496
     }
    ],
    "hora_fi": null,
@@ -1679,7 +1931,9 @@
    "documents": [
     {
      "titol": "AP2023.12.13",
-     "url": "https://seu-e.cat/documents/1121585/16521883/AP2023.12.13/6782b207-fd26-4fa9-80cd-e39ad791fcb6"
+     "url": "https://seu-e.cat/documents/1121585/16521883/AP2023.12.13/6782b207-fd26-4fa9-80cd-e39ad791fcb6",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7f2e19",
+     "paraules": 9901
     }
    ],
    "hora_fi": "08:20",
@@ -1727,7 +1981,9 @@
    "documents": [
     {
      "titol": "AP2023.11.09(13)",
-     "url": "https://seu-e.cat/documents/1121585/16521883/AP2023.11.09%2813%29/03b1d234-724e-4ae3-a69e-d16358ebeeb3"
+     "url": "https://seu-e.cat/documents/1121585/16521883/AP2023.11.09%2813%29/03b1d234-724e-4ae3-a69e-d16358ebeeb3",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--714973",
+     "paraules": 34713
     }
    ],
    "hora_fi": "20:12",
@@ -1775,7 +2031,9 @@
    "documents": [
     {
      "titol": "AP2023.10.27 (12)",
-     "url": "https://seu-e.cat/documents/1121585/16521883/AP2023.10.27+%2812%29/f7de9f5b-3144-44a9-8679-79746d33b6de"
+     "url": "https://seu-e.cat/documents/1121585/16521883/AP2023.10.27+%2812%29/f7de9f5b-3144-44a9-8679-79746d33b6de",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fec034",
+     "paraules": 2426
     }
    ],
    "hora_fi": "08:34",
@@ -1823,7 +2081,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.09.14 (11).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.09.14 (11).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.09.14 (11).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cf7bb7",
+     "paraules": 14233
     }
    ],
    "hora_fi": "10:18",
@@ -1871,7 +2131,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.07.13 (10).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.07.13 (10).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.07.13 (10).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--60900d",
+     "paraules": 5963
     }
    ],
    "hora_fi": "10:04",
@@ -1919,7 +2181,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.07.04 (9).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.07.04 (9).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.07.04 (9).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c8de42",
+     "paraules": 11706
     }
    ],
    "hora_fi": "09:35",
@@ -1967,7 +2231,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.27 (8).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.27 (8).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.27 (8).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a5c0f",
+     "paraules": 2549
     }
    ],
    "hora_fi": "09:15",
@@ -2015,7 +2281,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.17 (7).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.17 (7).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.17 (7).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ec2213",
+     "paraules": 1448
     }
    ],
    "hora_fi": "12:35",
@@ -2063,7 +2331,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.14 (6).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.14 (6).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.06.14 (6).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86d1a6",
+     "paraules": 811
     }
    ],
    "hora_fi": "14:45",
@@ -2111,7 +2381,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.05.11 (5).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.05.11 (5).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.05.11 (5).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e3e715",
+     "paraules": 39848
     }
    ],
    "hora_fi": "19:40",
@@ -2159,7 +2431,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.05.02 (4).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.05.02 (4).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.05.02 (4).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0a9bc7",
+     "paraules": 2848
     }
    ],
    "hora_fi": "08:45",
@@ -2211,7 +2485,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.04.13 (3).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.04.13 (3).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.04.13 (3).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb2e1d",
+     "paraules": 2753
     }
    ],
    "hora_fi": "19:07",
@@ -2263,7 +2539,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.03.09 (2).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.03.09 (2).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.03.09 (2).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad589a",
+     "paraules": 9901
     }
    ],
    "hora_fi": "19:50",
@@ -2306,7 +2584,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2023/AP2023.01.12 (1).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.01.12 (1).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2023/AP2023.01.12 (1).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--60864f",
+     "paraules": 4995
     }
    ],
    "hora_fi": "19:26",
@@ -2349,7 +2629,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.12.15 (10).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.12.15 (10).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.12.15 (10).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--de91ff",
+     "paraules": 6377
     }
    ],
    "hora_fi": "19:19",
@@ -2392,7 +2674,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.11.10 (9).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.11.10 (9).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.11.10 (9).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c90b80",
+     "paraules": 3852
     }
    ],
    "hora_fi": "20:10",
@@ -2435,7 +2719,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.09.15 (8).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.09.15 (8).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.09.15 (8).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--df3bb2",
+     "paraules": 2412
     }
    ],
    "data_fi": "2022-09-15",
@@ -2459,7 +2745,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.07.14 (7).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.07.14 (7).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.07.14 (7).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1366dc",
+     "paraules": 4686
     },
     {
      "titol": "Convocatòria Ple 14.07.2022",
@@ -2488,7 +2776,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.05.12 (4).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.05.12 (4).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.05.12 (4).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--752893",
+     "paraules": 18832
     }
    ],
    "hora_fi": "20:48",
@@ -2536,7 +2826,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.03.31 (3).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.03.31 (3).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.03.31 (3).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37a817",
+     "paraules": 7616
     }
    ],
    "hora_fi": "19:35",
@@ -2579,7 +2871,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.03.10 (2).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.03.10 (2).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.03.10 (2).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5db661",
+     "paraules": 21012
     }
    ],
    "hora_fi": "20:30",
@@ -2631,7 +2925,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2022/AP2022.01.13 (1).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.01.13 (1).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2022/AP2022.01.13 (1).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--68864b",
+     "paraules": 20022
     }
    ],
    "hora_fi": "20:00",
@@ -2656,7 +2952,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.12.09 (10).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.12.09 (10).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.12.09 (10).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--99d7f9",
+     "paraules": 9336
     }
    ],
    "hora_fi": "19:15",
@@ -2699,7 +2997,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.11.11 (9).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.11.11 (9).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.11.11 (9).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b1c004",
+     "paraules": 11101
     }
    ],
    "hora_fi": "20:17",
@@ -2742,7 +3042,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.09.13 (8).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.09.13 (8).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.09.13 (8).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8d43c",
+     "paraules": 17141
     }
    ],
    "hora_fi": "20:17",
@@ -2785,7 +3087,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.07.15 (7).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.07.15 (7).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.07.15 (7).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9b529e",
+     "paraules": 13957
     }
    ],
    "hora_fi": null,
@@ -2828,7 +3132,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.05.13 (6).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.05.13 (6).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.05.13 (6).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--addbad",
+     "paraules": 14377
     }
    ],
    "hora_fi": null,
@@ -2871,7 +3177,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.03.11 (5).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.03.11 (5).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.03.11 (5).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--79ea1b",
+     "paraules": 45832
     }
    ],
    "hora_fi": null,
@@ -2923,7 +3231,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.02.11 (4).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.02.11 (4).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.02.11 (4).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d3e346",
+     "paraules": 7722
     }
    ],
    "hora_fi": "19:35",
@@ -2971,7 +3281,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.01.20 (3).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.01.20 (3).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.01.20 (3).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d5c1f1",
+     "paraules": 2289
     }
    ],
    "hora_fi": "19:11",
@@ -3019,7 +3331,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2021/AP2021.01.14 (1).pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.01.14 (1).pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2021/AP2021.01.14 (1).pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a6c331",
+     "paraules": 27424
     }
    ],
    "hora_fi": "20:45",
@@ -3110,7 +3424,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.11.12.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.11.12.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.11.12.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--74b874",
+     "paraules": 30835
     }
    ],
    "hora_fi": "20:55",
@@ -3158,7 +3474,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.10.27.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.10.27.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.10.27.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c973b5",
+     "paraules": 10742
     }
    ],
    "hora_fi": "20:15",
@@ -3206,7 +3524,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.09.30.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.09.30.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.09.30.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1d8437",
+     "paraules": 2158
     }
    ],
    "hora_fi": "18:43",
@@ -3249,7 +3569,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.09.17.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.09.17.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.09.17.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f48703",
+     "paraules": 11782
     }
    ],
    "hora_fi": "21:22",
@@ -3292,7 +3614,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.07.09.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.07.09.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.07.09.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--de80d0",
+     "paraules": 7667
     }
    ],
    "hora_fi": "20:27",
@@ -3335,7 +3659,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.06.18.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.06.18.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.06.18.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--587df0",
+     "paraules": 3189
     }
    ],
    "hora_fi": "19:15",
@@ -3378,7 +3704,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.06.11.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.06.11.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.06.11.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59ae35",
+     "paraules": 6609
     }
    ],
    "hora_fi": "19:33",
@@ -3421,7 +3749,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP2020.05.14.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.05.14.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP2020.05.14.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e54e0e",
+     "paraules": 17558
     }
    ],
    "hora_fi": "19:26",
@@ -3464,7 +3794,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP12.03.2020.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP12.03.2020.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP12.03.2020.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ac54c4",
+     "paraules": 24448
     }
    ],
    "hora_fi": "19:50",
@@ -3507,7 +3839,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/APE20.02.2020.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/APE20.02.2020.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/APE20.02.2020.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27708c",
+     "paraules": 6096
     }
    ],
    "hora_fi": "19:30",
@@ -3550,7 +3884,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2020/AP16.01.2020.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2020/AP16.01.2020.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2020/AP16.01.2020.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--409a0d",
+     "paraules": 14122
     }
    ],
    "hora_fi": "19:57",
@@ -3593,7 +3929,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP23.12.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP23.12.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP23.12.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7d7ac6",
+     "paraules": 2035
     }
    ],
    "hora_fi": "19:10",
@@ -3636,7 +3974,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP14.11.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP14.11.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP14.11.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b1adf",
+     "paraules": 20296
     }
    ],
    "hora_fi": "20:03",
@@ -3679,7 +4019,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP17.10.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP17.10.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP17.10.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7c8460",
+     "paraules": 7847
     }
    ],
    "hora_fi": "20:45",
@@ -3722,7 +4064,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP16.10.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP16.10.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP16.10.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3ec828",
+     "paraules": 1882
     }
    ],
    "hora_fi": "19:16",
@@ -3765,7 +4109,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP12.09.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP12.09.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP12.09.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--902ba7",
+     "paraules": 6920
     }
    ],
    "hora_fi": "19:50",
@@ -3808,7 +4154,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP11.07.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP11.07.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP11.07.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2869ef",
+     "paraules": 6752
     }
    ],
    "hora_fi": "19:36",
@@ -3851,7 +4199,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP04.07.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP04.07.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP04.07.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4ab123",
+     "paraules": 10444
     }
    ],
    "hora_fi": "19:20",
@@ -3894,7 +4244,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP15.06.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP15.06.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP15.06.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f046e9",
+     "paraules": 5555
     }
    ],
    "hora_fi": "12:45",
@@ -3937,7 +4289,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP12.06.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP12.06.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP12.06.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d9639b",
+     "paraules": 1263
     }
    ],
    "hora_fi": "18:20",
@@ -3980,7 +4334,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP23.05.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP23.05.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP23.05.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--047120",
+     "paraules": 4247
     }
    ],
    "hora_fi": "17:30",
@@ -4023,7 +4379,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP09.05.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP09.05.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP09.05.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3a1164",
+     "paraules": 5340
     }
    ],
    "hora_fi": "18:23",
@@ -4066,7 +4424,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP30.04.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP30.04.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP30.04.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f74626",
+     "paraules": 1181
     }
    ],
    "hora_fi": "18:15",
@@ -4109,7 +4469,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP11.04.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP11.04.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP11.04.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b8e490",
+     "paraules": 9826
     }
    ],
    "hora_fi": "17:29",
@@ -4152,7 +4514,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP02.04.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP02.04.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP02.04.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--84e5d8",
+     "paraules": 1481
     }
    ],
    "hora_fi": "17:15",
@@ -4213,7 +4577,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP21.03.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP21.03.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP21.03.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e485df",
+     "paraules": 467
     }
    ],
    "hora_fi": "17:20",
@@ -4256,7 +4622,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP07.03.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP07.03.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP07.03.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ae447b",
+     "paraules": 6809
     }
    ],
    "hora_fi": "18:36",
@@ -4299,7 +4667,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP28.02.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP28.02.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP28.02.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a612c4",
+     "paraules": 743
     }
    ],
    "hora_fi": "18:33",
@@ -4342,7 +4712,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP07.02.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP07.02.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP07.02.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c36ace",
+     "paraules": 1250
     }
    ],
    "hora_fi": "19:15",
@@ -4385,7 +4757,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2019/AP10.01.2019.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2019/AP10.01.2019.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2019/AP10.01.2019.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c21a96",
+     "paraules": 6682
     }
    ],
    "hora_fi": "19:50",
@@ -4428,7 +4802,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP13.12.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP13.12.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP13.12.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c1251",
+     "paraules": 8728
     }
    ],
    "hora_fi": "18:45",
@@ -4453,7 +4829,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP08.11.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP08.11.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP08.11.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--902896",
+     "paraules": 12854
     }
    ],
    "hora_fi": "18:31",
@@ -4503,7 +4881,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP13.09.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP13.09.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP13.09.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--abec78",
+     "paraules": 3172
     }
    ],
    "hora_fi": "18:45",
@@ -4528,7 +4908,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP09.08.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP09.08.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP09.08.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e883e6",
+     "paraules": 10335
     }
    ],
    "hora_fi": "18:45",
@@ -4578,7 +4960,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP07.06.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP07.06.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP07.06.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2fd81c",
+     "paraules": 12923
     }
    ],
    "hora_fi": "18:30",
@@ -4603,7 +4987,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP10.05.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP10.05.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP10.05.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7c94b9",
+     "paraules": 11236
     }
    ],
    "hora_fi": "19:00",
@@ -4628,7 +5014,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP12.04.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP12.04.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP12.04.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc6da3",
+     "paraules": 8514
     }
    ],
    "hora_fi": "18:50",
@@ -4653,7 +5041,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP15.03.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP15.03.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP15.03.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee8003",
+     "paraules": 9527
     }
    ],
    "hora_fi": "19:00",
@@ -4678,7 +5068,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP08.02.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP08.02.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP08.02.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b0122d",
+     "paraules": 9509
     }
    ],
    "hora_fi": "18:53",
@@ -4703,7 +5095,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2018/AP11.01.2018.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2018/AP11.01.2018.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2018/AP11.01.2018.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d28cb6",
+     "paraules": 5158
     }
    ],
    "hora_fi": "18:26",
@@ -4728,7 +5122,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP12.12.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP12.12.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP12.12.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--642d70",
+     "paraules": 6566
     }
    ],
    "hora_fi": "18:40",
@@ -4753,7 +5149,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP23.11.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP23.11.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP23.11.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--242efd",
+     "paraules": 924
     }
    ],
    "hora_fi": "16:50",
@@ -4778,7 +5176,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP09.11.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP09.11.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP09.11.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0e04de",
+     "paraules": 6546
     }
    ],
    "hora_fi": "17:20",
@@ -4803,7 +5203,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP31.10.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP31.10.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP31.10.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--49454e",
+     "paraules": 2905
     }
    ],
    "hora_fi": "16:52",
@@ -4828,7 +5230,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP25.10.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP25.10.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP25.10.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e56898",
+     "paraules": 1574
     }
    ],
    "hora_fi": "20:10",
@@ -4853,7 +5257,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP11.10.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP11.10.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP11.10.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2000f1",
+     "paraules": 9797
     }
    ],
    "hora_fi": "18:50",
@@ -4878,7 +5284,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP07.09.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP07.09.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP07.09.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aa00bc",
+     "paraules": 7613
     }
    ],
    "hora_fi": "18:15",
@@ -4903,7 +5311,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP10.08.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP10.08.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP10.08.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c1ff3a",
+     "paraules": 3279
     }
    ],
    "hora_fi": "18:30",
@@ -4928,7 +5338,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP13.07.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP13.07.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP13.07.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ae57a3",
+     "paraules": 11980
     }
    ],
    "hora_fi": "17:52",
@@ -4953,7 +5365,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP08.06.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP08.06.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP08.06.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--98cda5",
+     "paraules": 4874
     }
    ],
    "hora_fi": "17:40",
@@ -4978,7 +5392,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP11.05.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP11.05.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP11.05.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c849b4",
+     "paraules": 7046
     }
    ],
    "hora_fi": "17:55",
@@ -5003,7 +5419,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP06.04.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP06.04.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP06.04.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c138da",
+     "paraules": 3881
     }
    ],
    "hora_fi": "18:42",
@@ -5028,7 +5446,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP30.03.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP30.03.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP30.03.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1f569c",
+     "paraules": 2104
     }
    ],
    "hora_fi": "18:45",
@@ -5053,7 +5473,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP09.03.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP09.03.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP09.03.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--131723",
+     "paraules": 10779
     }
    ],
    "hora_fi": "18:52",
@@ -5078,7 +5500,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP09.02.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP09.02.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP09.02.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b8b9dc",
+     "paraules": 7434
     }
    ],
    "hora_fi": "18:58",
@@ -5103,7 +5527,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2017/AP12.01.2017.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2017/AP12.01.2017.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2017/AP12.01.2017.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--60d47b",
+     "paraules": 4111
     }
    ],
    "hora_fi": "18:45",
@@ -5128,7 +5554,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP23.12.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP23.12.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP23.12.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--79fe72",
+     "paraules": 1211
     }
    ],
    "hora_fi": "09:15",
@@ -5153,7 +5581,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP09.12.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP09.12.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP09.12.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bad853",
+     "paraules": 4882
     }
    ],
    "hora_fi": "18:20",
@@ -5178,7 +5608,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP10.11.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP10.11.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP10.11.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cb43b6",
+     "paraules": 3302
     }
    ],
    "hora_fi": "18:20",
@@ -5203,7 +5635,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP07.11.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP07.11.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP07.11.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4f28e4",
+     "paraules": 5221
     }
    ],
    "hora_fi": "18:10",
@@ -5228,7 +5662,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP27.10.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP27.10.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP27.10.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--99cdd8",
+     "paraules": 8202
     }
    ],
    "hora_fi": "19:22",
@@ -5253,7 +5689,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP13.09.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP13.09.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP13.09.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--26a32e",
+     "paraules": 13415
     }
    ],
    "hora_fi": "09:45",
@@ -5278,7 +5716,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP28.07.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP28.07.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP28.07.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a5cf6b",
+     "paraules": 1834
     }
    ],
    "hora_fi": "16:10",
@@ -5303,7 +5743,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP12.07.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP12.07.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP12.07.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b90864",
+     "paraules": 8225
     }
    ],
    "hora_fi": "09:35",
@@ -5328,7 +5770,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP11.06.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP11.06.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP11.06.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39572f",
+     "paraules": 7817
     }
    ],
    "hora_fi": "13:00",
@@ -5353,7 +5797,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP30.05.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP30.05.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP30.05.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--62a618",
+     "paraules": 1397
     }
    ],
    "hora_fi": "09:47",
@@ -5378,7 +5824,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP30.05.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP30.05.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP30.05.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--62a618",
+     "paraules": 1397
     }
    ],
    "hora_fi": "18:39",
@@ -5403,7 +5851,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP19.05.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP19.05.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP19.05.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--764173",
+     "paraules": 7352
     }
    ],
    "hora_fi": "20:43",
@@ -5428,7 +5878,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP10.05.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP10.05.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP10.05.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad1218",
+     "paraules": 4612
     }
    ],
    "hora_fi": "09:55",
@@ -5453,7 +5905,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP12.04.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP12.04.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP12.04.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3dff73",
+     "paraules": 8130
     }
    ],
    "hora_fi": "09:40",
@@ -5478,7 +5932,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP08.03.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP08.03.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP08.03.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a45a3",
+     "paraules": 11469
     }
    ],
    "hora_fi": "10:12",
@@ -5503,7 +5959,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP09.02.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP09.02.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP09.02.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9b9360",
+     "paraules": 9562
     }
    ],
    "hora_fi": "09:24",
@@ -5528,7 +5986,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2016/AP12.01.2016.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2016/AP12.01.2016.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2016/AP12.01.2016.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dfa855",
+     "paraules": 3306
     }
    ],
    "hora_fi": "09:22",
@@ -5578,7 +6038,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP24.11.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP24.11.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP24.11.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09d93b",
+     "paraules": 1569
     }
    ],
    "hora_fi": "09:15",
@@ -5603,7 +6065,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP18.11.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP18.11.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP18.11.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--117065",
+     "paraules": 14017
     }
    ],
    "hora_fi": "09:55",
@@ -5628,7 +6092,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP22.10.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP22.10.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP22.10.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--da22cb",
+     "paraules": 4216
     }
    ],
    "hora_fi": "18:24",
@@ -5653,7 +6119,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP17.09.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP17.09.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP17.09.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d31ae5",
+     "paraules": 9810
     }
    ],
    "hora_fi": "13:26",
@@ -5678,7 +6146,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP02.09.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP02.09.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP02.09.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7288af",
+     "paraules": 863
     }
    ],
    "hora_fi": "18:15",
@@ -5703,7 +6173,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP13.08.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP13.08.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP13.08.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd4a2a",
+     "paraules": 1078
     }
    ],
    "hora_fi": "18:15",
@@ -5728,7 +6200,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP27.07.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP27.07.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP27.07.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--429107",
+     "paraules": 3057
     }
    ],
    "hora_fi": "09:20",
@@ -5753,7 +6227,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP23.06.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP23.06.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP23.06.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0088b7",
+     "paraules": 5580
     }
    ],
    "hora_fi": "13:10",
@@ -5778,7 +6254,9 @@
    "documents": [
     {
      "titol": "https://documents.elcatllar.cat/PLE/2015/AP13.06.2015.pdf",
-     "url": "https://documents.elcatllar.cat/PLE/2015/AP13.06.2015.pdf"
+     "url": "https://documents.elcatllar.cat/PLE/2015/AP13.06.2015.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5df918",
+     "paraules": 3776
     }
    ],
    "hora_fi": "12:40",
