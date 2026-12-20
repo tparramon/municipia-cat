@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 4,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 44,
+  "pagines": 73,
   "ocr": 0,
-  "pendents": 27
+  "pendents": 25
  },
- "pendents": 27,
+ "pendents": 25,
  "documents": [
   {
    "id": "CP-2026-14daa1",
@@ -217,6 +217,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2025-b90ebe",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2025-10-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350792",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350792",
+   "fitxer": "documents/CP-2025-b90ebe.md",
+   "pagines": 20,
+   "paraules": 8617,
+   "sha256": "a9b3677bbc2a929a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20367159"
+  },
+  {
+   "id": "CP-2025-ab2892",
+   "titol": "Borsa de treball de places d'Operari de neteja — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2025-10-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350784",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350784",
+   "fitxer": "documents/CP-2025-ab2892.md",
+   "pagines": 9,
+   "paraules": 2948,
+   "sha256": "a7909cc368a54478",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20367137"
   }
  ]
 }
