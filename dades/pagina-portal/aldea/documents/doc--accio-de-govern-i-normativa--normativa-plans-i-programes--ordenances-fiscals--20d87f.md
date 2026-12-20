@@ -1,0 +1,193 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20d87f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "43904"
+titol: "TAXA PER OCUPACIONS DEL SUBSÒL, EL SÒL I LA VOLADA DE LA VIA PUBLICA"
+url: "http://www.seu-e.cat/documents/28831/6348472/ORDENAN%C3%87A+FISCAL+NUM+20.pdf/f6312c80-5085-46cd-a55e-17ce9d5930a5"
+pdf: "http://www.seu-e.cat/documents/28831/6348472/ORDENAN%C3%87A+FISCAL+NUM+20.pdf/f6312c80-5085-46cd-a55e-17ce9d5930a5"
+pagines: 6
+paraules: 2563
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ORDENANÇA FISCAL NÚMERO 20 TAXA PER OCUPACIONS DEL SUBSÒL, EL SÒL I LA VOLADA DE LA VIA PUBLICA** 
+
+# **Article 1. Fonament i naturalesa** 
+
+A l’empara del previst als articles 57, 20.1 i 3,  20.3.a), 20.3.b), 20.3.c), 20.3.d), 20.3.e), 20.3.i), 20.3.j), 20.3.k), 20.3.o), 20.3.p), 20.3.r) i 20.3.t) del text refós de la Llei reguladora de les Hisendes Locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març (TRHL), de conformitat amb el que disposen els articles 15  a 19 d’aquest text legal, aquest Ajuntament estableix la taxa per ocupacions del subsòl, el sòl i la volada de la via pública que s’aplicarà en els supòsits d’utilització privativa o aprofitament especial del domini públic local enumerats a l’article 2 d’aquesta Ordenança. 
+
+# **Article 2. Fet imposable** 
+
+Constitueix el fet imposable de la taxa  la utilització privativa o l’aprofitament especial del domini públic local que deriva de les següents ocupacions del subsòl, el sòl i la volada de la via pública 
+
+a) Extracció d’arena i altres materials de construcció, a l’empara del previst a l’article 20.3.a) del TRHL. Les quanties de la taxa s’estableixen a la tarifa setena de l’article 6 d’aquesta Ordenança 
+
+b) Construcció en terrenys d’ús públic local de pous de neu,  cisternes o aljubs on es recullin les aigües pluvials, a l’empara del previst a l’article 20.3.b) del TRHL. Les quanties de la taxa s’estableixen a la tarifa vuitena de l’article 6 d’aquesta Ordenança 
+
+c) Balnearis i altres aprofitaments d’aigua, que no consisteixin en l’ús comú de les públiques, a l’empara del previst a l’article 20.3.c) del TRHL. Les quanties de la taxa s’estableixen a la tarifa sisena de l’article 6 d’aquesta Ordenança 
+
+d) Vertit i desguàs de canalons i altres instal·lacions anàlogues en terrenys d’ús públic local, a l’empara del previst a l’article 20.3.d) del TRHL. Les quanties de la taxa s’estableixen a la tarifa novena de l’article 6 d’aquesta Ordenança 
+
+e) Ocupació del subsòl de terrenys d’ús públic local, a l’empara del previst a l’article 20.3.e) del TRHL. Les quanties de la taxa, s’estableixen a les tarifes primera i quinzena de l’article 6 d’aquesta Ordenança 
+
+f) Instal·lació de reixes de pisos, lluernaris, respiradors, portes d’entrada, boques de càrrega o elements anàlegs que ocupin el sòl o subsòl de tota classe de vies públiques locals, per a donar llums, ventilació, accés de persones o entrada d’articles a soterranis o semisoterranis, a l’empara del previst a l’article 20.3 i) del TRHL. Les quanties de la taxa s’estableixen a la tarifa onzena de l’article 6 d’aquesta Ordenança 
+
+g) Ocupació del vol de tota classe de vies públiques locals amb elements constructius tancats, terrasses, miradors, balcons, marquesines, tendals, paravents i altres instal·lacions semblants, voladisses sobre la via pública o que sobresurtin de la línia de façana, a l’empara del previst a l’article 20.3.j) del TRHL. Les quanties de la taxa s’estableixen a la tarifa dotzena de l’article 6 d’aquesta Ordenança 
+
+h) Tirats, canonades i galeries per a les conduccions d’energia elèctrica, aigua, gas o qualsevol altre fluid inclosos els pals per a línies, cables, entom, caixes d’amarre, de distribució o de registre, transformadors, riels, bàscules, aparells per a venda automàtica i altres anàlegs que s’estableixin sobre vies públiques o altres terrenys de domini públic local o volin sobre els mateixos, a l’empara del previst a l’article 20.3. k) 
+
+Av. Catalunya, s/n 43896 L’Aldea Tel. 977 45 00 12 Fax. 977 45 08 63 
+
+e-mail: ajuntament@laldea.cat 
+
+1
+
+<!-- pàgina 2 -->
+
+del TRHL. Les quanties de la taxa s’estableixen a les tarifes primera, segona i tercera de l’article 6 d’aquesta Ordenança. 
+
+No estan subjectes a aquesta taxa les ocupacions del domini públic local efectuades per empreses explotadores de servei de subministrament, d’interès general, que tributen segons el previst a l’Ordenança fiscal núm. 7. 
+
+i) Rodatge i arrossegament de vehicles que no es trobin gravats per l’Impost sobre Vehicles de Tracció Mecànica, a l’empara del previst a l’article 20.3.o) del TRHL. Les quanties de la taxa s’estableixen a la tarifa tretzena de l’article 6 d’aquesta Ordenança j) Trànsit de bestiar sobre vies públiques o terrenys de domini públic local, a l’empara del previst a l’article 20.3.p) del TRHL. Les quanties de la taxa s’estableixen a la tarifa catorzena de l’article 6 d’aquesta Ordenança 
+
+k) Dipòsits i aparells distribuïdors de combustible i, en general, de qualsevol article o mercaderia, en terrenys d’ús públic local, a l’empara del previst a l’article 20.3.r) del TRHL. Les quanties de la taxa s’estableixen a les tarifes tercera, quarta i quinzena de l’article 6 d’aquesta Ordenança 
+
+l) Construcció en carreteres, camins i demés vies públiques locals de proteccions i passadissos sobre cunetes i en terraplens per a vehicles de qualsevol classe, així com per al pas del bestiar, a l’empara del previst a l’article 20.3.t) del TRHL. Les quanties de la taxa s’estableixen a la tarifa desena de  l’article 6 d’aquesta Ordenança. 
+
+m) Reserva especial de la via pública o altres terrenys d’ús públic per a les pràctiques d’autoescoles o similars, a l’empara del previst a l’article 20.1 i 3. Les quanties de la taxa s’estableixen a la tarifa cinquena de l’article 6 d’aquesta Ordenança. 
+
+# **Article 3. Subjectes passius** 
+
+1. Són subjectes passius les persones físiques i jurídiques, així com les entitats a què es refereix l’article 35.4 de la Llei General Tributària, a favor de les quals s’atorguin les llicències d’ocupació, o els que es beneficiïn de l’aprofitament, si és que es va procedir sense l’autorització corresponent. 
+
+2. Els obligats tributaris de les taxes de venciment periòdic que no resideixin a Espanya, hauran de designar un representant amb domicili en territori espanyol. L’esmentada designació haurà de comunicar-se a l’Ajuntament abans del primer acreditament de la taxa posterior a l’alta en el registre de contribuents. 
+
+# **Article 4. Responsables** 
+
+1. Són responsables tributaris les persones físiques i jurídiques determinades com a tals a la Llei General Tributària i a l’Ordenança General. 
+
+2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei General Tributària. 
+
+# **Article 5. Beneficis fiscals** 
+
+1. L’Estat, les Comunitats Autònomes i les Entitats locals no estaran obligats al pagament de la taxa quan sol·licitin llicència per a gaudir dels aprofitaments especials necessaris per als serveis públics de comunicacions que explotin directament i per a altres usos que immediatament interessin a la seguretat ciutadana o a la defensa nacional. 
+
+Av. Catalunya, s/n 43896 L’Aldea Tel. 977 45 00 12 Fax. 977 45 08 63 e-mail: ajuntament@laldea.cat 
+
+2
+
+<!-- pàgina 3 -->
+
+2. No s’aplicaran bonificacions ni reduccions per a la determinació del deute. 
+
+# **Article 6. Quota tributaria** 
+
+|1. La quantia de la taxa serà el resultat d’aplicar les tarifes contingudes als apartats<br>següents:|
+|---|
+|A) Canalons que desguassin a la via pública i instal·lacions similars; per cada<br>un a l'any ............................................................................................5,89 €|
+|B) Utilitzacions i aprofitaments del subsòl, a l'any:|
+|a) Amb canalons o cables, per metre lineal.........................................................0,53 €|
+|b) Amb dipòsits, per metre cúbic...................……………….............................. 17,96 €<br>c) Amb transformadors, per cada un.............................................................. 182,28 €<br>d) Canonades de gas, per metre lineal................................................................0,53 €|
+|C) Altres elements sobre la via o vol públics:|
+|a) Riells o cables; per m lineal; a l'any................................................................0,58 €|
+|b) Pals de ferro, ciment o fusta; per cada un; a l'any ...................................... 18,10 €<br>c) Suports elèctrics, per cada un; a l'any.............................................................1,76 €|
+|d) Caixes d'amarratge, distribució o registre; per cada un; a l'any .....................9,23 €<br>e) Bàscules, per cada una, a l'any ................................................................... 76,13 €|
+|f) Aparells automàtics accionats per monedes; per cada un; a l'any ............... 78,72 €<br>g) Aparells per al subministrament de benzina; per cada un; a l'any ............ 358,00 €<br>h) Instal·lacions no contemplades permanents, per cada una; a .................. 171,00 €|
+
+
+2. Quan per a l’autorització de la utilització privativa s’utilitzi el procediment de licitació pública, no s’aplicaran les tarifes detallades al punt 1. L’import de la taxa vindrà determinat pel valor econòmic de la proposició sobre la que recaigui la concessió, autorització o adjudicació. 
+
+# **Article 7. Acreditament** 
+
+1. La taxa s’acreditarà quan s’iniciï  la utilització privativa o l’aprofitament especial, moment que, a aquests efectes, s’entén que coincideix amb el de concessió de la llicència, si la mateixa fou sol·licitada. 
+
+2. Sense perjudici del previst en el punt anterior, serà precís dipositar l’import de la taxa quan es presenti la sol·licitud d’autorització per a gaudir de les ocupacions del domini públic local regulades a l ’article anterior. 
+
+3. Quan s’ha produït l’ús privatiu o aprofitament especial regulat en aquesta Ordenança sense sol·licitar llicència, l’acreditament de la taxa té lloc en el moment  de l’inici d’aquest aprofitament. 
+
+
+3
+
+<!-- pàgina 4 -->
+
+4. En els supòsits d’ocupació del domini públic que s’estenguin a varis exercicis, l’acreditament tindrà lloc l’u de gener de cada any, excepte en els supòsits d’inici o cessament en l’ocupació. 
+
+# **Article 8. Període impositiu** 
+
+1. Quan l’ aprofitament especial hagi de durar menys d’un any, el període impositiu coincidirà amb aquell determinat en la llicència municipal. 
+
+2. Quan la duració temporal de l’aprofitament especial s’estengui a varis exercicis, el període impositiu comprendrà l’any natural, excepte en els supòsits d’inici o cessament en la utilització privativa o aprofitament especial; en aquest cas el període impositiu s’ajustarà a aquesta circumstància. 
+
+3. Respecte al prorrateig s’estarà al previst a l’Ordenança General. 
+
+4. Quan no s’autoritzi l’aprofitament especial o per causes no imputables al subjecte passiu, no es pugui dur a terme el mateix , procedirà la devolució de l’import satisfet. 
+
+# **Article 9. Règim de declaració i d’ingrés** 
+
+1. La taxa s’exigirà en règim d’autoliquidació, en els supòsits següents: 
+
+a) Ocupacions del domini públic local amb duració temporal inferior a 1 any. 
+
+b) Primer període impositiu de les ocupacions del domini públic local extensives a varis exercicis. 
+
+2. Quan es presenta la sol·licitud d’autorització per a gaudir de la utilització privativa o aprofitament especial es presentarà degudament complimentat l’imprès d’autoliquidació de la taxa. 
+
+Alternativament, poden presentar-se en el Servei Municipal competent els elements de la declaració a l’objecte que es presti l’assistència necessària per a determinar el deute. 
+
+3. S’expedirà un abonaré a l’interessat, per tal que pugui satisfer la quota en aquell moment, o en el termini de deu dies, en els llocs de pagament indicats en el propi abonaré. 
+
+4. Quan els elements tributaris declarats en l’autoliquidació no coincideixin amb els que realment han determinat la magnitud de la utilització privativa o l’aprofitament especial del domini públic local, caldrà presentar una declaració complementària en el termini d’un mes comptat des de la data en què es coneix la variació. 
+
+5. Tractant-se d’utilitzacions que es realitzen al llarg de varis exercicis, el pagament de la taxa s’efectuarà en el període que aprovi i anunciï l’Ajuntament, el qual no serà inferior a dos mesos. Amb la finalitat de facilitar el pagament, l’Ajuntament remetrà al domicili del subjecte passiu un document apte per a permetre el pagament en entitat bancària col·laboradora. 
+
+No obstant, la no recepció del document de pagament esmentat no invalida l’obligació de satisfer la taxa en el període determinat per l’Ajuntament en el seu calendari fiscal. 
+
+
+4
+
+<!-- pàgina 5 -->
+
+6. Les variacions dels elements tributaris determinants de la quantia de la taxa de venciment periòdic hauran de declarar-se en el segon semestre de l’exercici immediat anterior al de l’acreditament. 
+
+7. El subjecte passiu podrà sol·licitar la domiciliació del pagament de la taxa, en aquest cas, s’ordenarà el càrrec en compte bancari durant l’última desena del període de pagament voluntari. 
+
+# **Article 10. Notificacions de les taxes** 
+
+1. En supòsits d’aprofitaments especials continuats que s’estenguin a varis exercicis, la primera liquidació, o la confirmació de l’autoliquidació, es notificarà personalment al sol·licitant junt amb l’alta en el registre de contribuents. La taxa d’exercicis successius es notificarà col·lectivament, mitjançant l’exposició pública del padró en el tauler d’anuncis de l’Ajuntament, pel període d’un mes comptat des de quinze dies abans de l’inici del període de cobrament. 
+
+2. Els períodes de cobrament s’anunciaran mitjançant publicació en el Butlletí Oficial de la Província. 
+
+# **Article 11. Infraccions i sancions** 
+
+1. Pel que respecta a les infraccions i sancions tributàries que, en relació a la taxa regulada en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i  l’Ordenança General. 
+
+# **Article 12. Gestió per delegació** 
+
+1. Si la gestió, la inspecció i la recaptació del tribut han estat delegades total o parcialment en la Diputació de Tarragona, les normes contingudes als articles anteriors seran aplicables a les actuacions que ha de fer l'Administració delegada. 
+
+2. L'organisme de gestió tributària establirà els circuits administratius més adients per aconseguir la col·laboració de les organitzacions representatives dels subjectes passius amb el fi de simplificar el compliment de les obligacions formals i materials derivades d’aquelles, o els procediments de liquidació o recaptació. 
+
+3.Totes les actuacions de gestió, inspecció i recaptació que dugui a terme BASE de la Diputació s'ajustaran al que preveu la normativa vigent i la seva Ordenança General de Gestió, Inspecció i Recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als Municipis de la província de Tarragona que han delegat les seves facultats en la Diputació 
+
+# **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.** 
+
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o 
+
+
+5
+
+<!-- pàgina 6 -->
+
+substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+# **Disposició final** 
+
+La present Ordenança fiscal regirà des del dia següent al de la seva íntegra publicació en el Butlletí Oficial de la Província un cop transcorregut el preceptiu termini d’informació pública i es mantindrà vigent fins la seva modificació o derogació expressa. 
+
+
+6
+
