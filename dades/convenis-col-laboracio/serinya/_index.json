@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 27,
+  "pagines": 31,
   "ocr": 1,
-  "pendents": 38
+  "pendents": 37
  },
- "pendents": 38,
+ "pendents": 37,
  "documents": [
   {
    "id": "CVL-2025-917d54",
@@ -212,6 +212,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-e3feb5",
+   "titol": "Addenda 1 de l'Ajuntament de Serinyà i el Consell Comarcal del Pla de l'Estany del Conveni marc de delegació de competències i encomana d'assistència tècnica dels diferents ajuntaments dels municipis de la comarca de la Memòria del camp de futbol.",
+   "data": "2024-07-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3475/2024_11_3475_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3475/2024_11_3475_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "03029fa8798ba75e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 3,
-  "sense_document": 7,
+  "total": 13,
+  "amb_text": 4,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 29,
+  "pagines": 31,
   "ocr": 0,
-  "pendents": 38
+  "pendents": 35
  },
- "pendents": 38,
+ "pendents": 35,
  "documents": [
   {
    "id": "RP-2025-d88c57",
@@ -217,6 +217,63 @@
    "pagines_text": 19,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19327538"
+  },
+  {
+   "id": "RP-2024-f77601",
+   "titol": "1 plaça de Secretari interventor",
+   "data": "2024-02-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
+   "fitxer": "documents/RP-2024-f77601.md",
+   "pagines": 2,
+   "paraules": 535,
+   "sha256": "b959224451f9fa01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16163840"
+  },
+  {
+   "id": "RP-2024-e3a7b0",
+   "titol": "1 plaça de Secretari interventor — Resolució de la convocatòria (TA 0)",
+   "data": "2024-01-16",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=474561&idens=2518260009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-f8a115",
+   "titol": "1 plaça de Secretari interventor — Resultats (TA 0)",
+   "data": "2024-01-15",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=474385&idens=2518260009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
