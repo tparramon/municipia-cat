@@ -1,0 +1,220 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--55fd07"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17163"
+titol: "15/05/2017"
+url: "https://seu-e.cat/documents/1430575/6674613/10-Maig+15-05-17_R.pdf/8d8cb123-99c5-4306-bcf4-bce10bffd95d"
+data: "2017-05-15"
+pdf: "https://seu-e.cat/documents/1430575/6674613/10-Maig+15-05-17_R.pdf/8d8cb123-99c5-4306-bcf4-bce10bffd95d"
+pagines: 8
+paraules: 3405
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Núm.10 Ordinària 15-05-2017 
+
+# **ACTA DE LA SESSIÓ ORDINÀRIA CELEBRADA PER LA JUNTA DE GOVERN LOCAL EL DIA QUINZE DE MAIG DE DOS MIL DISSET.** 
+
+A la Sala de Sessions de l’Ajuntament essent tres quarts de vuit del vespre del dia quinze de maig de dos mil disset, prèvia convocatòria, es reuneixen els senyors que tot seguit es detalla: 
+
+ASSISTENTS: 
+
+Regidors: Joaquim Roca Ventura Josep Nadal Colomer Àfrica Masó Sumsi Anton Sunyer i Serrat 
+
+ABSENTS (excusen l’absència):  Cap 
+
+SECRETÀRIA: Carme Gubau i Menció 
+
+Vist que es reuneixen els requisits contemplats a l’art. 46.c) de la Llei 7/85, en assistir més d’un terç del nombre total de membres de la Junta, els presents es disposen a celebrar la sessió ordinària en primera convocatòria sota la Presidència del Sr. Alcalde i amb assistència de qui subscriu, Secretària de la Corporació. Un cop obert l’acte per la Presidència, es passa a tractar dels assumptes inclosos en 
+
+# **L’ ORDRE DEL DIA** 
+
+**109JG/17.- APROVACIÓ, SI S’ESCAU, ESBORRANY DE L’ACTA DE LA SESSIÓ ANTERIOR.-** Per unanimitat es procedeix a l’aprovació de l’acta de la sessió d’aquesta Junta que var tenir lloc el dia 3 de maig passat i es declaren ferms els seus acords. 
+
+**110JG/17.- APROVACIÓ DE FACTURES.-** 
+
+|**N. d'entrada**|**Nom**|**Text Explicatiu**|**Import total**|
+|---|---|---|---|
+|F/2017/801|ENLLUMENATS COSTA<br>BRAVA, SL|SUBMINISTRAMENT I INSTAL·LACIO TEC DE<br>LEDS, PER LA MILLORA ENERGETICA A<br>L'ESCOLA AGUSTIGIFRE|10.890,00|
+|F/2017/842|COMERCIAL PAPERERA<br>I MATERIALS<br>D'OFICINA,SL|TONER PER IMPRESSORA - OFICINES<br>AJUNTAMENT|291,10|
+|F/2017/856|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - PLAÇA DEL POBLE|15,87|
+
+<!-- pàgina 2 -->
+
+|F/2017/857|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - LA BRUGUERA S/N|14,99|
+|---|---|---|---|
+|F/2017/858|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - POL. IND. JUERIA SUD|14,99|
+|F/2017/859|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - POL. IND. JUERIA SUD|2,87|
+|F/2017/860|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - CARTELLA|14,99|
+|F/2017/861|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - GINESTAR SN|14,99|
+|F/2017/862|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - PL. GINESTAR|3,05|
+|F/2017/863|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - URB. MAS LA TORRE|15,87|
+|F/2017/864|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AVD. GIRONA|2,87|
+|F/2017/865|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AVD. GIRONA|2,87|
+|F/2017/866|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AVD. GIRONA|3,05|
+|F/2017/867|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AVD. GIRONA|15,87|
+|F/2017/868|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AVD. GIRONA|30,00|
+|F/2017/869|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AVD. GIRONA|15,87|
+|F/2017/870|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AVD. GIRONA|348,48|
+|F/2017/871|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - SERRA I CABALLE 2-4|97,92|
+|F/2017/872|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - MONTSENY|15,87|
+|F/2017/873|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - TORRENT VIDAL|112,92|
+|F/2017/874|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - TORRENT VIDAL|15,87|
+|F/2017/875|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - TORRENT VIDAL|3,05|
+|F/2017/876|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 -TORRENT VIDAL|14,99|
+
+<!-- pàgina 3 -->
+
+|F/2017/877|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - AV. GIRONA 33|24,70|
+|---|---|---|---|
+|F/2017/878|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - BAIX SN|3,22|
+|F/2017/879|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - BAIX SANT GREGORI|46,76|
+|F/2017/880|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - BAIX SANT GREGORI|3,22|
+|F/2017/881|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - BAIX SANT GREGORI|1.823,50|
+|F/2017/882|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - BAIX SANT GREGORI|305,71|
+|F/2017/883|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - BAIX SANT GREGORI|3,41|
+|F/2017/884|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - BAIX SANT GREGORI|77,46|
+|F/2017/885|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE: GENER FINS A<br>MARÇ DE 2017 - PLAÇA MIQUEL MARTI I POL|3,59|
+|F/2017/886|COLOMER VALENTÍ,<br>ESTEVE (GIRODATA)|ANALISIS, IMPLEMENTACIO I<br>MANTENIMENT DE PROGRAMARI MES DE<br>ABRIL 2017|226,27|
+|F/2017/887|INDUSTRIAL GINES,SA|QUADRE ELECTRIC PER EL MAGATZEM DE<br>LA BRIGADA MUNICIPAL|870,96|
+|F/2017/888|GERSAL,SA|MATERIALS DE FONTANERIA PER AIGUA<br>POTABLE DEL CEMENTIRI DE SANT<br>GREGORI|5,30|
+|F/2017/889|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE DE GENER A<br>MARÇ 2017- PSG. DE L'ARGELAGUET, SN|3,41|
+|F/2017/890|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE DE GENER A<br>MARÇ 2017- BAIX 82|15,87|
+|F/2017/891|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE DE GENER A<br>MARÇ 2017- URB. OLIVET- TAIALA|15,87|
+|F/2017/892|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE DE GENER A<br>MARÇ 2017- ALZINES/ URB. OLIVET- TAIALA|15,87|
+|F/2017/893|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE DE GENER A<br>MARÇ 2017- PLÇ REMENÇA /URB PLA D'EN<br>SERRA S/N|3,22|
+|F/2017/894|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE DE GENER A<br>MARÇ 2017- URB. PLA D'EN SERRA|3,05|
+|F/2017/895|PROVEØMENTS<br>D'AIGUA,SA<br>(PRODAISA)|CANON DE L'AIGUA PERIODE DE GENER A<br>MARÇ 2017- URB. PLA D'EN SERRA|3,22|
+|F/2017/896|SERUNION, SAU|DINARS I BERENARS A LA LLAR D'INFANTS<br>MES D'ABRIL 2017|4.442,45|
+|F/2017/897|SERUNION, SAU|MONITORS EDUCATIUS PER A LA LLAR<br>D'INFANTS MES D'ABRIL 2017|201,50|
+
+<!-- pàgina 4 -->
+
+|F/2017/898|AGROCOS CEREALS I<br>PINSOS,SL.|MATERIAL AGRICOLA PER JARDINERIA,<br>MATERIAL PER TALLER, TERRA VEGETAL<br>PER VIES PUBLIQUES I MATERIAL PER<br>MARXA POPULAR|234,70|
+|---|---|---|---|
+|F/2017/899|PALAHI ARTS<br>GRAFIQUES, SL|IMPRESSIONS PER LA REVISTA 7 EN 1<br>NUMERO 101 + MOLTS ENCREUATS PER<br>L'ANY 2017|4428,21|
+|F/2017/900<br>|SARQUELLA I GELI,<br>IGNASI (BABOOH !<br>DISSENY I PUBLICITAT)<br>|GESTIO I DISSENY LLIBRET DE LA LLAR<br>D'INFANTS, DISSENY DEL CARNET<br>CULTURA I ADAPTACIO DEL LLIBRET<br>PISCINA 2017|406,56|
+|F/2017/901|PUIGDOMÈNECH I<br>SITJÀ, CECÍLIA|SESSIO DE LITERATURA ORAL<br>"RODALLISTICA CATALANA I UNIVERSAL I<br>FONS DOCUMENTALS DE LA BIBLIOTECA"<br>DEL DIA 28/042017|179,00|
+|F/2017/902<br>F/2017/903|PARCET,SA<br>VALVI ALIMENTACIO I<br>SERVEIS,SL|MATERIAL PER MANTENIMENT LA PINEDA<br>PRODUCTES ALIMENTARIS PER MARXA<br>POPULAR|103,16<br>188,51|
+|F/2017/906|SOCOMOR, SA|PRODUCTE PER A TRACTAMENT DE OLORS<br>PER LA LLAR D'INFANTS|199,8|
+|F/2017/907|SOCOMOR, SA|MATERIAL PER TALLER I PER VIES<br>PUBLIQUES|528,72|
+|F/2017/908|ENLLUMENATS COSTA<br>BRAVA, SL|PRESTACIO 4- GESTIO PER LA MILLORA<br>ENERGETICA DE L'ENLLUMENAT PUBLIC-<br>QUOTA ABRIL 2017|554,58|
+|F/2017/909|ENLLUMENATS COSTA<br>BRAVA, SL|PRESTACIO 4. GESTIO PER LA MILLORA<br>ENERGETICA DE L'ENLLUMENAT PUBLIC.<br>QUOTA MARÇ2017|554,58|
+|F/2017/910|ARMENGOL<br>BOIX,MIQUEL<br>(PINTURA I<br>DECORACIO)|NETEJAR I PINTAR PARETS A LA LLAR<br>D'INFANTS|1.171,28|
+|F/2017/911|DUCH FRAU, JOAN  *<br>GESTIÓ CULTURAL I<br>ACTIVITATS<br>EDUCATIVES|GESTIO ADMINISTRATIVA I TECNICA DE<br>L'ESPAI LA PINEDA EL MES DE MAIG 2017|1.149,5|
+|F/2017/912|BENITO URBAN, SLU|MANTENIMENT PISICNA I 10 PAPERERES<br>PER LA PISICINA I PER VIES PUBLIQUES|514,25|
+|F/2017/913|EL RACO D'EN PEP,SC|DINAR PER CULTURA|192,00|
+|F/2017/914|CONSELL COMARCAL<br>DEL GIRONES|TECNIC A HORES A SOL·LICITUD DE<br>L'AJUNTAMENT MES DE MARÇ2017|1.716,00|
+|F/2017/916<br>|ASS.GIRONINA DE<br>TEATRE - EL GALLINER<br>|ESPECTACLE "LES SUPLICANTS" REALITZAT<br>EL DIA 05/05/2017 A SANT GREGORI|500,00|
+|F/2017/917<br>|NOU JARDÍ 2.000, SL<br>|REGAL PER L'HOMENATGE A LA GENT<br>GRAN|545,74|
+|F/2017/918|NOU JARDÍ 2.000, SL|REGAL PER L'HOMENATGE A LA GENT<br>GRAN|884,99|
+|F/2017/919|GOMEZ DELGADO,<br>FRANCISCO<br>(JARDINER)|TREBALLS DE JARDINERIA DE LA PLAÇA LA<br>REMENÇA|134,07|
+|F/2017/920|GOMEZ DELGADO,<br>FRANCISCO<br>(JARDINER)|TREBALLS DE JARDINERIA A LA ROTONDA<br>ENTRADA SANT GREGORI I ZONA DE<br>MAGNOLIA I OLIVERA|544,50|
+|F/2017/921|GOMEZ DELGADO,<br>FRANCISCO<br>(JARDINER)|DESBROSSAR, SEGAR I NETEHAR PISTA DE<br>BASQUET I PARC CARRER DE LA BARROCA,<br>ROTONDA JARDI D'INFANTS, ZNA<br>MAGNOLIA I C/BAIX|336,99|
+
+<!-- pàgina 5 -->
+
+|F/2017/922|ARMENGOL<br>BOIX,MIQUEL<br>(PINTURA I<br>|OBRES AL SOSTRE DE LA CUINA DE<br>L'ESCOLA AGUSTI GIFRE|1150,12|
+|---|---|---|---|
+||DECORACIO)|||
+|F/2017/923|ZARDOYA OTIS, SA|MANTENIMENT ASCENSOR DEL CENTRE<br>CIVI MES DE ABRIL 2017|70,60|
+|F/2017/924|ZARDOYA OTIS, SA|MANTENIMENT ASCENSOR DE L'ESPAI LA<br>PINEDA MES DE ABRIL 2017|70,60|
+|F/2017/976|DIARI DE GIRONA,S.A.U|PUBLICITAT DIARI DE GIRONA MES D'ABRIL<br>2017|145,20|
+|F/2017/977|PORRAS GONZALEZ,<br>FRANCISCA (CODERCH<br>CATERING)|CATERING PER EL DIA 01/05/2017 AMB<br>MOTIU DE LA FESTA DE LA VELLESA,<br>REALITZAT A L'ESPAI LA PINEDA|6.490,00|
+|F/2017/978|CARRERAS GELADA,<br>NARCÍS|SESSIO DE MUSICA DE BALL PER<br>L'HOMENATGE A LA GENT GRAN DEL DIA<br>01/05/2017|181,50|
+|F/2017/979|ASSOCIACIO<br>TEQUATRE|DESPLAÇAMENT I DIETES PER LA<br>REPRESENTACIO DE L'OBRA "UN MARIT<br>IDEAL" REALITZADA EL DIA 22/04/2017|150,00|
+|F/2017/980|PARES SASANEDAS,<br>JOAN * MECÀNICA<br>PARES ARMENGOL|MANTENIMENT VEHICLE MUNICIPAL-<br>CANVI DE COMANDAMENT FRE DE MA -<br>NISSAN CABSTAR(1932BKS)|253,51|
+|F/2017/981|PARES SASANEDAS,<br>JOAN * MECÀNICA<br>PARES ARMENGOL|MANTENIMENT VEHICLE MUNICIAPL -<br>CANVIAR DOS PNEUMATICS I LOCALITZAR<br>FUITA DE LIQUID REFRIGERANT I BRIDA<br>TUB -TOYOTA|293,27|
+|F/2017/982|LLIBRERIA -<br>PAPERERIACANADELL|MATERIAL D'OFICINA  PER "OFICINES" I<br>MATERIAL PER L'ESPAIJOVECAL BOLET|339,20|
+|F/2017/983|X. PALAHI, SL (PALAHI<br>MATERIALS PER A LA<br>CONSTRUCCIO)|EINES PER TALLER|23,60|
+|F/2017/984|GRUPO ELECTRO<br>STOCKS,SLU|MATERIAL PER MANTENIMENT INSTITUT I<br>MATERIAL PER TALLER|476,03|
+|F/2017/985|E.I. BROT SERVEIS<br>INTEGRALS DE<br>|MANTENIMENT ZONES VERDES, VIAL DE<br>PERE II MES DE ABRIL 2017|665,50|
+||JARDINERIA,SL|||
+|F/2017/986|PLANIFICACIO I GESTIO<br>ESPORTIVA,SL PLAGE|SERVEI DE TONIFICACIO I MANTENIMENT<br>AVIS/ES MES DE MAIG 2017|2533,41|
+|F/2017/987|PLANIFICACIO I GESTIO<br>ESPORTIVA,SL PLAGE|SERVEI ESPORTIU D'ESPORT BASE AL<br>PAVELLO MUNICIPAL MES DE MAIG 2017|590,32|
+|F/2017/988|PLANIFICACIO I GESTIO<br>ESPORTIVA,SL PLAGE|SERVEI DE PSICOMOTRICITAT AL PAVELLO<br>MUNICIPAL MESDE MAIG2017|420,92|
+|F/2017/989|PLANIFICACIO I GESTIO<br>ESPORTIVA,SL PLAGE|DTES. CARNET JOVE I GENT I GENT DEL<br>CASAL DE SANT GRAU PER ACTIVITATS<br>ESPORTIVES TEMPORADA 2016/17|493,10|
+|F/2017/990|CARITAS SANT<br>GREGORI|SERVEI D'UN TECNIC PEL<br>DESENVOLUPAMENT DEL PROJECTE "SOL" -<br>PERIODE: NOVEMBRE 2016 A ABRIL 2017|2.255,17|
+|F/2017/991|ESCOLA DE MUSICA<br>DEL GIRONES(EMG)|APORTACIO EMG CURS 2016-17 -<br>LIQUIDACIO MES DE MAIG 2017|694,58|
+|F/2017/992|CONTAINERS<br>MORALESSA|CANVI CONTENIDOR RUNA|83,60|
+|F/2017/993|, <br>ROBERT TORRENT, SL|MATERIAL PER MANTENIMENT JARDINERIA<br>I PER TALLER|447,48|
+|F/2017/994|BTM SOUND, SL|MATERIAL PER ACTIVITATS CULTURALS<br>QUE ESREALITZARANA L'ESPAI LA PINEDA|819,90|
+|F/2017/996|TOI TOI SANITARIOS<br>MOVILESSA|LLOGUER MENSUAL CABINA SANITARIA<br>PER EL MERCAT DE 2ª MA|162,02|
+|F/2017/997|, <br>AGRICAMP,SL|<br>HERBICIDES PER CARRERS I PLACES|186,76|
+
+<!-- pàgina 6 -->
+
+|F/2017/998|ALREGI SL|ADQUISICIO PRODUCTES ALIMENTARIS BAR<br>CASAL D'AVIS|167,02|
+|---|---|---|---|
+|F/2017/999|GIRALT BRUGUES,<br>ALBERT *<br>PLANXISTERIA I<br>PINTURA UNIO|DESMUNTAR I MUNTAR RETROVISOR<br>ESQUERRA DEL VEHICLE MUNICIPAL-<br>NISSAN CABSTAR 5487DPZ-|46,89|
+|F/2017/1001|ADF-MUNTANYES DEL<br>LLEMENA|DESBROSSAMENT DE LES VIES PUBLIQUES|784,08|
+|F/2017/1002|SUMINISTRES GIRONA,<br>SL|BATIDORA PER A LA LLAR D'INFANTS|49,50|
+|F/2017/1003|DUCH FRAU, JOAN  *<br>GESTIÓ CULTURAL I<br>ACTIVITATS<br>EDUCATIVES|ASSAIG GRUP XAKRAS- SERVEIS TECNICS<br>DEL DIA 05/05/17 - A L'ESPAI LA PINEDA|121,00|
+|F/2017/1005|OMEDES MATAS, PERE<br>- TECNITEX|VESTUARI LABORAL PER EL NOU<br>TREBALLADOR DE LA BRIGADA-<br>JARDINERIA -|52,80|
+|F/2017/1006|BLINKER ESPAÑA, SAU|MATERIAL PER TALLER I PER<br>MANTENIMENT VIES PUBLIQUES|311,01|
+
+
+**111JG/17.- LLICÈNCIES URBANÍSTIQUES.-** Se’n concedí a: 
+
+- Es concedeix llicència urbanística a ENDESA DISTRIBUCION ELECTRICA, SLU. per a l’obertura i reposició de 5m de rasa i estesa de nova línia elèctrica de BT subterrània, per a la instal·lació d’una caixa de baixa tensió, amb l’obertura de rasa. Es tracta de donar nou subministrament. Situada al C/ Fusters- Pol. Ind. Jueria Sud S/N, de Domeny, amb la/es condició/ns particular/s següent/s: _*Garantir la reposició dels béns públics afectats per import de 200€. * Una fiança de gestió de residus de construcció de 150 € (mínima)._ Exp. d’obres núm. 2017/0064. 
+
+- Es concedeix llicència urbanística pel canvi de coberta de la teulada. La qualificació urbanística de la finca a on es realitza l’actuació és de urbà consolidat i classificat com a Nucli antic, sense que es modifiqui cap tipus de paràmetre urbanístic de la qualificació aplicable. Situat al rectori Constantins S/N, de Constantins, amb la/es condició/ns particular/s següent/s: _* S’estableix una fiança de gestió de residus de construcció de 150€ (mínima)._ Exp. d’obres núm. 2017/0059. 
+
+- Es concedeix una pròrroga de la llicència urbanística concedida per la construcció d’un habitatge unifamiliar aïllat en paller existent, ubicada a Can Llado S/N de Sant Medir. D’acord amb l’article 192 de la  llei 5/2017. Exp. d’obres núm. 2017/0154. 
+
+- Es concedeix llicència urbanística per construcció d’una piscina i un cobert adossat a l’habitatge. Ubicada al Mas Girones Nou s/n, de Cartellà, amb la/es condició/ns particular/s següent/s: _*Es condiciona que la piscina se separi 10,00m dels límits de la finca. *També es condiciona que la piscina (pel·lícula d’aigua) i la maquinària de la piscina no sobrepassi la rasant del terreny. *S’estableix una fiança de gestió de residus de 200€ ._ Exp. d’obres núm. 2017/0063.
+
+<!-- pàgina 7 -->
+
+**ACTIVITATS.-** S’acordà donar l’ASSABENTAT a: 
+
+- AGRICAULES, SC, ampliar la capacitat de l’explotació ramadera de boví d’engreix i també implantar una nova orientació productiva consistent en una activitat de boví i oví. Exp. d’activitats núm. 2017/0005. 
+
+# **112JG/17.- PROPOSTA CONTRACTACIÓ PERSONA PER A LA BRIGADA DEGUT A BAIXA PER ACCIDENT.-** 
+
+Vist el resultat de la selecció per a la creació d’una borsa de treball per a la brigada municipal, i donades les necessitats d’aquesta àrea, es va procedir a contractar dues persones amb data 24 d’abril de 2017. 
+
+Com sigui que una de les persones ha causat baixa per IT, és necessària la contractació d’una nova persona que desenvolupi les tasques assignades, en concret jardineria, durant almenys 3 mesos. 
+
+Atès que el següent per ordre a la llista de la borsa de treball, està interessat en el lloc. 
+
+Els reunits per unanimitat acorden: 
+
+**Primer.-** Acordar la contractació per cobrir a jornada complerta un lloc de manteniment de jardineria adscrit a la brigada municipal amb caràcter temporal de 3 mesos. 
+
+**Segon.-** Notificar el present acord a la persona interessada. 
+
+# **113JG/17.- PRÒRROGA CONVENI ENTRE LA FUNDACIÓ CASA DE CULTURA DE LA DIPUTACIÓ DE GIRONA I L’AJUNTAMENT DE SANT GREGORI PER L’ORGANITZACIÓ FITAG.-** 
+
+Atès que a la província de Girona hi ha una sèrie de grups amateurs de teatre que tenen un bon nivell. 
+
+Atès que l’Ajuntament de Sant Gregori desenvolupa sistemes de col·laboració amb grups de teatre amateur locals i som conscients de la importància del seu treball com a element de dinamització del territori; 
+
+Vist que la Fundació Casa de Cultura de Girona promou cada any la celebració del FITAG, Festival Internacional de Teatre Amateur de Girona, el qual acull companyies locals, nacionals i internacionals i que té la voluntat d’estendre aquesta manifestació a la resta de pobles de la província; 
+
+Vist el conveni de col·laboració entre la Fundació Casa de Cultura de la Diputació de Girona i l’Ajuntament de Sant Gregori per al desenvolupament del projecte FITAG als municipis 2017 de la demarcació de Girona. 
+
+Els reunits acorden:
+
+<!-- pàgina 8 -->
+
+**Primer.-** Aprovar el conveni de col·laboració entre la Fundació Casa de Cultura de la Diputació de Girona i l’Ajuntament de Sant Gregori per al desenvolupament del projecte FITAG als municipis 2017 de la demarcació de Girona. 
+
+**Segon.-** Facultar al Sr. Alcalde per signar els documents siguin necessaris per a fer efectiu aquest acord. 
+
+**Tercer.-** Comunicar el present acord a la Fundació Casa de Cultura de la Diputació de Girona. 
+
+**114JG/17.- PRECS I PREGUNTES** 
+
+No n’hi ha. 
+
+**115JG/17.- PROPOSTES URGENTS.-** 
+
+No n’hi ha. 
+
+No havent-hi més assumptes a tractar, s’aixeca la sessió a un quart de nou del vespre, aixecant-se la present que signe el Sr. Alcalde juntament amb mi la Secretària que en DONO FE
+
