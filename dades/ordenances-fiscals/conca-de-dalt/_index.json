@@ -1,0 +1,389 @@
+{
+ "municipi": {
+  "ine": "25161",
+  "nom": "Conca de Dalt",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://www.concadalt.cat",
+  "slug_portal": "concadedalt"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/concadedalt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2026
+  ],
+  "pagines": 39,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2024,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-d2eeeb",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 7, taxa de molturació i OF núm. 5, taxa pel subministrament d'aigua (BOPL 215)",
+   "data": "2023-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/215/202321509405.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/215/202321509405.pdf",
+   "fitxer": "documents/OF-2023-d2eeeb.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "7b311a8d7db81e6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16333394",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "5"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de molturació i OF núm. 5, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
+  },
+  {
+   "id": "OF-2023-8fa63a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 7, taxa de molturació (BOPL 247)",
+   "data": "2023-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/247/2023247010988.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/247/2023247010988.pdf",
+   "fitxer": "documents/OF-2023-8fa63a.md",
+   "pagines": 3,
+   "paraules": 806,
+   "sha256": "44a520ce59fcc73e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16333394",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de molturació",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2023-31b5c8",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 5, taxa pel subministrament d'aigua (BOPL 247)",
+   "data": "2023-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/247/2023247010987.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/247/2023247010987.pdf",
+   "fitxer": "documents/OF-2023-31b5c8.md",
+   "pagines": 5,
+   "paraules": 2150,
+   "sha256": "2154858ffdb2e2a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16333394",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "5"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e72c97",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per utilització privativa o aprofitament especial del domini públic local (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409219.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409219.pdf",
+   "fitxer": "documents/OF-2025-e72c97.md",
+   "pagines": 1,
+   "paraules": 139,
+   "sha256": "9882ce4cee365831",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592466",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per utilització privativa o aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2025-448edc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, taxa d'aigua (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409221.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409221.pdf",
+   "fitxer": "documents/OF-2025-448edc.md",
+   "pagines": 1,
+   "paraules": 126,
+   "sha256": "8cc3df370a66a063",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592466",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2025-84779b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa de molturació (BOPL 217)",
+   "data": "2025-11-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/217/202521709246.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/217/202521709246.pdf",
+   "fitxer": "documents/OF-2025-84779b.md",
+   "pagines": 1,
+   "paraules": 120,
+   "sha256": "da6f0740842ad6ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592466",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de molturació",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 217
+    }
+   }
+  },
+  {
+   "id": "OF-2025-623a40",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per utilització privativa o aprofitament especial del domini públic local (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010950.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010950.pdf",
+   "fitxer": "documents/OF-2025-623a40.md",
+   "pagines": 18,
+   "paraules": 8028,
+   "sha256": "5f518b7fa314bf81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592466",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per utilització privativa o aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f32b6a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, taxa d'aigua (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010949.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010949.pdf",
+   "fitxer": "documents/OF-2025-f32b6a.md",
+   "pagines": 6,
+   "paraules": 2165,
+   "sha256": "11cb61bef3505f50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592466",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2026-de19d5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 7, taxa de molturació d'olives al molí d'oli d'Aramunt (BOPL 1)",
+   "data": "2026-01-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/1/20261011088.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/1/20261011088.pdf",
+   "fitxer": "documents/OF-2026-de19d5.md",
+   "pagines": 3,
+   "paraules": 819,
+   "sha256": "b70cc637760214c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592466",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 7, taxa de molturació d'olives al molí d'oli d'Aramunt",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 1
+    }
+   }
+  }
+ ]
+}

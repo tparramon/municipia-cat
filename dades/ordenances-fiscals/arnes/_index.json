@@ -1,0 +1,468 @@
+{
+ "municipi": {
+  "ine": "43018",
+  "nom": "Arnes",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://arnes.altanet.org",
+  "slug_portal": "arnes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/arnes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 15,
+  "publicacions": 10,
+  "publicacions_text": 10,
+  "amb_text": 10
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-c04c7a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, axa per l'estacionament de vehicles de tracció mecànica en els espais naturals del municipi (BOPT 0)",
+   "data": "2025-07-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348444",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348444",
+   "fitxer": "documents/OF-2025-c04c7a.md",
+   "pagines": 1,
+   "paraules": 258,
+   "sha256": "d223827fb7be9057",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19847960",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, axa per l'estacionament de vehicles de tracció mecànica en els espais naturals del municipi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-04e72b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, axa per l'estacionament de vehicles de tracció mecànica en els espais naturals del municipi (BOPT 0)",
+   "data": "2025-09-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350203",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350203",
+   "fitxer": "documents/OF-2025-04e72b.md",
+   "pagines": 2,
+   "paraules": 727,
+   "sha256": "ca1f222b743e19b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19847960",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "19"
+     ],
+     "TX-ESTACIONAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, axa per l'estacionament de vehicles de tracció mecànica en els espais naturals del municipi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4e0d00",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 10, taxa per recollida d'escombraries / Article 6 (BOPT 0)",
+   "data": "2025-10-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351817",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351817",
+   "fitxer": "documents/OF-2025-4e0d00.md",
+   "pagines": 2,
+   "paraules": 429,
+   "sha256": "8911ca259ea4f8df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507774",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per recollida d'escombraries / Article 6",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-de9d06",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 10, taxa per recollida d'escombraries / Article 6 (BOPT 0)",
+   "data": "2025-12-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353989",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353989",
+   "fitxer": "documents/OF-2025-de9d06.md",
+   "pagines": 2,
+   "paraules": 497,
+   "sha256": "3cafedc330d118c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507774",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per recollida d'escombraries / Article 6",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ba668c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 20, taxa de l'ús de la sala de vetlles del municipi / Article 7 (BOPT 0)",
+   "data": "2026-03-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/357122",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357122",
+   "fitxer": "documents/OF-2026-ba668c.md",
+   "pagines": 1,
+   "paraules": 595,
+   "sha256": "546ab79dec9232c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507774",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa de l'ús de la sala de vetlles del municipi / Article 7",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-47031b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 22, taxa per aprofitament especial o utilització privativa dels béns de domini públic i la prestació d'altres serveis / Article 4 (BOPT 0)",
+   "data": "2026-03-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/357200",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357200",
+   "fitxer": "documents/OF-2026-47031b.md",
+   "pagines": 1,
+   "paraules": 393,
+   "sha256": "ac97825c9e078656",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507774",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per aprofitament especial o utilització privativa dels béns de domini públic i la prestació d'altres serveis / Article 4",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-08fce0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 20, taxa de l'ús de la sala de vetlles del municipi / Article 7 (BOPT 0)",
+   "data": "2026-04-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358918",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358918",
+   "fitxer": "documents/OF-2026-08fce0.md",
+   "pagines": 1,
+   "paraules": 448,
+   "sha256": "9f4e18f8b94972a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507774",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa de l'ús de la sala de vetlles del municipi / Article 7",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7d7553",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 22, taxa per aprofitament especial o utilització privativa dels béns de domini públic i la prestació d'altres serveis / Article 4 (BOPT 0)",
+   "data": "2026-04-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358916",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358916",
+   "fitxer": "documents/OF-2026-7d7553.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "61d04681586f0868",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507774",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per aprofitament especial o utilització privativa dels béns de domini públic i la prestació d'altres serveis / Article 4",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8a98cd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes (11, 19, 20 i 22) (BOPT 0)",
+   "data": "2026-10-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365568",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365568",
+   "fitxer": "documents/OF-2026-8a98cd.md",
+   "pagines": 1,
+   "paraules": 313,
+   "sha256": "b4489c240247c002",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22360312",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "20"
+     ],
+     "TX-ESTACIONAMENT": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes (11, 19, 20 i 22)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c65428",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre taxes (11, 19, 20 i 22) (BOPT 0)",
+   "data": "2026-12-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367531",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367531",
+   "fitxer": "documents/OF-2026-c65428.md",
+   "pagines": 3,
+   "paraules": 902,
+   "sha256": "f151316d3769cdf8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22360312",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "20"
+     ],
+     "TX-ESTACIONAMENT": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes (11, 19, 20 i 22)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

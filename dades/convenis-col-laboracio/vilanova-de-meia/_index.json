@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25250",
+  "nom": "Vilanova de Meià",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.vilanovameia.cat",
+  "slug_portal": "vilanovademeia"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vilanovademeia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-da6aa7",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Vilanova de Meià per a la implantació del primer cicle de l'educació infantil a l'escola rural Escola Mare de Déu del Puig de Meià  Zer El Romaní.",
+   "data": "2024-09-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0903/2024_5_0903_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0903/2024_5_0903_0.pdf",
+   "fitxer": "documents/CVL-2024-da6aa7.md",
+   "pagines": 5,
+   "paraules": 2280,
+   "sha256": "d3be2523ed17df28",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-c2e1ba",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vilanova de Meià i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Vilanova Meià).",
+   "data": "2022-03-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0920/2022_5_0920_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0920/2022_5_0920_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "b97d8f09839ca05f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

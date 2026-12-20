@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25901",
+  "nom": "Vall de Cardós",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "https://vallcardos.ddl.net",
+  "slug_portal": "valldecardos"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/valldecardos/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-ecf64d",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Vall de Cardós per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2024-02-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0891/2024_5_0891_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0891/2024_5_0891_0.pdf",
+   "fitxer": "documents/CVL-2024-ecf64d.md",
+   "pagines": 6,
+   "paraules": 2412,
+   "sha256": "3129b77fe1060ebe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-00c2d4",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Vall de Cardós per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2022-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1481/2022_5_1481_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1481/2022_5_1481_0.pdf",
+   "fitxer": "documents/CVL-2022-00c2d4.md",
+   "pagines": 6,
+   "paraules": 2670,
+   "sha256": "662b413daf80d8d7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

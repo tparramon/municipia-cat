@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25208",
+  "nom": "Soriguera",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "https://soriguera.ddl.net",
+  "slug_portal": "soriguera"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/soriguera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2024-452eca",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2024-04-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/83/20248303549.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/83/20248303549.pdf",
+   "fitxer": "documents/RP-2024-452eca.md",
+   "pagines": 2,
+   "paraules": 465,
+   "sha256": "5a1238770d4a6e8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17009424"
+  },
+  {
+   "id": "RP-2024-6066d2",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Convocatòria (DOGC 9117)",
+   "data": "2024-03-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=980267&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=980267&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2024-6066d2.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "4071bd3646ee7bf7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17009424"
+  },
+  {
+   "id": "RP-2024-94f7d1",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPL 47)",
+   "data": "2024-03-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/47/20244701934.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/47/20244701934.pdf",
+   "fitxer": "documents/RP-2024-94f7d1.md",
+   "pagines": 10,
+   "paraules": 3377,
+   "sha256": "c8efd42d29d09c62",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17009424"
+  }
+ ]
+}

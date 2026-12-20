@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 285,
   "pagines": 80,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-f379ea",
@@ -1900,7 +1902,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.llanca.cat/wp-content/uploads/2024/06/1262-2024-Relacio-puntuacions-26-06-2024-ajudant-cuina-llar-2024.pdf (https://www.llanca.cat/wp-content/uploads/2024/06/1262-2024-Relacio-puntuacions-26-06-2024-ajudant-cuina-llar-2024.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://www.llanca.cat/wp-content/uploads/2024/06/1262-2024-Relacio-puntuacions-26-06-2024-ajudant-cuina-llar-2024.pdf (https://www.llanca.cat/wp-content/uploads/2024/06/1262-2024-Relacio-puntuacions-26-06-2024-ajudant-cuina-llar-2024.pdf: llanca.cat: 16 fallades seguides; no es",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2280,7 +2282,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.llanca.cat/wp-content/uploads/2024/01/BASES-Concurs-de-merits-informadors-turistics-195-2024.pdf (https://www.llanca.cat/wp-content/uploads/2024/01/BASES-Concurs-de-merits-informadors-turistics-195-2024.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://www.llanca.cat/wp-content/uploads/2024/01/BASES-Concurs-de-merits-informadors-turistics-195-2024.pdf (https://www.llanca.cat/wp-content/uploads/2024/01/BASES-Concurs-de-merits-informadors-turistics-195-2024.pdf: llanca.cat: 16 fallades seguides; no es torna a provar en a",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

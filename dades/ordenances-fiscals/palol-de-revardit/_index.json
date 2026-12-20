@@ -1,0 +1,382 @@
+{
+ "municipi": {
+  "ine": "17123",
+  "nom": "Palol de Revardit",
+  "comarca": "Pla de l'Estany",
+  "provincia": "Girona",
+  "web": "http://www.palol.cat",
+  "slug_portal": "palolderevardit"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/palolderevardit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2024,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 9,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2024,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-febde4",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 5 sobre taxes (BOPG 214)",
+   "data": "2023-11-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409471.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409471.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2023-65569c",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 5 sobre taxes (BOPG 247)",
+   "data": "2023-12-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247011277.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247011277.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247011277.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2024-239049",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Preu públic per l'ús de la pista de pàdel (BOPG 205)",
+   "data": "2024-10-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/205/202420508999.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/205/202420508999.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/205/202420508999.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'ús de la pista de pàdel",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 205
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4cf5be",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3, impost sobre activitats econòmiques i OF núm. 13, taxa pel subministrament d'aigua (BOPG 211)",
+   "data": "2025-11-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/2025211010020.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/2025211010020.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/2025211010020.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "3"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre activitats econòmiques i OF núm. 13, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2025-62a914",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3, impost sobre activitats econòmiques i OF núm. 13, taxa pel subministrament d'aigua (BOPG 246)",
+   "data": "2025-12-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011855.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011855.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011855.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "3"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre activitats econòmiques i OF núm. 13, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0226cd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 17, preu públic, prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal (BOPG 2)",
+   "data": "2026-01-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/2/20262012103.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/2/20262012103.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/2/20262012103.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 17, preu públic, prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 2
+    }
+   }
+  },
+  {
+   "id": "OF-2026-073fba",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 17, preu públic, prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal (BOPG 36)",
+   "data": "2026-02-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/36/20263601308.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/36/20263601308.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/36/20263601308.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 17, preu públic, prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 36
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c60370",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 13, taxa pel subministrament d'aigua (BOPG 191)",
+   "data": "2026-10-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/191/202619108430.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/191/202619108430.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/191/202619108430.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 191
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9779b8",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 13, taxa pel subministrament d'aigua (BOPG 233)",
+   "data": "2026-12-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010344.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010344.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/233/2026233010344.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 233
+    }
+   }
+  }
+ ]
+}

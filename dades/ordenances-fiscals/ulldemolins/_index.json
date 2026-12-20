@@ -1,0 +1,308 @@
+{
+ "municipi": {
+  "ine": "43157",
+  "nom": "Ulldemolins",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://www.ulldemolins.cat",
+  "slug_portal": "ulldemolins"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/ulldemolins/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 37,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-d214d0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 8 ordenances fiscals sobre taxes i 2 sobre preus públics (BOPT 0)",
+   "data": "2024-10-18",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241018&anyp=2024&num=09131&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241018&anyp=2024&num=09131&v=i",
+   "fitxer": "documents/OF-2024-d214d0.md",
+   "pagines": 1,
+   "paraules": 287,
+   "sha256": "fa1283bade0806ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255068",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "8 ordenances fiscals sobre taxes i 2 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-523646",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 8 ordenances fiscals sobre taxes i 2 sobre preus públics (BOPT 0)",
+   "data": "2024-12-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11381&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11381&v=i",
+   "fitxer": "documents/OF-2024-523646.md",
+   "pagines": 25,
+   "paraules": 10796,
+   "sha256": "d0fb7a126e7d4978",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255068",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "1"
+     ],
+     "TX-PUBLICITAT": [
+      "21"
+     ],
+     "TX-ESPORTS": [
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "30"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "8 ordenances fiscals sobre taxes i 2 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-534b0c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 10, taxa pel subministrament d'aigua (BOPT 0)",
+   "data": "2025-10-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351467",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351467",
+   "fitxer": "documents/OF-2025-534b0c.md",
+   "pagines": 1,
+   "paraules": 272,
+   "sha256": "58c3bc737de2d1b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20432104",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-256535",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 10, taxa pel subministrament d'aigua (BOPT 0)",
+   "data": "2026-01-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/355291",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/355291",
+   "fitxer": "documents/OF-2026-256535.md",
+   "pagines": 2,
+   "paraules": 868,
+   "sha256": "fcaf9d09a553735a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20432104",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c3862e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 9, taxa per la recollida d'escombraries i OF núm. 15, impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2026-10-19",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365446",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365446",
+   "fitxer": "documents/OF-2026-c3862e.md",
+   "pagines": 1,
+   "paraules": 271,
+   "sha256": "2417548d4b13d0dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346232",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "15"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la recollida d'escombraries i OF núm. 15, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-95bc60",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 9, taxa per la recollida d'escombraries i OF núm. 15, impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2026-12-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367315",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367315",
+   "fitxer": "documents/OF-2026-95bc60.md",
+   "pagines": 7,
+   "paraules": 3150,
+   "sha256": "871f6345baee262e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346232",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "15"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la recollida d'escombraries i OF núm. 15, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
