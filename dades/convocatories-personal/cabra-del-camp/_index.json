@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 7,
-  "sense_document": 7,
+  "total": 17,
+  "amb_text": 9,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 19,
+  "pagines": 41,
   "ocr": 0,
-  "pendents": 76
+  "pendents": 73
  },
- "pendents": 76,
+ "pendents": 73,
  "documents": [
   {
    "id": "CP-2025-5612f1",
@@ -293,6 +293,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17282158"
+  },
+  {
+   "id": "CP-2024-14f9d8",
+   "titol": "Borsa de treball de places d'Ordenança — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2024-04-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240423&anyp=2024&num=03608&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240423&anyp=2024&num=03608&v=i",
+   "fitxer": "documents/CP-2024-14f9d8.md",
+   "pagines": 20,
+   "paraules": 9273,
+   "sha256": "91337ef12657fe82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17282158"
+  },
+  {
+   "id": "CP-2024-b6798c",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-03-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240325&anyp=2024&num=02656&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240325&anyp=2024&num=02656&v=i",
+   "fitxer": "documents/CP-2024-b6798c.md",
+   "pagines": 2,
+   "paraules": 677,
+   "sha256": "b57d7e37be996c66",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13321831"
+  },
+  {
+   "id": "CP-2024-7df57b",
+   "titol": "1 plaça d'Auxiliar administratiu — Resultats (TA 0)",
+   "data": "2024-02-14",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=479944&idens=4303630008",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

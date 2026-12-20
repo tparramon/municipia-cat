@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 335,
+  "pagines": 337,
   "ocr": 0,
-  "pendents": 138
+  "pendents": 137
  },
- "pendents": 138,
+ "pendents": 137,
  "documents": [
   {
    "id": "AP-2026-4a87d3",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-cb511b",
+   "titol": "Acta del Ple ordinària del 17 de desembre de 2024",
+   "data": "2024-12-17",
+   "url": "https://media.seu-e.cat/acteca/1720820002/2024/bc1d694a-1f8f-4305-8ee3-f14b3cf339d4/ACTA_DESEMBRE2024.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1720820002/2024/bc1d694a-1f8f-4305-8ee3-f14b3cf339d4/ACTA_DESEMBRE2024.pdf",
+   "fitxer": "documents/AP-2024-cb511b.md",
+   "pagines": 2,
+   "paraules": 582,
+   "sha256": "6a99469a9a116acd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   }

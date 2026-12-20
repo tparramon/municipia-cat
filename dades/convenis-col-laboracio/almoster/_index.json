@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
+  "total": 13,
   "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 46,
+  "pagines": 54,
   "ocr": 0,
-  "pendents": 13
+  "pendents": 12
  },
- "pendents": 13,
+ "pendents": 12,
  "documents": [
   {
    "id": "CVL-2026-71643d",
@@ -253,6 +253,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-175023",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Almoster i el Consell Comarcal del Baix Camp per  a la prestació de serveis funeraris.",
+   "data": "2021-04-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3884/2021_11_3884_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3884/2021_11_3884_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 2947,
+   "sha256": "b28dd6cd8ae8d413",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }

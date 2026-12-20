@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 8,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 48,
+  "pagines": 78,
   "ocr": 0,
-  "pendents": 57
+  "pendents": 55
  },
- "pendents": 57,
+ "pendents": 55,
  "documents": [
   {
    "id": "CP-2026-4e54d0",
@@ -276,6 +276,25 @@
    "fitxa": null
   },
   {
+   "id": "CP-2025-d24890",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Convocatòria (DOGC 9385)",
+   "data": "2025-04-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1010732&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1010732&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2025-d24890.md",
+   "pagines": 1,
+   "paraules": 173,
+   "sha256": "142790d049df04d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19157774"
+  },
+  {
    "id": "CP-2025-068498",
    "titol": "Borsa de treball de places d'Administratiu — Convocatòria (DOGC 9385)",
    "data": "2025-04-03",
@@ -291,6 +310,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19157628"
+  },
+  {
+   "id": "CP-2025-64d723",
+   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2025-03-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250325&anyp=2025&num=02356&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250325&anyp=2025&num=02356&v=i",
+   "fitxer": "documents/CP-2025-64d723.md",
+   "pagines": 29,
+   "paraules": 12125,
+   "sha256": "3284228316e1d81f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19157628"
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 55,
+  "pagines": 73,
   "ocr": 1,
-  "pendents": 64
+  "pendents": 62
  },
- "pendents": 64,
+ "pendents": 62,
  "documents": [
   {
    "id": "CVL-2026-f833e8",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-4d446e",
+   "titol": "Conveni interadministratiu entre el Consell Comarcal del Bages i l'Ajuntament de Fonollosa per a portar a terme els projectes presentats a la convocatòria per a l'any 2024 del Programa Treball i Formació de les Línies MG52, PRGC, DONA, PANP i TRANS (Resolució EMT/4378/2023, de 21 de desembre).",
+   "data": "2024-12-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2138/2024_11_2138_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2138/2024_11_2138_0.pdf",
+   "fitxer": null,
+   "pagines": 13,
+   "paraules": 215,
+   "sha256": "fba4be5f99166c1d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 13 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-70d8d1",
+   "titol": "Conveni entre el Consell Comarcal del Bages i l'Ajuntament de Fonollosa per a la prestació d'assistència tècnica en matèria d'enginyeria.",
+   "data": "2024-02-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0207/2024_11_0207_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0207/2024_11_0207_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 3192,
+   "sha256": "c6c01706b5c05927",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }

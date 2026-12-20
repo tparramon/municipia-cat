@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 16,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 446,
+  "pagines": 490,
   "ocr": 0,
-  "pendents": 181
+  "pendents": 179
  },
- "pendents": 181,
+ "pendents": 179,
  "documents": [
   {
    "id": "AP-2026-7fc4cf",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 32,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-ce1dd9",
+   "titol": "Acta del Ple extraordinària del 3 de novembre de 2023",
+   "data": "2023-11-03",
+   "url": "https://media.seu-e.cat/acteca/1712080001/2023/d64c4ce5-0589-480d-ae60-ddc017cbd971/PLE%2008-03112023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1712080001/2023/d64c4ce5-0589-480d-ae60-ddc017cbd971/PLE%2008-03112023.pdf",
+   "fitxer": "documents/AP-2023-ce1dd9.md",
+   "pagines": 9,
+   "paraules": 3605,
+   "sha256": "2255263bc06738c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-6e623b",
+   "titol": "Acta del Ple ordinària del 24 de juliol de 2023",
+   "data": "2023-07-24",
+   "url": "https://media.seu-e.cat/acteca/1712080001/2023/a45b86be-d6a4-4678-a17a-6525e0d8e93f/PLE%2010-24072023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1712080001/2023/a45b86be-d6a4-4678-a17a-6525e0d8e93f/PLE%2010-24072023.pdf",
+   "fitxer": "documents/AP-2023-6e623b.md",
+   "pagines": 35,
+   "paraules": 13681,
+   "sha256": "ee86b77a0db158c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 35,
    "motor": "3",
    "fitxa": null
   }
