@@ -1,0 +1,886 @@
+{
+ "municipi": {
+  "ine": "08077",
+  "nom": "Esplugues de Llobregat",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://www.esplugues.cat",
+  "slug_portal": "espluguesdellobregat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/espluguesdellobregat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 108,
+  "publicacions": 21,
+  "publicacions_text": 21,
+  "amb_text": 21
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-5a0106",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 5, taxa per la prestació dels serveis d'intervenció de l'administració municipal en activitats i instal·lacions i OF núm. 15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3692338",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692338",
+   "fitxer": "documents/OF-2024-5a0106.md",
+   "pagines": 1,
+   "paraules": 368,
+   "sha256": "002cdcfd70b60f7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360218",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la prestació dels serveis d'intervenció de l'administració municipal en activitats i instal·lacions i OF núm. 15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-bf2c0b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3713925",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713925",
+   "fitxer": "documents/OF-2024-bf2c0b.md",
+   "pagines": 7,
+   "paraules": 2093,
+   "sha256": "05ee6de28e310bfa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360218",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d78c0e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, taxa per la prestació dels serveis d'intervenció administrativa a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3713968",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713968",
+   "fitxer": "documents/OF-2024-d78c0e.md",
+   "pagines": 7,
+   "paraules": 2544,
+   "sha256": "1894626db4432b08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360218",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la prestació dels serveis d'intervenció administrativa a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1fb568",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 12, preus públics de serveis esportius i instal·lacions esportives (BOPB 0)",
+   "data": "2025-02-07",
+   "url": "http://bop.diba.cat/anunci/3729085",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3729085",
+   "fitxer": "documents/OF-2025-1fb568.md",
+   "pagines": 1,
+   "paraules": 316,
+   "sha256": "1930860d11ac659d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360218",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 12, preus públics de serveis esportius i instal·lacions esportives",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a28eea",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 12, preus públics de serveis esportius i instal·lacions esportives (BOPB 0)",
+   "data": "2025-03-28",
+   "url": "http://bop.diba.cat/anunci/3748654",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3748654",
+   "fitxer": "documents/OF-2025-a28eea.md",
+   "pagines": 15,
+   "paraules": 3473,
+   "sha256": "351b6d2716b8b8f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360218",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 12, preus públics de serveis esportius i instal·lacions esportives",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cad970",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 25, taxa per la prestació municipal del servei de recollida i transport de residus municipals (BOPB 0)",
+   "data": "2025-11-04",
+   "url": "http://bop.diba.cat/anunci/3848592",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3848592",
+   "fitxer": "documents/OF-2025-cad970.md",
+   "pagines": 1,
+   "paraules": 340,
+   "sha256": "86b9b5e5ad0315e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per la prestació municipal del servei de recollida i transport de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4f31b5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 12, preus públics (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3879834",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879834",
+   "fitxer": "documents/OF-2025-4f31b5.md",
+   "pagines": 1,
+   "paraules": 316,
+   "sha256": "b0eb38417792bfc1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ee9cb1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 25, taxa per la prestació municipal del servei de recollida i transport de residus municipals (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3879886",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879886",
+   "fitxer": "documents/OF-2025-ee9cb1.md",
+   "pagines": 46,
+   "paraules": 514,
+   "sha256": "b7b64e2a4dc75654",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Esplugues de Llobregat (pàg. 45–46); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "45–46",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per la prestació municipal del servei de recollida i transport de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9d66d8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 12, preus públics (BOPB 0)",
+   "data": "2026-02-20",
+   "url": "http://bop.diba.cat/anunci/3899994",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3899994",
+   "fitxer": "documents/OF-2026-9d66d8.md",
+   "pagines": 15,
+   "paraules": 3342,
+   "sha256": "d0707eae20cccce4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2a6cf3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipals (BOPB 0)",
+   "data": "2026-04-02",
+   "url": "http://bop.diba.cat/anunci/3918218",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3918218",
+   "fitxer": "documents/OF-2026-2a6cf3.md",
+   "pagines": 1,
+   "paraules": 347,
+   "sha256": "3cffb416ce4ab419",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9105bd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipals (BOPB 0)",
+   "data": "2026-06-01",
+   "url": "http://bop.diba.cat/anunci/3948664",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3948664",
+   "fitxer": "documents/OF-2026-9105bd.md",
+   "pagines": 39,
+   "paraules": 19451,
+   "sha256": "ed3f459a78866e8f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (39 pàgines). S'ha transcrit el que fa referència a Esplugues de Llobregat (pàg. 1–39); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–39",
+   "pagines_text": 39,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9d095e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 26, impost sobre estades en establiments turístics (BOPB 0)",
+   "data": "2026-08-03",
+   "url": "http://bop.diba.cat/anunci/3978293",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3978293",
+   "fitxer": "documents/OF-2026-9d095e.md",
+   "pagines": 1,
+   "paraules": 340,
+   "sha256": "7b39fc60bcdfe9a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IEET": [
+      "26"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 26, impost sobre estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3e8133",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 26, impost sobre estades en establiments turístics (BOPB 0)",
+   "data": "2026-09-17",
+   "url": "http://bop.diba.cat/anunci/3991277",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3991277",
+   "fitxer": "documents/OF-2026-3e8133.md",
+   "pagines": 5,
+   "paraules": 1878,
+   "sha256": "9540e7b6d017f501",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565134",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "26"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 26, impost sobre estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8b5d1f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 12, preus públics (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4008922",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008922",
+   "fitxer": "documents/OF-2026-8b5d1f.md",
+   "pagines": 1,
+   "paraules": 303,
+   "sha256": "0bc924ed705bd6ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f253b9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 1, impost sobre construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4008698",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008698",
+   "fitxer": "documents/OF-2026-f253b9.md",
+   "pagines": 1,
+   "paraules": 338,
+   "sha256": "e23ccf6ceb8c889a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a82e15",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 9, taxa per la realització d'activitats juridicoadministratives de competència local i taxa d'utilització privativa o aprofitament especial del domini públic dels mercats municipals de Can Vidalet i La Plana (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4008921",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008921",
+   "fitxer": "documents/OF-2026-a82e15.md",
+   "pagines": 1,
+   "paraules": 360,
+   "sha256": "b27628ed5a3b870f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la realització d'activitats juridicoadministratives de competència local i taxa d'utilització privativa o aprofitament especial del domini públic dels mercats municipals de Can Vidalet i La Plana",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cd85d9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 13, impost sobre activitats econòmiques (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4008696",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008696",
+   "fitxer": "documents/OF-2026-cd85d9.md",
+   "pagines": 1,
+   "paraules": 336,
+   "sha256": "7dd23038e9cc554c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-196376",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 26, recàrrec sobre l'impost sobre les estades en establiments turístics (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4008691",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008691",
+   "fitxer": "documents/OF-2026-196376.md",
+   "pagines": 1,
+   "paraules": 341,
+   "sha256": "30b828f443040b3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IEET": [
+      "26"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 26, recàrrec sobre l'impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b1d786",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 12, preus públics (BOPB 0)",
+   "data": "2026-12-02",
+   "url": "http://bop.diba.cat/anunci/4022405",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4022405",
+   "fitxer": "documents/OF-2026-b1d786.md",
+   "pagines": 1,
+   "paraules": 316,
+   "sha256": "e39e18223ba21e03",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8f5202",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPB 0)",
+   "data": "2026-12-02",
+   "url": "http://bop.diba.cat/anunci/4022403",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4022403",
+   "fitxer": "documents/OF-2026-8f5202.md",
+   "pagines": 1,
+   "paraules": 344,
+   "sha256": "2c855862b1679cb1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d8bbfa",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 26, recàrrec sobre l'impost sobre les estades en establiments turístics (BOPB 0)",
+   "data": "2026-12-18",
+   "url": "http://bop.diba.cat/anunci/4029935",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029935",
+   "fitxer": "documents/OF-2026-d8bbfa.md",
+   "pagines": 5,
+   "paraules": 1908,
+   "sha256": "3b8deff26d3c3ef8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420993",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "26"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 26, recàrrec sobre l'impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
