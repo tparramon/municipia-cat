@@ -1,0 +1,529 @@
+{
+ "municipi": {
+  "ine": "08114",
+  "nom": "Martorell",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://www.martorelles.cat",
+  "slug_portal": "martorell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/martorell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 29,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-9c7feb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 5 sobre taxes i contribucions especials (BOPB 0)",
+   "data": "2024-10-23",
+   "url": "http://bop.diba.cat/anunci/3687996",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3687996",
+   "fitxer": "documents/OF-2024-9c7feb.md",
+   "pagines": 1,
+   "paraules": 448,
+   "sha256": "8edee1cbe86fadb1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 5 sobre taxes i contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-58dcc2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 5 sobre taxes i contribucions especials (BOPB 0)",
+   "data": "2024-12-16",
+   "url": "http://bop.diba.cat/anunci/3707439",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707439",
+   "fitxer": "documents/OF-2024-58dcc2.md",
+   "pagines": 10,
+   "paraules": 3368,
+   "sha256": "820f53abdeee48e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 5 sobre taxes i contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-424a65",
+   "titol": "Ordenances fiscals per a l'any 2025 — Modificació — OF núm. 2, impost sobre vehicles de tracció mecànica per declarar la nul·litat de ple dret de l'article 5.2 (BOPB 0)",
+   "data": "2025-03-20",
+   "url": "http://bop.diba.cat/anunci/3745582",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3745582",
+   "fitxer": "documents/OF-2025-424a65.md",
+   "pagines": 1,
+   "paraules": 502,
+   "sha256": "66749c0b80e7a444",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre vehicles de tracció mecànica per declarar la nul·litat de ple dret de l'article 5.2",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3cfbd1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Exposició al públic — Proposta relativa a l'OF núm. 2, impost sobre vehicles de tracció mecànica a l'espera de l'informe favorable de la Comissió Jurídica Assessora que declari la nul·litat de ple dret de l'article 5.2 (BOPB 0)",
+   "data": "2025-04-25",
+   "url": "http://bop.diba.cat/anunci/3761905",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3761905",
+   "fitxer": "documents/OF-2025-3cfbd1.md",
+   "pagines": 1,
+   "paraules": 384,
+   "sha256": "693cc074eb4411b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "exposicio",
+    "detall": "Proposta relativa a l'OF núm. 2, impost sobre vehicles de tracció mecànica a l'espera de l'informe favorable de la Comissió Jurídica Assessora que declari la nul·litat de ple dret de l'article 5.2",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5ac9e6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Nul·litat parcial — OF núm. 2, impost sobre vehicles de tracció mecànica, article 5.2 (BOPB 0)",
+   "data": "2025-07-29",
+   "url": "http://bop.diba.cat/anunci/3798134",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3798134",
+   "fitxer": "documents/OF-2025-5ac9e6.md",
+   "pagines": 1,
+   "paraules": 296,
+   "sha256": "2f6620e2978ebb4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c7a2fb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos i 5 sobre taxes (BOPB 0)",
+   "data": "2025-10-23",
+   "url": "http://bop.diba.cat/anunci/3838664",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3838664",
+   "fitxer": "documents/OF-2025-c7a2fb.md",
+   "pagines": 1,
+   "paraules": 447,
+   "sha256": "19c1f9f440f46f51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482483",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2a9a7a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos i 5 sobre taxes (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3880716",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880716",
+   "fitxer": "documents/OF-2025-2a9a7a.md",
+   "pagines": 13,
+   "paraules": 2701,
+   "sha256": "29246f83b7d299e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482483",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a495b8",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-10-22",
+   "url": "http://bop.diba.cat/anunci/4004133",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4004133",
+   "fitxer": "documents/OF-2026-a495b8.md",
+   "pagines": 1,
+   "paraules": 380,
+   "sha256": "63627b72b0e50edf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22367264",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
