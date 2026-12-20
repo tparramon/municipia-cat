@@ -1,0 +1,1320 @@
+{
+ "municipi": {
+  "ine": "08221",
+  "nom": "Sant Just Desvern",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://santjust.cat",
+  "slug_portal": "santjustdesvern"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santjustdesvern/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 440,
+  "publicacions": 33,
+  "publicacions_text": 32,
+  "amb_text": 32
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-a736c0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 16, preus públics (BOPB 0)",
+   "data": "2024-10-28",
+   "url": "http://bop.diba.cat/anunci/3689870",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689870",
+   "fitxer": "documents/OF-2024-a736c0.md",
+   "pagines": 1,
+   "paraules": 306,
+   "sha256": "761efb07652df76e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-bd2241",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-28",
+   "url": "http://bop.diba.cat/anunci/3689868",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689868",
+   "fitxer": "documents/OF-2024-bd2241.md",
+   "pagines": 1,
+   "paraules": 374,
+   "sha256": "0e8969a21f3d117b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ESTACIONAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "100"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-ESTACIONAMENT": [
+      "7"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15",
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-aec97a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 16, preus públics (DOGC 9279)",
+   "data": "2024-10-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998250&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998250&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-aec97a.md",
+   "pagines": 1,
+   "paraules": 326,
+   "sha256": "9617cb0d8caaebd2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9279
+    }
+   }
+  },
+  {
+   "id": "OF-2024-9f3735",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3713843",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713843",
+   "fitxer": null,
+   "pagines": 182,
+   "paraules": 66424,
+   "sha256": "50db76dd9f09d1e4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (182 pàgines). S'ha transcrit el que fa referència a Sant Just Desvern (pàg. 1–182); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–182",
+   "pagines_text": 182,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-fb753e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 16, preus públics (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3713790",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713790",
+   "fitxer": "documents/OF-2024-fb753e.md",
+   "pagines": 27,
+   "paraules": 7252,
+   "sha256": "bb3f60050a6c2f08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-026706",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (DOGC 9319)",
+   "data": "2024-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003144&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003144&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-026706.md",
+   "pagines": 1,
+   "paraules": 155,
+   "sha256": "82eaad72f670f633",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9319
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b26a0c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 16, preus públics (DOGC 9319)",
+   "data": "2024-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003121&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003121&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-b26a0c.md",
+   "pagines": 1,
+   "paraules": 129,
+   "sha256": "ee1cb418fb6a5acf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9319
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7932f3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari (BOPB 0)",
+   "data": "2025-03-05",
+   "url": "http://bop.diba.cat/anunci/3739764",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3739764",
+   "fitxer": "documents/OF-2025-7932f3.md",
+   "pagines": 1,
+   "paraules": 323,
+   "sha256": "f420741f6601ed1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-22a422",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari (DOGC 9366)",
+   "data": "2025-03-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008398&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008398&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-22a422.md",
+   "pagines": 1,
+   "paraules": 351,
+   "sha256": "57830f1104bae7dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9366
+    }
+   }
+  },
+  {
+   "id": "OF-2025-44af0b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari (BOPB 0)",
+   "data": "2025-04-30",
+   "url": "http://bop.diba.cat/anunci/3763352",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3763352",
+   "fitxer": "documents/OF-2025-44af0b.md",
+   "pagines": 25,
+   "paraules": 6755,
+   "sha256": "0c63124cce35e1c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-21096f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 17, preu públic per la prestació del servei d'escola bressol municipal (BOPB 0)",
+   "data": "2025-05-07",
+   "url": "http://bop.diba.cat/anunci/3764009",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3764009",
+   "fitxer": "documents/OF-2025-21096f.md",
+   "pagines": 1,
+   "paraules": 330,
+   "sha256": "d1f2ff04bd3a20da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, preu públic per la prestació del servei d'escola bressol municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-72814a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari (DOGC 9408)",
+   "data": "2025-05-08",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1013324&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1013324&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-72814a.md",
+   "pagines": 1,
+   "paraules": 137,
+   "sha256": "c1cc7271faa2d5ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 16, preus públics, annex 12, preu públic aparcament El Mil·lenari",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9408
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3b4c22",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 17, preu públic per la prestació del servei d'escola bressol municipal (DOGC 9408)",
+   "data": "2025-05-08",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1013408&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1013408&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-3b4c22.md",
+   "pagines": 1,
+   "paraules": 346,
+   "sha256": "de6b431769e81363",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, preu públic per la prestació del servei d'escola bressol municipal",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9408
+    }
+   }
+  },
+  {
+   "id": "OF-2025-788307",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 17, preu públic per la prestació del servei d'escola bressol municipal (BOPB 0)",
+   "data": "2025-07-16",
+   "url": "http://bop.diba.cat/anunci/3794862",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3794862",
+   "fitxer": "documents/OF-2025-788307.md",
+   "pagines": 14,
+   "paraules": 4510,
+   "sha256": "ba5381a10a7fdb98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, preu públic per la prestació del servei d'escola bressol municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-41a827",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència — OF núm. 17, preu públic per la prestació del servei d'escola bressol municipal (DOGC 9462)",
+   "data": "2025-07-25",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1020569&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1020569&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-41a827.md",
+   "pagines": 1,
+   "paraules": 140,
+   "sha256": "8be07c2198f86499",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306826",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9462
+    }
+   }
+  },
+  {
+   "id": "OF-2025-51fab1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança núm. 16, preus públics (BOPB 0)",
+   "data": "2025-11-03",
+   "url": "http://bop.diba.cat/anunci/3849781",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849781",
+   "fitxer": "documents/OF-2025-51fab1.md",
+   "pagines": 1,
+   "paraules": 307,
+   "sha256": "ccea4a44e6322d95",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança núm. 16, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8dd174",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-03",
+   "url": "http://bop.diba.cat/anunci/3849779",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849779",
+   "fitxer": "documents/OF-2025-8dd174.md",
+   "pagines": 1,
+   "paraules": 310,
+   "sha256": "2d1465a2962bce3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ESTACIONAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "OGGIR": [
+      "100"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-ESTACIONAMENT": [
+      "7"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-99d04a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança núm. 16, preus públics (DOGC 9535)",
+   "data": "2025-11-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028539&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028539&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-99d04a.md",
+   "pagines": 1,
+   "paraules": 328,
+   "sha256": "093ee880504082e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança núm. 16, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9535
+    }
+   }
+  },
+  {
+   "id": "OF-2025-82ece0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3877653",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877653",
+   "fitxer": "documents/OF-2025-82ece0.md",
+   "pagines": 120,
+   "paraules": 45481,
+   "sha256": "ab2323db3368b379",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (120 pàgines). S'ha transcrit el que fa referència a Sant Just Desvern (pàg. 1–120); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–120",
+   "pagines_text": 120,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ESTACIONAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "OGGIR": [
+      "100"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-ESTACIONAMENT": [
+      "7"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-04bb8a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança núm. 16, preus públics (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3877988",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877988",
+   "fitxer": "documents/OF-2025-04bb8a.md",
+   "pagines": 25,
+   "paraules": 6768,
+   "sha256": "92c7f2e75d57123f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança núm. 16, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7264f6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació (DOGC 9573)",
+   "data": "2025-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033270&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033270&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-7264f6.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "010e79aa1c140afc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9573
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b2da59",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència (DOGC 9573)",
+   "data": "2025-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033329&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033329&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-b2da59.md",
+   "pagines": 1,
+   "paraules": 136,
+   "sha256": "6f0300a9708974c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9573
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e7edae",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades (BOPB 0)",
+   "data": "2026-02-04",
+   "url": "http://bop.diba.cat/anunci/3894339",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3894339",
+   "fitxer": "documents/OF-2026-e7edae.md",
+   "pagines": 2,
+   "paraules": 726,
+   "sha256": "18a54f8b5eafcf60",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "correccio",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cedae8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 17, preu públic, servei d'escola bressol municipal (BOPB 0)",
+   "data": "2026-04-07",
+   "url": "http://bop.diba.cat/anunci/3922444",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3922444",
+   "fitxer": "documents/OF-2026-cedae8.md",
+   "pagines": 1,
+   "paraules": 333,
+   "sha256": "1e560e784fa068f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, preu públic, servei d'escola bressol municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-87e7e4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 17, preu públic, servei d'escola bressol municipal (DOGC 9644)",
+   "data": "2026-04-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1041847&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1041847&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-87e7e4.md",
+   "pagines": 1,
+   "paraules": 357,
+   "sha256": "45baa304b7044c19",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, preu públic, servei d'escola bressol municipal",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9644
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1ea22b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 17, preu públic, servei d'escola bressol municipal (BOPB 0)",
+   "data": "2026-06-17",
+   "url": "http://bop.diba.cat/anunci/3956626",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3956626",
+   "fitxer": "documents/OF-2026-1ea22b.md",
+   "pagines": 16,
+   "paraules": 4553,
+   "sha256": "444c4976b993f0a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, preu públic, servei d'escola bressol municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e5b82a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 29, recàrrec sobre l'impost sobre les estades en establiments turístics (BOPB 0)",
+   "data": "2026-06-29",
+   "url": "http://bop.diba.cat/anunci/3962903",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3962903",
+   "fitxer": "documents/OF-2026-e5b82a.md",
+   "pagines": 1,
+   "paraules": 234,
+   "sha256": "10e4f5de60e8b7cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IEET": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 29, recàrrec sobre l'impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4df3c5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 17, preu públic, servei d'escola bressol municipal (DOGC 9697)",
+   "data": "2026-07-01",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048569&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048569&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-4df3c5.md",
+   "pagines": 1,
+   "paraules": 140,
+   "sha256": "2cece762e06e552e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9697
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eb2b77",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 17, preu públic, servei d'escola bressol municipal (DOGC 9704)",
+   "data": "2026-07-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049330&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049330&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-eb2b77.md",
+   "pagines": 1,
+   "paraules": 140,
+   "sha256": "f7daa73d62456281",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9704
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4226a5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 29, recàrrec sobre l'impost sobre les estades en establiments turístics (BOPB 0)",
+   "data": "2026-08-26",
+   "url": "http://bop.diba.cat/anunci/3984405",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3984405",
+   "fitxer": "documents/OF-2026-4226a5.md",
+   "pagines": 5,
+   "paraules": 1820,
+   "sha256": "fc470d4ebbfbdb79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559098",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 29, recàrrec sobre l'impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3e604e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 16, preus públics (BOPB 0)",
+   "data": "2026-10-26",
+   "url": "http://bop.diba.cat/anunci/4006600",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4006600",
+   "fitxer": "documents/OF-2026-3e604e.md",
+   "pagines": 1,
+   "paraules": 307,
+   "sha256": "f7d6d0a2702b1e11",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22383189",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-70c597",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-26",
+   "url": "http://bop.diba.cat/anunci/4006599",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4006599",
+   "fitxer": "documents/OF-2026-70c597.md",
+   "pagines": 1,
+   "paraules": 378,
+   "sha256": "8f544de19b6338ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22383189",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "IEET",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "IEET": [
+      "29"
+     ],
+     "OGGIR": [
+      "100"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ESTACIONAMENT": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9830aa",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 16, preus públics (DOGC 9782)",
+   "data": "2026-10-28",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1057834&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1057834&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-9830aa.md",
+   "pagines": 1,
+   "paraules": 329,
+   "sha256": "3665a4d1463ca4bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22383189",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9782
+    }
+   }
+  }
+ ]
+}
