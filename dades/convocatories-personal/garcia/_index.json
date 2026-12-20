@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 3,
+  "total": 13,
+  "amb_text": 4,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 81,
+  "pagines": 103,
   "ocr": 0,
-  "pendents": 56
+  "pendents": 55
  },
- "pendents": 56,
+ "pendents": 55,
  "documents": [
   {
    "id": "CP-2026-089dd0",
@@ -255,6 +255,25 @@
    "pagines_text": 22,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/21639545"
+  },
+  {
+   "id": "CP-2026-6be3ff",
+   "titol": "Borsa de treball de places d'Agent cívic — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2026-05-19",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359685",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359685",
+   "fitxer": "documents/CP-2026-6be3ff.md",
+   "pagines": 22,
+   "paraules": 10060,
+   "sha256": "a56f5a5ed0300028",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21605401"
   }
  ]
 }

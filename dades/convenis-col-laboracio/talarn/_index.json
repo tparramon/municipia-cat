@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 67,
+  "pagines": 72,
   "ocr": 2,
-  "pendents": 2
+  "pendents": 1
  },
- "pendents": 2,
+ "pendents": 1,
  "documents": [
   {
    "id": "CVL-2023-3aa9dc",
@@ -272,6 +272,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-b557e5",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Talarn i el Consell Comarcal del Pallars Jussà, per la cessió d'ús dels espais o instal·lacions del municipi per realitzar el projectes d'atenció i millora d'espais públics, dins del programa Treball i Formació sobre les bases de l'Ordre TSF/296/2016 i la resolució TSF/2162/2017.",
+   "data": "2018-01-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0118/2018_11_0118_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0118/2018_11_0118_0.pdf",
+   "fitxer": "documents/CVL-2018-b557e5.md",
+   "pagines": 5,
+   "paraules": 1624,
+   "sha256": "1bff716fa798b145",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }

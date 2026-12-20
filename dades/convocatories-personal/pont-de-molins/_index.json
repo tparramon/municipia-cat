@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
+  "total": 14,
   "amb_text": 3,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 2,
   "pagines": 3,
   "ocr": 0,
-  "pendents": 55
+  "pendents": 54
  },
- "pendents": 55,
+ "pendents": 54,
  "documents": [
   {
    "id": "CP-2025-93f597",
@@ -274,6 +274,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19619657"
+  },
+  {
+   "id": "CP-2025-ad7831",
+   "titol": "1 plaça d'Auxiliar de serveis i neteja — Convocatòria (BOPG 113)",
+   "data": "2025-06-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305489.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305489.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305489.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

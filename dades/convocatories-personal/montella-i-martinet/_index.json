@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 3,
+  "total": 13,
+  "amb_text": 4,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 33,
+  "pagines": 53,
   "ocr": 0,
-  "pendents": 4
+  "pendents": 3
  },
- "pendents": 4,
+ "pendents": 3,
  "documents": [
   {
    "id": "CP-2024-dc9bec",
@@ -253,6 +253,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16752625"
+  },
+  {
+   "id": "CP-2024-313cf2",
+   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Bases específiques. Convocatòria. Temari (BOPL 20)",
+   "data": "2024-01-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/20/2024200570.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/20/2024200570.pdf",
+   "fitxer": "documents/CP-2024-313cf2.md",
+   "pagines": 20,
+   "paraules": 8504,
+   "sha256": "717665063ead4b8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16752625"
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 358,
+  "pagines": 391,
   "ocr": 0,
-  "pendents": 115
+  "pendents": 114
  },
- "pendents": 115,
+ "pendents": 114,
  "documents": [
   {
    "id": "AP-2024-4871d5",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 23,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2021-afd57d",
+   "titol": "Acta del Ple ordinària del 28 de juliol de 2021",
+   "data": "2021-07-28",
+   "url": "https://media.seu-e.cat/acteca/1716800000/2021/7cd838a5-eaf4-4b8e-8c79-63f31e18f3d2/ACTE%20DEL%20PLE%202809.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1716800000/2021/7cd838a5-eaf4-4b8e-8c79-63f31e18f3d2/ACTE%20DEL%20PLE%202809.pdf",
+   "fitxer": "documents/AP-2021-afd57d.md",
+   "pagines": 33,
+   "paraules": 13496,
+   "sha256": "1c76bd2bf4290f77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 33,
    "motor": "3",
    "fitxa": null
   }

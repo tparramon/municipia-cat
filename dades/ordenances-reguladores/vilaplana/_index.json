@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 65,
+  "pagines": 67,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-a84e6d",
@@ -388,6 +388,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/221549"
+  },
+  {
+   "id": "OR-2006-d634e7",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers",
+   "data": "2006-05-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/05/20060527/BOPT_20060527_038_039.pdf&067dc2b72f5aba0f4c4df36f73ba2661facea067bd892c283de5e9a0b8ade485",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2006_05_20060527_BOPT_20060527_038_039.pdf",
+   "fitxer": "documents/OR-2006-d634e7.md",
+   "pagines": 2,
+   "paraules": 2090,
+   "sha256": "cb5eccf4c1b5f170",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/209095"
   }
  ]
 }
