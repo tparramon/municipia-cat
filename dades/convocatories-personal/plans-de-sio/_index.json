@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 6,
-  "sense_document": 4,
+  "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 23,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-8f19e2",
@@ -204,6 +204,25 @@
    "titol": "1 plaça d'Auxiliar a la llar d'infants — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "data": "2020-08-24",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=261026&idens=2591180001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2020-facdcf",
+   "titol": "1 plaça d'Auxiliar a la llar d'infants — Bases específiques. Convocatòria (TA 0)",
+   "data": "2020-08-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=259280&idens=2591180001",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
