@@ -1,0 +1,2299 @@
+{
+ "municipi": {
+  "ine": "17114",
+  "nom": "Olot",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "https://www.olot.cat",
+  "slug_portal": "olot"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/olot/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 64,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-9bc7c7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPG 208)",
+   "data": "2024-10-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809410.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809410.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809410.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 208
+    }
+   }
+  },
+  {
+   "id": "OF-2024-9430b2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPG 210)",
+   "data": "2024-10-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009464.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009464.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009464.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2024-be7f4e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la pista de gel de la temporada 2024-2025 (BOPG 229)",
+   "data": "2024-11-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/229/2024229010242.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/229/2024229010242.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/229/2024229010242.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la pista de gel de la temporada 2024-2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 229
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a6a088",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics corresponents als espectacles d'arts escèniques, temporada Gener - Juny (BOPG 246)",
+   "data": "2024-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011161.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011161.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011161.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics corresponents als espectacles d'arts escèniques, temporada Gener — Juny",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2024-fc8dd0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — 5 ordenances fiscals sobre impostos, 14 sobre taxes, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPG 247)",
+   "data": "2024-12-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011437.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011437.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011437.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "5 ordenances fiscals sobre impostos, 14 sobre taxes, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bb8136",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de llibres de diversos autors (BOPG 41)",
+   "data": "2025-02-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101563.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101563.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101563.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de llibres de diversos autors",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3c4331",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics dels anuncis a la guia Activa l'Estiu (BOPG 41)",
+   "data": "2025-02-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101564.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101564.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101564.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics dels anuncis a la guia Activa l'Estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2025-90f7be",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de les activitats estiu 2025 (BOPG 41)",
+   "data": "2025-02-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101565.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101565.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101565.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de les activitats estiu 2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a59366",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics dels expositors de les fires 2025 (BOPG 41)",
+   "data": "2025-02-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101566.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101566.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101566.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics dels expositors de les fires 2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2025-84724d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.2.2, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 42)",
+   "data": "2025-03-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/42/20254201702.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/42/20254201702.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/42/20254201702.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "2.2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.2.2, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 42
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b5a794",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Tarifes dels serveis funeraris del cementiri municipal (BOPG 45)",
+   "data": "2025-03-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501718.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501718.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501718.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Tarifes dels serveis funeraris del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 45
+    }
+   }
+  },
+  {
+   "id": "OF-2025-60ee5d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per l'ús d'instal·lacions esportives i les activitats esportives (BOPG 62)",
+   "data": "2025-03-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202511.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202511.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202511.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'ús d'instal·lacions esportives i les activitats esportives",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 62
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4d71e9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic de l'edició municipal \"El tren d'Olot al pas del gegant\" (BOPG 62)",
+   "data": "2025-03-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202512.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202512.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202512.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic de l'edició municipal \"El tren d'Olot al pas del gegant\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 62
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b191b2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics del Festival Sismògraf (BOPG 74)",
+   "data": "2025-04-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/74/20257403214.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/74/20257403214.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/74/20257403214.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics del Festival Sismògraf",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 74
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3f6783",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2.2.2, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 83)",
+   "data": "2025-05-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/83/20258303680.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/83/20258303680.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/83/20258303680.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "2.2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.2.2, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 83
+    }
+   }
+  },
+  {
+   "id": "OF-2025-200f46",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Tarifes dels serveis funeraris (BOPG 86)",
+   "data": "2025-05-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603832.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603832.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603832.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes dels serveis funeraris",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 86
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fd2be8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic del torneig Futsal (BOPG 86)",
+   "data": "2025-05-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603843.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603843.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603843.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic del torneig Futsal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 86
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8d5a60",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics de l'escola municipal de música (BOPG 86)",
+   "data": "2025-05-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603845.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603845.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603845.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics de l'escola municipal de música",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 86
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1210b8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics de les escoles bressol municipals (BOPG 86)",
+   "data": "2025-05-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603847.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603847.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/86/20258603847.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics de les escoles bressol municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 86
+    }
+   }
+  },
+  {
+   "id": "OF-2025-844f20",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Preus públics per l'ús d'instal·lacions esportives municipals, excempció (BOPG 88)",
+   "data": "2025-05-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803989.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803989.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803989.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per l'ús d'instal·lacions esportives municipals, excempció",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 88
+    }
+   }
+  },
+  {
+   "id": "OF-2025-65518b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics per l'ús del gimnàs de l'Estadi d'Atletisme i del rocòdrom (BOPG 88)",
+   "data": "2025-05-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803990.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803990.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/88/20258803990.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per l'ús del gimnàs de l'Estadi d'Atletisme i del rocòdrom",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 88
+    }
+   }
+  },
+  {
+   "id": "OF-2025-aaf906",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic, plaça de braus (BOPG 103)",
+   "data": "2025-05-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/103/202510304651.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/103/202510304651.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/103/202510304651.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic, plaça de braus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 103
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2a7cdb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics, Fira Orígens (BOPG 115)",
+   "data": "2025-06-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/115/202511505351.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/115/202511505351.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/115/202511505351.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics, Fira Orígens",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 115
+    }
+   }
+  },
+  {
+   "id": "OF-2025-735fc7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'escola municipal d'expressió (BOPG 118)",
+   "data": "2025-06-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/118/202511805511.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/118/202511805511.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/118/202511805511.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'escola municipal d'expressió",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 118
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bd0b12",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3.10, taxa per la prestació del servei de clavegueram (BOPG 123)",
+   "data": "2025-06-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/123/202512305922.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/123/202512305922.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/123/202512305922.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "3.10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.10, taxa per la prestació del servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 123
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a5ca2a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic pel lloguer temporal d'habitatges situats al carrer dels Sastres núm. 39 (BOPG 139)",
+   "data": "2025-07-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906557.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906557.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906557.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic pel lloguer temporal d'habitatges situats al carrer dels Sastres núm. 39",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 139
+    }
+   }
+  },
+  {
+   "id": "OF-2025-193210",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la prestació del servei de clavegueram (BOPG 160)",
+   "data": "2025-08-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/160/202516007635.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/160/202516007635.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/160/202516007635.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 160
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f0fde9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, activitats d'arts escèniques, música i activitats dels Museus (BOPG 171)",
+   "data": "2025-09-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/171/202517108043.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/171/202517108043.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/171/202517108043.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitats d'arts escèniques, música i activitats dels Museus",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 171
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2d4cbb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la pista de gel (BOPG 176)",
+   "data": "2025-09-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/176/202517608221.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/176/202517608221.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/176/202517608221.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la pista de gel",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 176
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4f1bf6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per la utilització del Claustre de l'antic Convent del Carme d'Olot (BOPG 176)",
+   "data": "2025-09-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/176/202517608222.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/176/202517608222.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/176/202517608222.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per la utilització del Claustre de l'antic Convent del Carme d'Olot",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 176
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d651b5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, expositors Fira Orígens (BOPG 189)",
+   "data": "2025-10-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908722.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908722.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908722.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, expositors Fira Orígens",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
+  },
+  {
+   "id": "OF-2025-223870",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, recursos educatius escènics i musicals, curs 2025-2026 (BOPG 218)",
+   "data": "2025-11-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010196.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010196.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010196.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, recursos educatius escènics i musicals, curs 2025-2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 218
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1dcc7f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, activitats educatives curs 2025-2026 (BOPG 218)",
+   "data": "2025-11-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010198.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010198.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010198.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitats educatives curs 2025-2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 218
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6951e5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, torneig multiesportiu i casal de Nadal 2025 (BOPG 218)",
+   "data": "2025-11-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010206.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010206.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/218/2025218010206.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, torneig multiesportiu i casal de Nadal 2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 218
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e1e634",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 13 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 209)",
+   "data": "2025-11-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/209/202520909901.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/209/202520909901.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/209/202520909901.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 13 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7bd39a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, programació d'arts escèniques, música i activitats dels museus, temporada gener - juny (BOPG 240)",
+   "data": "2025-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011395.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011395.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011395.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, programació d'arts escèniques, música i activitats dels museus, temporada gener — juny",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2025-140eb0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics (BOPG 241)",
+   "data": "2025-12-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/241/2025241011412.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/241/2025241011412.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/241/2025241011412.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 241
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1bbc27",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 13 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 245)",
+   "data": "2025-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011831.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011831.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011831.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 13 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c6c507",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per les Fires del 2026 (BOPG 16)",
+   "data": "2026-01-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/16/2026160309.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/16/2026160309.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/16/2026160309.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per les Fires del 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 16
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e0b1dd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels anuncis d'activitats a la Guia Activa l'Estiu 2026 (BOPG 31)",
+   "data": "2026-02-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/31/2026310985.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/31/2026310985.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/31/2026310985.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels anuncis d'activitats a la Guia Activa l'Estiu 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 31
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c88ca6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per l'ús d'instal·lacions i activitats esportives (BOPG 55)",
+   "data": "2026-03-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265502030.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265502030.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265502030.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'ús d'instal·lacions i activitats esportives",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 55
+    }
+   }
+  },
+  {
+   "id": "OF-2026-95a331",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per l'activitat municipal Estiu Riu 2026 (BOPG 66)",
+   "data": "2026-04-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602558.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602558.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602558.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'activitat municipal Estiu Riu 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 66
+    }
+   }
+  },
+  {
+   "id": "OF-2026-51ddfc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per les activitats del Festival Sismògraf (BOPG 66)",
+   "data": "2026-04-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602560.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602560.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602560.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per les activitats del Festival Sismògraf",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 66
+    }
+   }
+  },
+  {
+   "id": "OF-2026-027aae",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel servei d'escoles bressol municipals (BOPG 79)",
+   "data": "2026-04-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/79/20267903203.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/79/20267903203.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/79/20267903203.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei d'escoles bressol municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 79
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fd0617",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics i condicions de gestió de les inscripcions de l'Escola Municipal de Música d'Olot, curs 2026-2027 (BOPG 105)",
+   "data": "2026-06-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/105/202610504729.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/105/202610504729.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/105/202610504729.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics i condicions de gestió de les inscripcions de l'Escola Municipal de Música d'Olot, curs 2026-2027",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 105
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dc9ec9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics i condicions de gestió de les inscripcions de l'Escola Municipal d'Expressió d'Olot, curs 2026-2027 (BOPG 105)",
+   "data": "2026-06-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/105/202610504730.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/105/202610504730.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/105/202610504730.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics i condicions de gestió de les inscripcions de l'Escola Municipal d'Expressió d'Olot, curs 2026-2027",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 105
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7dd34d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la prestació del servei de recàrrega de vehicles elèctrics (BOPG 108)",
+   "data": "2026-06-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/108/202610804751.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/108/202610804751.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/108/202610804751.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació del servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 108
+    }
+   }
+  },
+  {
+   "id": "OF-2026-de48bd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, venda de jocs i llibres culturals als museus dels Sants d'Olot i al museu de la Garrotxa (BOPG 126)",
+   "data": "2026-07-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/126/202612605783.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/126/202612605783.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/126/202612605783.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, venda de jocs i llibres culturals als museus dels Sants d'Olot i al museu de la Garrotxa",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 126
+    }
+   }
+  },
+  {
+   "id": "OF-2026-11d92a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, inscripció al torneig jove de futsala (BOPG 126)",
+   "data": "2026-07-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/126/202612605784.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/126/202612605784.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/126/202612605784.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic, inscripció al torneig jove de futsala",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 126
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6ecef0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per la programació d'arts escèniques, música i activitats dels museus d'Olot de la temporada de setembre a desembre 2026 (BOPG 133)",
+   "data": "2026-07-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/133/202613306062.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/133/202613306062.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/133/202613306062.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per la programació d'arts escèniques, música i activitats dels museus d'Olot de la temporada de setembre a desembre 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 133
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8bb9d1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics / Article 6 (BOPG 145)",
+   "data": "2026-07-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/145/202614506758.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/145/202614506758.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/145/202614506758.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics / Article 6",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 145
+    }
+   }
+  },
+  {
+   "id": "OF-2026-47c6f0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel lloguer temporal d'habitatges municipals situats al carrer dels sastres 39 destinats a estudiants, curs 2026-2027 (BOPG 151)",
+   "data": "2026-08-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106921.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106921.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106921.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel lloguer temporal d'habitatges municipals situats al carrer dels sastres 39 destinats a estudiants, curs 2026-2027",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 151
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d4f897",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics de la programació de recursos educatius, escènics i musicals de la temporada 2026-2027 (BOPG 151)",
+   "data": "2026-08-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106923.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106923.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106923.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics de la programació de recursos educatius, escènics i musicals de la temporada 2026-2027",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 151
+    }
+   }
+  },
+  {
+   "id": "OF-2026-bb3a88",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics / Article 6 (BOPG 182)",
+   "data": "2026-09-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208136.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208136.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208136.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics / Article 6",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 182
+    }
+   }
+  },
+  {
+   "id": "OF-2026-284c6a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPG 210)",
+   "data": "2026-11-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009450.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009450.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009450.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9ba722",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics per l'activitat de la pista de gel a la plaça Major (BOPG 218)",
+   "data": "2026-11-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/218/202621809632.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/218/202621809632.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/218/202621809632.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'activitat de la pista de gel a la plaça Major",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 218
+    }
+   }
+  },
+  {
+   "id": "OF-2026-114d4c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics del projecte \"colònies d'hivern\" per a infants (BOPG 237)",
+   "data": "2026-12-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010533.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010533.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010533.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics del projecte \"colònies d'hivern\" per a infants",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 237
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e0a710",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics de l'arxiu (BOPG 240)",
+   "data": "2026-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010745.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010745.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'arxiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2026-40adf3",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics de la Brigada municipal (BOPG 240)",
+   "data": "2026-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010746.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010746.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010746.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics de la Brigada municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2bb3db",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics de l'Espai Cràter (BOPG 240)",
+   "data": "2026-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010747.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010747.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010747.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'Espai Cràter",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3f57ae",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics aplicables a les fires i esdeveniments organitzats per l'Ajuntament (BOPG 240)",
+   "data": "2026-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010748.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010748.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010748.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics aplicables a les fires i esdeveniments organitzats per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fc5238",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic del llibre \"Narcís Molins i Fàbrega. El periodista compromès\" (BOPG 240)",
+   "data": "2026-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010749.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010749.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010749.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic del llibre \"Narcís Molins i Fàbrega. El periodista compromès\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ecc703",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic del concert \"La Xerinola de Nadal\" (BOPG 240)",
+   "data": "2026-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010750.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010750.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010750.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic del concert \"La Xerinola de Nadal\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4baa1d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics per a la utilització dels equipaments i espais culturals municipals i la prestació de serveis culturals (BOPG 240)",
+   "data": "2026-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010751.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010751.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/240/2026240010751.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics per a la utilització dels equipaments i espais culturals municipals i la prestació de serveis culturals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  }
+ ]
+}
