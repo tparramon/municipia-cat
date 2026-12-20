@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08098",
+  "nom": "Sant Salvador de Guardiola",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.santsalvadordeguardiola.cat",
+  "slug_portal": "santsalvadordeguardiola"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santsalvadordeguardiola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2026-0b3a4e",
+   "titol": "Ajuntament de Sant Salvador de Guardiola, empleats públics",
+   "data": "2026-04-22",
+   "url": "https://cido.diba.cat/convenis_collectius/16004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
