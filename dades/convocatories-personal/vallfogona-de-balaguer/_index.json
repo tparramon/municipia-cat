@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 14,
   "sense_document": 6,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 142,
+  "pagines": 166,
   "ocr": 0,
-  "pendents": 55
+  "pendents": 52
  },
- "pendents": 55,
+ "pendents": 52,
  "documents": [
   {
    "id": "CP-2026-5c8bb3",
@@ -369,6 +369,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2025-56c5cd",
+   "titol": "Borsa de treball de places de Monitor de lleure — Convocatòria (DOGC 9420)",
+   "data": "2025-05-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014896&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014896&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2025-56c5cd.md",
+   "pagines": 1,
+   "paraules": 351,
+   "sha256": "8575da92ced760b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19508426"
+  },
+  {
+   "id": "CP-2025-54b46f",
+   "titol": "Borsa de treball de places de Monitor de lleure — Bases específiques. Convocatòria (BOPL 98)",
+   "data": "2025-05-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/98/20259804162.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/98/20259804162.pdf",
+   "fitxer": "documents/CP-2025-54b46f.md",
+   "pagines": 22,
+   "paraules": 8475,
+   "sha256": "21c71dbd163b5735",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19508426"
+  },
+  {
+   "id": "CP-2025-789c38",
+   "titol": "1 plaça d'Auxiliar administratiu — Convocatòria (BOE 119)",
+   "data": "2025-05-17",
+   "url": "https://www.boe.es/boe/dias/2025/05/17/pdfs/BOE-A-2025-9762.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2025/05/17/pdfs/BOE-A-2025-9762.pdf",
+   "fitxer": "documents/CP-2025-789c38.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "a9926ea662b4c869",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19038751"
   }
  ]
 }

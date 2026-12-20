@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 143,
+  "pagines": 161,
   "ocr": 0,
-  "pendents": 121
+  "pendents": 119
  },
- "pendents": 121,
+ "pendents": 119,
  "documents": [
   {
    "id": "AP-2023-4deec6",
@@ -253,6 +253,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-f5c2e4",
+   "titol": "Acta del Ple extraordinària del 28 de octubre de 2022",
+   "data": "2022-10-28",
+   "url": "https://media.seu-e.cat/acteca/2523260009/2022/eee1bc49-f290-4062-bf0d-ebfc2d6f2231/ACTA%20PLE%2006_2022%20DE%2028.10.2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2523260009/2022/eee1bc49-f290-4062-bf0d-ebfc2d6f2231/ACTA%20PLE%2006_2022%20DE%2028.10.2022.pdf",
+   "fitxer": "documents/AP-2022-f5c2e4.md",
+   "pagines": 5,
+   "paraules": 1543,
+   "sha256": "f305ed81f38b0a3f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-59e7b1",
+   "titol": "Acta del Ple ordinària del 29 de setembre de 2022",
+   "data": "2022-09-29",
+   "url": "https://media.seu-e.cat/acteca/2523260009/2022/a2308c55-fdcf-47b1-86b8-8f55b6be02c9/ACTA%20PLE%2005_2022%20DE%2029.09.2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2523260009/2022/a2308c55-fdcf-47b1-86b8-8f55b6be02c9/ACTA%20PLE%2005_2022%20DE%2029.09.2022.pdf",
+   "fitxer": "documents/AP-2022-59e7b1.md",
+   "pagines": 13,
+   "paraules": 5207,
+   "sha256": "edf0572ce8152cc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": null
   }

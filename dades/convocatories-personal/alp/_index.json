@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 4,
+  "total": 17,
+  "amb_text": 5,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 28,
+  "errors": 4,
+  "pagines": 29,
   "ocr": 0,
-  "pendents": 65
+  "pendents": 63
  },
- "pendents": 65,
+ "pendents": 63,
  "documents": [
   {
    "id": "CP-2026-eacb8b",
@@ -312,6 +312,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2026-361a62",
+   "titol": "1 plaça d'Auxiliar administratiu de cultura i dinamització cultural i responsable de la sala de lectura — Bases específiques. Convocatòria (BOPG 136)",
+   "data": "2026-07-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/136/202613606323.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/136/202613606323.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/136/202613606323.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2026-260555",
+   "titol": "1 plaça de Tècnic d'administració general - assessor jurídic — Convocatòria (DOGC 9695)",
+   "data": "2026-06-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048252&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048252&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-260555.md",
+   "pagines": 1,
+   "paraules": 168,
+   "sha256": "f8c0c9c3ba1f04e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21756884"
   }
  ]
 }

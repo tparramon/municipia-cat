@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 15,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 504,
+  "pagines": 558,
   "ocr": 0,
-  "pendents": 60
+  "pendents": 58
  },
- "pendents": 60,
+ "pendents": 58,
  "documents": [
   {
    "id": "AP-2026-bf1964",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 60,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-b7894d",
+   "titol": "Acta del Ple extraordinària del 26 de setembre de 2023",
+   "data": "2023-09-26",
+   "url": "https://media.seu-e.cat/acteca/1790260009/2023/9e75dd4e-da6d-46fd-a9fe-89132c06bfe9/20231128_ACTA%20DEL%20PLE%202023-0010%20[ACTA%20PLE%20-%20Sessi%f3%20extr.%2026.09.2023].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1790260009/2023/9e75dd4e-da6d-46fd-a9fe-89132c06bfe9/20231128_ACTA%20DEL%20PLE%202023-0010%20[ACTA%20PLE%20-%20Sessi%f3%20extr.%2026.09.2023].pdf",
+   "fitxer": "documents/AP-2023-b7894d.md",
+   "pagines": 6,
+   "paraules": 2591,
+   "sha256": "cc1e1eefe1be9d41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-b58a70",
+   "titol": "Acta del Ple ordinària del 27 de juliol de 2023",
+   "data": "2023-07-27",
+   "url": "https://media.seu-e.cat/acteca/1790260009/2023/7e642fd6-4784-4414-b38d-10023f05eaa3/20231124_ACTA%20DEL%20PLE%202023-0009%20[ACTA%20PLE%20ORD.%2027.07.2023](1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1790260009/2023/7e642fd6-4784-4414-b38d-10023f05eaa3/20231124_ACTA%20DEL%20PLE%202023-0009%20[ACTA%20PLE%20ORD.%2027.07.2023](1).pdf",
+   "fitxer": "documents/AP-2023-b58a70.md",
+   "pagines": 48,
+   "paraules": 22500,
+   "sha256": "f7b99ba14dd86486",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 48,
    "motor": "3",
    "fitxa": null
   }
