@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 22,
-  "amb_text": 14,
-  "sense_document": 7,
+  "total": 24,
+  "amb_text": 15,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 162,
+  "pagines": 163,
   "ocr": 0,
-  "pendents": 26
+  "pendents": 24
  },
- "pendents": 26,
+ "pendents": 24,
  "documents": [
   {
    "id": "RP-2026-b46f99",
@@ -443,6 +443,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 64,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12664451"
+  },
+  {
+   "id": "RP-2022-3b4c7c",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples",
+   "data": "2022-12-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=398622&idens=4309820002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2022-43853f",
+   "titol": "1 plaça d'Administratiu — Correcció d'errades — Anunci 05/09/2022 (DOGC 8816)",
+   "data": "2022-12-20",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=945845&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=945845&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-43853f.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "aeaa713ad7f6bcc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12664451"
   }

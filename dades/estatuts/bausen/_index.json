@@ -4,7 +4,8 @@
   "nom": "Bausen",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://bausen.ddl.net"
+  "web": "https://bausen.ddl.net",
+  "slug_portal": "bausen"
  },
  "font": {
   "datasets": [
@@ -13,26 +14,29 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 1,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 4,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "ET-2001-927f4d",
+   "id": "ET-2001-56aee1",
    "titol": "Estatuts d'Elèctrica de Bausen, SL",
    "data": "2001-06-02",
-   "url": "https://cido.diba.cat/normativa_local/4884",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/06/20010602/BOPL_20010602_028_031.pdf&ade296c82da49a50cd7deba403da9e46711dabc27c895de0c72a53472fb722b0",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2001_06_20010602_BOPL_20010602_028_031.pdf",
-   "fitxer": "documents/ET-2001-927f4d.md",
+   "fitxer": "documents/ET-2001-56aee1.md",
    "pagines": 4,
-   "paraules": 4416,
+   "paraules": 4377,
    "sha256": "cf8c31805df7cb71",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -40,7 +44,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/4884"
   }
  ]
 }

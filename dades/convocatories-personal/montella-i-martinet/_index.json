@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 53,
+  "pagines": 66,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 2
  },
- "pendents": 3,
+ "pendents": 2,
  "documents": [
   {
    "id": "CP-2024-dc9bec",
@@ -274,6 +274,25 @@
    "pagines_text": 20,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16752625"
+  },
+  {
+   "id": "CP-2022-53a0b8",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPL 248)",
+   "data": "2022-12-30",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11383",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11383",
+   "fitxer": "documents/CP-2022-53a0b8.md",
+   "pagines": 13,
+   "paraules": 6012,
+   "sha256": "9b0a2386ee93264e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13582998"
   }
  ]
 }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
+  "total": 17,
   "amb_text": 3,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
+  "errors": 5,
   "pagines": 3,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-5e1f3c",
@@ -331,6 +331,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/11028450"
+  },
+  {
+   "id": "RP-2020-520134",
+   "titol": "1 plaça de Secretari interventor — Bases específiques. Convocatòria. Temari (BOPG 241)",
+   "data": "2020-12-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/241/202024109439.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/241/202024109439.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/241/202024109439.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

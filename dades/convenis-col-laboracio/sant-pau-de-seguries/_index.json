@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
-  "amb_text": 8,
+  "total": 18,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 117,
+  "pagines": 130,
   "ocr": 0,
-  "pendents": 26
+  "pendents": 24
  },
- "pendents": 26,
+ "pendents": 24,
  "documents": [
   {
    "id": "CVL-2024-60a5ae",
@@ -329,6 +329,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-312a0c",
+   "titol": "Conveni d'encàrrec de gestió entre el Consell Comarcal del Ripollès i l'Ajuntament de Sant Pau de Segúries per a la licitació conjunta del servei d'assistència i manteniment informàtics, suport en el desplegament de l'administració electrònica i dels serveis del Consorci AOC",
+   "data": "2020-12-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2446/2020_11_2446_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2446/2020_11_2446_0.pdf",
+   "fitxer": "documents/CVL-2020-312a0c.md",
+   "pagines": 11,
+   "paraules": 4001,
+   "sha256": "431fd9900c265c11",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-7821b2",
+   "titol": "Addenda de modificació del Conveni entre el Consell Comarcal del Ripollès i l'Ajuntament de Sant Pau de Segúries per a la contractació agregada del servei de neteja de diferents instal·lacions i edificis municipals.",
+   "data": "2020-11-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1401/2020_11_1401_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1401/2020_11_1401_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "b693ddbd2227e3a7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   }

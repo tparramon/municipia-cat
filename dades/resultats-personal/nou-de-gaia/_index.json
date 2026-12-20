@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 17,
-  "amb_text": 8,
+  "total": 18,
+  "amb_text": 9,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 55,
+  "pagines": 70,
   "ocr": 0,
-  "pendents": 14
+  "pendents": 13
  },
- "pendents": 14,
+ "pendents": 13,
  "documents": [
   {
    "id": "RP-2026-1fc2b8",
@@ -350,6 +350,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2023-d9ef05",
+   "titol": "1 plaça d'Arquitecte superior — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2023-10-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231030&anyp=2023&num=09222&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231030&anyp=2023&num=09222&v=i",
+   "fitxer": "documents/RP-2023-d9ef05.md",
+   "pagines": 15,
+   "paraules": 6663,
+   "sha256": "0efdbdc977796aba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16268637"
   }
  ]
 }

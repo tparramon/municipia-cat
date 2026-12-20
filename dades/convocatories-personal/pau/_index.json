@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 17,
+  "total": 18,
   "amb_text": 3,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 5,
+  "errors": 6,
   "pagines": 4,
   "ocr": 0,
-  "pendents": 10
+  "pendents": 9
  },
- "pendents": 10,
+ "pendents": 9,
  "documents": [
   {
    "id": "CP-2026-9f0c69",
@@ -345,6 +345,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/68/20226802901.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/68/20226802901.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2022-220001",
+   "titol": "1 plaça d'Agutzil-peó — Llista d'admesos i exclosos. Tribunal (BOPG 63)",
+   "data": "2022-03-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/63/20226302606.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/63/20226302606.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/63/20226302606.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

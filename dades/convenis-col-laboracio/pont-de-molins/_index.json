@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 17,
-  "amb_text": 8,
+  "total": 18,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 116,
+  "pagines": 132,
   "ocr": 0,
-  "pendents": 10
+  "pendents": 9
  },
- "pendents": 10,
+ "pendents": 9,
  "documents": [
   {
    "id": "CVL-2025-e91707",
@@ -348,6 +348,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-88324e",
+   "titol": "Conveni de Cooperació entre el Consell Comarcal de l'Alt Empordà i els Ajuntaments participants,  per a la realització del Programa Treball i Formació 2020 Extraordinari COVID19, del Servei d'Ocupació de Catalunya a la comarca de l'Alt Empordà.",
+   "data": "2020-11-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3452/2020_11_3452_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3452/2020_11_3452_0.pdf",
+   "fitxer": "documents/CVL-2020-88324e.md",
+   "pagines": 16,
+   "paraules": 7355,
+   "sha256": "04d66a7f16769dc5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
    "motor": "3",
    "fitxa": null
   }
