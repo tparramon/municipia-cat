@@ -102,6 +102,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           fets=$(git rev-list --count origin/main..HEAD)
+          if [ "$fets" -eq 0 ]; then
+            echo "dades no té cap commit per davant de main: no cal cap pull request."
+            numero=$(gh pr list --base main --head dades --state open --json number --jq '.[0].number // empty')
+            if [ -n "$numero" ]; then
+              gh pr close "$numero" --comment "Tancada automàticament: dades ja és dins de main i no hi ha res per fusionar."
+            fi
+            exit 0
+          fi
           commits=$(git log --oneline origin/main..HEAD | head -20)
           cos=$(printf '%s\n' \
             "Recull automàtic dels workers d'OCR i de text natiu." \
