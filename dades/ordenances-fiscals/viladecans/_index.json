@@ -1,0 +1,567 @@
+{
+ "municipi": {
+  "ine": "08301",
+  "nom": "Viladecans",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://www.viladecans.cat/ca",
+  "slug_portal": "viladecans"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/viladecans/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 87,
+  "publicacions": 10,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-846560",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 6 sobre taxes (BOPB 0)",
+   "data": "2024-09-30",
+   "url": "http://bop.diba.cat/anunci/3678701",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3678701",
+   "fitxer": "documents/OF-2024-846560.md",
+   "pagines": 2,
+   "paraules": 596,
+   "sha256": "b2314594aa9b80c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138391",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IVTM": [
+      "1.02"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "TX-RESIDUS": [
+      "1.16"
+     ],
+     "TX-CLAVEGUERAM": [
+      "1.20"
+     ],
+     "TX-CEMENTIRI": [
+      "1.09"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2ba0d3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 6 sobre taxes (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3714063",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714063",
+   "fitxer": "documents/OF-2024-2ba0d3.md",
+   "pagines": 29,
+   "paraules": 10022,
+   "sha256": "318c582ff93890ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138391",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IVTM": [
+      "1.02"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "TX-RESIDUS": [
+      "1.16"
+     ],
+     "TX-CLAVEGUERAM": [
+      "1.20",
+      "20"
+     ],
+     "TX-CEMENTIRI": [
+      "1.09"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e12c44",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1.04, impost de construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2025-03-04",
+   "url": "http://bop.diba.cat/anunci/3739594",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3739594",
+   "fitxer": "documents/OF-2025-e12c44.md",
+   "pagines": 1,
+   "paraules": 352,
+   "sha256": "fca6600afdfb149a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138391",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "1.04"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1.04, impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0ada91",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1.04, impost de construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2025-05-13",
+   "url": "http://bop.diba.cat/anunci/3765713",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765713",
+   "fitxer": null,
+   "pagines": 18,
+   "paraules": 7001,
+   "sha256": "9657eb35916c993f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138391",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "1.04"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1.04, impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c720d5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
+   "data": "2025-09-29",
+   "url": "http://bop.diba.cat/anunci/3821020",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3821020",
+   "fitxer": "documents/OF-2025-c720d5.md",
+   "pagines": 1,
+   "paraules": 459,
+   "sha256": "d74e1936e509ad4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335923",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IVTM": [
+      "1.02"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "TX-RESIDUS": [
+      "1.16"
+     ],
+     "TX-CLAVEGUERAM": [
+      "1.20"
+     ],
+     "TX-CEMENTIRI": [
+      "1.09"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3fc61a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3878728",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878728",
+   "fitxer": "documents/OF-2025-3fc61a.md",
+   "pagines": 96,
+   "paraules": 11099,
+   "sha256": "403722f78730badc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (96 pàgines). S'ha transcrit el que fa referència a Viladecans (pàg. 1, 7–8, 11–12, 20–23, 54–56, 64–65, 67–68, 72–76, 78–80, 94–96); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 7–8, 11–12, 20–23, 54–56, 64–65, 67–68, 72–76, 78–80, 94–96",
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335923",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IVTM": [
+      "1.02"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "TX-RESIDUS": [
+      "1.16"
+     ],
+     "TX-CLAVEGUERAM": [
+      "1.20"
+     ],
+     "TX-CEMENTIRI": [
+      "1.09"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-59b6d6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-02-02",
+   "url": "http://bop.diba.cat/anunci/3893143",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3893143",
+   "fitxer": "documents/OF-2026-59b6d6.md",
+   "pagines": 1,
+   "paraules": 325,
+   "sha256": "82790a94614a47ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335923",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "1.00"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-61f7f1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-03-26",
+   "url": "http://bop.diba.cat/anunci/3913235",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3913235",
+   "fitxer": "documents/OF-2026-61f7f1.md",
+   "pagines": 54,
+   "paraules": 1890,
+   "sha256": "8dbf8a94a9700dcf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (54 pàgines). S'ha transcrit el que fa referència a Viladecans (pàg. 26–28, 53–54); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "26–28, 53–54",
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335923",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-341efa",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 1.21, recàrrec de l'impost sobre les estades en establiments turístics (BOPB 0)",
+   "data": "2026-10-02",
+   "url": "http://bop.diba.cat/anunci/3994854",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3994854",
+   "fitxer": "documents/OF-2026-341efa.md",
+   "pagines": 1,
+   "paraules": 490,
+   "sha256": "cd5e464f5085eeaf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22267664",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IEET": [
+      "1.21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1.21, recàrrec de l'impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-05463f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 7 sobre taxes (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4009845",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4009845",
+   "fitxer": "documents/OF-2026-05463f.md",
+   "pagines": 2,
+   "paraules": 527,
+   "sha256": "991d76e13f800e7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22267664",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-PARADES",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IVTM": [
+      "1.02"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "TX-RESIDUS": [
+      "1.16"
+     ],
+     "TX-CEMENTIRI": [
+      "1.09"
+     ],
+     "TX-PARADES": [
+      "1.12"
+     ],
+     "TX-ESPORTS": [
+      "1.13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1.13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
