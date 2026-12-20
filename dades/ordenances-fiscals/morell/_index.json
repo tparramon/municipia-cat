@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 144,
+  "pagines": 147,
   "publicacions": 35,
-  "publicacions_text": 34,
-  "amb_text": 34
+  "publicacions_text": 35,
+  "amb_text": 35
  },
  "exercicis": [
   2025,
@@ -553,19 +553,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, preu públic per la prestació del servei de menjador escolar (BOPB 0)",
    "data": "2025-06-20",
    "url": "http://bop.diba.cat/anunci/3785278",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3785278",
+   "fitxer": "documents/OF-2025-d565bc.md",
+   "pagines": 3,
+   "paraules": 890,
+   "sha256": "caa3813f7be0f5d1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18206033",
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -573,7 +573,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
