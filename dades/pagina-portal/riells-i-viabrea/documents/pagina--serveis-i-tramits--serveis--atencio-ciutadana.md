@@ -1,0 +1,20 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "17146"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/riellsiviabrea/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+pagines: 1
+paraules: 420
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Urbanització Can Salvà, 1 | Riells i Viabrea | 972870752 | 972870418 | P1715500C | Selva | 8103470005 | Girona | 8001760009 | N | 2025 | 4635 | 2 | 2.698 |  | Municipis | 17404 | Tots els dies 9/13 i 15/19 | N | SV | 96 | H | Can Salvà | ajuntament@riellsiviabrea.cat | ajuntament@riellsiviabrea.cat | [enllaç](https://riellsiviabrea.cat) | Santa Coloma de Farners | Santa Coloma de Farners | riellencs | Can Salvà (Riells i Viabrea) | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1714630008) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=463206.2206&lat=4619370.4617) | [enllaç](https://goo.gl/maps/5Nuuu4bB1HwUvUNX8) |  | Benvolgut Alcalde President | 2009-11-02 | Ajuntament de Riells i Viabrea | Ajuntament de Riells i Viabrea | L01171463 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](https://riellsiviabrea.cat) | [enllaç](https://seu-e.cat/ca/web/riellsiviabrea/tramits-i-gestions) | [enllaç](https://www.seu-e.cat/web/riellsiviabrea/govern-obert-i-transparencia/serveis-i-tramits) | [enllaç](https://www.seu-e.cat/mygov/1714630008) | [enllaç](https://www.seu-e.cat/web/riellsiviabrea) | [enllaç](https://tauler.seu.cat/inici.do?idens=1714630008) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/3315268) | Amb seguretat i publicació d'evidències |  | [enllaç](http://ptop.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=cerca&municipiSel=17146&fromPage=load) | [enllaç](https://www.seu-e.cat/ca/web/riellsiviabrea/govern-obert-i-transparencia/serveis-i-tramits/tramits/notificacions-electroniques) | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | NO | SÍ | SÍ | NO | NO | SÍ |  | [enllaç](https://seu-e.cat/web/riellsiviabrea/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica) | [enllaç](https://seu-e.cat/ca/web/riellsiviabrea/tramits-i-gestions/-/tramits/tramit/12058627) | [enllaç](https://seu-e.cat/ca/web/riellsiviabrea/tramits-i-gestions/-/tramits/tramit/12058647) |

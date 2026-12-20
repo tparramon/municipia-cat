@@ -1,0 +1,456 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--61d6a1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08029"
+titol: "41. Relació de despeses del 6 al 10 d'agost de 2018"
+url: "https://seu-e.cat/documents/3343497/9235672/41.+Relaci%C3%B3+de+despeses+del+6+al+10+d%27agost+de+2018/cdda2c58-048c-43c2-a407-a0dc82f556c4"
+data: "2018"
+pdf: "https://seu-e.cat/documents/3343497/9235672/41.+Relaci%C3%B3+de+despeses+del+6+al+10+d%27agost+de+2018/cdda2c58-048c-43c2-a407-a0dc82f556c4"
+pagines: 12
+paraules: 3367
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Unitat Administrativa
+Ajuntament de Referència: CRG
+
+Cabrera de Mar
+
+e —2018/630 Aprovar la relació de despeses de la setmana del 6 al 10 d'agost de 2018
+
+Identificació de l'expedient
+
+Expedient 2018/941 relatiu a l'aprovació de les despeses de la setmana del 6 al 10 d'agost
+de 2018.
+
+Fets
+
+1. S'ha confeccionat relació de despeses per autoritzar, disposar, reconèixer l'obligació i
+ordenar el pagament per import total de 75.586.95 euros.
+
+2. L'alcalde és l'òrgan competent per aquesta aprovació d'acord amb l'article 53.1 g del
+Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei Municipal i de
+Règim local de Catalunya, els articles 60.1 i 62 del Reial Decret 500/1990 de 20 d'abril i la
+resolució d'alcaldia de data 25 d'abril de 2017.
+
+Resolució
+
+De conformitat amb l'article 175 del Reial Decret 2586/1986, de 28 de novembre, pel què
+s'aprova el Reglament d'organització, funcionament i règim jurídic de les entitats locals, es
+proposa a l'alcalde l'adopció de la resolució seguent:
+
+Per tant, resolc:
+1. Aprovar l'autorització, disposició, reconeixement de l'obligació i ordenació del pagament
+
+de les factures que han seguit el procediment del circuit de la despesa establert, per import
+de 75.586,95 euros segons relació adjunta amb número de referència F/2018/33.
+
+Cabrera de Mar, 8 d'agost de 2018
+
+L'alcalde, En dono fe,
+La/secretària accidental
+————
+
+Jordi Mir i Boix Immaculada Sanfeliu Parrado
+
+<!-- pàgina 3 -->
+
+I B 08/08/2018
+Norte de Número relació: F/2018/33 Full: 1
+Cabrera de Mar
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+PLICACIÓ - IVA - DESCOMPTES -
+Núm. Entrada (Cognoms i nom o raó social Núm. doc, Situació Any Org. Prog. Econ. RC,A,D Imports deduible Fi, Imports Import fac.
+Data registre. (Text explicatiu Data doc. Grup Factura Projecte ' Euros — Euros ú Euros Euros
+F/2018/2256 B63656037:—MALLOL 877/2018 Registrada 2018 ALC 9200 227990 848,63 848,63
+TRADUCTORS
+ASSOCIATS, S.L.
+02/08/2018 PLE ORDINARI DEL 12/07/2018 25/07/2018
+1F/2018/2283 77288414L RODON ROURA SALVI 11511 Registrada 2018 SOS 1621 227000 AD:220180001576 865,15 865,15
+03/08/2018 RECOLLIDA TRASTOS JULIOL 31/07/2018
+F/2018/2258 38808119N — ESTEBAN JIMENEZ 48 Registrada 2018 OPS 1532 210000 ( RC:22018002645 308,00 i 308,00
+CARLOS
+02/08/2018 FABRICACIÓ CARRO METÀL.LIC 31/07/2018
+F/2018/2254 J66940099 —YELO PINTORS, S.C.P. (058 Registrada 2018. OPS 9200 212000 l AD:220180005859 4.213,22 4.213,22
+02/08/2018 PINTAR l ESTUCAR PARETS DE LA 01/08/2018
+FAÇANA DEL AJUNTAMENT
+F/2018/2218 77288414L — RODON ROURA SALVI 11508 Registrada 2018 OPS 3370 227000  RC:22018002566 242,00 242,00
+27/07/2018 RETROEXCAVADORA PER LA 23/07/2018
+COL.LOCACIO DE CONTENIDORS A
+LA PLATJA DE CABRERA DE MAR
+F/2018/2163 A29018637 —A.EMBARBA, S.A. F18 4370 Registrada 2018 OPS 9200 212000 (.RC:22018000935 142,78 142,78
+23/07/2018 AOC:47373681 INSTALACION 09/07/2018
+GANCHO EN SALA DE MAQUINAS /
+INSPECCIÓN PERIÓDICA
+F/2018/2164 A29018637 A.EMBARBA, S.A. F18 4368 Registrada 2018 OPS 9200 212000 RC:22018000936 104,06 104,06
+23/07/2018 AOC:47373683 INSTALACION DE 09/07/2018
+BATERIAS PARA RESCATAMATIC. /
+INSPECCIÓN PERIÓDICA
+
+<!-- pàgina 4 -->
+
+: 08/08/2018
+Norte de Número relació: F/2018/33 Full: 2
+Cabrera de Mar
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - IVA - DESCOMPTES -
+Núm. Entrada (Cognoms i nom o raó social Núm. doc. Situació Any Org. Prog. Econ. RC,A,D Imports deduible A Imports Import fac.
+Data registre. Text explicatiu Data doc. Grup Factura Projecte is Euros — Euros : Euros Euros
+F/2018/2162 A29018637 —A.EMBARBA, S.A. F18 4371 Registrada 2018 OPS 9200 212000 ( RC:22018000827 103,67 103,67
+23/07/2018 AOC:47373680 INSTALACION 09/07/2018
+PLACA PUERTA CUARTO DE
+MAQUINAS / CARTEL INDICADOR
+DE CARGA MAXIMA / INSPECCIÓN
+PERIÓDICA /
+F/2018/2229 B62771043 — CRISTALLERIES 180373 Registrada 2018 OPS 1532 210000 777,87 771,87
+CASTRO, S.L.
+31/07/2018 ALBARA 180484. LAMINAT 545 25/07/2018
+PINÇA STREMLER 515 PINÇA
+STREMLER 8/10
+F/2018/2250 B65543969 TREBALLS 290 Registrada 2018 SOS 1720 227990 RC:22018001680 2.904,00 2.904,00
+FORESTALS
+PRESEGUE, S.L.
+01/08/2018 Retirada de pins afectats per la plaga 31/07/2018
+del Tomicus a l'entorn de la
+urbanització Santa Marta, Segons
+pressupost nr. 71
+F/2018/2251 B65543969 TREBALLS 291 Registrada 2018 SOS 1720 227990 RC:22018001681 3.509,00 3.509,00
+FORESTALS
+PRESEGUE, S.L.
+01/08/2018 Execució de la primera intervenció de 31/07/2018
+la franja perimetral de baixa
+combustibilitat al costat de la zona
+arqueològica de
+F/2018/2253 B60999562 ELS AVIS DE LA 2018/031 Registrada 2018 SOS 1720 227990 RC:22018002568 3.388,00 3.388,00
+FUSTA, S.L.
+02/08/2018 Retirada d'espècies invasores 31/07/2018
+(figueres de moro) a carrers, camins i
+Zones verdes A0C:47971899
+F/2018/2249 B60143187 — ALEMANY FITO 180893 Registrada 2018 SOS 1720 227990 RC:22018002867 2.153,80 2.153,80
+SANITARIS, S.L.
+01/08/2018 Tractament fitosanitari a diverses 01/08/2018
+
+Zones urbanes, pel control de cotxinilla
+a la vegetació d'opunties
+AOC:47946268
+
+<!-- pàgina 5 -->
+
+fins a la data de facturació, en el marc
+del contracte menor de serveis de
+consu
+
+3 08/08/2018
+Nota de Número relació: F/2018/33 Full: 3
+Cabrera de Har
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - IVA - DESCOMPTES -
+Núm. Entrada Cognoms i nom o raó social Núm. doc. Situació Any Org. Prog. Econ. RC,A,D imports deduible port Import fac.
+Data registre. Text explicatiu Data doc. Grup Factura Projecte - Euros — Euros i Euros Euros
+F/2018/2222 B62505987 —SERVISET-PLAGAS,S. 18/0525 Registrada 2018 OPS 1600 210000 140,80 140,80
+L
+27/07/2018 Desratització clavegueram. Control de 25/07/2018
+plagues corresponent al treball del
+mes de Julio 2018. AOC:47674708
+F/2018/2240 B50819507 — MULTIANAU, S.L. A 30129 Registrada 2018 OPS 9200 227000 j AD:220180005817 7.965,58 7.965,58
+31/07/2018 SERVEIS DE JULIOL 2018. SERVEIS 31/07/2018
+DE NETEJA EN EL CEIP PLA DE
+L'AVELLÀ DE L'AJUNTAMENT DE
+CABRERA DE MAR, SEGONS
+CONTRACT
+F/2018/2255 J66940099 —YELO PINTORS, S.C.P. 057 Registrada 2018 OPS 1532 210000 ( RC:22018001606 1.870,66 1.870,66
+02/08/2018 PINTAR MURS DE LA PLAÇA DEL 26/07/2018
+POBLE AMB COLOR
+F/2018/2260 B64158595 — NATUR TIXE, S.L. 18161 Registrada 2018 SAN 3110 227990 j RC:22018002641 7415 7475
+02/08/2018 MENJADOR COLONIA DE GATS. 27/07/2018
+1F/2018/2223 AB2018474 — TELEFONICA DE 60-G898-011315 Registrada 2018 SIN 9200 222000 1.400,07 1.400,07
+ESPANA, S.A.
+28/07/2018 FACTURACION CONCERTADA FIJA 28/07/2018
+MODALIDAD: CONCURS -
+AbonolRef.Factura: 064723001 -
+Periodo regular de cuotas: 01/07/2018
+a
+1F/2018/2187 A61790663 — ROTAGRAMA, S.A. 0 000436384 Registrada 2018 GOV 1330 221990 l RC:22018002346 1.411,01 1.411,01
+25/07/2018 AOC:47511178 ADHESIU DISTINTIU 25/07/2018
+APARCAMENT
+1F/2018/2149 A59108522: —ESTRATEGIA LOCAL, 2018 135 Registrada 2018 ALC 9200 226040 j AD:220180002197 5.808,00 5.808,00
+S.A.
+21/07/2018 Primera factura per treballs realitzats 21/07/2018
+
+<!-- pàgina 6 -->
+
+PLANTA BAIXA
+
+3 08/08/2018
+Artaret de Número relació: F/2018/33 Full: 4
+Cabrera de Mar
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - IVA - DESCOMPTES -
+Núm. Entrada Cognoms i nom o raó social Núm. doc. Situació Any Org. Prog. Econ. RC.A.D Imports deduible i port: Import fac.
+Data registre. (Text explicatiu Data doc. Grup Factura Projecte a Euros — Euros - Euros Euros
+F/2018/2182 A81440786 — SIEMENS RENTING, 53140100215374 Registrada 2018 SIN 9200 208000 66,51 66,51
+S.A.
+25/07/2018 QUOTA ARRENDAMENT GESTIO 05/07/2018
+ECONOMICA. 02/07- 01/08 2018
+F/2018/2191 B60289584. —SERVICIOS 27395 Registrada 2018 SIN 9200 206001 405,35 405,35
+OFIMATICOS DE
+BARCELONA, S.L.
+26/07/2018 120 ALQUILER DE: - 10 26/07/2018
+ORDENADORES LENOVO S510
+10RY - 10 MONITORES ASUS
+VE198S - 10 LICENCIAS DE
+MICROSOFT OFFICE BUSIN
+F/2018/2192 B60289584 — SERVICIOS 27404 Registrada 2018 SIN 9200 216000 128,14 128,14
+OFIMATICOS DE
+BARCELONA, S.L.
+26/07/2018 B1AF3000DD Modelo: 26/07/2018
+CLX9201NA-CLX9201NA ID: 25123
+Datos inst.: AJUNTAMENT DE
+CABRERA DE MAR Plaza
+AJUNTAMENT CABRERA DE M
+1F/2018/2211 B60793551 — STMMANTENIMIENTO 1149659 Registrada 2018 SIN 9200 216000 1.157,29 1.157,29
+S.L
+26/07/2018 575 COPIAS COLOR DE 25/07/2018
+MAQ.A4FM121002369 MOD.:
+INEO1224 Anterior A4- 53651 , Actual
+Ad: 54226 Ubicacion: CAN
+MARTINET - Avd
+F/2018/2234 A85127629 — GRENHXE RENT, S.A. 0000165126/2018 Registrada 2018 SIN 9200 203000 3981 39,81
+31/07/2018 LLOGUER MENSUAL JULIOL 01/07/2018
+SERVEIS TECNICS
+1F/2018/2233 A85127629 — GRENHRE RENT, S.A. 0000166822/2018 Registrada 2018 SIN 9200 203000 39,81 39,81
+31/07/2018 LLOGUER MENSUALS JULIOL 01/07/2018
+
+<!-- pàgina 7 -->
+
+ley 08/08/2018
+Neta de Número relació: F/2018/33 Full: 6
+Cabrera de Mar
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - IVA . DESCOMPTES -
+Núm. Entrada Cognoms i nom o raó social Núm. doc, Situació Any Org. Prog. Econ. RC,A,D Imports deduible C tes A Imp Import fac.
+Data registre. Text explicatiu Data doc. Grup Factura Projecte ' Euros) — Euros : d Euros Euros
+F/2018/2232 A85127629 — GRENXE RENT, S.A. 0000146475/2018 Registrada 2018 SIN 9200 203000 3981 3981
+31/07/2018 LLOGUER MENSUAL CENTRE 01/07/2018
+CIVIC JULIOL
+1F/2018/2230 B61473120 MANANTIAL DE 18035836 Registrada 2018 OPS 9200 221010 6276 62,76
+SALUD, S.L.U.
+31/07/2018 SERVEIS SOCIAL. CAL CONDE. 15/07/2018
+PERIODE JULIIOL
+F/2018/1991 B59383596 — ABS INFORMATICA, MV 1291 Registrada 2018 SIN 9200 227990 3.012,74 3.012,74
+S.L.
+10/07/2018 Contracte de manteniment i suport- 10/07/2018
+Periode del 01-07-2018 fins
+30-09-2018
+F/2018/2177 38839501E PRIMS MARTIN F13670 Registrada 2018 URB 1500 227060 RC:22018002562 78,90 78,90
+JORDINA :
+25/07/2018 COPIES A4 PLANOLS I 15/07/2018
+ENQUADERNAR. PROJECTE 4
+VIVENDES C. SERRA D'EN CARLES
+F/12018/2194 E66750696 ROIG ROCA 18-26 Registrada 2018 SIN 9200 220000 RC:22018002235 6,65 6,65
+GERMANS CB
+26/07/2018 BLOOM ELECTRIC 22/06/2018
+F/2018/2189 B61161022 SINTELEC 69606 Registrada 2018 SPE 2310 625010 AD:220160011661 309,28 309,28
+INFORMATICA, S.L. 2016/2/8S/16/16
+25/07/2018 AOC:47509978 ADAPTADOR DE 25/07/2018
+RED USB 2.04VVIFI ARCHER T2U /
+BASE 6 TOMASt CABLE
+PROLONGADOR
+F/2018/2186 B62175575 — SERVEIS VIALS DEL 2018//181824 Registrada 2018 GOV 1330 221990 j RC:22018002593 531,25 531,25
+VALLÈS, S.L.
+25/07/2018 AOC:47512416 - - — N. Operació: 24/07/2018
+220180008434 —( )/
+SEA900X600N1P - Senyal d'alumini,
+rectangular 900x600 mm., re
+
+<!-- pàgina 8 -->
+
+: 08/08/2018
+Nortaeet de Número relació: F/2018/33 Full: 6
+Cabrera de Mar
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - IVA - DESCOMPTES -
+Núm. Entrada Cognoms i nom o raó social Núm. doc. Situació Any Org. Prog. Econ. RC,A.D Imports deduible das: dl Imports Import fac.
+Data registre. Text explicatiu Data doc. Grup Factura Projecte ió Euros) — Euros r - Euros Euros
+F/2018/2227 B60670809 — UNICAL GRAPHIC,S.L. (18/1153 Registrada 2018 OPS 3370 227000 j RC:22018002068 363,00 363,00
+31/07/2018 SENYALITZACIO PLATJA POSTER 18/07/2018
+15"300. FLETXES INDICADORES EN
+MATXIMBRAT12"100 5 PER JOC
+MASCARA I PINTURA
+F/2018/2216 A08794315 RRONENDER 27680 Registrada 2018 OPS 9200 212000 RC:22018002553 2.919,52 2.919,52
+IBERICA, S.A.
+27/07/2018 MATERIAL NETEJA 20/07/2018
+F/2018/2228 J66926569 — PROMOVIP SINGULAR 1800142 Registrada 2018 OPS 9200 221040 (j RC:22018002639 52,27 52,27
+31/07/2018 POLOS TOP DONA BLAU. 24/07/2018
+F/2018/2168 B65349409 Q-STAR SERVEIS A 2018/A/2018236 Registrada 2018 OPS 3370 227000 AD:220180005624 7.350,75 7.350,75
+COSTERS
+INTEGRATS, S.L.
+24/07/2018 AOC :47444866 PAS. 01 ESPAI 24/07/2018
+PER A PERSONAL MOBILITAT
+REDUÍDA A PLATJA /.
+Instal-lació, mante
+1F/2018/1930 A79206223 LYRECO ESPANA, 7210323200 Registrada 2018 PRO 4330 227990 RC:22018002237 720,58 720,58
+S.A.
+04/07/2018 PAPEL RECICLADO. PAPEL 30/06/2018
+LYRECO. PR VISORES GIO.
+F/2018/2128 B63319545 QUID COMUNICACIÓ, Emit- 2456 Registrada 2018 COM 9240 226020 1.828,05 1.828,05
+S.L.
+19/07/2018 Servei de Gestió Integral iCabrera 68, 19/07/2018
+Juliol 2018
+F/2018/2153 43703791L RAMON CORRETGE SPARADIS DEL VILAR l Registrada 2018 JOV 3370 227990 RC:22018001554 749,96 749,96
+23/07/2018 ACTIVITAT I PICNIC. 13/07/2018
+
+<!-- pàgina 9 -->
+
+LL j 08/08/2018
+Arte de Número relació: F/2018/33 Full: 7
+Cabnora de Mar
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - IVA . DESCOMPTES -
+Núm. Entrada Cognoms i nom o raó social Núm. doc. Situació Any Org. Prog. Econ. RC,A,D Imports dedulble Imports Import fac.
+Data registre. Text explicatiu Data doc. Grup Factura Projecte i Euros — Euros - Euros Euros
+1F/2018/2193 B63596100 —OFFICE MATARO, S.L. l Emit 1 807519 Registrada 2018 FES 3380 227990 j RC:22018002625 331,91 331911.
+26/07/2018 PACR BANDEJA CARTON 35X44 25/07/2018
+50u. / PACR CUBIERTOS / PACX 100
+PLATOS 23 CM / PACR 100 VASOS
+330 CC TRANSP. / ROLLOS MANTEL
+F/2018/2169 B65959348 — NATURA LOCAL, SL 83/2018 Registrada 2018 PRO 4320 227990 j RC:22018002368 302,50 302,50
+24/07/2018 AOC:47450389 RC 22018002368 / 20/07/2018
+Aportació econòmica per
+léactualització tecnològica de la vveb i
+app., servei de permanènci
+F/2018/2166 B73554164 — TURA PUBLICIDAD, Emit- 4074 Registrada 2018 FES 3380 227990 j RC:22018002691 601,37 601,37
+SL
+24/07/2018 AOC:47397831 18A/1202. CAMISETA 23/07/2018
+BEAGLE.
+F/2018/2217 B65894842 —NOVELEC MARESME, —/1180700050 Registrada 2018 FES 3380 227990 j RC:22018002469 569,91 569,91
+S.L.
+27/07/2018 MTR. RETENAX CPRO RV-R 1RV 15/02/2018
+SGA BOB
+F/2018/2014 B96498829 GUIL ACCESORIOS 18 2187 Registrada 2018 FES 3380 623011 AD:220180007296 9.031,90 9.031,90
+DE MUSICA, S.L.
+13/07/2018 BARRERA ANTIAVALANCHA 12/07/2018
+ENYALUMINIO CON PELDANO
+SEGURIDAD / PUERTA
+ANTIAVALANCHA FABRICADAXEN
+ALUMINIO EN-AVV 6082 T6 / BAR
+F/2018/2092 36971882A — ANNA RIBOT URBITA T3-112 Registrada 2018 FES 3380 227990 j RC:22018002523 925,65 925,65
+16/07/2018 220180007711 Arts, jocs i fantasies 16/07/2018
+medievals
+1F/2018/2155 B65171175 — MAGIC PHIL GOOD, SL. / 442/2018 Registrada 2018 PRO 4320 227990 j RC:22018002522 90,75 9075
+23/07/2018 SERVEI PUNT INFORMACIO CAN 19/07/2018
+BENET 8 JULIOL
+
+<!-- pàgina 10 -->
+
+È 08/08/2018
+Mertareet de Número relació: F/2018/33 Full: 8
+Cabrera de Mar
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - IVA - DESCOMPTES -
+Núm. Entrada (Cognoms i nom o raó social Núm. doc. Situació Any Org. Prog. Econ. Imports deduible aj Imports Import fac.
+Data registre Text explicatiu Data doc. Grup Factura Projecte Euros) Euros L Euros Euros
+F/2018/2178 E62446695 BELLES ARTS BOTER, 17016 Registrada 2018 JOV 3370 227990 RC:22018002189 93,00 93,00
+C.B.
+25/07/2018 PINCELLS 713 N1/ 2244 N14/ 2258 10/07/2018
+N6/ 2245 N12
+F/2018/2181 B64145550 — HRLOUSNER S.L. 178-A/18 Registrada 2018 JOV 3370 227990 ( RC:22018001637 2.667,50 2.667,50
+25/07/2018 CONTRACTACIÓ DOS MONITORS 04/07/2018
+PER REALITZAR TALLER
+ANDROMINES 25 AL 27/07 2018
+1F/2018/2180— (B64145550 — HLOUSNER S.L. 177-A/18 Registrada 2018 JOV 3370 227990 j RC:22018001640 650,10 650,10
+25/07/2018 CONTRACTACIÓ MONITOR DE 04/07/2018
+CUINA ELS DIES 05/12/19/26 JULIOL
+F/2018/2176 G65201899 ASSOCIACIÓ 20180721002 Registrada 2018 JOV 3370 227990 RC:22018002569 1.000,00 1.000,00
+GRILLATS h
+25/07/2018 PARTICIPACIÓ JULIOL JOVE 21/07 23/07/2018
+AL TORNEIG FUTBOL 7
+F/2018/2197 E66750696 ROIG ROCA 18-33 Registrada 2018 SPE 2310 227990 RC:22018002690 39,43 39,43
+GERMANS CB
+26/07/2018 MOCADORS / XILL PAFF / BLOOM 23/07/2018
+ANTIMOSQUITS / AMBIPUR
+RECANVI
+F/2018/2220 43436854C ARTIGAS CALPENA 18/104 Registrada 2018 OPS 9200 212000 RC:22018002698 148,85 148,85
+ALBERT
+27/07/2018 CANVIAR LA BOMBA DE TREURE 24/07/2018
+LES AIGUES DELS CONDENSATS
+EQUIP AIRE CONDICIONAT
+CENTRE CIVIC EL PLA
+1F/2018/2219 77288414L RODON ROURA SALVI 1509 Registrada 2018 OPS 1532 210000 RC:22018000816 423,50 423,50
+27/07/2018 ARREGLAR PASSAREL.LES 23/07/2018
+MINUSVALIDS. REPAS LLERES I
+TORRENS
+
+<!-- pàgina 11 -->
+
+08/08/2018
+
+Morta de Número relació: F/2018/33 Full: 9
+Cabrera de Mar i
+J
+RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+- APLICACIÓ - ——i IVA . DESCOMPTES -
+Núm. Entrada (Cognoms i nom o raó social Núm. doc. Situació Any Org. Prog. Econ. RC,A,D I Imports dedulble C hè dl s Imports Import fac. Í
+Data registre. Text explicatiu Data doc. Grup Factura Projecte es Euros) — Euros , : Euros Euros
+F/2018/2259 38796821F ROSA COROMINAS 2842 Registrada 2018 SPE 2310 227990 617,10 617,10
+ALENTORN
+02/08/2018 66 MENU EL CASTELLET JULIOL 31/07/2018
+i Totals criseris 55695) I T I 75.586,95
+
+Cabrera de Mar, 8 d'Agost de 02018
+
+<!-- pàgina 12 -->
+
+ef 08/08/2018
+Morter o Mar Número relació: F/2018/33 Full: 10
+i RELACIÓ COMPTABLE DE FACTURES
+RELACIO FACTURES 8/8/2017
+RESUMEN DE LA APLICACIÓN
+Aplicación Descripción NP Facturas Importe Total
+2018 ALC 9200 226040 Jurídics, contenciosos 1 5.808,00
+2018 ALC 9200 227990 Empreses de col.laboració en els plens 1 848,63
+2018 COM 9240 226020 Butlletí i altres per participació ciutadana 1 1.828,05
+2018 FES 3380 227990 Empreses de festes populars i altres 4 2.428,84
+2018 FES 3380 623011 Material seguretat festes 1 9.031,90
+2018 GOV 1330 221990 Senyals de trànsit 2 1.942,26
+2018 JOV 3370 227990 Empreses d'activitats per joventut 5 5.160,56
+2018 OPS 1532 210000 Vies públiques I 4 3.380,03
+2018 OPS 1600 210000 Clavegueram 1 140,80
+2018 OPS 3370 227000 Empreses de despeses platja 3 7.955,75
+2018 OPS 9200 212000 Manteniment d'edificis 6 7.632,10
+2018 OPS 9200 221010 Aigua 1 62,76
+2018 OPS 9200 221040 Vestuari 1 592,27
+2018 OPS 9200 227000 Empreses de neteja d'edificis i altres 1 7.965,58
+2018 PRO 4320 227990 Empreses turisme 2 393,25
+2018 PRO 4330 227990 Empreses promoció econòmica 1 720,58
+2018 SAN 3110 227990 Empreses de recollida d'animals i altres 1 74,15
+2018 SIN 9200 203000 Lloguer fonts d'aigua 3 119,43
+2018 SIN 9200 206000 Lloguer multifuncions 1 66,51
+2018 SIN 9200 206001 Lloguer pc's 1 405,35
+2018 SIN 9200 216000 Despeses en fotocòpies 2 1.285,43
+2018 SIN 9200 220000 Material d'oficina i altres 1 665
+2018 SIN 9200 222000 Telefonia 1 1.400,07
+2018 SIN 9200 227990 Empreses d'informàtica, càmeres vigilància i sat 1 3.012,74
+2018 SOS 1621 227000 Empreses de recollida de residus 1 865,15
+2018 SOS 1720 227990 Empreses d'actuacions de medi ambient 4 11.954,80
+2018 SPE 2310 227990 Empreses de serveis a les persones 2 656,53
+2018 SPE 2310 625010 Mobiliari Casal El Castellet 1 309,28
+2018 URB 1500 227060 Empreses d'estudis i treballs tècnics 4 78,90
+
+Cabrera de Mar, 8 d'Agost de
+
+2018
+

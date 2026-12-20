@@ -1,0 +1,49 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--bd9904"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "08145"
+titol: "Any 2019: Quart trimestre. Capítol 6: Despesa de capital"
+url: "https://seu-e.cat/documents/8582580/0/cap+6+4+trimestre+2019.pdf/d0d6f46e-d60e-4d89-8559-9d887bc4f314"
+data: "2019"
+pdf: "https://seu-e.cat/documents/8582580/0/cap+6+4+trimestre+2019.pdf/d0d6f46e-d60e-4d89-8559-9d887bc4f314"
+pagines: 1
+paraules: 191
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DATA OBTENCIÓ: 18/02/2020 PÀG: 1 
+
+# **Ajuntament d´Olèrdola** 
+
+## RELACIÓ D´OBLIGACIONS RECONEGUDES AMB TERCERS 
+
+PER CAPÍTOLS, ARTICLES O CONCEPTES ECONÒMICS DEL PRESSUPOST DE DESP. DE L´EXERCICI CORRENT 
+
+SELECCIONAT:CAPÍTOL 6 
+
+DES DEL DIA 01/10/2019 FINS EL 31/12/2019 
+
+|CIF|NOM O RAÓ SOCIAL||OBLIGACIONS<br>RECONEGUDES|
+|---|---|---|---|
+|B63181440|ADTEL SISTEMAS DE TELECOMUNICION SL||2.689,23|
+|B60645264|CAL SEDASSER SL||630,00|
+|A08867228|CONSTRUCCIONS F.MUNNÉ SA||6.487,16|
+|B63392955|COSPLAAN OBRAS Y SERVICIOS LAANTIT SL||75.000,76|
+|B66686130|DEID SL - DEID ESPORT||4.456,36|
+|B61415774|DISTRIBUCIONS LYF VIC SL||6.158,90|
+|A60206083|EMPRESA MUNICIPAL D' AIGÜES DE VILAFRANCA, S.A.||40.557,45|
+|B64471840|GRUPO ELECTRO STOCKS S.L.U.||2.523,76|
+|B63768550|HAPPYLUDIC PLAYGROUND AND URBAN EQUIPMENT SL||65.549,81|
+|B25207739|ILERFRED SL||1.174,49|
+|B60683471|IMAGI ART SL||235,95|
+|B60206703|INSTAL·LACIONS REQUEJO SL||1.497,96|
+|B62742135|OFIMA||12.363,67|
+|B81923104|PRODUCCIONES Y SERVICIOS RADIOFONICOS SL||18.139,40|
+|B43682590|SERVEIS INFORMATICS JOSEP OLAYA CASALS SL||200,70|
+|B65771388|TERRER D' ENGINYERIA I CONSULTORIA, SL.||773,20|
+|||TOTAL|238.438,80|
+

@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43095",
+  "nom": "Morell",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://elmorell.cat",
+  "slug_portal": "elmorell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/elmorell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2012-6c4924",
+   "titol": "Estatuts del Consell Municipal del Centre Cultural",
+   "data": "2012-05-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=606782&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=606782&type=01&language=ca_ES",
+   "fitxer": "documents/ET-2012-6c4924.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "3a121203d36b71f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/404656"
+  },
+  {
+   "id": "ET-2012-33b8e3",
+   "titol": "Estatuts del Consell Municipal del Centre Cultural — Aprovació inicial (BOPT 84)",
+   "data": "2012-04-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120411/BOPT_20120411_019_019.pdf&aff281f8a199d6f83cb4909cdac2c2d7cadd0f9dfe7902a09bbfead4fc579b4c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120411/BOPT_20120411_019_019.pdf&aff281f8a199d6f83cb4909cdac2c2d7cadd0f9dfe7902a09bbfead4fc579b4c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120411/BOPT_20120411_019_019.pdf&aff281f8a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

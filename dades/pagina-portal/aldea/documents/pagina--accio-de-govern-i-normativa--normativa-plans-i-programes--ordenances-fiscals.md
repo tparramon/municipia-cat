@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43904"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/aldea/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-19"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 397
+paraules: 443
 extraccio: "html"
 motor: "6"
 ---
@@ -62,3 +62,8 @@ ORDENANÇA FISCAL NÚMERO 22 [TAXA PER LA UTILITZACIÓ PRIVATIVA O APROFITAMENT 
 ORDENANÇA FISCAL NÚMERO 23 [ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS](http://www.seu-e.cat/documents/28831/6348472/ORDENAN%C3%87A+FISCAL+NUM+23.pdf/d2ab49c0-7b71-40f6-9f16-3c3b4f0af2a8)
 
 Ordenança Fiscal númERO. 24 [reguladora de la taxa per la utilització privativa o l’aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament de l’Ajuntament de l’Aldea](http://www.seu-e.cat/documents/28831/6348472/ORDENAN%C3%87A+FISCAL+NUM+24.pdf/d8f3b00e-dece-4e7f-ac0e-0b9432c3bb59)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-11-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20885542) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-12-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18306233) | True |

@@ -1,0 +1,110 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--26a7d1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08053"
+titol: "1 plaça de Tècnic mitjà adscrit a les Àrees de Serveis Generals i Serveis a les Persones (Salut Pública, Patrimoni cultural, Promoció turística i del Territori) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)"
+url: "http://www.castellbellielvilar.cat/media/repository/documents_oficials/seleccio_i_provisio_llocs_de_treball/2021/1681_tecnic_promocio_del_territori/20210920_Resolucio_DECRETS_ALCALDIA_2021-0346__APROVACIo_DE_LA_LLISTA_PROVISIONAL_DE_PROCeS_SELECCIo_PERSONAL_LABORAL_TeCNICA_MITJa_ADSCRITA_A_L_aREA_DE_SERVEIS_A_LES_PERSONES_I_PER_A_LA_CONSTITUCIo_D_UNA_BORSA_DE_TRE.pdf"
+data: "2021-09-21"
+pdf: "http://www.castellbellielvilar.cat/media/repository/documents_oficials/seleccio_i_provisio_llocs_de_treball/2021/1681_tecnic_promocio_del_territori/20210920_Resolucio_DECRETS_ALCALDIA_2021-0346__APROVACIo_DE_LA_LLISTA_PROVISIONAL_DE_PROCeS_SELECCIo_PERSONAL_LABORAL_TeCNICA_MITJa_ADSCRITA_A_L_aREA_DE_SERVEIS_A_LES_PERSONES_I_PER_A_LA_CONSTITUCIo_D_UNA_BORSA_DE_TRE.pdf"
+fitxa: "https://cido.diba.cat/oposicions/8581730"
+pagines: 3
+paraules: 796
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Expedient núm.:** 1681/2021 **Resolució amb número i data establerts al marge Procediment:** Seleccions de Personal i Provisions de Llocs de treball **Data d'iniciació:** 10/06/2021 
+
+# **DECRET D'ALCALDIA** 
+
+# **APROVACIÓ DE LA LLISTA PROVISIONAL DE PROCÉS SELECCIÓ PERSONAL LABORAL: TÈCNIC/A MITJÀ ADSCRIT/A A L’ÀREA DE SERVEIS A LES PERSONES (PATRIMONI CULTURAL, PROMOCIÓ TURÍSTICA I DEL TERRITORI), I PER A LA CONSTITUCIÓ D’UNA BORSA DE TREBALL** 
+
+La Junta de Govern Local, de data 15 de juny de 2021, va aprovar les bases reguladores de la convocatòria que té per objecte de cobrir mitjançant procediment de concurs-oposició lliure, una plaça de Tècnic/a Mitjà adscrit/a a l’àrea de Serveis a les Persones (Patrimoni Cultural, Promoció Turística i del Territori), en règim laboral, i la creació d’una borsa de treball a fi de cobrir de manera ràpida i àgil el lloc de treball quan aquest pugui quedar vacant. 
+
+El text íntegre de les bases es va publicar en el BOPB  de data 25 de juny de 2021 (CVE 202110086020), en el DOGC núm. 8444, de data 28 de juny de 2021 i es va exposar al Tauler d’Anuncis municipal i a la pàgina municipal <u>www.castellbellielvilar.cat.</u> 
+
+El termini de presentació d’instàncies per prendre part en aquest procés de selecció va començar el 16 de juliol de 2021 i va finalitzar el 04 d’agost de 2021. 
+
+Una vegada examinada la documentació que l'acompanya i de conformitat amb el que disposa l'article 78 del Reglament del personal al servei de les entitats locals aprovat pel Decret 214/1990, de 30 de juliol, i de l’article 21.1.g) de la Llei 7/1985, de 2 d’abril, de Bases del Règim Local, 
+
+# **RESOLC** 
+
+**PRIMER.** Aprovar la següent relació provisional d'aspirants admesos i exclosos: 
+
+
+Per tal de donar compliment al que estableix la Llei Orgànica 3/2018, de 5 de de desembre, de protecció de dades personals i garantia dels drets digitals , la llista d’aspirants admesos i exclosos es publicarà només amb el registre d’entrada de la sol·licitud. 
+
+# ASPIRANTS ADMESOS: 
+
+|Registre entrada|Prova de Català|Observacions|
+|---|---|---|
+|2021-E-RC-3438|Exempt/a||
+|2021-E-RC-3470|Exempt/a||
+|2021-E-RC-3488|Exempt/a||
+|2021-E-RE-207|Exempt/a||
+|2021-E-RC-3542|Exempt/a||
+|2021-E-RC-3619|Exempt/a||
+|2021-E-RC-3681|Exempt/a||
+|2021-E-RC-3677|Exempt/a||
+
+<!-- pàgina 2 -->
+
+|2021-E-RC-3704|Exempt/a||
+|---|---|---|
+|ASPIRANTSEXCLOS|OS:||
+|Registre entrada|Prova de Català|Motiu|
+
+
+Els aspirants exclosos disposen d'un termini de deu dies hàbils, a partir de la publicació d'aquest anunci en el Tauler d’anuncis de la corporació i a la web municipal, per formular reclamacions o esmenar els defectes que hagin motivat la seva exclusió. 
+
+**SEGON** . Determinació de la composició del Tribunal qualificador que estarà format pels membres següents: 
+
+<u>President:</u> Eva Muñoz Gallardo, Arquitecta de l’Ajuntament de Castellbell i el Vilar 
+
+<u>President suplent:</u> Mireia Tudela Torrens, Tècnica del Territori de l’Ajuntament de Castellbell i el Vilar. 
+
+# <u>Dos Vocals titulars:</u> 
+
+Joan Adreu Gost Álvarez, Tècnic de Cultura de l’Ajuntament de Castellbell i el Vilar. Mercè Castell Parramon, Oficina Comarcal d’Informació al Consumidor, Consell Comarcal d’Osona. 
+
+# <u>Dos vocals suplents:</u> 
+
+Cristina Carmona Ledesma, Administrativa de l’Ajuntament de Castellbell i el Vilar. 
+
+Maria Assumpta Crosas Armengol, Ajuntament de Masies de Voltregà, Secretaria. 
+
+# <u>Un secretari:</u> 
+
+Griselda Serra Prat, Auxiliar Admistrativa funcionaria de l’Ajuntament de Castellbell i el Vilar. 
+
+# <u>Secretari suplent:</u> 
+
+Anna Serran Camats, Administrativa de l’Ajuntament de Castellbell i el Vilar.. 
+
+**TERCER.** Convocar als membres de l’òrgan qualificador i fixar el dia, l’hora i lloc que s’assenyala a continuació per a la seva constitució: 
+
+- Dia 27 d’octubre de 2021 a les 8:00 hores al Centre Cultural Joan Masats, al carrer Burés, número 8, de Castellbell i el Vilar. 
+
+**QUART.** Convocar al personal aspirant admès, i fixar el dia, l’hora i lloc que s’assenyala a continuació per a la realització de les proves de la fase d’oposició, que corresponen a la prova pràctica, prova de coneixement de la llengua catalana i prova de coneiximent de la llengua castellana si s’escau: 
+
+- 27 d’octubre de 2021 a les 9:00, al Centre Cultural Joan Masats, al carrer Burés , número 8, de Castellbell i el Vilar, havent-se de presentar amb el Document
+
+<!-- pàgina 3 -->
+
+Nacional d’Identitat. 
+
+**CINQUÈ.** Publicar el present acord en la web municipal, www.castellbellielvilar.cat,  i en el Tauler d’anuncis d’aquest Ajuntament. 
+
+Castellbell i el Vilar 
+
+Alcaldessa – Presidenta 
+
+Davant meu, 
+
+Secretària – Interventora 
+
+Document signat electrònicament al marge per delegació.
+

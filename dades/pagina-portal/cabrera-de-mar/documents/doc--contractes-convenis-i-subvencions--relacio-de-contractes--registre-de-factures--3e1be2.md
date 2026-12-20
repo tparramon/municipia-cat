@@ -1,0 +1,1032 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--3e1be2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08029"
+titol: "87. Pagament de factures 8 al 12.04.2019"
+url: "https://seu-e.cat/documents/3343497/10063938/87.+Pagament+de+factures+8+al+12.04.2019.pdf/e973905b-1f51-4920-a74e-c89a22aa1caa"
+data: "2019"
+pdf: "https://seu-e.cat/documents/3343497/10063938/87.+Pagament+de+factures+8+al+12.04.2019.pdf/e973905b-1f51-4920-a74e-c89a22aa1caa"
+pagines: 18
+paraules: 4743
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Unitat Administrativa
+Ajuntament de Referència: CRG
+
+Cabrera de Mar
+
+e 2019/325 Aprovar la relació de pagaments del 8 al 12 d'abril de 2019
+Identificació de l'expedient ,
+Expedient 2019/550 relatiu a l'aprovació de la relació de pagaments del 8 al 12 d'abril de 2019.
+Fets
+
+1. S'ha confeccionat relació de despeses per autoritzar, disposar, reconèixer l'obligació i ordenar el
+pagament per import total de 90.678,79 euros.
+
+2. L'alcalde és l'òrgan competent per aquesta aprovació d'acord amb l'article 53.1 g del Decret
+Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei Municipal i de Règim local
+de Catalunya, els articles 60.1 i 62 del Reial Decret 500/1990 de 20 d'abril i la resolució d'alcaldia de
+data 25 d'abril de 2017.
+
+Resolució
+
+De conformitat amb l'article 175 del Reial Decret 2586/1986, de 28 de novembre, pel què s'aprova el
+Reglament d'organització, funcionament i règim jurídic de les entitats locals, es proposa a l'alcalde
+l'adopció de la resolució seguent:
+
+Per tant, resolc:
+
+1. Aprovar l'autorització, disposició, reconeixement de l'obligació i ordenació del pagament de les
+
+factures que han seguit el procediment del circuit de la despesa establert, per import de 90.678,79
+euros vista la relació amb número de referència F/2018/11.
+
+Cabrera de Mar, 4 d'abril de 2019
+
+L'alcalde,
+
+—— al L  ye
+
+—
+
+Jordi Mir i Boix
+
+En dono fe,
+El secretari interventor
+
+o Man
+
+Albert Mustarós Gel
+
+<!-- pàgina 3 -->
+
+(sueuiaiS) 82-20-6102 - L0-Z0-6L02
+:opoued 'e19U8,8J9. 8P Ojeljuoo
+610Z/C0/90 unBes Qqualuepuay 8p ejonD 6102/20/90
+, AS
+se ou 0090Z 0026 NIS 6102 epensibay 98806S0010VLES 'ONLINSè SNSMNSIS — 9SZOPPISV 9VEIBLOZ/3
+8SC-206102
+- L0-C0-6L0Z :opoued e19U8J0J6.
+ep Ojeguoo unBes Qquaiuepuauy/— -
+610Z/C0/90 8p EJOND 020961/5:0OV 610Z/C0/90
+. vs
+ve 9v 0090Z 0026 NIS 6102 epensibau S880650010pLEG 'ONLLN3Y SNANAIS — 98/09p18V SvEISLOZ/A
+6L0Z/C0/L0 181484 O1DIMBS JB3O.L /€ L989/5:50V 6LOZ/CO/SO
+nvs
+66'158 00222 0026 NIS 6102 epensbog ELSLV6EL6OIO I VNVdS3 SNOJVQOA —/6€/0608V ZEC/6102/1
+(UOUNS) (BL/ZL/ LE) UNA ZOL 82 :leloNu1
+e1M0617 16089 - JEjy 8P LJeJqED
+6GLOZ/LO/LE nodapijod gllemed 2u308j8 LUNSUOS 610Z/C0/50
+VS 'SITVYOILNI
+v6'6ES 00212 0026 SdO 6102 epensibeg CvL061 V SOIDIAXAS NOL1N4 V6OZSLL6V 6CZ/610Z/1
+l'ONU XVONS L3ANOVMAOL / QUIA
+VE IA VTIOdMV / LL 9100 38O3N
+IA / LL O38 38O3N IA / OMSL OVS
+6GLOZ/LO/L€ IVL3O3A OBUVO CE0L65/5:9OV GLOZ/COMO
+TD IOS
+"HVIN 3Q VH 3HSVO
+OE LL 6222 08€€ S3J 6102 epeunsibeg 9S€669 3Q V10IINOV EL/S9Ev094 LL C/6L0Z/3
+(O3TSLNIS) MO A1U80 (VAI78€'91)
+Jeuiyeiy ueDS pnquenor 8p
+aqueD (VAIx28€'9,) Sieioos siemes)
+6L0Z/C0/10 VUIUSVO XVIIM TVNSN3IN 610Z/C0/V0
+TS 'VOLLYMYO4NI
+pS'SEZ 66/ZZ 0026 NIS 6102 epensióegyj 9680Z O313INiS ZC0191198 01 Z/6L0Z/4
+(LVNO)
+6LOZ/L0/SL ( ouemarodsiean L ) SOS83AIO 6102/10/91
+98'Z€El 00012 —2ESL SdO 6102 epensibexy VZ€ AU3 VS LVINYO ES906185V LL H6L0Z/3
+soln3 soJn3 h soumn3 n3 s90(01d eunj0e4y dnu9 "DOp BjeQ mjeondxe 3xe ll ensifas ejeg
+"92j Uoduuj suodul alqinpap suodui 'u093 'boud '(BIO —Auy OlENyS "90p 'UnN IBI90S OEJ O LJOU ( SUIOUBO SI PPE3jU3 "UNN
+- SILdMNOIS3Q - VAI
+610Z 8P IUGE,P ZL IE g i9p Sjueuiebed 8p 0198j84
+S38NLOV3 3Q 3'18V.LdINOO QIOV 138
+6/4 0P EU GE)
+L una LL/610Z/4 10198184 OJ8LUNN pramay
+
+6L0Z/V0/y0
+
+<!-- pàgina 4 -->
+
+0l'98Z
+
+epensióey
+
+GLOZ/COI/SL
+
+V8yI UI
+
+QeuL0)
+
+8P 008 / NI8 2P IOPZO VAVRIO / (
+VEL000610ZZ 21 ) (on8uu 1ed) jsuneç'z
+eneuu41p 8p LUIS LE 8p 'OAd 30 8n.
+
+VS 'IVINYO ES906L8BSV
+
+6LOZ/CO/SL
+
+6€€/610Z/1
+
+dy'vOy
+
+dv'VOy
+
+vOLZZ
+
+O0EL
+
+AOO 6102
+
+epensiey
+
+6LOZ/ZOISL
+
+L8p4 3
+
+(eULO) SOSY3AIO / (
+L00006L0ZZSN/HVINO ) L/0Z0dIN 3083
+juB0498 IV L3UNOIS JO V TAV
+
+VS 'LVANYO ES906185V
+
+GLOZ/COISL
+
+LEEl610Z/3
+
+6856
+
+68'S6
+
+NIS 610Z
+
+610Z/C0/90
+
+09604
+
+(cejajuis) SSNISSNS
+
+SddV 319009 ODVUO3LNI
+
+/ qeo'vevuepesegeoDossega)
+IVNNY SANISSNS
+
+SddV 319009 nN3880OO VILSnNg
+
+TS VOLLVINSOJNI
+9313INiS TC019L198
+
+6102/0180
+
+04Z/6L0Z/1
+
+EE'LEl
+
+Ec 'LEl
+
+00902
+
+NIS 610Z
+
+epensifey
+
+6L0Z/Z0/40
+
+L920E90010VLES
+
+(suau1815) 0£-E0-610Z - 82-20-6102
+'opoued 'el9U8J8J9. 8P Ojelju0D
+unSes oQqualuepueuy ap PjonD
+
+LS
+'ONILN3Y SN3N3IS 98Z0VV18V
+
+6LOZ/CO/L0
+
+992/610Z/4
+
+S9'vp
+
+NiS 6102
+
+epensióogy
+
+6L0Z/C0//0
+
+CO9EL 900109 LES
+
+(suaulaiS) 91-E0-610Z - 41-20:610Z
+'opoued 'e19u8.2J84 8P OJEUOD
+unfes oquelluepuauy 8p PjonS
+
+VS
+ONILN38Y SN3MN3IS 98Z0VP18V
+
+6L0Z/C0/Z0
+
+S9C/610Z/4
+
+CV vOL
+
+Cv'v0L
+
+00902
+
+0026
+
+NIS 610Z
+
+epensióey
+
+610Z/C0/90
+
+L8806S00LOV LES
+
+quex
+SUBLUBIS) 82-20-6102 - 10-20-6102
+'opoued 'e19U816J81 ep OJe1ju0D
+unBes qquueluuepueny 8p ejonD
+
+vs
+ONILN3Y SNJNAIS 98Z0PVI8V
+
+610Z/C0/90
+
+Lvci6Loc/A
+
+soJn3
+
+"DE Uoduuy
+
+suoduij
+
+soln3
+
+aiginpep
+
+4 uns
+
+6L0Z/v0/v0
+
+" SSLdNOOIS3Q -
+
+VAL
+
+suodui
+
+d'v'98
+
+-'UO93
+
+"Boud
+
+spp9(01d
+"Ho —Auy
+
+eunjoes dnug
+Qisenys
+
+'20p BJeQ
+'D0p "UNnN
+
+njeoidxe 3x8.L
+
+I21908 QBJ O LOU I SUIOUBOJ
+
+ensibas ejeg
+epesu3 "UnN
+
+" QIOVOIdV -
+
+11/6V0Z/4
+
+:0/98j84 OJSLUUINN
+
+610Z 9P IUGE,p ZL IE g 18p SjuaLueGed 8p Q198/93
+S3UNLOVA 30 318V.LdNOD QIOVI3U
+
+I6qq 9 EU)
+pam
+
+<!-- pàgina 5 -->
+
+(oajaquis
+) (eo elamgeoxiepneb) LYO' IVNNY
+6L0C/COICC OIDVAON33N DISV8 SINAd YH OVd 6L0Z/C0/C2
+. "TS VOL VIASOSNI
+CE ZEC LE LEC 0810006 LOZZ:O8 66222 0026 NIS 6102 epensidey 06604 O313INIS CC0L91198 08€/610Z/4
+(O3T3LNIS) ONV i 38VOdNOVS
+GLOC/COCZ ISISSVdNYOV8 NOIOVAON3X 6L0Z/Z0/CC
+F i "TS VOL VASYOSNI
+06'S9€ 06'S9€ 181000610ZZ:98 66422 —00€6 NiS 6102 epensióagy 68604 O3TALNIS — 0191198 64€/610Z/3
+U38834 - SOHIALNY
+04 SVION3DI1 014 - S86L3A
+SNSV S3HOLINOM 01 - AMOL
+OLSS OAON3 1 S3SHOQVN3QNO
+GLOC/COICZ 014 - :3Q 83NNOTY 021 6L0C/COICC
+TS 'VNO1398y8
+, 3Q SOJILVAIJO
+SE Soy SE'S0p 00902 0026 NIS 6102 epensibeg E981€ SOIOIAYSS — veS682098 8LE/610Z/4
+U83eqeS 353) 0910000610ZZ
+Oè / 0LEX09LX0LZ 8quene 1
+S3LXOD 2euvjedeljeL /6L0Z/10/1€
+6102/20/91 BJLP 8P EEZ6S VS oU RIEGIV 610Z/20/02
+: VS UIlVOVS .
+iv vs LvvS SE LO006102Z:0U 00012 —OLZL SdO 6102 epensióoxy 80E0006L SIN3NITSVLS3 — 68EV6065V 68€/6L0Z/4
+6L0Z 18U89 QZ UuNU NIJRLLIOJUI
+6LOZ/COILL naiung jueumyedex 92SE0E8SS:DOV 6L0Z/COILL
+00/64 :0JUENDS2Q 99
+00'05€ :8jgluoduuj eseg INOLNY
+0S'EZv OS'ZS E000Z 6104 0S'ESy 20922 —O0V26 INOO 6102 epensióagy 9 TVNOSVd SODHNS X8v0609L4 9V€/6L0Z/4
+(UOOI). ZY ON VIV.LVO SINNYT
+GLOZ/COILL 38Vd VOAV 9L00ZO8YLLLO 02 6L0Z/COISL
+CV 94 TL 9L 00902 0026 NIS 6102 epensi6ex TCOOUVI6LOC Vi. 3LN SVIN3ALSIS HODI OvOZEES9N vEIGLOC/A
+somna soJna d som3 —souna iot apoofoid eun3oe4 dnu9 '20p 3eq njeoldxa 3xey)— ansibas eeeg
+"983 UOduuy suodui - - aiqinpap suodui a'vou 'u093 'foud (lo —Auy QlENnyS - 90P 'UNN l21908 94 O LiOU ( SUIOUSOJ — EPE13U3 "UNN
+" S3LdINODS3C - 3 VAI " QI9VIIdV -
+6102 2P IUGe,P ZL le g ip SjuauueGed ap 0198934
+S38NLOVA 3Q 318V.LdINOO QIOVI3N
+€ und LL/6L0Z/4 Q198j81 OJ9UUnN artes 3
+
+6L0Z/v0/y0
+
+Da
+
+<!-- pàgina 6 -->
+
+: (08/840N) ZL/ISL
+6102/0182 OV3 OZZ/M00L SN1d Vid L-NOS LSIN 6LOZ/E0/L0
+TS
+L6'E0S L6'E0S SVE000610ZZ:08 00012 .ZESL SdO 6102 epeusibegy C8L00C06LL L "ANSSHVIN OJTSAON Cvev6e8S98 0€9/6L0Z/3
+(081840N) O8O3N S9di van Lè3dv
+610Z/C0/8€ 3JQ 0001 NS MO0OV/MSEL Q31 QOO 14 6LOZ/E0/L0
+TS :
+8v'voy 8v'v0y TVE0006 LOZZ: OU 000LZ ZEGL SdO 6102 epensibay €E8100206LL £ "ANSISAVIN O3TSAON Cvev685S98 6ZVI6L0Z/4
+(o8i8j840N) 6 Q31 (0014 /
+OHO3N S9di ViNLU3dV 3Q 0001 88
+NO00P/M06 (131 00014 / (808) ON
+6L0Z/Z0/82 CNN 9D€ MI1/9'0 V-AY 318VO HL 6LOZ/E0/10
+45
+Ev'999 Ey'999 1VE00061022:021 DDOIZ ESL SdO 6102 epensibax 18100Z06LL L "ANSSHVIN OX TISAON Cvev68S98 SEvI6L0Z/3
+(pinD) jelauaB Qi9euIpJ00D
+6L0Z/C0/8€ 1 edioiuntu qem Qloezujenyovy GLOZ/E0/L0
+i TS
+01'96y 0L'96y TOSC2 —O0OVZ6 INOO 6102 epensióey S192 13 'QLOVOINNINOS QINO SvS61€€98 OCv/6L0Z/4
+(0196219)1882008102Z
+VION3U3438 lensueus e)onò 'Ova
+GLOZ/CO/SC lBi1/0d QuseB 8P AOFRULOJUI PLeI601d4 GLOZ/COMC
+Sv 292 Sp' 292 66922: 00EL AOO 6102 epensióexy ec einpes TS 'I109Va €E68100598 9Lv/6L0Z/4
+" (Bo1JO) S'2-8'y Jopedveuu
+eosod IUn / Elg Ui Q'g Jopedveus
+B950d IUN / CONV18 INS-Od vOSOd
+GLOC/COILZ HOQVINLOX / VCS00006 L0ZC N 6L0Z/CORC
+ez oc EZ'02 ESEDD0SIOZZ: ON I. BBZLZ O0EEV Old 6102 epensibag czveos  mu3j TS 'OBVIVIN 301440 — 001965€98 SUPI6L0C/A
+(LNVIN NLS) 9d3038
+'UOI9BDIGN 06660Y PV lEN0V
+'ZSLV0V PV JOUSJUY 3V9EROINI
+"CON 0€€ L00LZ hLOSV OVIA
+6 LOZ/COISC 3Q SVIdOJ 8€8'S 6LOC/COISC
+1S
+S6'6y6'L S6'6yG'L 009LZ 0026 NIS 6102 epensióexy 18895L 8 OLNSININ3INVA LS 188€6/098 S6€/6L0Z/4
+soln3 sola i samn3 —somn3 sr spof01d eun39B4 dnu9 '20p B3eq ngeondxe ey)— au3siD91 pea
+98) uodu suodui - aiqimpaP suodui a'vou : 'u093 'Bosd EO —AUY OIENyS "90p 'UNN I21908 OBJ O LIOU ( SUIOUSO I —CpPEJ3U3 "UNN
+- SALdINOOS3G - VAI -Govarav:
+6102 9P IUGE,P ZL IE g l9p Siusuuebed ap Q198j934
+S38NLOVA 3Q 318VLdINOO QI9V 138
+: . OR OP CIUQRO
+L4 una LL/610Z/4 10/98/81 OJ8LUUNN
+
+610Z/v0/y0
+
+Deat
+
+<!-- pàgina 7 -->
+
+00'0/46 Z
+
+00'0/6'Z
+
+1ZE000610ZZ:O8
+
+00012
+
+OLLL SdO 6102
+
+epensibegy
+
+6GLOZ/E0/10
+
+144
+
+ep Suid
+
+SOSI8AIp P epeSje,p epod ap senbsey
+sal 8p gioenijee: ej /ed suejedo
+
+€ 9P EPBUIOP 645 'El) L99V2686:OOV
+
+O8O3d
+
+VN3V8 ON3NOVIA d/1£9€988€
+
+6LOZ/E0/10
+
+9vv/610Z/3
+
+LS
+
+LES
+
+OCi€E NVS 6102
+
+epensbeg
+
+610Z/20/9€
+
+00Z 6
+
+(snjesosN
+
+) Ja1gey ejonb - 8105 BAjUOIp)eS
+
+1 ( siopel-luqusep Q4 ) Jeugej ejonb
+
+- NOV EpEdnIByY EJdUIOS JueLLUgqueyy
+
+TS 'SNOLNTOS
+
+SNTVSO3N LO0€€45Z8
+
+6L0Z/€0/10
+
+Vpp/6L0Z/4
+
+8S'419
+
+8S'L19
+
+001ZZ
+
+00€6 SdO 6102
+
+epensibeg
+
+6L0Z/Z0/82
+
+61€061 V
+
+4) 61-Z0-82
+
+lEU1 e.087 (GLOZ/L0/1€) UVY E0V VE L,
+
+1219iU1 219987 181484 - y Bl81qES
+Joa3ny ap duueo ou709J8 uunsu05
+
+VS 'SITVYOILNI
+SOIOIAYSS NOL1N3 PSOCSTIOV
+
+GLOZ/E0/10
+
+OVV/6L0Z/1
+
+0v'9yS
+
+Ov'9pS
+
+001C2
+
+0026 SdO 6102
+
+epensbey
+
+6L0Z/C0/82
+
+81€06L V
+
+(uouna)
+
+3087 (GLOZ/L0/1€) UN El L'LE 'lel0IUt
+e1m097 81484 - Jejy 8p LJ81q25
+niyodsaljod Qijjened 9u308/8 LINSUOS
+
+VS 'SFTVUOILNI
+
+SOIDIAYSS NOLINJ v6OCSLL6V
+
+6LOZ/E0/10
+
+6€p/6L0Z/1
+
+4
+
+SL'495
+
+SV'495
+
+07244
+
+0EEL AOO 6102
+
+epensióex
+
+6L0Z/20/8€
+
+0€ UI
+
+SuISa1PIy J)y S8rU9)
+
+ojadeg veyy 8p LJD1qE5 6vE80
+
+'MZ 'oleiy uep JaL ED Q0ZL P 00:60
+
+NNSS) ULIOH ZZ :60 61/Z0/€0 EV6004
+18 ANS3HVMA
+
+IV Ss3nYo 886949098
+
+6LOZ/E0/L0
+
+SEv/610€/4
+
+S6'6LL
+
+S6'6LL
+
+B600000610ZZ:QV
+
+v0922
+
+00€6 591V 6102
+
+epensióey
+
+6LOZ/CO/LC
+
+S94061-4 L9V4
+
+UO9 l/8U10:4)
+S8.109 SIB:D0S / SeoueinBessy Saj ap
+Qiogquesald i Yenueui7 / QoeZijeuuoy
+Ej Jed SueuipJoel)xe SueJouoH
+
+d'TS 'S8OLINSNOO
+
+TIENSYOJ 09€/8y098
+
+6LOZ/E0/10
+
+CEv/6L0Z/4
+
+soln3
+
+soln3
+
+"Dj poduuy
+
+suodui
+
+sa el
+
+S una
+
+6L0Z/v0/y0
+
+- SALdNOOSSA -
+
+aiqinpep
+
+soun3
+
+soJn3
+
+VAI
+
+suodui
+
+a'v'oU
+
+'U093
+
+s)09(0Jd
+
+'Boud 'BiO —Auy
+
+ene dnu9
+9ienys
+
+"20p Bea
+"DOP "UnN
+
+npeondxe 3xe
+IBI20S QEJ O ViOU j SUIQOUBOS
+
+ansibas gjeg
+epesju3 'UnN
+
+-QIDVIId
+
+V-
+
+L1/610Z/4
+
+:0198/81 OJ8UInN
+
+610Z 2p iUq2,p Z4 le 8 l8p SiueuieBed 9p Q1ej93
+S3HNLOVA 3Q A18V.LdINOD QIOVI3U
+
+<!-- pàgina 8 -->
+
+(Palos) SVLSIdOLNY
+6102/0182 NOISINOD / SVLSIdOLNY 6L0Z/C0/V0
+060 06'0 E0l2Z 0026 SdO 6102 epensisog SLSECZO0D0ISIOZ/V VS 'O3YIOS — SPELOL6LV VOPISLOZ/A
+(Guroy
+SUBU89) eJnueqgoo ojuerusidns /
+6L0Z/C0/82 V-N SVZV.L 9 9XGE'Z LINVS VL3SVO 6LOZ/CO/VO
+5
+581 VISVNINOVA
+Ú 3a u3n90T1
+18992 18992 00€02 —OLZL NIS 6102 epensibey l98Z61 SINOH SNVINY3O 881892998 C9vI6LOZ/A
+(leUJ04) TVNSN3N VLONO / 6102
+610Z/C0/8€ 8338934 1VYO8VI LNSNVNOSV 6L0Z/E0/V0
+'d'TS 'SHOLINSNOO
+Sc'L9€'L S2'19€'L. 8B600000610ZZ:QV v092Z 0026 OIV 6102 epensibex S84061-1 LOV4 TENYO4 09€/8V098 09V/610Z/4
+PEPS) 0-9 (SLVLNIO SNVSO)La
+16 OS - O (N)EVE5 / ( OLN3X3
+10) 0-9 (S1VINI9 SNV8O)1a
+6L0Z/TO/82 N JB QZ - O (NJEUEO 909Z0065:90V 6LOZ/E0/E0
+VS SO4V8O3131L
+A SO38YOI
+Z9'88y Z9'88p l0ZZ2 0026 NIS 6102 epensibeg O9COZSC00) 1VIVLS3 OVva3I00OS LOVCS0ESV 8SV/6102/4
+9 0ade ap Senbiuog)
+quesuefuui jedioiunuu joqiny 8p
+duueo je jemyis eeuid Ssnuig ep epemyox
+6L0Z/€0/10 9910000610Z 398 €810€685:90V 6L0Z/C0/10
+OQUO3d
+00/9ZL 00'92/ LV L000610Z2: 921 B6LZ2 0244 SOS 86102 epensióog v VNAvE ONANGVN —d/e9e988€ 8vp/SL0C/3
+00000610Z2
+ja1 epuefeiy ejues ep voBjodie
+Jenys jedioiunyy J0peooge,j ep sie)eben
+SLOZ/EO/L0 sejseu ep epelyeH L 88062685:O0OV GLOZ/CO/L0
+O8a3d
+OS'pvs OS'PyS EVD0006 OZZ: OU 66/22 0211 SOS 6102 epensióe8 24 VNAvg ONANQVN —dLE9E988€ Lvvi6iocia
+soun3 soln3 P san —Ssoun3 - sp8(o1d einjoe4 dnu9 '0p PQ neoundxa 3xell.— ansibas e3ea
+"'9Bj Voduu suodui a alqinpap suodui av os 'u093 '6oud (EO —Auy OlENyS '9Op "UN I21908 QEJ O LlOU i SIUOUSOS — CpENU3 "UNN
+- SALdINOOS3C - VAI " QI9VOIdV -
+610Z 9P IUGE,p ZL IE g l9p SuauseGed ep Q198j94
+S3HNLDVA 30 318V.LdINOO QI9V 138
+9 una LL/610Z/4 10/98/81 OJ8U1nN
+
+mer se 4
+
+610Z/v0/y0
+
+<!-- pàgina 9 -->
+
+6000-6L-L0y ugJegje
+oN / ( L8H4 ) SO4VOBU / SOSOLILUNOA
+1 E3SN1 / :1L000761-10Y ugleqie
+6102/0182 oN / 6LOZ 181983 V/ZL PZ6S:OOV 6L0Z/€0/40
+TIS OIOY3SSNI
+, VS3UdN3 ANSIUVN
+95'80Y 95'90y IO EZ9, SOS 6102 epensibag GL0006L4YSE000L 180 voy. —6€vL15198 88v/6L0Z/4
+8180000610Z2
+'dO N / 84914 N.LO ANYLSVNOMIS
+610Z/20/82 SI08H39 Z9841165:00V 6L0Z/€0/90
+1
+TS
+E9 0El €9'0EL E8Z0006 LOZZ OS DDDIZ OLLL SdO 6102 epensiba3j SGL000RVGL00 UV 'U3INIO SVBIxsV — 899911658 849/610/3
+J8MoOd 8 Se9)
+INQJLD0UpIy 81Q0S je198d53 Jsoduuy
+1 6LOZICOISO - GLOZ/LO/10 SEB LUUnSUOS
+6L0Z/Z0/01 lBLOCICMÍ LE - BLOCIZL/EL SEB Lunsu0D 6L0Z/E0/90
+, Vs Das
+Ly tes Lv'ee8 15S80000610ZZ QV 20122 0026 SdO 6102 epensi EELLS4004€16134 —/ XNS IVANLVN SVO — TEEL90S9V LLyl6102/3
+318VISNV S3MOTI34
+S3ldySOd3U/( XVIN 3Q vi3NSVO
+3Q INSNVLNNPV ) NOLL LOVdINOJD
+60/20/82 139008 CO38YA1 XONI SVU3LIL 6L0Z/C0/S0
+SL'8ES'L SL'8ES'L VOC0O006 L0Z2:08H 00022 0026 NIS 6102 epensibey LSOBLEOVEL VS VNVdS3 OO3NAT ECCIOL6LV 69V/610Z/1
+(008111) ( 8VIN 3Q VU3HSVO
+hi 3Q IN3NVLNNCY ) OON SVa3NX
+6102/20/8€ S OL1V S3YU LS. OOINNOA VTIIS 6L0Z/€0/S0
+95'682 95652 661000610ZZ:08 00022 0026 NIS 6102 epensibey 9SO8LE0LEL —/ VS 'VNVdS3 ODRUAT —ELCSOLGLV 89p/6L0Z/4
+(008147) ( XVIN 3Q VHJNSVO
+3Q INSANVINNPV ) OON Sva3nY
+6L0Z/C0/82 S OL1V S38 15yL OOINNOA VTIIS 6LOZ/E0/S0
+L9'84L 19'814 16100061022:08 00022 0026 NIS 86102 epensióey SSOBLEOlEL I VS 'VNVdSA OOSHAT — ECC9OCGLV L9vI6102/1
+soJn3 solna Li LI sain3 — soln3 - soeloid eun3joej dnug 'J0p Bjeg ngeondxe 3xa ll. ensibas ejeg
+"983 uoduui Suodui Hi si SIqinpap suodui d'voN 'u093 'Boud '(ElO —Auy QIoENJIS "DOP "UN l21908 OeJ O LJOU i SUIOUSO I EPENU3 "LUNN
+- SALdMNODSSC - VA QIOVDOI AV:
+6L0Z 9P IUGE,P Z4 lE 8 (8P SjuauueGed ap Qloej8
+S38NLOVA 3Q 318VLdINOO QIOVI3U
+£ una LL/610Z/4 019881 OJSUUNN
+
+SLOZ/VO/VO —.
+
+men $
+
+<!-- pàgina 10 -->
+
+(evey
+STOCEURET ejues) esejjeA el 8p epeig else4 SIOCRORT
+00'0/6 Z 00'0/6'2 C008Y. — OlEZ AdS 6102 epensióey eg8L 18 NSY:D:— 9v€E9V1198 968/610Z/4
+(ies
+6L0Z/Z0/8€ 9X3) 181424 8p Seu: sojsen epijj0988 SIOCIEOET
+VL'8L PL 8LL 00/22 — 129 SOS 6102 epensibe SP8L IATVS VèNOX NOQOS TP1P8821Z S68/6L0Z/4
+GLOZ/LO/L€ (ies '9X3) 18u86 soysen epijod8x 0440404
+VL'8UL VL8LL 00/22 —129l SOS 6102 epensibey VPSL i IAIVS VUNOU NOGOSN p424:1:972 v6S/6L0Z/4
+Geyy 8p es81qe5
+GLOZ/LO/V€ BJ001BY) SU801A JUES Elsaj 18d eyru4 GIOG/EO/EL
+TD OS
+"'HVIN 30 vu3U8VO
+SycE SV ZE L90000610ZZ:08 b6Z22 O08£E£ S34J 6102 epensibeg 48€869 3Q VI0DIYOV E/S9EV094 e68/6L0Z/1
+svod
+/ Ejui) i E QloEZuEUOSJEd 'DOJB J0j09
+GLOZ/EO/LL OLSSE 381 Je.B108 /V990V65:00OV GLOZJEOCL
+45
+v9'LEZ V9'JEZ 98€0006 L0ZZ:O8H 60922: OPEE "NO 6102 epensióex CSSS 'ONV1 LVNOIZONA Ly/0/6898 6CS/610Z/1
+(PAmeNÓyÇ
+6LOZ/LO/1€ esndenby) 1eue6 enfie,p Suoy 18n60/1 6L0Z/€0//0
+TS VAIAVNOIY
+69'E9 69'£9 00€02 0026 NIS 6102 epensióex SI8Z06L VINdVNOV Ev9v08188 L08/610Z/3
+(Aióy 91ue9) ledioiunts eauodse
+GLOZ/LO/N Bu0 PAunIBJES edog sasedseg 6LOZ/E0/Z0
+OINYD
+00'0SYV'L 00'OSy'L 9/€000610ZZ:98 00ZLZ OCpE dS3A 6102 epersióoy 6102 ALniova an10 L9681€90 L6v/610Z/3
+£98 oissald
+DAd 848U1 i an4 / (.c g xevuayi4
+).Z g xeuvaurs /(,2/1-4 g xeuvepis
+6L0Z/€0//0 ).C/-I 8 XeuLayIy 8SSSS26S:DOV 6L0Z/€0//0
+0 VS 'SFIVUOJINI i
+06/2292 06'229'Z L00000610ZZ:98 00ZL2 0026 SdO 6102 epeunsióoy. E8v061 V SOIDIAY3S NOL1N4 VSOCSTIOV 96p/6L0Z/4
+soun3 soJn3 Dl somny —soun3 . s399Í(01d eun39e4 dnug '90p Bjeg npeondxe 3xe— aunsibas ejeg
+"983 Uoduuy syuodui : - elqinpap suodui G'v'08 'u093 'Boud (JO —Auy OlsenyIS "90p 'UDNN IBID0S OBJ O LIOU l SUIOUSOS — CpEN3U3 'UNN
+- SSLdNODOS3€ - VAI " QIDOVIMdV -
+6102 8P JUGe,P ZL JE g ip SjuauueGed ap 0198/934
+S38NLOVA 3Q 318V.LdINOO QI9V13U
+. . 674 0P EU GS)
+8 una LL/610Z/4 10198184 OJ9U1 NN pam
+
+610Z/v0/y0
+
+<!-- pàgina 11 -->
+
+(12 epeusen)
+. 610Z Aue Jely 8p elalqe9 8p jeimyjnD
+GLOCCORZ epueby/j 8p Qissalduu i Ql928ju09 GLOCEOZ
+Sv'EpL'L Gv'EbL'L 26200006L0ZZ:0V BBZZ2 08€E S34 6102 epensibey 891610 TS 'l2 VIOSNSVN — 189202298 v69/610Z/1
+(Z8puguia4 eunu180)
+nnse4 Jeindod binfes i8p j0o0301d ep
+6L02/C0/50 UQ3elidooau jueuimo0P un,p Q198/0e/3 GLOZ/EOILZ
+00/61 :0JU9N959Q 96
+00'SES'L :aigiuoduuy eseg NONJA
+SE'LS8'L S2'0€Z E000Z 6102 SE'/S8'L VSE0006 LOZZ: OH 66/22 08££ S3J 6102 epensibexy 610Z/100 Z3ONVYNYI4 VNN3O ÒO MS60LLL99 v19/6L0Z/1
+(pnjes 8p jegeueyy) Jeiqaj
+6LOZ/COISL VNOVA STVUNVYNYIA 8319071 GLOG/EO/LC
+j ns 'an"ys
+8y €9 8v'E9 00802 0026 NIS 6102 epensibeg L€08006L 3Q IVILNVNVIA OCLELV198 EL9I6L0Z/1
+(auusaleyy
+I8P IBDJEL109 IJ8SV0D) 8102 Anseuu
+610€/C0/80 1y BloUEpuadep QVS 1 12190S QVS GLOZ/EO/LC
+4 SNS3XVIN 130
+SS'0y0 OL SS'OVO'OL 66/22 OlEZ IdS 6102 epensibey 61/6€/— IVONVINOO T13SNOO —a800008Sd 159/610€/1
+6LOZ/EO/SL (gioS) avusaleiy jep sajsod Sj3 S81qu7 6LOG/EO/SL
+1 IQuoOr
+08944 08'hLL 90V0006L0ZZ: 98 60922: OVEE 1ND 6102 epensibe . EVOZL SNOQHVINYO 3TOS —MELVZL0L9 V19/610Z/4
+12jy 2p eJ81qeSD
+e Sieu1 8p Z ajgessip Jep Sajjojsau eo
+9p eru ej ua jeusjevu ep sapeleusé
+STOCIEUET sesedsep s8/ Jed 69y12965:90V GLOZ/COIML
+1VO388OT1 VI
+STVOISNIN SL8y S31
+3Q OISNHIQ I LN3NO4
+00/0514 00'OSL SC POD0GLOZZ: OH 66/22 08€ S3J 6102 epensifag VO1061 TV 83d OlOVIDOSSV — Z96€80V90 C19/610Z/4
+(eveN
+BLOG/EO/EL gjues) essyjeA el 8p epeig sesx3 GTOCEORT
+4v'096 1v'096 66/22 OIEZ AdS 6102 epensióey v88L TS NSY-D.:— 9V€971198 L68I6L0Z/4
+soJn3 seua d d samn3 —fsoln3 6 s09(01d ein30e4 du9 '20p EJeg nmpeondxe 3xojl.— ansiBes egeg
+'DBj uoduu tu " - alqinpap suodui a'v'o8 'u093 'Bold (EO —Auy QloenyS "DOP 'UNN l21908 Qu O LJOU ( SUOUSO I epeJ3U3 "UnN
+" SALdNOOSAd - VA OVA AV: 7
+
+6102 2P IUGE,P ZL IE g /9p SjuauueGed ap 0198/8934
+S3HNLOVA 30 318VLdINOO QIDV AH
+
+6 dins LL/6102/4 19198/84 OJ9LUNN I en a 3
+
+6L0Z/V0/V0
+
+<!-- pàgina 12 -->
+
+(HOQVINSIA
+S31NVL £ IN3SINVNOSV LNVIS38)
+6102/C0/50 XN 139184 SHOQVI3SONOSI Z 610Z/V0/L0
+VS 'UNO43NYVO
+R . S3TVIDYSINOO
+00981 00981 ES00D0BLOZZ DS). 66422 O8€€ S34 6102 epensióa É SOBNIN3O —OLZSCPSOV EBL/BIOC/A
+GLOG/LO/LE IVA IVIUALVIN LNANVULSININSNS 6LOZ/VO/L0
+SE'L EL 100061022 :08 000ZZ 0026 NIS 6102
+Llge 0800006 L0ZZ 54 00022 —00Z6 NIS 610Z
+S6 En TO0006 LOZZ OH 66222 O0€EV Old 6102
+"TS NVONYO
+v9'L0L PAN :A 9100006 L0ZZ:0U 00022 00€6 NIS . 6102 epensibex 910008610Z 183138434 CEOVvEL98 084/610Z/4
+SJeuu je18u86 QIDBUIpJ002 i jedidiunys
+610Z/€0/62 qemM Ql9EZEeNOY 6891 vE09:D0V 6L0Z/E0/0€
+I TS
+01'96y 01'96y OIL —0P26 INOO 6102 epensibax dESC NU 'QIOVOINNINOO QINO SvS61EC98 VLLUGL0Z/A
+610Z/C0/Z0 €0/9L E Z0/4h JueLlepuaue EJonS 6L02/€0/62
+VS
+se 26 SE Z6 0090Z 0026 NIS 6102 epensbeg 8L09E19001091€5 'ONLLN38 SNAMNAIS — 98/0yP18V 89//610Z/1
+(siesbejui
+2 GLOZ/E0/LZ 'AleS 801N8S (2Q0JO) XUd lUiU EJ8425 6LOZ/E0/62
+1S SIVSO3LNI
+S SIBAUSS S3OIAY3SS
+00/00Z 00'00Z PERO006 102208 66/22 OLEE AOP 6102). epensióey 12001 1V8010 diivo —829/10€98 S9L/610Z/4
+SA19171 SO388VO S13Q
+"JIAIO dS3H v001V 461 V3 VNVdS3
+N3 1VS8NONS
+6L02/C0/1€ VS AdOUN3 OIV El6C8L8S:OOV GL0Z/E0CC
+TS 'SOUNDIS
+30 VisNQ3UYOI
+9n z LC 9LL'Z 0E80006 L0ZZ:OH 00y2Z 0026 NIS 6102 epensibex 209058004 094 va3ro U3NU3J — Oves9egss 004/6102/3
+soln3 soln3 / saumn3 —soun3 - apoaloid esnjoes dnu9 '20p Bea nueoidxe 3xel— ansibos pega
+"DEj uoduu suoduij - aiqinpep suodui a'v 98 'u093 'Bold (EO —AuyY OldENIS "'90p "UN IBIDOS QEJ O VIOU I SUIOUSOS— EPEMU3 'UNN
+" SELdNODSSU - VAI DIVIaV-
+
+6102 2P lUGe,p ZL IE g i8p SjueLueBed ap 0198j84
+S3NNLOVA 30 318V.LdNOO QIOVI3Y
+
+10qq P EU)
+0, una LL610Z/4 :0192104 OJ9UUNN apar
+
+6SL0Z/V0/V0
+
+<!-- pàgina 13 -->
+
+6LOZ/E0/S0 sainduose ensibey 6GLOZ/VOO
+00'St :0quanDS2Q 96
+E8'809 algluoduuy aseg ODVNOI
+69'v67 €E'19 EOD0Z 6103 c8g'çg v8'80y vO9Z2: 0026 OTV 6102 epensi 046 ASOT SVIIV NLLAVIN 182688062 918/610Z/4
+6102 Sleuu-18u86 jedioiunyy i jenes i
+GLOZ/E0//Z QloBjaudgui SIno anseuuy Voz 6L0Z/V0/10
+3190V193dS1
+S S3 vu3Yavo
+00 008 00'005 0922 — OPEE NO 6102 epensibey SO/610Z OIOVIDOSSV — 188098590 VSLIGLOZ/A
+SIN3MNITV
+6L0Z/Z0/50 ONY8 T3d INSANVXLSININSNS 6L0Z/V0/10
+VS 'HNO43UXUVO
+, SATVIDYSNCOO
+09 922 09'92Z BVLO00SI0ZZ DU 66922 OLEZ AdS 6102 epensióe 6102-Z-50 SOHIN3O —0LZSEv8oV E6L/6L0C/A
+'SDUUBLOIG i JEJUSLUNYOM E1qessod
+GLOZ/E0/0Z le 8p aBjejunuisep i 2Gjejunyy GLOZ/EO/0Z
+HVSSVIIA
+S3LSITIQOM
+: IS3LSIUSISSI3d
+00'€9€ 00'E9E 60922 OVEE 1NO: 6102 epensifagj 610Z100 30 OlOVIDOSSV — 29Z0Y0990 Z6L6L02/4
+SNO23131
+610Z/€0/80 ODVAVUDOèd l'ISAY3S S71V83UL 6L0Z/C0/90
+48
+, OL0Z S3QVUIO3LNI
+890€1 89'0€L 000ZZ 0026 NIS 6102 epensibexy E00-610Z SNOBDVOINNINOO yD 8E0662S98 684/610Z/4
+SVIN 3Q VU3H8SVO
+6L0Z/€0/80 N3 VNOC VI 3Q VIQ 130 OIDO3HIQ 6L0Z/€0/80
+. OIDUIJS
+05 09 05'09 81V0006 L0ZC:OH 66922: OLEZ AdS 6102 epensióaxy CO004610€ OINVOSVY SVèOd 162698874 S84/6L0Z/3
+D0I960€
+610/€0/90 S'IVI9OS SISAY3S 3XLOO LVIN3XH 6L0Z/€C0/90
+TS OYU3LNOM
+4, l O83.LNOMN
+00 Op1 00'ObL 92 E000610ZZ: OH 66922 OLEZ 3dS 6102 epensióeg 00/61 o SIVIN3SOLNY —25p996v98 V8LIGLOC/A
+soun3 sosn3 ú i soumn3 —soun3 sl spefoid eunjoes dnug 'DOp BjeQ neondxe 3xe ll ensibas ejeg
+"OEj uoduu suodui " aIqinpap suodui av ou 'u093 'Boud (BIO —Auy QlsenyS '90p 'UNN IBIDOS QEJ O LJOU ( SUIOUBOS — EPL3U3 "UNN
+" SALdiNODS3a - VAI OIDVOIdV-
+
+6102 9P IG, ZL JE g 18p sjuelueGed 8p Q198j934
+S38NLOVA 30 318V.LdINOO QIDV 1338
+
+Ll una -  14/6102/4 "9190181 O48U1NN ss —— 3
+
+610Z/V0/V0
+
+<!-- pàgina 14 -->
+
+6181906 (eo'me I (se'se lr89eos Ta Teverent en
+(SPIQS SNpIS8. JUBLUBIDLL 1)JOSUO0D)
+610Z/v0/10 18u88 ul04 emj9ejes epijo98x SIUZVUCO
+SamosSs Snas3H
+3Q INS3NVLOvVUL
+S9'8€9'€ S9'8Eg'£ 00/22 EZ9L SOS 6102 epensibexy NO4 U3N39 DDBOSNOS 31002186d SE8/610Z/4
+(SPIQS SNpISes JUBLUC)DRL I)JOSUOD)
+6L0Z/V0/L0 Jeueb essoiq emo8jes epijj008x4 STOCIPOTCO
+SOMOS Snas3H
+3Q IN3NVLOVUL
+89'vv0'6 89'pv0'6 00/22 EZ9L SOS 6102 epesnsióax VSSO88 Y3N3O DHOSNOS —3100Z185Sd vES/610Z/4
+(SPIÇS SNpIS81 JUALUCIDEL (JOSU0D)
+8LOZ/V0/L0 18u86 SeAue eao8j8s epijjo088 SIUZVUCO
+SQONOS SNQIS38
+3Q IN3NVLOVUL
+EL'CZE CL'LZE 00/22 EZ9L SOS 6102 epensi SVAN3 Y3N30 IDHOSNOO — 3V00Z185d EE8/610Z/4
+(SPIÇS SNpiSa1 JueLueJDe1) I)JOSU09)
+GLOZ/VO/L0 Jeu8b 84pia empajes epij0068 BIUCFOICU
+SQIOS SNaIS38
+3Q IN3ANVLOVèL
+s6'8/Z S6'81Z 00/22 29) SOS 6102 epensióe JYQIA YIN3O IDYOSNOO — 3l00Z185d CE8B/6L0Z/4
+6 L0Z 81484 9p Seus
+6GLOZ/VO/10 l8 Jejsald uodsuen i8418S Qloeuody SIOZVORO
+ES'v6L' TL E8L'POL EL 006ZF. — Zlvy SOS 6102 epensióey LL0064391Í. VS 'SVSVO VS3XNdIN3 EL96EEPOV Le8/6104/1
+6102
+6L0Z/V0/L0 JeueB jeisald podsuen qi9e914u09 6L0Z/V0/Z0
+6S'8OL TL 65'8OL'ZL 006Z4Y — ZlvV SOS 6102 epensiboy 82108139) VS 'SVSVO VS3XdINA EL9GEELOV 928/610Z/4
+STOCEUISO qed0148d) 3ejsnvs elgusnquioD STOCIVORO
+i VS 'SIO8N13d 3Q
+6E'S/9 6E'6/9 LL V0006L0ZZ:08H EOLZZ 0026 SdO 6102 epensióex 9991'00E196102/.— VNVIVIVO LVI3IDOS — 64LS1V8SV Ll81610Z/3
+so.n3 soin3 sain3 —soun3 4 . sp5/o1d ein0e4 dnug '20p B3eQ npeondxe 3xoyl.— ensibes seg
+"DBj Voduuj suodui siainpap suodui dv DN 'u093 'Bold 'EiO —Auy OlEnyS "DOP 'UnN l21908 921 O UIOU ( SUIOUSO I PPe3U3 'UNN
+" S3LdMNODS3C - VAI GDOVI AV:
+6102 9P JUGE,P ZL IE g /ep SjueuueGed ap Q198j94
+S38NL9V4 3Q 318V.LdINOO Q1I9V138
+cl una 1L/610Z/4 0198181 OJ8UnN
+
+mer $o
+Dent
+
+610Z/y0/y0
+
+<!-- pàgina 15 -->
+
+6L0Z ep IUQY P L "184 8p L401q25
+6102 9P IUGE,P Z IE g /9P SjueuieBed ap QloBja3
+S3HUNLDOVA 30 318V.LdINOO QI9VI138Y
+
+074 0P CUGEO
+El una LL/6102/4 :Q192194 OJ9LUNN a
+
+6L0Z/v0/y0
+
+<!-- pàgina 16 -->
+
+00/046Z Li Sin Siep EpeIQ El J8d QIOUSAGNS S008Y 4 3dS 6102
+Z0'100'LL 7 seuosued sa8j e SianJes 8p Seselduu3 66/22 Ol£Z 3dS 6102
+QUz2r € SIE120S SEM 66922 OlEZ 3dS 6102
+Tv'E0S'S2 Z equn uodsuen QloUeAgnS 00649 4144 sos 6102
+0S'O/Z L Z jquaiquue ipeus 8p suol9enjoe,p seselduu3 66/22 OZZL SOS 6102
+95'90y 1 jueuuepoen Bjuejd 'xued 09e 'snpise. QloeLIULS,p Seseldura LOLZZ E291 sos 6102
+L0'68Z EL L4 euajjexiep QusaS el Jed Jeiy ap Jesselta 8p JusLuRjunÀYy 00/Z2 Ec9L sos 6102
+8v'LEv L 4 Snpisai ep epijoo8) ap seseldur3 00/22 1291 sos 6102
+SE '6C6 Y TES I EIOURJDA S818L1ÇD "CORRLLOJULP Seseddur3 66122 0026 NIS 6102
+LZ'9LLZ L seoueinBasse p seuiud 00yZ2 0026 NIS 6102
+29'88y L SI8BJESSIUU I SNAUOD 0444 0026 NIS 6102
+66'198 L e1v0j8j2,. 00222 0026 NIS 6102
+SL'V9/Z S senye i eui9j0p leugjely 00022 0026 NIS 6102
+"S6'6PS'L L seidçoo30j ue sesedseg 0091Z 0026 NIS 610€
+SL'OLOL 8 suorunyajnu denSoj1 00902 0026 NIS 6102
+LV Z enfiep Suoj 48n60/7 00€0Z 0026 NIS 6102
+18'992 É : 9m Jendor 00€0Z 1741 NIS 610
+UL'UCS É 08 'S8iouginquue 'snquene.d Sianvas 8p sesarduia 66/22 OZl€ NyS 6102
+8L'v9 Z BAUIQUCDS QIDOLUCId Sese1duu3 66/72 0£EV Oèd 6102
+6Z'9/9 Z Squeinq.eo i seigasnquioS E0LZZ 00Z6 SdO 6102
+Lv'Ee8 É seg 41744 0026 SdO 6102
+86'E91L Z siedioiuniu sioyipe eoupge eibueua 00122 00Z6 SdO 6102
+Y8'Z9L'€ Ed Sioip8,p Jueu URquemy 00212 0026 sdO 6102
+OL'SSVE £ suipueí i sjed 0001Z OLLL SdO 6102
+VL'LOLL Y sanbilgnd S8iA O001Z 47:11 SdO 6102
+00'00Z l IMU840Í J9d Siejianoe Seseldur3 66122 OZ€€ AOr 6102
+SL'Z96 I S8joenuoo sanyje i sepoiyen ap epeuyas seseiduu3 07144 O£EL AO9 6102
+Sv' 92 L Iejeunbes ap S00 jep sesedsag 66922 O0EL AO9 6102
+Lv'voy , 1maunBes LenSSA vONZZ O0EL AO9 6102
+SS'I8v'£ 9 saunye i Siejndod sajsej ep seseldui3 66122 08€€ s34 6102
+00'0Sy'i L BAiuodse EU0Z JUBUlIUSqUeJy 00212 OZpE dS3 6102
+vp'GL8'L L3 SIesnyNI SRoY 60922 OvEE ND 6102
+OL'SiyL £ euepernio gioeisiyed ed sanye i pejng 0922 0yZ6 INOO 6102
+v0'06y Z € SOSOIDUBJUCO 'SOpjNT v092Z 0026 DV 6102
+18304, auoduuj SE1N3924 oN uoroduoseg UQIDBDIdY
+NQI9VOIdV V1 30 NSINNS3U
+6102 2p JUGE,P ZL le g 19pP Sjueruebed 9p 0198j934
+S38NL9V1 3Q 318V.LdINOO QI9V138
+L43 una LL/610Z/4 :910€j84 OJ8LUnN a
+
+6L0Z/v0/v0
+
+so
+
+<!-- pàgina 17 -->
+
+SL una
+
+610Z/V0/y0
+
+LL/6V02/4
+
+19198481 OJ9UINN
+
+6102 9p lUqV,P
+6102 2P IGP ZL IE 8 l8p SjuauieBed ap Qiogjagy
+SIYNLOVA 30 J18V.LdINOO QIOVI3N
+
+Y
+
+"1ejy 2p EJ81qe5
+

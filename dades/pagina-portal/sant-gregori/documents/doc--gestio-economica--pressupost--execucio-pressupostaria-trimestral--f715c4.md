@@ -1,0 +1,73 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f715c4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "17163"
+titol: "30/09/2022"
+url: "https://www.seu-e.cat/documents/1430575/15416889/SANT+GREGORI+3T+2022/6ce34158-2e15-4386-8625-8f7ea3954d83"
+data: "2022-09-30"
+pdf: "https://www.seu-e.cat/documents/1430575/15416889/SANT+GREGORI+3T+2022/6ce34158-2e15-4386-8625-8f7ea3954d83"
+pagines: 1
+paraules: 583
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 16/11/2022_ 
+
+_13:56:02_ 
+
+**AJUNTAMENT DE SANT GREGORI** 
+
+**30/9/2022** 
+
+# PRESSUPOST D´INGRESSOS 
+
+2022 
+
+# **ESTAT D´EXECUCIÓ DES DE** 
+
+# **1/1/2022** 
+
+# **FINS A** 
+
+_Pàg._ 
+
+_1_ 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES|1.937.329,61||1.937.329,61|1.875.913,26|1.012.502,69|15.771,82|996.730,87|879.182,39|-61.416,35|
+|2|IMPOSTOS INDIRECTES|200.000,00||200.000,00|130.283,54|130.303,47|19,93|130.283,54||-69.716,46|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS|1.083.998,14|35.465,47|1.119.463,61|797.837,30|735.797,20|3.691,96|732.105,24|65.732,06|-321.626,31|
+|4|TRANSFERÈNCIES CORRENTS|1.255.173,95|5.171,91|1.260.345,86|859.395,99|860.460,34|1.064,35|859.395,99||-400.949,87|
+|5|INGRESSOS PATRIMONIALS|40.417,30||40.417,30|29.841,24|29.841,24||29.841,24||-10.576,06|
+|6|ALIENACIÓ D´INVERSIONS||||||||||
+|7|TRANSFERÈNCIES DE CAPITAL|5.000,00|430.783,06|435.783,06|50.900,68|50.900,68||50.900,68||-384.882,38|
+|8|ACTIUS FINANCERS||2.245.748,96|2.245.748,96||||||-2.245.748,96|
+|9|PASSIUS FINANCERS||696.105,75|696.105,75|696.102,75|696.102,75||696.102,75||-3,00|
+||Suma total ingressos|4.521.919,00|3.413.275,15|7.935.194,15|4.440.274,76|3.515.908,37|20.548,06|3.495.360,31|944.914,45|-3.494.919,39|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2022 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL|1.547.387,32||1.547.387,32|1.036.151,73|1.036.364,30|779,08|1.035.585,22|566,51|511.235,59|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS|2.165.289,10|143.501,43|2.308.790,53|1.636.080,78|1.635.606,37||1.635.606,37|474,41|672.709,75|
+|3|DESPESES FINANCERES|53.167,16||53.167,16|34.071,51|34.071,51||34.071,51||19.095,65|
+|4|TRANSFERÈNCIES CORRENTS|188.885,44|26.926,48|215.811,92|77.039,33|77.039,33||77.039,33||138.772,59|
+|6|INVERSIONS REALS|273.189,54|2.212.564,25|2.485.753,79|584.584,37|562.030,20||562.030,20|22.554,17|1.901.169,42|
+|7|TRANSFERÈNCIES DE CAPITAL||809.240,44|809.240,44|387.182,17|387.182,17||387.182,17||422.058,27|
+|9|PASSIUS FINANCERS|294.000,44|221.042,55|515.042,99|214.074,48|214.074,48||214.074,48||300.968,51|
+||**Suma total despeses**|4.521.919,00|3.413.275,15|7.935.194,15|3.969.184,37|3.946.368,36|779,08|3.945.589,28|23.595,09|3.966.009,78|
+
+
+471.090,39 -430.459,99 19.768,98 -450.228,97 921.319,36 471.090,39 
+
+**Diferència. . .**
+

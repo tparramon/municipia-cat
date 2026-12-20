@@ -1,0 +1,69 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6df4f3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08047"
+titol: "CONVO PLE NOBVEMBRE 2023.pdf"
+url: "https://seu-e.cat/documents/9567221/15300148/CONVO+PLE+NOBVEMBRE+2023.pdf/0c28a516-d8a8-4e69-8114-596981ab320a"
+data: "2023-11-16"
+pdf: "https://seu-e.cat/documents/9567221/15300148/CONVO+PLE+NOBVEMBRE+2023.pdf/0c28a516-d8a8-4e69-8114-596981ab320a"
+pagines: 2
+paraules: 303
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# ANUNCI 
+
+**Expedient núm. Òrgan col·legiat** PLE/2023/11 El ple 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+## **Data i hora:** 
+
+16 de novembre de 2023 a les 20:00 hores 
+
+## **Lloc:** 
+
+Saló de Sessions de l'Ajuntament de Cardona 
+
+## **Participació a distància:** 
+
+No admet participació a distància 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS: ACTA NÚM.10 /2023 PLE ORDINARI DEL DIA 21 DE SETEMBRE DE 2023. 
+
+2.  EXPEDIENT 1528/2023. PROPOSTA D’ACORD RELATIVA AL NOMENAMENT DEL CÀRREC DE JUTGE/SSA DE PAU DE CARDONA TITULAR I SUBSTITUT/A 2023-2027. 
+
+3.  EXPEDIENT 2242/2023. PROPOSTA D'ACORD RELATIVA A L'APROVACIÓ DE LA MODIFICACIÓ DE CRÈDITS 12/2023 EN LA MODALITAT DE SUPLEMENTS DE CRÈDITS. 
+
+4.  EXPEDIENT 2254/2023. MOCIÓ DELS GRUPS MUNICIPALS AMB MOTIU DEL DIA INTERNACIONAL PER A L’ELIMINACIÓ DE LA VIOLÈNCIA ENVERS LES DONES. 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+5.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE L'ALCALDIA DEL NÚM. 0421 AL NUM. 0513 DE L'ANY 2023.
+
+<!-- pàgina 2 -->
+
+6.  DONAR COMPTE DE LA RELACIÓ DELS ACORDS DE LES ACTES DE LA JUNTA DE GOVERN LOCAL NÚM. 29 AL NÚM. 39 DE L'ANY 2023 QUE FIGUREN AL LLIBRE D'ACTES DE LA JUNTA DE GOVERN LOCAL DE L'ANY 2023. 
+
+7.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE LA PRIMERA TINENT D'ALCALDE DEL NÚM. 0099 AL NUM. 0116 DE L'ANY 2023. 
+
+8.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DEL SEGON TINENT D'ALCALDE DEL NÚM. 0058 AL NUM. 0059 DE L'ANY 2023. 
+
+9.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE LA TERCERA TINENT D'ALCALDE DEL NÚM. 0078 AL NUM. 0102 DE L'ANY 2023. 
+
+## **C) ASSUMPTES SOBREVINGUTS** 
+
+## **D) PRECS I PREGUNTES** 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

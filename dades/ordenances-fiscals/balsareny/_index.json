@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/balsareny/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 292,
+  "pagines": 0,
   "publicacions": 10,
-  "publicacions_text": 10,
-  "amb_text": 10
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
@@ -38,61 +38,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-10-08",
    "url": "http://bop.diba.cat/anunci/3681888",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3681888",
-   "fitxer": "documents/OF-2024-7357ad.md",
-   "pagines": 2,
-   "paraules": 529,
-   "sha256": "c451e9b6a64e62b0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18189468",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-URBANISME",
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-CEMENTIRI": [
-      "8"
-     ],
-     "TX-URBANISME": [
-      "26"
-     ],
-     "TX-ENSENYAMENT": [
-      "19"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -108,61 +72,27 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació pressupostària — Ordenances fiscals sobre 4 impostos, sobre 4 taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-11-25",
    "url": "http://bop.diba.cat/anunci/3701129",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3701129",
-   "fitxer": "documents/OF-2024-09cc67.md",
-   "pagines": 105,
-   "paraules": 58188,
-   "sha256": "217a8f76498a361d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (105 pàgines). S'ha transcrit el que fa referència a Balsareny (pàg. 1–105); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–105",
-   "pagines_text": 105,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18189468",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-URBANISME",
-     "TX-ENSENYAMENT"
+     "OGGIR"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-CEMENTIRI": [
-      "8"
-     ],
-     "TX-URBANISME": [
-      "26"
-     ],
-     "TX-ENSENYAMENT": [
-      "19"
-     ]
-    },
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -178,19 +108,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 30, preus públics (BOPB 0)",
    "data": "2025-02-05",
    "url": "http://bop.diba.cat/anunci/3729541",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3729541",
-   "fitxer": "documents/OF-2025-945d2d.md",
-   "pagines": 1,
-   "paraules": 346,
-   "sha256": "ba369b8c6d1357e3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18189468",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -214,19 +144,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 30, preus públics (BOPB 0)",
    "data": "2025-03-26",
    "url": "http://bop.diba.cat/anunci/3747286",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3747286",
-   "fitxer": "documents/OF-2025-3c4d3d.md",
-   "pagines": 7,
-   "paraules": 1790,
-   "sha256": "3643ccaffd4b3933",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 7,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18189468",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -234,7 +164,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "annex",
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -250,27 +180,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-13",
    "url": "http://bop.diba.cat/anunci/3829474",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3829474",
-   "fitxer": "documents/OF-2025-de63fb.md",
-   "pagines": 2,
-   "paraules": 479,
-   "sha256": "a1f77157e017db1e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418594",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "anunci",
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -286,57 +214,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-09",
    "url": "http://bop.diba.cat/anunci/3870987",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3870987",
-   "fitxer": "documents/OF-2025-3a9b54.md",
-   "pagines": 91,
-   "paraules": 51582,
-   "sha256": "867a705c7776b784",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (91 pàgines). S'ha transcrit el que fa referència a Balsareny (pàg. 1–91); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–91",
-   "pagines_text": 91,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418594",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-URBANISME",
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-URBANISME": [
-      "26"
-     ],
-     "TX-ENSENYAMENT": [
-      "19"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -352,19 +248,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 20, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
    "data": "2026-04-07",
    "url": "http://bop.diba.cat/anunci/3923352",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3923352",
-   "fitxer": "documents/OF-2026-20c2ca.md",
-   "pagines": 1,
-   "paraules": 347,
-   "sha256": "739531f7a20f6b53",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418594",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -393,19 +289,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 20, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
    "data": "2026-05-27",
    "url": "http://bop.diba.cat/anunci/3947785",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3947785",
-   "fitxer": "documents/OF-2026-d5ee08.md",
-   "pagines": 5,
-   "paraules": 1592,
-   "sha256": "db7fa96a0b9d8813",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 5,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418594",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -413,7 +309,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-ESPORTS": [
       "20"
@@ -434,33 +330,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança de contribucions especials / Inclou derogació de l'OF núm. 3 (BOPB 0)",
    "data": "2026-10-28",
    "url": "http://bop.diba.cat/anunci/4007524",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007524",
-   "fitxer": "documents/OF-2026-185165.md",
-   "pagines": 2,
-   "paraules": 561,
-   "sha256": "c410661d9500af4d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22398489",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "CE"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,
@@ -476,80 +364,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança de contribucions especials / Inclou derogació de l'OF núm. 3 (BOPB 0)",
    "data": "2026-12-15",
    "url": "http://bop.diba.cat/anunci/4028374",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028374",
-   "fitxer": "documents/OF-2026-0745a5.md",
-   "pagines": 76,
-   "paraules": 43620,
-   "sha256": "dd7e8f0a7181be76",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (76 pàgines). S'ha transcrit el que fa referència a Balsareny (pàg. 1–76); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–76",
-   "pagines_text": 76,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22398489",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-TAULES",
-     "TX-GRUA",
-     "TX-ESPORTS",
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "CE": [
-      "6"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "7"
-     ],
-     "TX-URBANISME": [
-      "26"
-     ],
-     "TX-ACTIVITATS": [
-      "22"
-     ],
-     "TX-TAULES": [
-      "15"
-     ],
-     "TX-GRUA": [
-      "11"
-     ],
-     "TX-ESPORTS": [
-      "20"
-     ],
-     "TX-ENSENYAMENT": [
-      "19"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "derogacio",
     "modificacio": true,

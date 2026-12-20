@@ -1,0 +1,893 @@
+{
+ "municipi": {
+  "ine": "17013",
+  "nom": "Begur",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "https://begur.cat",
+  "slug_portal": "begur"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/begur/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 4,
+  "publicacions": 23,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b42cca",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics (BOPG 189)",
+   "data": "2024-10-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908409.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908409.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908409.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3e520f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 30, preu públic per la prestació de serveis esportius (BOPG 207)",
+   "data": "2024-10-25",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709054.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709054.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709054.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 30, preu públic per la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 207
+    }
+   }
+  },
+  {
+   "id": "OF-2024-12d9d0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics (BOPG 222)",
+   "data": "2024-11-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/222/2024222010023.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/222/2024222010023.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/222/2024222010023.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 222
+    }
+   }
+  },
+  {
+   "id": "OF-2024-733deb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència (DOGC 9298)",
+   "data": "2024-11-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1000406&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1000406&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-733deb.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "d1d7a7b4e7cb6150",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18148275",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9298
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b3a4b0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 25, taxa per a l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPG 43)",
+   "data": "2025-03-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/43/20254301771.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/43/20254301771.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/43/20254301771.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per a l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 43
+    }
+   }
+  },
+  {
+   "id": "OF-2025-78b08b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic per la utilització de la deixalleria municipal (BOPG 63)",
+   "data": "2025-04-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/63/20256302554.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/63/20256302554.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/63/20256302554.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per la utilització de la deixalleria municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 63
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d865f4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per a la utilització del servei de transport a les platges de Begur durant la temporada d'estiu (BOPG 71)",
+   "data": "2025-04-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103056.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103056.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103056.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per a la utilització del servei de transport a les platges de Begur durant la temporada d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 71
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2bbd01",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 25, taxa per a l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPG 77)",
+   "data": "2025-04-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703556.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703556.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703556.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per a l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 77
+    }
+   }
+  },
+  {
+   "id": "OF-2025-48701c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 30 annex XI, preu públic, casal i casalet d'estiu (BOPG 90)",
+   "data": "2025-05-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/90/20259004029.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/90/20259004029.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/90/20259004029.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 30 annex XI, preu públic, casal i casalet d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 90
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a0c4ed",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic, prestació de serveis esportius (BOPG 113)",
+   "data": "2025-06-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305240.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305240.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305240.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic, prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 113
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1d2387",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 6 ordenances fiscals sobre taxes (BOPG 193)",
+   "data": "2025-10-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/193/202519309083.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/193/202519309083.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/193/202519309083.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "6 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 193
+    }
+   }
+  },
+  {
+   "id": "OF-2025-22816f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 18, taxa per l'aprofitament especial del domini públic a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 210)",
+   "data": "2025-11-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009839.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009839.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009839.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per l'aprofitament especial del domini públic a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2025-603759",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 6 ordenances fiscals sobre taxes (BOPG 228)",
+   "data": "2025-11-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010808.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010808.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010808.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "6 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 228
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cc0a12",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — 6 ordenances fiscals sobre taxes (DOGC 9558)",
+   "data": "2025-12-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031216&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031216&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-cc0a12.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "dc5c30195ca0a9c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20399226",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9558
+    }
+   }
+  },
+  {
+   "id": "OF-2025-975b22",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 18, taxa per l'aprofitament especial del domini públic a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 244)",
+   "data": "2025-12-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011724.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011724.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011724.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per l'aprofitament especial del domini públic a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 244
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a82403",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 18, taxa per l'aprofitament especial del domini públic a favor d'empreses explotadores de serveis de subministraments d'interès general (DOGC 9575)",
+   "data": "2026-01-02",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033557&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033557&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-a82403.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "203eee03502a091f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20399226",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per l'aprofitament especial del domini públic a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9575
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ce64d4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 28/11/2025 - OF núm. 20, taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques puntals, estintols, bastides i altres instal·lacions anàlogues (BOPG 21)",
+   "data": "2026-02-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210604.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210604.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210604.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 28/11/2025 — OF núm. 20, taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques puntals, estintols, bastides i altres instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 21
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d80b15",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 16, taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública (BOPG 41)",
+   "data": "2026-03-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/41/20264101517.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/41/20264101517.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/41/20264101517.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GRUA": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2026-267db9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 16, taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública (BOPG 75)",
+   "data": "2026-04-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/75/20267503138.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/75/20267503138.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/75/20267503138.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GRUA": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 75
+    }
+   }
+  },
+  {
+   "id": "OF-2026-71565a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 30, preu públic, serveis esportius (BOPG 190)",
+   "data": "2026-10-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008383.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008383.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008383.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 30, preu públic, serveis esportius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 190
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4850dd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 14, taxes per la prestació del servei de gestió de residus municipals (BOPG 194)",
+   "data": "2026-10-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408633.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408633.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408633.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 194
+    }
+   }
+  },
+  {
+   "id": "OF-2026-51bfbc",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 14, taxes per la prestació del servei de gestió de residus municipals (BOPG 228)",
+   "data": "2026-11-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010254.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010254.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/228/2026228010254.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 228
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f88ce6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Ordenances fiscals (DOGC 9815)",
+   "data": "2026-12-15",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061684&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061684&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-f88ce6.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "c18c382645b9e1aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22268003",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenances fiscals",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9815
+    }
+   }
+  }
+ ]
+}

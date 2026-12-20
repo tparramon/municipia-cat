@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "17146",
+  "nom": "Riells i Viabrea",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "https://riellsiviabrea.cat",
+  "slug_portal": "riellsiviabrea"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/riellsiviabrea/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 40,
+  "ocr": 1
+ },
+ "documents": [
+  {
+   "id": "CV-2019-70c363",
+   "titol": "Ajuntament de Riells i Viabrea, empleats públics",
+   "data": "2019-03-27",
+   "url": "https://cido.diba.cat/convenis_collectius/16630",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2011_05_20110513_BOPG_20110513_111_150.pdf",
+   "fitxer": "documents/CV-2019-70c363.md",
+   "pagines": 40,
+   "paraules": 14404,
+   "sha256": "d0b731a218069869",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 40 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 40,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

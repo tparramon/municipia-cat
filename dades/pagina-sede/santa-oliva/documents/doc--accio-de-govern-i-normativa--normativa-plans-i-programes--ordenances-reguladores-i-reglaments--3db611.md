@@ -1,0 +1,52 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3db611"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43140"
+titol: "EXTRACTE ACTA JG DE DATA 12.03.2026 SESSIÓ 10"
+url: "https://santaoliva.eadministracio.cat/preview-document/15900aee-9995-4021-b99e-2539eb720d58"
+pdf: "https://santaoliva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhug1XWQ_-QMfVuoyc1fC6u_MdzTiGufe1tH45b_gL5q14_0PspvuQCE09IoTeUAdGxBcahb6P1Bdm4H3A-xDMxee5R_4eOJ7SxlMSTvcA6kFPFVlFxEbsI997NGWfAKYS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 2
+paraules: 392
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Santa Oliva** 
+
+## **CERTIFICAT** 
+
+|Expedient núm.<br>Òrgan col·legiat|
+|---|
+|JGL/2026/10<br>Junta de Govern Local|
+|MONTSERRAT COSIALLS SOTOS, en qualitat de Secretaria accidental d’aquest<br>òrgan CERTIFICO:|
+|Que en la sessió celebrada el 12 de març de 2026 s’adoptaren els acords següents:<br>APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR, DE DATA 5/3/2026 SESSIÓ<br>9/2026|
+|EXP. NÚM.: 2528/2024 ASSABENTAT COMUNICACIÓ ADQUISICIÓ UNITAT<br>PRODUCTIVA DE L’EMPRESA JOAN CORDIADA, SA, A FAVOR DE L’EMPRESA<br>AGROTEC SOLSONA, SL.|
+|EXP. NÚM.: 216/2026 APROVACIÓ DE L’EXPEDIENT PER A LA LICITACIÓ DE LA<br>CONCESSIÓ D’UNA LLICÈNCIA D’ÚS PRIVATIU PER A L'EXPLOTACIÓ DE BAR<br>UBICAT A LES INSTAL·LACIONS DEL CAMP DE FUTBOL MUNICIPAL.|
+|EXP. NÚM.: 1452/2025 APROVACIÓ CERTIFICACIÓ ÚNICA I FINAL I,<br>APROVACIÓ ACTA RECEPCIÓ TREBALLS NETEJA LLERES – TRAM 2 (LOT 1).|
+|EXP. NÚM.: 1452/2025 APROVACIÓ CERTIFICACIÓ ÚNICA I FINAL I,<br>APROVACIÓ ACTA RECEPCIÓ TREBALLS NETEJA LLERES – TRAM 3 (LOT 2).|
+|EXP. NÚM.: 3029/2025 LLICÈNCIA OBRES AVDA. NTRA. SRA. DEL PILAR, 35 B.|
+|EXP. NÚM.: 500/2026 LLICÈNCIA DE GUAL NÚMERO 268, MORERES 4.|
+|EXP. NÚM.: 444/2026 LLICÈNCIA OCUPACIÓ VIA PÚBLICA PER INSTAL·LACIÓ<br>PARADA XURRERIA - FESTA MAJOR LES PEDRERES 2026.|
+|EXP. NÚM.: 497/2026 LLICÈNCIA D'OCUPACIÓ DE VIA PÚBLICA PER<br>INSTAL·LACIÓ PARADA XURRERIA - FRANKFURT. FESTA MAJOR DE SANTA<br>OLIVA 2026.|
+|EXP. NÚM.: 629/2026 CESSIÓ ÚS PRIVATIU DE C.C. SANT JORDI - MÒNICA<br>PLANAS GÓMEZ - 11.04.2026.|
+|EXP. NÚM.: 191/2025 SOL·LICITUD RESERVA APARCAMENT PER A PERSONES|
+
+
+**Ajuntament de Santa Oliva** C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Santa Oliva** 
+
+AMB DISCAPACITAT. EXP. NÚM.: 2304/2025 APROVACIÓ PADRÓ FISCAL TAXA SERVEI ESCOLA BRESSOL - GENER 2026. EXP. NÚM.: 661/2026 PAGAMENTS. MARÇ. RELACIÓ NÚM. 1. EXP. NÚM.: 663/2026 PAGAMENTS. MARÇ. RELACIÓ NÚM. 2. EXP. NÚM.: 664/2026 APROVACIÓ DE LA RELACIÓ DE FACTURES NÚM. 3. EXP. NÚM.: 579/2026. CONTRACTE MENOR SERVEI ARTÍSTIC CONTES TEATRALITZATS A L'ESCOLA LA PARELLADA 13.03.2026 - 8M 2026. EXP. NÚM.: 554/2026 CONTRACTE MENOR SERVEIS TANCAMENT COMPTABILITAT ANY 2025. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de Santa Oliva** 
+
+C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+

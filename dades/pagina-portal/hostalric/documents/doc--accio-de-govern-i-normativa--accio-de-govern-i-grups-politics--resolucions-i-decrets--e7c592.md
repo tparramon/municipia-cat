@@ -1,0 +1,75 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e7c592"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "17083"
+titol: "(descarregar pdf)"
+url: "https://seu-e.cat/documents/7738142/10437934/d11+JGL+6.04.pdf/826a67ac-abbe-43ef-ba04-5df687cd70ec"
+pdf: "https://seu-e.cat/documents/7738142/10437934/d11+JGL+6.04.pdf/826a67ac-abbe-43ef-ba04-5df687cd70ec"
+pagines: 2
+paraules: 582
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Núm. de Decret i Data: 2020DECR000011 03/04/2020** 
+
+
+# **DECRET D’ALCALDIA** 
+
+De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre. 
+
+# **RESOLC:** 
+
+Primer.- CONVOCAR    de Junta de Govern de l’Ajuntament, el proper 6 d’abril de 2020 a les 11:00 hores per via telemàtica per tractar els assumptes que s'indiquen a continuació, i si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta Alcaldia amb l'antelació necessària. 
+
+# **ORDRE DEL DIA:** 
+
+1.- EXAMEN I APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR 
+
+2.- DESPATX ORDINARI 
+
+3.- ATORGAMENT LLICÈNCIA OBRA MENOR PER A PAVIMENTAR LA TERRASSA POSTERIOR DEL RESTAURANT PARRUFU 
+
+4.- CONSTRUCCIÓ MUR DE GAVIONS I HIDROSEMBRA PEL CONTROL DE L’EROSIÓ EN UN TALÚS COMUNITARI DE L'AVINGUDA CORONEL ESTRADA 
+
+5.- ATORGAMENT LLICÈNCIA D'OBRA MENOR PER A SUBSTITUIR LES PERSIANES I REHABILITAR LA FAÇANA 
+
+6.- ATORGAMENT LLICÈNCIA OBRA MENOR PER A LA CONSTRUCCIÓ D'UN ENVÀ I HIDROFUGAT A LA PARET DEL GARATGE 
+
+7.- COMPLEMENT DE PRODUCTIVITAT CAP POLICIA LOCAL DURANT L’ESTAT D’ALARMA 
+
+8.- SOL·LICITUD PROGRAMA DIPSALUT Pt06:SUPORT A LA GESTIÓ DE LA SALUBRITAT DE LES PISCINES D’ÚS PÚBLIC DE TITULARITAT I/O DE GESTIÓ MUNICIPAL 
+
+9.- SOL·LICITUD SUBVENCIÓ GENERALITAT DE CATALUNYA PER ACTUACIONS D'ORDENACIÓ AMBIENTAL DE LA IL·LUMINACIÓ EXTERIOR DELS ANYS 2018 I 2019 10.- ACCEPTACIÓ SUBVENCIÓ DIPUTACIÓ DE GIRONA PROGRAMA "INDIKA" PROJECTES EDUCATIUS PER ESCOLES:MATEMÀTIQUES AL CASTELL 
+
+11.- ACCEPTACIÓ SUBVENCIÓ 1.812,62 EUROS DIPUTACIÓ DE GIRONA PEL MERCAT DE NADAL DINS ELS PROJECTES I ACCIONS DE LA XSLPE 
+
+12.- EXAMEN I APROVACIÓ DE LA MODIFICACIÓ DEL CALENDARI FISCAL DE L’AJUNTAMENT D’HOSTALRIC PER A L’EXERCICI 2020 
+
+13.- ORDRE D’EXECUCIÓ ESTABILITZACIÓ DE TALUSSOS C. CASANOVAS NÚM. 7, D’HOSTALRIC 
+
+14.- RESOLUCIÓ EXPEDIENT LEGALITAT URBANÍSTICA C. CAP D’ESTOPA 
+
+15.- CONTRACTE MENOR SERVEIS DE  DIRECCIÓ FACULTATIVA I COORDINACIÓ DE SEGURETAT I SALUT DE L’ACTUACIÓ DE RENOVACIÓ DE L’ENLLUMENAT EXTERIOR, PHILAE ENGINYERIA DE PROJECTES SL 
+
+16.ADHESIÓ DE L'AJUNTAMENT D'HOSTALRIC AL SERVEI DE VIDEOCONFERÈNCIA PER ALS ENS LOCALS LOCALRETMEET 
+
+17.- RESTAR ASSABENTATS DEL PREU DELS SERVEIS FUNERARIS AL MUNICIPI D'HOSTALRIC
+
+<!-- pàgina 2 -->
+
+18.- RESTAR ASSABENTATS DEL REPARTIMENT I DEL PAGAMENT DE LA PRIMERA BESTRETA DEL CÀNON GESTIONAT PEL CONSELL COMARCAL DE LA SELVA CORRESPONENT A L’EXERCICI 2020 
+
+19.- RESTAR ASSABENTATS DE L’APROVACIÓ DEL CONVENI DE COL·LABORACIÓ INTERADMINISTRATIVA ENTRE L'AJUNTAMENT DE LLORET DE MAR, ELS CONSELLS COMARCALS DEL BAIX EMPORDÀ, GIRONÈS I LA SELVA, CONSORCI PER AL CONDICIONAMENT I LA GESTIÓ DEL COMPLEX DE TRACTAMENT DE RESIDUS DE SOLIUS I L’AGÈNCIA DE RESIDUS DE CATALUNYA PER A LA INTEGRACIÓ DE LA GESTIÓ DE LA FRACCIÓ RESTA I LA FORM DE L’ÀMBIT TERRITORIAL DE LES TRES COMARQUES 
+
+20.- EXAMEN I APROVACIÓ RELACIÓ DE DESPESES A DATA 6 D'ABRIL DE 2020 
+
+Segon.- NOTIFICAR la present resolució als regidors membres de la Junta de Govern de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. 
+
+Signat electrònicament, 
+
+Nil Papiol i Champagne Alcalde de la Vila d’Hostalric
+

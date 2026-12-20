@@ -1,0 +1,132 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--35ea48"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08047"
+titol: "20180906_Ple Ordinari 11"
+url: "https://seu-e.cat/documents/9567221/11282741/20180906_Ple+Ordinari+11/e842a139-4d04-4aef-879b-5851e29c36cd"
+data: "2018-09-06"
+pdf: "https://seu-e.cat/documents/9567221/11282741/20180906_Ple+Ordinari+11/e842a139-4d04-4aef-879b-5851e29c36cd"
+pagines: 3
+paraules: 595
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|Teresa Carrasco Villa (1 de 1)<br>Administrativa d'Hisenda i Territori<br>|Data Signatura: 04/09/2018<br>HASH: 72d22cf914ffbafcdd94b59f89aac55a|
+|---|---|
+
+
+|**ANUNCI**|
+|---|
+
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|PLE/2018/11|EL PLE|
+|**DAD**|**ES DE LA CONVOCATÒRIA**|
+|**Tipus de convocatòria**|Ordinària|
+|**Data i hora**|6 de setembre de 2018 a les 19:00 hores|
+|**Lloc**|Saló de Sessions de l'Ajuntament de Cardona<br>No admet participació a distància|
+
+
+|**ASSUMPTES DE LA CONVOCATÒRIA**|
+|---|
+
+
+|**A) PART RESOLUTIVA**|
+|---|
+
+
+|1. EXPEDIENT 1460/2018. NOMENAMENT DE LA SRA. ANNA MARIA<br>|
+|---|
+|SALA VILLARÓ, COM A REGIDORA D'AQUEST AJUNTAMENT PER LA<br>|
+|FORMACIÓ POLITICA D'ERC.|
+
+
+|2. APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS: PLE|
+|---|
+|ORDINARI CELEBRAT EL DIA 5 DE JULIOL DE 2018, PLE|
+|EXTRAORDINARI CELEBRAT EL DIA 20 DE JULIOL DE 2018 I PLE|
+|EXTRAORDINARI CELEBRAT EL DIA 30 DE JULIOL DE 2018.|
+
+
+|3. EXPEDIENT 1449/2018. DICTAMEN RELATIU A LA DESIGNACIÓ DE|
+|---|
+|PATRÓ DE LA FUNDACIÓ CARDONA HISTÒRICA.|
+
+
+|4. EXPEDIENT 1463/2018. DICTAMEN RELATIU A LA DESIGNACIÓ DE|
+|---|
+|REPRESENTANTS MUNICIPALS EN ENTITATS I ÒRGANS COL·LEGIATS.|
+
+
+|5. EXPEDIENT 1456/2018. DICTAMEN RELATIU A L'ESTABLIMENT DEL<br>|
+|---|
+|RÈGIM DE DEDICACIÓ I RETRIBUCIÓ DE LA REGIDORA ANNA MARIA<br>|
+|SALA VILLARÓ.|
+
+
+|6. EXPEDIENT 1227/2018. DICTAMEN RELATIU A L’APROVACIÓ DEL|
+|---|
+|CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT DE TREBALL,<br>|
+|AFERS SOCIALS I FAMÍLIES I L’AJUNTAMENT DE CARDONA PER LA<br>|
+|CESSIÓ DE PLACES DE MENJADOR DEL CASAL CÍVIC DE LA GENT|
+
+
+|Codi Validació: 5FFWP3NPHJRKE2MQD423LTDFL | Verificació: http://cardona.eadministracio.cat/<br>Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 1 de 3|
+|---|
+
+<!-- pàgina 2 -->
+
+|GRAN PER A PERSONES EN SITUACIÓ DE NECESSITAT ECONÒMICA.|
+|---|
+
+
+|7. EXPEDIENT 1228/2018. DICTAMEN RELATIU A L’APROVACIÓ DEL|
+|---|
+|CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT DE TREBALL,|
+|AFERS SOCIALS I FAMÍLIES I L’AJUNTAMENT DE CARDONA EN|
+|<br>MATÈRIA D’ACTIVITATS CÍVIQUES I COMUNITÀRIES.|
+
+
+|8. EXPEDIENT 1163/2017. DICTAMEN RELATIU A L’ESTABLIMENT DEL|
+|---|
+|SERVEI D’ALLOTJAMENTS PROTEGITS PER A COL·LECTIUS|
+|VULNERABLES.|
+
+
+|9. EXPEDIENT 1392/2018. DICTAMEN RELATIU A L’ADHESIÓ A LA XARXA|
+|---|
+|D’ESCOLES BRESSOL MUNICIPALS PROMOGUDA PER LA DIPUTACIÓ<br>DE BARCELONA.|
+
+
+|10.<br>EXPEDIENT 1468/2018. DICTAMEN RELATIU A L'APROVACIÓ DE<br>LES BASES PER A L'ATORGAMENT DE LES AUTORITZACIONS DE<br>PARADES AL MERCAT DE DIUMENGE DE CARDONA.|
+|---|
+|11.<br>EXPEDIENT 1203/2018. DICTAMEN RELATIU A L'APROVACIÓ<br>DEL COMPTE GENERAL DEL PRESSUPOST DE L'EXERICICI 2017.|
+|12.<br>EXPEDENT 1379/2018. DICTAMEN RELATIU A LA PRESENTACIÓ<br>L’ADHESIÓ A LA FEDERACIÓ DE MUNICIPIS DE CATALUNYA.|
+|13.<br>EXPEDIENT 1376/2018. DICTAMEN RELATIU A LA PRESENTACIÓ<br>DE PROPOSTA PER A L’ADHESIÓ A LA “RED ESPAÑOLA DE CIUDADES<br>SALUDABLES”.|
+|14.<br>EXPEDIENT 1453/2018. DICTAMEN RELATIU A L’ADHESIÓ A LA<br>XARXA DE CALLS IMPULSADA PER L'INSTITUT PRIVAT D'ESTUDIS MÓN<br>JUÏC.|
+
+
+|**B) ACTIVITAT DE CONTROL.**|
+|---|
+|15.<br>DONAR COMPTE DELS DECRETS DE L'ALCALDIA DEL NÚM.<br>0158 AL NÚM. 0203 I DEL NÚM. 0205 AL NÚM. 0232 DE 2018.|
+|16.<br>DONAR COMPTE DEL DECRET DE L'ALCALDIA NÚM. 204/2018<br>RELATIU A LA SUSPENSIÓ DE LES JUNTES DE GOVERN LOCAL DE LA<br>PRIMERA QUINZENA D'AGOST DE 2018.|
+
+
+|**C) ASSUMPTE SOBREVINGUT.**|
+|---|
+|**D) PRECS I PREGUNTES.**|
+
+
+|Codi Validació: 5FFWP3NPHJRKE2MQD423LTDFL | Verificació: http://cardona.eadministracio.cat/<br>Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 2 de 3|
+|---|
+
+<!-- pàgina 3 -->
+
+|**DOCUMENT SIGNAT ELECTRÒNICAMENT**<br>Codi Validació: 5FFWP3NPHJRKE2MQD423LTDFL | Verificació: http://cardona.eadministracio.cat/<br>Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 3 de 3|
+|---|
+

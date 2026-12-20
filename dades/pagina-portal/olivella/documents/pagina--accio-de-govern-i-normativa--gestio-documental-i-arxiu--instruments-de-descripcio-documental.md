@@ -1,0 +1,26 @@
+---
+id: "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+municipi: "08148"
+titol: "Instruments de descripció documental"
+url: "https://seu-e.cat/ca/web/olivella/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+data: "2026-04-07"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 121
+extraccio: "html"
+motor: "6"
+---
+Els instruments de descripció del Fons de l'Ajuntament d'Olivella es poden consultar i descarregar en formats csv, xml i json en el següent enllaç:
+
+[Accés a la consulta dels instruments de descripció a través d'Arxius en línia](https://arxiusenlinia.cultura.gencat.cat/#/cercaavancada/llistatCercaAvanc/eyJwYXJhbSI6eyJzZWxlY3RlZFRpcHVzQ2VyY2EiOiJVIiwiYnVzY2FyRW5UaXRvbCI6dHJ1ZSwiYnVzY2FyRW5EZXNjcmlwY2lvIjp0cnVlLCJjZW50cmUiOiJBQ0dBRiIsInRpcHVzQXJ4aXUiOiJUT1RTIiwiY29kaUFyeGl1Ijo2MCwiY29kaUZvbnMiOjUsImNvZGlSZWZlcmVuY2lhRm9ucyI6IkFDR0FGNjAtNSIsImRhdGFFeHRyZW1hQ29uY3JldGEiOjAsIm1vc3RyYXIiOiJUT1RTIiwiY2xhc3NpZkRlc2NlbmRlbnQiOmZhbHNlLCJ0aXBEb2NUZXh0dWFsIjp0cnVlLCJ0aXBEb2NGb3RvcyI6dHJ1ZSwidGlwRG9jRm90b0RpZ2l0YWwiOnRydWUsInRpcERvY0ZvdG9RdWltaWNhIjp0cnVlLCJ0aXBEb2NQb3N0YWwiOnRydWUsInRpcERvY1Byb2NGb3RvbWVjYW5pYyI6dHJ1ZSwidGlwRG9jTWFwZXMiOnRydWUsInRpcERvY0F1ZGlvcyI6dHJ1ZSwidGlwRG9jUHJvZEltcHIiOnRydWUsInRpcERvY1Byb2RBcnQiOnRydWUsImZvbnNEb2NUZXh0dWFsIjp0cnVlLCJmb25zRG9jTm9UZXh0dWFsIjp0cnVlLCJwYWdlIjoxLCJzaXplIjoxMCwic29ydCI6WyJkYXRhX2luaWNpX2R0IiwiYXNjIl0sImNvZGlRdWFkcmVDbGFzc2lmIjowLCJjYXRhbGVnU2VyaWVzIjpmYWxzZSwiZmlsdGVyRm9uc05vbVZhbHVlIjoiQWp1bnRhbWVudCBkJ09saXZlbGxhIn0sImZpbHRyZXMiOnsic2VsZWN0ZWRUaXB1c0NlcmNhIjoiVSIsImJ1c2NhckVuVGl0b2wiOnRydWUsImJ1c2NhckVuRGVzY3JpcGNpbyI6dHJ1ZSwiY2VudHJlIjp7ImxhYmVsIjoiQXJ4aXUgQ29tYXJjYWwgR2FycmFmIiwidmFsdWUiOiJBQ0dBRiJ9LCJ0aXB1c0FyeGl1Ijp7ImxhYmVsIjoiVG90cyIsInZhbHVlIjoiVE9UUyJ9LCJjb2RpQXJ4aXUiOjYwLCJjb2RpRm9ucyI6NSwiY29kaVJlZmVyZW5jaWFGb25zIjoiQUNHQUY2MC01IiwiZGF0YUV4dHJlbWFDb25jcmV0YSI6MCwibW9zdHJhciI6eyJsYWJlbCI6IlRvdHMgZWxzIGRvY3VtZW50cyIsInZhbHVlIjoiVE9UUyJ9LCJub21Gb25zIjp7ImxhYmVsIjoiQWp1bnRhbWVudCBkJ09saXZlbGxhIiwidmFsdWUiOiJBQ0dBRjYwLTUifSwiY2xhc3NpZkRlc2NlbmRlbnQiOmZhbHNlLCJ0aXBEb2NUZXh0dWFsIjp0cnVlLCJ0aXBEb2NGb3RvcyI6dHJ1ZSwidGlwRG9jRm90b0RpZ2l0YWwiOnRydWUsInRpcERvY0ZvdG9RdWltaWNhIjp0cnVlLCJ0aXBEb2NQb3N0YWwiOnRydWUsInRpcERvY1Byb2NGb3RvbWVjYW5pYyI6dHJ1ZSwidGlwRG9jTWFwZXMiOnRydWUsInRpcERvY0F1ZGlvcyI6dHJ1ZSwidGlwRG9jUHJvZEltcHIiOnRydWUsInRpcERvY1Byb2RBcnQiOnRydWUsImZvbnNEb2NUZXh0dWFsIjp0cnVlLCJmb25zRG9jTm9UZXh0dWFsIjp0cnVlLCJwYWdlIjoxLCJzaXplIjoxMiwic29ydCI6WyJkYXRhX2luaWNpX2R0IiwiYXNjIl0sImNvZGlRdWFkcmVDbGFzc2lmIjowLCJjYXRhbGVnU2VyaWVzIjpmYWxzZX19)
+
+[Accés a la descripció del Fons de l'Ajuntament d'Olivella](https://arxiusenlinia.cultura.gencat.cat/#/cercaavancada/detallfons/ACGAF60-5)
+
+Arxius en línia és el portal del Departament de Cultura de la Generalitat on es poden consultar els fons, documents, i objectes digitals que es conserven a la Xarxa d'Arxius Comarcals, l'Arxiu Nacional de Catalunya i alguns arxius municipals i privats.
+
+El fons documental de l'Ajuntament d'Olivella es conserva a l'Arxiu Comarcal del Garraf des del 1997.
+
+En cas de dubtes per navegar en el portal d'Arxius en línia: [Accés a l'espai de preguntes freqüents](https://arxiusenlinia.cultura.gencat.cat/#/faqs).

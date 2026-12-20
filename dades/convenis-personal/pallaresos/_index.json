@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43100",
+  "nom": "Pallaresos",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://elspallaresos.cat",
+  "slug_portal": "elspallaresos"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/elspallaresos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2013-2dd130",
+   "titol": "Ajuntament dels Pallaresos, personal laboral",
+   "data": "2013-12-03",
+   "url": "https://cido.diba.cat/convenis_collectius/70",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_10_20001026_DOGC_20001026_008_012.pdf",
+   "fitxer": "documents/CV-2013-2dd130.md",
+   "pagines": 5,
+   "paraules": 6061,
+   "sha256": "0b95a1fc8377f62f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-31229f",
+   "titol": "Ajuntament dels Pallaresos, personal funcionari",
+   "data": "2007-02-21",
+   "url": "https://cido.diba.cat/convenis_collectius/805",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2000_12_20001212_DOGC_20001212_015_019.pdf",
+   "fitxer": "documents/CV-2007-31229f.md",
+   "pagines": 5,
+   "paraules": 6104,
+   "sha256": "66f1bd1bb89a51ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -4,7 +4,7 @@
   "nom": "Breda",
   "comarca": "Selva",
   "provincia": "Girona",
-  "web": "http://www.breda.cat",
+  "web": "https://breda.cat",
   "slug_portal": "breda"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/breda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 140,
   "amb_text": 139,
@@ -26,25 +26,6 @@
   "ocr": 18
  },
  "documents": [
-  {
-   "id": "AP-2026-210c42",
-   "titol": "Acta del Ple ordinària del 2 de novembre de 2026",
-   "data": "2026-11-02",
-   "url": "https://media.seu-e.cat/acteca/1702740003/2026/e03d70ed-0343-4b1c-b9a1-4cc7aa0bfb44/ACTA_PLE2026000007_02112026.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1702740003/2026/e03d70ed-0343-4b1c-b9a1-4cc7aa0bfb44/ACTA_PLE2026000007_02112026.pdf",
-   "fitxer": "documents/AP-2026-210c42.md",
-   "pagines": 4,
-   "paraules": 1587,
-   "sha256": "3aa18ea93af3e28f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3",
-   "fitxa": null
-  },
   {
    "id": "AP-2026-be8677",
    "titol": "Acta del Ple ordinària del 2 de novembre de 2026",
@@ -61,6 +42,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 24,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2026-210c42",
+   "titol": "Acta del Ple ordinària del 2 de novembre de 2026",
+   "data": "2026-11-02",
+   "url": "https://media.seu-e.cat/acteca/1702740003/2026/e03d70ed-0343-4b1c-b9a1-4cc7aa0bfb44/ACTA_PLE2026000007_02112026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1702740003/2026/e03d70ed-0343-4b1c-b9a1-4cc7aa0bfb44/ACTA_PLE2026000007_02112026.pdf",
+   "fitxer": "documents/AP-2026-210c42.md",
+   "pagines": 4,
+   "paraules": 1587,
+   "sha256": "3aa18ea93af3e28f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   },
@@ -616,25 +616,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-140f3b",
-   "titol": "Acta del Ple extraordinària del 26 de juny de 2023",
-   "data": "2023-06-26",
-   "url": "https://media.seu-e.cat/acteca/1702740003/2023/44a2934d-999d-4057-b728-8e3faab09a35/ACTA_PLE2023000008_26062023_EXTRAORDINARI%2027072023.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1702740003/2023/44a2934d-999d-4057-b728-8e3faab09a35/ACTA_PLE2023000008_26062023_EXTRAORDINARI%2027072023.pdf",
-   "fitxer": "documents/AP-2023-140f3b.md",
-   "pagines": 1,
-   "paraules": 74,
-   "sha256": "0b432eab6f9bc93f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-870847",
    "titol": "Acta del Ple extraordinària del 26 de juny de 2023",
    "data": "2023-06-26",
@@ -650,6 +631,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-140f3b",
+   "titol": "Acta del Ple extraordinària del 26 de juny de 2023",
+   "data": "2023-06-26",
+   "url": "https://media.seu-e.cat/acteca/1702740003/2023/44a2934d-999d-4057-b728-8e3faab09a35/ACTA_PLE2023000008_26062023_EXTRAORDINARI%2027072023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1702740003/2023/44a2934d-999d-4057-b728-8e3faab09a35/ACTA_PLE2023000008_26062023_EXTRAORDINARI%2027072023.pdf",
+   "fitxer": "documents/AP-2023-140f3b.md",
+   "pagines": 1,
+   "paraules": 74,
+   "sha256": "0b432eab6f9bc93f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": null
   },
@@ -673,25 +673,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-e294f7",
-   "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
-   "data": "2023-06-14",
-   "url": "https://media.seu-e.cat/acteca/1702740003/2023/dfa73fa7-422e-4c15-b4f2-83a0b14faaf0/ACTA_JGL2023000025_14062023.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1702740003/2023/dfa73fa7-422e-4c15-b4f2-83a0b14faaf0/ACTA_JGL2023000025_14062023.pdf",
-   "fitxer": "documents/AP-2023-e294f7.md",
-   "pagines": 1,
-   "paraules": 284,
-   "sha256": "9b6cf9ba2e76a11b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-edcf22",
    "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
    "data": "2023-06-14",
@@ -707,6 +688,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-e294f7",
+   "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
+   "data": "2023-06-14",
+   "url": "https://media.seu-e.cat/acteca/1702740003/2023/dfa73fa7-422e-4c15-b4f2-83a0b14faaf0/ACTA_JGL2023000025_14062023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1702740003/2023/dfa73fa7-422e-4c15-b4f2-83a0b14faaf0/ACTA_JGL2023000025_14062023.pdf",
+   "fitxer": "documents/AP-2023-e294f7.md",
+   "pagines": 1,
+   "paraules": 284,
+   "sha256": "9b6cf9ba2e76a11b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": null
   },

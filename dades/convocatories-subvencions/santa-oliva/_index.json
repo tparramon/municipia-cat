@@ -76,7 +76,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/20560263 (https://docs.gestionaweb.cat/1559/bases-reguladores-generals-de-la-rua-de-carnaval-de-santa-oliva.pdf: docs.gestionaweb.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/20560263 (https://docs.gestionaweb.cat/1559/bases-reguladores-generals-de-la-rua-de-carnaval-de-santa-oliva.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

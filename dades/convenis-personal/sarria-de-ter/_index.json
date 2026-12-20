@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "17186",
+  "nom": "Sarrià de Ter",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "https://www.sarriadeter.cat",
+  "slug_portal": "sarriadeter"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/sarriadeter/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 30,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2018-275a80",
+   "titol": "Ajuntament de Sarrià de Ter, empleats públics",
+   "data": "2018-04-03",
+   "url": "https://cido.diba.cat/convenis_collectius/7282714",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=797597&type=01&language=ca_ES",
+   "fitxer": "documents/CV-2018-275a80.md",
+   "pagines": 2,
+   "paraules": 541,
+   "sha256": "1aa65169cf44d628",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2008-5d8cb2",
+   "titol": "Ajuntament de Sarrià de Ter, personal laboral",
+   "data": "2008-04-11",
+   "url": "https://cido.diba.cat/convenis_collectius/13877",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_04_20080411_08074094.pdf",
+   "fitxer": "documents/CV-2008-5d8cb2.md",
+   "pagines": 20,
+   "paraules": 10398,
+   "sha256": "2e07ef69c0aa1f6e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2006-8c893e",
+   "titol": "Ajuntament de Sarrià de Ter, personal funcionari",
+   "data": "2006-06-12",
+   "url": "https://cido.diba.cat/convenis_collectius/11939",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_06_20060612_DOGC_20060612_026_033.pdf",
+   "fitxer": "documents/CV-2006-8c893e.md",
+   "pagines": 8,
+   "paraules": 10776,
+   "sha256": "b218735758350f65",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

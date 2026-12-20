@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08092",
+  "nom": "Gironella",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://gironella.cat",
+  "slug_portal": "gironella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/gironella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-1998-0a41b6",
+   "titol": "Estatuts d'Iniciatives i Serveis, SL",
+   "data": "1998-07-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/07/19980718/BOPB_19980718_039_039.pdf&c69202198dfdb6abc6491df33af947e2bd2800de8305323a45122c0986886e15",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_07_19980718_BOPB_19980718_039_039.pdf",
+   "fitxer": "documents/ET-1998-0a41b6.md",
+   "pagines": 1,
+   "paraules": 124,
+   "sha256": "15eb52a35ff0b544",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Gironella.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/74179"
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--10531c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17146"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/1714630008/2019/4ab426f3-6650-4a4e-b6eb-b8486461221f/ACTA%20PLE%2030092019.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/1714630008/2019/4ab426f3-6650-4a4e-b6eb-b8486461221f/ACTA%20PLE%2030092019.pdf"
+pagines: 20
+paraules: 1400
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 1 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 2 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 3 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 4 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 5 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 6 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 6 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 7 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 8 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 9 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 10 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 11 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 12 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 13 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 14 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 14 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 15 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 16 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 17 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 18 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 19 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 45ed155a-feb3-449d-9e39-de71f68dd92e Origen: Administració Identificador document original: ES_L01081000_2019_6037552 Data d'impressió: 30/10/2019 10:24:58 Pàgina 20 de 20 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000007-2019 SIGNATURES 1.- TCAT P JOSEP MARIA BAGOT BELFORT - DNI 43671272E (Alcalde), 08/10/2019 17:40 2.- CPISR-1 C MONTSERRAT BERTRAN ROCA (Secretària), 09/10/2019 13:47
+

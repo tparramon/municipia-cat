@@ -1,0 +1,27 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cbd440"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "43095"
+titol: "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró dels serveis de centre de dia per a la gent gran, març (BOPT 0)"
+url: "https://www.dipta.cat/bopt/web/anunci/344847"
+data: "2025-04-23"
+pdf: "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/344847"
+fitxa: "https://cido.diba.cat/normativa_local/18441954"
+pagines: 1
+paraules: 145
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **EDICTE** 
+
+Per Junta de Govern Local, s’ha aprovat el padró per a la prestació de serveis de Centre de Dia per a la Gent Gran del Morell, gimnàstica, ioga, taller de memòria, menjador i fiances, corresponents al mes de març de 2025, establerts a les ordenances fiscals PREU PÚBLIC PER A LA PRESTACIÓ DE SERVEIS AL CENTRE DE SERVEIS PER A LA GENT GRAN, número 4.1. 
+
+
+Per tant, s’exposa al públic pel termini d’un mes a comptar des de l’endemà de la seva publicació al Butlletí Oficial de la Província de Tarragona i des de l’endemà de la seva publicació al tauler físic i electrònic de l’Ajuntament del Morell a fi que pugui ser examinat l’expedient 468/2025 per les persones interessades i es puguin presentar al·legacions que es creguin pertinents. 
+
+# **Document signat electrònicament**
+

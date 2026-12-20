@@ -1,0 +1,57 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--07dbc4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08047"
+titol: "CONVO PLE GENER 2023"
+url: "https://seu-e.cat/documents/9567221/15300148/CONVO+PLE+GENER+2023/40f06e38-547e-451d-a0b2-1ef0db776f02"
+data: "2023-01-19"
+pdf: "https://seu-e.cat/documents/9567221/15300148/CONVO+PLE+GENER+2023/40f06e38-547e-451d-a0b2-1ef0db776f02"
+pagines: 2
+paraules: 258
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|PLE/2023/1|El ple|
+
+
+||**DADES DE LA CONVOCATÒRIA**|
+|---|---|
+|**Tipus de**<br>**convocatòria**|Ordinària|
+|**Data i hora**|19 de gener de 2023 a les 20:00 hores|
+|**Lloc**|Saló de Sessions de l'Ajuntament de Cardona<br>No admet participació a distància|
+
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1. APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS: ACTA NÚM. 08/2022 PLE ORDINARI DEL DIA 27 D'OCTUBRE DE 2022 I ACTA NÚM. 9/2022 PLE EXTRAORDINARI DEL 5 DE DESEMBRE DE 2022. 
+
+2. EXPEDIENT 47/2023. PROPOSTA D'ACORD RELATIVA A L'INCREMENT RETRIBUTIU PER AL PERSONAL MUNICIPAL DEL 2,5% PREVIST A LA LLEI GENERAL DE PRESSUPOSTOS DE L'ESTAT PER L'ANY 2023. 
+
+3. EXPEDIENT 119/2023. PROPOSTA D'ACORD RELATIVA A L’APROVACIÓ DE LES BASES REGULADORES PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA PER AL PAGAMENT DEL LLOGUER EN IMMOBLES DE CARDONA. 
+
+4. EXPEDIENT 105/2023. PROPOSTA D'ACORD RELATIVA A L'ADHESIÓ AL CONSORCI DE SALUT I SOCIAL DE CATALUNYA PER PART DE L'AJUNTAMENT DE CARDONA PER MILLORAR LA PRESTACIÓ DE SERVEIS DE SALUT I BENESTAR DEL MUNICIPI. 
+
+5. EXPEDIENT 95/2023. PROPOSTA D’ACORD RELATIVA A L’APROVACIÓ DE LES BASES REGULADORES DELS PRESSUPOSTOS PARTICIPATIUS DE L'AJUNTAMENT DE CARDONA. 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+6. DONAR COMPTE DE LA RELACIÓ DE DECRETS DE L'ALCALDIA DEL NÚM. 0348 AL NÚM. 0406 DE L'ANY 2022.
+
+<!-- pàgina 2 -->
+
+## **C) ASSUMPTES SOBREVINGUTS** 
+
+## **D) PRECS I PREGUNTES** 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

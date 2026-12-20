@@ -1,0 +1,48 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03f619"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43140"
+titol: "EXTRACTE ACTA JUNA DE GOVERN DE DATA 26.02.2026 SESSIÓ 8"
+url: "https://santaoliva.eadministracio.cat/preview-document/b2f4c5df-9a7e-4c5c-a25f-099ab57a9f45"
+pdf: "https://santaoliva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsnLj0TTKh5BZ40F5qlLZ30dK43V6MYHHVgE3WCEtcaYEdT0AL42Fn_YwSmhkXsV5WxBcahb6P1Bdm4H3A-xDMyzUp0eyNgxl5RubF1XlR7zE8Rhi68oI2i7xpOdXSrDy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 301
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Santa Oliva** 
+
+## **CERTIFICAT** 
+
+|Expedient núm.|Òrgan col·legiat|
+|---|---|
+|JGL/2026/8|La junta de govern local|
+
+
+MONTSERRAT COSIALLS SOTOS, en qualitat de Secretaria d’aquest òrgan CERTIFICO: 
+
+Que en la sessió celebrada el 26 de febrer de 2026 s’adoptaren els acords següents: 
+
+APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR, DE DATA 20/2/2026 SESSIÓ 5/2026 
+
+EXP. NÚM.: 214/2026 APROVACIÓ DE L’EXPEDIENT PER A LA LICITACIÓ DE LA CONCESSIÓ D’UNA LLICÈNCIA D’ÚS PRIVATIU PER A L'EXPLOTACIÓ DE BAR MUNICIPAL DE LA PLAÇA EUROPA – ANUALITAT 2026. 
+
+EXP. NÚM.: 399/2026 LLICÈNCIA OCUPACIÓ VIA PÚBLICA PER INSTAL·LACIÓ PARADA DE BEBIDAS TROPICALES - FESTA MAJOR 2026 EXP. NÚM.: 63/2017 EXPEDICIÓ CARNETS MAJORS DE 65 ANYS NÚMEROS: 456 I 457 EXP. NÚM.: 419/2026 CESSIÓ D'ÚS PRIVATIU DEL LOCAL CULTURAL 07.03.2026 - ASSOCIACIÓ GEGANTS DE SANTA OLIVA EXP. NÚM.: 418/2026 CESSIÓ ÚS PRIVATIU DE C.C. SANT JORDI - MARIA DOLORES ORTIZ BLANCO - 22.03.2026 EXP. NÚM.: 431/2026 CESSIÓ ÚS PRIVATIU CENTRE CÍVIC LES PEDRERS 22.03.2026 PAELLA CARNAVAL 2026 - AAVV LES PEDRERES EXP. NÚM.: 2369/2021 AUTORITZAR CANVI DE MATRICULA DE LA RESERVA D'ESTACIONAMENT DEL C/ SANT MARTÍ, 2 EXP. NÚM.: 415/2026 APROVAR RENOVACIÓ DE TARGETA D'APARCAMENT DE PERSONES AMB DISCAPACITAT 
+
+EXP. NÚM.: 441/2026 APROVAR PADRÓ FISCAL TAXA SERVEI GESTIÓ RESIDUS MUNICIPALS - PRIMER SEMESTRE 2026 EXP. NÚM: 474/26. PAGAMENTS. FEBRER. RELACIÓ NÚM. 6 
+
+EXP. NÚM.: 476/26 PAGAMENTS. FEBRER. RELACIÓ NÚM. 7 
+
+EXP. NÚM.: 480/2026 PAGAMENTS. FEBRER. RELACIÓ NÚM. 8. AMB OBJECCIONS 
+
+EXP. NÚM.: 1427/2025 SUBVENCIÓ NOMINAL DIRECTA PER L'ASSOCIACIÓ DE VEÏNS DE LES PEDRERES. EX. 2025 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de Santa Oliva** C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+

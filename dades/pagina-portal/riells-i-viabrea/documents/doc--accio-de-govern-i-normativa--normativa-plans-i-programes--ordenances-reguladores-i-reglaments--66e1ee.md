@@ -1,0 +1,1338 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66e1ee"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17146"
+titol: "Ordenança de tinença animals"
+url: "https://seu-e.cat/documents/663872/11271746/Ordenan%C3%A7a+de+tinen%C3%A7a+animals/535f4b8f-78fe-4404-ac74-fa40cf06369c"
+pdf: "https://seu-e.cat/documents/663872/11271746/Ordenan%C3%A7a+de+tinen%C3%A7a+animals/535f4b8f-78fe-4404-ac74-fa40cf06369c"
+pagines: 47
+paraules: 15082
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>ORDENANÇA DE PROTECCIÓ, CONTROL I TINENÇA D’ANIMALS</u>** 
+
+# **<u>Control documental</u>** 
+
+|TÍTOL|Ordenança de protecció, con|trol i tinença d’animals|
+|---|---|---|
+|ELABORAT PER|Regidoria de medi ambient||
+|DATA CREACIÓ|21/12/2020||
+|CONTROL<br>|DATA|03/12/2024|
+|VERSIONS|VERSIÓ|2|
+|FORMALITZACIÓ|ÒRGAN APROVACIÓ|PLE|
+||DATA APROVACIÓ INICIAL|11/10/2024|
+||DATA<br>APROVACIÓ<br>DEFINITIVA|20/12/2024|
+||PUBLICACIÓ OFICIAL|BOP<br>247<br>de<br>data<br>27/12/2024|
+
+<!-- pàgina 2 -->
+
+# **<u>Text ordenança</u>** 
+
+|EXPOSICIÓ DE MOTIUS .................................................................................. 7|
+|---|
+|ANTECEDENTS .............................................................................................. 7|
+|NORMATIVA SECTORIAL RELACIONADA AMB ELS ANIMALS : .............................. 7|
+|TÍTOL I. OBJECTE  I FINALITATS ..................................................................... 8|
+|Article 1r. Objecte ...................................................................................... 8|
+|Article 2n. Àmbit d’aplicació ......................................................................... 8|
+|Article 3r : Definicions ................................................................................. 9|
+|Article 4t. El dret a gaudir dels animals i el deure de protegir-los ..................... 10|
+|Article 5è. Entitats de protecció i defensa dels animals ................................... 11|
+|Article 6è. Accés a la informació relativa a animals ........................................ 11|
+|TÍTOL II . CENS MUNICIPAL I IDENTIFICACIÓ DELS ANIMALS DE COMPANYIA ..... 11|
+|Article 7è. Àmbit d’aplicació ........................................................................ 11|
+|CAPÍTOL I. Identificació i cens ........................................................................ 11|
+|Article 8è. Obligacions dels propietaris o posseïdors d’animals de companyia. ... 11|
+|Article 9è. Cens municipal. ......................................................................... 12|
+|Article 10è. Registre General d’Animals de Companyia. .................................. 14|
+|Article 11è. A les vies i els espais públics ...................................................... 14|
+|Article 12è. Transaccions amb animals de companyia. .................................... 14|
+|Capítol II. Gossos potencialment perillosos. ..................................................... 14|
+|Article 13è. Condicions i requisits d’obtenció de la llicència. ............................ 15|
+|TÍTOL III. DE LA PROTECCIÓ I TINENÇA D’ANIMALS ......................................... 16|
+|Capítol I. Prohibicions ................................................................................... 16|
+|Article 14è. Prohibicions, segons l’article 6è del Decret legislatiu 2/2008, de 15<br>d’abril, pel qual s’aprova el Text refós de la Llei de protecció dels animals. ....... 16|
+|Capítol II. Condicions de la tinença ................................................................. 18|
+
+<!-- pàgina 3 -->
+
+|Article 15è. Aspectes higiènics i sanitaris. ..................................................... 18|
+|---|
+|Article 16è. Gossos considerats potencialment perillosos. ............................... 19|
+|Article 17è. Animals salvatges ..................................................................... 19|
+|Article 18è.  Criança domèstica ................................................................... 19|
+|Article 19è. Allotjament alternatiu a la llar. ................................................... 20|
+|Article 20è. Nuclis zoològics ........................................................................ 20|
+|Article 21è. Certàmens amb animals vius ..................................................... 21|
+|Article 22è. Animals molestos i perillosos ...................................................... 21|
+|Article 23è. Responsabilitats per danys a tercers ........................................... 21|
+|CAPÍTOL III . Condicions de manteniment ....................................................... 22|
+|Article 24è. Alimentació i allotjament. .......................................................... 22|
+|Article 25è. Gossos de guarda. .................................................................... 23|
+|Article 26è. Animals dins vehicles estacionats ............................................... 24|
+|Article 27è. Animals dins espais reduïts ........................................................ 24|
+|CAPÍTOL IV. Animals considerats potencialment perillosos ................................. 24|
+|Article 28è. Característiques i catalogació ..................................................... 25|
+|Article 29è. Animals de perillositat constatada. .............................................. 25|
+|Article 30è. Excepcions............................................................................... 26|
+|Article 31è. Autoritzacions necessàries ......................................................... 26|
+|Article 32è. Esterilització ............................................................................ 26|
+|Article 33è. Gossos de vigilància. ................................................................. 26|
+|Capítol V. Normes sanitàries .......................................................................... 26|
+|Article 34è. Responsabilitats dels  propietaris o posseïdors i veterinaris ............ 26|
+|Article 35è. Malalties de declaració obligatòria. .............................................. 27|
+|Article 36è. Sacrifici de l’animal ................................................................... 27|
+|Article 37è. Reproducció i esterilització ......................................................... 27|
+|Article 38è. Agressions ............................................................................... 27|
+
+<!-- pàgina 4 -->
+
+|TÍTOL IV: PRESÈNCIA D’ANIMALS A LA VILA .................................................... 29|
+|---|
+|Capítol I. Condicions generals. Animal molest, abandonat o mort ....................... 29|
+|Article 39è. Mesures per garantir la tranquil·litat dels veïns ............................ 29|
+|Article 40è. Consideració d’animals molest .................................................... 29|
+|Article 41è. Animals perduts i/o abandonats ................................................. 29|
+|Article 42è. Animals ferits o morts ............................................................... 30|
+|Capítol II. Animals a les vies i/o espais públics ................................................. 30|
+|Article 43è. Conducció dels animals ............................................................. 30|
+|Article 44è. Espais prohibits per rentar i abeurar els animals. .......................... 31|
+|Article 45è. Alimentació dels animals a la via pública ..................................... 31|
+|Article 46è. Recollida de les dejeccions ......................................................... 31|
+|Capítol III. Presència d’animals en establiments i transports públics.................... 32|
+|Article 47è. Establiments alimentaris............................................................ 32|
+|Article 48è. Establiments públics ................................................................. 32|
+|Article 49è. Transports públics .................................................................... 32|
+|TÍTOL V. COLÒNIES FELINES ......................................................................... 33|
+|Article 50è. Obligacions dels ciutadans ......................................................... 33|
+|Article 51è. Prohibicions ............................................................................. 33|
+|Capítol I. Cuidadors de colònia felina............................................................... 34|
+|Article 52è. Drets (Segons la Llei 45/2015 de 14 d’octubre sobre Voluntariat) ... 34|
+|Article 53è. Compromisos ........................................................................... 34|
+|Capítol II. Entitat local .................................................................................. 35|
+|Article 54è. Drets ...................................................................................... 35|
+|Article 55è. Compromisos ........................................................................... 35|
+|TÍTOL VI. VENDA, CESIÓ I ADOPCIÓ D’ANIMALS DE COMPANYIA ....................... 35|
+|Capítol I: Venda d’animals de companyia ........................................................ 35|
+|Article 56è. Establiments de venda d’animals de companyia ............................ 35|
+
+<!-- pàgina 5 -->
+
+|Article 57è. Condicions de l’establiment de venda .......................................... 36|
+|---|
+|Article 58è. Condicions de venda ................................................................. 36|
+|Capítol II: Adopció i cessió d’animals de companyia .......................................... 36|
+|Article 59è. Establiments d’adopció .............................................................. 36|
+|Article 60è. Condicions d’adopció ................................................................. 37|
+|Article 61è. Condicions de cessió ................................................................. 37|
+|TÍTOL VII. RÈGIM SANCIONADOR ................................................................... 37|
+|Capítol I. Classificació i tipificació.................................................................... 37|
+|Article 62è. Infraccions. Competència sancionadora. ...................................... 37|
+|Article 63è. Infraccions lleus ....................................................................... 38|
+|Article 64è. Infraccions greus ...................................................................... 40|
+|Article 65è. Infraccions molt greus ............................................................... 41|
+|Capítol II. Sancions....................................................................................... 42|
+|Article 66è. Tipus de sancions ..................................................................... 42|
+|Article 67è. Imports de les sancions ............................................................. 43|
+|Article 68è. Criteris determinants de la quantia ............................................. 43|
+|Article 69è. Mesures derivades de l’incompliment de les obligacions ................. 44|
+|Article 70è. Comís d'animals ....................................................................... 44|
+|Capítol III. Responsabilitats ........................................................................... 44|
+|Article 71è. Responsabilitat de les infraccions ................................................ 44|
+|Capítol IV. Funció inspectora .......................................................................... 45|
+|Article 72è. Funció inspectora de les activitats que regula aquesta ordenança ... 45|
+|Capítol V. Procediment sancionador ................................................................ 45|
+|Article 73è. Principis del procediment sancionador ......................................... 45|
+|Article 74è. Caducitat ................................................................................. 46|
+|Article 75è. Prescripció ............................................................................... 46|
+|Disposició transitòria .................................................................................. 46|
+
+<!-- pàgina 6 -->
+
+Disposició derogatòria ................................................................................ 46 Disposicions finals ..................................................................................... 47
+
+<!-- pàgina 7 -->
+
+# **EXPOSICIÓ DE MOTIUS** 
+
+D'acord amb la Declaració Universal dels Drets dels Animals aprovada per la UNESCO el 27 d'octubre de 1978 i ratificada posteriorment per les Nacions Unides, els animals són éssers vius sensibles que tenen uns drets que l'espècie humana ha de respectar, la qual cosa constitueix un dels fonaments de la coexistència de les espècies en el món. També es reconeix que el respecte als animals està lligat al respecte entre els mateixos humans. 
+
+La tinença d’aquests animals, comporta tot un seguit d’obligacions i responsabilitats en relació amb la resta de persones, la ciutat i el mateix animal, com també amb la resta d’espècies animals i vegetals que conviuen de forma natural a l’ecosistema urbà. 
+
+La voluntat de regular la protecció i la tinença responsable dels animals adaptada als temps actuals i alhora d’incorporar les darreres modificacions legislatives   a la normativa sectorial vigent, és el que ha  propiciat l’elaboració d’una nova ordenança , amb l’objectiu de millorar i garantir la convivència entre persones i animals a la nostra vila. 
+
+## **ANTECEDENTS** 
+
+- Ordenances anteriors 
+
+## **NORMATIVA SECTORIAL RELACIONADA AMB ELS ANIMALS :** 
+
+Decret 235/1998, de 8 de setembre, sobre la regulació de certàmens i altres concentracions d’animals vius a Catalunya. 
+
+Decret 328/1998, de 24 de desembre, pel qual es regula la identificació i el registre general d’animals de companyia. 
+
+Decret 6/1999, de 26 de gener, pel qual s’estableixen les condicions de manteniment dels animals de companyia. 
+
+Llei 10/1999, de 30 de juliol, sobre la tinença de gossos considerats potencialment perillosos. 
+
+Llei 50/1999, de 23 de desembre, sobre el règim jurídic de la tinença d’animals potencialment perillosos. 
+
+Decret 254/2000, de 24 de juliol, pel qual s’estableixen els mètodes d’eutanàsia per als animals de companyia. 
+
+RD 287/2002, de 22 de març, pel qual es desenvolupa la Llei 50/1999 i la seva modificació en el RD 1570/2007 de 30 de novembre.
+
+<!-- pàgina 8 -->
+
+Decret 170/2002, d’11 de juny, sobre mesures en matèria de gossos considerats potencialment perillosos. 
+
+Llei 7/2004, de 16 de juliol, de mesures fiscals i administratives. 
+
+Llei 16/2008, de 23 de desembre, de mesures fiscals i financeres. 
+
+Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el Text refós de la Llei de protecció dels animals. 
+
+Llei 7/2023, de 28 de març, de protecció dels drets i benestar dels animals. 
+
+## **TÍTOL I. OBJECTE  I FINALITATS** 
+
+## **_Article 1r. Objecte_** 
+
+1. Aquesta Ordenança té per objecte regular la protecció, el control, la tinença i la venda d’animals, independentment de la residència del propietari, dins el terme municipal de Riells i Viabrea 
+
+2. Les finalitats d'aquesta Ordenança són assolir el màxim nivell de protecció i benestar dels animals, garantir una tinença responsable i la màxima reducció de les pèrdues i els abandonaments d'animals, fomentar la participació ciutadana en la defensa i protecció dels animals i preservar la salut, la tranquil·litat i la seguretat de les persones. 
+
+3. L’Ajuntament de Riells i Viabrea disposarà d’un cens municipal per a la inscripció dels animals de companyia del municipi, en el qual hi haurà un apartat específic per als gossos considerats potencialment perillosos. 
+
+4. Són objecte d’especial regulació el cens i la identificació dels animals de companyia amb l’objectiu de disminuir els abandonaments a la via pública i garantir la convivència i tinença responsable. 
+
+5. Aquesta ordenança s’aplica en el marc de la normativa internacional, europea, estatal i catalana de protecció i tinença d’animals i de tinença de gossos potencialment perillosos. 
+
+## **_Article 2n. Àmbit d’aplicació_** 
+
+1. Els animals a què fan referència les normes establertes per aquesta ordenança són els animals domèstics i de companyia. 
+
+2. Queden inclosos en aquesta ordenança els animals considerats potencialment perillosos i els de perillositat constatada dels grups abans descrits. 
+
+3. Queden exclosos d’aquesta ordenança i condicionats a la seva normativa específica, els animals de la fauna salvatge autòctona i no autòctona, excepte  els animals que es crien per a la producció de carn i els que treballen en l’agricultura.
+
+<!-- pàgina 9 -->
+
+## **_Article 3r : Definicions_** 
+
+Als efectes d’aquesta ordenança s’entén per : 
+
+1.- <u>Animal domèstic: el que pertany a espècies que habitualment es crien, es</u> reprodueixen i conviuen amb persones i que no pertanyen a la fauna salvatge, i proporcionen companyia, esbarjo o lleure, ajut personal i/o laboral, estiguin o no en les llars, instal·lacions temporals o en establiments de venda. També tenen aquesta consideració els animals que es crien per a la producció de carn, de pell o d’algun altre producte útil per a l’ésser humà, els animals de càrrega i els que treballen a l’agricultura. 
+
+2. Animal de companyia: animal domèstic que les persones mantenen generalment a la llar amb la finalitat d’obtenir-ne companyia. Als efectes d’aquesta ordenança, gaudeixen sempre d’aquesta consideració  els gossos, gats i fures. 
+
+3. Animal de companyia exòtic: és l’animal de la fauna salvatge no autòctona que de manera individual depèn dels humans, hi conviu i ha assumit el costum de captiveri. 
+
+4. <u>Fauna salvatge autòctona : espècies animals originàries de Catalunya o de la</u> resta de l’Estat espanyol i les que hi hivernen o hi són de pas. 
+
+5.- <u>Fauna salvatge no autòctona: espècies animals originàries de fora de l’Estat</u> espanyol . 
+
+6. Animal ensalvatgit: és l’animal de companyia que perd les condicions que el fan apte per a la convivència amb les persones. 
+
+7. <u>Animal salvatge urbà: és l’animal salvatge que viu al nucli urbà de les ciutats i</u> pobles compartint territori geogràfic amb les persones (colom roquer, gavià argentat, estornells i d’altres espècies de la fauna salvatge no autòctona que determini la legislació sectorial). 
+
+8. <u>Nucli zoològic: les agrupacions zoològiques per a l’exhibició d’animals, les</u> instal·lacions per al manteniment d’animals de companyia, els establiments de venda i/o cria d’animals, els centres  recollida d’animals, els domicilis particulars on s’efectuïn vendes o d’altres transaccions amb animals i les instal·lacions que allotgin <u>més de vuit animals de companyia</u> en un habitatge de tipus horitzontal situat en zona urbana, jardí, finca o altres espai, i més de cinc en un habitatge de <u>tipus vertical. D’altres que determini la legislació sectorial.</u> 
+
+9. Queden exclosos els centres veterinaris i les instal·lacions que allotgin animals que es criïn per a la producció de carn, de pell o d’algun altre producte útil per a l’ésser humà, els animals de càrrega i els que treballen en l’agricultura.
+
+<!-- pàgina 10 -->
+
+10. Instal·lacions per al manteniment d’animals de companyia: establiments on es guarden els animals de companyia i se’n té cura, com ara les residències, les escoles d’ensinistrament i els clubs esportius. 
+
+11. <u>Animal perdut: és l’animal de companyia que vaga sense supervisió ni</u> acompanyament de cap persona, sempre i quan els seus titulats o responsables hagin comunicat la seva pèrdua al registre municipal en un màxim de 48 hores després de la seva desaparició. 
+
+12. <u>Animal abandonat:  Animal de companya que vaga sense supervisió ni</u> acompanyament de cap persona, tant si es té identificat el seu responsable o titular, com si no, i sense que s’hagi comunicat la desaparició en 48 hores. També tenen consideració d’animals abandonats aquells que restin lligats a l’interior d’un recinte o finca, sense tenir la seves necessitats bàsiques ateses pel seu titular o responsable, i aquells que no han estat recollits pel seu titular o responsable dels centres de recollida en el termini establert, així com de les residències, centres veterinaris i altres establiments similars on els haguessin dipositat prèviament. 
+
+13. No tenen consideració d’animals abandonats, els gats comunitaris. 
+
+14. <u>Gat comunitari: individu de l’espècie Felis catus, que viu en llibertat, però</u> vinculat a un territori, i que no pot ser abordat o mantingut fàcilment pels essers humans atès el seu baix o nul grau de socialització, però que desenvolupa la seva vida entorn aquests per a la seva subsistència. 
+
+15. <u>Colònia felina: grup de gats comunitaris que viuen conjuntament.</u> 
+
+16. <u>Cuidador de gat comunitari: persona que sense consideració de persona</u> titular o responsable, està autoritzada per atendre els gats comunitaris d’una colònia felina seguint un mètode de gestió establert. 
+
+## **_Article 4t. El dret a gaudir dels animals i el deure de protegir-los_** 
+
+1. L’Ajuntament, en l'àmbit de les seves competències, té el deure de protegir els animals d'acord amb <u>l'art. 45.2 de la Constitució Espanyola,</u> sens perjudici també de vetllar per la seguretat de les persones i dels seus béns. 
+
+2. Tothom té el dret a gaudir dels animals i el deure de protegir-los d'acord amb l'art. <u>45.2 de la Constitució Espanyola. Tothom té el deure de complir les normes</u> contingudes en aquesta Ordenança i de denunciar els incompliments que presenciïn o dels quals en tinguin coneixement cert. L'Ajuntament ha d'atendre les reclamacions, denúncies o suggeriments de les persones i exercir les accions que en cada cas escaiguin. Per a garantir el dret a gaudir dels animals i el deure de protegir-los, qualsevol persona física tindrà la condició d'interessada en els procediments administratius municipals relatius a la protecció d'animals sempre i quan s'hi personi.
+
+<!-- pàgina 11 -->
+
+## **_Article 5è. Entitats de protecció i defensa dels animals_** 
+
+1. Als efectes d'aquesta Ordenança són entitats de protecció i defensa dels animals les associacions, fundacions i organitzacions sense ànim de lucre que tenen, entre d'altres finalitats, la defensa i la protecció dels animals. 
+
+<u>2. La participació de les entitats de protecció i de defensa dels animals serà la prevista en el Reglament de  Participació Ciutadana.</u> 
+
+3. Les entitats de protecció i defensa dels animals legalment constituïdes i reconegudes per la Direcció General de Medi Natural, poden exercir la gestió cívica de competències municipals sobre protecció i tinença d'animals i tindran la condició d'interessades en els procediments administratius municipals relatius a la protecció dels animals sempre i quan s'hi personin. 
+
+## **_Article 6è. Accés a la informació relativa a animals_** 
+
+1. Totes les persones, físiques o jurídiques, tenen dret a accedir a la informació relativa als animals de la que, en relació a l'aplicació d'aquesta Ordenança, disposin l'Ajuntament i els organismes amb responsabilitats públiques en matèria de protecció i tinença d'animals que estiguin sota el control de l'Ajuntament. 
+
+2. El dret d'accés a aquesta informació ambiental s'exercirà en els termes que regula la Llei 38/1995, de 12 de desembre <u>del dret d’accés a la informació en matèria de medi ambient, modificada per la Llei 55/99, de 29 de desembre, de mesures fiscals, administratives i de l’ordre social.</u> 
+
+## **TÍTOL II . CENS MUNICIPAL I IDENTIFICACIÓ DELS ANIMALS DE COMPANYIA** 
+
+## **_Article 7è. Àmbit d’aplicació_** 
+
+Són aplicables als animals de companyia totes les normes recollides en el títol III de protecció i tinença d’animals  i el títol IV de presència d’animals a la vila. 
+
+## **CAPÍTOL I. Identificació i cens** 
+
+## **_Article 8è. Obligacions dels propietaris o posseïdors d’animals de companyia._** 
+
+Els propietaris o posseïdors d’animals de companyia estan obligats a:
+
+<!-- pàgina 12 -->
+
+1. Identificar-los electrònicament mitjançant la implantació d’un transponedor que contingui un microxip amb un codi homologat o d’altres sistemes que es puguin establir per via reglamentària dins els dos mesos següents a la data de naixement de l’animal. 
+
+2. Inscriure’ls en el registre censal municipal en el moment de l’adquisició, o en el termini de dos mesos des de la data de canvi de residència de l’animal o trasllat temporal per un període superior a sis mesos al terme municipal de ...................... o dins els tres primers mesos de vida de l’animal. 
+
+3. En cas de gossos potencialment perillosos, s’ha de fer de forma simultània la sol·licitud de la llicència administrativa per a la tinença i conducció de gossos potencialment perillosos i aportar la documentació requerida en l’article 13è d’aquesta ordenança. 
+
+4. Acreditar la realització d’un curs de formació per la tinença de gossos, el contingut del qual estarà establert per reglament, i que tindrà una validesa indefinida. 
+
+5. Acreditar el contracte d’una assegurança de responsabilitat civil per danys a tercers. La cobertura econòmica serà determinada per reglament. 
+
+6. Fer el pagament anual de la taxa municipal per a tinença de gossos. 
+
+7. Comunicar al cens municipal en el termini màxim de 10 dies la baixa per mort,  la cessió, el canvi de residència de l’animal i/o del propietari i qualsevol altra modificació de les dades que figuren en aquest cens justificar-ne els canvis. 
+
+8. En cas de pèrdua o robatori, c1omunicar per registre d’entrada a l’ajuntament del terme municipal on s’ha produït la pèrdua, i a l’ajuntament on està censat l’animal, en el termini de 48 hores, des que es té coneixement del robatori o pèrdua d’un animal de companyia amb la documentació identificativa pertinent a l’efecte de facilitar-ne la recuperació. 
+
+9. Proveir-los de la cartilla sanitària oficial, de forma prèvia a la inscripció en el cens municipal i efectuar controls veterinaris periòdicament, com a mínim una vegada a l’any, i disposar de la documentació sanitària. 
+
+## **_Article 9è. Cens municipal._** 
+
+1. És obligatòria la inscripció al cens municipal dels animals de companyia en el qual s’inscriuran els gossos, els gats i les fures , i dels altres animals que es determinin per reglament,  que resideixen de manera habitual al municipi. 
+
+2. En el cens municipal hi figuraran, com a mínim, les dades que es descriuen a continuació, per tal d’establir una base de dades d’identificació i registre d’animals domèstics de companyia:
+
+<!-- pàgina 13 -->
+
+- a. Dades de la persona propietària i/o posseïdora de l’animal: 
+
+- b. Nom i cognoms 
+
+- c. NIF 
+
+- d. Domicili 
+
+- e. Dades d’identificació veterinària de l’animal: 
+
+- f. Nom de l’animal 
+
+- g. Espècie i raça 
+
+- h. Sexe 
+
+- i. Data de naixement 
+
+- j. Sistema d’identificació utilitzat i codi d’identificació 
+
+- k. Domicili no habitual de l’animal 
+
+- l. Nom, cognoms i número de col·legiat del veterinari que s’ocupa del control habitual de l’animal. 
+
+3. Antecedents d’atacs a persones i animals que hagi ocasionat. 
+
+4. Dades del contracte de la pòlissa d’assegurança de responsabilitat civil amb cobertura a danys a tercers, efectuats pels animals de companyia. 
+
+5. Document acreditatiu de la realització del curs formatiu per a la tinença de gossos. 
+
+6. Les baixes per mort s’han de justificar mitjançant certificat veterinari i/o document d’eliminació del cadàver o declaració jurada. 
+
+7. Els robatoris s’han de justificar mitjançant còpia de la denúncia a la policia municipal. 
+
+8. Les pèrdues s’han de justificar mitjançant una còpia de la declaració jurada que s’ha entrat per registre a l’ajuntament. 
+
+9. Els canvis de residència en el mateix municipi, cal aportar la justificació de la nova adreça del propietari i/o de l’animal i el document de modificació de l’adreça en el registre d’identificació. 
+
+10. Les baixes per trasllat a un altre municipi s’han de justificar mitjançant l’alta de l’animal en el registre censal del nou municipi o la justificació de petició d’alta. 
+
+11. Els canvis de titular s’han d’acreditar amb una còpia de la declaració de cessió, donació o venda , signada, on han de constar les dades i les signatures dels propietaris i dels contribuents actuals i anteriors, el document de modificació del titular en el registre d’identificació i el nou domicili del titular o propietari i/o de l’animal de companyia, si escau.
+
+<!-- pàgina 14 -->
+
+## **_Article 10è. Registre General d’Animals de Companyia._** 
+
+El Registre general (ANICOM) és únic i és constituït pel conjunt de dades d'identificació dels censos municipals d'animals de companyia del conjunt de municipis de Catalunya. 
+
+## **_Article 11è. A les vies i els espais públics_** 
+
+En les vies i espais públics els animals de companyia han de dur d’una manera permanent una placa identificadora, o qualsevol altre mitjà d’identificació, adaptada al collar o a la corretja en què han de constar el nom de l’animal i les dades i el telèfon de la persona que n’és posseïdora o propietària. 
+
+Per raons de seguretat, els gossos destinats a activitats esportives, salvaguarda, protecció civil, cossos i forces de seguretat i d’altres assimilables estan exempts de l’obligació de dur la placa identificativa durant la realització de l’activitat. 
+
+## **_Article 12è. Transaccions amb animals de companyia._** 
+
+1. En qualsevol transacció amb animals de companyia (donació, cessió, venda, permuta...), incloses les efectuades per particulars, els animals han d’estar identificats i amb el tràmit del cens iniciat. 
+
+2. La identificació dels gossos, els gats i les fures constitueix un requisit previ i obligatori per a fer qualsevol transacció de l’animal, i ha de constar en qualsevol documentació que faci referència a l’animal. Qualsevol transacció duta a terme sense que hi consti la identificació de l’animal és nul·la i es té per no feta. La nul·litat de la transacció no eximeix la persona posseïdora de les responsabilitats que li puguin correspondre. 
+
+3. Els establiments de venda estan obligats a facilitar la inscripció de l'animal motiu de la transacció en el cens municipal, amb el requisit previ d’estar identificat. 
+
+4. En les transaccions amb gossos considerats potencialment perillosos cal que el nou propietari sol·liciti la corresponent llicència municipal de tinença i/o conducció. 
+
+## **Capítol II. Gossos potencialment perillosos.**
+
+<!-- pàgina 15 -->
+
+## **_Article 13è. Condicions i requisits d’obtenció de la llicència._** 
+
+La tinença o conducció de gossos considerats potencialment perillosos requerirà l’obtenció prèvia de la llicència administrativa per a la tinença i conducció de gossos potencialment perillosos, per part del propietari o posseïdor de l’animal. 
+
+Aquesta llicència l’emet l’ajuntament del municipi on resideix habitualment el gos i on ha d’estar censat i l’ha de sol·licitar l’interessat. En cas que la persona interessada no sigui propietària de cap gos de raça considerada potencialment perillosa, podrà sol·licitar la llicència a l’ajuntament on estigui empadronada. 
+
+L’obtenció o renovació de la llicència administrativa per a la tinença i conducció de gossos potencialment perillosos requereix el compliment dels requisits següents: 
+
+a. Ser major d’edat. Cal acreditar-ho amb el DNI, passaport o carnet de conduir. 
+
+b. No haver estat condemnat/ada per delictes d’homicidi, lesions o tortures contra la llibertat o contra la integritat moral, la llibertat sexual i la salut pública, associació amb banda armada o de narcotràfic, així com no estar privat/ada per resolució judicial del dret a la tinença d’animals potencialment perillosos. Aquest certificat d’antecedents penals el sol·licita la mateixa administració municipal. 
+
+c. No haver estat sancionat/ada per infraccions greus o molt greus amb alguna de les sancions accessòries de les que preveu l’article 13.3 de la Llei de les Corts Generals 50/1999, de 23 de desembre, sobre el règim jurídic d’animals potencialment perillosos. No obstant això, no serà impediment per a l’obtenció o, si escau, renovació de la llicència, haver estat sancionat/ada amb la suspensió temporal d’aquesta llicència, sempre que, en el moment de la sol·licitud, la sanció de suspensió anteriorment imposada hagi estat complerta íntegrament. 
+
+d. Igualment, no haver estat sancionat/ada per infraccions greus o molt greus que hagin comportat comís de l’animal, d’acord amb els articles 10 i següents de la Llei del Parlament de Catalunya 10/1999, de 30 de juliol, sobre la tinença de gossos considerats potencialment perillosos. 
+
+e. A l’efecte de facilitar la justificació del compliment d’aquest requisit, en aquells casos en què no existeixi delegació perquè els ajuntaments puguin sancionar, els directors territorials del Departament de Medi Ambient notificaran a l’ajuntament corresponent les sancions imposades que hagin comportat mesures accessòries. També es pot presentar una declaració jurada de l’interessat si no ha estat sancionat per infraccions greus o molt greus. 
+
+f. Disposar de capacitat física i aptitud psicològica per a la tinença de gossos potencialment perillosos. Aquest requisit s’acreditarà mitjançant certificat
+
+<!-- pàgina 16 -->
+
+emès pels centres de reconeixement per a l’obtenció o revisió de permisos de conduir autoritzats pel Departament de Sanitat i Seguretat Social. 
+
+g. Acreditació d’haver formalitzat una assegurança de responsabilitat civil per danys a tercers amb una cobertura no inferior a 150.253 €, d’acord amb el que estableix l’article 3.4 de la Llei 10/1999, de 30 de juliol, en la redacció que en fa la Llei 21/2001, de 28 de desembre, de mesures fiscals i administratives. 
+
+h. En aquesta pòlissa, hi hauran de figurar les dades d’identificació de l’animal. Anualment, coincidint amb la renovació de la pòlissa, se n’haurà de lliurar una còpia a l’Ajuntament per tal que pugui comprovar-ne la vigència. S’haurà de presentar còpia de la pòlissa i del rebut acreditatiu de l’últim pagament. 
+
+i. En cas de no ser propietari de cap gos de raça potencialment perillosa, l’interessat haurà de comprometre’s a assegurar-se que el/la propietari/a del gos que passejarà té contractada una pòlissa com la descrita a l’apartat e). 
+
+j. Acreditació de la identificació de l’animal mitjançant el sistema de microxip i la cartilla sanitària de l’animal. 
+
+k. Fer el pagament de la taxa per a l’expedició de la llicència municipal per a la tinença i conducció de gossos considerats potencialment perillosos. 
+
+l. La llicència tindrà una vigència de cinc anys, que es pot renovar a petició del seu titular per períodes successius d’igual termini. No obstant això, la llicència perdrà la seva vigència en el moment en què el seu titular deixi de complir qualsevol dels requisits exigits. 
+
+La inscripció al cens municipal es completarà amb el lliurament al propietari i/o conductor de la resolució municipal i d’un carnet on constaran les dades de l’animal i de la persona propietària o conductora. 
+
+**TÍTOL III. DE LA PROTECCIÓ I TINENÇA D’ANIMALS** 
+
+## **Capítol I. Prohibicions** 
+
+**_Article 14è. Prohibicions, segons l’article 6è del Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el Text refós de la Llei de protecció dels animals._**
+
+<!-- pàgina 17 -->
+
+Queda expressament prohibit respecte als animals: 
+
+1. Maltractar-los, agredir-los i/o afectar-los físicament o psicològicament. 
+
+2. Abandonar-los. 
+
+3. Mantenir-los en instal·lacions indegudes des del punt de vista higienicosanitari, de benestar i de seguretat de l’animal. 
+
+4. Practicar-los mutilacions, extirpar-los parts del cos o òrgans, llevat de les intervencions fetes amb assistència veterinària en cas de necessitat terapèutica, per garantir la salut de l’animal o per limitar-ne o anul·lar-ne la capacitat reproductiva. 
+
+5. No facilitar-los l’alimentació suficient i equilibrada per mantenir uns bons nivells de nutrició i salut. 
+
+6. Fer-ne donació com a premi, recompensa, gratificació o regal de compensació per altres adquisicions de naturalesa diferent o transacció onerosa d’animals. 
+
+7. Vendre’ls a les persones menors de setze anys i a les persones incapacitades sense l’autorització dels qui en tenen la potestat o la custòdia. 
+
+8. Comerciar-hi fora dels certàmens o d’altres concentracions d’animals vius i establiments de venda i de cria autoritzats, llevat de les donacions entre els particulars quan es limitin a llurs animals de companyia, no tinguin afany de lucre i es garanteixi el benestar de l’animal. 
+
+9. Exhibir-los de forma ambulant com a reclam. 
+
+10. Utilitzar animals salvatges, encara que no es tracti d’espècies protegides, en captivitat en els circs. 
+
+11. En tot el terme municipal, la caça i la pesca, excepte en llocs autoritzats i si es disposa d’autorització expressa, i la captura d’animals, llevat la que realitzen els serveis autoritzats en la funció de protegir la salut pública i la seguretat. Pel que fa a la pesca, només podrà ser feta amb les autoritzacions corresponents, als llocs senyalitzats com a tals i sempre amb la pràctica de “pesca sense mort”. Pel que fa a la cacera, sempre caldrà avenir-se al pla cinegètic vigent aprovat per l’Ajuntament d’acord amb el departament corresponent de la Generalitat de Catalunya. 
+
+12. Sotmetre’ls a treballs inadequats pel que fa a les característiques dels animals i a les condicions higienicosanitàries. 
+
+13. Mantenir-los lligats durant la major part del dia o limitar-los, de forma duradora, el moviment necessari. 
+
+14. Mantenir-los lligats o passejant sols en espais públics sense supervisió per part del seu titular o responsable.
+
+<!-- pàgina 18 -->
+
+15. Mantenir-los en locals públics o privats en condicions de qualitat ambiental, lluminositat, soroll, fums i similars que els puguin afectar tant físicament com psicològicament. 
+
+16. Transportar-los sense ajustar-se a la normativa sobre protecció i condicions de seguretat dels animals en el transport. 
+
+17. Utilitzar animals en atraccions firals giratòries i en espectacles, filmacions i altres activitats publicitàries, culturals o religioses que els puguin ocasionar dany o sofriment o bé que suposin degradació, paròdies, burles o tractaments antinaturals, o que poden ferir la sensibilitat de les persones que els contemplen. 
+
+18. Utilitzar animals en baralles o ensinistrar-los per aquesta finalitat o altres similars, així com instigar-los a agredir a altres animals o persones fora de l’àmbit d’activitats reglades. 
+
+19. Molestar, alimentar (tret de la col·locació de menjadores per a ocells passeriformes), capturar o comercialitzar els animals salvatges urbans, llevat dels controls de poblacions d’animals. 
+
+20. Matar-los per joc o perversitat, o torturar-los. 
+
+21. Sacrificar-los, tret d’aquells casos justificables sota criteri i control veterinari, amb l’objectiu d’evitar el patiment per causes no recuperables que comprometin la qualitat de vida de l’animal, o bé, per motius de seguretat de les persones, animals o risc per la salut pública degudament justificat per l’autoritat competent. 
+
+22. Portar animals lligats en vehicles de motor en funcionament. 
+
+23. Alliberar o introduir animals de companyia de qualsevol espècie,  al medi natural, tret d’aquells inclosos en programes de reintroducció. 
+
+24. Utilitzar animals de companyia pel consum humà. 
+
+25. Es prohibeix l’ús de qualsevol eina de maneig que pugui causar lesions a l’animal, en particular collarets elèctrics, d’impulsos, de càstig i ofegament. 
+
+## **Capítol II. Condicions de la tinença** 
+
+## **_Article 15è. Aspectes higiènics i sanitaris._** 
+
+1. La tinença d’animals domèstics i anàlegs a domèstics resta condicionada al compliment dels següents requisits per part de les persones propietàries o posseïdores: 
+
+a) Disposar de les condicions higièniques, sanitàries, de benestar i de seguretat òptimes per al seu allotjament, maneig i tracte.
+
+<!-- pàgina 19 -->
+
+b) Garantir l’absència de risc sanitari, perill o molèsties als veïns, a altres persones o a l’animal mateix. 
+
+c) Tenir 16 o més anys i/o disposar de plena capacitat d’obrar o tenir-la complementada en els termes previstos per les normes civils. 
+
+d) Disposar de les autoritzacions administratives i requeriments sanitaris, de seguretat o altres establerts per les autoritats competents, si escau. 
+
+2. Els posseïdors d’animals estan obligats a evitar-ne la fugida, tant dels exemplars com de les cries. 
+
+## **_Article 16è. Gossos considerats potencialment perillosos._** 
+
+Els propietaris o posseïdors de gossos considerats potencialment perillosos hauran de disposar, a més, de la llicència administrativa per a la tinença i conducció a què es refereix el capítol II del títol IV d’aquesta ordenança. 
+
+## **_Article 17è. Animals salvatges_** 
+
+1. La tinença d’animals salvatges de la fauna autòctona i no autòctona, de tinença permesa per la legislació vigent, considerats molestos, potencialment perillosos o de perillositat constatada, que viuen en la llar, a més, restarà condicionada a l’obtenció d’una autorització administrativa municipal, que s’atorgarà sens perjudici de les autoritzacions establertes per altres administracions. 
+
+2. La sol·licitud d’autorització municipal haurà d’anar acompanyada d’una descripció de l’animal o animals (espècie, raça, edat i sexe), de l’acreditació de la identificació si s’escau, del domicili habitual de l’animal o animals i de les condicions de manteniment, de l’informe veterinari relatiu a les condicions higienicosanitàries, de seguretat i de benestar animal, de la còpia de la pòlissa d’assegurança de responsabilitat civil i de l’autorització prevista per la legislació vigent per a la tinença dels animals salvatges. 
+
+## **_Article 18è.  Criança domèstica_** 
+
+1. La criança domèstica per a l’autoconsum familiar d’aus de corral, conills, coloms, faisans, xais, cabres i d’altres animals anàlegs en domicilis particulars, independentment del nombre, resta condicionada, a més, a les característiques de
+
+<!-- pàgina 20 -->
+
+l’habitatge i de la zona, a l’adequació de les instal·lacions i al nombre d’animals. Requereix d’una autorització administrativa municipal que s’atorga sens perjudici de la inscripció en el registre pertinent del departament competent de la Generalitat de Catalunya. 
+
+2. La sol·licitud d’autorització municipal haurà d’anar acompanyada d’un croquis de la situació i de les instal·lacions, llista d’animals (espècie, raça i nombre), procedència dels exemplars, període previst de la tinença i destí dels residus. 
+
+3. Quan, pel nombre d’animals, es considera activitat econòmica tipificada, segons la normativa sectorial específica vigent en cada moment, cal sol·licitar la corresponent llicència municipal. 
+
+## **_Article 19è. Allotjament alternatiu a la llar._** 
+
+1. La tinença d’animals domèstics que per les seves característiques necessiten un allotjament diferent a la llar familiar (com els cavalls) resta condicionada, a més, al fet que les circumstàncies de l’allotjament, l’adequació de les instal·lacions i el nombre d’animals ho permetin. Requereix una autorització administrativa municipal que s’atorga sens perjudici de la inscripció en el registre pertinent del departament competent de la Generalitat de Catalunya. 
+
+2. La sol·licitud d’autorització municipal haurà d’anar acompanyada d’un croquis de la situació i plànol de les instal·lacions, llista d’animals (espècie, raça i nombre), procedència dels exemplars, període previst de la tinença, destí dels residus, pòlissa d’assegurança de responsabilitat civil i autorització prevista pel departament competent de la Generalitat, si escau. 
+
+3. Quan, pel nombre d’animals, es considera activitat econòmica tipificada, segons la normativa sectorial específica vigent en cada moment, cal sol·licitar la corresponent llicència municipal. 
+
+## **_Article 20è. Nuclis zoològics_** 
+
+1. La tinença d’animals en instal·lacions fixes que segons normativa s’han d’inscriure com a nucli zoològic, necessita, a més, l’autorització administrativa municipal o llicència municipal com a activitat tipificada que s’atorgarà sens perjudici de la inscripció en el registre pertinent del departament competent de la Generalitat de Catalunya. 
+
+2. Les instal·lacions ambulants amb animals, i exposicions zoològiques, necessiten, a més, l’informe municipal específic per a la tinença d’animals que serà previ a l’autorització o llicència municipal. 
+
+3. La sol·licitud d’autorització municipal haurà d’anar acompanyada d’un croquis de la situació, plànol de les instal·lacions, llista d’animals (espècie, raça i
+
+<!-- pàgina 21 -->
+
+nombre) i memòria de l’activitat, i especificar si disposa d’aigua, de sistema de sanejament, de recollida de residus i de cadàvers d’animals i veterinari responsable. 
+
+## **_Article 21è. Certàmens amb animals vius_** 
+
+1. Els certàmens amb animals vius (mercats, exhibicions, exposicions, concursos, competicions esportives o altres), siguin itinerants o no, necessiten, a més, l’autorització municipal que s’atorgarà prèviament i sens perjudici de la autorització del departament competent de la Generalitat de Catalunya. 
+
+2. La sol·licitud d’autorització municipal haurà d’anar acompanyada de les dades següents: la identificació del certamen; descripció del lloc, dies i hores on se celebrarà; nombre aproximat d’animals classificat per espècies; nom, adreça i telèfon de la persona o persones encarregades de l’organització, a l’efecte de la comunicació urgent; normes de participació i memòria justificativa (mitjans de neteja i desinfecció de les instal·lacions o espais que s’utilitzen, zona d’aïllament sanitari, revisió veterinària dels animals, manteniment de les condicions higienicosanitàries dels animals i de les instal·lacions, característiques de les gàbies o tancats per allotjar els animals, sistema de recollida i eliminació de femtes i residus, acreditació de la procedència dels animals i tot allò que sigui de rellevància per a l’emissió de l’autorització). 
+
+3. La venda d’animals de companyia en certàmens o altres concentracions d’animals vius requereix l’autorització expressa del departament competent de la Generalitat de Catalunya. 
+
+## **_Article 22è. Animals molestos i perillosos_** 
+
+La tinença d’animals considerats molestos, potencialment perillosos o amb perillositat constatada per l’autoritat competent restarà condicionada als requeriments i exigències específics, de seguretat, de manteniment i de convivència que se’ls imposi i, en cas d’incompliments, podran ser comissats i traslladats a un establiment adequat a càrrec del propietari fins a la resolució de l’expedient sancionador. 
+
+## **_Article 23è. Responsabilitats per danys a tercers_** 
+
+La persona posseïdora d’un animal, sens perjudici de la responsabilitat subsidiària de la persona propietària, és responsable dels danys, els perjudicis i les molèsties que ocasioni a les persones, a altres animals, a les coses, a les vies i espais públics i al medi natural en general, d’acord amb el que estableix la legislació civil aplicable.
+
+<!-- pàgina 22 -->
+
+## **CAPÍTOL III . Condicions de manteniment** 
+
+## **_Article 24è. Alimentació i allotjament._** 
+
+1. Els propietaris o posseïdors d’un animal han de proporcionar-li l’aliment, l’aigua, l’allotjament i les condicions ambientals d’espai, ventilació, humitat, temperatura, llum, aixopluc i les cures necessàries per evitar que pateixi cap sofriment i per satisfer les necessitats que n’assegurin el benestar, incloent-hi l’activitat física, en condicions adequades a la seva espècie i raça. 
+
+2. Es prohibeix deixar sense supervisió qualsevol animal de companyia durant més de tres dies consecutius, i en el cas de gossos, aquest termini no podrà ser superior a 24 hores consecutives. En cas contrari, aquests animals tindran la consideració d’abandonats. 3. Sens perjudici del que les autoritats competents puguin establir reglamentàriament o determinar en casos particulars, d’acord amb les característiques especials del lloc d’ubicació i de l’animal, s’estableixen les següents condicions d’allotjament: 
+
+a. Els animals han de disposar d'espai suficient i poder accedir a un aixopluc contra la intempèrie, especialment els que es mantenen en zones exteriors i en caneres. 
+
+b. L'aixopluc ha de ser impermeable i d'un material que aïlli de forma suficient i que, a la vegada, no pugui produir lesions a l'animal; ha d'estar convenientment airejat i s'ha de mantenir permanentment en un bon estat de conservació i de neteja. En tot moment s'han de prendre les mesures que calguin per evitar-hi l'entrada d'aigua, així com l'escalfament excessiu durant els mesos d'estiu. 
+
+c. Els animals d'un pes superior a 25 kg no poden tenir com a habitacle espais inferiors a 8 m2. 
+
+d. Els animals mai no poden tenir com a allotjament habitual els vehicles, celoberts, terrasses, balcons, trasters, subterranis, patis o similars. 
+
+e. Els animals no poden mantenir-se permanentment lligats. 
+
+- f. Es prohibeix mantenir els animals en un lloc sense ventilació, sense llum o en condicions climàtiques extremes.
+
+<!-- pàgina 23 -->
+
+4. Els animals han de tenir accés en tot moment a aigua potable i neta i degudament protegida del fred i de la calor, i se'ls ha de facilitar una alimentació equilibrada i en quantitat suficient per mantenir uns bons nivells de nutrició i salut. 
+
+5. La retirada dels excrements i dels orins s'ha de fer diàriament, i s'han de mantenir els allotjaments nets, desinfectats, desratitzats i desinsectats convenientment, per garantir les condicions higienicosanitàries de l’allotjament. 
+
+6. En el cas d’animals de companyia que hagin d’allotjar-se en espais oberts, els seus titulars hauran d’adoptar les següents mesures: 
+
+   - a. Utilitzar estances que protegeixin els animals de les inclemències del temps. 
+
+b. Emprar estances d’acord a les dimensions i necessitats fisiològiques dels animals. 
+
+c. Garantir als animals l’accés a beguda i aliments, així com adequades condicions higiènicosanitàries. 
+
+7. Les instal·lacions que alberguin gossos potencialment perillosos o amb perillositat constatada han de tenir les característiques següents, a fi d’evitar que en surtin i cometin danys a tercers: 
+
+a. Les parets i les tanques han d’ésser suficientment altes i consistents i han d’estar ben fixades per tal de suportar el pes i la pressió de l’animal. 
+
+b. Les portes de les instal·lacions han d’ésser tan resistents i efectives com la resta del contorn i s’han de dissenyar per evitar que els animals puguin desencaixar o obrir ells mateixos els mecanismes de seguretat. 
+
+c. El recinte ha d’estar convenientment senyalitzat amb l’advertiment que hi ha un animal d’aquest tipus. 
+
+d. Si les instal·lacions no poden garantir la seguretat en l’acompliment de les característiques anteriors, els animals hauran d’estar lligats per protegir les persones o animals que s’hi acostin, segons les condicions estipulades a l’article 25. 
+
+## **_Article 25è. Gossos de guarda._** 
+
+1. El contingut d'aquest article és d'aplicació als animals que, per causes justificades, s'han de mantenir subjectes en un lloc concret durant un espai de
+
+<!-- pàgina 24 -->
+
+temps determinat, llevat del que disposin les autoritats competents per a casos particulars específics. 
+
+2. El mètode de subjecció habitual són les cadenes escorredores. Les cadenes fixes només s'utilitzaran quan la impossibilitat d'instal·lar una cadena escorredora estigui justificada 
+
+3. El collar i la cadena han de ser proporcionals a la talla i a la força de l’animal, no poden tenir un pes excessiu ni impossibilitar-li els moviments, el qual ha de poder jeure i arribar sense problemes a  l’aigua i l’aixopluc. 
+
+4. Les cadenes escorredores han d'anar sobre un cable horitzontal i han de permetre que l'animal pugui jeure i arribar a l'aixopluc, a l’aigua i a l’aliment. 
+
+5. Les cadenes de tipus fix han de portar un dispositiu que eviti la torsió o l’enrotllament i la immobilització de l'animal. 
+
+6. En cap cas, el collar dels animals de companyia que es mantenen lligats, ha de ser la mateixa cadena que el lliga, ni un collar de força o que produeixi estrangulació. 
+
+7. Els gossos de guarda i, de forma general, els animals que es mantenen lligats o en un espai reduït, no poden restar en aquestes condicions més de sis hores seguides; en aquest cas, han de poder fer exercici. 
+
+8. Els animals amb edat subadulta han de disposar d'un grau superior de llibertat de moviments i no es poden mantenir lligats o en un espai reduït més de dues hores seguides. 
+
+## **_Article 26è. Animals dins vehicles estacionats_** 
+
+És prohibit mantenir els animals en vehicles estacionats sense adoptar les mesures necessàries perquè a l’interior del vehicle no s’assoleixin temperatures que puguin provocar-los alteracions  a la salut de l’animal , s’ha de facilitar en tot moment la ventilació i no poden romandre-hi més de 4 hores, per la qual cosa en cap cas pot ser el lloc que els albergui de forma habitual.  Aquests vehicles hauran d’estacionar-se a l’ombra i està prohibit tancar l’animal  al maleter. (art. 53 del Decret 6/99). 
+
+## **_Article 27è. Animals dins espais reduïts_** 
+
+No es permet mantenir els animals en gàbies o espais reduïts que impedeixin o limitin considerablement el moviment, ni de forma habitual ni temporal. 
+
+# **CAPÍTOL IV. Animals considerats potencialment perillosos .**
+
+<!-- pàgina 25 -->
+
+## **_Article 28è. Característiques i catalogació_** 
+
+1. Als efectes d’aquesta ordenança tenen la consideració d’animals potencialment perillosos tots aquells que mostren de forma individual una conducta d’amenaça o d’agressió sense provocació constatada o responen agressivament sense cap estímul extern, previ informe o peritatge veterinari; també aquells per als quals reglamentàriament i amb caràcter general, per a l’espècie o raça amb independència de l’agressivitat individual. 
+
+2. Estan catalogats com a animals potencialment perillosos els següents: 
+
+a. Gossos que pertanyen a una de les races següents o a llurs encreuaments: bullmastiff, dòberman, dog argentí, dog de Bordeus, fila brasiler, mastí napolità, pit bull terrier, presa canari, rottweiler, staffordshire bull terrier, terrier de staffordshire americà, tosa inu o japonès, akita Inu i bully americà. 
+
+b. Gossos que han estat ensinistrats per a l’atac i la defensa. 
+
+c. Gossos que reuneixen tots o alguns dels següents requisits, excepte els gossos guia o d’assistència acreditats o ensinistrats en centres oficialment reconeguts o en període d’instrucció: forta musculatura, aspecte poderós, robust, configuració atlètica, agilitat, vigor i resistència; marcat caràcter i gran valor; pèl curt; perímetre toràcic entre 60 cm i 80 cm, alçada a la creu entre 50 cm i 70 cm i pes superior a 20 kg; cap voluminós, cuboide, robust, amb crani ample; mandíbules grans i fortes, boca robusta, ampla i profunda; coll ample, musculós i curt; tòrax ample, gran, profund, costelles arquejades i llom musculat i curt; extremitats anteriors paral·leles, rectes i robustes i les posteriors musculoses, amb potes relativament llargues formant un angle moderat. 
+
+d. Qualsevol altre que indiqui el desplegament i/o modificació de la legislació vigent. 
+
+## **_Article 29è. Animals de perillositat constatada._** 
+
+Tindran la consideració d’animals de perillositat constatada aquells que han tingut episodis d’agressions a persones o a altres animals, concretament que hagin mossegat o causat lesions diverses vegades al llarg de la seva vida a persones o a animals o danys a coses.
+
+<!-- pàgina 26 -->
+
+Correspon a l’ajuntament a través d’un informe previ per part d’un veterinari/a habilitat/da per a aquesta tasca, determinar la perillositat constatada d’un gos. 
+
+## **_Article 30è. Excepcions_** 
+
+No tenen la consideració legal de gossos potencialment perillosos els que pertanyen a les forces armades, forces i cossos de seguretat, cossos de policia de les comunitats autònomes, policia local i empreses de seguretat amb autorització oficial. 
+
+## **_Article 31è. Autoritzacions necessàries_** 
+
+Els establiments que acullen animals potencialment perillosos i els que es dediquen a la seva explotació hauran de disposar de les autoritzacions pertinents, així com complir les mesures de registre i de seguretat establertes. 
+
+## **_Article 32è. Esterilització_** 
+
+La castració per mesures de seguretat d’aquest tipus d’animals que presentin comportaments agressius patològics, no solucionats amb les tècniques d’ensinistrament i terapèutiques existents, podrà ser efectuada de forma voluntària a petició del propietari o posseïdor o instada per l’autoritat competent i l’haurà de realitzar el veterinari . 
+
+## **_Article 33è. Gossos de vigilància._** 
+
+1. Els propietaris o posseïdors d’animals de guarda i vigilància d’obres, empreses i habitatges han d’impedir que l’animal pugui abandonar el recinte i molestar els vianants o causar-los lesions o provocar accidents. 
+
+2. Cal col·locar en un lloc ben visible un rètol que adverteixi del perill de l’existència d’un animal de vigilància. 
+
+## **Capítol V. Normes sanitàries** 
+
+## **_Article 34è. Responsabilitats dels  propietaris o posseïdors i veterinaris_** 
+
+1. Els propietaris o posseïdors estan obligats a proporcionar les cures necessàries per garantir la salut i el benestar dels animals tant pel que fa a tractaments preventius com guaridors de malalties i les que disposin les autoritats sanitàries o legislació vigent. 
+
+2. En cas de declaració d’epizoòties els propietaris o posseïdors d’animals compliran les disposicions preventives sanitàries que estableixen les autoritats competents.
+
+<!-- pàgina 27 -->
+
+Els animals que, segons diagnòstic veterinari, estiguin afectats per malalties o que pateixin afeccions cròniques incurables que suposin un perill per a la salut de les persones s’hauran de sacrificar a criteri de les autoritats sanitàries i amb càrrec al propietari o posseïdor. 
+
+Els veterinaris, les clíniques, consultoris i hospitals veterinaris han de dur obligatòriament un arxiu amb la fitxa clínica dels animals tractats i vacunats. L’esmentat arxiu haurà d’estar a disposició de l’autoritat sanitària competent. 
+
+## **_Article 35è. Malalties de declaració obligatòria._** 
+
+Qualsevol veterinari radicat al municipi està obligat a comunicar a les autoritats competents tota malaltia inclosa a les considerades de declaració obligatòria, per poder prendre les mesures col·lectives necessàries, independentment de les mesures zoosanitàries individuals. 
+
+## **_Article 36è. Sacrifici de l’animal_** 
+
+1. Si cal sacrificar un animal, s’ha de fer sota control i responsabilitat d’un veterinari, utilitzant mètodes que evitin el patiment físic i psíquic de l’animal, amb sedació profunda o anestèsia general prèvia i d’acord amb la normativa sectorial vigent. 
+
+2. L’eliminació de l’animal mort o sacrificat s’haurà de fer d’acord amb la normativa vigent i amb les especificacions que determinin les autoritats sanitàries. 
+
+3. Només està permès el sacrifici domèstic privat d’aviram i conills criats a la llar i destinats a l’autoconsum familiar. La resta d’animals s’han de sacrificar, tot i ser de cria domèstica i per a autoconsum, en un escorxador registrat i autoritzat per tal que la inspecció de l’Administració garanteixi que la carn és apta i segura per al consum humà. 
+
+## **_Article 37è. Reproducció i esterilització_** 
+
+1. És obligatori esterilitzar quirúrgicament tots els gats abans dels 6 mesos d’edat, excepte aquells inscrits al registre com a reproductors, i a nom d’un criador registrat al Registre de Criadors d’Animals de Companyia 
+
+2. Cal adoptar les mesures necessàries per evitar la reproducció incontrolada dels animals de companyia. La cria només podrà ser duta a terme per persones inscrites com a criadores al corresponent Registre. 
+
+## **_Article 38è. Agressions_** 
+
+1. Les persones propietàries o posseïdores d’animals que hagin mossegat o causat lesions a persones o d’altres animals estan obligades a:
+
+<!-- pàgina 28 -->
+
+a) Facilitar les dades de l’animal agressor i les seves pròpies a la persona agredida o als propietaris de l’animal agredit, als seus representants legals i a les autoritats competents que ho sol·licitin. 
+
+b) Comunicar l’agressió i presentar la documentació sanitària i censal de l’animal, en un termini màxim de 24 hores després dels fets, a les autoritats municipals i posar-se a la seva disposició. 
+
+c) Sotmetre l’animal agressor a observació veterinària i presentar el corresponent certificat veterinari o informe a les autoritats sanitàries municipals en un termini no superior a 48 hores després de la lesió i al cap de 14 dies d’haver iniciat l’observació veterinària. L’observació veterinària es pot fer en el domicili. 
+
+2. Quan les circumstàncies ho aconsellin i l’autoritat municipal ho consideri necessari es podrà obligar a ingressar l’animal en el centre municipal d’acollida d’animals o en qualsevol altre centre autoritzat per realitzar l’observació. Les despeses de captura i estada aniran a càrrec de la persona propietària o posseïdora. 
+
+a. Comunicar a l’autoritat sanitària local i al professional veterinari encarregat de l’observació de qualsevol incidència que esdevingui (mort de l’animal, robatori, pèrdua, trasllat...) durant el període d’observació veterinària. 
+
+3. Els veterinaris clínics de la ciutat tenen l’obligació de notificar a l’Administració municipal els casos que hagin atès consistents en lesions produïdes per agressions entre animals o a persones, quan siguin degudes a l’agressivitat de l’animal i no a situacions conductuals (dominància, por,..) 
+
+4. El certificat veterinari final o informe emès per un veterinari clínic haurà d’especificar la potencial perillositat de l’animal a l’efecte de considerar-lo potencialment perillós, a més d’altres dades sanitàries. 
+
+5. Si l’animal agressor no té propietari o posseïdor conegut, els serveis municipals es faran càrrec de la captura i de les despeses d’observació. 
+
+6. Les persones agredides per un animal s’hauran de posar en contacte amb les autoritats sanitàries locals i hauran de facilitar les dades que coneguin de l’animal agressor i del seu propietari o posseïdor per donar compliment al que preveu aquesta ordenança.
+
+<!-- pàgina 29 -->
+
+## **TÍTOL IV: PRESÈNCIA D’ANIMALS A LA VILA** 
+
+## **Capítol I. Condicions generals. Animal molest, abandonat o mort** 
+
+## **_Article 39è. Mesures per garantir la tranquil·litat dels veïns_** 
+
+1. Els posseïdors d’animals estan obligats a adoptar les mesures necessàries per impedir que la tranquil·litat dels seus veïns sigui alterada pel comportament i les molèsties derivades del seu manteniment i allotjament, tant de dia com de nit. 
+
+2. Es prohibeix, des de les 22 hores fins a les 8 hores, deixar en patis, terrasses, terrats, galeries i balcons o altres espais oberts, animals domèstics que amb els seus sons, crits i/o cants destorbin el descans dels veïns. 
+
+## **_Article 40è. Consideració d’animals molest_** 
+
+1. Als efectes d’aquesta ordenança, tindrà la consideració d’animal molest aquell animal domèstic o anàleg a domèstic que hagi estat recollit en la via o espai públic més de dues vegades en un any. 
+
+També aquell animal que, de forma constatada pel personal municipal, hagi provocat molèsties per sorolls, males condicions higièniques o danys en més de dues ocasions en els darrers sis mesos. 
+
+## **_Article 41è. Animals perduts i/o abandonats_** 
+
+1. Es considerarà que un animal està perdut si vaga sense supervisió ni acompanyament de cap persona, sempre i quan els seus titulars o responsables hagin comunicat la seva pèrdua, a través del registre de l’ajuntament, en menys de 48 hores després de la seva desaparició. 
+
+2. Es considerarà que un animal està abandonat si vaga sense supervisió ni acompanyament de cap persona, tant si es té identificat el seu responsable o titular, com si no, i sense que s’hagi comunicat la desaparició en 48 hores. També tenen consideració d’animals abandonats aquells que restin lligats a l’interior d’un recinte o finca, sense tenir la seves necessitats bàsiques ateses pel seu titular o responsable, i aquells que no han estat recuperats pel seu titular o responsable dels centres de recollida en el termini establert, així com de les residències, centres veterinaris i altres establiments similars on els haguessin dipositat prèviament. 
+
+3. No tenen consideració d’animals abandonats, els gats comunitaris. 
+
+4. No es lliurarà al propietari un animal que no porti identificació d’acord amb els mètodes legalment establerts, haurà d’acreditar-ne la propietat, aportar la cartilla sanitària i estar al corrent de les obligacions, excepte en casos justificats determinats per l’autoritat municipal.
+
+<!-- pàgina 30 -->
+
+5. Qualsevol persona que s’adoni de l’existència d’animals sols per les vies i/o espais públics ha de comunicar-ho a l’Ajuntament o a la Policia Municipal perquè puguin recollir-los. 
+
+## **_Article 42è. Animals ferits o morts_** 
+
+1. Els animals ferits o morts en la via i espais públics, seran identificats mitjançant la lectura del xip, i s’avisarà els seus propietaris per tal que els recuperin. 
+
+2. Aquells que no presentin xip o dels quals no es conegui el propietari o posseïdor, seran retirats pels serveis municipals, si el volum ho permet, i, si no, ho faran empreses autoritzades amb destinació a indrets autoritzats, si és mort, o a establiments veterinaris concertats, si està ferit. 
+
+3. Qualsevol ciutadà pot comunicar la detecció d’una animal mort o ferit a la via pública a l’Ajuntament o a la Policia Local. 
+
+4. Els animals morts en el domicili del propietari podran ser recollits pels serveis municipals, prèvia sol·licitud de recollida a l’Ajuntament, si es disposa del servei de titularitat municipal i segons l’espècie i característiques de l’animal. En qualsevol cas s’informarà el propietari de les empreses que el poden recollir. 
+
+5. Les despeses i taxes que es generin per la recollida, cures, manteniment, eutanàsia o eliminació aniran a càrrec del propietari de l’animal. 
+
+## **Capítol II. Animals a les vies i/o espais públics** 
+
+## **_Article 43è. Conducció dels animals_** 
+
+1. En les vies i/o espais públics, tot incloent també les parts comunes dels immobles col·lectius, els transports públics i els llocs i espais d’ús públic en general, els animals han d’anar acompanyats i conduïts per persones que puguin respondre del comportament de l’animal, proveïts de corretja o cadena i collar o qualsevol altre mètode de subjecció que no provoqui dany físic ni lesions a l’animal, adient a l’espècie i raça i amb la identificació pròpia de l’animal que permeti la identificació del propietari; excepte en aquells indrets especialment condicionats per deixar els gossos lliures, determinats per l’autoritat municipal. 
+
+2. El conductor de gossos potencialment perillosos ha de portar sempre la llicència de la tinença i/o conducció de gossos potencialment perillosos. 
+
+3. Els animals potencialment perillosos o de perillositat constatada han d’anar lligats i amb un collar amb una cadena o corretja no extensible de menys de 2 metres que no ocasioni lesions a l’animal, el corresponent morrió homologat i adequat a la seva raça o qualsevol altra mesura imposada per les autoritats
+
+<!-- pàgina 31 -->
+
+competents. Els menors d’edat no poden conduir-los ni es pot portar més d’un animal potencialment perillós per persona; així mateix han de portar la corresponent llicència administrativa de tinença i/o conducció de gossos potencialment perillosos. 
+
+4. Els propietaris o conductors d’animals estan obligats a respectar les indicacions dels rètols informatius col·locats en el municipi. 
+
+## **_Article 44è. Espais prohibits per rentar i abeurar els animals._** 
+
+Es prohibeix rentar o efectuar altres activitats d’higiene corporal als animals a la via pública i espais públics, fonts i estanys i a les lleres dels rius i que els animals beguin a les fonts públiques. 
+
+## **_Article 45è. Alimentació dels animals a la via pública_** 
+
+Es prohibeix donar aliments als animals en les vies públiques, espais públics o rius. En el cas dels animals salvatges urbans i gats comunitaris, la prohibició de donar aliments es fa extensiva també a les zones privades exteriors: portals, finestres, terrasses i balcons, a excepció de les persones autoritzades per l’Ajuntament en les colònies controlades amb l’objectiu d’evitar la proliferació d’animals incontrolats en el municipi i a excepció de la col·locació de menjadores per a ocells passeriformes. 
+
+## **_Article 46è. Recollida de les dejeccions_** 
+
+1. Els propietaris o conductors d’animals han d’adoptar mesures perquè no embrutin amb els excrements les vies i/o espais públics i per evitar les miccions en les façanes d’edificis i en el mobiliari urbà a excepció de l’específic per a aquesta finalitat. 
+
+2. Els propietaris o conductors d’animals estan obligats a recollir les deposicions immediatament, de forma higiènicament acceptable i netejar, si fos necessari, la part de la via, espai públic o mobiliari urbà que hagués resultat afectat. 
+
+3. Els excrements recollits s’han de dipositar en els contenidors de rebuig i papereres, utilitzant bosses o d’altres embolcalls. 
+
+4. En cas que es produeixi infracció d’aquesta norma, els agents de l’autoritat municipal podran requerir el propietari o el posseïdor de l’animal perquè netegi els elements afectats, sens perjudici de la imposició de la sanció corresponent.
+
+<!-- pàgina 32 -->
+
+## **Capítol III. Presència d’animals en establiments i transports públics** 
+
+## **_Article 47è. Establiments alimentaris_** 
+
+1. Queda prohibida l’entrada i permanència d’animals domèstics i anàlegs, excepte els gossos pigall i d’assistència i els d’utilitat pública, en les següents instal·lacions i establiments: 
+
+   - a. Locals destinats a fabricar, emmagatzemar, transportar, manipular o vendre aliments. 
+
+   - b. Locals d’espectacles públics, culturals, esportius o recreatius en el marc de la normativa que reguli aquests establiments. 
+
+   - c. Piscines públiques. 
+
+   - d. Altres establiments públics on la presència d’animals no estigui específicament autoritzada. 
+
+2. Els propietaris d’aquests locals han de senyalitzar, amb una placa indicadora de la prohibició, l’entrada. 
+
+## **_Article 48è. Establiments públics_** 
+
+1. Els propietaris d’establiments públics de tota mena, com hotels, pensions, restaurants, bars, bars restaurant i similars, segons el seu criteri, podran prohibir l’entrada i permanència d’animals en llurs establiments, llevat que es tracti de gossos pigall, d’assistència o d’utilitat pública. 
+
+2. Caldrà col·locar en l’entrada de l’establiment i en un lloc ben visible una placa indicadora de la prohibició. 
+
+3. Tot i comptant amb l’autorització, s’exigirà que vagin subjectes amb corretja o cadena i els gossos potencialment perillosos, amb el morrió col·locat. 
+
+## **_Article 49è. Transports públics_** 
+
+1. Es podran traslladar animals en transports públics a l’interior de cistelles de transport, o altres mitjans homologats per aquest ús, en les condicions d’higiene i seguretat oportunes i amb la documentació corresponent. També d’acord amb les disposicions vigents del servei de transports i de les autoritats competents. 
+
+2. Els gossos pigall, els d’assistència i els declarats d’utilitat pública podran circular lliurement en els transports públics urbans, sempre que vagin acompanyats
+
+<!-- pàgina 33 -->
+
+pel seu amo o agent de seguretat i gaudeixin de les condicions higienicosanitàries i de seguretat que preveuen les ordenances. 
+
+3. La circulació i conducció d’animals i vehicles de tracció animal a la via pública s’ha d’ajustar a allò que disposa la legislació sectorial vigent. 
+
+## **TÍTOL V. COLÒNIES FELINES** 
+
+## **_Article 50è. Obligacions dels ciutadans_** 
+
+1. Respectar la integritat, seguretat i qualitat de vida dels gats comunitaris, així com les instal·lacions d’aliment i refugi pròpies del programa de gestió de gats comunitaris del municipi. 
+
+2. Les persones titulars i responsables de gossos hauran d’adoptar les mesures per evitar que la presència d’aquests pugui alterar o posar en risc la integritat de les colònies felines, els gats comunitaris i els recursos destinats a aquests. 
+
+## **_Article 51è. Prohibicions_** 
+
+1. Sacrifici o eutanàsia de gats comunitaris tret d’aquells que presentin desordres que comprometin la salut del gat a llarg termini. L’eutanàsia serà certificada i realitzada per un professional veterinari. 
+
+2. Confinament de gats no socialitzats amb l’ésser humà en centres de protecció animal, residències o similars, tret d’en els processos d’intervenció d’animals de la colònia pel seu tractament o reubicació. 
+
+3. L’abandonament de gats a les colònies, sigui quina sigui la seva procedència 
+
+4. L’alliberament de gats en colònies diferents a la pròpia d’origen. 
+
+5. L’aprofitament cinegètic dels gats. 
+
+6. La retirada de gats comunitaris de la seva colònia tret dels supòsits contemplats en la Llei 7/2023 de 28 de març de Protecció dels drets i el benestar dels animals. 
+
+7. Alimentar gats comunitaris sense autorització de l’Ajuntament. 
+
+8. Maltractar, atacar, matar, o enverinar els gats comunitaris. 
+
+9. Dificultar les tasques de captura, per esterilitzar els gats comunitaris. 
+
+10. Dur els gossos deslligats prop de les zones on es troben les colònies felines. 
+
+11. Col·locar objectes o estructures a les colònies felines, sense autorització prèvia de l’ajuntament.
+
+<!-- pàgina 34 -->
+
+## **Capítol I. Cuidadors de colònia felina** 
+
+## **_Article 52è. Drets (Segons la Llei 45/2015 de 14 d’octubre sobre Voluntariat)_** 
+
+1. Rebre informació, formació, orientació i recolzament en relació a la tasca encomanada. 
+
+2. Rebre el material necessari per dur a terme les tasques que se’ls assigna. (Sota conveni de col·laboració amb l’Ajuntament) 
+
+3. Disposar d’una acreditació identificativa com a cuidador/a de colònia felina. 
+
+## **_Article 53è. Compromisos_** 
+
+1. Signar un full de compromís, i per tant, complir els seus compromisos com a persona cuidadora. 
+
+2. Participar de la formació que els faci l’Ajuntament. 
+
+3. Signar una declaració responsable que acrediti estar exempt d’antecedents penals per delictes relacionats amb animals. 
+
+4. Avisar si no pot realitzar les seves tasques. 
+
+5. Seguir les instruccions del programa de gestió de colònies felines municipal. 
+
+6. Respectar i tenir cura del material que l’Ajuntament els proporcioni. 
+
+7. Proporcionar la informació que l’Ajuntament li requereixi sobre la colònia amb la qual col·labori. 
+
+8. Realitzar captura ètica dels exemplars. 
+
+9. Realitzar bones pràctiques higènicosanitàries. 
+
+10. Informar immediatament l’Ajuntament en cas de possibles incidències, i/o detectar un nou individu en una colònia. 
+
+11. Mantenir una actitud correcta i respectuosa amb la ciutadania, entitats col·laboradores i l’ens local 
+
+12. Comunicar el cessament de la col·laboració amb l’Ajuntament com a mínim amb 15 dies d’anticipació.
+
+<!-- pàgina 35 -->
+
+## **Capítol II. Entitat local** 
+
+## **_Article 54è. Drets_** 
+
+1. Aprovar, denegar o retirar el nomenament de persones com a voluntàries cuidadores de les colònies. 
+
+2. Modificar els protocols i pla de gestió de colònies felines. 
+
+## **_Article 55è. Compromisos_** 
+
+1. Registre formal de colònies i cuidadors/es. 
+
+2. Rebre i resoldre les sol·licituds d’alta de colònies i cuidadors/es. 
+
+3. Realitzar formació a les persones cuidadores i altres agents implicats en la gestió de les colònies felines. 
+
+4. Lliurar el material necessari per poder dur a terme les tasques dels cuidador/es. 
+
+5. Els que estableix la llei 7/2023 de28 de març de protecció dels drets i el benestar dels animals. 
+
+6. Elaboració i manteniment del cens de colònies felines. 
+
+7. Coordinació de les accions de control de població . 
+
+8. Contractació de serveis veterinaris per esterilització, cures i altres intervencions. 
+
+9. Mediació de conflictes. 
+
+10. Vetllar pel compliment del pla de gestió municipal de colònies felines. 
+
+11. Dotar les persones cuidadores d’identificació. 
+
+12. Dur a terme campanyes de conscienciació ciutadana. 
+
+## **TÍTOL VI. VENDA, CESIÓ I ADOPCIÓ D’ANIMALS DE COMPANYIA** 
+
+## **Capítol I: Venda d’animals de companyia** 
+
+## **_Article 56è. Establiments de venda d’animals de companyia_** 
+
+1. La venda de gossos, gats, i fures, es podrà realitzar únicament a través de la persona criadora registrada, sense la intervenció d’intermediaris. 
+
+2. Es prohibeix la venda d’animals de companyia per internet.
+
+<!-- pàgina 36 -->
+
+## **_Article 57è. Condicions de l’establiment de venda_** 
+
+1. Els establiments de venda hauran de disposar de separacions físiques entre les zones de pas i les instal·lacions d’allotjament dels animals, de manera que restringeixi al públic l’accés a aquests, amb els quals tindran contacte únicament sota supervisió del personal de l’establiment. 
+
+## **_Article 58è. Condicions de venda_** 
+
+1. La persona responsable de l’activitat de venda d’animals de companyia haurà d’entregar els animals en bon estat sanitari i amb els tractaments obligatoris per edat i espècie, sens prejudici  de la seva obligació de respondre pels defectes ocults de l’animal, ens els termes establerts al articles 1484 i següents del Codi Civil espanyol. 
+
+2. La venda de qualsevol animal de companyia haurà de de generar un contracte escrit de compravenda, que haurà de contenir les clàusules mínimes establertes per reglament. 
+
+3. No es permetrà la venda de gossos, gats i fures de menys de 8 setmanes d’edat. 
+
+4. Amb caràcter previ a la venda d’un animal, la persona responsable de la venda haurà d’informar per escrit a la persona que el rep de totes les característiques fonamentals de l’animal transmès: origen de l’animal, inclòs el nombre i número de registre del criador, raça, sexe, edat, les seves característiques i necessitats per la cura i el maneig, inclosa l’atenció veterinària, així com les responsabilitats que adquireix el comprador/a. El venedor/a haurà de conservar durant mínim tres anys la documentació que permet acreditar  que s’ha dut a terme aquesta comunicació. 
+
+## **Capítol II: Adopció i cessió d’animals de companyia** 
+
+## **_Article 59è. Establiments d’adopció_** 
+
+1. L’entrega en adopció d’animals de companyia només pot ser realitzat per centres públics de protecció animal o entitats de protecció animal registrades. 
+
+2. En aquells supòsits en els quals l’adopció es realitzi amb intermediació d’un establiment comercial, no es permetrà la permanència i pernoctació dels animals a les seves instal·lacions. 
+
+3. En el cas que una entitat de protecció animal mantingui un acord de col·laboració amb una botiga d’animals per a l’allotjament i exposició d’animals de companyia en adopció, podran mantenir-se allotjats permanentment a les instal·lacions amb les condicions que estableix la legislació:
+
+<!-- pàgina 37 -->
+
+a. Les instal·lacions on s’allotgin deuen ser exclusives per animals en adopció, dotades de senyalització que ho especifiqui clarament, en una estància separada de la zona de venda de productes i compleixi les condicions mínimes que es determinen en la normativa de nuclis zoològics d’animals de companyia. 
+
+b. L’adopció es tramitarà per part de l’entitat de protecció animal i sota la seva responsabilitat, sens prejudici de que la botiga pugui col·laborar en el procés d’informació i intercanvi d’informació entre l’entitat i l’adoptant. 
+
+c. La botiga no podrà rebre cap compensació econòmica  ni per l’estada ni per l’adopció dels animals. 
+
+## **_Article 60è. Condicions d’adopció_** 
+
+L’adopció d’un animal haurà de generar un contracte d’adopció que ha de contenir les clàusules establertes per reglament. 
+
+## **_Article 61è. Condicions de cessió_** 
+
+1. La cessió gratuïta de qualsevol animal de companyia ha d’anar acompanyada d’un contracte de cessió on es declari aquesta condició. 
+
+2. No es permetrà la venda de gossos, gats i fures de menys de 8 setmanes d’edat. 
+
+## **TÍTOL VII. RÈGIM SANCIONADOR** 
+
+## **Capítol I. Classificació i tipificació** 
+
+## **_Article 62è. Infraccions. Competència sancionadora._** 
+
+1. Les infraccions es classifiquen en lleus, greus i molt greus. 
+
+2. Són infraccions en matèria de protecció, control i tinença d’animals les tipificades com a lleus, greus i molt greus al Decret legislatiu 2/2008, de 15 d'abril, pel qual s'aprova el Text refós de la Llei de protecció dels animals, a la Llei 10/1999, de 30 de juliol, sobre la tinença de gossos potencialment perillosos, i la llei 7/2023 de protecció dels drets i el benestar dels animals, així com les disposicions amb rang de llei que substitueixin o modifiquin les anteriors. 
+
+3. Competència sancionadora. Correspon a l’Alcaldia la resolució dels expedients sancionadors per infraccions lleus, greus i molt greus d’aquesta ordenança, excepte per les infraccions tipificades de greus i molt greus relacionades amb la tinença de gossos potencialment perillosos en les que la  competència correspon al Ple municipal.
+
+<!-- pàgina 38 -->
+
+4. Correspon també a l’Alcaldia la resolució dels expedients sancionadors per infraccions lleus derivades de l’aplicació del Decret Legislatiu 2/2008, pel que s’aprova el text refós de la Llei de protecció dels animals i la llei 7/2023 de protecció dels drets i el benestar dels animals, sense perjudici de l’actualització normativa que es pugui produir en aquesta matèria. 
+
+## **_Article 63è. Infraccions lleus_** 
+
+A més de les infraccions tipificades en la legislació esmentada a l’article anterior, són faltes lleus per infracció d’aquesta ordenança, les següents: 
+
+1. Maltractar o agredir físicament els animals, si no els produeix resultats lesius. 
+
+2. Mantenir els animals sense l’alimentació necessària o en instal·lacions inadequades des del punt de vista higienicosanitari, de benestar animal o de seguretat, si no els comporta un risc greu. 
+
+3. No evitar la fugida d’animals. 
+
+4. Mantenir els animals lligats durant la major part del temps o limitar-los, de forma duradora, el moviment necessari. 
+
+5. No donar als animals l’atenció veterinària necessària per garantir-ne la salut, si això no els causa perjudicis greus. 
+
+6. Fer exhibició ambulant d’animals com a reclam. 
+
+7. Vendre animals a menors de 16 anys o a persones incapacitades sense l’autorització pertinent. 
+
+8. Fer donació d’un animal com a premi o recompensa. 
+
+9. Comerciar amb animals fora dels establiments de cria autoritzats. 
+
+10. Transportar animals amb vulneració dels requisits establerts per la Llei de protecció dels animals o per aquesta ordenança. 
+
+11. Vendre o transmetre animals de companyia sense identificar o censar en la forma i procediment establert per l’Ajuntament. 
+
+12. Molestar, capturar, alimentar (tret dels casos permesos) o comercialitzar els animals salvatges urbans, llevat dels controls de poblacions d’animals, sempre que no estigui tipificat com a infracció greu o molt greu. 
+
+13. Pertorbar la vida dels veïns, amb crits, cants, sons o altres sorolls produïts pels animals. 
+
+14. Alimentar qualsevol tipus d’animal a les vies o espais públics. 
+
+15. Alimentar animals salvatges urbans o gats comunitaris, excepte per part de les persones autoritzades per l’Ajuntament.
+
+<!-- pàgina 39 -->
+
+16. La circulació dels animals en espais o vies públiques sense corretja o cadena i collar o qualsevol altre mètode de subjecció adient. 
+
+17. No recollir els excrements dels gossos de les vies o espais públics, dipositar les defecacions dels animals fora dels llocs destinats a tal fi o deixar-los orinar (sense diluir les miccions de la orina amb aigua) en les façanes d’edificis i/o mobiliari urbà. 
+
+18. Portar els animals de companyia a la via pública o als espais públics sense una placa identificativa o un altre sistema al collar, on consti el nom de l’animal i les dades del propietari o posseïdor i, en el cas dels gossos, la placa del cens de l’Ajuntament. 
+
+19. No respectar les indicacions contingudes en els rètols informatius col·locats en el municipi. 
+
+20. Caçar, capturar o pescar, excepte en els llocs autoritzats i persones expressament 
+
+autoritzades. 
+
+21. Tenir animals sense l’autorització municipal quan sigui obligatòria. 
+
+22. Tenir gossos potencialment perillosos a les vies o als espais públics sense que la persona que el condueixi i controli dugui la llicència municipal per a la tinença i/o conducció de gossos considerats potencialment perillosos i la certificació acreditativa de la inscripció registral. 
+
+23. Conduir gossos potencialment perillosos a les vies o espais públics els menors de divuit anys. 
+
+24. Conduir més d’un gos potencialment perillós per persona a les vies o espais públics. 
+
+25. Conduir gossos potencialment perillosos a les vies o espais públics amb una corretja o cadena extensible o de longitud superior a 2 metres. 
+
+26. Permetre l’entrada d’animals als establiments de concurrència pública quan estigui prohibit per la normativa. 
+
+27. La presència d’animals a les piscines públiques llevat dels gossos pigall o dels de seguretat. 
+
+28. No comunicar la desaparició o pèrdua d’un animal, en el termini de 48 hores. 
+
+29. Tenir en possessió un animal de companyia no inscrit al registre censal municipal dels animals de companyia. 
+
+31. No comunicar a l’Ajuntament, en el termini d’un mes, la baixa per mort, pèrdua, cessió, canvi de residència de l’animal i/o del propietari i altres, a l’efecte de la seva regularització en el cens municipal d’animals de companyia.
+
+<!-- pàgina 40 -->
+
+32. Incomplir les obligacions d’identificació dels animals de companyia mitjançant microxip. 
+
+33. No renovar la llicència de conducció de gossos perillosos. 
+
+34. Incomplir qualsevol de les obligacions sobre gossos potencialment perillosos previstes en aquesta ordenança. 
+
+35. Qualsevol altra infracció del Decret de protecció dels animals i de la normativa que la desenvolupi que no hagi estat tipificada de greu o molt greu. 
+
+36. Rentar els animals o efectuar d’altres activitats d’higiene corporal als animals a la via pública, fonts, estanys o lleres dels rius 
+
+37. Dificultar les tasques de captura, per esterilitzar els gats comunitaris. 
+
+38. Dur els gossos deslligats prop de les zones on es troben les colònies de gats comunitaris. 
+
+39. Col·locar objectes o estructures a les colònies felines, sense autorització prèvia de l’ajuntament. 
+
+40. No senyalitzar les instal·lacions que alberguin gossos potencialment perillosos. 
+
+41. Posseir un gat domèstic sense esterilitzar, tret que encara no tingui 6 mesos d’edat, o bé que estigui inscrit al registre com a reproductor, o a nom d’un criador registrat al Registre de Criadors d’Animals de Companyia. 
+
+42. Tota conducta que per acció o omissió, i sense provocar danys físics ni alteracions al comportament de l’animal, comportin la inobservança de prohibicions, obligacions o cura establertes legalment, o les derivades de l’incompliment de responsabilitats administratives per part del titular o responsable de l’animal. 
+
+## **_Article 64è. Infraccions greus_** 
+
+Són infraccions greus les següents: 
+
+1. No comunicar ni complir les obligacions derivades de la lesió o mossegada d’un animal. 
+
+2. La presència d’animals en els locals destinats a la fabricació, emmagatzematge, transport, manipulació o venda d’aliments, llevat dels gossos pigall o dels de seguretat. 
+
+3. Conduir un gos potencialment perillós a les vies públiques, a les parts comunes dels immobles col·lectius i als llocs i als espais públics en general,  sense morrió o sense estar subjecte a una cadena. 
+
+4. El sacrifici domèstic privat d’animals per a autoconsum excepte aviram i conills.
+
+<!-- pàgina 41 -->
+
+5. Reincidir en la comissió d’infraccions lleus durant l’últim any. 
+
+6. Oposar resistència a la funció inspectora o posar entrebancs a la inspecció d’instal·lacions que allotgin animals. 
+
+7. No vacunar els animals domèstics de companyia o no aplicar-los els tractaments obligatoris. 
+
+8. No donar als animals l’atenció veterinària necessària per garantir-ne la salut. 9. Mantenir als animals sense l’alimentació necessària o en instal·lacions inadequades des del punt de vista higienicosanitari, de benestar o de seguretat, si els comporta risc greu per a la salut. 
+
+10. Tota conducta que per acció o omissió comportin l’incompliment de prohibicions, obligacions o cura establertes legalment, i que provoquin patiment o danys físics a l’animal, sempre que no els causi la mort o danys irreparables. 
+
+11. No complir les mesures de seguretat establertes per a les instal·lacions que alberguin gossos potencialment perillosos. 
+
+12. No contractar l’assegurança de responsabilitat civil exigible als propietaris de gossos. 
+
+13. Incomplir les obligacions d’identificació o d’inscripció al cens municipal d’un gos potencialment perillós. 
+
+## **_Article 65è. Infraccions molt greus_** 
+
+Són infraccions molt greus les següents: 
+
+1. Tenir gossos potencialment perillosos sense disposar de la llicència administrativa per a la tinença i conducció de gossos considerats potencialment perillosos. 
+
+2. Vendre o transmetre un gos potencialment perillós a qui no tingui llicència. 
+
+3. Utilitzar animals salvatges en captivitat en circs. 
+
+4. Reincidir en la comissió d’infraccions greus durant l’últim any. 
+
+5. Maltractar o agredir físicament els animals, si els comporta conseqüències molt greus per la salut. 
+
+6. Sacrificar animals de companyia fora dels casos esmentats al Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el Text refós de la Llei de protecció d’animals, i a la llei 7/2023 de 28 de març, de protecció dels drets i el benestar dels animals. 
+
+7. Abandonar animals si s’ha fet en unes circumstàncies que els puguin comportar danys greus.
+
+<!-- pàgina 42 -->
+
+8. Capturar gossos, gats o fures ensalvatgits mitjançant l’ús d’armes de foc sense l’autorització corresponent del departament competent en matèria de medi ambient. 
+
+9. Esterilitzar animals, practicar mutilacions a animals o sacrificar animals sense control veterinari o en contra de les condicions i requisits establerts pel Decret legislatiu 2/2008, de 15 d’abril, pel qual s’aprova el Text refós de la Llei de protecció d’animals, i per la llei 7/2023 de protecció dels drets i el benestar dels animals. 
+
+10. Mantenir als animals sense l’alimentació necessària o en instal·lacions inadequades des del punt de vista higienicosanitari i de benestar, si els perjudicis de l’animal són molt greus. 
+
+11. Ensinistrament o ús d’animals per a baralles amb altres animals o persones 
+
+12. L’ús d’animals de companyia pel consum humà. 
+
+13. La retirada, reubicació, o desplaçament de gats comunitaris en situacions diferents a les permeses per la Llei de protecció dels drets i benestar dels animals. 
+
+14. L’incompliment de les obligacions i prohibicions exigides per normativa quan aquest tingui com a conseqüència  la mort de l’animal, sempre que no sigui constitutiu de delicte. 
+
+15. Deixar solt o abandonar un animal potencialment perillós o no haver adoptat les mesures necessàries per evitar que s’escapi o perdi, la qual cosa succeeix quan l’animal no va acompanyat de cap persona amb independència que dugui o no identificació. 
+
+## **Capítol II. Sancions** 
+
+## **_Article 66è. Tipus de sancions_** 
+
+Les sancions a imposar per infraccions comeses contra aquesta ordenança són les següents: 
+
+1. Multa. 
+
+2. Comís dels animals objecte de la infracció. 
+
+3. Clausura temporal, total o parcial, de les instal·lacions o locals. 
+
+4. Execució de treballs comunitaris o familiars que aportin la consciència que ha faltat en cometre la infracció. 
+
+La imposició de la multa pot comportar el comís dels animals objecte de la infracció, sens perjudici de l'aplicació del comís preventiu que es pot determinar a
+
+<!-- pàgina 43 -->
+
+criteri de l'autoritat actuant en el moment d'estendre l'acta d'inspecció o interposar la denúncia. 
+
+La imposició de la multa també comporta, en tots els casos, el comís dels arts de caça o captura i dels instruments amb què s'ha dut a terme, els quals poden de ser retornats a la persona propietària un cop abonada la sanció, llevat que es tracti d'arts de caça o captura prohibits. 
+
+La comissió d’infraccions molt greus o la reiteració en les infraccions greus pot comportar el tancament temporal de les instal·lacions, els locals o els establiments respectius, i també la inhabilitació per a la tinença d'animals per un període de dos mesos a cinc anys. 
+
+En el cas de comissió, per primer cop, d'infraccions de caràcter lleu, es poden dur a terme actuacions d'educació ambiental, de prestació de serveis de caràcter cívic en benefici de la comunitat relacionades amb la protecció dels animals, o d'advertiment, sense que calgui iniciar un procediment sancionador. 
+
+## **_Article 67è. Imports de les sancions_** 
+
+La quantitat de la multa és, com a mínim, de 300 € i un màxim de 45.000€. 
+
+1. Les infraccions lleus són sancionades amb una multa de 300€ fins a 3.000 € 
+
+2. Les greus són sancionades amb una multa de 3.001 € fins a 9.000 €. 
+
+3. Les molt greus són sancionades amb una multa de 9.001€ a 45.000 € 
+
+## **_Article 68è. Criteris determinants de la quantia_** 
+
+En la imposició de les sancions s'han de tenir en compte, per graduar la quantia de les multes i la imposició de les sancions accessòries, els criteris següents: 
+
+1. La transcendència social i el perjudici causat per la infracció comesa. 
+
+2. L'ànim de lucre il·lícit i la quantia del benefici obtingut en la comissió de la infracció. 
+
+3. La reiteració o la reincidència en la comissió d'infraccions. 
+
+4. La irreparabilitat dels danys causats al medi ambient o l'elevat cost de reparació. 
+
+5. El grau d'intencionalitat en la comissió de la infracció. 
+
+6. El fet que hi hagi requeriment previ. 
+
+7. El risc per a la salut i la seguretat de les persones.
+
+<!-- pàgina 44 -->
+
+Hi ha reincidència , per la comissió en el termini d’un any de més d’una infracció de la mateixa naturalesa, quan així hagi estat declarat per resolució ferma. 
+
+Les denúncies amb consideració de caràcter obligatori se sancionaran amb la multa màxima que es recull en l’annex I (quadre d’infraccions i sancions de caràcter obligatori). 
+
+## **_Article 69è. Mesures derivades de l’incompliment de les obligacions_** 
+
+L’incompliment de les obligacions contingudes en els apartats anteriors i, essencialment, quan hi hagi risc per a la seguretat o la salut de les persones o generin molèsties als veïns (sorolls, agressivitat, males condicions higièniques...), l’Administració municipal podrà requerir els propietaris o posseïdors dels animals perquè solucionin el problema i podrà sancionar-los. 
+
+La inobservança dels requeriments efectuats i el fet de no disposar de les autoritzacions pertinents pot derivar en mesures provisionals o definitives de limitació de la tinença: comissar temporalment l’animal fins al compliment de les obligacions i/o requeriments o comissar-lo definitivament, sense dret a indemnització, i traslladar l’animal a un establiment adequat o a les caneres municipals i adoptar qualsevol altra mesura addicional que es consideri necessària. 
+
+## **_Article 70è. Comís d'animals_** 
+
+L’autoritat municipal pot comissar de manera immediata els animals, sempre que hi hagi indicis racionals d'infracció de les disposicions d'aquesta ordenança o de les normatives sectorials. 
+
+El comís es podrà practicar en el mateix domicili, prèvia valoració dels criteris de salubritat, seguretat i convivència que els serveis tècnics municipals han de justificar. 
+
+Quan fineixin les circumstàncies que han determinat el comís, en cas que la persona sigui sancionada, s'ha de determinar la destinació de l'animal. 
+
+Les despeses ocasionades pel comís i les actuacions que hi estiguin relacionades van a compte de la persona causant de les circumstàncies que l'han determinat. 
+
+## **Capítol III. Responsabilitats** 
+
+## **_Article 71è. Responsabilitat de les infraccions_** 
+
+Són responsables de les infraccions administratives les persones físiques que les cometin a títol d’autors i coautors, i es podrà estendre a aquelles persones físiques
+
+<!-- pàgina 45 -->
+
+o jurídiques a qui per Llei s’atribueixi el deure de preveure la infracció administrativa comesa per uns altres. 
+
+De les infraccions relatives a actes sotmesos a llicència o autorització administrativa perceptiva que es produeixin sense la seva prèvia obtenció o amb incompliment de les seves condicions, en seran responsables les persones físiques o jurídiques que siguin titulars de la llicència, i si no n’hi hagués, la persona física o jurídica sota la dependència de la qual actués l’autor material de la infracció. 
+
+Si no és possible determinar el grau de participació de les diferents persones físiques o jurídiques que han intervingut en la comissió de la infracció, la responsabilitat és solidària. 
+
+Aquesta regulació s’entén sens perjudici de la corresponent responsabilitat civil i penal que pugui derivar de la comissió de la infracció. 
+
+## **Capítol IV. Funció inspectora** 
+
+## **_Article 72è. Funció inspectora de les activitats que regula aquesta ordenança_** 
+
+Totes les activitats regulades en aquesta ordenança queden subjectes a l’acció inspectora de l’Ajuntament, la qual es podrà dur a terme en qualsevol moment, sens perjudici de les accions específiques de control de les activitats i de revisió de les autoritzacions i de les llicències municipals. 
+
+Els propietaris o posseïdors d’aquests animals han de facilitar l’accés als agents de l’autoritat i als funcionaris municipals que desenvolupin tasques d’inspecció en matèria de salut pública així com als serveis sanitaris municipals per realitzar la inspecció i determinació de les circumstàncies dels articles anteriors i sol·licitar el permís municipal, si escau, i han d’aplicar les mesures higienicosanitàries que l’autoritat municipal decideixi. 
+
+## **Capítol V. Procediment sancionador** 
+
+## **_Article 73è. Principis del procediment sancionador_** 
+
+El procediment sancionador s’ajustarà als principis de la potestat sancionadora continguda en la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic als seus articles 25 i següents,  que els òrgans de l’Administració de la Generalitat han d’aplicar d’acord amb la normativa de l’Estat, i en especial a la regularització que es determinarà a continuació.
+
+<!-- pàgina 46 -->
+
+## **_Article 74è. Caducitat_** 
+
+Si no recau resolució sancionadora expressa en el termini de 6 mesos des de l’inici del procediment, aquest caducarà i s’arxivaran les actuacions, a sol·licitud de qualsevol interessat o d’ofici per l’òrgan competent per dictar la resolució. Quan la paralització del procediment es produeix a causa del coneixement dels fets per la jurisdicció penal i quan hi ha intervingut una altra autoritat competent per imposar la sanció de multa i que hagi de traslladar-se l’expedient per substanciar qualsevol altra actuació, el termini de caducitat se suspendrà i es reprendrà pel temps que resti fins a 6 mesos, una vegada hagi adquirit fermesa la resolució judicial o administrativa corresponent. 
+
+La interrupció de la caducitat es computarà des que es notifiqui la resolució a l’interessat i es reprendrà quan la resolució sigui ferma, ja sigui perquè la consenti l’interessat o perquè es resolgui el recurs interposat. 
+
+## **_Article 75è. Prescripció_** 
+
+El termini de prescripció de les infraccions és el següent: 
+
+- Les infraccions molt greus, 3 anys. 
+
+- Les infraccions greus, 2 anys 
+
+- Les infraccions lleus, 6 mesos. 
+
+El termini de prescripció es compta a partir del dia en què els fets s’han comès. La prescripció s’interromp per qualsevol actuació administrativa de la qual tingui coneixement el denunciat o estigui encaminada a esbrinar la seva identitat o domicili i es practiquin les actuacions amb projecció externa a la dependència en què s’origini. 
+
+La prescripció es reprèn si el procediment es paralitza durant més d’un mes per causes imputables al denunciat. 
+
+## **_Disposició transitòria_** 
+
+Els propietaris o posseïdors d’animals de companyia i d’animals potencialment perillosos que a l’entrada en vigència d’aquesta ordenança no estiguin inscrits en el cens municipal ni disposin de llicència municipal específica, hauran de formalitzarne la inscripció i tramitar la llicència corresponent en un termini de tres mesos a partir de l’entrada en vigor d’aquesta ordenança. 
+
+## **_Disposició derogatòria_** 
+
+Resten derogades totes les disposicions municipals d’igual o inferior rang, en allò que contradiguin o resultin incompatibles amb aquesta ordenança.
+
+<!-- pàgina 47 -->
+
+## **_Disposicions finals_** 
+
+Primera. L’import de les sancions establertes en l’article 67è. i en l’annex I d’aquesta ordenança, s’actualitzarà anualment en funció de l’índex de preus de consum publicat per l’Institut Català d’Estadística, prèvia aprovació pels òrgans de govern competents de l’Ajuntament de Riells i Viabrea. 
+
+Segona. Aquesta ordenança entrarà en vigor quinze dies després de la seva publicació en el Butlletí Oficial de la Província.
+

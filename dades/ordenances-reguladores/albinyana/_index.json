@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/albinyana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 69,
   "amb_text": 66,
   "sense_document": 1,
-  "sense_text": 1,
+  "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 199,
+  "errors": 2,
+  "pagines": 198,
   "ocr": 1
  },
  "documents": [
@@ -1114,19 +1114,19 @@
    "titol": "Reglament que regula el subministrament d'aigua — Aprovació inicial (BOPT 171)",
    "data": "2008-07-23",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080723/BOPT_20080723_007_007.pdf&cb953e6cb5b68bd03a35499f3214ffab4680fa14b7ac41969aab8dd51083b04a",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2008_07_20080723_BOPT_20080723_007_007.pdf",
-   "fitxer": "documents/OR-2008-0c2be6.md",
-   "pagines": 1,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
    "paraules": 0,
-   "sha256": "af7c49a69657b52e",
-   "extraccio": "text-natiu",
-   "estat": "sense-text",
-   "error": "El document no te text llegible ni per OCR.",
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080723/BOPT_20080723_007_007.pdf&cb953e6cb5b68bd03a35499f3214ffab4680fa14b7ac41969aab8dd51083b04a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 0,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/308821"
+   "fitxa": null
   },
   {
    "id": "OR-2007-d7e97d",

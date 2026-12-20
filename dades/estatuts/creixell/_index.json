@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "43050",
+  "nom": "Creixell",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://www.creixell.cat",
+  "slug_portal": "creixell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/creixell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2012-ea4209",
+   "titol": "Estatuts de l'Associació de Comerç, Turisme i Serveis de Creixell",
+   "data": "2012-03-16",
+   "url": "https://cido.diba.cat/normativa_local/402794",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2003-b3eaa5",
+   "titol": "Estatuts del Patronat Municipal de Turisme i Comerç",
+   "data": "2003-05-29",
+   "url": "https://cido.diba.cat/normativa_local/71372",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

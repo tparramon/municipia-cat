@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08029",
+  "nom": "Cabrera de Mar",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.cabrerademar.cat",
+  "slug_portal": "cabrerademar"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/cabrerademar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 35,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2017-41cb85",
+   "titol": "Ajuntament de Cabrera de Mar, personal funcionari",
+   "data": "2017-09-14",
+   "url": "https://cido.diba.cat/convenis_collectius/1480091",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/062014000483.pdf&1&1b7fe5c8c850a303afed9885a43b71e1e5fa27a976a3a1176b2a1109bd2d717a",
+   "fitxer": "documents/CV-2017-41cb85.md",
+   "pagines": 18,
+   "paraules": 11251,
+   "sha256": "6534803fd944d012",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2017-2499d5",
+   "titol": "Ajuntament de Cabrera de Mar, personal laboral",
+   "data": "2017-09-13",
+   "url": "https://cido.diba.cat/convenis_collectius/6454572",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/062016000219.pdf&1&1b7fe5c8c850a303afed9885a43b71e1e5fa27a976a3a1176b2a1109bd2d717a",
+   "fitxer": "documents/CV-2017-2499d5.md",
+   "pagines": 17,
+   "paraules": 10463,
+   "sha256": "02286fbb08fc2f5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

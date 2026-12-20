@@ -1,0 +1,57 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--160589"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43140"
+titol: "EXTRACTE ACTA JUNTA DE GOVERN DE DATA 6.03.2025 SESSIÓ 9"
+url: "https://santaoliva.eadministracio.cat/preview-document/05f859fa-e2ef-4f79-acbd-c8a7ca57d6d6"
+pdf: "https://santaoliva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhVVcHBRvXDzuIxrQ90MJzV5gy3Jjnp4q7A2CuyfSbsJaavHS70-xfs3MD5jSnCdAWxBcahb6P1Bdm4H3A-xDMyzUp0eyNgxl5RubF1XlR7zE8Rhi68oI2i7xpOdXSrDy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 402
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Santa Oliva** 
+
+## **CERTIFICAT** 
+
+|Expedient núm.|Òrgan col·legiat|
+|---|---|
+|496/2025 - JGL/2025/9|La junta de govern local|
+
+
+|ALBA ESTÉVEZ LÓPEZ, en qualitat de Secretaria d’aquest òrgan, CERTIFICO:|
+|---|
+|Que en la sessió celebrada 6 de març de 2025 s’adoptaren els acords següents:|
+|APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR, DE DATA 27/02/2025|
+|EXP. NÚM.: 308/2025 CESSIÓ D’ÚS PRIVATIU DEL LOCAL CULTURAL I LA<br>PLAÇA EUROPA EN DATES VARIES - ASSOCIACIÓ VERGE DEL REMEI GENT<br>GRAN SANTA OLIVA.|
+|EXP. NÚM.: 399/2025 CESSIÓ D’ÚS PRIVATIU DEL MONESTIR ELS DIES<br>07/03/2025 I 19/03/2025 PER REALITZACIÓ DE XERRADES - ASSOCIACIÓ<br>CLUB DE LECTURA DE SANTA OLIVA.|
+|EXP. NÚM.: 497/2025 CESSIÓ D’ÚS PRIVATIU DE LES SALES DEL CENTRE<br>CÍVIC DE LES PEDRERES PER NOVA D’ACTIVITATS – COSTURA.|
+|EXP. NÚM.: 531/2025 SOL·LICITUD LLICÈNCIA OCUPACIÓ VIA PÚBLICA PER<br>INSTAL·LACIÓ PARADA VENTA ROSES FATIMA JORGE SALAZAR.|
+|EXP. NÚM.: 452/2025 SOL·LICITUD LLICÈNCIA OCUPACIÓ VIA PÚBLICA PER<br>INSTAL·LAR FOOD TRUCK EL 08/03/25 CARNAVAL.|
+|EXP. NÚM.: 306/2025 SOL·LICITUD LLICÈNCIA OCUPACIÓ VIA PÚBLICA PER<br>INSTAL·LACIÓ DE FOOD TRUCK CARNAVAL 08.03.2025. SANDRA DE LOS<br>SANTOS NAVARRO.|
+|EXP. NÚM.: 145/2025 SOL·LICITUD LLICÈNCIA PER INSTAL·LACIÓ DE FOOD<br>TRUCK A PL. EUROPA PEL 08/03/2025 CARNAVAL. MATILDE SOUTO SOLER.|
+|EXP. NÚM.: 2697/2024 SOL·LICITUD DE LLICÈNCIA D'OCUPACIÓ DE VIA<br>PÚBLICA PER INSTAL·LACIÓ DE XURRERIA EL 08/09/2025 (CARNAVAL).<br>DAVID MORALES.|
+|EXP. NÚM.: 2570/23 APROVACIÓ DE LA JUSTIFICACIÓ DE LA SUBVENCIÓ<br>NOMINAL DIRECTA CONCEDIDA A L’ASSOCIACIÓ PER LA DIFUSIÓ DE LA<br>HISTÒRIA DE SANTA OLIVA (ADHSO), ANUALITAT 2024.|
+|EXP. NÚM.: 282/2025 CARNAVAL 2025. CONTRACTACIÓ ARTÍSTICA DEL<br>GRUP «DECANTERA RUMBA» ALEX MORALES GRAU I KEVIN MORALES<br>GRAU.|
+|EXP. NÚM.: 246/2025 CARNAVAL 2025. CONTRACTE MENOR SERVEI<br>ARTÍSTIC ACTUACIÓ DJ «ROCK&BOLO» EL 08/03/2025.|
+
+
+**Ajuntament de Santa Oliva** C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Santa Oliva** 
+
+EXP. NÚM.: 410/2025 APROVACIÓ PADRÓNS TRIBUTARIS DE LA TAXA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DELS RESIDUS MUNICIPALS - EXERCICI 2025. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de Santa Oliva** 
+
+C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+

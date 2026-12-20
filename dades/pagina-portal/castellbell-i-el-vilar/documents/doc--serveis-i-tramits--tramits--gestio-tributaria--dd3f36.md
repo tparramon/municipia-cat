@@ -1,0 +1,62 @@
+---
+id: "doc--serveis-i-tramits--tramits--gestio-tributaria--dd3f36"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "serveis-i-tramits/tramits/gestio-tributaria"
+municipi: "08053"
+titol: "Calendari fiscal 2023"
+url: "https://seu-e.cat/documents/2926700/0/Calendari+fiscal+2023/a59b525c-25ae-42fb-85e2-a089cf259ea7"
+data: "2023"
+pdf: "https://seu-e.cat/documents/2926700/0/Calendari+fiscal+2023/a59b525c-25ae-42fb-85e2-a089cf259ea7"
+pagines: 1
+paraules: 222
+extraccio: "docx"
+motor: "6"
+---
+CALENDARI FISCAL PER 2023
+
+| IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA | del 01/03/2023 al 05/05/2023 |
+
+| --- | --- |
+
+| IMPOST SOBRE BÉNS IMMOBLES URBANS (NO DOMICILIATS) | del 02/05/2023 al 05/07/2023 |
+
+| IMPOST SOBRE BÉNS IMMOBLES URBANS (DOMICILIATS): | |
+
+| 1ª FRACCIÓ | 02/05/2023 |
+
+| 2ª FRACCIÓ | 03/07/2023 |
+
+| 3ª FRACCIÓ | 01/09/2023 |
+
+| 4ª FRACCIÓ | 01/12/2023 |
+
+| IMPOST SOBRE BÉNS IMMOBLES DE CARACTERÍSTIQUES ESPECIALS | del 02/05/2023 al 05/07/2023 |
+
+| IMPOST SOBRE BÉNS IMMOBLES RÚSTICS | del 01/09/2023 al 03/11/2023 |
+
+| IMPOST SOBRE BÉNS IMMOBLES RÚSTICS CONSTRUÏTS | del 01/09/2023 al 03/11/2023 |
+
+| TAXA PER GESTIÓ DE RESIDUS DOMÈSTICS (NO DOMICILIATS) | del 01/06/2023 al 04/09/2023 |
+
+| TAXA PER GESTIÓ DE RESIDUS DOMÈSTICS (DOMICILIATS) | |
+
+| 1ª FRACCIÓ | 01/06/2023 |
+
+| 2ª FRACCIÓ | 02/10/2023 |
+
+| TAXA PER GESTIÓ DE RESIDUS COMERCIALS (NO DOMICILIATS) | del 01/06/2023 al 04/09/2023 |
+
+| TAXA PER GESTIÓ DE RESIDUS COMERCIALS (DOMICILIATS): | |
+
+| 1ª FRACCIÓ | 01/06/2023 |
+
+| 2ª FRACCIÓ | 02/10/2023 |
+
+| TAXA SERVEI CEMENTIRI MUNICIPAL | del 01/09/2023 al 03/11/2023 |
+
+| TAXA PER ENTRADA DE VEHICLES-GUALS | del 01/09/2023 al 03/11/2023 |
+
+| TAXA PER INSTAL.LACIÓ DE PORTADES, APARADORS I VITRINES | del 01/09/2023 al 03/11/2023 |
+
+| IMPOST SOBRE ACTIVITATS ECONÒMIQUES | del 15/09/2023 al 15/11/2023 |
