@@ -1,0 +1,179 @@
+{
+ "municipi": {
+  "ine": "08255",
+  "nom": "Santa Maria de Merlès",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.santamariademerles.cat",
+  "slug_portal": "santamariademerles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santamariademerles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 75,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-eb8cb0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-05",
+   "url": "http://bop.diba.cat/anunci/3691546",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691546",
+   "fitxer": "documents/OF-2024-eb8cb0.md",
+   "pagines": 1,
+   "paraules": 349,
+   "sha256": "719325dc00398290",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358086",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5e73eb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3713179",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713179",
+   "fitxer": "documents/OF-2024-5e73eb.md",
+   "pagines": 36,
+   "paraules": 18619,
+   "sha256": "5a3813d872a3beb1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (36 pàgines). S'ha transcrit el que fa referència a Santa Maria de Merlès (pàg. 1–36); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–36",
+   "pagines_text": 36,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18358086",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-65ca8a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-13",
+   "url": "http://bop.diba.cat/anunci/3828935",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3828935",
+   "fitxer": "documents/OF-2025-65ca8a.md",
+   "pagines": 1,
+   "paraules": 356,
+   "sha256": "a5f9ec2da66bef53",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20420430",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ffad3a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-02",
+   "url": "http://bop.diba.cat/anunci/3866700",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3866700",
+   "fitxer": "documents/OF-2025-ffad3a.md",
+   "pagines": 37,
+   "paraules": 18760,
+   "sha256": "5a21b76749278630",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (37 pàgines). S'ha transcrit el que fa referència a Santa Maria de Merlès (pàg. 1–37); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–37",
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20420430",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
