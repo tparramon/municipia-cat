@@ -1,0 +1,368 @@
+{
+ "municipi": {
+  "ine": "08148",
+  "nom": "Olivella",
+  "comarca": "Garraf",
+  "provincia": "Barcelona",
+  "web": "https://www.olivella.cat",
+  "slug_portal": "olivella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/olivella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 115,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-d3f2f0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2024-11-05",
+   "url": "http://bop.diba.cat/anunci/3691793",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691793",
+   "fitxer": "documents/OF-2024-d3f2f0.md",
+   "pagines": 1,
+   "paraules": 429,
+   "sha256": "52b8af89bac1fe22",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356639",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "1"
+     ],
+     "TX-URBANISME": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3aff5f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3713970",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713970",
+   "fitxer": "documents/OF-2024-3aff5f.md",
+   "pagines": 24,
+   "paraules": 12256,
+   "sha256": "81f2ac75e2530af2",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "24 de 24 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356639",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "1"
+     ],
+     "TX-URBANISME": [
+      "3"
+     ],
+     "TX-ACTIVITATS": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6d319f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2025-10-31",
+   "url": "http://bop.diba.cat/anunci/3846837",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3846837",
+   "fitxer": "documents/OF-2025-6d319f.md",
+   "pagines": 1,
+   "paraules": 445,
+   "sha256": "22279a4d98782a6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549405",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "1"
+     ],
+     "TX-URBANISME": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d63be7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2025-12-18",
+   "url": "http://bop.diba.cat/anunci/3875777",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875777",
+   "fitxer": "documents/OF-2025-d63be7.md",
+   "pagines": 33,
+   "paraules": 14687,
+   "sha256": "7e2403ccb9c5ad81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (33 pàgines). S'ha transcrit el que fa referència a Olivella (pàg. 1–33); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–33",
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549405",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "1"
+     ],
+     "TX-URBANISME": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-65211a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-10-08",
+   "url": "http://bop.diba.cat/anunci/3996579",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3996579",
+   "fitxer": "documents/OF-2026-65211a.md",
+   "pagines": 1,
+   "paraules": 499,
+   "sha256": "510fa578be81375f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22298194",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "6"
+     ],
+     "IVTM": [
+      "9"
+     ],
+     "ICIO": [
+      "7"
+     ],
+     "IIVTNU": [
+      "11"
+     ],
+     "TX-RESIDUS": [
+      "1"
+     ],
+     "TX-URBANISME": [
+      "3"
+     ],
+     "TX-ACTIVITATS": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3120af",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-12-16",
+   "url": "http://bop.diba.cat/anunci/4025122",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025122",
+   "fitxer": "documents/OF-2026-3120af.md",
+   "pagines": 55,
+   "paraules": 27994,
+   "sha256": "a31c7076dda91edb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (55 pàgines). S'ha transcrit el que fa referència a Olivella (pàg. 1–55); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–55",
+   "pagines_text": 55,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22298194",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "6"
+     ],
+     "IVTM": [
+      "9"
+     ],
+     "ICIO": [
+      "7"
+     ],
+     "IIVTNU": [
+      "11"
+     ],
+     "TX-RESIDUS": [
+      "1"
+     ],
+     "TX-URBANISME": [
+      "3"
+     ],
+     "TX-ACTIVITATS": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
