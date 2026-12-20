@@ -1,0 +1,242 @@
+{
+ "municipi": {
+  "ine": "08099",
+  "nom": "Guardiola de Berguedà",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "http://www.guardioladebergueda.cat",
+  "slug_portal": "guardioladebergueda"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/guardioladebergueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 14,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-fa9b0b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-10-28",
+   "url": "http://bop.diba.cat/anunci/3689730",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689730",
+   "fitxer": "documents/OF-2024-fa9b0b.md",
+   "pagines": 2,
+   "paraules": 526,
+   "sha256": "2dcb462cb64eb2a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18315188",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-256ed5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3709869",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3709869",
+   "fitxer": "documents/OF-2024-256ed5.md",
+   "pagines": 61,
+   "paraules": 993,
+   "sha256": "0718bd15c0b65412",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (61 pàgines). S'ha transcrit el que fa referència a Guardiola de Berguedà (pàg. 1, 60–61); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 60–61",
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18315188",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-648a81",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-10-22",
+   "url": "http://bop.diba.cat/anunci/3838940",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3838940",
+   "fitxer": "documents/OF-2025-648a81.md",
+   "pagines": 2,
+   "paraules": 613,
+   "sha256": "51f9eec46751b61f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20473998",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "21",
+      "23",
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-89e62e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-12",
+   "url": "http://bop.diba.cat/anunci/3871749",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3871749",
+   "fitxer": "documents/OF-2025-89e62e.md",
+   "pagines": 42,
+   "paraules": 1623,
+   "sha256": "fdfb7afb53f8b344",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (42 pàgines). S'ha transcrit el que fa referència a Guardiola de Berguedà (pàg. 1, 40–42); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 40–42",
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20473998",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-699964",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances sobre taxes i 3 sobre preus públics / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-11-09",
+   "url": "http://bop.diba.cat/anunci/4012898",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4012898",
+   "fitxer": "documents/OF-2026-699964.md",
+   "pagines": 3,
+   "paraules": 636,
+   "sha256": "c2329ed1577964ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22462069",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "23"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances sobre taxes i 3 sobre preus públics / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

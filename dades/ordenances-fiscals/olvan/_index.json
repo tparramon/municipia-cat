@@ -1,0 +1,319 @@
+{
+ "municipi": {
+  "ine": "08144",
+  "nom": "Olvan",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.olvan.cat",
+  "slug_portal": "olvan"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/olvan/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 36,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-d2bb4a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3711328",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711328",
+   "fitxer": "documents/OF-2024-d2bb4a.md",
+   "pagines": 1,
+   "paraules": 339,
+   "sha256": "a9c107af0de553eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18615926",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-36fd8e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2025-02-07",
+   "url": "http://bop.diba.cat/anunci/3730358",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3730358",
+   "fitxer": "documents/OF-2025-36fd8e.md",
+   "pagines": 9,
+   "paraules": 3655,
+   "sha256": "b89be949be932e0c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18615926",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-952ded",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2025-11-12",
+   "url": "http://bop.diba.cat/anunci/3857864",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3857864",
+   "fitxer": "documents/OF-2025-952ded.md",
+   "pagines": 1,
+   "paraules": 350,
+   "sha256": "2b7fb0fd4c43a71a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cf10aa",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2025-12-31",
+   "url": "http://bop.diba.cat/anunci/3882770",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882770",
+   "fitxer": "documents/OF-2025-cf10aa.md",
+   "pagines": 12,
+   "paraules": 5383,
+   "sha256": "a5dcc5256b066fc1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-471776",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable, així com pels controls posteriors a l'inici de l'activitat, els controls periòdics i les revisions periòdiques i OF núm. 22, taxa per expedició de documents administratius (BOPB 0)",
+   "data": "2026-03-24",
+   "url": "http://bop.diba.cat/anunci/3914184",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3914184",
+   "fitxer": "documents/OF-2026-471776.md",
+   "pagines": 1,
+   "paraules": 367,
+   "sha256": "110cad08696606cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable, així com pels controls posteriors a l'inici de l'activitat, els controls periòdics i les r",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-970532",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable, així com pels controls posteriors a l'inici de l'activitat, els controls periòdics i les revisions periòdiques i OF núm. 22, taxa per expedició de documents administratius (BOPB 0)",
+   "data": "2026-05-14",
+   "url": "http://bop.diba.cat/anunci/3939547",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3939547",
+   "fitxer": "documents/OF-2026-970532.md",
+   "pagines": 9,
+   "paraules": 3742,
+   "sha256": "03ce872e2aff9038",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "22"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable, així com pels controls posteriors a l'inici de l'activitat, els controls periòdics i les r",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-67abf5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 24, preu públic per a la prestació del servei de menjador escolar (BOPB 0)",
+   "data": "2026-09-02",
+   "url": "http://bop.diba.cat/anunci/3986048",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986048",
+   "fitxer": "documents/OF-2026-67abf5.md",
+   "pagines": 3,
+   "paraules": 1259,
+   "sha256": "a44643da9edfb4c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, preu públic per a la prestació del servei de menjador escolar",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

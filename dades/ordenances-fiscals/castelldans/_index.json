@@ -1,0 +1,773 @@
+{
+ "municipi": {
+  "ine": "25067",
+  "nom": "Castelldans",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.castelldans.cat",
+  "slug_portal": "castelldans"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/castelldans/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 37,
+  "publicacions": 17,
+  "publicacions_text": 17,
+  "amb_text": 17
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b2d2e8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPL 209)",
+   "data": "2024-10-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/209/202420908711.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/209/202420908711.pdf",
+   "fitxer": "documents/OF-2024-b2d2e8.md",
+   "pagines": 1,
+   "paraules": 379,
+   "sha256": "acb6a059db734dd5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-ESPORTS",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-ANIMALS": [
+      "34"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3fc288",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes (BOPL 242)",
+   "data": "2024-12-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/242/2024242010402.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/242/2024242010402.pdf",
+   "fitxer": "documents/OF-2024-3fc288.md",
+   "pagines": 6,
+   "paraules": 2233,
+   "sha256": "dd02f708cca72ff5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
+  },
+  {
+   "id": "OF-2025-40937a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 5, taxa per als usos excepcionals dels camins i vies rurals (BOPL 2)",
+   "data": "2025-01-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/2/20252011161.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/2/20252011161.pdf",
+   "fitxer": "documents/OF-2025-40937a.md",
+   "pagines": 1,
+   "paraules": 259,
+   "sha256": "314f97e4347ed611",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 5, taxa per als usos excepcionals dels camins i vies rurals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 2
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e0d8b0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 5, taxa per als usos excepcionals dels camins i vies rurals (BOPL 37)",
+   "data": "2025-02-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/37/20253701420.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/37/20253701420.pdf",
+   "fitxer": "documents/OF-2025-e0d8b0.md",
+   "pagines": 5,
+   "paraules": 2313,
+   "sha256": "b49a57001f402963",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 5, taxa per als usos excepcionals dels camins i vies rurals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 37
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e9540b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 14, taxa per a la prestació del servei de piscines i instal·lacions anàlogues (BOPL 65)",
+   "data": "2025-04-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502728.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502728.pdf",
+   "fitxer": "documents/OF-2025-e9540b.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "8374a4c7703eb5b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per a la prestació del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 65
+    }
+   }
+  },
+  {
+   "id": "OF-2025-55655d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 14, taxa per a la prestació del servei de piscines i instal·lacions anàlogues (BOPL 65)",
+   "data": "2025-04-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502729.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502729.pdf",
+   "fitxer": "documents/OF-2025-55655d.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "e3e2af2051da078e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per a la prestació del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 65
+    }
+   }
+  },
+  {
+   "id": "OF-2025-19ceb6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 12, taxa per al subministrament d'aigua potable (BOPL 65)",
+   "data": "2025-04-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502744.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/65/20256502744.pdf",
+   "fitxer": "documents/OF-2025-19ceb6.md",
+   "pagines": 1,
+   "paraules": 256,
+   "sha256": "e3696a0072bf793c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa per al subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 65
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8c0ee3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 14, taxa per a la prestació del servei de piscines i instal·lacions anàlogues (BOPL 96)",
+   "data": "2025-05-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/96/20259604229.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/96/20259604229.pdf",
+   "fitxer": "documents/OF-2025-8c0ee3.md",
+   "pagines": 3,
+   "paraules": 1293,
+   "sha256": "a9f232089d0c04f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per a la prestació del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 96
+    }
+   }
+  },
+  {
+   "id": "OF-2025-88694b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, taxa per als usos excepcionals dels camins i vies rurals (BOPL 97)",
+   "data": "2025-05-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/97/20259704236.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/97/20259704236.pdf",
+   "fitxer": "documents/OF-2025-88694b.md",
+   "pagines": 2,
+   "paraules": 816,
+   "sha256": "15e4e8fd4531aa22",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per als usos excepcionals dels camins i vies rurals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 97
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2e0b29",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, taxa per al subministrament d'aigua potable (BOPL 97)",
+   "data": "2025-05-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/97/20259704238.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/97/20259704238.pdf",
+   "fitxer": "documents/OF-2025-2e0b29.md",
+   "pagines": 1,
+   "paraules": 417,
+   "sha256": "a52e998ab4f08a78",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320406",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa per al subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 97
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ebceba",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 4 ordenances fiscals sobre impostos i 2 sobre taxes (BOPL 200)",
+   "data": "2025-10-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/200/202520008412.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/200/202520008412.pdf",
+   "fitxer": "documents/OF-2025-ebceba.md",
+   "pagines": 1,
+   "paraules": 411,
+   "sha256": "445ed0f38df19168",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20466915",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "26"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ],
+     "TX-ESPORTS": [
+      "14",
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "4 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 200
+    }
+   }
+  },
+  {
+   "id": "OF-2025-860012",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 4 ordenances fiscals sobre impostos i 2 sobre taxes (BOPL 233)",
+   "data": "2025-12-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/233/2025233010059.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/233/2025233010059.pdf",
+   "fitxer": "documents/OF-2025-860012.md",
+   "pagines": 8,
+   "paraules": 3234,
+   "sha256": "eff8413a40c2872f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20466915",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-ESPORTS": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "4 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 233
+    }
+   }
+  },
+  {
+   "id": "OF-2026-65572c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 29, taxa per la llicència d'autotaxi (BOPL 27)",
+   "data": "2026-02-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/27/2026270901.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/27/2026270901.pdf",
+   "fitxer": "documents/OF-2026-65572c.md",
+   "pagines": 1,
+   "paraules": 254,
+   "sha256": "9f3c25d49a2acafe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20466915",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per la llicència d'autotaxi",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 27
+    }
+   }
+  },
+  {
+   "id": "OF-2026-df6198",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 29, taxa per la llicència d'autotaxi (BOPL 62)",
+   "data": "2026-03-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/62/20266202271.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/62/20266202271.pdf",
+   "fitxer": "documents/OF-2026-df6198.md",
+   "pagines": 1,
+   "paraules": 579,
+   "sha256": "865aba3983a63e6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20466915",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-AUTOTAXI": [
+      "6",
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per la llicència d'autotaxi",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 62
+    }
+   }
+  },
+  {
+   "id": "OF-2026-13e83a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 18, taxa per les entrades de vehicles a través de les voreres i descàrrega de mercaderies de qualsevol mena (BOPL 66)",
+   "data": "2026-04-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/66/20266602488.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/66/20266602488.pdf",
+   "fitxer": "documents/OF-2026-13e83a.md",
+   "pagines": 1,
+   "paraules": 269,
+   "sha256": "7b73e7462c0f6a79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20466915",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GUALS": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per les entrades de vehicles a través de les voreres i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 66
+    }
+   }
+  },
+  {
+   "id": "OF-2026-23132d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 18, taxa per les entrades de vehicles a través de les voreres i descàrrega de mercaderies de qualsevol mena (BOPL 102)",
+   "data": "2026-06-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/102/202610204398.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/102/202610204398.pdf",
+   "fitxer": "documents/OF-2026-23132d.md",
+   "pagines": 2,
+   "paraules": 872,
+   "sha256": "48d2c636e52cb070",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20466915",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GUALS": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa per les entrades de vehicles a través de les voreres i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 102
+    }
+   }
+  },
+  {
+   "id": "OF-2026-14ffe9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 8, taxa pel servei de recollida d'escombraries i OF núm. 5, taxa per usos excepcionals dels camins i vies rurals municipals (BOPL 212)",
+   "data": "2026-11-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/212/202621209216.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/212/202621209216.pdf",
+   "fitxer": "documents/OF-2026-14ffe9.md",
+   "pagines": 1,
+   "paraules": 321,
+   "sha256": "ee7689b8c45c9731",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444244",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa pel servei de recollida d'escombraries i OF núm. 5, taxa per usos excepcionals dels camins i vies rurals municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "municipi": {
+  "ine": "43106",
+  "nom": "Pinell de Brai",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://pinelldebrai.altanet.org",
+  "slug_portal": "pinelldebrai"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/pinelldebrai/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 14,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e8755d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 4, taxa de recollida d'escombraries i OF núm. 30, taxa del servei atenció integral a les persones a les persones grans (BOPT 0)",
+   "data": "2024-11-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241128&anyp=2024&num=10892&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241128&anyp=2024&num=10892&v=i",
+   "fitxer": "documents/OF-2024-e8755d.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "40a0cb7b8c29ecf2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18501882",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "30"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa de recollida d'escombraries i OF núm. 30, taxa del servei atenció integral a les persones a les persones grans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e394a0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 4, taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2025-02-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01495&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01495&v=i",
+   "fitxer": "documents/OF-2025-e394a0.md",
+   "pagines": 1,
+   "paraules": 212,
+   "sha256": "ee0253f25f618daf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18501882",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9fb774",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 30, taxa del servei atenció integral a les persones a les persones grans (BOPT 0)",
+   "data": "2025-03-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250311&anyp=2025&num=01899&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250311&anyp=2025&num=01899&v=i",
+   "fitxer": "documents/OF-2025-9fb774.md",
+   "pagines": 5,
+   "paraules": 1378,
+   "sha256": "f6a85edd28dec67a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18501882",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "30"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 30, taxa del servei atenció integral a les persones a les persones grans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-aac126",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 31, preu públic per la prestació del servei de recàrrega de vehicles elèctrics (BOPT 0)",
+   "data": "2025-08-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348940",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348940",
+   "fitxer": "documents/OF-2025-aac126.md",
+   "pagines": 1,
+   "paraules": 259,
+   "sha256": "86e900897f989caf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18501882",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 31, preu públic per la prestació del servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c29292",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 31, preu públic per la prestació del servei de recàrrega de vehicles elèctrics (BOPT 0)",
+   "data": "2025-10-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350710",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350710",
+   "fitxer": "documents/OF-2025-c29292.md",
+   "pagines": 4,
+   "paraules": 1402,
+   "sha256": "3f4b49e4a4470834",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18501882",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 31, preu públic per la prestació del servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-85dd23",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics pel carnet cultural (BOPT 0)",
+   "data": "2025-11-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352204",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352204",
+   "fitxer": "documents/OF-2025-85dd23.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "66306e0e3de83ff1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559827",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics pel carnet cultural",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-551758",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel finançament de les festes majors 2026 (BOPT 0)",
+   "data": "2026-08-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362920",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362920",
+   "fitxer": "documents/OF-2026-551758.md",
+   "pagines": 1,
+   "paraules": 164,
+   "sha256": "be8a392d2c165a59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559827",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel finançament de les festes majors 2026",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
