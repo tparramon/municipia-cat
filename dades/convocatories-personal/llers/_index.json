@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 13,
   "amb_text": 1,
-  "sense_document": 8,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 2,
   "pagines": 1,
   "ocr": 0,
-  "pendents": 48
+  "pendents": 45
  },
- "pendents": 48,
+ "pendents": 45,
  "documents": [
   {
    "id": "CP-2025-bd2f58",
@@ -217,6 +217,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13444481"
+  },
+  {
+   "id": "CP-2023-1bd44d",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 114)",
+   "data": "2023-06-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/114/202311404877.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/114/202311404877.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/114/202311404877.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-817320",
+   "titol": "1 plaça d'Arquitecte tècnic",
+   "data": "2023-03-31",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1709320002_314628&idens=1709320002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-14755a",
+   "titol": "1 plaça d'Oficial manteniment — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2023-03-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1709320002_312428&idens=1709320002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

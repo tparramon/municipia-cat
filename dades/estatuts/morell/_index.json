@@ -17,14 +17,16 @@
  "revisat": "2026-12-20",
  "resum": {
   "total": 2,
-  "amb_text": 1,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 1,
-  "ocr": 0
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2012-6c4924",
@@ -46,23 +48,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/404656"
   },
   {
-   "id": "ET-2012-33b8e3",
+   "id": "ET-2012-48923a",
    "titol": "Estatuts del Consell Municipal del Centre Cultural — Aprovació inicial (BOPT 84)",
    "data": "2012-04-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120411/BOPT_20120411_019_019.pdf&aff281f8a199d6f83cb4909cdac2c2d7cadd0f9dfe7902a09bbfead4fc579b4c",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120411/BOPT_20120411_019_019.pdf&aff281f8a199d6f83cb4909cdac2c2d7cadd0f9dfe7902a09bbfead4fc579b4c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120411/BOPT_20120411_019_019.pdf&aff281f8a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120411/BOPT_20120411_019_019.pdf&b67c1ede9dfec4e6c0ef13d01d703aeb1e1b92fc6910beb5b2d20946bd633560",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2012_04_20120411_BOPT_20120411_019_019.pdf",
+   "fitxer": "documents/ET-2012-48923a.md",
+   "pagines": 4,
+   "paraules": 2419,
+   "sha256": "68c016aed40c4f60",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/404656"
   }
  ]
 }

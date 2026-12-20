@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 59,
+  "pagines": 68,
   "ocr": 0,
-  "pendents": 22
+  "pendents": 20
  },
- "pendents": 22,
+ "pendents": 20,
  "documents": [
   {
    "id": "CVL-2026-b84365",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-250a37",
+   "titol": "Addenda de modificació del Conveni de col·laboració interadministrativa entre el Departament de Drets Socials de la Generalitat de Catalunya i l'Ajuntament de Sant Hilari Sacalm per a la prestació del servei de residència assistida i centre de dia per a gent gran dependent 'Sant Hilari', a Sant Hilari Sacalm.",
+   "data": "2023-12-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0892/2023_5_0892_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0892/2023_5_0892_0.pdf",
+   "fitxer": "documents/CVL-2023-250a37.md",
+   "pagines": 3,
+   "paraules": 1215,
+   "sha256": "dd1e92ff13ea70ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-353548",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de la Selva i l'Ajuntament de Sant Hilari Sacalm, per a la realització d'accions d'experiència laboral, en el marc del programa treball i formació per a  la participació de les entitats locals (Resolució EMT/4162/2022).",
+   "data": "2023-12-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3395/2023_11_3395_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3395/2023_11_3395_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "ab03bd2d718fcc7f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

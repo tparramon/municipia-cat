@@ -1,0 +1,55 @@
+---
+id: "CF-2025-fac8ce"
+tipus: "calendaris-padrons"
+municipi: "25009"
+titol: "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró del clavegueram (BOPL 47)"
+data: "2025-03-10"
+font:
+  url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/47/20254702006.pdf"
+  pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/47/20254702006.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "2d05855202ef5b76"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/18590751"
+---
+
+<!-- pàgina 1 -->
+
+Ajuntament de la Vila de l’Albi 
+
+# Edicte 
+
+Aprovació del padró del clavegueram per l’anualitat 2025 (Expedient 38/2025) 
+
+Havent-se aprovat el padró fiscal del clavegueram per l’anualitat 2025, a efectes de la seva notificació col·lectiva, es publica pel seu general coneixement en compliment dels articles 102.3 de la Llei 58/2003, de 17 de desembre, General Tributària i 24 del reglament de General de recaptació, aprovat pel RD 939/2005, de 29 de juliol. 
+
+S’exposa al públic durant un termini de 30 dies a comptar des del següent al de la publicació del present anunci. 
+
+Contra l’acte d’aprovació del padró i/o liquidacions es podrà interposar recurs previ de reposició en el termini d’un mes a comptar des del dia següent al de la finalització del període d’exposició pública, d’acord amb allò establert a l’article 14.2.c) del Text Refós de la Llei reguladora de les Hisendes Locals, aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març. 
+
+De conformitat amb l’article 62.3 de la Llei 58/2003, de 17 de desembre, General Tributària, es posa en coneixement dels contribuents que es procedirà al cobrament en voluntària a l’oficina de recaptació situada al C/Abeurador 1 de 9 a 14h de dilluns a divendres o a través de les oficines bancàries corresponents. 
+
+## **PADRÓ DE CLAVEGUERAM ANUALITAT 2025** 
+
+|**Període**|**Termini pagament voluntària**|
+|---|---|
+|1/2025|1 de març a 1 de maig|
+|2/2025|1 de juny a 1 d’agost|
+|3/2025|1 de setembre a 1 de novembre|
+
+
+Transcorregut el termini d’ingrés en voluntària sense que s’hagi satisfet el deute, s’iniciarà el període executiu d’acord als articles 26, 28 i 161 de la Llei 58/2003, de 17 de desembre, General Tributària, el que determinarà l’exigència dels interessos de demora, així com el recàrrec corresponent. 
+
+L’Albi, a data de la signatura electrònica. 
+
+# L’Alcaldessa 
+
+Anna Feliu Moragues 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per ANA FELIU (R: P) en data 06/03/2025

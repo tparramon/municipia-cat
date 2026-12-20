@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
+  "total": 20,
   "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 349,
+  "pagines": 441,
   "ocr": 0,
-  "pendents": 165
+  "pendents": 163
  },
- "pendents": 165,
+ "pendents": 163,
  "documents": [
   {
    "id": "AP-2026-7730f5",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 48,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-271e14",
+   "titol": "Acta del Ple extraordinària del 21 de gener de 2025",
+   "data": "2025-01-21",
+   "url": "https://media.seu-e.cat/acteca/807900000/2025/96816ea3-4a8c-4ac8-b5b4-dc36e9587c31/ACTA%20PLE.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/807900000/2025/96816ea3-4a8c-4ac8-b5b4-dc36e9587c31/ACTA%20PLE.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 821,
+   "sha256": "4d19dfdc79641122",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-eeff5c",
+   "titol": "Acta del Ple ordinària del 26 de novembre de 2024",
+   "data": "2024-11-26",
+   "url": "https://media.seu-e.cat/acteca/807900000/2024/afc78c18-7fd6-4ff5-9e0e-0f44fbd6d61a/PLE2024000009_ACTA.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/807900000/2024/afc78c18-7fd6-4ff5-9e0e-0f44fbd6d61a/PLE2024000009_ACTA.pdf",
+   "fitxer": null,
+   "pagines": 99,
+   "paraules": 33605,
+   "sha256": "e7107af2695010e3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 89,
    "motor": "3",
    "fitxa": null
   }

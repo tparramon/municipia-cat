@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 33,
+  "pagines": 37,
   "ocr": 0,
-  "pendents": 22
+  "pendents": 21
  },
- "pendents": 22,
+ "pendents": 21,
  "documents": [
   {
    "id": "CVL-2025-ff34e1",
@@ -209,6 +209,25 @@
    "pagines": 5,
    "paraules": 34,
    "sha256": "f47106faebfd02c8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-280e97",
+   "titol": "Conveni entre l'Ajuntament de les Valls de Valira i el Consell Comarcal de l'Alt Urgell per a implementar la col·laboració directa del Consell Comarcal de l'Alt Urgell en l'exercici de competències per a l'execució de mesures del Pacte d'Estat en matèria de violència de gènere i adhesió al Projecte d'actuacions de la comarca en relació amb les transferències rebudes per l'Ajuntament des de l'Administració de l'Estat, any 2022.",
+   "data": "2023-03-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2569/2023_11_2569_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2569/2023_11_2569_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 47,
+   "sha256": "aa4e550fa072b29f",
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",

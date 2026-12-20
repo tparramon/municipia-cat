@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 254,
+  "pagines": 271,
   "ocr": 0,
-  "pendents": 21
+  "pendents": 19
  },
- "pendents": 21,
+ "pendents": 19,
  "documents": [
   {
    "id": "CVL-2024-b14056",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-b8ad57",
+   "titol": "Conveni de col·laboració entre la Diputació de Barcelona i l'Ajuntament de Montmajor per a la prestació del servei de lectura mitjançant un bibliobús.",
+   "data": "2023-02-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0515/2023_11_0515_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0515/2023_11_0515_0.pdf",
+   "fitxer": "documents/CVL-2023-b8ad57.md",
+   "pagines": 8,
+   "paraules": 2646,
+   "sha256": "33caf6c3c46c3517",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-9debb6",
+   "titol": "Conveni entre la Diputació de Barcelona i l'Ajuntament de Montmajor que regula l'adhesió a la Xarxa d'Arxius Municipals en la seva modalitat de Programa de Manteniment per a municipis.",
+   "data": "2022-12-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1816/2022_11_1816_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1816/2022_11_1816_0.pdf",
+   "fitxer": "documents/CVL-2022-9debb6.md",
+   "pagines": 9,
+   "paraules": 3013,
+   "sha256": "02892a3bda8efecb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }

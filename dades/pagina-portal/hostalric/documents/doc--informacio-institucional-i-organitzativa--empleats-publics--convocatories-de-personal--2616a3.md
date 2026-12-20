@@ -1,0 +1,41 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2616a3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17083"
+titol: "(descarregar pdf)"
+url: "https://seu-e.cat/documents/7738142/11265579/CANDIDATS+PISCINA+2021.pdf/ed5b464d-03b2-4641-9ec8-50c40a529389"
+data: "2021"
+pdf: "https://seu-e.cat/documents/7738142/11265579/CANDIDATS+PISCINA+2021.pdf/ed5b464d-03b2-4641-9ec8-50c40a529389"
+pagines: 1
+paraules: 161
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **RESULTAT PROCÉS SELECTIU CONVOCATÒRIA PISCINA 2021** 
+
+
+|Núm. Registre|Nom|PRACTICA|MÈRITS|ENTREVISTA|TOTAL||
+|---|---|---|---|---|---|---|
+|1 E2021002184|ANA MARIA RODRIGUEZ MEDINA||||||
+|2 E2021002506|ARNAU RUEDA VIDAL|15|3,5|1|19,5|1R|
+|3 E2021002524|HICHAM DOUIEF MERRAS|15|1,5|1|17,5|4RT|
+|4 E2021002538|ORIOL BLAZQUEZ BERENGUER|13,5|2,5|1|17||
+|5 E2021002539|AINOA MORON ALPUENTE|no apte|||||
+|6 E2021002565|GEETA MOTWANI MOTWANI|no apte|||||
+|7 E2021002568|EVA ARREY PERALES|no apte|||||
+|8 E2021002577|IRENE FLORO GARCIA|14|0,5|1|15,5||
+|9 E2021002586|EDGAR LUNA MORALES|no apte|||||
+|10 E2021002588|JUDITH RUIZ I PASTOR|no apte|||||
+|11 E2021002599|MARTINA GALFRÉ ODISIO||||||
+|12 E2021002601|JORDI CASTELLA OTEO||||||
+|13 E2021002604|BERTA CASANOVA LOBERA||||||
+|14 E2021002611|MELISSA ARANDA GUERRAS|14||1|15||
+|15 E2021002621|FATOUMATA CAMARA CAMARA||||||
+|16 E2021002622|ALEXIS GARCIA POZO|16,5|0,25|1|17,75|3R|
+|17 E2021002623|ESTELA TORRES SERRANO|17|0,25|1|18,25|2N|
+|18 E2021002279|JAINABA KANTEH KANTEH||||||
+

@@ -1,0 +1,422 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6418fc"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43907"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/4390760009/2014/676f92a9-6d99-4d3a-9fa8-f39a185c2399/4-ACTA%20PLE%20EXTRAORD.%20ABRIL%20-%20ELECCIONS%20EUROPEES.pdf"
+data: "2014"
+pdf: "https://media.seu-e.cat/acteca/4390760009/2014/676f92a9-6d99-4d3a-9fa8-f39a185c2399/4-ACTA%20PLE%20EXTRAORD.%20ABRIL%20-%20ELECCIONS%20EUROPEES.pdf"
+pagines: 12
+paraules: 2751
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Alcalde:** Roc Muñoz Martínez 
+
+## **Regidors:** 
+
+Salvador Ferré Budesca Mila Carreté Grogués Francisco M. Roca Gutiérrez Francisca Orellana Ruíz Francisca Márquez Sola Lucia López Cerdán Cori Roca Vila Albert Guinovart Rull José R. Fernández Bermúdez Francisco Domínguez Sánchez Encarnación Quílez Valdelvira 
+
+**Secretari actal.** Daniel Sánchez Miguel 
+
+# **ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE DE L’AJUNTAMENT DE LA CANONJA CELEBRAT EL DIA 28 D'ABRIL DE 2014.** 
+
+A la Canonja, essent les dinou hores trenta minuts del dia 28 d'abril de 2014, es reuneixen els senyors membres de la Corporació, que a la vora se citen, a l'objecte de celebrar sessió extraordinària, d'acord amb l'Ordre del Dia establert. No assisteix a la sessió el regidor Sr. Antonio Manuel Reyes Padron. 
+
+**1.- Aprovació de l'Acta de la sessió anterior, corresponent al Ple ordinari celebrat en data 27 de març de 2014.** En relació a aquest punt de l'Ordre del Dia, el Ple, amb el vot favorable dels assistents, acorda aprovar l'Acta. 
+
+# **2.- PRESIDÈNCIA.** 
+
+**2.1.- Donar compte de les resolucions de l'Alcaldia de data 2 d'abril de 2014, per les quals es reserven els espais per la col·locació gratuïta de propaganda electoral i els locals d'ús gratuït per celebrar actes de la campanya electoral, per les eleccions al Parlament Europeu del 25 de maig de 2014.-** Examinada la proposta que realitza l’Alcaldia en relació a aquest punt de l'Ordre del Dia, el Ple, amb el vot favorable dels assistents, adopta el següent acord: 
+
+En el Butlletí Oficial de l'Estat núm. 79, de data 1 d'abril de 2014, es publica el Reial Decret 213/2014, de 31 de març, pel qual es convoquen eleccions de diputats al Parlament Europeu, a celebrar el dia 25 de maig d'enguany. 
+
+L’article 56.1 de la Llei orgànica 5/1985, de 19 de juny, del règim electoral general, estableix que els ajuntaments han de comunicar a la junta electoral de zona els emplaçaments disponibles per a la col·locació gratuïta de cartells, als efectes de la celebració de la corresponent campanya electoral per part dels diferents candidats, partits, federacions, coalicions o agrupacions que es presenten a les eleccions. Aquesta comunicació s’ha de fer dins dels set dies següents a la convocatòria de les eleccions. 
+
+L'article 57.1, en relació amb el 55, de la Llei orgànica 5/1985, de 19 de juny, del règim electoral general, estableix  que els ajuntaments han de comunicar a la junta electoral de zona els locals oficials i els llocs públics reservats perquè els diferents candidats, partits, federacions, coalicions o agrupacions que es presentin a les eleccions realitzin, gratuïtament, els actes de la campanya electoral. Aquesta comunicació s’ha de fer dins dels deu dies següents a la convocatòria de les eleccions. 
+
+Per resolució de l'Alcaldia de data 2 d'abril de 2014 es van reservar, com a llocs especials per a la col·locació gratuïta de cartells per a la campanya electoral de les eleccions de diputats al Parlament Europeu 2014, els espais següents: 
+
+C/ Raval, 11 43110 LA CANONJA (Tarragona) Tel. 977 543 489 · Fax 977 540 766 ajuntament@lacanonja.cat
+
+<!-- pàgina 2 -->
+
+# Taulers per enganxar propaganda electoral: 
+
+|Emplaçament|Lloc|Superfície|
+|---|---|---|
+|Carrer Raval|4 mòduls|25,92 m2|
+|Rambla Collblanc|4 mòduls|25,92 m2|
+|Rambla de les Garrigues|4 mòduls|25,92 m2|
+
+
+# Fanals: 
+
+|Emplaçament|Número de fanals|
+|---|---|
+|Avda. Carrasco i Formiguera|19|
+|Carrer Escultor Martorell|28|
+|C/ Bassa Fonda|9|
+|Avda. Sector Nord|9|
+|Avda. La Pineda|18|
+|C/ Miquel Coll i Alentorn|6|
+|Avda. Collblanc (únicament a la coca central)|20|
+|Avda. Garrigues (únicament a la coca central)|45|
+|Avda. La Florida|20|
+|C/ Marina|39|
+|C/ Raval|28|
+|C/ Masricart|20|
+|Rambla 15 d'abril|24|
+|Camí dels Antigons|8|
+|Alcalde Marian Fonts i Ciurana|30|
+
+
+Per resolució de l'Alcaldia de data 2 d'abril de 2014, es van reservar, com a locals oficials i llocs públics d'ús gratuït per celebrar actes de la campanya electoral de les eleccions de diputats al Parlament Europeu 2014, els següents: 
+
+|Denominació|Emplaçament|Aforament|
+|---|---|---|
+|Sala actes Castell de Masricart|Plaça del Castell, s/n|86|
+|Sala actes Col·legi Públic la Canonja|av. Carrasco i Formiguera, 8|240|
+
+
+Les dites resolucions van ser degudament notificades a la Junta Electoral de Zona mitjançant un certificat acreditatiu de les mateixes. 
+
+En conseqüència, el Ple acorda: 
+
+Donar-se per assabentat de les resolucions de l'Alcaldia de dates 2 d'abril de 2014, per les quals es reserven llocs especials per a la col·locació gratuïta de cartells per a la campanya electoral de les eleccions de diputats al Parlament Europeu 2014 i es reserven, com a locals oficials i llocs públics d'ús gratuït per celebrar actes de la dita campanya electoral. 
+
+# **_2.2.- Sorteig dels components de les Meses electorals per les eleccions al Parlament_** 
+
+**_Europeu del 25 de maig de 2014.-_** _A la vista de la proposta que realitza l'Alcaldia en relació a aquest punt de l'Ordre del Dia, el Ple, amb el vot favorable dels assistents, adopta el següent_
+
+<!-- pàgina 3 -->
+
+_acord:_ 
+
+A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la vigent Llei Orgànica 5/1985, del règim electoral general, una vegada complertes totes les formalitats legals establertes, es procedeix al sorteig públic per a la formació de la mesa electoral que es constituirà el dia 25 de maig de 2014, per a les eleccions convocades mitjançant Reial Decret 213/2014, resultant les persones que s'expressen i per als càrrecs que es detallen. 
+
+# **SECCIÓ: 1 MESA: A** 
+
+# **<u>TITULARS:</u>** 
+
+PRESIDENT: BOFARULL OLIVE, MARIA DNI 48005919C 1r VOCAL: ESTEVE LUQUE, JUAN DNI 39723354P 2n VOCAL: ARELLANO MORAN, SERGIO DNI 39711224E 
+
+# **<u>SUPLENTS:</u>** 
+
+|DEL PRESIDENT: BOFARULL GALLES, SEBASTIAN|DNI 39661898P|
+|---|---|
+|DEL PRESIDENT: CASADO BERNABE, JOSEFA|DNI 39708294J|
+|DEL 1r VOCAL: ASMANE KARAFI, YOUSSEF|DNI 48001430Q|
+|DEL 1r VOCAL: DOLS GUARDIA, ANNA|DNI 39690993P|
+|DEL 2n VOCAL: ESCODA SUAU, ANTONIO|DNI 39643946L|
+|DEL 2n VOCAL: CORNEJO SANRAFAEL, JOSE MARIA|DNI 39714965Z|
+
+
+# **<u>RESERVES ADDICIONALS:</u>** 
+
+|DEL PRESIDENT: FERRE VALVERDE, JOSEFA|DNI 39630556S|
+|---|---|
+|DEL PRESIDENT: CEREZUELA GUIRAO, BLAS|DNI 39665640R|
+|DEL PRESIDENT: GAGO RAMOS, JOSE|DNI 00262956C|
+|DEL PRESIDENT: GONZALEZ GARCIA, DANIEL|DNI 39733578C|
+|DEL PRESIDENT: FRANQUET SUAREZ, ENRIC|DNI 39637280T|
+|DEL PRESIDENT: FERNANDEZ GARRIDO, JORDI|DNI 39718157D|
+|DEL PRESIDENT: ARTERO VILA, FRANCISCO|DNI 39681760K|
+|DEL 1r VOCAL: JIMENEZ ILLAN, LIDIA|DNI 39647789K|
+|DEL 1r VOCAL: GOMEZ JANSA, JORDI|DNI 39727974M|
+|DEL 1r VOCAL: COLL DOMINGO, URSULA|DNI 39681271S|
+|DEL 1r VOCAL: BOFARULL BOSCH, JACOB|DNI 39676665D|
+
+<!-- pàgina 4 -->
+
+|DEL 1r VOCAL: HERNANDEZ DIAZ, JUAN|DNI 39679108Z|
+|---|---|
+|DEL 1r VOCAL: ESTRADE CIURANA, CARLES|DNI 39715296T|
+|DEL 1r VOCAL: DIAZ TOME, JOSE LUIS|DNI 39684947B|
+|DEL 2n VOCAL: DOLS MARTORELL, FRANCESC|DNI 39640453E|
+|DEL 2n VOCAL: CUCHARERO QUILES, MIRIAM|DNI 39718523F|
+|DEL 2n VOCAL: ARAGON CERVERA, FRANCISCA|DNI 39684576P|
+|DEL 2n VOCAL: GARRIDO CURTO, RAMONA|DNI 39698806R|
+|DEL 2n VOCAL: GUELL SANMARTIN, JAVIER|DNI 39727042Q|
+|DEL 2n VOCAL: ALMAZAN CRUZ, NATIVIDAD|DNI 39714440H|
+|DEL 2n VOCAL: CEREZUELA JORDAN, JORGE|DNI 39737152Y|
+
+
+# **SECCIÓ: 1 MESA: B** 
+
+# **<u>TITULARS:</u>** 
+
+|PRESIDENT: OLIVE OLIVE, MARIA TERESA|DNI 39712758S|
+|---|---|
+|1r VOCAL: MARIN GIRONA, TANIA|DNI 47765136R|
+|2n VOCAL: SOLER AMORES, ANGELES|DNI 39700253E|
+
+
+# **<u>SUPLENTS:</u>** 
+
+|DEL PRESIDENT: PEREZ GONZALEZ, MICAELA|DNI 39698520Z|
+|---|---|
+|DEL PRESIDENT: MUÑOZ SERRANO, PATROCINIO|DNI 39672465H|
+|DEL 1r VOCAL: ROMERAL PRADELLS, NURIA|DNI 47774640Y|
+|DEL 1r VOCAL: MARTINEZ FALGUERA, ANNA|DNI 48006668X|
+|DEL 2n VOCAL: ROIG QUERALT, FRANCESC|DNI 39649050V|
+|DEL 2n VOCAL: LABADO MOYA, OLIVA|DNI 39672835C|
+
+
+# **<u>RESERVES ADDICIONALS:</u>** 
+
+|DEL PRESIDENT: LARA PRIETO, JUAN|DNI 39720891Y|
+|---|---|
+|DEL PRESIDENT: LARA QUEROL, MARC|DNI 47772902Q|
+|DEL PRESIDENT: TORRES MORA, M TERESA|DNI 47769289Z|
+|DEL PRESIDENT: MARQUEZ SOLA, ANTONIA|DNI 39689208V|
+|DEL PRESIDENT: VIVES JANE, M TERESA|DNI 39693595B|
+
+<!-- pàgina 5 -->
+
+|DEL PRESIDENT: QUEROL OLIVE, M TERESA|DNI 39667981L|
+|---|---|
+|DEL PRESIDENT: LAZAR , COSMIN|DNI Y1289802E|
+|DEL 1r VOCAL: ORDOÑEZ GARCIA, CARMEN|DNI 39673564J|
+|DEL 1r VOCAL: MUÑOZ GALINDO, FRANCISCO|DNI 31198312P|
+|DEL 1r VOCAL: SERRA ABELLA, RAFAEL|DNI 39847236N|
+|DEL 1r VOCAL: PERALES LORENTE, MARIA JOSEFA|DNI 39675006Y|
+|DEL 1r VOCAL: RUBIO PINEL, JOSE MIGUEL|DNI 39685893Z|
+|DEL 1r VOCAL: SERRANO JIMENEZ, FERNANDA|DNI 39723946W|
+|DEL 1r VOCAL: MATEO MUÑOZ, M CARMEN|DNI 39689824N|
+|DEL 2n VOCAL: PEREIRA TRUJILLO, MANUEL|DNI 39727432S|
+|DEL 2n VOCAL: SOLA CLUA, SILVIA|DNI 39721178V|
+|DEL 2n VOCAL: STAN , RAMONA|DNI Y1289782W|
+|DEL 2n VOCAL: SANTIAGO FERNANDEZ, JOSE|DNI 39661813S|
+|DEL 2n VOCAL: TROCOLIS NUÑEZ, ALBA|DNI 48005338Z|
+|DEL 2n VOCAL: QUILEZ LARA, OSCAR|DNI 48003851E|
+|DEL 2n VOCAL: NAVAS CANO, RUBEN|DNI 39925890Y|
+
+
+# **SECCIÓ: 2 MESA: A** 
+
+# **<u>TITULARS:</u>** 
+
+PRESIDENT: FUENTES MARTINEZ, ANTONIA DNI 39672108Y 1r VOCAL: CABELLO MARTIN, CONCEPCION DNI 47767419F 2n VOCAL: JIMENEZ VICO, MIGUEL ANGEL DNI 39723006M 
+
+# **<u>SUPLENTS:</u>** 
+
+|DEL PRESIDENT: CAMPOS SANTAELLA, LAURA|DNI 48008272G|
+|---|---|
+|DEL PRESIDENT: GUIRAO SANCHEZ, JOSE LUIS|DNI 39726552D|
+|DEL 1r VOCAL: ARTIGAS PULGAR, JUAN JOSE JAIME|DNI 52607617Q|
+|DEL 1r VOCAL: GARCIA BARBERO, ERNESTO|DNI 39693203X|
+|DEL 2n VOCAL: CASTRO FERNANDEZ, FRANCISCO|DNI 76901429D|
+|DEL 2n VOCAL: GARCIA MOLINA, CRISTOBAL|DNI 39643341N|
+
+<!-- pàgina 6 -->
+
+# **<u>RESERVES ADDICIONALS:</u>** 
+
+|DEL PRESIDENT: FUENTE DE LA MARTINEZ, JAVIER|DNI 47757889E|
+|---|---|
+|DEL PRESIDENT: GARCIA DIAZ, JOSE ALBERTO|DNI 39682027N|
+|DEL PRESIDENT: GONZALO GALERA, YOLANDA|DNI 39726032H|
+|DEL PRESIDENT: GALLEGO FERNANDEZ, MONTSERRAT|DNI 39687496F|
+|DEL PRESIDENT: CANOVAS SANCHEZ, AINARA|DNI 47760716C|
+|DEL PRESIDENT: COBA DE LA NAVARRETE, MARIA|DNI 39726017A|
+|DEL PRESIDENT: ARJONA GAZQUEZ, IRENE|DNI 48003306Y|
+|DEL 1r VOCAL: GARCIA MUNTE, JAVIER|DNI 39731780Q|
+|DEL 1r VOCAL: GILABERT GARCIA, MARIA|DNI 26422309R|
+|DEL 1r VOCAL: GOMEZ PEREZ, JORGE|DNI 39718061M|
+|DEL 1r VOCAL: BALLESTEROS MARQUEZ, VIRGINIA|DNI 47764189C|
+|DEL 1r VOCAL: GARCIA QUERO, RAFAELA|DNI 39721949Y|
+|DEL 1r VOCAL: BAZAGA FERNANDEZ, MARGARITA|DNI 18985727D|
+|DEL 1r VOCAL: FERRER CAMPOS, ANTONIO MANUEL|DNI 23788102F|
+|DEL 2n VOCAL: GUTIERREZ ANGUERA, FRANCISCA|DNI 39710570N|
+|DEL 2n VOCAL: CORTES DUQUE, ELENA|DNI 47771201V|
+|DEL 2n VOCAL: BLANCO COBO, EVELINA|DNI 48004314W|
+|DEL 2n VOCAL: GOMEZ FERNANDEZ, EMILIO|DNI 39861365L|
+|DEL 2n VOCAL: CASTILLO RODRIGUEZ, IRENE|DNI 48136128A|
+|DEL 2n VOCAL: COBO CAMPOS, RAFAELA|DNI 39653911W|
+|DEL 2n VOCAL: DIAZ VERDEGAY, FRANCISCO|DNI 27200983X|
+
+
+# **SECCIÓ: 2 MESA: B** 
+
+# **<u>TITULARS:</u>** 
+
+|PRESIDENT: LUENGO COLAS, M EVA|DNI 52277300W|
+|---|---|
+|1r VOCAL: MARQUEZ MONTES, MANUEL|DNI 39629097M|
+|2n VOCAL: TOMAS ALIAU, CEFERINO|DNI 39837440Z|
+
+<!-- pàgina 7 -->
+
+# **<u>SUPLENTS:</u>** 
+
+|DEL PRESIDENT: LOPEZ RAMOS, FELICIANO|DNI 48015248B|
+|---|---|
+|DEL PRESIDENT: MOLINA CARRILLO, SILVIA|DNI 39692449S|
+|DEL 1r VOCAL: PEREZ ARELLANO, TRANSITO|DNI 39669536X|
+|DEL 1r VOCAL: PADILLA CRUZ DE LA, BALTASARA|DNI 39640227A|
+|DEL 2n VOCAL: MORAL CASTILLO, ANTONIO|DNI 39691106Y|
+|DEL 2n VOCAL: SANCHEZ GARCIA, TRINIDAD|DNI 75208401B|
+
+
+# **<u>RESERVES ADDICIONALS:</u>** 
+
+|DEL PRESIDENT: MACIAS BAELO, MARCOS|DNI 39718277Z|
+|---|---|
+|DEL PRESIDENT: SORIANO LEON, SERGIO|DNI 47763713G|
+|DEL PRESIDENT: VICO FERNANDEZ, EVELINA|DNI 39735675R|
+|DEL PRESIDENT: MADUEÑO GARCIA, ANA MARIA|DNI 23276208R|
+|DEL PRESIDENT: NAVARRETE GARCIA, ALFONSO|DNI 39712623H|
+|DEL PRESIDENT: MARROUN AKDAH, ABDELHAMID|DNI 47658074G|
+|DEL PRESIDENT: QUESADA DURAN, SUSANA|DNI 39713583N|
+|DEL 1r VOCAL: SABIO MONTES, JAVIER|DNI 39710081Y|
+|DEL 1r VOCAL: MUÑOZ FORCADA, ROSANA|DNI 39734531F|
+|DEL 1r VOCAL: SECO CIURANA, ALBERTO|DNI 39718964B|
+|DEL 1r VOCAL: SERRANO ASENSIO, EUGENIO|DNI 37695934S|
+|DEL 1r VOCAL: MUÑOZ SABIO, LEONOR|DNI 39737018X|
+|DEL 1r VOCAL: PETITJEAN RODRIGUEZ, CELINA|DNI 39726156G|
+|DEL 1r VOCAL: SANCHEZ FERNANDEZ, JENNIFER|DNI 47756834W|
+|DEL 2n VOCAL: MORAL MORAL, VICTOR|DNI 39654487A|
+|DEL 2n VOCAL: ROMERO LOPEZ, ANTONIA|DNI 39667623Y|
+|DEL 2n VOCAL: MOLINA SANCHEZ, YOLANDA|DNI 39689937X|
+|DEL 2n VOCAL: MARTRAS CAMPOS, JUAN|DNI 79270284W|
+|DEL 2n VOCAL: PARRA GALIAN, VICTOR MANUEL|DNI 39694728V|
+|DEL 2n VOCAL: QUESADA PARRA, JOSE|DNI 39662554C|
+|DEL 2n VOCAL: SANCHEZ LORENTE, JOSE LUIS|DNI 39695132F|
+
+<!-- pàgina 8 -->
+
+# **SECCIÓ: 3 MESA: U** 
+
+# **<u>TITULARS:</u>** 
+
+|PRESIDENT: CEREZUELA AMARO, JUAN LUIS|DNI 39682419J|
+|---|---|
+|1r VOCAL: NIEVAS CHACON, MANUEL|DNI 39708287Y|
+|2n VOCAL: FALCO TUDELA, ELOY|DNI 47769069R|
+
+
+# **<u>SUPLENTS:</u>** 
+
+|DEL PRESIDENT: RUANA TURIEL, DOMINICA|DNI 39733691H|
+|---|---|
+|DEL PRESIDENT: PRYTZ ROMEU, MANUEL|DNI 39721763G|
+|DEL 1r VOCAL: OLIVE GUINOVART, M TERESA<br>|DNI 39670668S|
+|DEL 1r VOCAL: MUÑOZ GAGLIARDI, SANTO|DNI 47760276V|
+|DEL 2n VOCAL: MOLINA MOLINA, SERGIO|DNI 48001606P|
+|DEL 2n VOCAL: ALBA PEREZ, FRANCISCO RAMON|DNI 39723498Z|
+
+
+# **<u>RESERVES ADDICIONALS:</u>** 
+
+|DEL PRESIDENT: MARTINEZ JAQUEL, CRISTINA|DNI 47765668G|
+|---|---|
+|DEL PRESIDENT: BOFARULL VECIANA, NARCIS|DNI 47769481E|
+|DEL PRESIDENT: AVELLAN GALINDO, ANA BELEN|DNI 39737230S|
+|DEL PRESIDENT: SACI KHEMIS, ABDELKRIM|DNI 49876171G|
+|DEL PRESIDENT: GARCIA LOPEZ, JOSE ANDRES|DNI 00675698G|
+|DEL PRESIDENT: COBO TORRENTS, LAURA|DNI 47769722X|
+|DEL PRESIDENT: JIMENEZ CEREZUELA, MARIA JESUS|DNI 39688768Z|
+|DEL 1r VOCAL: NAVARRO GARRIDO, MIGUEL ANGEL|DNI 47759983T|
+|DEL 1r VOCAL: GAMEZ ALBA, CRISTOBAL|DNI 48009075W|
+|DEL 1r VOCAL: FUENTES VICENTE, AITOR|DNI 72484867E|
+|DEL 1r VOCAL: BERNAL CABRE, JOAQUIN|DNI 39831433X|
+|DEL 1r VOCAL: RODRIGUEZ SILVA, NICOLE JAZMIN|DNI 49875969D|
+|DEL 1r VOCAL: GARCIA HORTONEDA, ORIOL|DNI 39732441X|
+|DEL 1r VOCAL: QUEIPO DATO, DAVID|DNI 39700430S|
+|DEL 2n VOCAL: AMPOSTA BOQUERA, JOSE ESTEBAN|DNI 39632457F|
+
+<!-- pàgina 9 -->
+
+DEL 2n VOCAL: BAZAN PUIG, GLORIA DNI 45480046F DEL 2n VOCAL: TRUJILLO SANCHEZ, CRISTOBAL DNI 39693941N DEL 2n VOCAL: QUIÑONES TORTOSA, SERGIO DNI 48002415N DEL 2n VOCAL: SALGADO GIRALDO, JOSEFA DNI 39727062J DEL 2n VOCAL: SENDRA SERRANO, M GLORIA DNI 39695257V DEL 2n VOCAL: VECIANA NOLLA, ROSA MARIA DNI 39633927M 
+
+# **SECCIÓ: 4 MESA: A** 
+
+# **<u>TITULARS:</u>** 
+
+PRESIDENT: CALVO ORTEGA, VICTOR DNI 39713428H 1r VOCAL: HERRERO SANABRIA, VERONICA DNI 39896612F 2n VOCAL: CESTER PEREZ, MARGARITA DNI 39682326N 
+
+# **<u>SUPLENTS:</u>** 
+
+DEL PRESIDENT: JULIA CAÑELLAS, SILVIA DNI 39733209L DEL PRESIDENT: AROCA RUIZ, REBECA DNI 39701020F DEL 1r VOCAL: AVILES ARAEZ, DAVID DNI 44179670M DEL 1r VOCAL: COSO HARO, MARIA DEL CARMEN DNI 47771420Y DEL 2n VOCAL: CRUZ FERNANDEZ, LEILA DNI 39717985K DEL 2n VOCAL: AMADOR DIAZ, JUAN DOMINGO DNI 39730066G 
+
+# **<u>RESERVES ADDICIONALS:</u>** 
+
+DEL PRESIDENT: FERRER BONFILL, SILVIA DNI 47769150J DEL PRESIDENT: BLANCO VILLODRE, VANESSA DNI 39370516J DEL PRESIDENT: ALVAREZ GEA, M JESUS DNI 39735711Z DEL PRESIDENT: CLEMENTE QUIÑONES, MARIA CARMEN DNI 47759147S DEL PRESIDENT: ESTEVE ROCA, GEMMA DNI 47772499G DEL PRESIDENT: DOMINGUEZ CARRETE, JORDI DNI 39719880F DEL PRESIDENT: FERNANDEZ MOYA, JUAN ANTONIO DNI 39718665B DEL 1r VOCAL: CALERO NAVARRO, ROSA MARIA DNI 39717438A DEL 1r VOCAL: JIMENEZ GABARRI, PASCUAL DNI 39724349Z
+
+<!-- pàgina 10 -->
+
+|DEL 1r VOCAL: DIAZ PAPASEIT, RUBEN|DNI 39711925X|
+|---|---|
+|DEL 1r VOCAL: AGRAS MORA, LUIS MIGUEL|DNI 47756587P|
+|DEL 1r VOCAL: FERNANDEZ OJEDA, MARIA FRANCISCA|DNI 39644769Z|
+|DEL 1r VOCAL: ALASTRUE MONNE, GEMA|DNI 39725973M|
+|DEL 1r VOCAL: GALIANA MONTIL, MARC|DNI 48011051T|
+|DEL 2n VOCAL: DOMINGUEZ MENDEZ, ALEJANDRO|DNI 47768374L|
+|DEL 2n VOCAL: FUENTES CABRERA, EVA|DNI 47795374V|
+|DEL 2n VOCAL: DORADO ARAGON, MANUEL|DNI 39639389Q|
+|DEL 2n VOCAL: HORMIGO MULET, CARLOTA|DNI 48012719N|
+|DEL 2n VOCAL: FERRER GOMEZ, CARLOS|DNI 48138389X|
+|DEL 2n VOCAL: FERRE ROLDAN, CRISTIAN|DNI 48014492Z|
+|DEL 2n VOCAL: CEBREROS MARTIN, FRANCISCA|DNI 24868587K|
+
+
+# **SECCIÓ: 4 MESA: B** 
+
+# **<u>TITULARS:</u>** 
+
+|PRESIDENT: TOLEDANO SALINAS, MARIA|DNI 18454232K|
+|---|---|
+|1r VOCAL: SENDRA XATRUCH, MARIA ANTONIA|DNI 39632442S|
+|2n VOCAL: LOPEZ ALVAREZ, ANDRES|DNI 39718936Y|
+
+
+# **<u>SUPLENTS:</u>** 
+
+|DEL PRESIDENT: VARO LARA, CRISTOBAL<br>|DNI 48005965C|
+|---|---|
+|DEL PRESIDENT: MUÑOZ DOMINGUEZ, ALEXANDRE|DNI 47756626R|
+|DEL 1r VOCAL: LANCHARRO MORILLO, MARIA DOLORES|DNI 39682725C|
+|DEL 1r VOCAL: MANRESA MOLET, OLIVIA|DNI 39708058F|
+|DEL 2n VOCAL: PEREZ MONTERO, JOSE MIGUEL|DNI 47766208S|
+|DEL 2n VOCAL: VILARO GAVALDA, CAROLINA|DNI 39703738B|
+
+
+# **<u>RESERVES ADDICIONALS:</u>** 
+
+|DEL PRESIDENT: ORDOÑEZ VIDAL, CARLOS|DNI 47770262K|
+|---|---|
+|DEL PRESIDENT: SANS ANDREU, PEDRO FRANCISCO|DNI 38121954Y|
+|DEL PRESIDENT: MONTIL MOISES, ADORACION|DNI 39871594J|
+
+<!-- pàgina 11 -->
+
+|DEL PRESIDENT: MARTINEZ ORTIZ, LIDIA|DNI 39698843S|
+|---|---|
+|DEL PRESIDENT: RODRIGUEZ GALLEGO, JUAN|DNI 37795514M|
+|DEL PRESIDENT: RODRIGUEZ MARTINEZ, NURIA|DNI 47757248W|
+|DEL PRESIDENT: RIU RUSELL, MARC|DNI 79295233L|
+|DEL 1r VOCAL: RUBIO PINEL, JUANA|DNI 39676313W|
+|DEL 1r VOCAL: NOGUERAS GRANERO, SERGIO|DNI 48004600N|
+|DEL 1r VOCAL: MERINO BELLIDO, DOLORES|DNI 41093758A|
+|DEL 1r VOCAL: VIRGILI GISPERT, GLORIA|DNI 39701344D|
+|DEL 1r VOCAL: QUESADA JIMENEZ, LILIANA|DNI 39737984X|
+|DEL 1r VOCAL: SEGURA SANABRIA, CESAR|DNI 39732925B|
+|DEL 1r VOCAL: MAESTRE LOPEZ, JORGE|DNI 39714815W|
+|DEL 2n VOCAL: MARTIN LOPEZ, YAIZA|DNI 48014745Z|
+|DEL 2n VOCAL: MELERO GALLARDO, SERAFIN|DNI 48000792E|
+|DEL 2n VOCAL: MUÑOZ ESCAMILLA, NATALIA|DNI 47755437P|
+|DEL 2n VOCAL: MAESTRE MARTINEZ, FRANCISCO|DNI 39694349Y|
+|DEL 2n VOCAL: MÁRQUEZ SOLA, MÓNICA|DNI 39704434V|
+|DEL 2n VOCAL: TORRES CASTRO, FRANCISCO|DNI 02064701Z|
+|DEL 2n VOCAL: SOLA JIMENEZ, MARIA|DNI 39855099D|
+
+
+**Segon.** Comunicar aquest acord a la Junta Electoral de Zona, mitjançant certificat acreditatiu del mateix. 
+
+I no havent-hi més assumptes que tractar, s'aixeca la sessió essent les 19 hores i 46 minuts, del contingut de la qual s'aixeca la present acta que signen tots els assistents i jo, el secretari, que dono fe.
+

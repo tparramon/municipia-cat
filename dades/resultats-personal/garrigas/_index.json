@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 0,
+  "total": 13,
+  "amb_text": 1,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 3,
-  "pagines": 0,
+  "pagines": 1,
   "ocr": 0,
-  "pendents": 8
+  "pendents": 7
  },
- "pendents": 8,
+ "pendents": 7,
  "documents": [
   {
    "id": "RP-2026-c715a0",
@@ -255,6 +255,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2024-fa0c6e",
+   "titol": "1 plaça de Tècnic d'administració general — Convocatòria (DOGC 9173)",
+   "data": "2024-05-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=986747&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=986747&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2024-fa0c6e.md",
+   "pagines": 1,
+   "paraules": 249,
+   "sha256": "cd7b0a976e8f98bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16227077"
   }
  ]
 }

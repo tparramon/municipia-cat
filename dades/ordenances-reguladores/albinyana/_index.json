@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 198,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-47b00e",
@@ -570,7 +572,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://albinyana.eadministracio.cat/preview-document/27d957ca-d989-48fb-9e36-a6ac3212ecc9 (https://albinyana.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgEis7C6EJ3KmvJsTM1iKmhAuqTpZNuC_8F5badPTYTJamZr7RV4ody6p0x2HdveO2xBcahb6P1Bdm4H3A-xDMw_irH9-UwrphvErtpctz7N1hw6VdOkzh",
+   "error": "No s'ha pogut llegir https://albinyana.eadministracio.cat/preview-document/27d957ca-d989-48fb-9e36-a6ac3212ecc9 (https://albinyana.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqb_uL9EbW6R2V-3o5jVHrZ10cSMjyA7sIydydbh-QEknVf3wNG_lD01Ni0MBmeuzmxBcahb6P1Bdm4H3A-xDMziBta49hQuzfgBSkwAc0uJcr70x2BNwy",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

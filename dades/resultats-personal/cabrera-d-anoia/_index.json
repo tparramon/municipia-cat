@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1,
   "ocr": 0,
-  "pendents": 40
+  "pendents": 39
  },
- "pendents": 40,
+ "pendents": 39,
  "documents": [
   {
    "id": "RP-2026-91150c",
@@ -204,6 +204,25 @@
    "titol": "4 places de Peó d'oficis varis",
    "data": "2024-11-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=534991&idens=802880001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-e6ebe4",
+   "titol": "1 plaça de Cap de Brigada",
+   "data": "2024-11-26",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=535000&idens=802880001",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

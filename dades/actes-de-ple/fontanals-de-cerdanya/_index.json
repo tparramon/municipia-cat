@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 14,
+  "total": 20,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 380,
+  "pagines": 389,
   "ocr": 0,
-  "pendents": 84
+  "pendents": 82
  },
- "pendents": 84,
+ "pendents": 82,
  "documents": [
   {
    "id": "AP-2026-216dd8",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-791eef",
+   "titol": "Acta del Ple extraordinària del 17 de juny de 2023",
+   "data": "2023-06-17",
+   "url": "https://media.seu-e.cat/acteca/1706940003/2023/38efadd7-6439-4f70-888e-1e0da6fefd98/ACTA%2006%20PLE%20EXTRAORDINARI%20CONSTITUCI%d3%2017062023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706940003/2023/38efadd7-6439-4f70-888e-1e0da6fefd98/ACTA%2006%20PLE%20EXTRAORDINARI%20CONSTITUCI%d3%2017062023.pdf",
+   "fitxer": "documents/AP-2023-791eef.md",
+   "pagines": 7,
+   "paraules": 1820,
+   "sha256": "73437d4b04361f2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-6b334f",
+   "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
+   "data": "2023-06-14",
+   "url": "https://media.seu-e.cat/acteca/1706940003/2023/e4302130-e7ea-4dfd-9916-571c8d8a0258/ACTA%2005%20PLE%20EXTRAORDINARI%2014062023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706940003/2023/e4302130-e7ea-4dfd-9916-571c8d8a0258/ACTA%2005%20PLE%20EXTRAORDINARI%2014062023.pdf",
+   "fitxer": "documents/AP-2023-6b334f.md",
+   "pagines": 2,
+   "paraules": 341,
+   "sha256": "2ed2135c5d151517",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   }

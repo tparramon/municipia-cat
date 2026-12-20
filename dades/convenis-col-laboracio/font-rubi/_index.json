@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 64,
-  "ocr": 1,
-  "pendents": 65
+  "pagines": 88,
+  "ocr": 2,
+  "pendents": 63
  },
- "pendents": 65,
+ "pendents": 63,
  "documents": [
   {
    "id": "CVL-2025-1e6762",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-dcfe16",
+   "titol": "Conveni tipus d'adhesió al Programa anem al teatre, de l'Ajuntament de Font-rubí, organitzat per la Diputació de Barcelona en col·laboració amb els ajuntaments, per als cursos 2024-25, 2025-26, 2026-27, 2027-28 a les comarques de l'Alt Penedès, l'Anoia, el Bages, el Berguedà, el Garraf, el Lluçanès, el Maresme, el Moianès i Osona.",
+   "data": "2024-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0680/2024_11_0680_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0680/2024_11_0680_0.pdf",
+   "fitxer": "documents/CVL-2024-dcfe16.md",
+   "pagines": 14,
+   "paraules": 4411,
+   "sha256": "a6cd785cf6d89593",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "13 de 14 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-691a8f",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant la Secretaria de Territori, Urbanisme i Agenda Urbana del Departament de Territori, l'Institut Català del Sòl (INCASOL) i l'Ajuntament de Font-Rubí per a les obres de rehabilitació de l'església de Sant Vicenç de Morrocurt, al terme municipal de Font-Rubí (Alt Penedès).",
+   "data": "2024-06-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0917/2024_5_0917_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0917/2024_5_0917_0.pdf",
+   "fitxer": "documents/CVL-2024-691a8f.md",
+   "pagines": 10,
+   "paraules": 4696,
+   "sha256": "fa633c2858842c89",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
    "motor": "3",
    "fitxa": null
   }

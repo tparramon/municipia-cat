@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 13,
   "amb_text": 3,
-  "sense_document": 7,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 54,
   "ocr": 0,
-  "pendents": 35
+  "pendents": 32
  },
- "pendents": 35,
+ "pendents": 32,
  "documents": [
   {
    "id": "RP-2026-a0d7a0",
@@ -217,6 +217,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12703411"
+  },
+  {
+   "id": "RP-2024-20fbbf",
+   "titol": "1 plaça de Netejador",
+   "data": "2024-11-05",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=529703&idens=4313590004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-290934",
+   "titol": "1 plaça de Netejador — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2024-10-16",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=525481&idens=4313590004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-5d4704",
+   "titol": "1 plaça d'Arquitecte superior",
+   "data": "2024-10-16",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=525486&idens=4313590004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

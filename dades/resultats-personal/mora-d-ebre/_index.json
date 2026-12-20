@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 11,
+  "amb_text": 2,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 2,
+  "pagines": 16,
   "ocr": 0,
-  "pendents": 106
+  "pendents": 105
  },
- "pendents": 106,
+ "pendents": 105,
  "documents": [
   {
    "id": "RP-2026-f80c68",
@@ -217,6 +217,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2026-2ac5a9",
+   "titol": "Borsa de treball de places de Professor de violoncel — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2026-06-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361672",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361672",
+   "fitxer": "documents/RP-2026-2ac5a9.md",
+   "pagines": 14,
+   "paraules": 4835,
+   "sha256": "2c269c1016a4d8c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21832775"
   }
  ]
 }

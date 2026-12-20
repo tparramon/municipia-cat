@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 3,
-  "sense_document": 7,
+  "total": 13,
+  "amb_text": 5,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 42,
+  "pagines": 46,
   "ocr": 0,
-  "pendents": 52
+  "pendents": 49
  },
- "pendents": 52,
+ "pendents": 49,
  "documents": [
   {
    "id": "RP-2026-7f87bf",
@@ -217,6 +217,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2024-670757",
+   "titol": "1 plaça d'Operari de manteniment",
+   "data": "2024-06-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=502061&idens=804970005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2023-71bd9b",
+   "titol": "3 places d'Auxiliar administratiu",
+   "data": "2023-12-29",
+   "url": "http://bop.diba.cat/anunci/3570804",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3570804",
+   "fitxer": "documents/RP-2023-71bd9b.md",
+   "pagines": 2,
+   "paraules": 390,
+   "sha256": "f6002e3cb858b3e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13373825"
+  },
+  {
+   "id": "RP-2023-57b7ce",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-12-29",
+   "url": "http://bop.diba.cat/anunci/3570818",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3570818",
+   "fitxer": "documents/RP-2023-57b7ce.md",
+   "pagines": 2,
+   "paraules": 355,
+   "sha256": "fe629c2d2d091e68",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13373857"
   }
  ]
 }

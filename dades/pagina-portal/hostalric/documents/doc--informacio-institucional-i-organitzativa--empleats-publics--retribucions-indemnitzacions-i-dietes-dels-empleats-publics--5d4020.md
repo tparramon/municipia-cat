@@ -1,0 +1,52 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--5d4020"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+municipi: "17083"
+titol: "Retribucions dels empleats públics (en format pdf)"
+url: "https://www.seu-e.cat/documents/7738142/9561749/Retribucions+Empleats+P%C3%BAblics/ef2e5c6f-c508-46fe-9e27-ab946b006337"
+pdf: "https://www.seu-e.cat/documents/7738142/9561749/Retribucions+Empleats+P%C3%BAblics/ef2e5c6f-c508-46fe-9e27-ab946b006337"
+pagines: 1
+paraules: 386
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **FUNCIONARIS** 
+
+|**CODI**|**LLOC**|**GRUP**|**NIVELL**|**NOMBRE**<br>**FUNCIONARIS**|**SOU**<br>**ANUAL**|**CO.**<br>**DESTÍ**|**C. ESPECÍFIC**|**PAGUES**<br>**SOU**|**PAGUES C.**<br>**DESTÍ**|**PAGUES C.**<br>**ESPECÍFIC**|**TOTAL**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|L01170834|SECRETARI INTERVENTOR|A1|29|1|13814.04|10823.04|24516.12|1420.72|1803.84|4086.02|56463.78|
+|L01170834|ADMINISTRATIUS|C1|19|3|8968.44|5197.32|6641.52|1291.88|866.22|1106.92|24072.3|
+|L01170834|AUXILIAR ADMINISTRATIUS|C2|15|3|7464.12|4078.68|5389.68|1232.68|679.78|898.28|19743.22|
+
+
+# **POLICIES** 
+
+|**CODI**|**LLOC**|**GRUP**|**NIVELL**|**NOMBRE**<br>**FUNCIONARIS**|**SOU**<br>**BASE**|**C. DESTÍ**<br>**C.**<br>**ESPECÍFIC**|**PAGUES**<br>**SOU**|**PAGUES C.**<br>**DESTÍ**|**PAGUES C.**<br>**ESPECÍFIC**|**PRODUCTIVITAT**|**TOTAL**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|L01170834|CAPORAL|C1|17|1|8968.44|4637.76 7633.8|1291.88|772.96|1272.3|7700|32277.14|
+|L01170834|POLICIA LOCAL|C1|17|6|8968.44|4637.76 5239.16|1291.88|772.96|873.19|0|21783.39|
+||AUX. POLICA|||||||||||
+|L01170834|LOCAL|C2|15|2|7464.12|4078.68 5858.76|1232.68|679.78|976.46|0|20290.48|
+
+
+# **PERSONAL LABORAL** 
+
+|**CODI**|**LLOC**|**GRUP**<br>**COTITZACIÓ**|**NOMBRE**<br>**EFECTIUS**<br>**TIPUS**<br>**JORNADA**|**% JORNADA**|**SOU BASE**|**COMPLEMENT**|**TOTAL**|**TOTAL 100%**<br>**JORNADA**|
+|---|---|---|---|---|---|---|---|---|
+|L01170834|OFICIAL BRIGADA|8|8 C|100|11836.44|9682.38|21518.82|21518.82|
+|L01170834|PEÓ BRIGADA|8|1 C|100|10302.6|5450.34|15752.94|15752.94|
+|L01170834|PEÓ BRIGADA|8|1 P|50|4953.9|3228.82|8182.72|16365.44|
+|L01170834|PERSONAL NETEJA|10|1 P|50|4953.9|2537.5|7491.4|14982.8|
+|L01170834|PERSONAL NETEJA|10|1 C|100|10302.6|5439.14|15741.74|15741.74|
+|L01170834|TÈCNICS AUXILIARS|5|3 C|100|10302.6|11188.17|21490.77|21490.77|
+|L01170834|TÈCNIC AUX. JUVENTUT|5|1 C|100|7727.02|9995.02|17722.04|17722.04|
+|L01170834|BIBLIOTECÀRIA/ARXIVERA|1|1 C|100|10302.6|14190.82|24493.42|24493.42|
+|L01170834|AUXILIAR ADMINISTRATIU|7|1 P|55|9959.6|100.94|10060.54|18291.89|
+|L01170834|TÈCNICA PATRIMONI|1|1 P|50|13559.98|7572.04|21132.02|42264.04|
+|L01170834|RECEPCIONISTA|7|1 C|100|10302.6|8878.52|19181.12|19181.12|
+|L01170834|ENCARREGAT  ZONA ESPORTIVA|10|2 C|100|10302.6|7701.82|18004.42|18004.42|
+

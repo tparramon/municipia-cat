@@ -1,0 +1,44 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9957d8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17083"
+titol: "(descarregar pdf)"
+url: "https://seu-e.cat/documents/7738142/10270633/EXCEL+CANDIDATS+OAC.pdf/8170ed5c-9e81-47cc-93b5-5dccc76f1467"
+pdf: "https://seu-e.cat/documents/7738142/10270633/EXCEL+CANDIDATS+OAC.pdf/8170ed5c-9e81-47cc-93b5-5dccc76f1467"
+pagines: 1
+paraules: 208
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**NUM**|**NOM**|**PRÀCTICA**<br>**10 PUNTS**|**TOTAL**<br>**MÈRITS**|**ENTREVISTA**<br>**3PUNTS**|**TOTAL**|
+|---|---|---|---|---|---|
+|22|JIMENEZ MONTILLA CRISTINA|7|7,3|2,5|16,8|
+|25|SANCHEZ TORTOSA LORENA|8|3,86|2,5|14,36|
+|3|LUNAR RAMIREZ JOSEFA|5|6,5|2,5|14|
+|18|DOLTRA LLINAS DEL TORRENT ROSA MARIA|5|5,9|2,5|13,4|
+|6|BOADA MEJORADA ROSA|5|5,5|2,5|13|
+|4|GONZALEZ RUBIO RAUL|5,5|4,08|2,5|12,08|
+|24|BARRABES LABRADOR ARES|6|1,06|2,5|9,56|
+|1|VILA SERRA MARGARITA|NO APTE||||
+|2|RODRIGUEZ ZAMBRANO MARIA DEL CARMEN|NO APTE||||
+|5|PRAT GUAL JOEL|NO APTE||||
+|7|HUECAS CADEFAU MONICA|NO APTE||||
+|8|CEBALLOS PALACIO ANA MARIA|NO APTE||||
+|9|MIRANDA GONZALEZ IRIS|NO APTE||||
+|10|MORENILLA MARTINEZ SILVIA|NO APTE||||
+|11|CANALS PUIGNAU GEMMA|NO APTE||||
+|12|DE LA OSA ORELLANA MONTSE|NO APTE||||
+|13|ARAGONES BLANCH ANNA|NO APTE||||
+|14|BAQUERO BARBERO HECTOR|NO APTE||||
+|15|DELGADO DURAN MARC|NO APTE||||
+|16|ZAMORA TINOCO BIANCA|NO APTE||||
+|17|ARGEMI PRAT JOANA|NO APTE||||
+|19|VILAR CRIVELLE SERGI|NO APTE||||
+|20|SANCHEZ BENITEZ ALBA|NO APTE||||
+|21|MARTINEZ NONELL SILVIA|NO APTE||||
+|23|LOPEZ SEGURA ANA MARIA|NO APTE||||
+

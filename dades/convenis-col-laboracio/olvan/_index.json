@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 61,
+  "pagines": 72,
   "ocr": 0,
-  "pendents": 25
+  "pendents": 24
  },
- "pendents": 25,
+ "pendents": 24,
  "documents": [
   {
    "id": "CVL-2025-107882",
@@ -215,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-9ce16e",
+   "titol": "Conveni marc interadministratiu de col·laboració entre el Consell Comarcal del Berguedà i l'Ajuntament d'Olvan per a l'organització i finançament en matèria de serveis socials i altres programes relatius al benestar social 2023-2025.",
+   "data": "2023-11-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2378/2023_11_2378_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2378/2023_11_2378_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 2906,
+   "sha256": "dd38f33e6b7689d3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
    "motor": "3",
    "fitxa": null
   }

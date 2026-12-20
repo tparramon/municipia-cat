@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 62,
+  "pagines": 66,
   "ocr": 0,
-  "pendents": 39
+  "pendents": 38
  },
- "pendents": 39,
+ "pendents": 38,
  "documents": [
   {
    "id": "CVL-2026-4ddd9f",
@@ -212,6 +212,25 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-6dcab3",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Santa Cristina d'Aro per al desenvolupament del programa Treball i Formació 2023, línia MG52, PRGC  i PANP 2023.",
+   "data": "2023-08-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2841/2023_11_2841_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2841/2023_11_2841_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 1466,
+   "sha256": "ca2f939bbf11f08f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,

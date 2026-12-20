@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 20,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2015-3aa77d",
@@ -84,12 +86,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64402"
   },
   {
-   "id": "ET-2012-a432d0",
+   "id": "ET-2012-b6ee5f",
    "titol": "Estatuts de l'organisme autònom Alcover Ràdio — Aprovació inicial de modificació (BOPT 119)",
    "data": "2012-05-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120523/BOPT_20120523_006_006.pdf&953806b7ee0917dc8de45f165081280c99252e806d2c4e7e66fd0de792c2e0ba",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120523/BOPT_20120523_006_006.pdf&a3c388974670b10a738f29c1cdba45b72508c44cc69098ff16f959e984403baa",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2012_05_20120523_BOPT_20120523_006_006.pdf",
-   "fitxer": "documents/ET-2012-a432d0.md",
+   "fitxer": "documents/ET-2012-b6ee5f.md",
    "pagines": 1,
    "paraules": 136,
    "sha256": "73bfb1df71e0db60",
@@ -103,12 +105,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64402"
   },
   {
-   "id": "ET-2003-3a8cf0",
+   "id": "ET-2003-944124",
    "titol": "Estatuts de l'organisme autònom Alcover Ràdio — Aprovació definitiva (BOPT 240)",
    "data": "2003-10-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/10/20031018/BOPT_20031018_032_034.pdf&a1c0300665c76bce7ba05592607f90e11cb10ba2e48036808e61e6b9afccc390",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/10/20031018/BOPT_20031018_032_034.pdf&5642417b6d51d20e40c5011b3f4f689f22609b1ecf883a5fde1314780dde5ef6",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_10_20031018_BOPT_20031018_032_034.pdf",
-   "fitxer": "documents/ET-2003-3a8cf0.md",
+   "fitxer": "documents/ET-2003-944124.md",
    "pagines": 3,
    "paraules": 3216,
    "sha256": "3f6ed2a50ed4fb26",
@@ -122,12 +124,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64402"
   },
   {
-   "id": "ET-2003-2c875f",
+   "id": "ET-2003-2b2f2c",
    "titol": "Estatuts de l'organisme autònom Alcover Ràdio — Aprovació inicial (BOPT 54)",
    "data": "2003-03-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030306/BOPT_20030306_012_012.pdf&450edbc7a5b9e181d102fc05ea427f7b9fdb5cc97a9a0179bc06079f2722c8a1",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030306/BOPT_20030306_012_012.pdf&cbdfd471ddfe5a79212f2b7bf0189a57edf45c088c1114b6155472105824f4f8",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_03_20030306_BOPT_20030306_012_012.pdf",
-   "fitxer": "documents/ET-2003-2c875f.md",
+   "fitxer": "documents/ET-2003-2b2f2c.md",
    "pagines": 1,
    "paraules": 848,
    "sha256": "d93532edb6e55ef0",
@@ -141,12 +143,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64402"
   },
   {
-   "id": "ET-2002-19ee38",
+   "id": "ET-2002-800ced",
    "titol": "Estatuts del Museu Municipal d'Alcover",
    "data": "2002-05-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020511/BOPT_20020511_017_024.pdf&19a0b6daba31ad4150bd132827ba5f39a6d8e003f6b9582766a40e497fdab059",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020511/BOPT_20020511_017_024.pdf&9d0ad2699fcd5cc58f1d3c63fb83b70ef8c30b73e9c78039921754cdfd79a668",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_05_20020511_BOPT_20020511_017_024.pdf",
-   "fitxer": "documents/ET-2002-19ee38.md",
+   "fitxer": "documents/ET-2002-800ced.md",
    "pagines": 8,
    "paraules": 9186,
    "sha256": "1e3610b055b21fa5",
@@ -160,12 +162,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/26939"
   },
   {
-   "id": "ET-2001-b9f015",
+   "id": "ET-2001-e511ff",
    "titol": "Estatuts del Museu Municipal d'Alcover — Aprovació inicial (BOPT 273)",
    "data": "2001-11-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/11/20011127/BOPT_20011127_006_006.pdf&d684390d8d16dc9a1bd6af4271e94d32e5a91bd81b7cdbf7ce734deaeaa225ca",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/11/20011127/BOPT_20011127_006_006.pdf&bad9c54f578233ca81be93eb99221b45591f7718ef3afd237ba9c7797639fe4a",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2001_11_20011127_BOPT_20011127_006_006.pdf",
-   "fitxer": "documents/ET-2001-b9f015.md",
+   "fitxer": "documents/ET-2001-e511ff.md",
    "pagines": 1,
    "paraules": 884,
    "sha256": "5a4eb76b50eecf49",

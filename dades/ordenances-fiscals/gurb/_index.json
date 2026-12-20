@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/gurb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/gurb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "099",
+   "nom": "GURB",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 94,
-  "publicacions": 16,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "pagines": 142,
+  "publicacions": 23,
+  "publicacions_text": 22,
+  "amb_text": 22
  },
  "exercicis": [
   2025,
@@ -58,7 +64,6 @@
      "ICIO",
      "IIVTNU",
      "TX-RESIDUS",
-     "TX-DOCUMENTS",
      "TX-EQUIPAMENTS",
      "TX-SERVEIS-SOCIALS",
      "PP-EQUIPAMENTS"
@@ -79,12 +84,6 @@
      ],
      "IIVTNU": [
       "4"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "14"
      ],
      "TX-EQUIPAMENTS": [
       "16"
@@ -126,6 +125,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18288192",
    "classificacio": {
     "codis": [
+     "TX-CEMENTIRI",
      "TX-ESPORTS",
      "TX-ESPECTACLES",
      "PP-EQUIPAMENTS"
@@ -135,6 +135,9 @@
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
+     "TX-CEMENTIRI": [
+      "18"
+     ],
      "TX-ESPORTS": [
       "16"
      ],
@@ -400,9 +403,6 @@
      "ICIO": [
       "5"
      ],
-     "TX-RESIDUS": [
-      "8"
-     ],
      "TX-EQUIPAMENTS": [
       "16"
      ],
@@ -464,9 +464,6 @@
      ],
      "ICIO": [
       "5"
-     ],
-     "TX-RESIDUS": [
-      "8"
      ],
      "TX-ACTIVITATS": [
       "15"
@@ -720,6 +717,7 @@
      "ICIO",
      "IIVTNU",
      "TX-RESIDUS",
+     "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
      "TX-ESCOLA-BRESSOL",
@@ -746,20 +744,14 @@
      "IIVTNU": [
       "4"
      ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "14"
+     "TX-CEMENTIRI": [
+      "18"
      ],
      "TX-ACTIVITATS": [
       "15"
      ],
      "TX-ESCOLA-BRESSOL": [
       "9"
-     ],
-     "TX-AUTOTAXI": [
-      "12"
      ],
      "PP-EQUIPAMENTS": [
       "13"
@@ -799,6 +791,7 @@
      "IVTM",
      "ICIO",
      "IIVTNU",
+     "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
      "TX-ESPORTS",
@@ -824,17 +817,14 @@
      "IIVTNU": [
       "4"
      ],
-     "TX-DOCUMENTS": [
-      "14"
+     "TX-CEMENTIRI": [
+      "18"
      ],
      "TX-ACTIVITATS": [
       "15"
      ],
      "TX-ESPORTS": [
       "16"
-     ],
-     "TX-AUTOTAXI": [
-      "12"
      ],
      "TX-EQUIPAMENTS": [
       "16"
@@ -851,6 +841,260 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-715208",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-715208.md",
+   "pagines": 12,
+   "paraules": 7551,
+   "sha256": "71520853fc2ebec1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "099",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-0ff9ba",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-0ff9ba.md",
+   "pagines": 6,
+   "paraules": 3176,
+   "sha256": "0ff9ba66827a64e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "099",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-e29d60",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-e29d60.md",
+   "pagines": 11,
+   "paraules": 6373,
+   "sha256": "e29d602099543703",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "099",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-b3d63e",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-b3d63e.md",
+   "pagines": 7,
+   "paraules": 3678,
+   "sha256": "b3d63e4f58ee5f31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "099",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-cf99d7",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "cf99d78ed4d6e493",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "099",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-8bf59a",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-8bf59a.md",
+   "pagines": 3,
+   "paraules": 1196,
+   "sha256": "8bf59a4f568809ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "099",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "18"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-85c632",
+   "titol": "Taxa per aprofitaments especials — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-85c632.md",
+   "pagines": 4,
+   "paraules": 2198,
+   "sha256": "85c632511491828e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "099",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2026
    }
   }
  ]

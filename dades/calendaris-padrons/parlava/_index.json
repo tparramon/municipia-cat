@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 3,
+  "total": 22,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 17,
-  "pagines": 13,
+  "pagines": 24,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-73373b",
@@ -407,6 +407,44 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/152823"
+  },
+  {
+   "id": "CF-2004-e90a08",
+   "titol": "Calendari i padrons fiscals per a l'any 2004",
+   "data": "2004-03-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/03/20040303/BOPG_20040303_007_012.pdf&6063abe31ae5ec750159a074fb920cf71131dc329515cb3c1091cc2598f8d730",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_03_20040303_BOPG_20040303_007_012.pdf",
+   "fitxer": "documents/CF-2004-e90a08.md",
+   "pagines": 6,
+   "paraules": 2721,
+   "sha256": "3a8a48bc54cea58c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/106596"
+  },
+  {
+   "id": "CF-2003-82c68f",
+   "titol": "Calendari i padrons fiscals per a l'any 2003",
+   "data": "2003-03-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030306/BOPG_20030306_015_019.pdf&837a46a10a66316b302d9cd2f0aa61114139b7d94ef534b6cc233ee982fc825a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_03_20030306_BOPG_20030306_015_019.pdf",
+   "fitxer": "documents/CF-2003-82c68f.md",
+   "pagines": 5,
+   "paraules": 2649,
+   "sha256": "584a7588fd9ab3ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/64418"
   }
  ]
 }

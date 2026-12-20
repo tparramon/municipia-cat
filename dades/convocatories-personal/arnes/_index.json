@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 17,
-  "amb_text": 10,
-  "sense_document": 7,
+  "total": 20,
+  "amb_text": 11,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 158,
+  "pagines": 160,
   "ocr": 0,
-  "pendents": 53
+  "pendents": 50
  },
- "pendents": 53,
+ "pendents": 50,
  "documents": [
   {
    "id": "CP-2026-1530f1",
@@ -350,6 +350,63 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17094219"
+  },
+  {
+   "id": "CP-2024-af4db1",
+   "titol": "Borsa de treball de places d'Agent cívic en espais naturals — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2024-03-11",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=485063&idens=4301890004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-edb7c0",
+   "titol": "Borsa de treball de places d'Agent cívic en espais naturals — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2024-03-01",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=483259&idens=4301890004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-247d17",
+   "titol": "1 plaça d'Operari de neteja de dependències municipals",
+   "data": "2024-02-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240228&anyp=2024&num=01527&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240228&anyp=2024&num=01527&v=i",
+   "fitxer": "documents/CP-2024-247d17.md",
+   "pagines": 2,
+   "paraules": 588,
+   "sha256": "a01a193bf1a52b50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12663870"
   }
  ]
 }

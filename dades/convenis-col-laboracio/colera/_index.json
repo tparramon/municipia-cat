@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
+  "total": 16,
   "amb_text": 9,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 5,
+  "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 166,
+  "pagines": 170,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-e91707",
@@ -310,6 +310,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-19b545",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament de Colera, per a la gestió i execució de les actuacions en l'àmbit de la candidatura FEDER Eix 6 Projecte de conservació, foment i desenvolupament del patrimoni natural i cultural de l'Alt Empordà.",
+   "data": "2016-05-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0325/2016_11_0325_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0325/2016_11_0325_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "fa9efb83b05c1288",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

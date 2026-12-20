@@ -1,0 +1,46 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--9beb84"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "43005"
+titol: "Execució pressupostaria 1T2021"
+url: "https://seu-e.cat/documents/6990119/11790990/Execuci%C3%B3+pressupost%C3%A0ria+1T21+OOAA+Radio.pdf/ebe0f362-2e9b-4589-a30d-a42f043a3275"
+pdf: "https://seu-e.cat/documents/6990119/11790990/Execuci%C3%B3+pressupost%C3%A0ria+1T21+OOAA+Radio.pdf/ebe0f362-2e9b-4589-a30d-a42f043a3275"
+pagines: 1
+paraules: 475
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercic... https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2021... 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2021** 
+
+**Entidad Local: 09-43-005-AO-001 O. Aut. Alcover Ràdio** _(15283)_ 
+
+v.0.0.6-10.34.251.85 
+
+Atención: recuerde que los cambios que haga aquí pueden afectar a otros formularios, como por ejemplo el Calendario y Presupuesto de tesorería. 
+
+# **F.1.1.1 Resumen Clasificación Económica** 
+
+**(Unidad: Euros)** 
+
+**No olvide pulsar “Enviar” antes de abandonar el formulario** 
+
+
+<!-- Start of picture text -->
+Ejercicios<br>Ejercicio Corriente cerrados<br>Estimación<br>(A) Derechos<br>Previsiones Estimación<br>iniciales Previsiones (B) Derechos Recaudación Recaudación Reconocidos Desviación<br>INGRESOS Reconocidos Netos a<br>Presupuesto2021 definitivas alfinal de Netos (2) Liquida (2) Liquida (2) 31-12-2021 (B)/(A)-1 Observaciones<br>ejercicio (1)<br>1 Impuestos directos<br>2 Impuestos indirectos<br>3 Tasas y otros ingresos 539,00 539,00 1,00 1,00 0,00 1,00 -1,00<br>4 Transferencias corrientes 28.500,00 28.500,00 0,00 0,00 19.837,50 28.500,00 -1,00<br>5 Ingresos patrimoniales<br>6 Enajenación de inversiones reales<br>7 Transferencias de capital<br>8 Activos financieros<br>9 Pasivos financieros<br>Total Ingresos 29.039,00 29.039,00 1,00 1,00 19.837,50 28.501,00 -1,00<br>Ejercicios<br>Ejercicio Corriente cerrados<br>Estimación<br>(A)<br>Obligaciones<br>Créditos Estimación (B) Reconocidas<br>GASTOS iniciales Créditos Obligaciones Pagos Liquidos Pagos Liquidos Netas a Desviación<br>Presupuesto definitivos al Reconocidas (2) (2) 31-12-2021 (B)/(A)-1 Observaciones<br>2021 final de Netos (2)<br>ejercicio (1)<br>1 Gastos de personal 26.979,00 26.979,00 5.925,11 5.925,11 0,00 26.979,00 -0,78<br>2 Gastos en bienes corrientes yservicios 1.760,00 1.760,00 0,00 0,00 1.261,36 900,00 -1,00<br>3 Gastos financieros 100,00 100,00 0,00 0,00 0,00 0,00 -1,00<br>4 Transferencias corrientes<br>5 Fondo de contingencia y Otros<br>imprevistos<br>6 Inversiones reales 200,00 200,00 0,00 0,00 0,00 0,00 -1,00<br>7 Transferencias de capital<br>8 Activos financieros<br>9 Pasivos financieros<br>Total Gastos 29.039,00 29.039,00 5.925,11 5.925,11 1.261,36 27.879,00 -0,80<br><!-- End of picture text -->
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado , incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio (2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**No olvide pulsar “Enviar” antes de abandonar el formulario** 
+
+
+1 de 1 
+
+26/05/2021 10:58
+

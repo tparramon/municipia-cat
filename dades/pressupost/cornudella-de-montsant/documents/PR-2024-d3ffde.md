@@ -1,0 +1,52 @@
+---
+id: "PR-2024-d3ffde"
+tipus: "pressupost"
+municipi: "43049"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 2/23 (BOPT 0)"
+data: "2024-06-25"
+font:
+  url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240625&anyp=2024&num=05387&v=i"
+  pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240625&anyp=2024&num=05387&v=i"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "5b15d7d32a6b91a4"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/16652552"
+---
+
+<!-- pàgina 1 -->
+
+Ajuntament  de Cornudella de Montsant Priorat 
+
+# **ANUNCI** 
+
+L'expedient de modificació de crèdit número 02-2023, del pressupost vigent de l’Ajuntament, finançat mitjançant transferències de crèdit, expedient núm.1224/2023, s’ha publicat al BOPT, de data 13 de maig de 2024 – CVE 2024-03991, i no s’hi ha presentat cap reclamació ni cap suggeriment. 
+
+L’expedient ha quedat definitivament aprovat en data 4 de juny de 2024 i es fan públics els capítols modificats. La quantitat definitiva dels capítols és la següent: 
+
+
+|**CAPÍTOL**|**CRÈDIT INICIAL**|**MC 1 –**<br>**Incorporació de**<br>**romanents**|**MC 2 -**<br>**Transferències de**<br>**crèdit positives**|**MC- 2**<br>**Transferències de**<br>**crèdit negatives**|**CREDIT DEFINITIU**|
+|---|---|---|---|---|---|
+|**CAPITOL 1**|**463.157,18**|**0,00**|**30.860,00**|**-11.600,00**|**482.417,18**|
+|**CAPITOL 2**|**1.006.280,75**|**7.243,75**|**38.450,00**|**-40.110,00**|**1.011.864,50**|
+|**CAPÍTOL 3**|**17.513,15**|**0,00**|**340,00**|**-340,00**|**17.513,15**|
+|**CAPÍTOL 4**|**43.380,06**|**0,00**|**0,00**|**0,00**|**43.380,06**|
+|**CAPÍTOL 5**|**10.500,00**|**0,00**|**0,00**|**-10.490,00**|**10,00**|
+|**CAPITOL 6**|**559.158,86**|**24.000,00**|**26.000,00**|**-33.110,00**|**576.048,86**|
+|**CAPITOL 9**|**10,00**|**20.869,04**|**0,00**|**0,00**|**20.879,04**|
+|**TOTAL**|**2.100.000,00**|**52.112,79**|**95.650,00**|**95.650,00**|**2.152.112,79**|
+
+
+Contra l’aprovació definitiva, les persones legitimades podran interposar recurs contenciós administratiu davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos des de l’endemà de la publicació d’aquest anunci. 
+
+Cornudella de Montsant, a data de signatura electrònica 
+
+L’Alcaldessa 
+
+(document signat electrònicament) 
+
+Meritxell Cardona López 
+
+Tel. 977 561 416 977 561418 Fax 977 561 419 c. Comte de Rius, 10 43360 Cornudella de Montsant aj.cornudella@altanet.org
