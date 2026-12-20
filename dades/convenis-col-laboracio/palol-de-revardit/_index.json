@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 5,
+  "total": 15,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 54,
+  "pagines": 62,
   "ocr": 3,
-  "pendents": 25
+  "pendents": 23
  },
- "pendents": 25,
+ "pendents": 23,
  "documents": [
   {
    "id": "CVL-2025-2f9b62",
@@ -272,6 +272,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-64ff7d",
+   "titol": "Conveni per a la delegació de competències i la prestació d'assistència tècnica en matèria d'enginyeria i arquitectura entre el Consell Comarcal del Pla de l'Estany i l'Ajuntament de Palol de Revardit amb la finalitat d'executar l'actuació consistent en les obres del projecte de condicionament i millores a la zona esportiva de Palol de Revardit.",
+   "data": "2023-11-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3571/2023_11_3571_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3571/2023_11_3571_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "2027e4a3aa702199",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-591fa6",
+   "titol": "Addenda per a l'any 2023 al Conveni de delegació de competències de l'Ajuntament de Palol de Revardit a favor del Consell Comarcal del Pla de l'Estany, per a la prestació dels serveis en matèria de recollida i tractament de residus municipals.",
+   "data": "2023-07-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3087/2023_11_3087_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3087/2023_11_3087_0.pdf",
+   "fitxer": "documents/CVL-2023-591fa6.md",
+   "pagines": 2,
+   "paraules": 756,
+   "sha256": "36231519f1c5d708",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   }

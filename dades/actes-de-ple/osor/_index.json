@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 313,
+  "pagines": 320,
   "ocr": 0,
-  "pendents": 95
+  "pendents": 94
  },
- "pendents": 95,
+ "pendents": 94,
  "documents": [
   {
    "id": "AP-2025-f3bfc3",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-b8f399",
+   "titol": "Acta del Ple extraordinària del 17 de juny de 2023",
+   "data": "2023-06-17",
+   "url": "https://media.seu-e.cat/acteca/1711690004/2023/63954d3b-1941-40f9-97a7-08fed90da4cc/Acta%2006-2023%2017-06-2023%20constitucio%20ajuntament.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1711690004/2023/63954d3b-1941-40f9-97a7-08fed90da4cc/Acta%2006-2023%2017-06-2023%20constitucio%20ajuntament.pdf",
+   "fitxer": "documents/AP-2023-b8f399.md",
+   "pagines": 7,
+   "paraules": 2345,
+   "sha256": "c9c750e1a80c0785",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": null
   }

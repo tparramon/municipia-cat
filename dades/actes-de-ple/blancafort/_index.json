@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 592,
+  "pagines": 610,
   "ocr": 0,
-  "pendents": 115
+  "pendents": 113
  },
- "pendents": 115,
+ "pendents": 113,
  "documents": [
   {
    "id": "AP-2026-fc3b5c",
@@ -291,6 +291,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 64,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-c864d3",
+   "titol": "Acta del Ple urgent del 9 de desembre de 2024",
+   "data": "2024-12-09",
+   "url": "https://media.seu-e.cat/acteca/4302900000/2024/d0466353-3c70-4e41-8c5c-f31746931921/10-2024%20Acta%20Ple%20%20extraordinari%20urgent%20de%209%20de%20desembre%20de%202024.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4302900000/2024/d0466353-3c70-4e41-8c5c-f31746931921/10-2024%20Acta%20Ple%20%20extraordinari%20urgent%20de%209%20de%20desembre%20de%202024.pdf",
+   "fitxer": "documents/AP-2024-c864d3.md",
+   "pagines": 8,
+   "paraules": 2885,
+   "sha256": "692bf7a4fefa4b3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-5cd180",
+   "titol": "Acta del Ple ordinària del 6 de novembre de 2024",
+   "data": "2024-11-06",
+   "url": "https://media.seu-e.cat/acteca/4302900000/2024/69707e15-2e24-45ee-8198-fac105c85b54/9-2024%20Acta%20Ple%20ordinari%20de%206%20de%20novembre%20de%202024.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4302900000/2024/69707e15-2e24-45ee-8198-fac105c85b54/9-2024%20Acta%20Ple%20ordinari%20de%206%20de%20novembre%20de%202024.pdf",
+   "fitxer": "documents/AP-2024-5cd180.md",
+   "pagines": 10,
+   "paraules": 3932,
+   "sha256": "b7ab1e6f8170e6d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
    "motor": "3",
    "fitxa": null
   }

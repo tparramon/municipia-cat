@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 185,
+  "pagines": 194,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 1
  },
- "pendents": 2,
+ "pendents": 1,
  "documents": [
   {
    "id": "AP-2021-c6c333",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-b9d184",
+   "titol": "Acta del Ple ordinària del 31 de gener de 2019",
+   "data": "2019-01-31",
+   "url": "https://media.seu-e.cat/acteca/2517650006/2019/d57dc3d0-9770-4241-90fa-8a7471a255d2/10aL%20-%20201900131%20num23%20ACTA%20ord.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2517650006/2019/d57dc3d0-9770-4241-90fa-8a7471a255d2/10aL%20-%20201900131%20num23%20ACTA%20ord.pdf",
+   "fitxer": "documents/AP-2019-b9d184.md",
+   "pagines": 9,
+   "paraules": 3851,
+   "sha256": "9a653fa5a2b04f2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }

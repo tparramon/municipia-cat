@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 15,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 152,
+  "pagines": 180,
   "ocr": 0,
-  "pendents": 97
+  "pendents": 95
  },
- "pendents": 97,
+ "pendents": 95,
  "documents": [
   {
    "id": "AP-2026-8aeff7",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-04bfe8",
+   "titol": "Acta del Ple extraordinària del 22 de febrer de 2024",
+   "data": "2024-02-22",
+   "url": "https://media.seu-e.cat/acteca/4311400000/2024/bc280193-a00b-4577-9cfe-575d3c5dfc28/01_Acta_PE_20240222_S_P.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4311400000/2024/bc280193-a00b-4577-9cfe-575d3c5dfc28/01_Acta_PE_20240222_S_P.pdf",
+   "fitxer": "documents/AP-2024-04bfe8.md",
+   "pagines": 21,
+   "paraules": 8534,
+   "sha256": "9aff4d77065678c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-a7b7ed",
+   "titol": "Acta del Ple ordinària del 18 de desembre de 2023",
+   "data": "2023-12-18",
+   "url": "https://media.seu-e.cat/acteca/4311400000/2023/ca646750-3148-49b1-bbb9-a6c9d370c3a9/09_Acta_PO20231218_P.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4311400000/2023/ca646750-3148-49b1-bbb9-a6c9d370c3a9/09_Acta_PO20231218_P.pdf",
+   "fitxer": "documents/AP-2023-a7b7ed.md",
+   "pagines": 7,
+   "paraules": 2708,
+   "sha256": "f4124cdeb174a4e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": null
   }

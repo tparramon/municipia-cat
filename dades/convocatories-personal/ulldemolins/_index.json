@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 6,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 73,
+  "pagines": 115,
   "ocr": 0,
-  "pendents": 25
+  "pendents": 23
  },
- "pendents": 25,
+ "pendents": 23,
  "documents": [
   {
    "id": "CP-2026-14daa1",
@@ -255,6 +255,44 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20367137"
+  },
+  {
+   "id": "CP-2025-5049bb",
+   "titol": "Borsa de treball de places d'Agent cívic",
+   "data": "2025-06-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346799",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346799",
+   "fitxer": "documents/CP-2025-5049bb.md",
+   "pagines": 21,
+   "paraules": 8002,
+   "sha256": "3d41f9a0ca63ee29",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19579667"
+  },
+  {
+   "id": "CP-2025-f09726",
+   "titol": "Borsa de treball de places d'Agent cívic",
+   "data": "2025-05-20",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346102",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346102",
+   "fitxer": "documents/CP-2025-f09726.md",
+   "pagines": 21,
+   "paraules": 7972,
+   "sha256": "d965775d2f0f2153",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19474380"
   }
  ]
 }

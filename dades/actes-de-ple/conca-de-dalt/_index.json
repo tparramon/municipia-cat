@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 16,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 368,
+  "pagines": 373,
   "ocr": 0,
-  "pendents": 177
+  "pendents": 176
  },
- "pendents": 177,
+ "pendents": 176,
  "documents": [
   {
    "id": "AP-2026-52ce8f",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 23,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-ea9674",
+   "titol": "Acta del Ple extraordinària del 16 de abril de 2024",
+   "data": "2024-04-16",
+   "url": "https://media.seu-e.cat/acteca/2516150006/2024/577fd948-bb0f-482a-a49e-4b2c53218d8f/ACTA_%202_Ple_extraordinari_de_16.04.2024.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2516150006/2024/577fd948-bb0f-482a-a49e-4b2c53218d8f/ACTA_%202_Ple_extraordinari_de_16.04.2024.pdf",
+   "fitxer": "documents/AP-2024-ea9674.md",
+   "pagines": 5,
+   "paraules": 1170,
+   "sha256": "483116ab2fac158f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }
