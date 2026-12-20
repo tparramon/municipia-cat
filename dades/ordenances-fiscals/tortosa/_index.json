@@ -1,0 +1,402 @@
+{
+ "municipi": {
+  "ine": "43155",
+  "nom": "Tortosa",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www2.tortosa.cat",
+  "slug_portal": "tortosa"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/tortosa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 33,
+  "publicacions": 10,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-6b39f1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. T-2, taxa per recollida d'escombraries, article 6è (BOPT 0)",
+   "data": "2024-10-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241024&anyp=2024&num=09569&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241024&anyp=2024&num=09569&v=i",
+   "fitxer": "documents/OF-2024-6b39f1.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "0e329b35b91b306b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295708",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. T-2, taxa per recollida d'escombraries, article 6è",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-382bb9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. T-2, taxa per recollida d'escombraries, article 6è (BOPT 0)",
+   "data": "2024-12-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11832&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11832&v=i",
+   "fitxer": "documents/OF-2024-382bb9.md",
+   "pagines": 3,
+   "paraules": 1214,
+   "sha256": "bfd6dad677e45b70",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295708",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. T-2, taxa per recollida d'escombraries, article 6è",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c1ba85",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic d'aparcament al pàrquing de la plaça d'Alfons XII (BOPT 0)",
+   "data": "2025-01-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250129&anyp=2025&num=00759&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250129&anyp=2025&num=00759&v=i",
+   "fitxer": "documents/OF-2025-c1ba85.md",
+   "pagines": 3,
+   "paraules": 936,
+   "sha256": "bf28d267ff417645",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295708",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic d'aparcament al pàrquing de la plaça d'Alfons XII",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f917ec",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Tarifes del servei d'Auto-Taxi (BOPT 0)",
+   "data": "2025-02-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250211&anyp=2025&num=01171&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250211&anyp=2025&num=01171&v=i",
+   "fitxer": "documents/OF-2025-f917ec.md",
+   "pagines": 1,
+   "paraules": 351,
+   "sha256": "ae4d407daef911c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295708",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes del servei d'Auto-Taxi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ebcfe0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per a la prestació del servei de llars d'infants municipals (BOPT 0)",
+   "data": "2025-05-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345720",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345720",
+   "fitxer": "documents/OF-2025-ebcfe0.md",
+   "pagines": 9,
+   "paraules": 3795,
+   "sha256": "9ebd42fffc793482",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295708",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per a la prestació del servei de llars d'infants municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-56ea1b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (I1, T2 i T15) (BOPT 0)",
+   "data": "2025-10-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351833",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351833",
+   "fitxer": "documents/OF-2025-56ea1b.md",
+   "pagines": 1,
+   "paraules": 314,
+   "sha256": "66a36e41f01ecfb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20473194",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (I1, T2 i T15)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8e992e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic de les entrades al Saló de la Infància i l'Esport (BOPT 0)",
+   "data": "2025-12-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354263",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354263",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "40061aabad7279d1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20473194",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic de les entrades al Saló de la Infància i l'Esport",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1456d6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (I1, T2 i T15) (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354536",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354536",
+   "fitxer": "documents/OF-2025-1456d6.md",
+   "pagines": 11,
+   "paraules": 6346,
+   "sha256": "5d609931c1bd7e19",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20473194",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (I1, T2 i T15)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5da305",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals, zona blava (BOPT 0)",
+   "data": "2026-09-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/363970",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/363970",
+   "fitxer": "documents/OF-2026-5da305.md",
+   "pagines": 1,
+   "paraules": 256,
+   "sha256": "23a3cca7bfdc83d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20473194",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals, zona blava",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6cf9a9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals, zona blava (BOPT 0)",
+   "data": "2026-11-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365853",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365853",
+   "fitxer": "documents/OF-2026-6cf9a9.md",
+   "pagines": 2,
+   "paraules": 1007,
+   "sha256": "2ab4443b345bc910",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20473194",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals, zona blava",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
