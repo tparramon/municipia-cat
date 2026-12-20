@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 15,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 524,
+  "pagines": 571,
   "ocr": 0,
-  "pendents": 134
+  "pendents": 132
  },
- "pendents": 134,
+ "pendents": 132,
  "documents": [
   {
    "id": "AP-2026-c2ac2d",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 50,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-b70618",
+   "titol": "Acta del Ple extraordinària del 2 de octubre de 2024",
+   "data": "2024-10-02",
+   "url": "https://media.seu-e.cat/acteca/2524830008/2024/1156fdfd-6b43-447b-846e-88e1180bebba/09%202024%20ACTA%20PLE%2002%2010%202024%20GESTIONA%2010%202024%20SIG%20E.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2524830008/2024/1156fdfd-6b43-447b-846e-88e1180bebba/09%202024%20ACTA%20PLE%2002%2010%202024%20GESTIONA%2010%202024%20SIG%20E.pdf",
+   "fitxer": "documents/AP-2024-b70618.md",
+   "pagines": 13,
+   "paraules": 4788,
+   "sha256": "c7ef629dab127e11",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-22e86e",
+   "titol": "Acta del Ple ordinària del 19 de setembre de 2024",
+   "data": "2024-09-19",
+   "url": "https://media.seu-e.cat/acteca/2524830008/2024/514a40d3-3bfc-4956-a001-ad5fc871ec7a/08%202024%20ACTA%20PLE%2019%2009%202024%20GESTIONA%209%202024%20SIG%20E.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2524830008/2024/514a40d3-3bfc-4956-a001-ad5fc871ec7a/08%202024%20ACTA%20PLE%2019%2009%202024%20GESTIONA%209%202024%20SIG%20E.pdf",
+   "fitxer": "documents/AP-2024-22e86e.md",
+   "pagines": 34,
+   "paraules": 14055,
+   "sha256": "535222a7e467d342",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 34,
    "motor": "3",
    "fitxa": null
   }

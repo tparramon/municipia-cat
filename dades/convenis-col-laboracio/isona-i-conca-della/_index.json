@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
+  "total": 14,
   "amb_text": 4,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 61,
+  "pagines": 67,
   "ocr": 0,
-  "pendents": 5
+  "pendents": 4
  },
- "pendents": 5,
+ "pendents": 4,
  "documents": [
   {
    "id": "CVL-2023-3d6540",
@@ -272,6 +272,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-d94fac",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Pallars Jussà i l'Ajuntament d'Isona i Conca Dellà en matèria de polítiques de joventut.",
+   "data": "2017-12-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1228/2017_11_1228_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1228/2017_11_1228_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "e69ab91be70428cb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

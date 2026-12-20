@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 14,
+  "total": 19,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 2,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 115,
+  "pagines": 121,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-1829eb",
@@ -367,6 +367,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-fdeecd",
+   "titol": "Conveni entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament de l'Armentera per al desenvolupament del Projecte Tècnic de Joventut Compartit 2017.",
+   "data": "2017-06-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0170/2017_11_0170_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0170/2017_11_0170_0.pdf",
+   "fitxer": "documents/CVL-2017-fdeecd.md",
+   "pagines": 6,
+   "paraules": 2451,
+   "sha256": "83ccafedbb85faea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }

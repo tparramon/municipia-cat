@@ -18,10 +18,10 @@
  "resum": {
   "total": 15,
   "amb_text": 1,
-  "sense_document": 10,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
+  "errors": 5,
   "pagines": 1,
   "ocr": 0,
   "pendents": 22
@@ -286,8 +286,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "serinya.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

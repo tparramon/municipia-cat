@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 21,
+  "amb_text": 19,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 101,
+  "errors": 1,
+  "pagines": 107,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-f0cd9d",
@@ -371,6 +371,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/14282905"
   },
   {
+   "id": "CP-2017-7fe6fa",
+   "titol": "Borsa de treball de places de Monitor de llar d'infants municipal — Bases específiques. Convocatòria (TA 0)",
+   "data": "2017-05-09",
+   "url": "https://tauler.seu.cat/descarregaAnnex?id=3557&idEdicte=108412&idens=2511550006",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://tauler.seu.cat/descarregaAnnex?id=3557&idEdicte=108412&idens=2511550006 (https://tauler.seu.cat/descarregaAnnex?id=3557&idEdicte=108412&idens=2511550006: Format desconegut a https://tauler.seu.cat/descarregaAnnex?id=3557&idEdicte=108412&idens=2511550006)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2017-7e34e2",
    "titol": "Borsa de treball de places de Monitor de llar d'infants municipal",
    "data": "2017-05-09",
@@ -388,6 +407,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7016227"
+  },
+  {
+   "id": "CP-2015-5efd54",
+   "titol": "Borsa de treball de places de Monitor de llar d'infants municipal",
+   "data": "2015-08-20",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_160_7442",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_160_7442",
+   "fitxer": "documents/CP-2015-5efd54.md",
+   "pagines": 6,
+   "paraules": 2759,
+   "sha256": "855c8731c9b45444",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6157409"
   }
  ]
 }

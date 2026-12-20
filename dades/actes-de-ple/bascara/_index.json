@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 242,
+  "pagines": 252,
   "ocr": 0,
-  "pendents": 146
+  "pendents": 145
  },
- "pendents": 146,
+ "pendents": 145,
  "documents": [
   {
    "id": "AP-2026-5804fc",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-0fc930",
+   "titol": "Acta del Ple ordinària del 2 de juliol de 2025",
+   "data": "2025-07-02",
+   "url": "https://media.seu-e.cat/acteca/1701600000/2025/88f91b91-b8b6-4ba0-b5d9-cbcf7637a805/ACTA%20PLE%202%20JULIOL%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1701600000/2025/88f91b91-b8b6-4ba0-b5d9-cbcf7637a805/ACTA%20PLE%202%20JULIOL%202025.pdf",
+   "fitxer": "documents/AP-2025-0fc930.md",
+   "pagines": 10,
+   "paraules": 2831,
+   "sha256": "0da3aa993e6b0fb2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
    "motor": "3",
    "fitxa": null
   }

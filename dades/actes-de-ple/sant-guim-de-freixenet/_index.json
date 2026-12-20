@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
+  "total": 20,
   "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 1,
+  "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 442,
+  "pagines": 455,
   "ocr": 0,
-  "pendents": 98
+  "pendents": 97
  },
- "pendents": 98,
+ "pendents": 97,
  "documents": [
   {
    "id": "AP-2026-c0e6bd",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 19,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-d57320",
+   "titol": "Acta del Ple extraordinària del 6 de juliol de 2023",
+   "data": "2023-07-06",
+   "url": "https://media.seu-e.cat/acteca/2519240003/2023/81200f0e-2e60-478b-b169-c5c4b78c33b8/20231002_ACTA%20DEL%20PLE%202023-0007%20[Acta%20Ple%206%20de%20juliol%20de%202023%20(PLN_2023_7)]%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2519240003/2023/81200f0e-2e60-478b-b169-c5c4b78c33b8/20231002_ACTA%20DEL%20PLE%202023-0007%20[Acta%20Ple%206%20de%20juliol%20de%202023%20(PLN_2023_7)]%20(1).pdf",
+   "fitxer": null,
+   "pagines": 13,
+   "paraules": 5824,
+   "sha256": "bc094c8ecf762358",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": null
   }
