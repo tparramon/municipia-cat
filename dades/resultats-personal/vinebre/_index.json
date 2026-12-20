@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 11,
-  "sense_document": 8,
+  "total": 21,
+  "amb_text": 12,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 102,
+  "pagines": 126,
   "ocr": 0,
-  "pendents": 57
+  "pendents": 55
  },
- "pendents": 57,
+ "pendents": 55,
  "documents": [
   {
    "id": "RP-2026-8a9b32",
@@ -388,6 +388,44 @@
    "pagines_text": 23,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16560192"
+  },
+  {
+   "id": "RP-2025-85fbac",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2025-04-07",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4317790004&idEdicte=558641",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2025-6db1a1",
+   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2025-03-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250320&anyp=2025&num=02435&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250320&anyp=2025&num=02435&v=i",
+   "fitxer": "documents/RP-2025-6db1a1.md",
+   "pagines": 24,
+   "paraules": 10828,
+   "sha256": "7e45b1567d6dcf5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19131719"
   }
  ]
 }

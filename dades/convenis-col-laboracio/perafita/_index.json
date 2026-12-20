@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
+  "total": 20,
   "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 128,
+  "pagines": 136,
   "ocr": 5,
-  "pendents": 16
+  "pendents": 15
  },
- "pendents": 16,
+ "pendents": 15,
  "documents": [
   {
    "id": "CVL-2025-d3f49a",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-db4116",
+   "titol": "Conveni entre la Diputació de Barcelona i l'Ajuntament de Perafita que regula l'adhesió a la Xarxa d'Arxius Municipals en la seva modalitat de Programa de Manteniment per a municipis.",
+   "data": "2021-05-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1043/2021_11_1043_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1043/2021_11_1043_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 3022,
+   "sha256": "c4530dc9c0e18e81",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }
