@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 5,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 89,
+  "pagines": 103,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-b5f1b3",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-73b879",
+   "titol": "Conveni regulador de la subvenció directa per a l'Ajuntament d'Alió per les inversions en millora de camins, del Pla d'assistència i cooperació municipal amb la Diputació de Tarragona, 2018.",
+   "data": "2020-02-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0939/2020_11_0939_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0939/2020_11_0939_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "8174db2888cbbcf6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-7e78a6",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Alt Camp i l'Ajuntament d'Alió per executar el projecte d'experiència laboral Neteja viària i recollida de residus urbans en el marc del programa Treball i Formació 2017",
+   "data": "2018-05-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1822/2018_11_1822_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1822/2018_11_1822_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "7c7bab3ea5ecca33",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
