@@ -73,8 +73,13 @@ export async function textDe(ine, id) {
   return descarregaText({ ine, id, fitxer: `/text/${ine}/${encodeURIComponent(id)}.md` })
 }
 
+// Totes les taules grans del municipi viuen en un sol `taules.json` (un fitxer
+// per municipi i no un per tipus: Cloudflare Pages limita el desplegament a
+// 20.000 fitxers). `carrega` desa la promesa, o sigui que demanar una segona
+// taula del mateix municipi no torna a baixar res.
 export async function taulaDe(slug, tipus) {
-  return carrega(`/dades/${slug}/taules/${tipus}.json`)
+  const taules = await carrega(`/dades/${slug}/taules.json`)
+  return taules?.[tipus] ?? null
 }
 
 export const ESTATS = {
