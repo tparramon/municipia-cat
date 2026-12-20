@@ -1,0 +1,69 @@
+---
+id: "CP-2025-ffdcb0"
+tipus: "convocatories-personal"
+municipi: "43026"
+titol: "1 plaça d'Arquitecte — Oferta pública (DOGC 9556)"
+data: "2025-12-03"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031003&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031003&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "abdf79af18fc9f46"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/20722035"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9556 - 3.12.2025 
+
+CVE-DOGC-A-25330067-2025 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE BENISSANET** 
+
+### **Anunci sobre aprovació de l'oferta d'ocupació pública 2025** 
+
+Per resolució d'Alcaldia de data 25 de novembre de 2025, s'ha aprovat l'Oferta d'Ocupació Pública de l'Ajuntament de Benissanet per a l'any 2025 d'acord amb el següent annex: 
+
+#### ANNEX 1. 
+
+PERSONAL FUNCIONARI 
+
+|**Denominació**<br>**(segons**<br>**plantilla)**|**Escala**|**Subescala**|**Classe**|**Categoria **|**Grup/Subgrup **|**Nombre**<br>**vacants**|**Nombre**<br>**vacants**<br>**reservades**<br>**per promoció**<br>**interna**|**Sistema**<br>**selecció**|
+|---|---|---|---|---|---|---|---|---|
+|Arquitecte/a|Administració<br>especial|Tècnica|Tècnica<br>superior|Titulats<br>superiors|A1|1|0|Concurs<br>oposició|
+
+
+#### ANNEX 2. 
+
+#### PERSONAL LABORAL 
+
+|**Denominació**<br>**(segons**<br>**plantilla)**|**Grup/Subgrup (segons**<br>**el nivell de titulació)**|**Nivell titulació**|**Nombre**<br>**vacants**|**Nombre vacants**<br>**reservades per promoció**<br>**interna**|**Sistema**<br>**selecció**|
+|---|---|---|---|---|---|
+|Administratiu/iva|C1|Batxillerat o<br>Tècnic o<br>equivalent.|1|1|Concurs-<br>oposició|
+
+
+Benissanet, 25 de novembre de 2025 
+
+Núria Morera Pedrola 
+
+Alcaldessa 
+
+(25.330.067) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
