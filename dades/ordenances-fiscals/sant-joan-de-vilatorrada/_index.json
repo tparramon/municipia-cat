@@ -1,0 +1,504 @@
+{
+ "municipi": {
+  "ine": "08218",
+  "nom": "Sant Joan de Vilatorrada",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.santjoanvilatorrada.cat",
+  "slug_portal": "santjoandevilatorrada"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santjoandevilatorrada/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 39,
+  "publicacions": 10,
+  "publicacions_text": 10,
+  "amb_text": 10
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-eb63e9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-09-30",
+   "url": "http://bop.diba.cat/anunci/3678577",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3678577",
+   "fitxer": "documents/OF-2024-eb63e9.md",
+   "pagines": 1,
+   "paraules": 404,
+   "sha256": "435f009fb6c07745",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138405",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-GUALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-GUALS": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b2a5f8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3691558",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691558",
+   "fitxer": "documents/OF-2024-b2a5f8.md",
+   "pagines": 1,
+   "paraules": 353,
+   "sha256": "800907cd1fef2170",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138405",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8a214f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-20",
+   "url": "http://bop.diba.cat/anunci/3699314",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3699314",
+   "fitxer": "documents/OF-2024-8a214f.md",
+   "pagines": 64,
+   "paraules": 1535,
+   "sha256": "b5d0ebb1a8b683d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (64 pàgines). S'ha transcrit el que fa referència a Sant Joan de Vilatorrada (pàg. 59–60, 62–64); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "59–60, 62–64",
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138405",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-26ad07",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715395",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715395",
+   "fitxer": "documents/OF-2024-26ad07.md",
+   "pagines": 39,
+   "paraules": 2452,
+   "sha256": "ea4d8b1c7d823ed9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (39 pàgines). S'ha transcrit el que fa referència a Sant Joan de Vilatorrada (pàg. 20–21, 30–31, 38–39); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "20–21, 30–31, 38–39",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18138405",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a0906d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 1 ordenança fiscals sobre impostos, 8 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-09-29",
+   "url": "http://bop.diba.cat/anunci/3820634",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3820634",
+   "fitxer": "documents/OF-2025-a0906d.md",
+   "pagines": 2,
+   "paraules": 578,
+   "sha256": "66c5cf1d1b339031",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335867",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-DOCUMENTS": [
+      "19"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-GRUA": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "1 ordenança fiscals sobre impostos, 8 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-080ea5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscals sobre impostos, 8 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-18",
+   "url": "http://bop.diba.cat/anunci/3875562",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875562",
+   "fitxer": "documents/OF-2025-080ea5.md",
+   "pagines": 106,
+   "paraules": 2887,
+   "sha256": "a1c7e2a3f10b96cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (106 pàgines). S'ha transcrit el que fa referència a Sant Joan de Vilatorrada (pàg. 66–67, 84–87, 97–98, 105–106); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "66–67, 84–87, 97–98, 105–106",
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335867",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscals sobre impostos, 8 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-deb4af",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa per parades, barraques, casetes de venda, espectacles o traccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic i OF núm. 35, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaqiues municipals (BOPB 0)",
+   "data": "2026-03-30",
+   "url": "http://bop.diba.cat/anunci/3918009",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3918009",
+   "fitxer": "documents/OF-2026-deb4af.md",
+   "pagines": 2,
+   "paraules": 400,
+   "sha256": "f8d437b8920b5576",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335867",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "35"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per parades, barraques, casetes de venda, espectacles o traccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic i OF núm. 35, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaqiues municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ad51d1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 13, taxa per parades, barraques, casetes de venda, espectacles o traccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic i OF núm. 35, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaqiues municipals (BOPB 0)",
+   "data": "2026-05-20",
+   "url": "http://bop.diba.cat/anunci/3945346",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3945346",
+   "fitxer": "documents/OF-2026-ad51d1.md",
+   "pagines": 9,
+   "paraules": 3041,
+   "sha256": "96870bbdc1382732",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335867",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "35"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per parades, barraques, casetes de venda, espectacles o traccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic i OF núm. 35, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaqiues municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7f4a06",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics pels punts de recàrrega de titularitat municipal (BOPB 0)",
+   "data": "2026-06-04",
+   "url": "http://bop.diba.cat/anunci/3953126",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3953126",
+   "fitxer": "documents/OF-2026-7f4a06.md",
+   "pagines": 1,
+   "paraules": 179,
+   "sha256": "4f25c3126525902a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20335867",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics pels punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-871598",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos (1, 3 i 4) i 3 sobre taxes (10, 11 i 17) (BOPB 0)",
+   "data": "2026-09-28",
+   "url": "http://bop.diba.cat/anunci/3994298",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3994298",
+   "fitxer": "documents/OF-2026-871598.md",
+   "pagines": 2,
+   "paraules": 434,
+   "sha256": "7a7124c16df05372",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22239054",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-TAULES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos (1, 3 i 4) i 3 sobre taxes (10, 11 i 17)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

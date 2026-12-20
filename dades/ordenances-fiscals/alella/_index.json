@@ -1,0 +1,221 @@
+{
+ "municipi": {
+  "ine": "08003",
+  "nom": "Alella",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://alella.cat",
+  "slug_portal": "alella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/alella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2025
+  ],
+  "pagines": 53,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2024,
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-59ce0e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2023-10-30",
+   "url": "http://bop.diba.cat/anunci/3546889",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3546889",
+   "fitxer": "documents/OF-2023-59ce0e.md",
+   "pagines": 2,
+   "paraules": 353,
+   "sha256": "ed5b6287ddbbfa4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16276779",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "19"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-f90602",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2023-12-27",
+   "url": "http://bop.diba.cat/anunci/3565424",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3565424",
+   "fitxer": "documents/OF-2023-f90602.md",
+   "pagines": 64,
+   "paraules": 2627,
+   "sha256": "ac7cbb874c457102",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (64 pàgines). S'ha transcrit el que fa referència a Alella (pàg. 32–33, 59–61, 63–64); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "32–33, 59–61, 63–64",
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16276779",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "annex",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-debb17",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692296",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692296",
+   "fitxer": "documents/OF-2024-debb17.md",
+   "pagines": 1,
+   "paraules": 355,
+   "sha256": "baa600e266a5114f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349801",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f4d94f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715716",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715716",
+   "fitxer": "documents/OF-2024-f4d94f.md",
+   "pagines": 43,
+   "paraules": 21821,
+   "sha256": "13f42863ac49de06",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (43 pàgines). S'ha transcrit el que fa referència a Alella (pàg. 1–43); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–43",
+   "pagines_text": 43,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349801",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
