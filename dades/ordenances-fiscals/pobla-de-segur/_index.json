@@ -1,0 +1,410 @@
+{
+ "municipi": {
+  "ine": "25171",
+  "nom": "Pobla de Segur",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://www.lapobladesegur.cat/ca",
+  "slug_portal": "lapobladesegur"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lapobladesegur/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 19,
+  "publicacions": 10,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-3c825f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic per a la prestació dels servei de carregadors de vehicles elèctrics (BOPL 45)",
+   "data": "2025-03-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/45/20254501772.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/45/20254501772.pdf",
+   "fitxer": "documents/OF-2025-3c825f.md",
+   "pagines": 1,
+   "paraules": 163,
+   "sha256": "be027ebcb9069862",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19048010",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per a la prestació dels servei de carregadors de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 45
+    }
+   }
+  },
+  {
+   "id": "OF-2025-249f57",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 81)",
+   "data": "2025-04-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/81/20258103435.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/81/20258103435.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 249,
+   "sha256": "b8ef72c713ae4719",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19048010",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 81
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2b0fab",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 117)",
+   "data": "2025-06-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/117/202511705110.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/117/202511705110.pdf",
+   "fitxer": "documents/OF-2025-2b0fab.md",
+   "pagines": 8,
+   "paraules": 3086,
+   "sha256": "e2d9201f374dbc09",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19048010",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "20"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2",
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 117
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ca1b82",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, serveis de subministrament d'electricitat i aigua potable en l'àrea de serveis d'autocaravanes (BOPL 198)",
+   "data": "2025-10-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/198/202519808364.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/198/202519808364.pdf",
+   "fitxer": "documents/OF-2025-ca1b82.md",
+   "pagines": 1,
+   "paraules": 150,
+   "sha256": "2ae3ef02af89e347",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20449318",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, serveis de subministrament d'electricitat i aigua potable en l'àrea de serveis d'autocaravanes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 198
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a2fc4a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per estades en la Residència Nostra Senyora de Ribera en places privades (BOPL 1)",
+   "data": "2026-01-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/1/20261011063.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/1/20261011063.pdf",
+   "fitxer": "documents/OF-2026-a2fc4a.md",
+   "pagines": 2,
+   "paraules": 807,
+   "sha256": "c755398715fd2238",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20449318",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per estades en la Residència Nostra Senyora de Ribera en places privades",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 1
+    }
+   }
+  },
+  {
+   "id": "OF-2026-613447",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics pel servei d'escola d'educació infantil municipal (BOPL 113)",
+   "data": "2026-06-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/113/202611304876.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/113/202611304876.pdf",
+   "fitxer": "documents/OF-2026-613447.md",
+   "pagines": 1,
+   "paraules": 239,
+   "sha256": "fd75ea9d7e49da70",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20449318",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics pel servei d'escola d'educació infantil municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 113
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0087b9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics per l'assistència als casals d'infants (BOPL 113)",
+   "data": "2026-06-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/113/202611304877.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/113/202611304877.pdf",
+   "fitxer": "documents/OF-2026-0087b9.md",
+   "pagines": 1,
+   "paraules": 130,
+   "sha256": "6e0e8de520efab20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20449318",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per l'assistència als casals d'infants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 113
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6d7a1c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 16/6/2026 - Preus públics pel servei d'escola d'educació infantil municipal (BOPL 137)",
+   "data": "2026-07-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/137/202613706090.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/137/202613706090.pdf",
+   "fitxer": "documents/OF-2026-6d7a1c.md",
+   "pagines": 1,
+   "paraules": 325,
+   "sha256": "e62907eb5467948f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20449318",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 16/6/2026 — Preus públics pel servei d'escola d'educació infantil municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 137
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6aa1e2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics del servei de Casal de Nadal 2026-2027 (BOPL 230)",
+   "data": "2026-12-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010049.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010049.pdf",
+   "fitxer": "documents/OF-2026-6aa1e2.md",
+   "pagines": 1,
+   "paraules": 249,
+   "sha256": "b7817c3abeceddaf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20449318",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics del servei de Casal de Nadal 2026-2027",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 230
+    }
+   }
+  },
+  {
+   "id": "OF-2026-98f423",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — OF núm. 27, taxa per la utilització privativa o l'aprofitament especial d'espais esportius (camp de futbol) municipals (BOPL 215)",
+   "data": "2026-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/215/202621509450.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/215/202621509450.pdf",
+   "fitxer": "documents/OF-2026-98f423.md",
+   "pagines": 2,
+   "paraules": 576,
+   "sha256": "bb8db415cbc007a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22469911",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "27"
+     ],
+     "TX-EQUIPAMENTS": [
+      "27"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "OF núm. 27, taxa per la utilització privativa o l'aprofitament especial d'espais esportius (camp de futbol) municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
+  }
+ ]
+}

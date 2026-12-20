@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43064",
+  "nom": "Gandesa",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://gandesa.cat",
+  "slug_portal": "gandesa"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/gandesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 27,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-25ce35",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura, el Consell Comarcal de la Terra Alta  i l'Ajuntament de Gandesa per a la gestió de l'Arxiu Comarcal de la Terra Alta.",
+   "data": "2024-09-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1282/2024_5_1282_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1282/2024_5_1282_0.pdf",
+   "fitxer": "documents/CVL-2024-25ce35.md",
+   "pagines": 4,
+   "paraules": 1713,
+   "sha256": "6a2d0c1900c93183",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-c88afd",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Gandesa.",
+   "data": "2024-07-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2342/2024_11_2342_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2342/2024_11_2342_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "d0ca4baf9fcd6256",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-cacf4f",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Gandesa per al Pla educatiu d'entorn.",
+   "data": "2023-09-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1579/2023_5_1579_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1579/2023_5_1579_0.pdf",
+   "fitxer": "documents/CVL-2023-cacf4f.md",
+   "pagines": 7,
+   "paraules": 4260,
+   "sha256": "71173c6fbcaa5d1f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-8d08c8",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Gandesa per al seguiment social del reallotjament de les famílies amb recursos molt limitats i/o provinents de demanda de les administracions locals.",
+   "data": "2019-02-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0107/2019_5_0107_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0107/2019_5_0107_0.pdf",
+   "fitxer": "documents/CVL-2019-8d08c8.md",
+   "pagines": 6,
+   "paraules": 302,
+   "sha256": "0189420126d68d41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
