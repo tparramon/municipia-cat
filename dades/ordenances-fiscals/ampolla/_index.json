@@ -4,7 +4,7 @@
   "nom": "Ampolla",
   "comarca": "Baix Ebre",
   "provincia": "Tarragona",
-  "web": "http://ampolla.cat",
+  "web": "https://www.lampolla.cat",
   "slug_portal": "ampolla"
  },
  "font": {
@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/ampolla/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-19",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 28,
+  "pagines": 37,
   "publicacions": 12,
-  "publicacions_text": 10,
-  "amb_text": 10
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -36,19 +36,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa per la recollida de residus sòlids urbans, tractament i eliminació d'aquests i OF núm. 40, preu públic pel servei de recollida de residus comercials i industrials assimilables als municipals (BOPT 0)",
    "data": "2024-10-29",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241029&anyp=2024&num=09735&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241029&anyp=2024&num=09735&v=i",
+   "fitxer": "documents/OF-2024-834f6c.md",
+   "pagines": 1,
+   "paraules": 314,
+   "sha256": "2ec63830f5c1027f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18320313",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -77,19 +77,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa per la recollida de residus sòlids urbans, tractament i eliminació d'aquests i OF núm. 40, preu públic pel servei de recollida de residus comercials i industrials assimilables als municipals (BOPT 0)",
    "data": "2024-12-24",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11716&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11716&v=i",
+   "fitxer": "documents/OF-2024-f42e33.md",
+   "pagines": 8,
+   "paraules": 3541,
+   "sha256": "cda15a0a04fe685b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18320313",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -97,7 +97,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "11"
