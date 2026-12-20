@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 5,
+  "total": 11,
+  "amb_text": 6,
   "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 41,
+  "pagines": 42,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-8adb4e",
@@ -209,6 +209,25 @@
    "pagines": 1,
    "paraules": 349,
    "sha256": "c8da7f29ebd42c9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13543006"
+  },
+  {
+   "id": "CP-2022-752dca",
+   "titol": "1 plaça de Personal de neteja — Oferta pública (BOPL 103)",
+   "data": "2022-05-30",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4288",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4288",
+   "fitxer": "documents/CP-2022-752dca.md",
+   "pagines": 1,
+   "paraules": 342,
+   "sha256": "dd5b34a02ff9a32c",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

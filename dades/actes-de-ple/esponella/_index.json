@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 297,
+  "pagines": 486,
   "ocr": 0,
-  "pendents": 135
+  "pendents": 133
  },
- "pendents": 135,
+ "pendents": 133,
  "documents": [
   {
    "id": "AP-2026-6f1334",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 28,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-fc9d52",
+   "titol": "Acta del Ple ordinària del 21 de maig de 2025",
+   "data": "2025-05-21",
+   "url": "https://media.seu-e.cat/acteca/1706560009/2025/572b24b0-f7bc-4306-89d6-a981918060a9/PLE2025000003_ACTA21052025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706560009/2025/572b24b0-f7bc-4306-89d6-a981918060a9/PLE2025000003_ACTA21052025.pdf",
+   "fitxer": null,
+   "pagines": 119,
+   "paraules": 41067,
+   "sha256": "95a270b0bce35792",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 118,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-371bc8",
+   "titol": "Acta del Ple ordinària del 19 de març de 2025",
+   "data": "2025-03-19",
+   "url": "https://media.seu-e.cat/acteca/1706560009/2025/e7d6193f-7417-48b2-a8bf-6c07fffa97dc/PLE2025000002_ACTA19032025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706560009/2025/e7d6193f-7417-48b2-a8bf-6c07fffa97dc/PLE2025000002_ACTA19032025.pdf",
+   "fitxer": "documents/AP-2025-371bc8.md",
+   "pagines": 71,
+   "paraules": 23549,
+   "sha256": "4b2fb9dcaee72689",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 71,
    "motor": "3",
    "fitxa": null
   }

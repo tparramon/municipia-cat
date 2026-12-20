@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 13,
   "amb_text": 3,
-  "sense_document": 7,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 29,
   "ocr": 0,
-  "pendents": 43
+  "pendents": 40
  },
- "pendents": 43,
+ "pendents": 40,
  "documents": [
   {
    "id": "RP-2025-6b5556",
@@ -217,6 +217,63 @@
    "pagines_text": 24,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/18068336"
+  },
+  {
+   "id": "RP-2024-f09c74",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples",
+   "data": "2024-09-05",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=517791&idens=4302900000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-e0fc8f",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2024-08-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=515248&idens=4302900000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-69fd05",
+   "titol": "2 places de Netejador",
+   "data": "2024-07-26",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=513181&idens=4302900000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
