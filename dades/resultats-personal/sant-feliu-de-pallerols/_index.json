@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 1,
+  "total": 16,
+  "amb_text": 2,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 5,
-  "pagines": 13,
+  "pagines": 21,
   "ocr": 0,
-  "pendents": 54
+  "pendents": 53
  },
- "pendents": 54,
+ "pendents": 53,
  "documents": [
   {
    "id": "RP-2026-9ed66e",
@@ -312,6 +312,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2024-e37303",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (DOGC 9307)",
+   "data": "2024-12-10",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1001416&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1001416&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2024-e37303.md",
+   "pagines": 8,
+   "paraules": 3642,
+   "sha256": "636d70932fa3156d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18543735"
   }
  ]
 }

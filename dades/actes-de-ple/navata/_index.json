@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 451,
+  "pagines": 475,
   "ocr": 0,
-  "pendents": 137
+  "pendents": 136
  },
- "pendents": 137,
+ "pendents": 136,
  "documents": [
   {
    "id": "AP-2026-cd7b58",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 53,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-c9bc77",
+   "titol": "Acta del Ple extraordinària del 30 de octubre de 2023",
+   "data": "2023-10-30",
+   "url": "https://media.seu-e.cat/acteca/1711170005/2023/e526713a-bcff-4c34-90a3-f5482dffcaa6/ACTA_PLE_30.10.2023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1711170005/2023/e526713a-bcff-4c34-90a3-f5482dffcaa6/ACTA_PLE_30.10.2023.pdf",
+   "fitxer": "documents/AP-2023-c9bc77.md",
+   "pagines": 24,
+   "paraules": 9220,
+   "sha256": "41fa34485c3923f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
    "motor": "3",
    "fitxa": null
   }

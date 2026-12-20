@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 3,
+  "total": 13,
+  "amb_text": 4,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 29,
+  "pagines": 37,
   "ocr": 0,
-  "pendents": 53
+  "pendents": 52
  },
- "pendents": 53,
+ "pendents": 52,
  "documents": [
   {
    "id": "CP-2025-4b0c0e",
@@ -255,6 +255,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2024-d2868a",
+   "titol": "2 places de Controlador d'accés de les piscines municipals — Bases específiques. Convocatòria (BOPL 87)",
+   "data": "2024-05-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/87/20248703723.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/87/20248703723.pdf",
+   "fitxer": "documents/CP-2024-d2868a.md",
+   "pagines": 8,
+   "paraules": 3048,
+   "sha256": "ce4d4596d9c8c275",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17369927"
   }
  ]
 }

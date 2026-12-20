@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
+  "total": 13,
   "amb_text": 1,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 1,
   "ocr": 0,
-  "pendents": 46
+  "pendents": 45
  },
- "pendents": 46,
+ "pendents": 45,
  "documents": [
   {
    "id": "CP-2025-bd2f58",
@@ -242,6 +242,25 @@
    "titol": "1 plaça d'Arquitecte tècnic",
    "data": "2023-03-31",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1709320002_314628&idens=1709320002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-14755a",
+   "titol": "1 plaça d'Oficial manteniment — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2023-03-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1709320002_312428&idens=1709320002",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

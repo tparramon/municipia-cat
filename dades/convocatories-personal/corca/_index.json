@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 16,
+  "amb_text": 7,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 4,
+  "pagines": 7,
   "ocr": 0,
-  "pendents": 36
+  "pendents": 33
  },
- "pendents": 36,
+ "pendents": 33,
  "documents": [
   {
    "id": "CP-2026-4ba034",
@@ -274,6 +274,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2026-310276",
+   "titol": "1 plaça de Peó - oficial de brigada — Convocatòria (BOE 30)",
+   "data": "2026-02-03",
+   "url": "https://www.boe.es/boe/dias/2026/02/03/pdfs/BOE-A-2026-2502.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/02/03/pdfs/BOE-A-2026-2502.pdf",
+   "fitxer": "documents/CP-2026-310276.md",
+   "pagines": 1,
+   "paraules": 184,
+   "sha256": "2b9a88abb858d90e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20894263"
+  },
+  {
+   "id": "CP-2026-c4191f",
+   "titol": "1 plaça de Peó - oficial de brigada — Convocatòria (DOGC 9595)",
+   "data": "2026-02-02",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1035637&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1035637&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-c4191f.md",
+   "pagines": 1,
+   "paraules": 317,
+   "sha256": "f6cfebff067264b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20894263"
+  },
+  {
+   "id": "CP-2026-b430ba",
+   "titol": "1 plaça de Cap de brigada — Convocatòria (BOE 23)",
+   "data": "2026-01-26",
+   "url": "https://www.boe.es/boe/dias/2026/01/26/pdfs/BOE-A-2026-1813.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/01/26/pdfs/BOE-A-2026-1813.pdf",
+   "fitxer": "documents/CP-2026-b430ba.md",
+   "pagines": 1,
+   "paraules": 185,
+   "sha256": "4e2c860b942c2755",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20894250"
   }
  ]
 }
