@@ -1,0 +1,384 @@
+{
+ "municipi": {
+  "ine": "43054",
+  "nom": "Espluga de Francolí",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://www.esplugadefrancoli.cat",
+  "slug_portal": "esplugadefrancoli"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/esplugadefrancoli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 99,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-d73846",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2024-11-07",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=09992&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=09992&v=i",
+   "fitxer": "documents/OF-2024-d73846.md",
+   "pagines": 1,
+   "paraules": 194,
+   "sha256": "d266922ec6bd092e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18368484",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c42a06",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12186&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12186&v=i",
+   "fitxer": "documents/OF-2024-c42a06.md",
+   "pagines": 15,
+   "paraules": 4497,
+   "sha256": "41bfd930f8c3b886",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18368484",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c34740",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança fiscal general reguladora dels preus públics, annexos I i VI preus turisme (BOPT 0)",
+   "data": "2025-06-02",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346604",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346604",
+   "fitxer": "documents/OF-2025-c34740.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "6e9130ae792e7976",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18368484",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança fiscal general reguladora dels preus públics, annexos I i VI preus turisme",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ea4bb5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança fiscal general reguladora dels preus públics, annexos I i VI preus turisme (BOPT 0)",
+   "data": "2025-07-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348443",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348443",
+   "fitxer": "documents/OF-2025-ea4bb5.md",
+   "pagines": 19,
+   "paraules": 4682,
+   "sha256": "8ae3d12bc8c158f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18368484",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança fiscal general reguladora dels preus públics, annexos I i VI preus turisme",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7e671c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 5 sobre taxes (BOPT 0)",
+   "data": "2025-11-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352375",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352375",
+   "fitxer": "documents/OF-2025-7e671c.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "effda5182b489a59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559472",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3c9278",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 5 sobre taxes (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354537",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354537",
+   "fitxer": "documents/OF-2025-3c9278.md",
+   "pagines": 53,
+   "paraules": 21488,
+   "sha256": "03cfa3a0d21810d7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 53,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559472",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "25"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "23"
+     ],
+     "TX-TAULES": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-78bec0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Preus públics (BOPT 0)",
+   "data": "2026-10-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/364966",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/364966",
+   "fitxer": "documents/OF-2026-78bec0.md",
+   "pagines": 8,
+   "paraules": 1591,
+   "sha256": "099b7fd93933744e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277674",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-44b523",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 11, taxa del servei de recollida, gestió i tractament dels residus domiciliaris i gestió de voluminosos (BOPT 0)",
+   "data": "2026-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366289",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366289",
+   "fitxer": "documents/OF-2026-44b523.md",
+   "pagines": 1,
+   "paraules": 177,
+   "sha256": "d932e17c61e2992f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277674",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa del servei de recollida, gestió i tractament dels residus domiciliaris i gestió de voluminosos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
