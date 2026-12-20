@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "25228",
+  "nom": "Torrefarrera",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.torrefarrera.cat",
+  "slug_portal": "torrefarrera"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/torrefarrera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2014-2f75e8",
+   "titol": "Ajuntament de Torrefarrera, personal laboral",
+   "data": "2014-10-27",
+   "url": "https://cido.diba.cat/convenis_collectius/13169",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_08_20070816_DOGC_20070816_037_047.pdf",
+   "fitxer": "documents/CV-2014-2f75e8.md",
+   "pagines": 11,
+   "paraules": 14662,
+   "sha256": "83165d42b4370e2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
