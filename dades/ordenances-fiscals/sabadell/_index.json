@@ -1,0 +1,1769 @@
+{
+ "municipi": {
+  "ine": "08187",
+  "nom": "Sabadell",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://web.sabadell.cat",
+  "slug_portal": "sabadell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/sabadell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 323,
+  "publicacions": 46,
+  "publicacions_text": 46,
+  "amb_text": 46
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-602904",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 24 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de 4 ordenances fiscals sobre preus públics (BOPB 0)",
+   "data": "2024-10-14",
+   "url": "http://bop.diba.cat/anunci/3684458",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3684458",
+   "fitxer": "documents/OF-2024-602904.md",
+   "pagines": 2,
+   "paraules": 768,
+   "sha256": "dddc03ba8edb65a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 24 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de 4 ordenances fiscals sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ee5863",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics corresponents a la prestació de serveis esportius (BOPB 0)",
+   "data": "2024-11-08",
+   "url": "http://bop.diba.cat/anunci/3693380",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693380",
+   "fitxer": "documents/OF-2024-ee5863.md",
+   "pagines": 6,
+   "paraules": 2295,
+   "sha256": "c1c27c0ba8ba86e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics corresponents a la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8d4bda",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per l'assistència a cursos, tallers i activitats de formació per a la gent gran (BOPB 0)",
+   "data": "2024-11-12",
+   "url": "http://bop.diba.cat/anunci/3693864",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693864",
+   "fitxer": "documents/OF-2024-8d4bda.md",
+   "pagines": 2,
+   "paraules": 666,
+   "sha256": "b85593f4884c89c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'assistència a cursos, tallers i activitats de formació per a la gent gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-902e27",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Bonificacions dels preus públics pel servei d'espectacles públics de caràcter cultural adherits al Programa Cultura Jove per les programacions artístiques dels teatres municipals (BOPB 0)",
+   "data": "2024-12-11",
+   "url": "http://bop.diba.cat/anunci/3705057",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3705057",
+   "fitxer": "documents/OF-2024-902e27.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "58205bdda443c764",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Bonificacions dels preus públics pel servei d'espectacles públics de caràcter cultural adherits al Programa Cultura Jove per les programacions artístiques dels teatres municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-7d76b7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la prestació del Servei d'Atenció Domiciliària (BOPB 0)",
+   "data": "2024-12-16",
+   "url": "http://bop.diba.cat/anunci/3709624",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3709624",
+   "fitxer": "documents/OF-2024-7d76b7.md",
+   "pagines": 5,
+   "paraules": 1867,
+   "sha256": "51362af1cb51d412",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la prestació del Servei d'Atenció Domiciliària",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ede173",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics de la prestació de serveis pel Laboratori municipal (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3708508",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3708508",
+   "fitxer": "documents/OF-2024-ede173.md",
+   "pagines": 9,
+   "paraules": 2798,
+   "sha256": "54c83188cbb34b7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics de la prestació de serveis pel Laboratori municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-fa153e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Tarifes per la prestació dels serveis esportius oferts en el marc de la concessió administrativa d'obra i servei del complex de les piscines municipals Joan Serra, situat a la ronda Bellesguard (BOPB 0)",
+   "data": "2024-12-19",
+   "url": "http://bop.diba.cat/anunci/3712200",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712200",
+   "fitxer": "documents/OF-2024-fa153e.md",
+   "pagines": 4,
+   "paraules": 1533,
+   "sha256": "2519c15a0dcf2364",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Tarifes per la prestació dels serveis esportius oferts en el marc de la concessió administrativa d'obra i servei del complex de les piscines municipals Joan Serra, situat a la ronda Bellesguard",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6f6feb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 24 sobre taxes, 4 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715603",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715603",
+   "fitxer": "documents/OF-2024-6f6feb.md",
+   "pagines": 186,
+   "paraules": 12307,
+   "sha256": "a5272ae75202231c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (186 pàgines). S'ha transcrit el que fa referència a Sabadell (pàg. 3–5, 28–29, 59–60, 76–78, 81–85, 94–95, 100–101, 118–119, 131–132, 141–146, 165–166, 171–172, 174–178, 185–186); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "3–5, 28–29, 59–60, 76–78, 81–85, 94–95, 100–101, 118–119, 131–132, 141–146, 165–166, 171–172, 174–178, 185–186",
+   "pagines_text": 40,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "2.4"
+     ],
+     "IIVTNU": [
+      "2.5"
+     ],
+     "TX-CEMENTIRI": [
+      "3.7",
+      "4.7"
+     ],
+     "TX-ESPORTS": [
+      "4.6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 24 sobre taxes, 4 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-601509",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 27/12/2024 (BOPB 0)",
+   "data": "2025-04-02",
+   "url": "http://bop.diba.cat/anunci/3751717",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3751717",
+   "fitxer": "documents/OF-2025-601509.md",
+   "pagines": 61,
+   "paraules": 20486,
+   "sha256": "e9a1654b1fd32669",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (61 pàgines). S'ha transcrit el que fa referència a Sabadell (pàg. 1–61); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–61",
+   "pagines_text": 61,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 27/12/2024",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d75a8f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Tarifes dels serveis funeraris municipals (BOPB 0)",
+   "data": "2025-05-28",
+   "url": "http://bop.diba.cat/anunci/3774080",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3774080",
+   "fitxer": "documents/OF-2025-d75a8f.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "85f98b62a9072891",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes dels serveis funeraris municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4cfe7b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per la venda de tiquets per participar en l'activitat gastronòmica popular en el marc de la Festa Major (BOPB 0)",
+   "data": "2025-07-18",
+   "url": "http://bop.diba.cat/anunci/3794150",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3794150",
+   "fitxer": "documents/OF-2025-4cfe7b.md",
+   "pagines": 1,
+   "paraules": 287,
+   "sha256": "ccef4bcb4469db33",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per la venda de tiquets per participar en l'activitat gastronòmica popular en el marc de la Festa Major",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-817b51",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic del Taller d'Història i del Taller Teixint organitzats pel Museu d'Història de Sabadell durant el curs escolar (BOPB 0)",
+   "data": "2025-08-07",
+   "url": "http://bop.diba.cat/anunci/3803199",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3803199",
+   "fitxer": "documents/OF-2025-817b51.md",
+   "pagines": 1,
+   "paraules": 276,
+   "sha256": "5cb6a4b42faae9bd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224914",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic del Taller d'Història i del Taller Teixint organitzats pel Museu d'Història de Sabadell durant el curs escolar",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-64dfb7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 23 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de OF núm. 3.20, taxa per verificació d'ús anòmal de l'habitatge en cas d'habitatge buit (BOPB 0)",
+   "data": "2025-10-14",
+   "url": "http://bop.diba.cat/anunci/3831857",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3831857",
+   "fitxer": "documents/OF-2025-64dfb7.md",
+   "pagines": 2,
+   "paraules": 694,
+   "sha256": "e063dbb0c6dcd918",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 23 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de OF núm. 3.20, taxa per verificació d'ús anòmal de l'habitatge en cas d'habitatge buit",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9f224b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels cursos i tallers impartits als equipaments de la gent gran al Complex Alexandra, Parc Central, Sant Oleguer i Antic Mercat de Sant Joan (BOPB 0)",
+   "data": "2025-10-24",
+   "url": "http://bop.diba.cat/anunci/3836001",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3836001",
+   "fitxer": "documents/OF-2025-9f224b.md",
+   "pagines": 2,
+   "paraules": 740,
+   "sha256": "a23276f832add7f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels cursos i tallers impartits als equipaments de la gent gran al Complex Alexandra, Parc Central, Sant Oleguer i Antic Mercat de Sant Joan",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5590dc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per la prestació de serveis esportius (BOPB 0)",
+   "data": "2025-10-29",
+   "url": "http://bop.diba.cat/anunci/3839160",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3839160",
+   "fitxer": "documents/OF-2025-5590dc.md",
+   "pagines": 6,
+   "paraules": 2353,
+   "sha256": "ae56fe9fd0f28aa7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-357cd0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels serveis pel laboratori municipal (BOPB 0)",
+   "data": "2025-11-11",
+   "url": "http://bop.diba.cat/anunci/3849577",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849577",
+   "fitxer": "documents/OF-2025-357cd0.md",
+   "pagines": 10,
+   "paraules": 2907,
+   "sha256": "fa4d3b454e74ade8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels serveis pel laboratori municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5fe983",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel servei d'atenció domiciliària (BOPB 0)",
+   "data": "2025-11-19",
+   "url": "http://bop.diba.cat/anunci/3861537",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3861537",
+   "fitxer": "documents/OF-2025-5fe983.md",
+   "pagines": 5,
+   "paraules": 2237,
+   "sha256": "078097b466a771e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei d'atenció domiciliària",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e9fa33",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Tarifes per la prestació dels serveis esportius a les piscines municipals Joan Serra (BOPB 0)",
+   "data": "2025-11-27",
+   "url": "http://bop.diba.cat/anunci/3864183",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3864183",
+   "fitxer": "documents/OF-2025-e9fa33.md",
+   "pagines": 4,
+   "paraules": 1519,
+   "sha256": "fb879e845b15721f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Tarifes per la prestació dels serveis esportius a les piscines municipals Joan Serra",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-145a86",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per la prestació del servei de realització d'obres en la via pública (BOPB 0)",
+   "data": "2025-12-10",
+   "url": "http://bop.diba.cat/anunci/3870302",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3870302",
+   "fitxer": "documents/OF-2025-145a86.md",
+   "pagines": 11,
+   "paraules": 5430,
+   "sha256": "4e6184984bdccd0e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per la prestació del servei de realització d'obres en la via pública",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-43e6d8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 23 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-24",
+   "url": "http://bop.diba.cat/anunci/3880028",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880028",
+   "fitxer": "documents/OF-2025-43e6d8.md",
+   "pagines": 123,
+   "paraules": 15034,
+   "sha256": "fe8ebf0898d17f67",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (123 pàgines). S'ha transcrit el que fa referència a Sabadell (pàg. 1–3, 7–9, 13–17, 24–25, 29–32, 54–56, 68–69, 75–81, 93–94, 104–107, 109–111, 114–116, 122–123); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–3, 7–9, 13–17, 24–25, 29–32, 54–56, 68–69, 75–81, 93–94, 104–107, 109–111, 114–116, 122–123",
+   "pagines_text": 43,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-PARADES",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2.2"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "OGGIR": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "3.6"
+     ],
+     "TX-CEMENTIRI": [
+      "3.7"
+     ],
+     "TX-PARADES": [
+      "4.4"
+     ],
+     "TX-AUTOTAXI": [
+      "3.5"
+     ],
+     "TX-ANIMALS": [
+      "3.19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 23 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a17335",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la realització dels tallers d'exposició permanent, d'arts visuals i d'educació infantil organitzats pel Museu d'Art de Sabadell (BOPB 0)",
+   "data": "2026-01-08",
+   "url": "http://bop.diba.cat/anunci/3882252",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882252",
+   "fitxer": "documents/OF-2026-a17335.md",
+   "pagines": 1,
+   "paraules": 295,
+   "sha256": "6c83ba526662c278",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "exposicio",
+    "detall": "Preu públic per la realització dels tallers d'exposició permanent, d'arts visuals i d'educació infantil organitzats pel Museu d'Art de Sabadell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6e748f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la venda del catàleg de l'exposició \"De Sabadell al món. Ferran Casablancas, inventor i empresari. 150 anys\" del Museu d'Història de Sabadell (BOPB 0)",
+   "data": "2026-02-05",
+   "url": "http://bop.diba.cat/anunci/3892409",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3892409",
+   "fitxer": "documents/OF-2026-6e748f.md",
+   "pagines": 1,
+   "paraules": 210,
+   "sha256": "2b52c693f6a4bf76",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "exposicio",
+    "detall": "Preu públic per la venda del catàleg de l'exposició \"De Sabadell al món. Ferran Casablancas, inventor i empresari. 150 anys\" del Museu d'Història de Sabadell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d5dcee",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la venda de tres catàlegs/llibre editats del Museu d'Art de Sabadell (BOPB 0)",
+   "data": "2026-02-05",
+   "url": "http://bop.diba.cat/anunci/3892407",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3892407",
+   "fitxer": "documents/OF-2026-d5dcee.md",
+   "pagines": 1,
+   "paraules": 248,
+   "sha256": "b929e3c52a0f792a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la venda de tres catàlegs/llibre editats del Museu d'Art de Sabadell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ba438e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Tarifes per la prestació de serveis del cementiri municipal (BOPB 0)",
+   "data": "2026-02-13",
+   "url": "http://bop.diba.cat/anunci/3898091",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3898091",
+   "fitxer": "documents/OF-2026-ba438e.md",
+   "pagines": 1,
+   "paraules": 380,
+   "sha256": "6d5c6a4545805581",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Tarifes per la prestació de serveis del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7314d1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Tarifes per la prestació de serveis del cementiri municipal (DOGC 9607)",
+   "data": "2026-02-18",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037208&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037208&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-7314d1.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "4bf1a49d3c02ab53",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Tarifes per la prestació de serveis del cementiri municipal",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9607
+    }
+   }
+  },
+  {
+   "id": "OF-2026-837d81",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de derogació — OF núm. 3.7, taxa pels serveis del cementiri municipal (BOPB 0)",
+   "data": "2026-03-26",
+   "url": "http://bop.diba.cat/anunci/3915099",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3915099",
+   "fitxer": "documents/OF-2026-837d81.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "7dd9ba4487a40ce0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "3.7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 3.7, taxa pels serveis del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2fb96f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Tarifes per la prestació de serveis del cementiri municipal (BOPB 0)",
+   "data": "2026-04-27",
+   "url": "http://bop.diba.cat/anunci/3932842",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3932842",
+   "fitxer": "documents/OF-2026-2fb96f.md",
+   "pagines": 1,
+   "paraules": 500,
+   "sha256": "ec7839b1770d5653",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Tarifes per la prestació de serveis del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-811ec1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3.17, taxa per la prestació dels serveis d'ensenyament municipal de caràcter reglat de l'Escola Municipal d'Art Illa (BOPB 0)",
+   "data": "2026-05-04",
+   "url": "http://bop.diba.cat/anunci/3935657",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3935657",
+   "fitxer": "documents/OF-2026-811ec1.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "cddcb3b279b7517a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "3.17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.17, taxa per la prestació dels serveis d'ensenyament municipal de caràcter reglat de l'Escola Municipal d'Art Illa",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c46329",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel servei d'ensenyaments reglats de grau professional del Conservatori Municipal de Música de Sabadell (BOPB 0)",
+   "data": "2026-05-13",
+   "url": "http://bop.diba.cat/anunci/3937664",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3937664",
+   "fitxer": "documents/OF-2026-c46329.md",
+   "pagines": 8,
+   "paraules": 4328,
+   "sha256": "2e857a2de08f537f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei d'ensenyaments reglats de grau professional del Conservatori Municipal de Música de Sabadell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-82cda2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels serveis d'ensenyaments musicals no reglats de l'Escola Municipal de Música (BOPB 0)",
+   "data": "2026-05-18",
+   "url": "http://bop.diba.cat/anunci/3941406",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3941406",
+   "fitxer": "documents/OF-2026-82cda2.md",
+   "pagines": 8,
+   "paraules": 3958,
+   "sha256": "436b1a7a5ac209a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels serveis d'ensenyaments musicals no reglats de l'Escola Municipal de Música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2dea86",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel servei d'ensenyament no reglat dintre de la proposta Illa Oberta-Tallers d'Art de l'Escola Municipal d'Art Illa (BOPB 0)",
+   "data": "2026-05-18",
+   "url": "http://bop.diba.cat/anunci/3941608",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3941608",
+   "fitxer": "documents/OF-2026-2dea86.md",
+   "pagines": 5,
+   "paraules": 1903,
+   "sha256": "f280c1a03ee7e79c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei d'ensenyament no reglat dintre de la proposta Illa Oberta-Tallers d'Art de l'Escola Municipal d'Art Illa",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a5a7ab",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels serveis que es presten a les escoles bressol i centres d'educació infantil i familiar municipals (BOPB 0)",
+   "data": "2026-05-18",
+   "url": "http://bop.diba.cat/anunci/3941374",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3941374",
+   "fitxer": "documents/OF-2026-a5a7ab.md",
+   "pagines": 13,
+   "paraules": 6512,
+   "sha256": "6bc9b723b45968d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "8"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "8.3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels serveis que es presten a les escoles bressol i centres d'educació infantil i familiar municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-bca997",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel servei d'ensenyaments musicals no reglats del programa Música Oberta de l'Escola Municipal de Música (BOPB 0)",
+   "data": "2026-05-18",
+   "url": "http://bop.diba.cat/anunci/3941603",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3941603",
+   "fitxer": "documents/OF-2026-bca997.md",
+   "pagines": 3,
+   "paraules": 1165,
+   "sha256": "e69c88d91f13e36c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei d'ensenyaments musicals no reglats del programa Música Oberta de l'Escola Municipal de Música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d0e3c3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Tarifes per la prestació de serveis del cementiri municipal (BOPB 0)",
+   "data": "2026-05-19",
+   "url": "http://bop.diba.cat/anunci/3942377",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3942377",
+   "fitxer": "documents/OF-2026-d0e3c3.md",
+   "pagines": 6,
+   "paraules": 1963,
+   "sha256": "d49765cabbd6ce6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Tarifes per la prestació de serveis del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9b52bd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Tarifes de serveis funeraris municipals (BOPB 0)",
+   "data": "2026-06-02",
+   "url": "http://bop.diba.cat/anunci/3948100",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3948100",
+   "fitxer": "documents/OF-2026-9b52bd.md",
+   "pagines": 1,
+   "paraules": 155,
+   "sha256": "3faa883b3a3a2805",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Tarifes de serveis funeraris municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e3ac99",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — Tarifes per la prestació de serveis del cementiri municipal (DOGC 9680)",
+   "data": "2026-06-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046259&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046259&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-e3ac99.md",
+   "pagines": 1,
+   "paraules": 165,
+   "sha256": "61e6e37ed5b02f50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9680
+    }
+   }
+  },
+  {
+   "id": "OF-2026-38c62f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la venda del catàleg/llibre de l'artista Montserrat Senserrich Narrar en silenci: memòria, natura i resistència (BOPB 0)",
+   "data": "2026-06-08",
+   "url": "http://bop.diba.cat/anunci/3951114",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3951114",
+   "fitxer": "documents/OF-2026-38c62f.md",
+   "pagines": 1,
+   "paraules": 236,
+   "sha256": "007dcaa4978528fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la venda del catàleg/llibre de l'artista Montserrat Senserrich Narrar en silenci: memòria, natura i resistència",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9833fb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de derogació — OF núm. 3.7, taxa pels serveis del cementiri municipal (BOPB 0)",
+   "data": "2026-06-10",
+   "url": "http://bop.diba.cat/anunci/3955939",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3955939",
+   "fitxer": "documents/OF-2026-9833fb.md",
+   "pagines": 1,
+   "paraules": 407,
+   "sha256": "9d3db96af0a93f01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "3.7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 3.7, taxa pels serveis del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ca0ebe",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3.17, taxa per la prestació dels serveis d'ensenyament municipal de caràcter reglat de l'Escola Municipal d'Art Illa (BOPB 0)",
+   "data": "2026-07-01",
+   "url": "http://bop.diba.cat/anunci/3963762",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3963762",
+   "fitxer": "documents/OF-2026-ca0ebe.md",
+   "pagines": 9,
+   "paraules": 4114,
+   "sha256": "6432ec8f2a8cb546",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "3.17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.17, taxa per la prestació dels serveis d'ensenyament municipal de caràcter reglat de l'Escola Municipal d'Art Illa",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4adffc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 2.6, recàrrec sobre l'impost d'estades en establiments turístics (BOPB 0)",
+   "data": "2026-07-29",
+   "url": "http://bop.diba.cat/anunci/3976948",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3976948",
+   "fitxer": "documents/OF-2026-4adffc.md",
+   "pagines": 1,
+   "paraules": 263,
+   "sha256": "2ae4f1a461243251",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IEET": [
+      "2.6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 2.6, recàrrec sobre l'impost d'estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fb1b02",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 2.6, recàrrec sobre l'impost d'estades en establiments turístics (BOPB 0)",
+   "data": "2026-09-18",
+   "url": "http://bop.diba.cat/anunci/3991739",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3991739",
+   "fitxer": "documents/OF-2026-fb1b02.md",
+   "pagines": 6,
+   "paraules": 2301,
+   "sha256": "857007c1ce3d51d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425121",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "2.6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 2.6, recàrrec sobre l'impost d'estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-25be50",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 21 sobre taxes (BOPB 0)",
+   "data": "2026-10-08",
+   "url": "http://bop.diba.cat/anunci/3998500",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3998500",
+   "fitxer": "documents/OF-2026-25be50.md",
+   "pagines": 2,
+   "paraules": 663,
+   "sha256": "bca25ae24210666c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22298434",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 21 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8654b9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics pels serveis d'ús de les piscines municipals d'estiu i la participació en programes esportius (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4004395",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4004395",
+   "fitxer": "documents/OF-2026-8654b9.md",
+   "pagines": 7,
+   "paraules": 2587,
+   "sha256": "9d9ad7db7d74b6c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22298434",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics pels serveis d'ús de les piscines municipals d'estiu i la participació en programes esportius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-29f9f7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics pel servei de cursos i tallers als equipaments de la gent gran, al Complex Alexandra, Parc Central, Sant Oleguer i Antic Mercat de Sant Joan (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4004447",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4004447",
+   "fitxer": "documents/OF-2026-29f9f7.md",
+   "pagines": 2,
+   "paraules": 739,
+   "sha256": "211ef48f6bb14dc5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22298434",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei de cursos i tallers als equipaments de la gent gran, al Complex Alexandra, Parc Central, Sant Oleguer i Antic Mercat de Sant Joan",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4d0461",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics per la prestació de serveis pel laboratori municipal (BOPB 0)",
+   "data": "2026-12-14",
+   "url": "http://bop.diba.cat/anunci/4025006",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025006",
+   "fitxer": "documents/OF-2026-4d0461.md",
+   "pagines": 14,
+   "paraules": 3334,
+   "sha256": "a3d268cff1c9226e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22298434",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics per la prestació de serveis pel laboratori municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9d1ff0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics per la prestació del servei de realització d'obres en la via pública (BOPB 0)",
+   "data": "2026-12-17",
+   "url": "http://bop.diba.cat/anunci/4029199",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029199",
+   "fitxer": "documents/OF-2026-9d1ff0.md",
+   "pagines": 11,
+   "paraules": 6002,
+   "sha256": "a45a33ef8d360cd5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22298434",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics per la prestació del servei de realització d'obres en la via pública",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
