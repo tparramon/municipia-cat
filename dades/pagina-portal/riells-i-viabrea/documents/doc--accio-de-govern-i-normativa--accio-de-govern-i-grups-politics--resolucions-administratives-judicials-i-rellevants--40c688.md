@@ -1,0 +1,914 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--40c688"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
+municipi: "17146"
+titol: "Resolució judicial interposada a l’ajuntament per l’entitat PROMOTORA 1986 SL de data 29 de juny de 2019"
+url: "https://seu-e.cat/documents/663872/17943536/Resoluci%C3%B3+judicial+interposada+a+l%E2%80%99ajuntament+per+l%E2%80%99entitat+PROMOTORA+1986+SL+de+data+29+de+juny+de+2019/0b951889-22bc-4bf3-ba9d-f321596f39c3"
+data: "1986"
+pdf: "https://seu-e.cat/documents/663872/17943536/Resoluci%C3%B3+judicial+interposada+a+l%E2%80%99ajuntament+per+l%E2%80%99entitat+PROMOTORA+1986+SL+de+data+29+de+juny+de+2019/0b951889-22bc-4bf3-ba9d-f321596f39c3"
+pagines: 122
+paraules: 7200
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+REFERÈNCIA E2019003176 
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 1 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 2 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 2 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 3 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 3 de 122 
+
+URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+ÒRGAN 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 4 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 4 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 5 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 5 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 6 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 6 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 7 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 7 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 8 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 8 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 9 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 9 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 10 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 10 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 11 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 11 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 12 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 12 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 13 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 13 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 14 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 14 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 15 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 15 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 16 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 16 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 17 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 17 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 18 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 18 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 19 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 19 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 20 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 20 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 21 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 21 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 22 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 22 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 23 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 23 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 24 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 24 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 25 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 25 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 26 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 26 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 27 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 27 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 28 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 28 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 29 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 29 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 30 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 30 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 31 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 31 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 32 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 32 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 33 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 33 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 34 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 34 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 35 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 35 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 36 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 36 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 37 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 37 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 38 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 38 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 39 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 39 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 40 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 40 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 41 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 41 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 42 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 42 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 43 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 43 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 44 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 44 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 45 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 45 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 46 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 46 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 47 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 47 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 48 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 48 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 49 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 49 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 50 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 50 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 51 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 51 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 52 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 52 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 53 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 53 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 54 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 54 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 55 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 55 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 56 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 56 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 57 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 57 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 58 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 58 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 59 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 59 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 60 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 60 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 61 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 61 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 62 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 62 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 63 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 63 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 64 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 64 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 65 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 65 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 66 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 66 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 67 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 67 de 122 
+
+URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+ÒRGAN 
+
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 68 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 68 de 122
+
+<!-- pàgina 69 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 69 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 70 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 70 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 71 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 71 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 72 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 72 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 73 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 73 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 74 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 74 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 75 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 75 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 76 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 76 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 77 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 77 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 78 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 78 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 79 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 79 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 80 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 80 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 81 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 81 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 82 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 82 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 83 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 83 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 84 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 84 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 85 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 85 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 86 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 86 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 87 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 87 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 88 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 88 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 89 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 89 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 90 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 90 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 91 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 91 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 92 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 92 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 93 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 93 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 94 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 94 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 95 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 95 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 96 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 96 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 97 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 97 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 98 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 98 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 99 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 99 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 100 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 100 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 101 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 101 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 102 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 102 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 103 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 103 de 122 
+
+URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+ÒRGAN 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 104 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 104 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 105 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 105 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 106 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 106 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 107 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 107 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 108 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 108 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 109 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 109 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 110 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 110 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 111 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 111 de 122
+
+<!-- pàgina 112 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 112 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 113 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 113 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 114 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 114 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 115 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 115 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 116 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 116 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 117 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 117 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 118 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 118 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 119 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 119 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 120 -->
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 120 de 122 
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 121 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 121 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+
+<!-- pàgina 122 -->
+
+ÒRGAN URBANISME, SERVEIS TERRITORI, ACTIVITATS 
+
+
+DOCUMENT SENTENC Codi Segur de Verificació: c60869bc-9613-4621-87d7-6dd221fbf442 Origen: Ciutadà Identificador document original: ES_L01081000_2019_5361135 Data d'impressió: 12/07/2019 13:47:40 Pàgina 122 de 122 
+
+SIGNATURES 1.- GENESYS, 02/07/2019 13:44 2.- GENESYS, 03/07/2019 10:43 3.- GENESYS, 12/07/2019 13:34
+

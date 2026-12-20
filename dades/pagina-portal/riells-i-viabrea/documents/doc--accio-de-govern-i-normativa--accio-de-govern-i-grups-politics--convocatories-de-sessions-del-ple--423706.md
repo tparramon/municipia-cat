@@ -1,0 +1,83 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--423706"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "17146"
+titol: "Convocatòria ple ordinari 15/02"
+url: "https://www.seu-e.cat/documents/663872/19242598/Convocat%C3%B2ria+ple+ordinari+15022023/c2f8a0d6-0751-425a-861b-c4c472942c50"
+pdf: "https://www.seu-e.cat/documents/663872/19242598/Convocat%C3%B2ria+ple+ordinari+15022023/c2f8a0d6-0751-425a-861b-c4c472942c50"
+pagines: 2
+paraules: 721
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT DEC Codi Segur de Verificació: 89ff240f-7216-4691-8050-a1b274d635f7 Origen: Administració Identificador document original: ES_L01171463_2023_20908896 Data d'impressió: 29/07/2024 12:25:50 Pàgina 1 de 2 
+
+ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2022002763 SIGNATURES 1.- JOSEP MARIA BAGOT BELFORT (TCAT) (Alcalde), 10/02/2023 09:32 2.- Ajuntament de Riells i Viabrea. 2023DECR000109 10/02/2023 
+
+EXPEDIENT X2022002763 
+
+**Núm. de Decret i Data: 2023DECR000109 10/02/2023** 
+
+# **DECRET D’ALCALDIA** 
+
+De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre, **RESOLC:** 
+
+**PRIMER.- CONVOCAR** sessió ordinària del Ple de l’ajuntament, el dia **15 de febrer de 2023** a les **19:00 hores** a la Sala de Plens  per tractar els assumptes que s'indiquen a continuació, i si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta alcaldia amb l'antelació necessària. 
+
+**ORDRE DEL DIA:** 
+
+**1.- LECTURA I APROVACIÓ, SI S'ESCAU,  DE L'ESBORRANY DE LES ACTES  DE LES SESSIONS ANTERIORS DE DATA 16/11/2022 (ORDINÀRIA) I 21/12/2022 (EXTRAORDINÀRIA).** 
+
+**2.- DONAR COMPTE RESOLUCIONS ALCALDIA DES DEL 09/11/2022 FINS EL 08/02/2023 I JUNTES DE GOVERN LOCAL NÚM. 021/2022, 022/2022/, 023/2022, 024/2022, 001/2023 I 002/2023.** 
+
+**3.DONAR COMPTE DEL PERÍODE MITJÀ DE PAGAMENT DEL QUART TRIMESTRE DE 2022. 4.- DONAR COMPTE DE LES DADES TRAMESES CORRESPONENTS A LA LLUITA CONTRA LA MOROSTITAT EN LES OPERACIONS COMERCIALS, QUART TRIMESTRE 2022.** 
+
+**5.- DONAR COMPTE DE LES DADES TRAMESES CORRESPONENTS A L'EXECUCIÓ PRESSUPOSTÀRIA CORRESPONENT AL QUART TRIMESTRE 2022.** 
+
+**6.- DONAR COMPTE DE LA LIQUIDACIÓ DEL PRESSUPOST DE L'EXERCICI 2022.** 
+
+**7.- DONAR COMPTE DE L'ACORD DE LA JUNTA DE GOVERN LOCAL DE DATA 14 DE DESEMBRE DE 2022, DE DESAFECTACIÓ DE FONS DE LA BIBLIOTECA PÚBLICA MUNICIPAL POMPEU FABRA.** 
+
+**8.APROVACIÓ MODIFICACIÓ DE CRÈDITS 2/2023 PER CRÈDIT EXTRAORDINARI.** 
+
+**9.- APROVACIÓ DE L’ADDENDA AL CONVENI DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DE LA SELVA I L’AJUNTAMENT DE RIELLS I VIABREA PER A REALITZAR LES ACCIONS DEL PROGRAMA “TEMPS PER CURES DE LA SELVA” VINCULADES AL TERCER BLOC D’ACTUACIONS, EXERCICI 2022.** 
+
+**10.APROVACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DE LA SELVA I L’AJUNTAMENT DE RIELLS I VIABREA PER AL**
+
+<!-- pàgina 2 -->
+
+DOCUMENT DEC Codi Segur de Verificació: 89ff240f-7216-4691-8050-a1b274d635f7 Origen: Administració Identificador document original: ES_L01171463_2023_20908896 Data d'impressió: 29/07/2024 12:25:50 Pàgina 2 de 2 
+
+ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2022002763 SIGNATURES 1.- JOSEP MARIA BAGOT BELFORT (TCAT) (Alcalde), 10/02/2023 09:32 2.- Ajuntament de Riells i Viabrea. 2023DECR000109 10/02/2023 
+
+EXPEDIENT X2022002763 
+
+
+**DESENVOLUPAMENT DEL PROJECTE “RUTA DE LA TORDERA I RIERA D’ARBÚCIES" 2023-2026.** 
+
+**11.- APROVACIÓ INICIAL DE LA MEMÒRIA D'ESTABLIMENT I IMPLANTACIÓ DEL SERVEI MUNICIPAL D'ABASTAMENT D'AIGUA POTABLE AL MUNICIPI DE RIELLS I VIABREA EN RÈGIM DE MONOPOLI I AMB FORMA DE GESTIÓ INDIRECTA.** 
+
+**12.CREACIÓ DEL REGISTRE SANITARI MUNICIPAL D'ACTIVITATS ALIMENTÀRIES.** 
+
+**13.- APROVACIÓ INICIAL DE L'ORDENANÇA REGULADORA D'ESTALVI D'AIGUA DE RIELLS I VIABREA.** 
+
+**14.- APROVACIÓ DEL PLA D'ACCIÓ PER A L'ENERGIA SOSTENIBLE I EL CLIMA DE LA UNITAT DE PAISATGE MONTSENY.** 
+
+**15.- ADHESIÓ DEL MUNICIPI DE RIELLS I VIABREA AL PACTE D'ALCALDIES PEL CLIMA I L'ENERGIA SOSTENIBLE.** 
+
+**16.APROVACIÓ DE LA LIQUIDACIÓ PROVISIONAL DE LA QUOTA URBANÍSTICA OBRES COMPLEMENTÀRIES CAN SALVÀ 2A FASE.** 
+
+**17.- APROVACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE L’ADMINISTRACIÓ DE LA GENERALITAT DE CATALUNYA, MITJANÇANT EL DEPARTAMENT DE TERRITORI, I L’AJUNTAMENT DE RIELLS I VIABREA, EN RELACIÓ AMB LA CESSIÓ DE LA TITULARITAT DE LA VIA PER A VIANANTS I PER A CICLISTES PARAL·LELA A LA GI-552.** 
+
+**18.- INFORMES REGIDORIES.** 
+
+**19.- PRECS I PREGUNTES.** 
+
+**SEGON.- NOTIFICAR** la present resolució als membres regidors del Ple de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. 
+
+Signat electrònicament,
+
