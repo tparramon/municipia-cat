@@ -1,0 +1,2402 @@
+{
+ "municipi": {
+  "ine": "17152",
+  "nom": "Roses",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.roses.cat",
+  "slug_portal": "roses"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/roses/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 2,
+  "publicacions": 67,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b5fe3d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 7 sobre taxes (BOPG 189)",
+   "data": "2024-10-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908418.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908418.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908418.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
+  },
+  {
+   "id": "OF-2024-45401a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPG 205)",
+   "data": "2024-10-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/205/202420509102.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/205/202420509102.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/205/202420509102.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 205
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5f9f95",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 7 sobre taxes (BOPG 235)",
+   "data": "2024-12-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010716.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010716.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010716.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
+  },
+  {
+   "id": "OF-2024-58badc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics de l'activitat anomenada \"Taller de centres de Nadal\", adreçada als majors de seixanta anys (BOPG 240)",
+   "data": "2024-12-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010861.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010861.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010861.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics de l'activitat anomenada \"Taller de centres de Nadal\", adreçada als majors de seixanta anys",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e2dede",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'activitat d'estampació i il·lustració feminista del 25N (BOPG 28)",
+   "data": "2025-02-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/28/2025280908.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/28/2025280908.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/28/2025280908.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'activitat d'estampació i il·lustració feminista del 25N",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 28
+    }
+   }
+  },
+  {
+   "id": "OF-2025-74a493",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'activitat anomenada \"Ball de Primavera 2025 per a la Gent Gran\" (BOPG 49)",
+   "data": "2025-03-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254901921.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254901921.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254901921.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'activitat anomenada \"Ball de Primavera 2025 per a la Gent Gran\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 49
+    }
+   }
+  },
+  {
+   "id": "OF-2025-539369",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics dels tallers de gastronomia i producte local hivern 2025 (BOPG 60)",
+   "data": "2025-03-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002407.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002407.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002407.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics dels tallers de gastronomia i producte local hivern 2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 60
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5549ff",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic dels gots emprats pels establiments participants a la Ruta de les Tapes 2025 (BOPG 60)",
+   "data": "2025-03-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002408.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002408.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002408.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic dels gots emprats pels establiments participants a la Ruta de les Tapes 2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 60
+    }
+   }
+  },
+  {
+   "id": "OF-2025-081167",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la Programació del programa Aprenem Jugant primavera 2025 (BOPG 70)",
+   "data": "2025-04-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/70/20257003043.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/70/20257003043.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/70/20257003043.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la Programació del programa Aprenem Jugant primavera 2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 70
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5ac5ae",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la \"Festa d'homenatge a la Gent Gran 2025\" (BOPG 71)",
+   "data": "2025-04-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103086.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103086.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103086.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la \"Festa d'homenatge a la Gent Gran 2025\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 71
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5f2a40",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics dels cursos d'idiomes primavera (BOPG 72)",
+   "data": "2025-04-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/72/20257203125.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/72/20257203125.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/72/20257203125.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics dels cursos d'idiomes primavera",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 72
+    }
+   }
+  },
+  {
+   "id": "OF-2025-671def",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la sortida al parc temàtic de Port Aventura (BOPG 94)",
+   "data": "2025-05-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/94/20259404237.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/94/20259404237.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/94/20259404237.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la sortida al parc temàtic de Port Aventura",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 94
+    }
+   }
+  },
+  {
+   "id": "OF-2025-564bb0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, activitats de l'Espai Jove de Roses per a la primavera (BOPG 100)",
+   "data": "2025-05-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/100/202510004512.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/100/202510004512.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/100/202510004512.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitats de l'Espai Jove de Roses per a la primavera",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 100
+    }
+   }
+  },
+  {
+   "id": "OF-2025-679e35",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, copes de la Mostra del vi (BOPG 100)",
+   "data": "2025-05-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/100/202510004522.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/100/202510004522.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/100/202510004522.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic, copes de la Mostra del vi",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 100
+    }
+   }
+  },
+  {
+   "id": "OF-2025-10e71b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics \"Caminem pels drets de les Persones Grans\" (BOPG 106)",
+   "data": "2025-06-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/106/202510604812.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/106/202510604812.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/106/202510604812.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics \"Caminem pels drets de les Persones Grans\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 106
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f5310c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic dels gots emprats en esdeveniments organitzats per l'Àrea de Promoció Econòmica (BOPG 128)",
+   "data": "2025-07-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/128/202512806024.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/128/202512806024.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/128/202512806024.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic dels gots emprats en esdeveniments organitzats per l'Àrea de Promoció Econòmica",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 128
+    }
+   }
+  },
+  {
+   "id": "OF-2025-77481c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, tallers de gastronomia i producte local (BOPG 131)",
+   "data": "2025-07-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106162.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106162.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106162.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, tallers de gastronomia i producte local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 131
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4fbc3d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics, activitat anomenada \"Excursió i visita al centre ElBulli1846\" (BOPG 144)",
+   "data": "2025-07-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406810.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406810.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406810.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics, activitat anomenada \"Excursió i visita al centre ElBulli1846\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 144
+    }
+   }
+  },
+  {
+   "id": "OF-2025-40c877",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics dels cursos d'idiomes tardor (BOPG 184)",
+   "data": "2025-09-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408511.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408511.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408511.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics dels cursos d'idiomes tardor",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 184
+    }
+   }
+  },
+  {
+   "id": "OF-2025-beec6d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic del material de la Fira de la la Cervesa Artesana (BOPG 184)",
+   "data": "2025-09-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408515.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408515.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408515.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic del material de la Fira de la la Cervesa Artesana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 184
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2e7593",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, celebració del \"Dia Internacional de la Gent Gran\" (BOPG 187)",
+   "data": "2025-10-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/187/202518708607.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/187/202518708607.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/187/202518708607.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, celebració del \"Dia Internacional de la Gent Gran\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 187
+    }
+   }
+  },
+  {
+   "id": "OF-2025-929efc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, tallers de gastronomia i producte local tardor (BOPG 202)",
+   "data": "2025-10-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/202/202520209342.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/202/202520209342.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/202/202520209342.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, tallers de gastronomia i producte local tardor",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 202
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c7bac9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, festa de la Castanyada (BOPG 224)",
+   "data": "2025-11-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010498.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010498.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010498.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic, festa de la Castanyada",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 224
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b77747",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, activitats esportives de la gent gran (BOPG 224)",
+   "data": "2025-11-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010499.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010499.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010499.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitats esportives de la gent gran",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 224
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a1f1ed",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, Aprenem Jugant, tardor (BOPG 228)",
+   "data": "2025-11-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010675.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010675.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010675.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, Aprenem Jugant, tardor",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 228
+    }
+   }
+  },
+  {
+   "id": "OF-2025-24affa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per l'activitat \"Taller floral relacionat amb Nadal\" (BOPG 235)",
+   "data": "2025-12-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011095.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011095.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011095.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'activitat \"Taller floral relacionat amb Nadal\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4fdfa9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per la representació teatral per commemorar el Dia Internacional per a l'eliminació de la violència envers les dones a Roses (BOPG 235)",
+   "data": "2025-12-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011097.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011097.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011097.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per la representació teatral per commemorar el Dia Internacional per a l'eliminació de la violència envers les dones a Roses",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ea9c23",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic de l'activitat \"Ball d'Hivern 2025\" (BOPG 235)",
+   "data": "2025-12-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011099.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011099.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011099.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic de l'activitat \"Ball d'Hivern 2025\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b6cde1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics del taller reivindicatiu de pintura a l'Espai Jove de Roses en motiu del 25 de novembre (BOPG 239)",
+   "data": "2025-12-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/239/2025239011322.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/239/2025239011322.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/239/2025239011322.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics del taller reivindicatiu de pintura a l'Espai Jove de Roses en motiu del 25 de novembre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 239
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3200cc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics del programa d'activitats del Nadal Jove 2025-2026 (BOPG 239)",
+   "data": "2025-12-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/239/2025239011330.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/239/2025239011330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/239/2025239011330.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics del programa d'activitats del Nadal Jove 2025-2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 239
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6028c5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre contribucions especials (BOPG 189)",
+   "data": "2025-10-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908865.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908865.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908865.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre contribucions especials",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
+  },
+  {
+   "id": "OF-2025-11551f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, ordenança general de gestió, inspecció i recaptació i OF núm. 3, preus públics (DOGC 9514)",
+   "data": "2025-10-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025806&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025806&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-11551f.md",
+   "pagines": 1,
+   "paraules": 359,
+   "sha256": "781053810546edbf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368050",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, ordenança general de gestió, inspecció i recaptació i OF núm. 3, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9514
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ae86eb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, ordenança general de gestió, inspecció i recaptació i OF núm. 3, preus públics (BOPG 191)",
+   "data": "2025-10-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108975.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108975.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108975.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, ordenança general de gestió, inspecció i recaptació i OF núm. 3, preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 191
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9728a0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, activitat per a la gent gran \"Visita a la base aèria del Pení\" (BOPG 196)",
+   "data": "2025-10-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609082.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609082.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609082.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitat per a la gent gran \"Visita a la base aèria del Pení\"",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 196
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fe29cb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPG 216)",
+   "data": "2025-11-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010271.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010271.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010271.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2025-49a28c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, ordenança general de gestió, inspecció i recaptació i OF núm. 3, preus públics (BOPG 230)",
+   "data": "2025-12-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230010959.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230010959.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230010959.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, ordenança general de gestió, inspecció i recaptació i OF núm. 3, preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 230
+    }
+   }
+  },
+  {
+   "id": "OF-2025-72a648",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre contribucions especials (BOPG 231)",
+   "data": "2025-12-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/231/2025231010976.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/231/2025231010976.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/231/2025231010976.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre contribucions especials",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 231
+    }
+   }
+  },
+  {
+   "id": "OF-2025-576e68",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 02/12/2025 (BOPG 233)",
+   "data": "2025-12-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/233/2025233011236.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/233/2025233011236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/233/2025233011236.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 02/12/2025",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 233
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1fc44c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics pels tallers de gastronomia i producte local que tindran lloc de febrer a març (BOPG 24)",
+   "data": "2026-02-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240700.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240700.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240700.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics pels tallers de gastronomia i producte local que tindran lloc de febrer a març",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 24
+    }
+   }
+  },
+  {
+   "id": "OF-2026-aa871e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics pels cursos d'idiomes de primavera (BOPG 24)",
+   "data": "2026-02-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240702.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240702.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240702.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics pels cursos d'idiomes de primavera",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 24
+    }
+   }
+  },
+  {
+   "id": "OF-2026-652c34",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics pel Ball de Primavera 2026 (BOPG 39)",
+   "data": "2026-02-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/39/20263901289.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/39/20263901289.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/39/20263901289.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics pel Ball de Primavera 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 39
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5efcc8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per l'excursió i visita al Museu Dalí de Figueres (BOPG 39)",
+   "data": "2026-02-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/39/20263901292.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/39/20263901292.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/39/20263901292.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per l'excursió i visita al Museu Dalí de Figueres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 39
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0406ea",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per l'activitat Taller Floral adreçat a la gent gran (BOPG 44)",
+   "data": "2026-03-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401523.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401523.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401523.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per l'activitat Taller Floral adreçat a la gent gran",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 44
+    }
+   }
+  },
+  {
+   "id": "OF-2026-334bb9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per l'activitat Festa de la Gent Gran 2026 (BOPG 53)",
+   "data": "2026-03-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/53/20265301923.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/53/20265301923.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/53/20265301923.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per l'activitat Festa de la Gent Gran 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 53
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eb702e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic pels llibrets de la Ruta de les tapes (BOPG 66)",
+   "data": "2026-04-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602583.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602583.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/66/20266602583.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic pels llibrets de la Ruta de les tapes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 66
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c13b9c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic pel material emprat pels establiments participants a la Ruta de les tapes (BOPG 68)",
+   "data": "2026-04-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/68/20266802682.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/68/20266802682.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/68/20266802682.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic pel material emprat pels establiments participants a la Ruta de les tapes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 68
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a1a22e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preu públic dels gots emprats en esdeveniments organitzats per l'Àrea de Promoció Econòmica (BOPG 69)",
+   "data": "2026-04-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/69/20266902711.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/69/20266902711.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/69/20266902711.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preu públic dels gots emprats en esdeveniments organitzats per l'Àrea de Promoció Econòmica",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 69
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ebdc0a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics pels tallers de gastronomia i producte local (BOPG 80)",
+   "data": "2026-04-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/80/20268003256.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/80/20268003256.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/80/20268003256.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics pels tallers de gastronomia i producte local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 80
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a7c093",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per les activitats de l'Espai Jove per a la primavera de 2026 (BOPG 93)",
+   "data": "2026-05-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/93/20269303934.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/93/20269303934.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/93/20269303934.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per les activitats de l'Espai Jove per a la primavera de 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 93
+    }
+   }
+  },
+  {
+   "id": "OF-2026-faeb8a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics de la visita a la base militar del Pení (BOPG 113)",
+   "data": "2026-06-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/113/202611305082.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/113/202611305082.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/113/202611305082.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics de la visita a la base militar del Pení",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 113
+    }
+   }
+  },
+  {
+   "id": "OF-2026-611218",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per l'activitat Caminem pels drets de les Persones Grans 2026 (BOPG 113)",
+   "data": "2026-06-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/113/202611305083.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/113/202611305083.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/113/202611305083.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per l'activitat Caminem pels drets de les Persones Grans 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 113
+    }
+   }
+  },
+  {
+   "id": "OF-2026-18012d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per la sortida al parc temàtic de Port Aventura (BOPG 166)",
+   "data": "2026-08-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607507.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607507.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/166/202616607507.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per la sortida al parc temàtic de Port Aventura",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 166
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0bef50",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics de l'excursió i visita al Castell de la Trinitat (BOPG 182)",
+   "data": "2026-09-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208089.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208089.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208089.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics de l'excursió i visita al Castell de la Trinitat",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 182
+    }
+   }
+  },
+  {
+   "id": "OF-2026-53bbb3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per les activitats de l'Espai jove de Roses per a la tardor de 2026 (BOPG 190)",
+   "data": "2026-10-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008386.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008386.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008386.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per les activitats de l'Espai jove de Roses per a la tardor de 2026",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 190
+    }
+   }
+  },
+  {
+   "id": "OF-2026-545b4d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels cursos d'idiomes, 2n semestre (BOPG 195)",
+   "data": "2026-10-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508565.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508565.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508565.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels cursos d'idiomes, 2n semestre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 195
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dd3706",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels tallers de gastronomia i producte local, octubre-desembre (BOPG 195)",
+   "data": "2026-10-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508585.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508585.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508585.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels tallers de gastronomia i producte local, octubre-desembre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 195
+    }
+   }
+  },
+  {
+   "id": "OF-2026-977a20",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, activitat adreçada a la Gent Gran \"Excursió i visita al Museu Castell i Nou Celler de Peralada\", dies 10 i 11 de novembre (BOPG 217)",
+   "data": "2026-11-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709615.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709615.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709615.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitat adreçada a la Gent Gran \"Excursió i visita al Museu Castell i Nou Celler de Peralada\", dies 10 i 11 de novembre",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 217
+    }
+   }
+  },
+  {
+   "id": "OF-2026-99d812",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics de ltaller participatiu 25N (BOPG 236)",
+   "data": "2026-12-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010526.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010526.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010526.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics de ltaller participatiu 25N",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 236
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b02c10",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (DOGC 9763)",
+   "data": "2026-10-02",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055694&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055694&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-b02c10.md",
+   "pagines": 1,
+   "paraules": 334,
+   "sha256": "e71c42f5d7df3a6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22267658",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9763
+    }
+   }
+  },
+  {
+   "id": "OF-2026-587bca",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 6 sobre taxes (BOPG 190)",
+   "data": "2026-10-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008421.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008421.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008421.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 190
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ca27b7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (BOPG 190)",
+   "data": "2026-10-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008422.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008422.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/190/202619008422.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 190
+    }
+   }
+  },
+  {
+   "id": "OF-2026-003686",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Preus públics per l'activitat Celebració del Dia Internacional de la Gent Gran (BOPG 193)",
+   "data": "2026-10-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308473.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308473.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308473.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Preus públics per l'activitat Celebració del Dia Internacional de la Gent Gran",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 193
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1b8e25",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Preus públics per la sortida en vaixell a la piscifactoria (BOPG 197)",
+   "data": "2026-10-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/197/202619708616.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/197/202619708616.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/197/202619708616.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Preus públics per la sortida en vaixell a la piscifactoria",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 197
+    }
+   }
+  },
+  {
+   "id": "OF-2026-53b6d0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Preus públics de l'activitat Gent Gran Activa 2026-2027 (BOPG 202)",
+   "data": "2026-10-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208795.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208795.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208795.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Preus públics de l'activitat Gent Gran Activa 2026-2027",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 202
+    }
+   }
+  },
+  {
+   "id": "OF-2026-13ce55",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics (BOPG 211)",
+   "data": "2026-11-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109249.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109249.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109249.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fb1d73",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 6 sobre taxes (BOPG 229)",
+   "data": "2026-11-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010302.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010302.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010302.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 229
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e744d2",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPG 229)",
+   "data": "2026-11-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010308.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010308.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010308.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 229
+    }
+   }
+  }
+ ]
+}
