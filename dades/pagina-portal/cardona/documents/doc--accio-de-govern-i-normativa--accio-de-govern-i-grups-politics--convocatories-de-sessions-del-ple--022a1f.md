@@ -1,0 +1,93 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--022a1f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08047"
+titol: "20241107_Convo Ple Ordinari.pdf"
+url: "https://seu-e.cat/documents/9567221/16974092/20241107_Convo+Ple+Ordinari.pdf/8eafa510-5c05-4aed-8f9d-ac4a552fe690"
+data: "2024-11-07"
+pdf: "https://seu-e.cat/documents/9567221/16974092/20241107_Convo+Ple+Ordinari.pdf/8eafa510-5c05-4aed-8f9d-ac4a552fe690"
+pagines: 3
+paraules: 553
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+|**Expedient núm.**<br>PLE/2024/11|**Òrgan col·legiat**<br>El ple|
+|---|---|
+
+
+## **FERRAN ESTRUCH TORRENTS, EN QUALITAT DE PRESIDENT D’AQUEST ÒRGAN,** 
+
+## **DISPOSO:** 
+
+**PRIMER.** Que es convoqui la propera sessió d’aquest òrgan col·legiat: 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+## **Tipus de convocatòria:** 
+
+Ordinària 
+
+## **Data i hora:** 
+
+7 de novembre de 2024 a les 20:00 hores 
+
+## **Lloc:** 
+
+Saló de Sessions de l'Ajuntament de Cardona 
+
+## **Participació a distància:** 
+
+No admet participació a distància 
+
+**SEGON.** Que es duguin a terme els tràmits legals oportuns per a efectuar la convocatòria i la notificació als membres d’aquest òrgan col·legiat. 
+
+**TERCER.** Fixar l’ordre del dia següent: 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS: ACTA NÚM. 09 /2024 PLE ORDINARI DEL DIA 19 DE SETEMBRE DE 2024 I ACTA NÚM. 10 /2024 PLE EXTRAORDINARI DEL DIA 28 D'OCTUBRE DE 2024.- 
+
+2.  EXPEDIENT 2222/2024. PROPOSTA D’ACORD RELATIVA AL RECONEIXEMENT DE COMPATIBILITAT PER DESENVOLUPAR L'EXERCICI D'UNA SEGONA ACTIVITAT FORA DE L'HORARI LABORAL I FORA DEL MUNICIPI DE
+
+<!-- pàgina 2 -->
+
+CARDONA A PETICIÓ DE L'ARQUITECTE TÈCNIC MUNICIPAL SR. DANIEL GUZMAN TORRA.- 
+
+3.  EXPEDIENT 1206/2024. PROPOSTA D’ACORD RELATIVA A L’APROVACIÓ DE LES BASES REGULADORES PER A L’ATORGAMENT DE SUBVENCIONS PER CONCURRÈNCIA COMPETITIVA PER A ALUMNES DE L’ESCOLA MUNICIPAL DE MÚSICA MUSICANT DE CARDONA.- 
+
+4.  EXPEDIENT 1551/2023. PROPOSTA D'ACORD RELATIVA A L'APROVACIO DE L'ORDENANÇA REGULADORA DE LA PRESTACIÓ PATRIMONIAL DE CARÀCTER PÚBLIC NO TRIBUTARI (PPPNT) PELS SERVEIS DE SUBMINISTRAMENT D'AIGUA POTABLE AL MUNICIPI DE CARDONA.- 
+
+5.  EXPEDIENT 2229/2024. PROPOSTA D'ACORD RELATIVA A LA MODIFICACIO DE CREDITS NUM. 9/2024 EN LA MODALITAT DE SUPLEMENTS DE CREDITS.- 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+6.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE L'ALCALDIA DEL NÚM. 0435 AL NUM. 0579 DE L'ANY 2024.- 
+
+7.  DONAR COMPTE DEL DECRET DE L'ALCALDIA NÚM. 577/2024 DE 25 D’ OCTUBRE DE 2024 RELATIU A LA COMPAREIXENÇA DAVANT EL TRIBUNAL SUPERIOR DE JUSTÍCIA DE CATALUNYA EN EL RECURS CONTENCIÓSADMINISTRATIU INTERPOSAT PER ERCROS, SA. I DESIGNACIÓ DE LLETRAT I PROCURADOR.- 
+
+8.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE LA PRIMERA TINENT D'ALCALDE DEL NÚM. 0042 AL NUM. 0050 DE L'ANY 2024, QUE FIGUREN A LLIBRE DE DECRETS DE LA PRIMERA TINENT D'ALCALDE 2024.- 
+
+9.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DEL SEGON TINENT D'ALCALDE DEL NÚM. 0058 AL NUM. 0065 DE L'ANY 2024, QUE FIGUREN A LLIBRE DE DECRETS DEL SEGON TINENT D'ALCALDE 2024.- 
+
+10.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE LA TERCERA TINENT D'ALCALDE DEL NÚM. 0137 AL NUM. 0169 DE L'ANY 2024, QUE FIGUREN A LLIBRE DE DECRETS DE LA TERCERA TINENT D'ALCALDE 2024.- 
+
+11.  DONAR COMPTE DE LA RELACIÓ DELS ACORDS DE LES ACTES DE LA JUNTA DE GOVERN LOCAL NÚM. 32 AL NUM. 39 DE L'ANY 2024 QUE FIGUREN AL LLIBRE D'ACTES DE LA JUNTA DE GOVERN LOCAL DE L'ANY 2024.- 
+
+## **C) ASSUMPTES SOBREVINGUTS** 
+
+## **D) PRECS I PREGUNTES**
+
+<!-- pàgina 3 -->
+
+Ho decreta i ho signa, l’Alcalde-President, Sr. Ferran Estruch i Torrents, davant meu, el secretari-interventor, Sr. Martí Serra Casanovas, que certifica, a Cardona a data de la signatura electrònica. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+
