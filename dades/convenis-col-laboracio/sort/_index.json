@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
+  "total": 13,
   "amb_text": 3,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
   "pagines": 80,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2024-92970f",
@@ -253,6 +253,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2002-c5f723",
+   "titol": "Conveni de col·laboració entre el Ministeri d'Economia, la Conselleria d'Indústria, Comerç i Turisme de la Comunitat Autònoma de Catalunya, l'Ajuntament de la Seu d'Urgell, l'Associació de Veïns i Comerciants del casc antic de la Seu d'Urgell i l'Associació d'Hosteleria de l'Alt Urgell per al desenvolupament d'un pla d'excel·lència turística a la Seu d'Urgell.",
+   "data": "2002-10-31",
+   "url": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fila no porta cap enllas.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": null
   }

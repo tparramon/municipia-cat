@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 9,
   "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 97,
+  "pagines": 85,
   "ocr": 0,
-  "pendents": 15
+  "pendents": 16
  },
- "pendents": 15,
+ "pendents": 16,
  "documents": [
   {
    "id": "CVL-2026-da49b9",
@@ -177,25 +177,6 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CVL-2023-5d9978",
-   "titol": "Conveni biennal (2023-2024) de col·laboració entre el Consell Comarcal del Baix Llobregat i els Ajuntaments de Begues, Castelldefels, Castellví de Rosanes, Cervelló, Corbera de Llobregat, el Prat del Llobregat, Esplugues del Llobregat, Gavà, Pallejà, Sant Andreu de la Barca, Sant Boi de Llobregat, Santa Coloma de Cervelló, Sant Joan Despí, Sant Just Desvern, Sant Vicenç dels Horts, Torrelles de Llobregat i Viladecans, amb motiu de l'organització de la 12a edició del Premi Literari Delta Narrativa escrita per dones, així com de la publicació i presentació de l'obra guanyadora.",
-   "data": "2023-11-17",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1634/2023_11_1634_0.pdf",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1634/2023_11_1634_0.pdf",
-   "fitxer": null,
-   "pagines": 12,
-   "paraules": 2499,
-   "sha256": "7909d94359ea4cd6",
-   "extraccio": "text-natiu",
-   "estat": "pendent-ocr",
-   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 12,
    "motor": "3",
    "fitxa": null
   },
