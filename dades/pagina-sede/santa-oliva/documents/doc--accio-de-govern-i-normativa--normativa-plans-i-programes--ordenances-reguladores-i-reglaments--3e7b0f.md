@@ -1,0 +1,63 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3e7b0f"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43140"
+titol: "EXTRACTE JG DE DATA 3.04.25 SESSIÓ 13"
+url: "https://santaoliva.eadministracio.cat/preview-document/84c77fad-ceb1-4f9b-b7c7-cf71b66c21f9"
+pdf: "https://santaoliva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq9qIoIfxMDlibiET-gnw99qNdpP7RbasxSFD5kDBHRLFyy7O3p1svugr0SmwN_m5WxBcahb6P1Bdm4H3A-xDMyzUp0eyNgxl5RubF1XlR7zE8Rhi68oI2i7xpOdXSrDy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 427
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Santa Oliva** 
+
+## **CERTIFICAT** 
+
+|Expedient núm.<br>733/2025 - JGL/2025/13|Òrgan col·legiat<br>La junta de govern local|
+|---|---|
+
+
+|ALBA ESTÉVEZ LÓPEZ, en qualitat de Secretaria d’aquest òrgan, CERTIFICO:|
+|---|
+|Que en la sessió celebrada 3 d’abril de 2025 s’adoptaren els acords següents:<br>APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR, DE DATA 27/03/2025<br>|
+|EXP. NÚM. 387/25 LLICÈNCIA OBRES CONSTRUCCIÓ HABITATGE<br>UNIFAMILIAR AÏLLAT AL C/SANT FERRAN, 29.|
+|EXP. NÚM.: 281/25 LLICÈNCIA OBRES C/ BAIX PENEDÈS, 2.|
+|EXP. NÚM.: 624/2025 COMUNICACIÓ OBRES C/ SANT MATIES, 1.|
+|EXP. NÚM.: 506/2025 COMUNICACIÓ OBRES C/ CARRETERA, 5-D.|
+|EXP. NÚM.: 672/2024 APROVACIÓ DE LA DEVOLUCIÓ DE BESTRETA  PER<br>RENÚNCIA DE LA SUBVENCIÓ DEL DPT. DE CULTURA-OSIC PELS NOUS<br>VESTITS DELS GEGANTS PERE I DOLÇA. EX. 2024.|
+|EXP. NÚM.: 1144/2018 TRASLLAT INFORME SOBRE IDONEÏTAT DE<br>COMUNICACIÓ D’ACTIVITAT.|
+|EXP. NÚM.: 831/2025 CONCESSIÓ TARGETA DISCAPACITAT ANA MARIA<br>CAÑADILLAS HIDALGO 9324-MMZ.|
+|EXP. NÚM.: 63/2017 EXPEDICIÓ CARNETS MAJOR DE 65 ANYS NÚMERO: 446.|
+|EXP. NÚM.: 820/2025  LLICÈNCIA DE TINENÇA I CONDUCCIÓ DE GOS<br>CONSIDERAT POTENCIALMENT PERILLÓS CARRER DE LES MORERES 6-A<br>«GOKU».|
+|EXP. NÚM.: 746/2025 CESSIÓ D’ÚS PRIVATIU DEL MONESTIR ELS DIES<br>05.04.2025 I 29.04.2025 PER XERRADA - ASSOCIACIÓ VEUS DE DONES DE<br>SANTA OLIVA.|
+|EXP. NÚM.: 819/2025 CESSIÓ D’ÚS PRIVATIU DEL LOCAL CULTURAL EL DIA<br>20.05.2025 PER FESTA PRIVADA.|
+|EXP. NÚM.: 818/25 AUTORITZACIÓ DE PAS DE L’EBIKE MEDITERRANIA 2025,<br>EL 5 i 6 D’ABRIL. Interessat: AJUNTAMENT DE CUNIT.|
+|EXP. NÚM.:  704/25 CONTRACTACIÓ ARTÍSTICA DE L’ESPECTACLE DE<br>TEATRE  «LA VERITAT DE LES PRINCESES» DE LA COMPANYIA LA BOIA|
+
+
+**Ajuntament de Santa Oliva** C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Santa Oliva** 
+
+|TEATRE EL 26/04/2025.|
+|---|
+|EXP. NÚM.: 104/2022 TERCERA PRORROGA CONTRACTE BASAT<br>MITJANÇANT ACORD MARC AMB L’ACM DE SERVEIS DE MANTENIMENT<br>D’APARELLS ELEVADORS (EXPEDIENT 2020.02).|
+|EXP. NÚM.: 828/2025  TRANSMISSIÓ DRETS FUNERARIS PER CANVI TITULAR<br>CONCESSIÓ NÍNXOL  CEMENTIRI MUNICIPAL  NÚM.  261.|
+|EXP. NÚM.: 804/2025  CONCESSIÓ NÍNXOL DEL CEMENTIRI MUNICIPAL NÚM.<br>369.|
+|EXP. NÚM. 42/2025 ATORGAMENT DE SUBVENCIÓ PER PARTICIPACIÓ A LA<br>RUA DE CARNAVAL  I PREMIS DEL CONCURS DE CARNAVAL 2025.|
+
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de Santa Oliva** 
+
+C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+

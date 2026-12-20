@@ -1,0 +1,55 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--915a64"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43140"
+titol: "EXTRACTE ACTA JUNTA DE GOVERN DE DATA 20.02.2025 SESSIÓ 7"
+url: "https://santaoliva.eadministracio.cat/preview-document/82594a54-6e46-40bd-a2d5-8d10df276df1"
+pdf: "https://santaoliva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJie-PwRCSCR8yDDypwNKcjrMcX9D5Uozyp64Z1uPIAJPdgxK7JFqoWTtI5LDD7b4YWxBcahb6P1Bdm4H3A-xDMyzUp0eyNgxl5RubF1XlR7zE8Rhi68oI2i7xpOdXSrDy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 391
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Santa Oliva** 
+
+## **CERTIFICAT** 
+
+|Expedient núm.<br>Òrgan col·legiat|
+|---|
+|356/2025 - JGL/2025/7<br>La junta de govern local|
+|ALBA ESTÉVEZ LÓPEZ, en qualitat de Secretaria d’aquest òrgan, CERTIFICO:|
+|Que en la sessió celebrada 20 de febrer de 2025 s’adoptaren els acords següents:|
+|APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR, DE DATA 13/02/2025|
+|EXP. NÚM.: 1367/24 LLICÈNCIA D’OBRES I USOS PROVISIONALS PER  A LA<br>INSTAL.LACIÓ FOTOVOLTAICA A LA NAU INDUSTRIAL DE LA CTRA.<br>VENDRELL-SANT JAUME (APSA).|
+|EXP. NÚM.: 277/2025 COMUNICACIÓ OBRES TALA D’ARBRES I NETEJA<br>PARCEL.LA C/NTRA. SRA. DE MONTSERRAT, 10.|
+|EXP. NÚM.: 375/2025 CESSIÓ D’ÚS PRIVATIU DEL CENTRE CÍVIC LES<br>PEDRERES – LLOGUER EL 3/05/2025.|
+|EXP. NÚM.: 374/2025 CESSIÓ D’ÚS PRIVATIU DEL CENTRE CÍVIC LES<br>PEDRERES – LLOGUER EL 17/05/2025.|
+|EXP. NÚM.: 2465/24 SUBVENCIÓ NOMINAL DIRECTA CONCEDIDA A<br>L’ASSOCIACIÓ DE VEÏNS DE LES PEDRERES, ANUALITAT 2024. APROVACIÓ<br>DE LA JUSTIFICACIÓ.|
+|EXP. NÚM.: 688/23 APROVACIÓ DE LA JUSTIFICACIÓ DE LA SUBVENCIÓ<br>CONCEDIDA MITJANÇANT CONVENI DE COL·LABORACIÓ ENTRE L'<br>AJUNTAMENT DE SANTA OLIVA I CREU ROJA PER  LA GESTIÓ DEL BANC<br>D'ALIMENTS. ANUALITAT 2024.|
+|EXP. NÚM.: 309/2025 CONTRACTE MENOR DE SUBMINISTRAMENT DE LA<br>TANCA PER LA REPOSICIÓ DEL CAMÍ DELS MOLINS.|
+|EXP. NÚM.: 2098/2023 ADHESIÓ A L’ACORD<br>MARC DE SERVEIS<br>D’ASSESSORAMENT I DE MEDIACIÓ D’ASSEGURANCES (EXP.2023.02) I A<br>L’ACORD MARC DE SERVEIS D’ASSEGURANCES DE DANYS A EDIFICIS I<br>INSTAL·LACIONS (EXP 2023.09).|
+
+
+**Ajuntament de Santa Oliva** C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Santa Oliva** 
+
+EXP. NÚM.: 2098/2023 PRORROGA DEL CONTRACTE MITJANÇANT ACORD MARC DEL SERVEI D’ASSEGURANCES (EXP. NÚM. 2023.01)  -  ACCIDENTS (LOT 1) - ACCIDENTS TREBALLADORS/RES, ACCIDENTS REGIDORS/RES I ACCIDENTS NENS/ES ESCOLA BRESSOL MUNICIPAL. 
+
+EXP. NÚM.: 2098/2023 PRORROGA DEL CONTRACTE MITJANÇANT ACORD MARC DEL SERVEI D’ASSEGURANÇA DE RESPONSABILITAT CIVIL I PATRIMONIAL (EXP. NÚM. 2022.06). 
+
+EXP. NÚM.: 63/2017 EXPEDICIÓ CARNETS MAJOR DE 65 ANYS NÚMEROS: 444 I 445. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de Santa Oliva** 
+
+C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+
