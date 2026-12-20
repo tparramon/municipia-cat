@@ -1,0 +1,65 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--0d0f8c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+municipi: "43904"
+titol: "- Decret de suspensió del termini"
+url: "https://www.seu-e.cat/documents/28831/10316448/decret+suspensi%C3%B3.pdf/3d967e01-bfce-4049-99be-e6c3bbb111ee"
+pdf: "https://www.seu-e.cat/documents/28831/10316448/decret+suspensi%C3%B3.pdf/3d967e01-bfce-4049-99be-e6c3bbb111ee"
+pagines: 2
+paraules: 694
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>DECRET DE L’ALCALDIA</u>** 
+
+En data 21 de febrer de 2020, la Junta de Govern Local va aprovar les bases i la convocatòria per a proveir mitjançant sistema de concurs-oposició lliure, en règim funcionari de carrera, una plaça de “Tècnic/a Superior d’Urbanisme” de l’Ajuntament de l’Aldea Grup A, Subgrup A1 (equivalent al grup professional A de personal funcionari), nivell de titulació llicenciats/ades en arquitectura o grau en arquitectura, vacant a la plantilla de personal funcionari de la Corporació. 
+
+La convocatòria és va publicar al Butlletí Oficial de la Província de Tarragona núm. CVE 2020-01477, al Portal de Transparència i e-tauler en data 28 de febrer de 2020. 
+
+En data 6 de març de 2020 la convocatòria es va publicar al Diari Oficial de la Generalitat de Catalunya núm. 8079. 
+
+En data 17 de març de 2020 va sortir publicada al Butlletí Oficial de l’Estat la convocatòria. 
+
+Atès que al punt 4.2 de les bases on parla del terminis de presentació de sol·licituds de la convocatòria diu: _“El termini per a fer-ho serà de 20 dies naturals comptats des de l’endemà al de la publicació al Diari Oficial de la Generalitat de Catalunya d’acord amb l’article 76 del Decret 214/1990 de 30 de juliol.”_ 
+
+Vista la disposició addicional tercera de Suspensió de terminis administratius del Reial Decret 463/2020, de 14 de març, pel que es declara l’estat d’alarma per a la gestió de la situació de crisi sanitària ocasionada pel COVID-19 on diu: _“Se suspenden términos y se interrumpen los plazos para la tramitación de los procedimientos de las entidades del sector público. El cómputo de los plazos se reanudará en el momento en que pierda vigencia el presente real decreto o, en su caso, las prórrogas del mismo.”_ 
+
+Atès que el termini per presentar les sol·licituds finalitza el dia 26 de març de 2020. 
+
+# **RESOLC:** 
+
+1r.- Suspendre el termini per a la presentació de sol·licituds del procés selectiu per a proveir mitjançant sistema de concurs-oposició lliure, en règim funcionari de carrera, una plaça de “Tècnic/a Superior d’Urbanisme” de l’Ajuntament de l’Aldea Grup A, Subgrup A1 (equivalent al grup professional A de personal funcionari), nivell de titulació llicenciats/ades en arquitectura o grau en arquitectura, vacant a la plantilla de personal funcionari de la Corporació, d’acord amb la disposició addicional tercera de Suspensió de terminis administratius del Reial Decret 463/2020, de 14 de març, pel que es declara l’estat d’alarma per a la gestió de la situació de crisi sanitària ocasionada pel COVID-19. 
+
+2n.- Establir que el còmput dels terminis es reprendrà en el moment en què perdi vigència el reial decret 463/2020 o, en el seu cas, les pròrrogues d'aquest. 
+
+3r.- Publicar el present decret de l’Alcaldia al Diari Oficial de la Generalitat de Catalunya, al Portal de Transparència i a la seu electrònica de l’Ajuntament de L’Aldea. 
+
+# **L’Alcalde-President Xavier Royo Franch** 
+
+# **El Secretari Accidental Joan Rallo Ventura** 
+
+Av. Catalunya, s/n 43896 L’Aldea Tel. 977 45 00 12 Fax. 977 45 08 63 
+
+e-mail: ajuntament@laldea.cat 
+
+**Per descarregar una còpia d’aquest document consulti la següent pàgina web Codi Segur de Validació 67dbf76c154443f3a4e358e678dc4fc4001 Url de validació** _https://ajuntament.laldea.cat/absis/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp_ **Metadades Classificador:Resolució Núm. Resolució: 2020/132 - Data Resolució: 26/03/2020** 
+
+
+1
+
+<!-- pàgina 2 -->
+
+<!-- Start of picture text -->
+ALCALDE-PRESIDENT26/03/2020<br>Signatura 2 de 2 XAVIER ROYO FRANCH<br>SECRETARI ACCIDENTAL26/03/2020<br>Signatura 1 de 2 JOAN RALLO<br><!-- End of picture text -->
+
+Av. Catalunya, s/n 43896 L’Aldea Tel. 977 45 00 12 Fax. 977 45 08 63 e-mail: ajuntament@laldea.cat 
+
+**Per descarregar una còpia d’aquest document consulti la següent pàgina web Codi Segur de Validació 67dbf76c154443f3a4e358e678dc4fc4001 Url de validació** _https://ajuntament.laldea.cat/absis/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp_ **Metadades Classificador:Resolució Núm. Resolució: 2020/132 - Data Resolució: 26/03/2020** 
+
+
+2
+
