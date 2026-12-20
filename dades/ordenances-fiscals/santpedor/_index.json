@@ -1,0 +1,652 @@
+{
+ "municipi": {
+  "ine": "08192",
+  "nom": "Santpedor",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.santpedor.cat",
+  "slug_portal": "santpedor"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santpedor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 213,
+  "publicacions": 14,
+  "publicacions_text": 13,
+  "amb_text": 13
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-1b83cd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692181",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692181",
+   "fitxer": "documents/OF-2024-1b83cd.md",
+   "pagines": 1,
+   "paraules": 427,
+   "sha256": "75cabff92711f5f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-899dd0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3715628",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715628",
+   "fitxer": "documents/OF-2024-899dd0.md",
+   "pagines": 102,
+   "paraules": 40221,
+   "sha256": "ab0131ee66e19180",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (102 pàgines). S'ha transcrit el que fa referència a Santpedor (pàg. 1–102); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–102",
+   "pagines_text": 102,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d65bc0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 22, taxa per la prestació del servei d'ajuda a domicili i altres serveis assistencials (BOPB 0)",
+   "data": "2025-01-22",
+   "url": "http://bop.diba.cat/anunci/3721437",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3721437",
+   "fitxer": "documents/OF-2025-d65bc0.md",
+   "pagines": 1,
+   "paraules": 390,
+   "sha256": "3aeca49f96c4142e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per la prestació del servei d'ajuda a domicili i altres serveis assistencials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9c0a9c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 22, taxa per la prestació del servei d'ajuda a domicili i altres serveis assistencials (BOPB 0)",
+   "data": "2025-03-14",
+   "url": "http://bop.diba.cat/anunci/3741459",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3741459",
+   "fitxer": "documents/OF-2025-9c0a9c.md",
+   "pagines": 5,
+   "paraules": 1525,
+   "sha256": "ef3bbb844f59bc4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per la prestació del servei d'ajuda a domicili i altres serveis assistencials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3ec1a1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 14, taxa per la prestació de serveis esportius (BOPB 0)",
+   "data": "2025-04-10",
+   "url": "http://bop.diba.cat/anunci/3756884",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3756884",
+   "fitxer": "documents/OF-2025-3ec1a1.md",
+   "pagines": 1,
+   "paraules": 346,
+   "sha256": "9da50845c0a449e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-13315a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic núm. 7 del servei de residència assistida i centre de dia per a la gent gran Can Jorba (BOPB 0)",
+   "data": "2025-04-15",
+   "url": "http://bop.diba.cat/anunci/3757495",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3757495",
+   "fitxer": "documents/OF-2025-13315a.md",
+   "pagines": 5,
+   "paraules": 1698,
+   "sha256": "a2f974a81bd520b9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic núm. 7 del servei de residència assistida i centre de dia per a la gent gran Can Jorba",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d15914",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic d'activitats per a nens/es i joves (BOPB 0)",
+   "data": "2025-05-15",
+   "url": "http://bop.diba.cat/anunci/3770305",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3770305",
+   "fitxer": "documents/OF-2025-d15914.md",
+   "pagines": 3,
+   "paraules": 751,
+   "sha256": "69c051de4a5c832c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic d'activitats per a nens/es i joves",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-13a9fa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 14, taxa per la prestació de serveis esportius (BOPB 0)",
+   "data": "2025-06-03",
+   "url": "http://bop.diba.cat/anunci/3776001",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3776001",
+   "fitxer": "documents/OF-2025-13a9fa.md",
+   "pagines": 9,
+   "paraules": 2634,
+   "sha256": "46296963839ae287",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1232cc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 6, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2025-10-16",
+   "url": "http://bop.diba.cat/anunci/3834668",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3834668",
+   "fitxer": "documents/OF-2025-1232cc.md",
+   "pagines": 1,
+   "paraules": 350,
+   "sha256": "69678e89429b7c44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-91e6d0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic pel servei de residència assistida i centre de dia per a la gent gran Can Jorba (BOPB 0)",
+   "data": "2025-12-17",
+   "url": "http://bop.diba.cat/anunci/3872128",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872128",
+   "fitxer": "documents/OF-2025-91e6d0.md",
+   "pagines": 5,
+   "paraules": 1708,
+   "sha256": "685487e379c539a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic pel servei de residència assistida i centre de dia per a la gent gran Can Jorba",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a214e7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 6, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3872160",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872160",
+   "fitxer": null,
+   "pagines": 17,
+   "paraules": 5036,
+   "sha256": "acfb87c16690be2a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b92860",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preu públic pel servei de residència assistida i centre de dia per a la gent gran Can Jorba (BOPB 0)",
+   "data": "2026-02-23",
+   "url": "http://bop.diba.cat/anunci/3899793",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3899793",
+   "fitxer": "documents/OF-2026-b92860.md",
+   "pagines": 4,
+   "paraules": 1542,
+   "sha256": "f131976abbe17ce7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic pel servei de residència assistida i centre de dia per a la gent gran Can Jorba",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c43340",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos (1, 2 i 5) (BOPB 0)",
+   "data": "2026-10-22",
+   "url": "http://bop.diba.cat/anunci/4005151",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005151",
+   "fitxer": "documents/OF-2026-c43340.md",
+   "pagines": 1,
+   "paraules": 368,
+   "sha256": "e0032fe7db04c12a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22367358",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos (1, 2 i 5)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f3dd65",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos (1, 2 i 5) (BOPB 0)",
+   "data": "2026-12-15",
+   "url": "http://bop.diba.cat/anunci/4025580",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025580",
+   "fitxer": "documents/OF-2026-f3dd65.md",
+   "pagines": 58,
+   "paraules": 22016,
+   "sha256": "d2f6442165d68a22",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (58 pàgines). S'ha transcrit el que fa referència a Santpedor (pàg. 1–58); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–58",
+   "pagines_text": 58,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22367358",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos (1, 2 i 5)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "municipi": {
+  "ine": "43139",
+  "nom": "Santa Coloma de Queralt",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.stacqueralt.altanet.org",
+  "slug_portal": "santacolomadequeralt"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santacolomadequeralt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 227,
+  "publicacions": 8,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e15e1b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 6 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2024-11-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09961&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09961&v=i",
+   "fitxer": "documents/OF-2024-e15e1b.md",
+   "pagines": 1,
+   "paraules": 348,
+   "sha256": "348a590cb780fe6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350839",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "16",
+      "18"
+     ],
+     "TX-ESTACIONAMENT": [
+      "20",
+      "21"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 6 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d91ec3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 6 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2024-12-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11967&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11967&v=i",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 2468,
+   "sha256": "fc272ea8fcc02d8c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350839",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 6 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-19ecc9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm 20, taxa dels preus per a l'administració de documents que expedeixin o estenguin l'administració o les autoritats municipals (BOPT 0)",
+   "data": "2025-02-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250206&anyp=2025&num=00933&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250206&anyp=2025&num=00933&v=i",
+   "fitxer": "documents/OF-2025-19ecc9.md",
+   "pagines": 1,
+   "paraules": 218,
+   "sha256": "f1161b6c2df90d95",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350839",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm 20, taxa dels preus per a l'administració de documents que expedeixin o estenguin l'administració o les autoritats municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5f2285",
+   "titol": "Ordenances fiscals per a l'any 2025 — Exposició al públic — OF núm 20, taxa dels preus per a l'administració de documents que expedeixin o estenguin l'administració o les autoritats municipals (BOPT 0)",
+   "data": "2025-04-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/344849",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/344849",
+   "fitxer": "documents/OF-2025-5f2285.md",
+   "pagines": 1,
+   "paraules": 313,
+   "sha256": "3c258852db1226eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350839",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "exposicio",
+    "detall": "OF núm 20, taxa dels preus per a l'administració de documents que expedeixin o estenguin l'administració o les autoritats municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-82952c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 8 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2025-10-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352148",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352148",
+   "fitxer": "documents/OF-2025-82952c.md",
+   "pagines": 1,
+   "paraules": 395,
+   "sha256": "2198026a03320ab6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20521527",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-ESTACIONAMENT": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "8 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6f84be",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 14 sobre taxes, 1 sobre preus públics i l'Ordenança general de contribucions especials (BOPT 0)",
+   "data": "2025-12-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354262",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354262",
+   "fitxer": null,
+   "pagines": 98,
+   "paraules": 43442,
+   "sha256": "d3d85ff29b94eff5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 98,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20521527",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 14 sobre taxes, 1 sobre preus públics i l'Ordenança general de contribucions especials",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-512b7d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 14 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials (BOPT 0)",
+   "data": "2026-10-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365852",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365852",
+   "fitxer": "documents/OF-2026-512b7d.md",
+   "pagines": 2,
+   "paraules": 642,
+   "sha256": "641f7a801fce281a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22405109",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "11",
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "16",
+      "18"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 14 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-72f023",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 14 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials (BOPT 0)",
+   "data": "2026-12-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367731",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367731",
+   "fitxer": "documents/OF-2026-72f023.md",
+   "pagines": 115,
+   "paraules": 48129,
+   "sha256": "23b3ed79d3d4b16a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 115,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22405109",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "11",
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "16",
+      "18"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ],
+     "PP-ACTIVITATS": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 14 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

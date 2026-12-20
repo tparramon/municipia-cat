@@ -1,0 +1,242 @@
+{
+ "municipi": {
+  "ine": "17033",
+  "nom": "Caldes de Malavella",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "https://www.caldesdemalavella.cat/index.php/ca",
+  "slug_portal": "caldesdemalavella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/caldesdemalavella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-7a0b9d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 4 sobre taxes (BOPG 206)",
+   "data": "2024-10-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/206/202420609265.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/206/202420609265.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/206/202420609265.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 206
+    }
+   }
+  },
+  {
+   "id": "OF-2024-9a4143",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 4 sobre taxes (BOPG 246)",
+   "data": "2024-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011461.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011461.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011461.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2025-82666c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic per la venda de got commemoratiu de la Fira de la Cervesa i altres similars (BOPG 165)",
+   "data": "2025-08-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/165/202516507797.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/165/202516507797.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/165/202516507797.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preu públic per la venda de got commemoratiu de la Fira de la Cervesa i altres similars",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 165
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c356f3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPG 209)",
+   "data": "2025-11-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/209/202520909859.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/209/202520909859.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/209/202520909859.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f87581",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPG 247)",
+   "data": "2025-12-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011928.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011928.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011928.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c20a35",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 1 sobre taxes (1, 3, 5 i 2) (BOPG 209)",
+   "data": "2026-10-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/209/202620909361.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/209/202620909361.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/209/202620909361.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 1 sobre taxes (1, 3, 5 i 2)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 209
+    }
+   }
+  }
+ ]
+}

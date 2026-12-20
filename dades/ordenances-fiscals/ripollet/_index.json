@@ -1,0 +1,615 @@
+{
+ "municipi": {
+  "ine": "08180",
+  "nom": "Ripollet",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.ripollet.cat",
+  "slug_portal": "ripollet"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/ripollet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 609,
+  "publicacions": 13,
+  "publicacions_text": 13,
+  "amb_text": 13
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-610155",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-16",
+   "url": "http://bop.diba.cat/anunci/3684799",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3684799",
+   "fitxer": "documents/OF-2024-610155.md",
+   "pagines": 1,
+   "paraules": 320,
+   "sha256": "23a50760bb1355fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240610",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-65de1c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715150",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715150",
+   "fitxer": "documents/OF-2024-65de1c.md",
+   "pagines": 214,
+   "paraules": 72545,
+   "sha256": "70a7ee44e8eae138",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (214 pàgines). S'ha transcrit el que fa referència a Ripollet (pàg. 1–214); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–214",
+   "pagines_text": 214,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240610",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e65315",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2025-10-03",
+   "url": "http://bop.diba.cat/anunci/3822789",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3822789",
+   "fitxer": "documents/OF-2025-e65315.md",
+   "pagines": 1,
+   "paraules": 346,
+   "sha256": "2a794fabdab95118",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a98ea0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació (BOPB 0)",
+   "data": "2025-12-09",
+   "url": "http://bop.diba.cat/anunci/3869245",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3869245",
+   "fitxer": "documents/OF-2025-a98ea0.md",
+   "pagines": 158,
+   "paraules": 67485,
+   "sha256": "61c4a0d120384776",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (158 pàgines). S'ha transcrit el que fa referència a Ripollet (pàg. 1–158); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–158",
+   "pagines_text": 158,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "25"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-be08fb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 9/12/2025 - OF núm. 22 (BOPB 0)",
+   "data": "2026-03-09",
+   "url": "http://bop.diba.cat/anunci/3907625",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3907625",
+   "fitxer": "documents/OF-2026-be08fb.md",
+   "pagines": 7,
+   "paraules": 2532,
+   "sha256": "09bf4fe66f28ee20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 9/12/2025 — OF núm. 22",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eda2fc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres / Article 6.1 (BOPB 0)",
+   "data": "2026-04-07",
+   "url": "http://bop.diba.cat/anunci/3922317",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3922317",
+   "fitxer": "documents/OF-2026-eda2fc.md",
+   "pagines": 1,
+   "paraules": 398,
+   "sha256": "cdd7f427998cf17a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres / Article 6.1",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0235c2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres / Article 6.1 (BOPB 0)",
+   "data": "2026-06-08",
+   "url": "http://bop.diba.cat/anunci/3952547",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3952547",
+   "fitxer": "documents/OF-2026-0235c2.md",
+   "pagines": 16,
+   "paraules": 5366,
+   "sha256": "d98b696deea72824",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres / Article 6.1",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-739a87",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 24, taxa per la prestació de la Policia Local (BOPB 0)",
+   "data": "2026-07-03",
+   "url": "http://bop.diba.cat/anunci/3964036",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3964036",
+   "fitxer": "documents/OF-2026-739a87.md",
+   "pagines": 1,
+   "paraules": 363,
+   "sha256": "fefae88645171f16",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació de la Policia Local",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b2da47",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 24, taxa per la prestació de la Policia Local (BOPB 0)",
+   "data": "2026-08-28",
+   "url": "http://bop.diba.cat/anunci/3985036",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3985036",
+   "fitxer": "documents/OF-2026-b2da47.md",
+   "pagines": 1,
+   "paraules": 365,
+   "sha256": "a9facc9d7544c485",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació de la Policia Local",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-437f8b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 24, taxa per la prestació de la Policia Local (BOPB 0)",
+   "data": "2026-11-13",
+   "url": "http://bop.diba.cat/anunci/4015407",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4015407",
+   "fitxer": "documents/OF-2026-437f8b.md",
+   "pagines": 7,
+   "paraules": 2535,
+   "sha256": "7b40dbc2b5ea496c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368037",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació de la Policia Local",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e3ed47",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2026-10-02",
+   "url": "http://bop.diba.cat/anunci/3995176",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3995176",
+   "fitxer": "documents/OF-2026-e3ed47.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "5668860ead8271e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22267650",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dc410b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-02",
+   "url": "http://bop.diba.cat/anunci/4023538",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4023538",
+   "fitxer": "documents/OF-2026-dc410b.md",
+   "pagines": 186,
+   "paraules": 79037,
+   "sha256": "96ca6edc3adae1ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (186 pàgines). S'ha transcrit el que fa referència a Ripollet (pàg. 1–186); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–186",
+   "pagines_text": 186,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22267650",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "26"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d70255",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 19, taxa per la prestació de serveis esportius (BOPB 0)",
+   "data": "2026-12-11",
+   "url": "http://bop.diba.cat/anunci/4026294",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4026294",
+   "fitxer": "documents/OF-2026-d70255.md",
+   "pagines": 15,
+   "paraules": 5788,
+   "sha256": "076f22e06961d835",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22267650",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la prestació de serveis esportius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

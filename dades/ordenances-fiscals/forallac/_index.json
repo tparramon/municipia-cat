@@ -1,0 +1,286 @@
+{
+ "municipi": {
+  "ine": "17902",
+  "nom": "Forallac",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.forallac.cat",
+  "slug_portal": "forallac"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/forallac/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b78076",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, impost de vehicles de tracció mecànica i OF núm. 7, taxa per la recollida d'escombraries (BOPG 214)",
+   "data": "2024-11-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409737.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409737.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409737.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost de vehicles de tracció mecànica i OF núm. 7, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2024-bfd279",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2, impost de vehicles de tracció mecànica i OF núm. 7, taxa per la recollida d'escombraries (BOPG 249)",
+   "data": "2024-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011565.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011565.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011565.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost de vehicles de tracció mecànica i OF núm. 7, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ea7da1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 21, taxa pel servei de la llar d'infants (BOPG 47)",
+   "data": "2026-03-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/47/20264701676.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/47/20264701676.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/47/20264701676.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa pel servei de la llar d'infants",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 47
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6024ea",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 21, taxa pel servei de la llar d'infants (BOPG 87)",
+   "data": "2026-05-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703597.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703597.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703597.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa pel servei de la llar d'infants",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 87
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b7a720",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic per l'estacionament limitat amb control horari (BOPG 87)",
+   "data": "2026-05-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703791.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703791.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703791.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per l'estacionament limitat amb control horari",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 87
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b88002",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPG 206)",
+   "data": "2026-10-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620609222.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620609222.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620609222.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 206
+    }
+   }
+  }
+ ]
+}

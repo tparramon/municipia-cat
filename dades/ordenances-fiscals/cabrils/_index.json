@@ -1,0 +1,687 @@
+{
+ "municipi": {
+  "ine": "08030",
+  "nom": "Cabrils",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.cabrils.cat",
+  "slug_portal": "cabrils"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/cabrils/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 509,
+  "publicacions": 16,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-c2c3a7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-03",
+   "url": "http://bop.diba.cat/anunci/3680628",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3680628",
+   "fitxer": null,
+   "pagines": 87,
+   "paraules": 37178,
+   "sha256": "598ead511f5ef5c5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (87 pàgines). S'ha transcrit el que fa referència a Cabrils (pàg. 1–87); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–87",
+   "pagines_text": 87,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-98b31c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 13, taxa per la prestació del servei de gestió de residus (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3693994",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693994",
+   "fitxer": "documents/OF-2024-98b31c.md",
+   "pagines": 10,
+   "paraules": 3804,
+   "sha256": "8dfafaa35c80d770",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la prestació del servei de gestió de residus",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-7f4693",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-21",
+   "url": "http://bop.diba.cat/anunci/3699760",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3699760",
+   "fitxer": null,
+   "pagines": 90,
+   "paraules": 39489,
+   "sha256": "286843dc1f61e4f1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (90 pàgines). S'ha transcrit el que fa referència a Cabrils (pàg. 1–90); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–90",
+   "pagines_text": 90,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e96843",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 13, taxa per la prestació del servei de gestió de residus (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3716916",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716916",
+   "fitxer": "documents/OF-2024-e96843.md",
+   "pagines": 9,
+   "paraules": 3925,
+   "sha256": "123f3a6b668c2365",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la prestació del servei de gestió de residus",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2a85bc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 30, taxa per l'ocupació de l'espai del recinte de la mostra gastronòmica i la utilització de diferents serveis associats a aquest espai (BOPB 0)",
+   "data": "2025-04-02",
+   "url": "http://bop.diba.cat/anunci/3751910",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3751910",
+   "fitxer": "documents/OF-2025-2a85bc.md",
+   "pagines": 4,
+   "paraules": 868,
+   "sha256": "a094503a7df44da7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "30"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 30, taxa per l'ocupació de l'espai del recinte de la mostra gastronòmica i la utilització de diferents serveis associats a aquest espai",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-612cb6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació de serveis d'ús d'equipaments municipals (BOPB 0)",
+   "data": "2025-04-03",
+   "url": "http://bop.diba.cat/anunci/3752390",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3752390",
+   "fitxer": "documents/OF-2025-612cb6.md",
+   "pagines": 5,
+   "paraules": 1480,
+   "sha256": "79dcad40fed8cc5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la prestació de serveis d'ús d'equipaments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8232e5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, preus públics de la venda d'entrades pels concerts familiars del Musicab (BOPB 0)",
+   "data": "2025-04-25",
+   "url": "http://bop.diba.cat/anunci/3761944",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3761944",
+   "fitxer": "documents/OF-2025-8232e5.md",
+   "pagines": 1,
+   "paraules": 184,
+   "sha256": "1a0bc869c958df80",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, preus públics de la venda d'entrades pels concerts familiars del Musicab",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ee16d3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 25/04/2025 (BOPB 0)",
+   "data": "2025-05-19",
+   "url": "http://bop.diba.cat/anunci/3771353",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3771353",
+   "fitxer": "documents/OF-2025-ee16d3.md",
+   "pagines": 1,
+   "paraules": 175,
+   "sha256": "b46faa9d2ccbbc56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 25/04/2025",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d03613",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 7, annex 3, preus públics de l'Espai Jove Mas Maria (BOPB 0)",
+   "data": "2025-05-19",
+   "url": "http://bop.diba.cat/anunci/3771350",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3771350",
+   "fitxer": "documents/OF-2025-d03613.md",
+   "pagines": 2,
+   "paraules": 441,
+   "sha256": "6180c557b8ea51f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 7, annex 3, preus públics de l'Espai Jove Mas Maria",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f85f97",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 30, taxa per l'ocupació de l'espai del recinte de la mostra gastronòmica i la utilització de diferents serveis associats a aquest espai (BOPB 0)",
+   "data": "2025-05-21",
+   "url": "http://bop.diba.cat/anunci/3772611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3772611",
+   "fitxer": "documents/OF-2025-f85f97.md",
+   "pagines": 4,
+   "paraules": 867,
+   "sha256": "cb8401619eb62e8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "30"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 30, taxa per l'ocupació de l'espai del recinte de la mostra gastronòmica i la utilització de diferents serveis associats a aquest espai",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a5a33f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació de serveis d'ús d'equipaments municipals (BOPB 0)",
+   "data": "2025-05-26",
+   "url": "http://bop.diba.cat/anunci/3774022",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3774022",
+   "fitxer": "documents/OF-2025-a5a33f.md",
+   "pagines": 5,
+   "paraules": 1462,
+   "sha256": "ffd1bf6f31ac91b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18161183",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la prestació de serveis d'ús d'equipaments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-af0441",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-09-30",
+   "url": "http://bop.diba.cat/anunci/3821631",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3821631",
+   "fitxer": null,
+   "pagines": 101,
+   "paraules": 40114,
+   "sha256": "68a56b70c8155716",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (101 pàgines). S'ha transcrit el que fa referència a Cabrils (pàg. 1–101); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–101",
+   "pagines_text": 96,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20341843",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4ae108",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-14",
+   "url": "http://bop.diba.cat/anunci/3858824",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3858824",
+   "fitxer": null,
+   "pagines": 101,
+   "paraules": 41703,
+   "sha256": "4cec8017d3b0d858",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (101 pàgines). S'ha transcrit el que fa referència a Cabrils (pàg. 1–101); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–101",
+   "pagines_text": 101,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20341843",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c678c2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, preus públics de la Mostra Gastronòmica (BOPB 0)",
+   "data": "2026-07-10",
+   "url": "http://bop.diba.cat/anunci/3968598",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3968598",
+   "fitxer": "documents/OF-2026-c678c2.md",
+   "pagines": 1,
+   "paraules": 144,
+   "sha256": "4db4b7ab512a6f8b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20341843",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, preus públics de la Mostra Gastronòmica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cf966b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos (1, 3, 4 i 5) (BOPB 0)",
+   "data": "2026-10-05",
+   "url": "http://bop.diba.cat/anunci/3997203",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3997203",
+   "fitxer": "documents/OF-2026-cf966b.md",
+   "pagines": 46,
+   "paraules": 21755,
+   "sha256": "a79f48565bc355cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Cabrils (pàg. 1–46); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–46",
+   "pagines_text": 46,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22276934",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos (1, 3, 4 i 5)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2c2de4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos (1, 3, 4 i 5) (BOPB 0)",
+   "data": "2026-11-20",
+   "url": "http://bop.diba.cat/anunci/4018653",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4018653",
+   "fitxer": "documents/OF-2026-2c2de4.md",
+   "pagines": 47,
+   "paraules": 21793,
+   "sha256": "b35c30b9d9204670",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (47 pàgines). S'ha transcrit el que fa referència a Cabrils (pàg. 1–47); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–47",
+   "pagines_text": 47,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22276934",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos (1, 3, 4 i 5)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

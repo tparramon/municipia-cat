@@ -1,0 +1,750 @@
+{
+ "municipi": {
+  "ine": "08076",
+  "nom": "Esparreguera",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://www.esparreguera.cat",
+  "slug_portal": "esparreguera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/esparreguera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 232,
+  "publicacions": 15,
+  "publicacions_text": 14,
+  "amb_text": 14
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-1ee9e0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-29",
+   "url": "http://bop.diba.cat/anunci/3690530",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3690530",
+   "fitxer": "documents/OF-2024-1ee9e0.md",
+   "pagines": 1,
+   "paraules": 462,
+   "sha256": "857a7c0e72e456af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "27"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-7e0985",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 46, preus públics per l'assistència a les visites guiades de l'Espai Terrissa, annex 4 (BOPB 0)",
+   "data": "2024-11-18",
+   "url": "http://bop.diba.cat/anunci/3698352",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3698352",
+   "fitxer": "documents/OF-2024-7e0985.md",
+   "pagines": 2,
+   "paraules": 282,
+   "sha256": "4263c5aebf761ce0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 46, preus públics per l'assistència a les visites guiades de l'Espai Terrissa, annex 4",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8ca6db",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 46, preus públics per l'assistència al Saló de la Infància, annex 5 (BOPB 0)",
+   "data": "2024-12-02",
+   "url": "http://bop.diba.cat/anunci/3704072",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3704072",
+   "fitxer": "documents/OF-2024-8ca6db.md",
+   "pagines": 2,
+   "paraules": 268,
+   "sha256": "f228a22e7f4eabc5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 46, preus públics per l'assistència al Saló de la Infància, annex 5",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8f131c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-19",
+   "url": "http://bop.diba.cat/anunci/3711039",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711039",
+   "fitxer": null,
+   "pagines": 65,
+   "paraules": 34219,
+   "sha256": "3997861984fe4464",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (65 pàgines). S'ha transcrit el que fa referència a Esparreguera (pàg. 1–65); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–65",
+   "pagines_text": 65,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7f23eb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 24, taxa per a la prestació d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2025-05-13",
+   "url": "http://bop.diba.cat/anunci/3769178",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3769178",
+   "fitxer": "documents/OF-2025-7f23eb.md",
+   "pagines": 1,
+   "paraules": 333,
+   "sha256": "f43214fc3b01d5eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per a la prestació d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-41492c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 23, preu públic, escola bressol (BOPB 0)",
+   "data": "2025-05-13",
+   "url": "http://bop.diba.cat/anunci/3769179",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3769179",
+   "fitxer": "documents/OF-2025-41492c.md",
+   "pagines": 1,
+   "paraules": 331,
+   "sha256": "78a0d135f78e2b19",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 23, preu públic, escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5edc7f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 23, preu públic, escola bressol (BOPB 0)",
+   "data": "2025-07-09",
+   "url": "http://bop.diba.cat/anunci/3792519",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3792519",
+   "fitxer": "documents/OF-2025-5edc7f.md",
+   "pagines": 9,
+   "paraules": 4119,
+   "sha256": "7f8996feb60092f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, preu públic, escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dd5b11",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 24, taxa per la prestació dels ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2025-07-10",
+   "url": "http://bop.diba.cat/anunci/3793083",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3793083",
+   "fitxer": "documents/OF-2025-dd5b11.md",
+   "pagines": 7,
+   "paraules": 3003,
+   "sha256": "5d58260aac320b6e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 24, taxa per la prestació dels ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8adf29",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anuncis 09/07/2025 i 10/07/2025 (BOPB 0)",
+   "data": "2025-08-05",
+   "url": "http://bop.diba.cat/anunci/3805073",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3805073",
+   "fitxer": "documents/OF-2025-8adf29.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "2f4e37f8ef04dcda",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18320375",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anuncis 09/07/2025 i 10/07/2025",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ba9f1b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 9 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-28",
+   "url": "http://bop.diba.cat/anunci/3843240",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3843240",
+   "fitxer": "documents/OF-2025-ba9f1b.md",
+   "pagines": 2,
+   "paraules": 656,
+   "sha256": "978d369cc8c01139",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507806",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "27",
+      "32"
+     ],
+     "TX-CEMENTIRI": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "11"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-ENSENYAMENT": [
+      "24"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 9 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d5caf0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 9 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3877907",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877907",
+   "fitxer": "documents/OF-2025-d5caf0.md",
+   "pagines": 131,
+   "paraules": 67217,
+   "sha256": "6c0a440555f7c13b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (131 pàgines). S'ha transcrit el que fa referència a Esparreguera (pàg. 1–131); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–131",
+   "pagines_text": 131,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507806",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "27",
+      "32"
+     ],
+     "TX-CEMENTIRI": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "11"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-ENSENYAMENT": [
+      "24"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 9 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-80efa9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 24, taxa per la prestació d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2026-06-10",
+   "url": "http://bop.diba.cat/anunci/3952534",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3952534",
+   "fitxer": "documents/OF-2026-80efa9.md",
+   "pagines": 1,
+   "paraules": 333,
+   "sha256": "ce01eaa76c7e3803",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507806",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a5a426",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 24, taxa per la prestació d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2026-08-25",
+   "url": "http://bop.diba.cat/anunci/3984532",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3984532",
+   "fitxer": "documents/OF-2026-a5a426.md",
+   "pagines": 7,
+   "paraules": 2990,
+   "sha256": "effc410c1c020dc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507806",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d950fa",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 22 (BOPB 0)",
+   "data": "2026-11-04",
+   "url": "http://bop.diba.cat/anunci/4011115",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011115",
+   "fitxer": "documents/OF-2026-d950fa.md",
+   "pagines": 1,
+   "paraules": 530,
+   "sha256": "90cb19bdd4cfd2e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22436851",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 22",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3c9a66",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 30, taxa pel servei de recollida, guarda i custòdia animals companyia, abandonats o perduts a la via pública i tramitació, atorgament, llicències i tinença d'animals potencialment perillosos (BOPB 0)",
+   "data": "2026-11-05",
+   "url": "http://bop.diba.cat/anunci/4011304",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011304",
+   "fitxer": "documents/OF-2026-3c9a66.md",
+   "pagines": 1,
+   "paraules": 367,
+   "sha256": "87db6fdbcb14129d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22436851",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ANIMALS": [
+      "30"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 30, taxa pel servei de recollida, guarda i custòdia animals companyia, abandonats o perduts a la via pública i tramitació, atorgament, llicències i tinença d'animals potencialment perillosos",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25029",
+  "nom": "Arbeca",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.arbeca.cat",
+  "slug_portal": "arbeca"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/arbeca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2021-613dd8",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament d'Arbeca, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Arbeca en un context de control dels rebrots de la malaltia.",
+   "data": "2021-05-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1710/2021_5_1710_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1710/2021_5_1710_0.pdf",
+   "fitxer": "documents/CVL-2021-613dd8.md",
+   "pagines": 8,
+   "paraules": 4214,
+   "sha256": "844bdc58b6855dc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -1,0 +1,1547 @@
+{
+ "municipi": {
+  "ine": "08305",
+  "nom": "Vilafranca del Penedès",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.vilafranca.cat",
+  "slug_portal": "vilafrancadelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vilafrancadelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 849,
+  "publicacions": 21,
+  "publicacions_text": 21,
+  "amb_text": 21
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-3d233c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 15 sobre taxes (BOPB 0)",
+   "data": "2024-10-17",
+   "url": "http://bop.diba.cat/anunci/3685957",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685957",
+   "fitxer": "documents/OF-2024-3d233c.md",
+   "pagines": 2,
+   "paraules": 653,
+   "sha256": "db2601cd432fced9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-CASAMENTS",
+     "TX-ESPECTACLES",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "26"
+     ],
+     "IAE": [
+      "30"
+     ],
+     "ICIO": [
+      "28"
+     ],
+     "IIVTNU": [
+      "29"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-ACTIVITATS": [
+      "2"
+     ],
+     "TX-GUALS": [
+      "10",
+      "12"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "9",
+      "15"
+     ],
+     "TX-RASES": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "17"
+     ],
+     "TX-ESPECTACLES": [
+      "36"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 15 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-01fe7c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos i 16 sobre taxes (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3712955",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712955",
+   "fitxer": "documents/OF-2024-01fe7c.md",
+   "pagines": 182,
+   "paraules": 71283,
+   "sha256": "959eb3d465d11cb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (182 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1–182); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–182",
+   "pagines_text": 182,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-CASAMENTS",
+     "TX-ESPECTACLES",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "26"
+     ],
+     "IAE": [
+      "30"
+     ],
+     "IVTM": [
+      "27"
+     ],
+     "ICIO": [
+      "28"
+     ],
+     "IIVTNU": [
+      "29"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-ACTIVITATS": [
+      "2"
+     ],
+     "TX-GUALS": [
+      "10",
+      "12"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "9",
+      "15"
+     ],
+     "TX-RASES": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "17"
+     ],
+     "TX-ESPECTACLES": [
+      "36"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 16 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-dcdc8e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 20/12/2024 / OF núm. 6, taxa pel Servei de Gestió de residus municipals (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3713829",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713829",
+   "fitxer": "documents/OF-2024-dcdc8e.md",
+   "pagines": 1,
+   "paraules": 167,
+   "sha256": "0f79d85130325746",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 20/12/2024 / OF núm. 6, taxa pel Servei de Gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-18b467",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715672",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715672",
+   "fitxer": "documents/OF-2024-18b467.md",
+   "pagines": 84,
+   "paraules": 16001,
+   "sha256": "f7dc9b06126579b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (84 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1–2, 6–8, 10–11, 18–20, 33–34, 36–37, 39–40, 44–45, 47–48, 50–51, 55–56, 65–67, 69–73, 76–78, 80–84); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 6–8, 10–11, 18–20, 33–34, 36–37, 39–40, 44–45, 47–48, 50–51, 55–56, 65–67, 69–73, 76–78, 80–84",
+   "pagines_text": 40,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "4",
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2"
+     ],
+     "PP-ESPORTS": [
+      "2"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1",
+      "12",
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-582140",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2025-03-26",
+   "url": "http://bop.diba.cat/anunci/3748750",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3748750",
+   "fitxer": "documents/OF-2025-582140.md",
+   "pagines": 87,
+   "paraules": 17981,
+   "sha256": "162ec26ee883542c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (87 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1, 5–9, 17–21, 35–36, 38–43, 46–47, 49–53, 57–59, 67–69, 71–75, 78–81, 83–84, 86–87); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 5–9, 17–21, 35–36, 38–43, 46–47, 49–53, 57–59, 67–69, 71–75, 78–81, 83–84, 86–87",
+   "pagines_text": 45,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-217bed",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2025-06-23",
+   "url": "http://bop.diba.cat/anunci/3786102",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3786102",
+   "fitxer": "documents/OF-2025-217bed.md",
+   "pagines": 90,
+   "paraules": 31623,
+   "sha256": "2d2f7ba5aeca2570",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (90 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1, 5–7, 9–10, 17–19, 21–90); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 5–7, 9–10, 17–19, 21–90",
+   "pagines_text": 79,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "4",
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1",
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1afb22",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2025-07-24",
+   "url": "http://bop.diba.cat/anunci/3798976",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3798976",
+   "fitxer": "documents/OF-2025-1afb22.md",
+   "pagines": 87,
+   "paraules": 18799,
+   "sha256": "dce7944557733e17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (87 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 2–3, 6–11, 18–20, 22–23, 36–37, 39–44, 47–53, 58–59, 68–70, 72–75, 79–87); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "2–3, 6–11, 18–20, 22–23, 36–37, 39–44, 47–53, 58–59, 68–70, 72–75, 79–87",
+   "pagines_text": 46,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1",
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b3350b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2025-10-15",
+   "url": "http://bop.diba.cat/anunci/3833056",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3833056",
+   "fitxer": "documents/OF-2025-b3350b.md",
+   "pagines": 87,
+   "paraules": 18469,
+   "sha256": "d48c43f9234cf34a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (87 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1, 5–9, 17–21, 35–36, 38–43, 46–47, 49–53, 57–59, 67–69, 71–75, 78–81, 83–87); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 5–9, 17–21, 35–36, 38–43, 46–47, 49–53, 57–59, 67–69, 71–75, 78–81, 83–87",
+   "pagines_text": 46,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250747",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1",
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-eedc06",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 17 sobre taxes (BOPB 0)",
+   "data": "2025-10-23",
+   "url": "http://bop.diba.cat/anunci/3839943",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3839943",
+   "fitxer": "documents/OF-2025-eedc06.md",
+   "pagines": 2,
+   "paraules": 663,
+   "sha256": "d9e859162c3a7183",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-CASAMENTS",
+     "TX-ESPECTACLES",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "26"
+     ],
+     "IAE": [
+      "30"
+     ],
+     "ICIO": [
+      "28"
+     ],
+     "IIVTNU": [
+      "29"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-ACTIVITATS": [
+      "2"
+     ],
+     "TX-GUALS": [
+      "10",
+      "12"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "9",
+      "15"
+     ],
+     "TX-RASES": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "17"
+     ],
+     "TX-ESPECTACLES": [
+      "36"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 17 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5846f0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2025-12-17",
+   "url": "http://bop.diba.cat/anunci/3875027",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875027",
+   "fitxer": "documents/OF-2025-5846f0.md",
+   "pagines": 67,
+   "paraules": 10551,
+   "sha256": "ee15a675b8f85a01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (67 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1–2, 6–8, 18–19, 22–23, 25–27, 31–32, 34–35, 39–40, 49–50, 55–56, 59–60, 66–67); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 6–8, 18–19, 22–23, 25–27, 31–32, 34–35, 39–40, 49–50, 55–56, 59–60, 66–67",
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "PP-ACTIVITATS": [
+      "12",
+      "13"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1",
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d61bf4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 17 sobre taxes (BOPB 0)",
+   "data": "2025-12-18",
+   "url": "http://bop.diba.cat/anunci/3875771",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875771",
+   "fitxer": "documents/OF-2025-d61bf4.md",
+   "pagines": 198,
+   "paraules": 70700,
+   "sha256": "a696da4b9488b5f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (198 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1–198); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–198",
+   "pagines_text": 198,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-CASAMENTS",
+     "TX-ESPECTACLES",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "26"
+     ],
+     "IAE": [
+      "30"
+     ],
+     "ICIO": [
+      "28"
+     ],
+     "IIVTNU": [
+      "29"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-ACTIVITATS": [
+      "2"
+     ],
+     "TX-GUALS": [
+      "10",
+      "12"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "9",
+      "15"
+     ],
+     "TX-RASES": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "17"
+     ],
+     "TX-ESPECTACLES": [
+      "36"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 17 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-15873f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 18/12/2025 (BOPB 0)",
+   "data": "2026-01-14",
+   "url": "http://bop.diba.cat/anunci/3886365",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3886365",
+   "fitxer": "documents/OF-2026-15873f.md",
+   "pagines": 2,
+   "paraules": 548,
+   "sha256": "9b9e68da26bde4da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-CASAMENTS",
+     "TX-ESPECTACLES",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "26"
+     ],
+     "IAE": [
+      "30"
+     ],
+     "ICIO": [
+      "28"
+     ],
+     "IIVTNU": [
+      "29"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-ACTIVITATS": [
+      "2"
+     ],
+     "TX-GUALS": [
+      "10",
+      "12"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "9",
+      "15"
+     ],
+     "TX-RASES": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "17"
+     ],
+     "TX-ESPECTACLES": [
+      "36"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 18/12/2025",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d8b742",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics per assistència a activitats artístiques i culturals que es realitzin al Teatre Municipal Cal Bolet i a l'Auditori Maria Rosa Juncosa o que estiguin realitzades per la Regidoria de Cultura o l'Ajuntament de Vilafranca (BOPB 0)",
+   "data": "2026-01-22",
+   "url": "http://bop.diba.cat/anunci/3889410",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3889410",
+   "fitxer": "documents/OF-2026-d8b742.md",
+   "pagines": 88,
+   "paraules": 12838,
+   "sha256": "711ddc9f69fa6faa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (88 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 3–4, 7–10, 20–21, 23–24, 40–45, 51–55, 60–61, 69–71, 76–77, 80–81, 87–88); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "3–4, 7–10, 20–21, 23–24, 40–45, 51–55, 60–61, 69–71, 76–77, 80–81, 87–88",
+   "pagines_text": 32,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per assistència a activitats artístiques i culturals que es realitzin al Teatre Municipal Cal Bolet i a l'Auditori Maria Rosa Juncosa o que estiguin realitzades per la Regidoria de Cultura o l'Ajuntament de Vilafranca",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2e2d3b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 22/1/2026 (BOPB 0)",
+   "data": "2026-02-06",
+   "url": "http://bop.diba.cat/anunci/3895152",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3895152",
+   "fitxer": "documents/OF-2026-2e2d3b.md",
+   "pagines": 82,
+   "paraules": 13770,
+   "sha256": "3a175cb4ada176f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (82 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1, 4–7, 16–17, 20–21, 34–35, 37–42, 46–48, 50–51, 55–56, 64–66, 71–72, 75–76, 81–82); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 4–7, 16–17, 20–21, 34–35, 37–42, 46–48, 50–51, 55–56, 64–66, 71–72, 75–76, 81–82",
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 22/1/2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1a18d9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2026-02-19",
+   "url": "http://bop.diba.cat/anunci/3900665",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3900665",
+   "fitxer": "documents/OF-2026-1a18d9.md",
+   "pagines": 85,
+   "paraules": 11567,
+   "sha256": "3c32f0afebf9d5f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (85 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1, 5–7, 17–18, 20–21, 39–44, 49–50, 52–53, 57–58, 67–68, 73–74, 77–78, 84–85); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 5–7, 17–18, 20–21, 39–44, 49–50, 52–53, 57–58, 67–68, 73–74, 77–78, 84–85",
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "4"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fe62ac",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 15, taxa per ocupació de la via pública amb parades, barraques, casetes de venda, espectacles o atraccions, situats en terrenys d'ús públic i indústries de carrer / Article 4 (BOPB 0)",
+   "data": "2026-03-19",
+   "url": "http://bop.diba.cat/anunci/3912462",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3912462",
+   "fitxer": "documents/OF-2026-fe62ac.md",
+   "pagines": 1,
+   "paraules": 305,
+   "sha256": "655399d5705ffc09",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per ocupació de la via pública amb parades, barraques, casetes de venda, espectacles o atraccions, situats en terrenys d'ús públic i indústries de carrer / Article 4",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-74e03d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2026-04-02",
+   "url": "http://bop.diba.cat/anunci/3921434",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921434",
+   "fitxer": "documents/OF-2026-74e03d.md",
+   "pagines": 93,
+   "paraules": 15401,
+   "sha256": "affd875a4b8fae3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (93 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 1, 3–5, 8–11, 20–21, 23–25, 44–49, 53–55, 57–58, 62–63, 71–73, 78–79, 82–83, 89–93); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 3–5, 8–11, 20–21, 23–25, 44–49, 53–55, 57–58, 62–63, 71–73, 78–79, 82–83, 89–93",
+   "pagines_text": 38,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "PP-ACTIVITATS": [
+      "13",
+      "15"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f09fcb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 15, taxa per ocupació de la via pública amb parades, barraques, casetes de venda, espectacles o atraccions, situats en terrenys d'ús públic i indústries de carrer / Article 4 (BOPB 0)",
+   "data": "2026-05-13",
+   "url": "http://bop.diba.cat/anunci/3940656",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3940656",
+   "fitxer": "documents/OF-2026-f09fcb.md",
+   "pagines": 10,
+   "paraules": 3812,
+   "sha256": "0617afa5bd43b390",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per ocupació de la via pública amb parades, barraques, casetes de venda, espectacles o atraccions, situats en terrenys d'ús públic i indústries de carrer / Article 4",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7a2312",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 42, preus públics, annexes 2, 4 i 5 (BOPB 0)",
+   "data": "2026-07-03",
+   "url": "http://bop.diba.cat/anunci/3965270",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3965270",
+   "fitxer": "documents/OF-2026-7a2312.md",
+   "pagines": 91,
+   "paraules": 12846,
+   "sha256": "1e3429e8244ecae2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (91 pàgines). S'ha transcrit el que fa referència a Vilafranca del Penedès (pàg. 2–3, 7–9, 19–24, 42–44, 46–47, 51–53, 55–56, 60–61, 70–71, 76–77, 80–81, 87–91); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "2–3, 7–9, 19–24, 42–44, 46–47, 51–53, 55–56, 60–61, 70–71, 76–77, 80–81, 87–91",
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "IEET",
+     "TX-RESIDUS",
+     "TX-GRUA",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "PP-ACTIVITATS": [
+      "15"
+     ],
+     "PP-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 42, preus públics, annexes 2, 4 i 5",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-806bbf",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics (BOPB 0)",
+   "data": "2026-07-06",
+   "url": "http://bop.diba.cat/anunci/3966001",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3966001",
+   "fitxer": "documents/OF-2026-806bbf.md",
+   "pagines": 2,
+   "paraules": 610,
+   "sha256": "a2f494e52b9b596f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482355",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fd7b6a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 17 sobre taxes i l'Ordenança general de preus públics (BOPB 0)",
+   "data": "2026-10-22",
+   "url": "http://bop.diba.cat/anunci/4005182",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005182",
+   "fitxer": "documents/OF-2026-fd7b6a.md",
+   "pagines": 2,
+   "paraules": 668,
+   "sha256": "8630ea93c61e0b80",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22367396",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-CASAMENTS",
+     "TX-ESPECTACLES",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "26"
+     ],
+     "ICIO": [
+      "28"
+     ],
+     "IIVTNU": [
+      "29"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "5"
+     ],
+     "TX-ACTIVITATS": [
+      "2"
+     ],
+     "TX-GUALS": [
+      "10",
+      "12"
+     ],
+     "TX-TAULES": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "9",
+      "15"
+     ],
+     "TX-RASES": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ESTACIONAMENT": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "17"
+     ],
+     "TX-ESPECTACLES": [
+      "36"
+     ],
+     "PP-ACTIVITATS": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 17 sobre taxes i l'Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

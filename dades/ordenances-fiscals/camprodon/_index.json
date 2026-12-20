@@ -1,0 +1,479 @@
+{
+ "municipi": {
+  "ine": "17039",
+  "nom": "Camprodon",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "https://www.camprodon.cat",
+  "slug_portal": "camprodon"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/camprodon/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2024,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 12,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2024,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-ce7f7c",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació (BOPG 210)",
+   "data": "2023-11-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321009049.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321009049.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321009049.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2023-b4363f",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació (BOPG 245)",
+   "data": "2023-12-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/245/2023245011180.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/245/2023245011180.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/245/2023245011180.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5f5a8d",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Ordenances fiscals i preus públics (BOPG 93)",
+   "data": "2024-05-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/93/20249303974.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/93/20249303974.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/93/20249303974.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenances fiscals i preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 93
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4c0998",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Ordenances fiscals i preus públics (BOPG 131)",
+   "data": "2024-07-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105829.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105829.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105829.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenances fiscals i preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 131
+    }
+   }
+  },
+  {
+   "id": "OF-2024-dede95",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per la prestació del servei de la llar d'infants municipal (BOPG 136)",
+   "data": "2024-07-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/136/202413606073.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/136/202413606073.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/136/202413606073.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 136
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f774b2",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Taxa per la prestació del servei de la llar d'infants municipal (BOPG 174)",
+   "data": "2024-09-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/174/202417407779.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/174/202417407779.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/174/202417407779.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 174
+    }
+   }
+  },
+  {
+   "id": "OF-2025-13cac9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenances fiscals sobre impostos, 4 sobre taxes i 1 sobre preus públics (BOPG 211)",
+   "data": "2025-11-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109865.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109865.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109865.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenances fiscals sobre impostos, 4 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8aef47",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenances fiscals sobre impostos, 4 sobre taxes i 1 sobre preus públics (BOPG 245)",
+   "data": "2025-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011884.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011884.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011884.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenances fiscals sobre impostos, 4 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ec2c29",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 20, taxa pel subministrament d'aigua al nucli de Font Rubí (BOPG 52)",
+   "data": "2026-03-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/52/20265201870.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/52/20265201870.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/52/20265201870.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa pel subministrament d'aigua al nucli de Font Rubí",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 52
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cd1c7f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 20, taxa pel subministrament d'aigua al nucli de Font Rubí (BOPG 90)",
+   "data": "2026-05-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/90/20269003829.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/90/20269003829.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/90/20269003829.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa pel subministrament d'aigua al nucli de Font Rubí",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 90
+    }
+   }
+  },
+  {
+   "id": "OF-2026-448af0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 19, taxa pels serveis de gestió de residus municipals i OF núm. 24, preu públic, serveis de l'hospital geriàtric municipal (BOPG 205)",
+   "data": "2026-10-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/205/202620508910.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/205/202620508910.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/205/202620508910.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa pels serveis de gestió de residus municipals i OF núm. 24, preu públic, serveis de l'hospital geriàtric municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 205
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a881f4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 19, taxa pels serveis de gestió de residus municipals i OF núm. 24, preu públic, serveis de l'hospital geriàtric municipal (BOPG 239)",
+   "data": "2026-12-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010798.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010798.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/239/2026239010798.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa pels serveis de gestió de residus municipals i OF núm. 24, preu públic, serveis de l'hospital geriàtric municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 239
+    }
+   }
+  }
+ ]
+}

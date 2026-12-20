@@ -1,0 +1,256 @@
+{
+ "municipi": {
+  "ine": "25232",
+  "nom": "Torres de Segre",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.torressegre.cat",
+  "slug_portal": "torres-de-segre"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 27,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-ec7928",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació de serveis en la llar d'infants municipals (BOPL 217)",
+   "data": "2024-11-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/217/202421709209.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/217/202421709209.pdf",
+   "fitxer": "documents/OF-2024-ec7928.md",
+   "pagines": 1,
+   "paraules": 239,
+   "sha256": "aa2666039233c07f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18384019",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la prestació de serveis en la llar d'infants municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 217
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e323ad",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, taxa per la prestació de serveis en la llar d'infants municipals (BOPL 26)",
+   "data": "2025-02-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/26/2025260932.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/26/2025260932.pdf",
+   "fitxer": "documents/OF-2025-e323ad.md",
+   "pagines": 1,
+   "paraules": 229,
+   "sha256": "389ad15072348301",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18384019",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la prestació de serveis en la llar d'infants municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 26
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6cae59",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel servei de protecció i envelliment actiu mitjançant rellotges intel·ligents (BOPL 213)",
+   "data": "2025-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309152.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309152.pdf",
+   "fitxer": "documents/OF-2025-6cae59.md",
+   "pagines": 1,
+   "paraules": 330,
+   "sha256": "7fd09d2d1f470976",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20590045",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel servei de protecció i envelliment actiu mitjançant rellotges intel·ligents",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5ef4ea",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409225.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409225.pdf",
+   "fitxer": "documents/OF-2025-5ef4ea.md",
+   "pagines": 1,
+   "paraules": 255,
+   "sha256": "2e6239a5c831d511",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20590045",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2025-605eb8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010996.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010996.pdf",
+   "fitxer": "documents/OF-2025-605eb8.md",
+   "pagines": 23,
+   "paraules": 7648,
+   "sha256": "d8f478ffe0b5ddd1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20590045",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  }
+ ]
+}

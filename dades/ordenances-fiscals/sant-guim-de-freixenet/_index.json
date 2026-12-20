@@ -1,0 +1,616 @@
+{
+ "municipi": {
+  "ine": "25192",
+  "nom": "Sant Guim de Freixenet",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://www.santguim.cat",
+  "slug_portal": "santguimdefreixenet"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santguimdefreixenet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 43,
+  "publicacions": 10,
+  "publicacions_text": 10,
+  "amb_text": 10
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-20b63e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 9 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 196)",
+   "data": "2024-10-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/196/202419608011.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/196/202419608011.pdf",
+   "fitxer": "documents/OF-2024-20b63e.md",
+   "pagines": 1,
+   "paraules": 552,
+   "sha256": "993ffd19916dec57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18207072",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14",
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "9 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 196
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ba6880",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 9 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 231)",
+   "data": "2024-11-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/231/202423109761.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/231/202423109761.pdf",
+   "fitxer": "documents/OF-2024-ba6880.md",
+   "pagines": 9,
+   "paraules": 2814,
+   "sha256": "7c0404dfd0e29e75",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18207072",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "9 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 231
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4aa45d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 22, taxa per la utilització del punt de càrrega d'aigua per usos agrícoles, ramaders i altres activitats empresarials (BOPL 26)",
+   "data": "2025-02-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/26/2025260926.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/26/2025260926.pdf",
+   "fitxer": "documents/OF-2025-4aa45d.md",
+   "pagines": 1,
+   "paraules": 283,
+   "sha256": "19fa240dfaeaa4fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18207072",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 22, taxa per la utilització del punt de càrrega d'aigua per usos agrícoles, ramaders i altres activitats empresarials",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 26
+    }
+   }
+  },
+  {
+   "id": "OF-2025-483010",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 22, taxa per la utilització del punt de càrrega d'aigua per usos agrícoles, ramaders i altres activitats empresarials (BOPL 61)",
+   "data": "2025-03-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/61/20256102458.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/61/20256102458.pdf",
+   "fitxer": "documents/OF-2025-483010.md",
+   "pagines": 3,
+   "paraules": 1115,
+   "sha256": "7b4964b206b717d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18207072",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 22, taxa per la utilització del punt de càrrega d'aigua per usos agrícoles, ramaders i altres activitats empresarials",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 61
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5a24d9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 23, taxa per publicitat als programes de festes, fires i calendari (BOPL 192)",
+   "data": "2025-10-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/192/202519208121.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/192/202519208121.pdf",
+   "fitxer": "documents/OF-2025-5a24d9.md",
+   "pagines": 1,
+   "paraules": 265,
+   "sha256": "0e2c50f15ce771da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20399250",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ],
+     "TX-RASES": [
+      "23"
+     ],
+     "TX-PUBLICITAT": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 23, taxa per publicitat als programes de festes, fires i calendari",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 192
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ddb904",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 1 ordenança fiscal sobre impostos, 8 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 192)",
+   "data": "2025-10-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/192/202519208120.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/192/202519208120.pdf",
+   "fitxer": "documents/OF-2025-ddb904.md",
+   "pagines": 1,
+   "paraules": 610,
+   "sha256": "c5759e3e4574badd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20399250",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14",
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "1 ordenança fiscal sobre impostos, 8 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 192
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bc30e9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 23, taxa per publicitat als programes de festes, fires i calendari (BOPL 227)",
+   "data": "2025-11-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/227/202522709696.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/227/202522709696.pdf",
+   "fitxer": "documents/OF-2025-bc30e9.md",
+   "pagines": 3,
+   "paraules": 1043,
+   "sha256": "fa8dafb960261e22",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20399250",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ],
+     "TX-RASES": [
+      "23"
+     ],
+     "TX-PUBLICITAT": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 23, taxa per publicitat als programes de festes, fires i calendari",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 227
+    }
+   }
+  },
+  {
+   "id": "OF-2025-567d10",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 1 ordenança fiscal sobre impostos, 8 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 227)",
+   "data": "2025-11-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/227/202522709697.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/227/202522709697.pdf",
+   "fitxer": "documents/OF-2025-567d10.md",
+   "pagines": 9,
+   "paraules": 3168,
+   "sha256": "27a96a32923ffefa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20399250",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "1 ordenança fiscal sobre impostos, 8 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 227
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e72a7c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 24, preu públic i taxa compensatòria per la prestació del servei d'atenció integral a la gent gran en l'àmbit rural (BOPL 143)",
+   "data": "2026-07-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/143/202614306423.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/143/202614306423.pdf",
+   "fitxer": "documents/OF-2026-e72a7c.md",
+   "pagines": 13,
+   "paraules": 5136,
+   "sha256": "1490b8b2c63233d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20399250",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 24, preu públic i taxa compensatòria per la prestació del servei d'atenció integral a la gent gran en l'àmbit rural",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 143
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c8aa6a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 10 sobre taxes i 1 sobre preus públics (BOPL 214)",
+   "data": "2026-11-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409279.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409279.pdf",
+   "fitxer": "documents/OF-2026-c8aa6a.md",
+   "pagines": 2,
+   "paraules": 615,
+   "sha256": "ef40f8a00f3439ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461350",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "22"
+     ],
+     "TX-CEMENTIRI": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "23"
+     ],
+     "TX-RASES": [
+      "23"
+     ],
+     "TX-PUBLICITAT": [
+      "23"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14",
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 10 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  }
+ ]
+}

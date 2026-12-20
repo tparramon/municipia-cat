@@ -1,0 +1,355 @@
+{
+ "municipi": {
+  "ine": "43136",
+  "nom": "Ràpita",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "https://larapita.cat",
+  "slug_portal": "larapita"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/larapita/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 32,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-04b56b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 5 sobre taxes (BOPT 0)",
+   "data": "2024-10-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09785&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09785&v=i",
+   "fitxer": "documents/OF-2024-04b56b.md",
+   "pagines": 2,
+   "paraules": 369,
+   "sha256": "5e90b66fa9ad8ed8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343659",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a858c3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 5 sobre taxes (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11876&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11876&v=i",
+   "fitxer": "documents/OF-2024-a858c3.md",
+   "pagines": 19,
+   "paraules": 6578,
+   "sha256": "e19bcf5d644ac3fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343659",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "1"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "17"
+     ],
+     "TX-PARADES": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-42d05f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3, Impost sobre l'Increment de Valor dels Terrenys de Naturalesa Urbana (BOPT 0)",
+   "data": "2025-01-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250120&anyp=2025&num=00205&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250120&anyp=2025&num=00205&v=i",
+   "fitxer": "documents/OF-2025-42d05f.md",
+   "pagines": 3,
+   "paraules": 816,
+   "sha256": "0459d70715ca666e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343659",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, Impost sobre l'Increment de Valor dels Terrenys de Naturalesa Urbana",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-190c5b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 4 sobre taxes (BOPT 0)",
+   "data": "2025-11-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352465",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352465",
+   "fitxer": "documents/OF-2025-190c5b.md",
+   "pagines": 1,
+   "paraules": 327,
+   "sha256": "8c5bc72b11040673",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586354",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8d7272",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 4 sobre taxes (BOPT 0)",
+   "data": "2025-12-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354723",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354723",
+   "fitxer": "documents/OF-2025-8d7272.md",
+   "pagines": 5,
+   "paraules": 1911,
+   "sha256": "2ac785539140951b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586354",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "14"
+     ],
+     "TX-GRUA": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d4091e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPT 0)",
+   "data": "2026-11-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366132",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366132",
+   "fitxer": "documents/OF-2026-d4091e.md",
+   "pagines": 1,
+   "paraules": 255,
+   "sha256": "b5c88ded33da59d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437992",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f008ed",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 16, taxa per la prestació del servei públic per la utilització de la piscina municipal, instal·lacions esportives i altres serveis relacionats (BOPT 0)",
+   "data": "2026-12-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367174",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367174",
+   "fitxer": "documents/OF-2026-f008ed.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "64899f9ad20fa48e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437992",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per la prestació del servei públic per la utilització de la piscina municipal, instal·lacions esportives i altres serveis relacionats",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

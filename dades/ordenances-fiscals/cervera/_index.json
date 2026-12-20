@@ -1,0 +1,221 @@
+{
+ "municipi": {
+  "ine": "25072",
+  "nom": "Cervera",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://portal.cervera.t2app.com/control_login",
+  "slug_portal": "cervera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/cervera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2025
+  ],
+  "pagines": 6,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-ba2a5f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, preus públics - Annex 7 d'actuacions culturals (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010869.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010869.pdf",
+   "fitxer": "documents/OF-2024-ba2a5f.md",
+   "pagines": 2,
+   "paraules": 582,
+   "sha256": "dc49b65c07863d0a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18682158",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, preus públics — Annex 7 d'actuacions culturals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c244ba",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic, núm. 5,preus públics per publicacions (BOPL 56)",
+   "data": "2025-03-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/56/20255602254.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/56/20255602254.pdf",
+   "fitxer": "documents/OF-2025-c244ba.md",
+   "pagines": 1,
+   "paraules": 185,
+   "sha256": "b894f3fdc18a155b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18682158",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic, núm. 5,preus públics per publicacions",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 56
+    }
+   }
+  },
+  {
+   "id": "OF-2025-04788d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, actuacions culturals, concerts i teatre (BOPL 106)",
+   "data": "2025-06-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/106/202510604559.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/106/202510604559.pdf",
+   "fitxer": "documents/OF-2025-04788d.md",
+   "pagines": 1,
+   "paraules": 192,
+   "sha256": "260649de31f2f3b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18682158",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, actuacions culturals, concerts i teatre",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 106
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d39bac",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics accés casa d'estiu del mascle cabró (BOPL 125)",
+   "data": "2025-07-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/125/202512505493.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/125/202512505493.pdf",
+   "fitxer": "documents/OF-2025-d39bac.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "ba4b8e644ac3d163",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18682158",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics accés casa d'estiu del mascle cabró",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 125
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2a2189",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, accés zona acampada i de la festa de l'aquelarre de Cervera (BOPL 135)",
+   "data": "2025-07-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/135/202513505994.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/135/202513505994.pdf",
+   "fitxer": "documents/OF-2025-2a2189.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "def32b018065957a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18682158",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, accés zona acampada i de la festa de l'aquelarre de Cervera",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 135
+    }
+   }
+  }
+ ]
+}

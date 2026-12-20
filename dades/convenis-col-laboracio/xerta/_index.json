@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43052",
+  "nom": "Xerta",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.xerta.cat",
+  "slug_portal": "xerta"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/xerta/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 32,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2025-6fc4a4",
+   "titol": "Conveni d'atorgament de subvenció directa del Consell Comarcal del Baix Ebre a l'Ajuntament de Xerta per la prestació del servei de cura puntual per a nenes, nens i adolescents dels 0 als 16 anys.",
+   "data": "2025-04-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0352/2025_11_0352_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0352/2025_11_0352_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "55f2ba2341c37517",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-b8c228",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Ebre i l'Ajuntament de Xerta per a la realització del programa Treball i Formació 2022 Línies MG52, PRGC I PANP.",
+   "data": "2022-06-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4077/2022_11_4077_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4077/2022_11_4077_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "37d93f208709c61d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-e6a9b2",
+   "titol": "Conveni de col·laboració entre l'Institut Català de la Salut (ICS - Gerència Territorial Terres de l'Ebre) i l'Ajuntament de Xerta, per a la posada a disposició dels espais adequats al municipi de Xerta per a l'execució de campanyes de vacunació en el marc del Sistema públic de salut Catalunya.",
+   "data": "2021-05-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1860/2021_5_1860_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1860/2021_5_1860_0.pdf",
+   "fitxer": "documents/CVL-2021-e6a9b2.md",
+   "pagines": 7,
+   "paraules": 3630,
+   "sha256": "cbe9ab1fbf694baf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-a8c1ec",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Xerta.",
+   "data": "2021-04-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4424/2021_11_4424_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4424/2021_11_4424_0.pdf",
+   "fitxer": "documents/CVL-2021-a8c1ec.md",
+   "pagines": 11,
+   "paraules": 5150,
+   "sha256": "340b7e126b3c298c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

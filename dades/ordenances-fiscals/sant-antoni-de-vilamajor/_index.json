@@ -1,0 +1,869 @@
+{
+ "municipi": {
+  "ine": "08198",
+  "nom": "Sant Antoni de Vilamajor",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.santantonidevilamajor.cat",
+  "slug_portal": "santantonidevilamajor"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santantonidevilamajor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 240,
+  "publicacions": 19,
+  "publicacions_text": 16,
+  "amb_text": 16
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-2b61af",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de derogació — OF núm. 19, preu públic per a la prestació de serveis en la piscina municipal (BOPB 0)",
+   "data": "2024-10-07",
+   "url": "http://bop.diba.cat/anunci/3679468",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679468",
+   "fitxer": "documents/OF-2024-2b61af.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "9cf92dbba83a6a67",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "OF núm. 19, preu públic per a la prestació de serveis en la piscina municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-cc8d3a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3692394",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692394",
+   "fitxer": "documents/OF-2024-cc8d3a.md",
+   "pagines": 1,
+   "paraules": 493,
+   "sha256": "a3ed91236a6b4a54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-CLAVEGUERAM",
+     "TX-GRUA",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "21"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 3 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3adc1b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per la recollida, tractament i eliminació de les escombraries i altres residus urbans (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3692395",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692395",
+   "fitxer": "documents/OF-2024-3adc1b.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "61f91a8ad5e70f98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la recollida, tractament i eliminació de les escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f1b489",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de derogació — OF núm. 19, preu públic per la prestació de serveis en la piscina municipal (BOPB 0)",
+   "data": "2024-11-29",
+   "url": "http://bop.diba.cat/anunci/3701048",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3701048",
+   "fitxer": "documents/OF-2024-f1b489.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "21ff2617c22a419a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "OF núm. 19, preu públic per la prestació de serveis en la piscina municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8f0863",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 29/11/2024 (BOPB 0)",
+   "data": "2024-12-13",
+   "url": "http://bop.diba.cat/anunci/3707817",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707817",
+   "fitxer": "documents/OF-2024-8f0863.md",
+   "pagines": 1,
+   "paraules": 454,
+   "sha256": "c5d12ab757b9ce1a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 29/11/2024",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-99a9ce",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3713733",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713733",
+   "fitxer": "documents/OF-2024-99a9ce.md",
+   "pagines": 101,
+   "paraules": 50522,
+   "sha256": "3ae5bc5d75a6842c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (101 pàgines). S'ha transcrit el que fa referència a Sant Antoni de Vilamajor (pàg. 1–101); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–101",
+   "pagines_text": 101,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-GRUA",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "21"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 3 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d80e25",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per a la prestació de serveis en les piscines municipals (BOPB 0)",
+   "data": "2025-06-02",
+   "url": "http://bop.diba.cat/anunci/3777079",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3777079",
+   "fitxer": "documents/OF-2025-d80e25.md",
+   "pagines": 4,
+   "paraules": 1067,
+   "sha256": "cc3283b682fea279",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per a la prestació de serveis en les piscines municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-55b00b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per a la prestació de serveis en les piscines municipals (BOPB 0)",
+   "data": "2025-06-04",
+   "url": "http://bop.diba.cat/anunci/3778704",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778704",
+   "fitxer": "documents/OF-2025-55b00b.md",
+   "pagines": 4,
+   "paraules": 978,
+   "sha256": "9a70dc4cd5254ade",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per a la prestació de serveis en les piscines municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-863f99",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2025-06-25",
+   "url": "http://bop.diba.cat/anunci/3785311",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3785311",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 2339,
+   "sha256": "cd62d1787fa038b1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-237f0f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres (BOPB 0)",
+   "data": "2025-09-02",
+   "url": "http://bop.diba.cat/anunci/3811107",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3811107",
+   "fitxer": null,
+   "pagines": 13,
+   "paraules": 5292,
+   "sha256": "c973258ae4869ebe",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178729",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b643a1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-29",
+   "url": "http://bop.diba.cat/anunci/3845277",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3845277",
+   "fitxer": "documents/OF-2025-b643a1.md",
+   "pagines": 1,
+   "paraules": 425,
+   "sha256": "f361162f9a891f4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515760",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-928bbe",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-16",
+   "url": "http://bop.diba.cat/anunci/3874184",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874184",
+   "fitxer": "documents/OF-2025-928bbe.md",
+   "pagines": 63,
+   "paraules": 29959,
+   "sha256": "6e7eafb9e2ce19af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (63 pàgines). S'ha transcrit el que fa referència a Sant Antoni de Vilamajor (pàg. 1–63); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–63",
+   "pagines_text": 63,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515760",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-096683",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 16/12/2025 / OF núm. 7, reguladora de les taxes per recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3880822",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880822",
+   "fitxer": "documents/OF-2025-096683.md",
+   "pagines": 11,
+   "paraules": 3937,
+   "sha256": "ab429a59d477d79a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515760",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 16/12/2025 / OF núm. 7, reguladora de les taxes per recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-73b2ab",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de derogació — OF núm. 25, preu públic, prestació del servei de bar en el Casal de la Gent Gran (BOPB 0)",
+   "data": "2026-02-23",
+   "url": "http://bop.diba.cat/anunci/3901911",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3901911",
+   "fitxer": "documents/OF-2026-73b2ab.md",
+   "pagines": 1,
+   "paraules": 297,
+   "sha256": "073c452a519dd386",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515760",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 25, preu públic, prestació del servei de bar en el Casal de la Gent Gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9edf32",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de derogació — OF núm. 24, taxa per la prestació del servei d'escola bressol (BOPB 0)",
+   "data": "2026-08-05",
+   "url": "http://bop.diba.cat/anunci/3980256",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3980256",
+   "fitxer": "documents/OF-2026-9edf32.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "920fd5ae17805f0f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515760",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 24, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-01f77d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de derogació — OF núm. 24, taxa per la prestació del servei d'escola bressol (BOPB 0)",
+   "data": "2026-09-29",
+   "url": "http://bop.diba.cat/anunci/3995044",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3995044",
+   "fitxer": "documents/OF-2026-01f77d.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "5479d414909ab703",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515760",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 24, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b7085d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-11-04",
+   "url": "http://bop.diba.cat/anunci/4011098",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011098",
+   "fitxer": "documents/OF-2026-b7085d.md",
+   "pagines": 1,
+   "paraules": 439,
+   "sha256": "62cdaaeac23ff065",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437749",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-GRUA": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-027319",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2026-12-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367378",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367378",
+   "fitxer": null,
+   "pagines": 25,
+   "paraules": 9080,
+   "sha256": "f7c2e9af4743f94b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437749",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e5cd1f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic pels punts de recàrrega de titularitat municipal (BOPB 0)",
+   "data": "2026-12-11",
+   "url": "http://bop.diba.cat/anunci/4025736",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025736",
+   "fitxer": "documents/OF-2026-e5cd1f.md",
+   "pagines": 4,
+   "paraules": 1449,
+   "sha256": "cc76cabe016a45ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437749",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic pels punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

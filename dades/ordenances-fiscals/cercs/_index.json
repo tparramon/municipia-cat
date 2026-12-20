@@ -1,0 +1,346 @@
+{
+ "municipi": {
+  "ine": "08268",
+  "nom": "Cercs",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.cercs.cat",
+  "slug_portal": "cercs"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/cercs/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 69,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-6e827b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-30",
+   "url": "http://bop.diba.cat/anunci/3690938",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3690938",
+   "fitxer": "documents/OF-2024-6e827b.md",
+   "pagines": 1,
+   "paraules": 463,
+   "sha256": "880505056aae07fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333180",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-CEMENTIRI",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-PARADES": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-df11fa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3710984",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3710984",
+   "fitxer": "documents/OF-2024-df11fa.md",
+   "pagines": 51,
+   "paraules": 30963,
+   "sha256": "d59b15689f230b67",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (51 pàgines). S'ha transcrit el que fa referència a Cercs (pàg. 1–51); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–51",
+   "pagines_text": 51,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333180",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-PARADES": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1af203",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 20/12/2024 / OF núm. 3, impost de vehicles de tracció mecànica (BOPB 0)",
+   "data": "2025-01-27",
+   "url": "http://bop.diba.cat/anunci/3724700",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3724700",
+   "fitxer": "documents/OF-2025-1af203.md",
+   "pagines": 2,
+   "paraules": 659,
+   "sha256": "0c31ad37c7aadf86",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333180",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 20/12/2024 / OF núm. 3, impost de vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5ea510",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 41, preu públic, servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal (BOPB 0)",
+   "data": "2026-04-14",
+   "url": "http://bop.diba.cat/anunci/3927451",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3927451",
+   "fitxer": "documents/OF-2026-5ea510.md",
+   "pagines": 1,
+   "paraules": 388,
+   "sha256": "3f61bd736df19bae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21403725",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 41, preu públic, servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b4eed1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 41, preu públic, servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal (BOPB 0)",
+   "data": "2026-06-05",
+   "url": "http://bop.diba.cat/anunci/3950330",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3950330",
+   "fitxer": "documents/OF-2026-b4eed1.md",
+   "pagines": 3,
+   "paraules": 1747,
+   "sha256": "4e0ba07992d3365e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21403725",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 41, preu públic, servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-906a80",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 40, taxa per la utilització privativa i l'aprofitament especial del domini públic local d'instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPB 0)",
+   "data": "2026-10-29",
+   "url": "http://bop.diba.cat/anunci/4008024",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008024",
+   "fitxer": "documents/OF-2026-906a80.md",
+   "pagines": 1,
+   "paraules": 422,
+   "sha256": "984472d81995348a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22402576",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "40"
+     ],
+     "TX-EQUIPAMENTS": [
+      "40"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 40, taxa per la utilització privativa i l'aprofitament especial del domini públic local d'instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-97a5bc",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 40, taxa per la utilització privativa i l'aprofitament especial del domini públic local d'instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPB 0)",
+   "data": "2026-12-15",
+   "url": "http://bop.diba.cat/anunci/4028129",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028129",
+   "fitxer": "documents/OF-2026-97a5bc.md",
+   "pagines": 10,
+   "paraules": 5912,
+   "sha256": "b2c72211a6d4d59a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22402576",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "40"
+     ],
+     "TX-EQUIPAMENTS": [
+      "40"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 40, taxa per la utilització privativa i l'aprofitament especial del domini públic local d'instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

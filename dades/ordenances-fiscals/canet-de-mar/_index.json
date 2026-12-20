@@ -1,0 +1,558 @@
+{
+ "municipi": {
+  "ine": "08040",
+  "nom": "Canet de Mar",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.canetdemar.cat",
+  "slug_portal": "canetdemar"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/canetdemar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 452,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-cc0f19",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 01, impost sobre béns immobles i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació OF núm. 26, Taxa pel subministrament d'aigua (BOPB 0)",
+   "data": "2024-10-28",
+   "url": "http://bop.diba.cat/anunci/3689595",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689595",
+   "fitxer": "documents/OF-2024-cc0f19.md",
+   "pagines": 81,
+   "paraules": 39324,
+   "sha256": "304962a5a4990f1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (81 pàgines). S'ha transcrit el que fa referència a Canet de Mar (pàg. 1–81); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–81",
+   "pagines_text": 81,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306458",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "26"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "OF núm. 01, impost sobre béns immobles i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació OF núm. 26, Taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6b231f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança general reguladora de preus públics (BOPB 0)",
+   "data": "2024-10-28",
+   "url": "http://bop.diba.cat/anunci/3689590",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689590",
+   "fitxer": "documents/OF-2024-6b231f.md",
+   "pagines": 10,
+   "paraules": 3519,
+   "sha256": "7e00ac7a1882b950",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306458",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general reguladora de preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-663917",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança general reguladora de preus públics (DOGC 9282)",
+   "data": "2024-11-04",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998531&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998531&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-663917.md",
+   "pagines": 9,
+   "paraules": 3052,
+   "sha256": "472436164698e6f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306458",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general reguladora de preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9282
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4cecda",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança general reguladora de preus públics (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3712672",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712672",
+   "fitxer": "documents/OF-2024-4cecda.md",
+   "pagines": 10,
+   "paraules": 3460,
+   "sha256": "68689add1617dda2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306458",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general reguladora de preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6d3ba7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 01, impost sobre béns immobles i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació OF núm. 26, Taxa pel subministrament d'aigua (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3714123",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714123",
+   "fitxer": "documents/OF-2024-6d3ba7.md",
+   "pagines": 82,
+   "paraules": 40792,
+   "sha256": "35ca2a4d2c671996",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (82 pàgines). S'ha transcrit el que fa referència a Canet de Mar (pàg. 1–82); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–82",
+   "pagines_text": 82,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306458",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "26"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "OF núm. 01, impost sobre béns immobles i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació OF núm. 26, Taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-dceea8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança general reguladora de preus públics (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3716474",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716474",
+   "fitxer": "documents/OF-2024-dceea8.md",
+   "pagines": 10,
+   "paraules": 3650,
+   "sha256": "8039df347a3e9e6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306458",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general reguladora de preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c8ff41",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència — Ordenança general reguladora de preus públics (DOGC 9324)",
+   "data": "2025-01-08",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003553&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003553&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-c8ff41.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "710f87159dabdfaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306458",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9324
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ddc38c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-20",
+   "url": "http://bop.diba.cat/anunci/3836699",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3836699",
+   "fitxer": "documents/OF-2025-ddc38c.md",
+   "pagines": 91,
+   "paraules": 39801,
+   "sha256": "9fe7d4e963a41b7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (91 pàgines). S'ha transcrit el que fa referència a Canet de Mar (pàg. 1–2, 4–5, 11–91); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 4–5, 11–91",
+   "pagines_text": 85,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458624",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "39"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "38"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-795c98",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3877920",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877920",
+   "fitxer": "documents/OF-2025-795c98.md",
+   "pagines": 91,
+   "paraules": 39283,
+   "sha256": "d21cf462e689c60f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (91 pàgines). S'ha transcrit el que fa referència a Canet de Mar (pàg. 1–2, 4–5, 11–91); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 4–5, 11–91",
+   "pagines_text": 85,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458624",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "39"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "38"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-376033",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 31, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2026-08-04",
+   "url": "http://bop.diba.cat/anunci/3979717",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3979717",
+   "fitxer": "documents/OF-2026-376033.md",
+   "pagines": 6,
+   "paraules": 2421,
+   "sha256": "4e818066f04d7e4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458624",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-64202d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 31, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2026-09-28",
+   "url": "http://bop.diba.cat/anunci/3993843",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3993843",
+   "fitxer": "documents/OF-2026-64202d.md",
+   "pagines": 7,
+   "paraules": 2389,
+   "sha256": "294df4d6e7fe8455",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458624",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-893b7b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-19",
+   "url": "http://bop.diba.cat/anunci/4003105",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4003105",
+   "fitxer": "documents/OF-2026-893b7b.md",
+   "pagines": 66,
+   "paraules": 32909,
+   "sha256": "eaf5fcdc523bae77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (66 pàgines). S'ha transcrit el que fa referència a Canet de Mar (pàg. 1–66); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–66",
+   "pagines_text": 66,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22345856",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-TAULES": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "municipi": {
+  "ine": "25122",
+  "nom": "Linyola",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.ajuntamentdelinyola.cat",
+  "slug_portal": "linyola"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/linyola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2025
+  ],
+  "pagines": 3,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-254fa5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la realització d'activitats pels ensenyaments especials en establiments docents municipals: Escola de música (BOPL 193)",
+   "data": "2024-10-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/193/202419307857.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/193/202419307857.pdf",
+   "fitxer": "documents/OF-2024-254fa5.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "737b61a5eb26ca21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178201",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la realització d'activitats pels ensenyaments especials en establiments docents municipals: Escola de música",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 193
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6e4db2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la realització d'activitats pels ensenyaments especials en establiments docents municipals: Escola de música (BOPL 239)",
+   "data": "2024-12-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/239/2024239010215.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/239/2024239010215.pdf",
+   "fitxer": "documents/OF-2024-6e4db2.md",
+   "pagines": 2,
+   "paraules": 690,
+   "sha256": "d06a4d3fd0be28a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18178201",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la realització d'activitats pels ensenyaments especials en establiments docents municipals: Escola de música",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 239
+    }
+   }
+  }
+ ]
+}

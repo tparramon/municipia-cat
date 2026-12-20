@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43022",
+  "nom": "Batea",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://batea.altanet.org",
+  "slug_portal": "batea"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/batea/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 3,
+  "errors": 0,
+  "pagines": 41,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2026-915d5d",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament de Drets Socials i Inclusió i el Departament d'Economia i Finances, i l'Ajuntament de Batea, en relació amb la dació en pagament del deute de la finca Residència de la Gent Gran de Batea.",
+   "data": "2026-06-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_5_0062/2026_5_0062_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_5_0062/2026_5_0062_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "95f1f19fb144b766",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2025-cb828c",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant la Secretaria de Territori, Urbanisme i Agenda Urbana del Departament de Territori, Habitatge i Transició Ecològica, l'Ajuntament de Batea i l'Institut Català del Sòl (INCASÒL), per a les obres de rehabilitació de l'immoble número 32 del carrer Major (1a fase de consolidació de l'edifici) com a equipament municipal per ubicar l'escola de música del municipi, al terme municipal de Batea, en aplicació de l'1,5% cultural.",
+   "data": "2025-09-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0411/2025_5_0411_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0411/2025_5_0411_0.pdf",
+   "fitxer": "documents/CVL-2025-cb828c.md",
+   "pagines": 10,
+   "paraules": 5327,
+   "sha256": "c3c6b00309dffdd0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-11a5dd",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament de Batea per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (Rescat) per a la coordinació en matèria de protecció civil.",
+   "data": "2023-05-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0628/2023_5_0628_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0628/2023_5_0628_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "8f269b09361d2e6c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-a2c833",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Batea.",
+   "data": "2022-06-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4007/2022_11_4007_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4007/2022_11_4007_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 4507,
+   "sha256": "550edbfb2fff7b83",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

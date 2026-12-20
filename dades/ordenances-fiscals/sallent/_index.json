@@ -1,0 +1,446 @@
+{
+ "municipi": {
+  "ine": "08191",
+  "nom": "Sallent",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.sallent.cat",
+  "slug_portal": "sallent"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/sallent/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 179,
+  "publicacions": 7,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-0097fe",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-25",
+   "url": "http://bop.diba.cat/anunci/3689116",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689116",
+   "fitxer": "documents/OF-2024-0097fe.md",
+   "pagines": 2,
+   "paraules": 516,
+   "sha256": "d2404f4bdfb850a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304272",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-PARADES",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ],
+     "TX-AIGUA": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-14206b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-17",
+   "url": "http://bop.diba.cat/anunci/3708805",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3708805",
+   "fitxer": "documents/OF-2024-14206b.md",
+   "pagines": 106,
+   "paraules": 45873,
+   "sha256": "5ea9e0f2b641c483",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (106 pàgines). S'ha transcrit el que fa referència a Sallent (pàg. 1–106); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–106",
+   "pagines_text": 106,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304272",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-PARADES",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ],
+     "TX-AIGUA": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5ac0ad",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i 2 sobre preus públics (BOPB 0)",
+   "data": "2025-10-24",
+   "url": "http://bop.diba.cat/anunci/3840741",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3840741",
+   "fitxer": "documents/OF-2025-5ac0ad.md",
+   "pagines": 2,
+   "paraules": 532,
+   "sha256": "34cf4a7b709389cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489988",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ],
+     "TX-AIGUA": [
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "19"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes i 2 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-355606",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i 2 sobre preus públics (BOPB 0)",
+   "data": "2025-12-19",
+   "url": "http://bop.diba.cat/anunci/3876934",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876934",
+   "fitxer": null,
+   "pagines": 63,
+   "paraules": 25704,
+   "sha256": "580a07de15d9bf37",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (63 pàgines). S'ha transcrit el que fa referència a Sallent (pàg. 1–63); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–63",
+   "pagines_text": 63,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489988",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes i 2 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b57026",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 19/12/2025 / OF núm. 15 (BOPB 0)",
+   "data": "2026-02-17",
+   "url": "http://bop.diba.cat/anunci/3899836",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3899836",
+   "fitxer": "documents/OF-2026-b57026.md",
+   "pagines": 1,
+   "paraules": 166,
+   "sha256": "002d528c7a622208",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489988",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 19/12/2025 / OF núm. 15",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2ff289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 38, preus públics, servei d'atenció domiciliària (BOPB 0)",
+   "data": "2026-03-18",
+   "url": "http://bop.diba.cat/anunci/3912068",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3912068",
+   "fitxer": "documents/OF-2026-2ff289.md",
+   "pagines": 3,
+   "paraules": 1142,
+   "sha256": "d08d0e95b602e89c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20489988",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 38, preus públics, servei d'atenció domiciliària",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7950f4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 8 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-30",
+   "url": "http://bop.diba.cat/anunci/4008934",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008934",
+   "fitxer": "documents/OF-2026-7950f4.md",
+   "pagines": 2,
+   "paraules": 625,
+   "sha256": "83aca1a5f530bca3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22413768",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ],
+     "TX-AIGUA": [
+      "22"
+     ],
+     "TX-DOCUMENTS": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "12"
+     ],
+     "TX-GRUA": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "7"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "8"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 8 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "municipi": {
+  "ine": "43043",
+  "nom": "Catllar",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://www.elcatllar.cat",
+  "slug_portal": "elcatllar"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/elcatllar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 34,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-21c4a2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 10, taxa per recollida, tractament i eliminació d¿escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2024-12-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12191&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12191&v=i",
+   "fitxer": "documents/OF-2024-21c4a2.md",
+   "pagines": 12,
+   "paraules": 4618,
+   "sha256": "2ff89f658f5f057c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18692079",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 10, taxa per recollida, tractament i eliminació d¿escombraries i altres residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1cfe80",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, activitats culturals i artístiques (BOPT 0)",
+   "data": "2025-09-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349944",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349944",
+   "fitxer": "documents/OF-2025-1cfe80.md",
+   "pagines": 5,
+   "paraules": 1797,
+   "sha256": "e779db4a35c445a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18692079",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic, activitats culturals i artístiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b1ae1e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic, casal de nadal (BOPT 0)",
+   "data": "2025-11-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352956",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352956",
+   "fitxer": "documents/OF-2025-b1ae1e.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "98564c1a2f87fd53",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18692079",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preu públic, casal de nadal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1cb8a3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, preus públics, cursos organitzats per l'ajuntament (BOPT 0)",
+   "data": "2026-05-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359333",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359333",
+   "fitxer": "documents/OF-2026-1cb8a3.md",
+   "pagines": 1,
+   "paraules": 175,
+   "sha256": "94aa5828f653607e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21563093",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, preus públics, cursos organitzats per l'ajuntament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-86441c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 21, taxa per la prestació del servei de la llar d'infants municipal (BOPT 0)",
+   "data": "2026-06-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361168",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361168",
+   "fitxer": "documents/OF-2026-86441c.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "941e2b5bb0ff2f6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21563093",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per la prestació del servei de la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-165cb7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, preus públics, cursos organitzats per l'ajuntament (BOPT 0)",
+   "data": "2026-06-25",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361559",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361559",
+   "fitxer": "documents/OF-2026-165cb7.md",
+   "pagines": 4,
+   "paraules": 1501,
+   "sha256": "ebbe4d50bb8f0d02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21563093",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, preus públics, cursos organitzats per l'ajuntament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7988c2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, preus públics, cursos organitzats per l'ajuntament (BOPT 0)",
+   "data": "2026-07-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362822",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362822",
+   "fitxer": "documents/OF-2026-7988c2.md",
+   "pagines": 1,
+   "paraules": 175,
+   "sha256": "df6ec0f63fbea984",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21563093",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, preus públics, cursos organitzats per l'ajuntament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5d1b6c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 21, taxa per la prestació del servei de la llar d'infants municipal (BOPT 0)",
+   "data": "2026-07-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362930",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362930",
+   "fitxer": "documents/OF-2026-5d1b6c.md",
+   "pagines": 5,
+   "paraules": 1969,
+   "sha256": "bf1e2c143aa7fb3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21563093",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per la prestació del servei de la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-24172a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, preus públics, cursos organitzats per l'ajuntament (BOPT 0)",
+   "data": "2026-09-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/364434",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/364434",
+   "fitxer": "documents/OF-2026-24172a.md",
+   "pagines": 4,
+   "paraules": 1498,
+   "sha256": "f2aa56575f89f90a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21563093",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, preus públics, cursos organitzats per l'ajuntament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

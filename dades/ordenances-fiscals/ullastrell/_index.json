@@ -1,0 +1,711 @@
+{
+ "municipi": {
+  "ine": "08290",
+  "nom": "Ullastrell",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.ullastrell.cat",
+  "slug_portal": "ullastrell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/ullastrell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2024,
+   2026,
+   2027
+  ],
+  "pagines": 273,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2024,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-bfe853",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 14 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2023-10-27",
+   "url": "http://bop.diba.cat/anunci/3546110",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3546110",
+   "fitxer": "documents/OF-2023-bfe853.md",
+   "pagines": 3,
+   "paraules": 901,
+   "sha256": "1804334604fac21c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-CLAVEGUERAM": [
+      "27"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-RASES": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "32"
+     ],
+     "TX-ESPORTS": [
+      "26",
+      "37"
+     ],
+     "TX-CASAMENTS": [
+      "40"
+     ],
+     "TX-EQUIPAMENTS": [
+      "40"
+     ],
+     "TX-ESPECTACLES": [
+      "22"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 14 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-c40f1b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de derogació — Preu públic per la prestació del Servei d'atenció domiciliària (N.38) (BOPB 0)",
+   "data": "2023-12-04",
+   "url": "http://bop.diba.cat/anunci/3560603",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3560603",
+   "fitxer": "documents/OF-2023-c40f1b.md",
+   "pagines": 1,
+   "paraules": 369,
+   "sha256": "246c7ee28d0d81c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "derogacio",
+    "detall": "Preu públic per la prestació del Servei d'atenció domiciliària (N.38)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-86274b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 14 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2023-12-21",
+   "url": "http://bop.diba.cat/anunci/3566293",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3566293",
+   "fitxer": "documents/OF-2023-86274b.md",
+   "pagines": 127,
+   "paraules": 71195,
+   "sha256": "d449140d584274f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (127 pàgines). S'ha transcrit el que fa referència a Ullastrell (pàg. 1–127); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–127",
+   "pagines_text": 127,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-CLAVEGUERAM": [
+      "27"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-RASES": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "26",
+      "37"
+     ],
+     "TX-CASAMENTS": [
+      "40"
+     ],
+     "TX-EQUIPAMENTS": [
+      "40"
+     ],
+     "TX-ESPECTACLES": [
+      "22"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 14 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a6e7b2",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de derogació — Preu públic per la prestació del Servei d'atenció domiciliària (N.38) (BOPB 0)",
+   "data": "2024-02-08",
+   "url": "http://bop.diba.cat/anunci/3584731",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584731",
+   "fitxer": "documents/OF-2024-a6e7b2.md",
+   "pagines": 2,
+   "paraules": 491,
+   "sha256": "c628f10700a366ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "derogacio",
+    "detall": "Preu públic per la prestació del Servei d'atenció domiciliària (N.38)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-055698",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Preu públic per espectacles públics i activitats de caràcter social, juvenil i d'altres (BOPB 0)",
+   "data": "2024-03-07",
+   "url": "http://bop.diba.cat/anunci/3595132",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3595132",
+   "fitxer": "documents/OF-2024-055698.md",
+   "pagines": 4,
+   "paraules": 1499,
+   "sha256": "7e9e1a1ad5359532",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic per espectacles públics i activitats de caràcter social, juvenil i d'altres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d86393",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Preu públic per la prestació del servei d'atenció domiciliària (BOPB 0)",
+   "data": "2024-03-07",
+   "url": "http://bop.diba.cat/anunci/3595148",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3595148",
+   "fitxer": "documents/OF-2024-d86393.md",
+   "pagines": 5,
+   "paraules": 1898,
+   "sha256": "92121a92714a0c37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació del servei d'atenció domiciliària",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-14989e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — OF núm. 25, taxa per la prestació del servei de l'escola bressol (BOPB 0)",
+   "data": "2024-04-24",
+   "url": "http://bop.diba.cat/anunci/3617765",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3617765",
+   "fitxer": "documents/OF-2024-14989e.md",
+   "pagines": 1,
+   "paraules": 373,
+   "sha256": "2a080d9268a1979e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "OF núm. 25, taxa per la prestació del servei de l'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d57b8a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — OF núm. 25, taxa per la prestació del servei de l'escola bressol (BOPB 0)",
+   "data": "2024-06-20",
+   "url": "http://bop.diba.cat/anunci/3642289",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3642289",
+   "fitxer": "documents/OF-2024-d57b8a.md",
+   "pagines": 5,
+   "paraules": 1619,
+   "sha256": "7f68f4fd862a2af0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16269387",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "OF núm. 25, taxa per la prestació del servei de l'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0bec6c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-11-06",
+   "url": "http://bop.diba.cat/anunci/3853336",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3853336",
+   "fitxer": "documents/OF-2025-0bec6c.md",
+   "pagines": 2,
+   "paraules": 658,
+   "sha256": "b87a4a65f83562e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20573236",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-ESPORTS": [
+      "26",
+      "37"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-539b33",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3879234",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879234",
+   "fitxer": "documents/OF-2025-539b33.md",
+   "pagines": 93,
+   "paraules": 51465,
+   "sha256": "0707ef557081f235",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (93 pàgines). S'ha transcrit el que fa referència a Ullastrell (pàg. 1–93); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–93",
+   "pagines_text": 93,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20573236",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "37"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6a90ae",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4007157",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007157",
+   "fitxer": "documents/OF-2026-6a90ae.md",
+   "pagines": 2,
+   "paraules": 550,
+   "sha256": "d7d3457a40c7a3da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22421016",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-ESPORTS": [
+      "25",
+      "37"
+     ],
+     "TX-CASAMENTS": [
+      "40"
+     ],
+     "TX-EQUIPAMENTS": [
+      "40"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e37bcd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-12-18",
+   "url": "http://bop.diba.cat/anunci/4030040",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030040",
+   "fitxer": "documents/OF-2026-e37bcd.md",
+   "pagines": 28,
+   "paraules": 12833,
+   "sha256": "438f89b89b7d7344",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22421016",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-ESPORTS": [
+      "25",
+      "37"
+     ],
+     "TX-CASAMENTS": [
+      "40"
+     ],
+     "TX-EQUIPAMENTS": [
+      "40"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

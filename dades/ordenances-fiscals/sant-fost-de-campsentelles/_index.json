@@ -1,0 +1,446 @@
+{
+ "municipi": {
+  "ine": "08209",
+  "nom": "Sant Fost de Campsentelles",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.santfost.cat",
+  "slug_portal": "santfostdecampsentelles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santfostdecampsentelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 113,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-64d9b3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos i 1 sobre taxes (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692474",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692474",
+   "fitxer": "documents/OF-2024-64d9b3.md",
+   "pagines": 1,
+   "paraules": 409,
+   "sha256": "ab1e5def4085ba4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350380",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2927ca",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos i 1 sobre taxes (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3713957",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713957",
+   "fitxer": "documents/OF-2024-2927ca.md",
+   "pagines": 76,
+   "paraules": 34485,
+   "sha256": "6e681e356d57f7bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (76 pàgines). S'ha transcrit el que fa referència a Sant Fost de Campsentelles (pàg. 1–76); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–76",
+   "pagines_text": 76,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350380",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8de424",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 43, preu públic per la prestació del servei d'activitats d'estiu, campus i assimilats (BOPB 0)",
+   "data": "2025-02-21",
+   "url": "http://bop.diba.cat/anunci/3735914",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3735914",
+   "fitxer": "documents/OF-2025-8de424.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "dbdd5820505dd87f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350380",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 43, preu públic per la prestació del servei d'activitats d'estiu, campus i assimilats",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1bc0ec",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 43, preu públic per la prestació del servei d'activitats d'estiu, campus i assimilats (BOPB 0)",
+   "data": "2025-04-09",
+   "url": "http://bop.diba.cat/anunci/3756316",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3756316",
+   "fitxer": "documents/OF-2025-1bc0ec.md",
+   "pagines": 5,
+   "paraules": 1666,
+   "sha256": "4d27c9eeec9bc5a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350380",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 43, preu públic per la prestació del servei d'activitats d'estiu, campus i assimilats",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-211564",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 22, taxa per l'ús o gaudi de les instal·lacions i activitats esportives i OF núm. 31, preu públic, serveis esportius i activitats realitzades al Centre Esportiu Municipal Can Lladó (BOPB 0)",
+   "data": "2026-02-12",
+   "url": "http://bop.diba.cat/anunci/3898096",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3898096",
+   "fitxer": "documents/OF-2026-211564.md",
+   "pagines": 1,
+   "paraules": 368,
+   "sha256": "fd27de68c37f0951",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21078157",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per l'ús o gaudi de les instal·lacions i activitats esportives i OF núm. 31, preu públic, serveis esportius i activitats realitzades al Centre Esportiu Municipal Can Lladó",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-594bb1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 22, taxa per l'ús i gaudi de les instal·lacions i activitats esportives i OF núm. 31, preu públic, serveis esportius i activitats realitzades al Centre Esportiu Municipal Can Lladó (BOPB 0)",
+   "data": "2026-03-31",
+   "url": "http://bop.diba.cat/anunci/3918204",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3918204",
+   "fitxer": "documents/OF-2026-594bb1.md",
+   "pagines": 18,
+   "paraules": 5558,
+   "sha256": "46f8e3101962ac87",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21078157",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per l'ús i gaudi de les instal·lacions i activitats esportives i OF núm. 31, preu públic, serveis esportius i activitats realitzades al Centre Esportiu Municipal Can Lladó",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-595ff8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 16, taxa per l'expedició de documents administratius (BOPB 0)",
+   "data": "2026-11-19",
+   "url": "http://bop.diba.cat/anunci/4017823",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4017823",
+   "fitxer": "documents/OF-2026-595ff8.md",
+   "pagines": 1,
+   "paraules": 330,
+   "sha256": "93e6b33abf78e748",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21078157",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d9d733",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4005694",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005694",
+   "fitxer": "documents/OF-2026-d9d733.md",
+   "pagines": 2,
+   "paraules": 495,
+   "sha256": "51bc9528b11e95aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22372197",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eea666",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-10",
+   "url": "http://bop.diba.cat/anunci/4026531",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4026531",
+   "fitxer": "documents/OF-2026-eea666.md",
+   "pagines": 46,
+   "paraules": 3865,
+   "sha256": "d96090d370ba5fc4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Sant Fost de Campsentelles (pàg. 32–33, 38–39, 43–46); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "32–33, 38–39, 43–46",
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22372197",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
