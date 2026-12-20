@@ -1,0 +1,338 @@
+{
+ "municipi": {
+  "ine": "43902",
+  "nom": "Sant Jaume d'Enveja",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "https://www.santjaume.cat",
+  "slug_portal": "santjaumedenveja"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santjaumedenveja/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 20,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-3c4df0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 12, taxa per llicències urbanístiques (BOPT 0)",
+   "data": "2025-04-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/286138",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/286138",
+   "fitxer": "documents/OF-2025-3c4df0.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "c66c6bc21c3b07e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19261957",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 12, taxa per llicències urbanístiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ea6c88",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 12, taxa per llicències urbanístiques (BOPT 0)",
+   "data": "2025-06-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346507",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346507",
+   "fitxer": "documents/OF-2025-ea6c88.md",
+   "pagines": 4,
+   "paraules": 1934,
+   "sha256": "a96dd14f43379d57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19261957",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 12, taxa per llicències urbanístiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-649652",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 16, taxa del servei de recollida i tractament d'escombraries (BOPT 0)",
+   "data": "2025-08-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349017",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349017",
+   "fitxer": "documents/OF-2025-649652.md",
+   "pagines": 1,
+   "paraules": 347,
+   "sha256": "3790d6907439e476",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19261957",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa del servei de recollida i tractament d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ef60f9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic pel servei de recàrrega semiràpida de vehicles elèctrics en estacions públiques (BOPT 0)",
+   "data": "2025-08-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349018",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349018",
+   "fitxer": "documents/OF-2025-ef60f9.md",
+   "pagines": 2,
+   "paraules": 844,
+   "sha256": "286fba4515ef9636",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19261957",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic pel servei de recàrrega semiràpida de vehicles elèctrics en estacions públiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-550d2c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Exposició al públic — Preu públic pel servei esportiu de les pistes de pàdel (BOPT 0)",
+   "data": "2025-08-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349536",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349536",
+   "fitxer": "documents/OF-2025-550d2c.md",
+   "pagines": 2,
+   "paraules": 404,
+   "sha256": "34ec73652ccf9194",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19261957",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "exposicio",
+    "detall": "Preu públic pel servei esportiu de les pistes de pàdel",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9fc32d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 16, taxa del servei de recollida i tractament d'escombraries (BOPT 0)",
+   "data": "2025-10-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350678",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350678",
+   "fitxer": "documents/OF-2025-9fc32d.md",
+   "pagines": 3,
+   "paraules": 1302,
+   "sha256": "cc7fe0d6f5adb63c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19261957",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa del servei de recollida i tractament d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-95a817",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preu públic pel lloguer de taules, cadires i carpes (BOPT 0)",
+   "data": "2026-03-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/357206",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357206",
+   "fitxer": "documents/OF-2026-95a817.md",
+   "pagines": 3,
+   "paraules": 712,
+   "sha256": "62c68a335c7ec65f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21238357",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preu públic pel lloguer de taules, cadires i carpes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d98aec",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic pel lloguer de taules, cadires i carpes (BOPT 0)",
+   "data": "2026-04-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358588",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358588",
+   "fitxer": "documents/OF-2026-d98aec.md",
+   "pagines": 4,
+   "paraules": 870,
+   "sha256": "a488f3464a022698",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21238357",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic pel lloguer de taules, cadires i carpes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
