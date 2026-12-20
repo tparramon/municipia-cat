@@ -1,0 +1,114 @@
+{
+ "municipi": {
+  "ine": "25139",
+  "nom": "Montellà i Martinet",
+  "comarca": "Cerdanya",
+  "provincia": "Lleida",
+  "web": "https://www.montellamartinet.cat",
+  "slug_portal": "montellaimartinet"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/montellaimartinet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2026
+  ],
+  "pagines": 9,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-778d44",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 9, taxa per prestació del servei de gestió de residus municipals (BOPL 202)",
+   "data": "2025-10-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/202/202520208607.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/202/202520208607.pdf",
+   "fitxer": "documents/OF-2025-778d44.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "9b6fc230b0905000",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20484211",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 9, taxa per prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 202
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fe738e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per prestació del servei de gestió de residus municipals (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010749.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010749.pdf",
+   "fitxer": "documents/OF-2025-fe738e.md",
+   "pagines": 8,
+   "paraules": 3076,
+   "sha256": "a279d3da36e247ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20484211",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  }
+ ]
+}

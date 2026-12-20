@@ -1,0 +1,394 @@
+{
+ "municipi": {
+  "ine": "25073",
+  "nom": "Cervià de les Garrigues",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.cerviadelesgarrigues.cat",
+  "slug_portal": "cerviadelesgarrigues"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/cerviadelesgarrigues/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 12,
+  "publicacions": 10,
+  "publicacions_text": 10,
+  "amb_text": 10
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-a9d0e0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per recollida d'escombraries (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010776.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010776.pdf",
+   "fitxer": "documents/OF-2024-a9d0e0.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "7077de9babec377e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18676043",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9c9317",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la prestació del servei de piscina (BOPL 93)",
+   "data": "2025-05-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/93/20259303963.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/93/20259303963.pdf",
+   "fitxer": "documents/OF-2025-9c9317.md",
+   "pagines": 1,
+   "paraules": 294,
+   "sha256": "a55fdec7dd4897d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18676043",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de piscina",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 93
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c59bae",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa dels serveis de piscina, pista poliesportiva i cinema (BOPL 128)",
+   "data": "2025-07-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/128/202512805666.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/128/202512805666.pdf",
+   "fitxer": "documents/OF-2025-c59bae.md",
+   "pagines": 1,
+   "paraules": 356,
+   "sha256": "b8001d574000a36f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18676043",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa dels serveis de piscina, pista poliesportiva i cinema",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 128
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9924f7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per recollida d'escombraries (BOPL 144)",
+   "data": "2025-07-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/144/202514406314.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/144/202514406314.pdf",
+   "fitxer": "documents/OF-2025-9924f7.md",
+   "pagines": 2,
+   "paraules": 695,
+   "sha256": "5b2c527ae4b377be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18676043",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 144
+    }
+   }
+  },
+  {
+   "id": "OF-2025-babba2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per la recollida d'escombraries (BOPL 209)",
+   "data": "2025-11-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908785.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908785.pdf",
+   "fitxer": "documents/OF-2025-babba2.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "d57bad9b3bc67b5a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559871",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6f0bc3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per la recollida d'escombraries (BOPL 243)",
+   "data": "2025-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010430.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010430.pdf",
+   "fitxer": "documents/OF-2025-6f0bc3.md",
+   "pagines": 1,
+   "paraules": 345,
+   "sha256": "1ea2154647d53884",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559871",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2025-adf443",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per subministrament d'aigua potable (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010570.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010570.pdf",
+   "fitxer": "documents/OF-2025-adf443.md",
+   "pagines": 1,
+   "paraules": 297,
+   "sha256": "35379356cc756257",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559871",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4094ff",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per subministrament d'aigua potable (BOPL 41)",
+   "data": "2026-03-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/41/20264101462.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/41/20264101462.pdf",
+   "fitxer": "documents/OF-2026-4094ff.md",
+   "pagines": 2,
+   "paraules": 483,
+   "sha256": "283ce1bc12729e31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559871",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3e1280",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa dels serveis de piscina, pista poliesportiva i cinema (BOPL 94)",
+   "data": "2026-05-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/94/20269403904.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/94/20269403904.pdf",
+   "fitxer": "documents/OF-2026-3e1280.md",
+   "pagines": 1,
+   "paraules": 294,
+   "sha256": "ab40a407344824be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559871",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa dels serveis de piscina, pista poliesportiva i cinema",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 94
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7f20fb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa dels serveis de piscina, pista poliesportiva i cinema (BOPL 131)",
+   "data": "2026-07-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/131/202613105886.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/131/202613105886.pdf",
+   "fitxer": "documents/OF-2026-7f20fb.md",
+   "pagines": 1,
+   "paraules": 331,
+   "sha256": "fda09d5f2d9f299e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559871",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa dels serveis de piscina, pista poliesportiva i cinema",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 131
+    }
+   }
+  }
+ ]
+}

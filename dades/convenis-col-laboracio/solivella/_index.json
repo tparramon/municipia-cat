@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "43147",
+  "nom": "Solivella",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://solivella.cat",
+  "slug_portal": "solivella"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/solivella/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2022-670953",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Solivella.",
+   "data": "2022-09-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3950/2022_11_3950_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3950/2022_11_3950_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 4541,
+   "sha256": "ac703b2bd3378f81",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
