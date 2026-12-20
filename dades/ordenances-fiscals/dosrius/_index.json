@@ -1,0 +1,1008 @@
+{
+ "municipi": {
+  "ine": "08075",
+  "nom": "Dosrius",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.dosrius.cat",
+  "slug_portal": "dosrius"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/dosrius/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 211,
+  "publicacions": 18,
+  "publicacions_text": 18,
+  "amb_text": 18
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-0beff6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-08",
+   "url": "http://bop.diba.cat/anunci/3694422",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694422",
+   "fitxer": "documents/OF-2024-0beff6.md",
+   "pagines": 2,
+   "paraules": 806,
+   "sha256": "8782e1f6a2d3321b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "11",
+      "27"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-bf0ee4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715611",
+   "fitxer": "documents/OF-2024-bf0ee4.md",
+   "pagines": 157,
+   "paraules": 27601,
+   "sha256": "19937f6df3e2c6ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (157 pàgines). S'ha transcrit el que fa referència a Dosrius (pàg. 1–2, 39–40, 52–53, 55–56, 60–61, 67–68, 88–89, 96–97, 99–101, 104–106, 108–109, 111–112, 117–118, 120–121, 124–125, 128–132, 134–141, 143–144, 147–157); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 39–40, 52–53, 55–56, 60–61, 67–68, 88–89, 96–97, 99–101, 104–106, 108–109, 111–112, 117–118, 120–121, 124–125, 128–132, 134–141, 143–144, 147–157",
+   "pagines_text": 58,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "11",
+      "27"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "16",
+      "26"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "22"
+     ],
+     "TX-AUTOTAXI": [
+      "21"
+     ],
+     "TX-ANIMALS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-845a9b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 4, de l'impost sobre l'increment de valor de terrenys de naturalesa urbana i OF núm. 27, de la taxa per l'adquisició de material porta a porta, i l'expedició de duplicats de targetes d'obertura de les àrees d'aportació de residus (BOPB 0)",
+   "data": "2025-02-28",
+   "url": "http://bop.diba.cat/anunci/3738587",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3738587",
+   "fitxer": "documents/OF-2025-845a9b.md",
+   "pagines": 14,
+   "paraules": 7911,
+   "sha256": "25cb1894fcd8d52d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, de l'impost sobre l'increment de valor de terrenys de naturalesa urbana i OF núm. 27, de la taxa per l'adquisició de material porta a porta, i l'expedició de duplicats de targetes d'obertura de les àrees d'aportació de residus",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-31d732",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 27/12/2025 - OF núm. 11, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2025-03-27",
+   "url": "http://bop.diba.cat/anunci/3749208",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3749208",
+   "fitxer": "documents/OF-2025-31d732.md",
+   "pagines": 7,
+   "paraules": 3510,
+   "sha256": "bd24580c4c1871dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 27/12/2025 — OF núm. 11, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1211dc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa per llicències o la comprovació d'actes o actuacions comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2025-04-11",
+   "url": "http://bop.diba.cat/anunci/3756739",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3756739",
+   "fitxer": "documents/OF-2025-1211dc.md",
+   "pagines": 5,
+   "paraules": 2690,
+   "sha256": "cd6c4e86d3054a41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per llicències o la comprovació d'actes o actuacions comunicades en matèria d'urbanisme",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e0a566",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 4, de l'impost sobre l'increment de valor de terrenys de naturalesa urbana i OF núm. 27, de la taxa per l'adquisició de material porta a porta, i l'expedició de duplicats de targetes d'obertura de les àrees d'aportació de residus (BOPB 0)",
+   "data": "2025-04-15",
+   "url": "http://bop.diba.cat/anunci/3756741",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3756741",
+   "fitxer": "documents/OF-2025-e0a566.md",
+   "pagines": 14,
+   "paraules": 7663,
+   "sha256": "9b1d715cb7a16a60",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, de l'impost sobre l'increment de valor de terrenys de naturalesa urbana i OF núm. 27, de la taxa per l'adquisició de material porta a porta, i l'expedició de duplicats de targetes d'obertura de les àrees d'aportació de residus",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-badebd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2025-05-16",
+   "url": "http://bop.diba.cat/anunci/3770598",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3770598",
+   "fitxer": "documents/OF-2025-badebd.md",
+   "pagines": 7,
+   "paraules": 3620,
+   "sha256": "c253850b98e0779f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a2a9e7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa per llicències o la comprovació d'actes o actuacions comunicades en matèria d'urbanisme (BOPB 0)",
+   "data": "2025-05-28",
+   "url": "http://bop.diba.cat/anunci/3775437",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3775437",
+   "fitxer": "documents/OF-2025-a2a9e7.md",
+   "pagines": 5,
+   "paraules": 2775,
+   "sha256": "f8f3ffd90a723de9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375061",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per llicències o la comprovació d'actes o actuacions comunicades en matèria d'urbanisme",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4dd216",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes, 1 preu públic i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-29",
+   "url": "http://bop.diba.cat/anunci/3844742",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3844742",
+   "fitxer": "documents/OF-2025-4dd216.md",
+   "pagines": 2,
+   "paraules": 572,
+   "sha256": "e859719228455299",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 3 sobre taxes, 1 preu públic i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ae671b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 4 ordenances fiscals sobre impostos, 3 sobre taxes, 1 preu públic i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3880999",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880999",
+   "fitxer": "documents/OF-2025-ae671b.md",
+   "pagines": 160,
+   "paraules": 27497,
+   "sha256": "ac2b60b15f6335aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (160 pàgines). S'ha transcrit el que fa referència a Dosrius (pàg. 1, 38–39, 52–55, 59–60, 67–68, 88–89, 96–97, 99–101, 104–106, 109–110, 112–113, 117–118, 120–123, 126–127, 131–143, 145–146, 149–160); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 38–39, 52–55, 59–60, 67–68, 88–89, 96–97, 99–101, 104–106, 109–110, 112–113, 117–118, 120–123, 126–127, 131–143, 145–146, 149–160",
+   "pagines_text": 60,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "OGGIR": [
+      "23"
+     ],
+     "TX-RESIDUS": [
+      "11",
+      "27"
+     ],
+     "TX-CLAVEGUERAM": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "16",
+      "26"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ],
+     "TX-AUTOTAXI": [
+      "21"
+     ],
+     "TX-ANIMALS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ],
+     "TX-ESPECTACLES": [
+      "17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "4 ordenances fiscals sobre impostos, 3 sobre taxes, 1 preu públic i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0940dc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPB 0)",
+   "data": "2026-02-23",
+   "url": "http://bop.diba.cat/anunci/3901710",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3901710",
+   "fitxer": "documents/OF-2026-0940dc.md",
+   "pagines": 14,
+   "paraules": 7232,
+   "sha256": "2f3e8a33baae941b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4c7487",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPB 0)",
+   "data": "2026-04-14",
+   "url": "http://bop.diba.cat/anunci/3925454",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3925454",
+   "fitxer": "documents/OF-2026-4c7487.md",
+   "pagines": 12,
+   "paraules": 7041,
+   "sha256": "031aaa70d86bb277",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-00761b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preu públic per l'organització de cursos, tallers i seminaris organitzats per l'ajuntament (BOPB 0)",
+   "data": "2026-05-06",
+   "url": "http://bop.diba.cat/anunci/3937153",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3937153",
+   "fitxer": "documents/OF-2026-00761b.md",
+   "pagines": 1,
+   "paraules": 192,
+   "sha256": "f905cbd44d2b984e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preu públic per l'organització de cursos, tallers i seminaris organitzats per l'ajuntament",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8ba96e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per l'organització de cursos, tallers i seminaris organitzats per l'ajuntament (BOPB 0)",
+   "data": "2026-06-25",
+   "url": "http://bop.diba.cat/anunci/3960533",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3960533",
+   "fitxer": "documents/OF-2026-8ba96e.md",
+   "pagines": 2,
+   "paraules": 802,
+   "sha256": "4cb7314a02b3558c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'organització de cursos, tallers i seminaris organitzats per l'ajuntament",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-227032",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les activitats de bar, reserva de taules, llotges i venda de pendons en el marc de la cultura i les festes majors (BOPB 0)",
+   "data": "2026-06-25",
+   "url": "http://bop.diba.cat/anunci/3960529",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3960529",
+   "fitxer": "documents/OF-2026-227032.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "5c604cfd81f20c31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per les activitats de bar, reserva de taules, llotges i venda de pendons en el marc de la cultura i les festes majors",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2bdfe1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per activitats de bar, reserva de taules, llotges i venda de pendons, en el marc de la cultura i les festes majors (BOPB 0)",
+   "data": "2026-08-14",
+   "url": "http://bop.diba.cat/anunci/3982169",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3982169",
+   "fitxer": "documents/OF-2026-2bdfe1.md",
+   "pagines": 3,
+   "paraules": 1089,
+   "sha256": "d94f50571e21d824",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515586",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per activitats de bar, reserva de taules, llotges i venda de pendons, en el marc de la cultura i les festes majors",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fa1638",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-10-30",
+   "url": "http://bop.diba.cat/anunci/4008558",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008558",
+   "fitxer": "documents/OF-2026-fa1638.md",
+   "pagines": 2,
+   "paraules": 620,
+   "sha256": "53be3232c93b51ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22413495",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-AUTOTAXI": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-33750e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Modificació — 4 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-12-15",
+   "url": "http://bop.diba.cat/anunci/4028404",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028404",
+   "fitxer": "documents/OF-2026-33750e.md",
+   "pagines": 2,
+   "paraules": 694,
+   "sha256": "f0dd315f5eee09ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22413495",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "resum",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7",
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-AUTOTAXI": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
