@@ -1,0 +1,224 @@
+{
+ "municipi": {
+  "ine": "17075",
+  "nom": "Garrigàs",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://ajuntamentdegarrigas.cat",
+  "slug_portal": "garrigas"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/garrigas/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 1,
+  "publicacions": 5,
+  "publicacions_text": 1,
+  "amb_text": 1
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-27a738",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, impost sobre béns immobles i OF núm. 12, impost sobre construccions, instal·lacions i obres (BOPG 210)",
+   "data": "2024-10-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009475.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009475.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009475.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "9"
+     ],
+     "ICIO": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, impost sobre béns immobles i OF núm. 12, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f7a6b1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, impost sobre béns immobles i OF núm. 12, impost sobre construccions, instal·lacions i obres (BOPG 243)",
+   "data": "2024-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011252.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011252.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011252.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "9"
+     ],
+     "ICIO": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, impost sobre béns immobles i OF núm. 12, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4a2e8b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 19/12/2024 (BOPG 246)",
+   "data": "2024-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011471.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011471.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 19/12/2024",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a395ed",
+   "titol": "Ordenança de la tinença responsable d'animals de companyia — Aprovació inicial (DOGC 9771)",
+   "data": "2026-10-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056620&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056620&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-a395ed.md",
+   "pagines": 1,
+   "paraules": 316,
+   "sha256": "6bc2aaa3ddd57f32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315971",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9771
+    }
+   }
+  },
+  {
+   "id": "OF-2026-602b73",
+   "titol": "Ordenança de la tinença responsable d'animals de companyia — Aprovació inicial (BOPG 205)",
+   "data": "2026-10-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/205/202620509067.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/205/202620509067.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/205/202620509067.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 205
+    }
+   }
+  }
+ ]
+}
