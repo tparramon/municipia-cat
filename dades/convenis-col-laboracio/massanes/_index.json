@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 62,
+  "pagines": 81,
   "ocr": 0,
-  "pendents": 18
+  "pendents": 16
  },
- "pendents": 18,
+ "pendents": 16,
  "documents": [
   {
    "id": "CVL-2025-57d8ee",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-4e03f8",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de la Selva i l'Ajuntament de Massanes per a la realització del segon i tercer bloc d'actuacions dins el marc del Programa 'Temps per cures' a la comarca de la Selva. Any 2023 i 2024.",
+   "data": "2023-08-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2782/2023_11_2782_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2782/2023_11_2782_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 0,
+   "sha256": "7f3ad6aae709d044",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-ac3504",
+   "titol": "Addenda al conveni marc entre el Consell Comarcal de la Selva i l'Ajuntament de Massanes per a la prestació de serveis socials bàsics i especialitzats, i altres programes relatius al Benestar Social i Polítiques d'Igualtat al municipi de Massanes per a l'any 2023.",
+   "data": "2023-06-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3559/2023_11_3559_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3559/2023_11_3559_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "77272cb68008948b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
