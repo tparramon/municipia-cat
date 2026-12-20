@@ -12,7 +12,13 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/santquirzesafaja/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/santquirzesafaja/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "239",
+   "nom": "SANT QUIRZE SAFAJA",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2024
+  }
  },
  "revisat": "2026-12-20",
  "resum": {
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 16,
-  "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "pagines": 127,
+  "publicacions": 16,
+  "publicacions_text": 16,
+  "amb_text": 16
  },
  "exercicis": [
   2025,
@@ -224,7 +230,9 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "IVTM"
+     "IAE",
+     "IVTM",
+     "ICIO"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -234,8 +242,14 @@
      "IBI": [
       "1"
      ],
+     "IAE": [
+      "2"
+     ],
      "IVTM": [
       "3"
+     ],
+     "ICIO": [
+      "5"
      ]
     },
     "exercici": 2027,
@@ -246,6 +260,433 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-c0ac03",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-c0ac03.md",
+   "pagines": 51,
+   "paraules": 25440,
+   "sha256": "c0ac03c31bb42700",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 51,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-10c043",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-10c043.md",
+   "pagines": 7,
+   "paraules": 4396,
+   "sha256": "10c04357ac3cff6e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-10d460",
+   "titol": "Impost sobre construccions, instal·lacions i obres — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-10d460.md",
+   "pagines": 8,
+   "paraules": 4553,
+   "sha256": "10d460b099033b99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-87aa99",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-87aa99.md",
+   "pagines": 16,
+   "paraules": 7836,
+   "sha256": "87aa99894eff61e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-167edc",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-167edc.md",
+   "pagines": 8,
+   "paraules": 3725,
+   "sha256": "167edcf74c8ad52d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-c560f3",
+   "titol": "Taxa per servei de clavegueram — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-c560f3.md",
+   "pagines": 4,
+   "paraules": 1898,
+   "sha256": "c560f36aff8d391a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-CLAVEGUERAM": [
+      "27"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-f16fcd",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-f16fcd.md",
+   "pagines": 4,
+   "paraules": 1421,
+   "sha256": "f16fcde8c5840ccc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-25b923",
+   "titol": "Taxa servei intervenció en les activitats i instal.lacions — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-25b923.md",
+   "pagines": 4,
+   "paraules": 2206,
+   "sha256": "25b9234403c18215",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-3566df",
+   "titol": "Preu públic manteniment franja exterior — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-3566df.md",
+   "pagines": 2,
+   "paraules": 1295,
+   "sha256": "3566df08f99e30f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "41"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-9b71da",
+   "titol": "Taxa ocupació via pública. taules i cadires — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-9b71da.md",
+   "pagines": 3,
+   "paraules": 1411,
+   "sha256": "9b71da5ef94d1cec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ]
+    },
+    "exercici": 2024
+   }
+  },
+  {
+   "id": "OF-ORGT-2024-308448",
+   "titol": "Taxa ocupació terrenys ús públic amb mercaderies i altres — Ordenances fiscals 2024",
+   "data": "2024-01-01",
+   "any": 2024,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2024-308448.md",
+   "pagines": 4,
+   "paraules": 1723,
+   "sha256": "308448d1e93d5c66",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "239",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "exercici": 2024
    }
   }
  ]

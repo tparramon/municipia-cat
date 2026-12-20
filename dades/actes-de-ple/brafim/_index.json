@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
+  "total": 11,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 243,
+  "pagines": 293,
   "ocr": 0,
-  "pendents": 112
+  "pendents": 111
  },
- "pendents": 112,
+ "pendents": 111,
  "documents": [
   {
    "id": "AP-2026-18910c",
@@ -215,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 49,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-c19c67",
+   "titol": "Acta del Ple ordinària del 3 de setembre de 2024",
+   "data": "2024-09-03",
+   "url": "https://media.seu-e.cat/acteca/4303470005/2024/60768c02-7064-497e-aa64-b88fc7f40fcf/Ple%202024.09.03%20O.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4303470005/2024/60768c02-7064-497e-aa64-b88fc7f40fcf/Ple%202024.09.03%20O.pdf",
+   "fitxer": "documents/AP-2024-c19c67.md",
+   "pagines": 50,
+   "paraules": 24213,
+   "sha256": "51410f5f89dd5121",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 50,
    "motor": "3",
    "fitxa": null
   }
