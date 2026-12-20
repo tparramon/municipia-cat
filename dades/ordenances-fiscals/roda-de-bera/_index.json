@@ -1,0 +1,371 @@
+{
+ "municipi": {
+  "ine": "43131",
+  "nom": "Roda de Berà",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "http://www.rodadebera.cat",
+  "slug_portal": "rodadebera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/rodadebera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 24,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-4cfe5e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 6 sobre taxes (BOPT 0)",
+   "data": "2024-11-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09985&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09985&v=i",
+   "fitxer": "documents/OF-2024-4cfe5e.md",
+   "pagines": 1,
+   "paraules": 358,
+   "sha256": "860a9b817fbc72c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356379",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-86331c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 6 sobre taxes (BOPT 0)",
+   "data": "2024-12-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=12062&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=12062&v=i",
+   "fitxer": "documents/OF-2024-86331c.md",
+   "pagines": 6,
+   "paraules": 1772,
+   "sha256": "4912a488c2e01d44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356379",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9102b3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 33, taxa per estacionament de vehicles de tracció mecànica a la via pública en determinades zones (BOPT 0)",
+   "data": "2025-05-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345554",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345554",
+   "fitxer": "documents/OF-2025-9102b3.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "c5141702ebde5b39",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356379",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "33"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 33, taxa per estacionament de vehicles de tracció mecànica a la via pública en determinades zones",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2dbcf2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 33, taxa per estacionament de vehicles de tracció mecànica a la via pública en determinades zones (BOPT 0)",
+   "data": "2025-06-19",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347345",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347345",
+   "fitxer": "documents/OF-2025-2dbcf2.md",
+   "pagines": 2,
+   "paraules": 1038,
+   "sha256": "f1948a92aab234c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356379",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "33"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 33, taxa per estacionament de vehicles de tracció mecànica a la via pública en determinades zones",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e21e05",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 6 sobre taxes i preus públics (BOPT 0)",
+   "data": "2025-11-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352374",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352374",
+   "fitxer": "documents/OF-2025-e21e05.md",
+   "pagines": 1,
+   "paraules": 370,
+   "sha256": "b9bf648cb5200f8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559687",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-RASES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 6 sobre taxes i preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0006b0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 6 sobre taxes i preus públics (BOPT 0)",
+   "data": "2025-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354439",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354439",
+   "fitxer": "documents/OF-2025-0006b0.md",
+   "pagines": 12,
+   "paraules": 5206,
+   "sha256": "66bfa7c6ab6c914b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559687",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 6 sobre taxes i preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f69b26",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i 1 sobre preu públic (BOPT 0)",
+   "data": "2026-12-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367120",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367120",
+   "fitxer": "documents/OF-2026-f69b26.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "e3c6a6ea89f06414",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22589253",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i 1 sobre preu públic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

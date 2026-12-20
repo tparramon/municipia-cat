@@ -1,0 +1,313 @@
+{
+ "municipi": {
+  "ine": "08091",
+  "nom": "Gelida",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.gelida.cat",
+  "slug_portal": "gelida"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/gelida/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 117,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-5fbb11",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-07",
+   "url": "http://bop.diba.cat/anunci/3694611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694611",
+   "fitxer": "documents/OF-2024-5fbb11.md",
+   "pagines": 1,
+   "paraules": 361,
+   "sha256": "6deb97678aeb1f20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18372082",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4a568f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3716786",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716786",
+   "fitxer": "documents/OF-2024-4a568f.md",
+   "pagines": 68,
+   "paraules": 34294,
+   "sha256": "bc90acdec383223a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (68 pàgines). S'ha transcrit el que fa referència a Gelida (pàg. 1–68); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–68",
+   "pagines_text": 68,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18372082",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-245a2e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 31, general dels preus públics (BOPB 0)",
+   "data": "2025-05-15",
+   "url": "http://bop.diba.cat/anunci/3770033",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3770033",
+   "fitxer": "documents/OF-2025-245a2e.md",
+   "pagines": 4,
+   "paraules": 1578,
+   "sha256": "ac99871d568b36fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18372082",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 31, general dels preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e8d574",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2025-11-03",
+   "url": "http://bop.diba.cat/anunci/3849434",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849434",
+   "fitxer": "documents/OF-2025-e8d574.md",
+   "pagines": 1,
+   "paraules": 406,
+   "sha256": "0e9dd4413d0abddc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557716",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-91b8f1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3882080",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882080",
+   "fitxer": "documents/OF-2025-91b8f1.md",
+   "pagines": 36,
+   "paraules": 14661,
+   "sha256": "0aa2f59ae16e5401",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (36 pàgines). S'ha transcrit el que fa referència a Gelida (pàg. 1–36); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–36",
+   "pagines_text": 36,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557716",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-83ea0c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-11-06",
+   "url": "http://bop.diba.cat/anunci/4011880",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011880",
+   "fitxer": "documents/OF-2026-83ea0c.md",
+   "pagines": 7,
+   "paraules": 2905,
+   "sha256": "2a691c1479d4f28a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453059",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-TAULES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-TAULES": [
+      "18"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1261 @@
+{
+ "municipi": {
+  "ine": "25110",
+  "nom": "Guissona",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://www.guissona.cat",
+  "slug_portal": "guissona"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/guissona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2026
+  ],
+  "pagines": 107,
+  "publicacions": 30,
+  "publicacions_text": 30,
+  "amb_text": 30
+ },
+ "exercicis": [
+  2024,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-4c0087",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 17, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrers i ambulants i rodatge cinematogràfic (BOPL 202)",
+   "data": "2023-10-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/202/202320208764.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/202/202320208764.pdf",
+   "fitxer": "documents/OF-2023-4c0087.md",
+   "pagines": 2,
+   "paraules": 524,
+   "sha256": "5aac05e3a78c41c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "17"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrers i ambulants i rodatge cinematogràfic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 202
+    }
+   }
+  },
+  {
+   "id": "OF-2023-340aba",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPL 215)",
+   "data": "2023-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/215/202321509334.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/215/202321509334.pdf",
+   "fitxer": "documents/OF-2023-340aba.md",
+   "pagines": 2,
+   "paraules": 613,
+   "sha256": "bbbb14e4c055402a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
+  },
+  {
+   "id": "OF-2023-094b7d",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 17, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrers i ambulants i rodatge cinematogràfic (BOPL 234)",
+   "data": "2023-12-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/234/2023234010204.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/234/2023234010204.pdf",
+   "fitxer": "documents/OF-2023-094b7d.md",
+   "pagines": 2,
+   "paraules": 674,
+   "sha256": "8558a604a64c5a10",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "17"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrers i ambulants i rodatge cinematogràfic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 234
+    }
+   }
+  },
+  {
+   "id": "OF-2023-35d115",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPL 248)",
+   "data": "2023-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248111112.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248111112.pdf",
+   "fitxer": "documents/OF-2023-35d115.md",
+   "pagines": 2,
+   "paraules": 806,
+   "sha256": "8d37e796b1f8a54a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2024-98cac9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — OF núm. 37, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPL 59)",
+   "data": "2024-03-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902335.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902335.pdf",
+   "fitxer": "documents/OF-2024-98cac9.md",
+   "pagines": 1,
+   "paraules": 349,
+   "sha256": "df3216f77f35395e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "37"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "OF núm. 37, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 59
+    }
+   }
+  },
+  {
+   "id": "OF-2024-cecfe7",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 31, llicències urbanístiques, article 6 (BOPL 59)",
+   "data": "2024-03-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902333.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902333.pdf",
+   "fitxer": "documents/OF-2024-cecfe7.md",
+   "pagines": 1,
+   "paraules": 348,
+   "sha256": "cdc74729acc13f37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "31"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 31, llicències urbanístiques, article 6",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 59
+    }
+   }
+  },
+  {
+   "id": "OF-2024-73d421",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 36, taxa per l'ús dels espais municipals a l'Ateneu, annex (BOPL 59)",
+   "data": "2024-03-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902334.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902334.pdf",
+   "fitxer": "documents/OF-2024-73d421.md",
+   "pagines": 3,
+   "paraules": 988,
+   "sha256": "16a8d1be8c8458f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "36"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per l'ús dels espais municipals a l'Ateneu, annex",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 59
+    }
+   }
+  },
+  {
+   "id": "OF-2024-22c65d",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres, article 4 (BOPL 59)",
+   "data": "2024-03-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902330.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902330.pdf",
+   "fitxer": "documents/OF-2024-22c65d.md",
+   "pagines": 1,
+   "paraules": 364,
+   "sha256": "2c81cfcf07eda5e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre construccions, instal·lacions i obres, article 4",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 59
+    }
+   }
+  },
+  {
+   "id": "OF-2024-871881",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 4, impost de sobre l'increment de valor dels terrenys de naturalesa urbana, article 6 (BOPL 70)",
+   "data": "2024-04-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/70/20247002866.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/70/20247002866.pdf",
+   "fitxer": "documents/OF-2024-871881.md",
+   "pagines": 2,
+   "paraules": 543,
+   "sha256": "f20c91582e6c6f38",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost de sobre l'increment de valor dels terrenys de naturalesa urbana, article 6",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 70
+    }
+   }
+  },
+  {
+   "id": "OF-2024-fc995e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres, article 4 (BOPL 94)",
+   "data": "2024-05-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/94/20249403951.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/94/20249403951.pdf",
+   "fitxer": "documents/OF-2024-fc995e.md",
+   "pagines": 2,
+   "paraules": 538,
+   "sha256": "c779c3cc75106cd1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre construccions, instal·lacions i obres, article 4",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 94
+    }
+   }
+  },
+  {
+   "id": "OF-2024-431bc5",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 31, llicències urbanístiques, article 6 (BOPL 94)",
+   "data": "2024-05-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/94/20249403952.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/94/20249403952.pdf",
+   "fitxer": "documents/OF-2024-431bc5.md",
+   "pagines": 2,
+   "paraules": 526,
+   "sha256": "5d873f6e87fb413a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "31"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, llicències urbanístiques, article 6",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 94
+    }
+   }
+  },
+  {
+   "id": "OF-2024-17435a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 36, taxa per l'ús dels espais municipals a l'Ateneu, annex (BOPL 94)",
+   "data": "2024-05-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/94/20249403953.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/94/20249403953.pdf",
+   "fitxer": "documents/OF-2024-17435a.md",
+   "pagines": 3,
+   "paraules": 1143,
+   "sha256": "64c4b30bbb538b57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "36"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per l'ús dels espais municipals a l'Ateneu, annex",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 94
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f58baf",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — OF núm. 37, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPL 95)",
+   "data": "2024-05-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/95/20249503966.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/95/20249503966.pdf",
+   "fitxer": "documents/OF-2024-f58baf.md",
+   "pagines": 5,
+   "paraules": 1727,
+   "sha256": "8391ea75779de6be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "37"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "OF núm. 37, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 95
+    }
+   }
+  },
+  {
+   "id": "OF-2024-da597e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 4, impost de sobre l'increment de valor dels terrenys de naturalesa urbana, article 6 (BOPL 112)",
+   "data": "2024-06-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/112/202411204747.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/112/202411204747.pdf",
+   "fitxer": "documents/OF-2024-da597e.md",
+   "pagines": 2,
+   "paraules": 724,
+   "sha256": "7046252f6b26d728",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost de sobre l'increment de valor dels terrenys de naturalesa urbana, article 6",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 112
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2d90d1",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPL 118)",
+   "data": "2024-06-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/118/202411805012.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/118/202411805012.pdf",
+   "fitxer": "documents/OF-2024-2d90d1.md",
+   "pagines": 2,
+   "paraules": 496,
+   "sha256": "ae6f75721994e10a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 118
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5cf56e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPL 155)",
+   "data": "2024-08-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/155/202415506700.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/155/202415506700.pdf",
+   "fitxer": "documents/OF-2024-5cf56e.md",
+   "pagines": 2,
+   "paraules": 675,
+   "sha256": "a0d34c2dc0e4251f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16222221",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 155
+    }
+   }
+  },
+  {
+   "id": "OF-2025-965db6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de derogació — OF núm. 14, taxa per l'obertura de cales, rases en terrenys d'ús públic i qualsevol remoció del paviment o voreres en la via pública (BOPL 211)",
+   "data": "2025-11-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/211/202521108887.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/211/202521108887.pdf",
+   "fitxer": "documents/OF-2025-965db6.md",
+   "pagines": 1,
+   "paraules": 355,
+   "sha256": "72af5e4eb29dbdd8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RASES": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 14, taxa per l'obertura de cales, rases en terrenys d'ús públic i qualsevol remoció del paviment o voreres en la via pública",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2025-72c643",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 213)",
+   "data": "2025-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309153.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309153.pdf",
+   "fitxer": "documents/OF-2025-72c643.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "f4bfb8d72ba16785",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2025-27f965",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPL 246)",
+   "data": "2025-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010864.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010864.pdf",
+   "fitxer": "documents/OF-2025-27f965.md",
+   "pagines": 4,
+   "paraules": 1334,
+   "sha256": "4d05df61e4900274",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c6411f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 10, taxa de prestació de serveis als cementiris municipals (BOPL 248)",
+   "data": "2025-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010889.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010889.pdf",
+   "fitxer": "documents/OF-2025-c6411f.md",
+   "pagines": 6,
+   "paraules": 2210,
+   "sha256": "ff6a64f878300611",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa de prestació de serveis als cementiris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3fd86b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3, impost de construccions, instal·lacions i obres (BOPL 10)",
+   "data": "2026-01-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/10/2026100188.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/10/2026100188.pdf",
+   "fitxer": "documents/OF-2026-3fd86b.md",
+   "pagines": 6,
+   "paraules": 2984,
+   "sha256": "8f506dd52f03bf83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 10
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7cb656",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 31, taxa per l'autorització de llicències urbanístiques (BOPL 10)",
+   "data": "2026-01-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/10/2026100189.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/10/2026100189.pdf",
+   "fitxer": "documents/OF-2026-7cb656.md",
+   "pagines": 7,
+   "paraules": 2589,
+   "sha256": "821c798a67750c97",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per l'autorització de llicències urbanístiques",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 10
+    }
+   }
+  },
+  {
+   "id": "OF-2026-678a16",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de derogació — OF núm. 14, taxa per l'obertura de cales, rases en terrenys d'ús públic i qualsevol remoció del paviment o voreres en la via pública (BOPL 24)",
+   "data": "2026-02-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/24/2026240714.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/24/2026240714.pdf",
+   "fitxer": "documents/OF-2026-678a16.md",
+   "pagines": 1,
+   "paraules": 280,
+   "sha256": "93a69e707b2a4f0f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RASES": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 14, taxa per l'obertura de cales, rases en terrenys d'ús públic i qualsevol remoció del paviment o voreres en la via pública",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 24
+    }
+   }
+  },
+  {
+   "id": "OF-2026-12a53b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 17, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic i OF núm. 38, taxa per la instal·lació de circs, atraccions i llocs de venda amb motiu de festes populars o altres esdeveniments (BOPL 49)",
+   "data": "2026-03-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/49/20264901876.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/49/20264901876.pdf",
+   "fitxer": "documents/OF-2026-12a53b.md",
+   "pagines": 1,
+   "paraules": 483,
+   "sha256": "845f7faa8dde6876",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic i OF núm. 38, taxa per la instal·lació de circs, atraccions i llocs de venda amb motiu de festes populars o altres esdeveni",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 49
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fdc673",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 29/12/2025 (BOPL 56)",
+   "data": "2026-03-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602155.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602155.pdf",
+   "fitxer": "documents/OF-2026-fdc673.md",
+   "pagines": 15,
+   "paraules": 5556,
+   "sha256": "be736956307feb21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 29/12/2025",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 56
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6bed2d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 10, taxa de prestació de serveis als cementiris municipals (BOPL 56)",
+   "data": "2026-03-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602154.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602154.pdf",
+   "fitxer": "documents/OF-2026-6bed2d.md",
+   "pagines": 6,
+   "paraules": 2232,
+   "sha256": "89c1b1db5a5316d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa de prestació de serveis als cementiris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 56
+    }
+   }
+  },
+  {
+   "id": "OF-2026-24aa6f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 12/3/2026 (BOPL 103)",
+   "data": "2026-06-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304500.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304500.pdf",
+   "fitxer": "documents/OF-2026-24aa6f.md",
+   "pagines": 5,
+   "paraules": 2383,
+   "sha256": "dc384b4b1425cedf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 12/3/2026",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 103
+    }
+   }
+  },
+  {
+   "id": "OF-2026-117657",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 38, taxa per la instal·lació de circs, atraccions i llocs de venda amb motiu de festes populars o altres esdeveniment (BOPL 109)",
+   "data": "2026-06-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/109/202610904782.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/109/202610904782.pdf",
+   "fitxer": "documents/OF-2026-117657.md",
+   "pagines": 5,
+   "paraules": 2025,
+   "sha256": "2d96167060f7e514",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "38"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 38, taxa per la instal·lació de circs, atraccions i llocs de venda amb motiu de festes populars o altres esdeveniment",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 109
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9ae6a8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 17, taxa per la instal·lació de parades en el mercat de venda no sedentària (BOPL 155)",
+   "data": "2026-08-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/155/202615506943.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/155/202615506943.pdf",
+   "fitxer": "documents/OF-2026-9ae6a8.md",
+   "pagines": 4,
+   "paraules": 1657,
+   "sha256": "892448e47f7c6683",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per la instal·lació de parades en el mercat de venda no sedentària",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 155
+    }
+   }
+  },
+  {
+   "id": "OF-2026-99c174",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 16/1/2026 (BOPL 218)",
+   "data": "2026-11-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/218/202621809610.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/218/202621809610.pdf",
+   "fitxer": "documents/OF-2026-99c174.md",
+   "pagines": 11,
+   "paraules": 4465,
+   "sha256": "aecfd74d9bbd1936",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 16/1/2026",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 218
+    }
+   }
+  }
+ ]
+}

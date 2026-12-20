@@ -1,0 +1,41 @@
+---
+id: "OF-2024-cecfe7"
+tipus: "ordenances-fiscals"
+municipi: "25110"
+titol: "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 31, llicències urbanístiques, article 6 (BOPL 59)"
+data: "2024-03-22"
+font:
+  url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902333.pdf"
+  pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/59/20245902333.pdf"
+  fitxa: "https://cido.diba.cat/normativa_local/16222221"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "cdc74729acc13f37"
+  extraccio: "text-natiu"
+---
+
+<!-- pàgina 1 -->
+
+**Expedient núm** . 2024/315 Anunci BOP i tauler **Procediment** : Modificació Ordenança fiscal **Assumpte** : núm. 31 , reguladora de llicències urbanístiques **Signat per** : Alcalde 
+
+# **ANUNCI** 
+
+_Sumari: Aprovació provisional de la modificació de l’Ordenança fiscal núm. 31 reguladora de llicències urbanístiques,_ 
+
+El Ple de l’Ajuntament de Guissona, en sessió ordinària celebrada el 7 de març de 2024, va acordar l'aprovació provisional de la modificació de l'Ordenança fiscal núm. 31 reguladora de llicències urbanístiques, en concret l’article 6, consistent en addicionar l’apartat 3 a l’inici, segons la redacció que a continuació es recull: 
+
+_“Quan el fet Imposable sigui els desplaçament d’arbres, faroles, mobiliari urbà o similars, que obstaculitzin l’accés a la planta baixa d’edificacions a través de vehicles de la via pública, condicionat a que la construcció de l’edifici sigui prèvia ala urbanització i/o renovació de la urbanització de la via pública i l’informe favorable del corresponent tècnic municipal.”_ 
+
+De conformitat a l’establert en l’article 17 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març, se sotmet l'expedient a informació pública pel termini de **trenta dies hàbils** a comptar des de l'endemà de la inserció d'aquest anunci en el Butlletí Oficial de la Província, perquè els interessats segons l'article 18 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat pel Reial decret Legislatiu 2/2004, de 5 de març,  puguin examinar l'expedient i presentar les reclamacions que estimin oportunes. 
+
+Si transcorregut aquest termini no s'haguessin presentat reclamacions, els acords provisionals esdevindran definitius i es publicarà en el Butlletí Oficial de la Província el text íntegre de les modificacions efectuades. 
+
+Guissona, 15 de març de 2024. Alcalde, Jaume Ars Bosch _(document signat electrònicament)_ 
+
+
+Pl. Bisbe Benlloch, 1 25210 GUISSONA La Segarra - Catalunya Tel. 973 550 005 ajuntament@guissona.cat www.guissona.cat Signat per: Diputació de Lleida 
+
+
+Document signat per JAUME ARS BOSCH -  (FIRMA) en data 15/03/2024
