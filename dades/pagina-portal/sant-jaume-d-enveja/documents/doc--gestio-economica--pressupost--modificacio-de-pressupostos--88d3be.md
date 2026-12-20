@@ -1,0 +1,44 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--88d3be"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43902"
+titol: "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària — 1/17 (BOPT 116)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170616&anyp=2017&num=04868&v=i"
+data: "2017-06-16"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170616&anyp=2017&num=04868&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/6788302"
+pagines: 1
+paraules: 395
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Divendres, 16 de juny de 2017 - Número 116 
+
+# **Administració Local** 
+
+# **2017-04868 Ajuntament de Sant Jaume d’Enveja** 
+
+# ANUNCI 
+
+Exp. 813/2017 
+
+El Ple de l’Ajuntament, en sessió celebrada en data 29 de maig de 2017, va acordar aprovar inicialment i, amb caràcter defi nitiu si durant el tràmit d’informació pública no es formulen reclamacions, l’expedient de modifi cació de crèdits n. 1 del pressupost de 2017, per incorporació de romanents de crèdit d’exercicis anteriors. 
+
+La qual cosa se sotmet a informació pública, a l’efecte i en compliment del que preveu l’article 177, en relació amb el 169, del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals -TRLRHL-, i article 38, en relació amb el 20, del Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol I del Títol VI de la Llei 39/1988, de 28 de desembre, reguladora de les hisendes locals, en matèria de pressupostos, per tal que, en el termini de quinze dies comptats a partir del dia següent al de la inserció d’aquest edicte al Butlletí Ofi cial de la Província, els interessats a què es refereix l’article 170.1 de l’esmentada Llei reguladora de les hisendes locals puguin examinar l’expedient de referència, que es troba de manifest a les dependències de la Secretaria General i a la Intervenció Municipal, i presentar, si escau, les reclamacions que es considerin oportunes davant el Ple de la Corporació, per algun dels motius que s’expressen a l’article 170.2 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals –TRLRHL-. 
+
+En el cas que no es formulin reclamacions durant el període d’exposició pública, l’esmentat acord plenari es considerarà defi nitiu de conformitat amb el que disposa l’article 169.1 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals -TRLRHL-. 
+
+Sant Jaume d’Enveja, 7 de juny de 2017 L’alcalde, Joan Castor Gonell Agramunt 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+1
+
