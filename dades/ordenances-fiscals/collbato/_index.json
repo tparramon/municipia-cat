@@ -12,7 +12,13 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/collbato/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/collbato/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "068",
+   "nom": "COLLBATÓ",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2025
+  }
  },
  "revisat": "2026-12-20",
  "resum": {
@@ -21,14 +27,315 @@
    2025,
    2026
   ],
-  "pagines": 0,
-  "publicacions": 0,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "pagines": 85,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-ORGT-2025-a8cf19",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-a8cf19.md",
+   "pagines": 19,
+   "paraules": 8377,
+   "sha256": "a8cf192e6220f815",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025
+   }
+  },
+  {
+   "id": "OF-ORGT-2025-ba2dd0",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-ba2dd0.md",
+   "pagines": 8,
+   "paraules": 3282,
+   "sha256": "ba2dd08613bf6a84",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025
+   }
+  },
+  {
+   "id": "OF-ORGT-2025-56514d",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-56514d.md",
+   "pagines": 14,
+   "paraules": 7154,
+   "sha256": "56514d8b49f20b46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025
+   }
+  },
+  {
+   "id": "OF-ORGT-2025-15f697",
+   "titol": "Impost sobre construccions, instal.lacions i obres — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-15f697.md",
+   "pagines": 13,
+   "paraules": 5745,
+   "sha256": "15f6977f8efca97e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2025
+   }
+  },
+  {
+   "id": "OF-ORGT-2025-a85e8a",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-a85e8a.md",
+   "pagines": 9,
+   "paraules": 3920,
+   "sha256": "a85e8afdeaa6ffd0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2025
+   }
+  },
+  {
+   "id": "OF-ORGT-2025-988c27",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-988c27.md",
+   "pagines": 10,
+   "paraules": 3624,
+   "sha256": "988c270538b2d098",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2025
+   }
+  },
+  {
+   "id": "OF-ORGT-2025-744f9f",
+   "titol": "Taxa per entrada de vehicles-guals — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-744f9f.md",
+   "pagines": 5,
+   "paraules": 2064,
+   "sha256": "744f9f9be8814617",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
+    "exercici": 2025
+   }
+  },
+  {
+   "id": "OF-ORGT-2025-d9c28a",
+   "titol": "Taxa per aprofitaments especials — Ordenances fiscals 2025",
+   "data": "2025-01-01",
+   "any": 2025,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2025-d9c28a.md",
+   "pagines": 7,
+   "paraules": 2694,
+   "sha256": "d9c28a9bfa6aed1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "068",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2025
+   }
+  }
+ ]
 }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 3,
-  "sense_document": 8,
+  "total": 16,
+  "amb_text": 4,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 3,
-  "pagines": 3,
+  "pagines": 4,
   "ocr": 0,
-  "pendents": 40
+  "pendents": 38
  },
- "pendents": 40,
+ "pendents": 38,
  "documents": [
   {
    "id": "CP-2026-3ae72f",
@@ -293,6 +293,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2023-1df5b1",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2023-11-23",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1703140003_396887&idens=1703140003",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-32e856",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Convocatòria (DOGC 9021)",
+   "data": "2023-10-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=970176&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=970176&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2023-32e856.md",
+   "pagines": 1,
+   "paraules": 380,
+   "sha256": "8985a92ccf7a42ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16171196"
   }
  ]
 }
