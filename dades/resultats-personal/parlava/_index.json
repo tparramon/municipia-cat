@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "17126",
+  "nom": "Parlavà",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.parlava.cat",
+  "slug_portal": "parlava"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/parlava/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 0,
+  "sense_document": 3,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2026-7f6845",
+   "titol": "Borsa de treball de places d'Administratiu",
+   "data": "2026-12-10",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1712670005&idEdicte=1712670005_756027",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2026-aa1d72",
+   "titol": "Borsa de treball de places d'Administratiu — Modificació — Tribunal (TA 0)",
+   "data": "2026-10-26",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1712670005&idEdicte=1712670005_741727",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2026-ebc7f3",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-10-26",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1712670005&idEdicte=1712670005_741607",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2026-fa909d",
+   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria (BOPG 168)",
+   "data": "2026-09-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/168/202616807583.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/168/202616807583.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/168/202616807583.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

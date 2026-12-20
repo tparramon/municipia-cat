@@ -1,0 +1,457 @@
+{
+ "municipi": {
+  "ine": "17116",
+  "nom": "Osor",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "http://www.osor.cat",
+  "slug_portal": "osor"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/osor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 0,
+  "publicacions": 11,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-371261",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 217)",
+   "data": "2024-11-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709914.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709914.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709914.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 217
+    }
+   }
+  },
+  {
+   "id": "OF-2024-cd2775",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 249)",
+   "data": "2024-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011741.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011741.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e81b9e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'Ordenança general de preus públics (BOPG 196)",
+   "data": "2025-10-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609262.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609262.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609262.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 196
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3c538f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, cursos i tallers organitzats per l'Ajuntament (BOPG 240)",
+   "data": "2025-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011529.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011529.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011529.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, cursos i tallers organitzats per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fe554f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, serveis públics (BOPG 240)",
+   "data": "2025-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011530.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011530.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011530.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, serveis públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3e0e21",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, taxa del cementiri municipal (BOPG 240)",
+   "data": "2025-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011527.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011527.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011527.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2025-83f4b2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 2, impost sobre béns immobles (BOPG 240)",
+   "data": "2025-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011528.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011528.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011528.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8a2d5f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preu públic per la prestació de serveis i la realització d'activitats en la piscina municipal (BOPG 74)",
+   "data": "2026-04-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403160.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403160.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403160.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic per la prestació de serveis i la realització d'activitats en la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 74
+    }
+   }
+  },
+  {
+   "id": "OF-2026-85883b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic per la prestació de serveis i la realització d'activitats en la piscina municipal (BOPG 106)",
+   "data": "2026-06-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604939.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604939.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/106/202610604939.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per la prestació de serveis i la realització d'activitats en la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 106
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a5e000",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxes per la recollida, tractament i eliminació d'escombraries i altres residus urbans / Articles 4 i 14 (BOPG 152)",
+   "data": "2026-08-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615207163.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615207163.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615207163.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxes per la recollida, tractament i eliminació d'escombraries i altres residus urbans / Articles 4 i 14",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 152
+    }
+   }
+  },
+  {
+   "id": "OF-2026-363691",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxes per la recollida, tractament i eliminació d'escombraries i altres residus urbans / Articles 4 i 14 (BOPG 195)",
+   "data": "2026-10-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508573.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508573.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508573.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxes per la recollida, tractament i eliminació d'escombraries i altres residus urbans / Articles 4 i 14",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 195
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "municipi": {
+  "ine": "17228",
+  "nom": "Vilanant",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilanant.cat",
+  "slug_portal": "vilanant"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vilanant/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 4,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-f763fc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 9, taxa del servei de recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 214)",
+   "data": "2024-11-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409775.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409775.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409775.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 9, taxa del servei de recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a8a9f1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 9, taxa del servei de recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 248)",
+   "data": "2024-12-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011523.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011523.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011523.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 9, taxa del servei de recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0a0415",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 21, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 222)",
+   "data": "2025-11-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010510.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010510.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010510.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 222
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5c1bbe",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 6, taxa per la utilització privativa o aprofitament especial del domini públic (BOPG 242)",
+   "data": "2026-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010963.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010963.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/242/2026242010963.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la utilització privativa o aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 242
+    }
+   }
+  }
+ ]
+}

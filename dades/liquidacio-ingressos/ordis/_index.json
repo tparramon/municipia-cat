@@ -1,0 +1,23 @@
+{
+ "municipi": {
+  "ine": "17115",
+  "nom": "Ordis",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.ordis.cat",
+  "slug_portal": "ordis"
+ },
+ "font": {
+  "datasets": [
+   "ge-p-liquidacions-per-principals-ingressos-tributaris"
+  ],
+  "seccio": "gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
+  "portal": "https://seu-e.cat/ca/web/ordis/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 112,
+  "columnes": 7
+ },
+ "documents": []
+}

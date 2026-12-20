@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43157",
+  "nom": "Ulldemolins",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://www.ulldemolins.cat",
+  "slug_portal": "ulldemolins"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/ulldemolins/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 25,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2023-969e56",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament d'Ulldemolins, per a la implantació del primer cicle de l'educació infantil a l'escola rural Montsant - ZER Montsant-Serra de Prades, amb codi 08027021.",
+   "data": "2023-05-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0784/2023_5_0784_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0784/2023_5_0784_0.pdf",
+   "fitxer": "documents/CVL-2023-969e56.md",
+   "pagines": 5,
+   "paraules": 2254,
+   "sha256": "3363aa3506b3a014",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-b07175",
+   "titol": "Conveni de col·laboració en el Pla Local de Joventut 2022-2025 per a la seva redacció i implementació entre els ajuntaments d'Ulldemolins, Poboleda, la Morera de Montsant i Cornudella de Montsant.",
+   "data": "2023-01-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2894/2023_11_2894_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2894/2023_11_2894_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 67,
+   "sha256": "a05a78e82ada1272",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-f2d4e8",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament d'Ultramort per a la prestació del servei d'assessorament i seguiment del compostatge casolà.",
+   "data": "2022-09-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2684/2022_11_2684_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2684/2022_11_2684_0.pdf",
+   "fitxer": "documents/CVL-2022-f2d4e8.md",
+   "pagines": 3,
+   "paraules": 1119,
+   "sha256": "8304eb23bbacd0f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-258227",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament d'Ulldemolins.",
+   "data": "2022-02-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3959/2022_11_3959_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3959/2022_11_3959_0.pdf",
+   "fitxer": "documents/CVL-2022-258227.md",
+   "pagines": 11,
+   "paraules": 4948,
+   "sha256": "41ce4cfb41d1f885",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
