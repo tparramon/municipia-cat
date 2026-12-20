@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43021",
+  "nom": "Barberà de la Conca",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.barberadelaconca.cat",
+  "slug_portal": "barberadelaconca"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/barberadelaconca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 22,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2023-d061dd",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Barberà de la Conca, per a la implantació del primer cicle de l'educació infantil a l'escola rural Valldemur - ZER Conca de Barberà, amb codi 43000470.",
+   "data": "2023-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0787/2023_5_0787_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0787/2023_5_0787_0.pdf",
+   "fitxer": "documents/CVL-2023-d061dd.md",
+   "pagines": 5,
+   "paraules": 2242,
+   "sha256": "1d0a432e14d62dcd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-485cbb",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Barberà de la Conca.",
+   "data": "2022-10-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4008/2022_11_4008_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4008/2022_11_4008_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 4344,
+   "sha256": "7591520cc9ed2173",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-4c5eeb",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura, l'Institut Català del Sòl (INCASOL) i l'Ajuntament de Barberà de la Conca per a les obres de restauració del castell, al terme municipal de Barberà de la Conca (Conca de Barberà), en aplicació de l'1,5% cultural.",
+   "data": "2021-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1820/2021_5_1820_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1820/2021_5_1820_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "260b9ac9f882debd",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

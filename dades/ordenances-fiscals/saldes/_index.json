@@ -1,0 +1,198 @@
+{
+ "municipi": {
+  "ine": "08190",
+  "nom": "Saldes",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.saldes.cat",
+  "slug_portal": "saldes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/saldes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2025
+  ],
+  "pagines": 6,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2024,
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-d1ef7b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (IVTM) i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2023-11-08",
+   "url": "http://bop.diba.cat/anunci/3550921",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3550921",
+   "fitxer": "documents/OF-2023-d1ef7b.md",
+   "pagines": 1,
+   "paraules": 351,
+   "sha256": "ab7d9969631edf9d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16332094",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica (IVTM) i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-8fb7d9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (IVTM) (BOPB 0)",
+   "data": "2023-12-29",
+   "url": "http://bop.diba.cat/anunci/3571161",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3571161",
+   "fitxer": "documents/OF-2023-8fb7d9.md",
+   "pagines": 1,
+   "paraules": 413,
+   "sha256": "8d993426cc256a61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16332094",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica (IVTM)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3e7dd3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 43, taxa per prestació del servei d'utilització de la pista de pàdel (BOPB 0)",
+   "data": "2025-03-27",
+   "url": "http://bop.diba.cat/anunci/3748975",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3748975",
+   "fitxer": "documents/OF-2025-3e7dd3.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "3cc373fe43ed357c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19172212",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "43"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 43, taxa per prestació del servei d'utilització de la pista de pàdel",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b9351c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 43, taxa per prestació del servei d'utilització de la pista de pàdel (BOPB 0)",
+   "data": "2025-07-25",
+   "url": "http://bop.diba.cat/anunci/3799128",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3799128",
+   "fitxer": "documents/OF-2025-b9351c.md",
+   "pagines": 3,
+   "paraules": 848,
+   "sha256": "be2e46ddb5dcc5d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19172212",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "43"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 43, taxa per prestació del servei d'utilització de la pista de pàdel",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

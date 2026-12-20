@@ -1,0 +1,214 @@
+{
+ "municipi": {
+  "ine": "25146",
+  "nom": "Navès",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "https://www.naves.cat",
+  "slug_portal": "naves"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/naves/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 12,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-5ebbd6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per recollida d'escombraries (BOPL 219)",
+   "data": "2024-11-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/219/202421909182.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/219/202421909182.pdf",
+   "fitxer": "documents/OF-2024-5ebbd6.md",
+   "pagines": 1,
+   "paraules": 264,
+   "sha256": "a46f95c359624536",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18398998",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 219
+    }
+   }
+  },
+  {
+   "id": "OF-2024-1c0628",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per recollida d'escombraries (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010811.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010811.pdf",
+   "fitxer": "documents/OF-2024-1c0628.md",
+   "pagines": 5,
+   "paraules": 2619,
+   "sha256": "f0b65b5c148d1f50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18398998",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8cdbfc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per la prestació del servei de gestió de residus municipals (BOPL 215)",
+   "data": "2025-11-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/215/202521509136.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/215/202521509136.pdf",
+   "fitxer": "documents/OF-2025-8cdbfc.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "418a308147c2e629",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20602045",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 215
+    }
+   }
+  },
+  {
+   "id": "OF-2025-606ca2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la prestació del servei de gestió de residus municipals (BOPL 248)",
+   "data": "2025-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010850.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010850.pdf",
+   "fitxer": "documents/OF-2025-606ca2.md",
+   "pagines": 4,
+   "paraules": 2611,
+   "sha256": "354a3c644df8009b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20602045",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3fb280",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost sobre bens immobles i preu públic per la utilització d'instal·lacions i equipaments municipals i de béns mobles propietat de l'Ajuntament (BOPL 202)",
+   "data": "2026-10-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/202/202620208693.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/202/202620208693.pdf",
+   "fitxer": "documents/OF-2026-3fb280.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "a6fd48a811096046",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22367324",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre bens immobles i preu públic per la utilització d'instal·lacions i equipaments municipals i de béns mobles propietat de l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 202
+    }
+   }
+  }
+ ]
+}

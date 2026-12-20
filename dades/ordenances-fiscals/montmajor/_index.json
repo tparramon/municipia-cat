@@ -1,0 +1,254 @@
+{
+ "municipi": {
+  "ine": "08132",
+  "nom": "Montmajor",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.montmajor.cat",
+  "slug_portal": "montmajor"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/montmajor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 81,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-d1c63f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-08",
+   "url": "http://bop.diba.cat/anunci/3693653",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693653",
+   "fitxer": "documents/OF-2024-d1c63f.md",
+   "pagines": 2,
+   "paraules": 420,
+   "sha256": "4a933abce0562475",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375092",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e95110",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3711229",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711229",
+   "fitxer": "documents/OF-2024-e95110.md",
+   "pagines": 40,
+   "paraules": 23553,
+   "sha256": "fa0985da95e1ed7d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (40 pàgines). S'ha transcrit el que fa referència a Montmajor (pàg. 1–40); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–40",
+   "pagines_text": 40,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375092",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "OGGIR",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-021653",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-07",
+   "url": "http://bop.diba.cat/anunci/3854100",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3854100",
+   "fitxer": "documents/OF-2025-021653.md",
+   "pagines": 1,
+   "paraules": 372,
+   "sha256": "17b980c2ffafd6c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586164",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c7b569",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3875686",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875686",
+   "fitxer": "documents/OF-2025-c7b569.md",
+   "pagines": 37,
+   "paraules": 22013,
+   "sha256": "c2e545b6cec45b01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (37 pàgines). S'ha transcrit el que fa referència a Montmajor (pàg. 1–37); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–37",
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586164",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-15cd0c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 24, taxa per la prestació del servei d'escola bressol i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-13",
+   "url": "http://bop.diba.cat/anunci/4015540",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4015540",
+   "fitxer": "documents/OF-2026-15cd0c.md",
+   "pagines": 1,
+   "paraules": 375,
+   "sha256": "409a3166848cfd09",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22489239",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació del servei d'escola bressol i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

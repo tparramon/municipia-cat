@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 37,
   "pagines": 388,
-  "ocr": 3
+  "ocr": 3,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-83e34b",
@@ -380,7 +382,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://bescano.cat/media/sites/53/pla-de-govern-BESCANO-23-27.pdf (https://bescano.cat/media/sites/53/pla-de-govern-BESCANO-23-27.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://bescano.cat/media/sites/53/pla-de-govern-BESCANO-23-27.pdf (https://bescano.cat/media/sites/53/pla-de-govern-BESCANO-23-27.pdf: bescano.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -817,7 +819,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://bescano.cat/media/sites/53/PLA-DE-GOVERN-2019-2023.pdf (https://bescano.cat/media/sites/53/PLA-DE-GOVERN-2019-2023.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://bescano.cat/media/sites/53/PLA-DE-GOVERN-2019-2023.pdf (https://bescano.cat/media/sites/53/PLA-DE-GOVERN-2019-2023.pdf: bescano.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -1,0 +1,259 @@
+{
+ "municipi": {
+  "ine": "08059",
+  "nom": "Castellfollit del Boix",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.castellfollitdelboix.cat",
+  "slug_portal": "castellfollitdelboix"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/castellfollitdelboix/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2024,
+   2026,
+   2027
+  ],
+  "pagines": 152,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2024,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-796d55",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 15, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2023-11-03",
+   "url": "http://bop.diba.cat/anunci/3547939",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3547939",
+   "fitxer": "documents/OF-2023-796d55.md",
+   "pagines": 2,
+   "paraules": 620,
+   "sha256": "e5859b01891f2a7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16305309",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "15"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-38617b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 15, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2023-12-27",
+   "url": "http://bop.diba.cat/anunci/3567798",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3567798",
+   "fitxer": "documents/OF-2023-38617b.md",
+   "pagines": 62,
+   "paraules": 33387,
+   "sha256": "5412d9d269f4a86e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (62 pàgines). S'ha transcrit el que fa referència a Castellfollit del Boix (pàg. 1–62); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–62",
+   "pagines_text": 62,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16305309",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "15"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, impost sobre construccions, instal·lacions i obres i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-212b59",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles, OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3844960",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3844960",
+   "fitxer": "documents/OF-2025-212b59.md",
+   "pagines": 3,
+   "paraules": 1296,
+   "sha256": "5d4133bb1bf6c296",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525589",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles, OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5de637",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles, OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-18",
+   "url": "http://bop.diba.cat/anunci/3874941",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874941",
+   "fitxer": "documents/OF-2025-5de637.md",
+   "pagines": 83,
+   "paraules": 33232,
+   "sha256": "5d3cc3a72d27ab89",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (83 pàgines). S'ha transcrit el que fa referència a Castellfollit del Boix (pàg. 1–83); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–83",
+   "pagines_text": 83,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525589",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles, OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0d3d2e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i OF núm. 13, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPB 0)",
+   "data": "2026-10-21",
+   "url": "http://bop.diba.cat/anunci/4003100",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4003100",
+   "fitxer": "documents/OF-2026-0d3d2e.md",
+   "pagines": 2,
+   "paraules": 612,
+   "sha256": "c96ea398e38fbd2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22360335",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i OF núm. 13, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
