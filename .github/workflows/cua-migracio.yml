@@ -1,0 +1,58 @@
+name: Cua · migració de D1
+
+# Aplica a la base de dades de la cua (`municipia-cua`, D1) els fitxers
+# `cua/migracio-*.sql` del repositori d'eines `municipia-cat-ops`.
+#
+# Per què viu aquí i no a `municipia-cat-ops`: el testimoni de Cloudflare
+# (`CLOUDFLARE_API_TOKEN`) només és en aquest repositori, i les migracions de la
+# cua s'han de poder aplicar des de qualsevol lloc sense tenir `wrangler`
+# instal·lat ni les credencials a la màquina.
+#
+# Quan cal: cada cop que `municipia-cat-ops` afegeix un `cua/migracio-*.sql`.
+# Els fitxers són idempotents (`create index if not exists`), així que tornar-lo
+# a llançar no fa res dolent. Es llança a mà des d'Actions → Run workflow.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  migra:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repositori d'eines (privat)
+        uses: actions/checkout@v4
+        with:
+          repository: tparramon/municipia-cat-ops
+          token: ${{ secrets.MUNICIPIA_TOKEN }}
+          path: ops
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Aplica les migracions
+        working-directory: ops
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          for fitxer in cua/migracio-*.sql; do
+            echo "== $fitxer"
+            npx --yes wrangler@4 d1 execute municipia-cua \
+              --remote --yes --config cua/wrangler.toml --file "$fitxer"
+          done
+
+      - name: Comprova els índexs
+        working-directory: ops
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@4 d1 execute municipia-cua --remote --yes \
+            --config cua/wrangler.toml \
+            --command "select name from sqlite_master where type = 'index' and tbl_name = 'tasca' order by name"
