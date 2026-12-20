@@ -17,33 +17,33 @@
  "revisat": "2026-12-20",
  "resum": {
   "total": 1,
-  "amb_text": 0,
+  "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 0,
+  "errors": 0,
+  "pagines": 1,
   "ocr": 0
  },
  "documents": [
   {
-   "id": "ET-1999-aae947",
+   "id": "ET-1999-0404ad",
    "titol": "Estatuts de l'Institut Municipal de Promoció Econòmica de Cardona",
    "data": "1999-04-02",
-   "url": "https://cido.diba.cat/normativa_local/4826",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/04/19990402/BOPB_19990402_045_045.pdf&7c55d6ae28081dfbaa2bc332cf9d070b085a95da61718226f28d3cc542176be8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1999_04_19990402_BOPB_19990402_045_045.pdf",
+   "fitxer": "documents/ET-1999-0404ad.md",
+   "pagines": 1,
+   "paraules": 104,
+   "sha256": "a915a1e54b7e3816",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Cardona.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/4826"
   }
  ]
 }
