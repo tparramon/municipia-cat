@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
+  "total": 14,
   "amb_text": 1,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
+  "errors": 4,
   "pagines": 1,
   "ocr": 0,
-  "pendents": 19
+  "pendents": 18
  },
- "pendents": 19,
+ "pendents": 18,
  "documents": [
   {
    "id": "CP-2026-c715a0",
@@ -274,6 +274,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16227077"
+  },
+  {
+   "id": "CP-2024-b2e6bc",
+   "titol": "1 plaça de Tècnic d'administració general — Bases específiques. Convocatòria. Temari (BOPG 101)",
+   "data": "2024-05-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104530.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104530.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104530.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

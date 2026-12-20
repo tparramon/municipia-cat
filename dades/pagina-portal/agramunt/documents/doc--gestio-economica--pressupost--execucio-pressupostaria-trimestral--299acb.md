@@ -1,0 +1,43 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--299acb"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "25003"
+titol: "Situació d'ingressos 2on Trimestre 2023"
+url: "https://www.agramunt.cat/ingressos-2-trim.pdf"
+data: "2023"
+pdf: "https://www.agramunt.cat/ingressos-2-trim.pdf"
+pagines: 1
+paraules: 296
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Pàgina: 1 Data: 18/07/2023 
+
+1 
+
+# **AJUNTAMENT D'AGRAMUNT** 
+
+### Exercici Comptable: 2023 
+
+# **SITUACIÓ D'INGRESSOS. PRESSUPOST D'EXERCICI CORRENT des de 1/1/2023 fins 30/6/2023** 
+
+## **Informació periòdica al Ple de la Corporació (Resum General per Capítols: Capítol)** 
+
+|||||||**Drets reconeg**|**uts nets**|**Recaptac**|**ió neta**|
+|---|---|---|---|---|---|---|---|---|---|
+|**Econ.**|**Descripció**||**Previsions**<br>**inicials**|**Modificacions**|**Previsions**<br>**definitives**|**Drets**<br>**reconeguts nets**|**% sobre**<br>**previsions**<br>**definitives**|**Recaptació neta**|**% sobre drets**<br>**reconeguts**<br>**nets**|
+|1|`Impostos directes.`||2.722.280,00|0,00|2.722.280,00|1.365.951,88|50,18%|1.365.951,88|100,00%|
+|2|`Impostos indirectes.`||66.500,00|0,00|66.500,00|17.190,50|25,85%|17.190,50|100,00%|
+|3|`Taxes, preus públics i altres ingressos.`||927.485,00|0,00|927.485,00|368.178,14|39,70%|368.178,14|100,00%|
+|4|`Transferències corrents.`||1.615.052,00|4.000,00|1.619.052,00|751.181,09|46,40%|750.181,09|99,87%|
+|5|`Ingressos patrimonials.`||39.800,00|0,00|39.800,00|17.701,27|44,48%|17.701,27|100,00%|
+|6|`Alienació d’inversions reals.`||180.000,00|0,00|180.000,00|0,00|0,00%|0,00|0,00%|
+|7|`Transferències de capital.`||447.505,00|80.000,00|527.505,00|208.803,44|39,58%|206.713,19|99,00%|
+|8|`Actius financers.`||0,00|82.369,13|82.369,13|0,00|0,00%|0,00|0,00%|
+|9|`Passius financers.`||155.495,00|0,00|155.495,00|155.495,00|100,00%|155.495,00|100,00%|
+|||**TOTAL**|**6.154.117,00**|**166.369,13**|**6.320.486,13**|**2.884.501,32**||**2.881.411,07**||
+
