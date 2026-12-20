@@ -1,0 +1,276 @@
+{
+ "municipi": {
+  "ine": "17018",
+  "nom": "Bellcaire d'Empordà",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "http://www.bellcaire.cat",
+  "slug_portal": "bellcairedemporda"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/bellcairedemporda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-c3bc32",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 4, impost sobre construccions, instal·lacions i obres, i OF núm. 7, taxa per la recollida d'escombraries (BOPG 199)",
+   "data": "2024-10-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908883.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908883.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres, i OF núm. 7, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 199
+    }
+   }
+  },
+  {
+   "id": "OF-2024-cf09ab",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — 5 ordenances fiscals sobre impostos, 5 sobre taxes i 1 preus públics (BOPG 239)",
+   "data": "2024-12-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010767.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010767.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010767.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "5 ordenances fiscals sobre impostos, 5 sobre taxes i 1 preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 239
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2bbc5f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 211)",
+   "data": "2025-11-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109989.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109989.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109989.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f557cb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes / Inclou text refós de totes les ordenances (BOPG 245)",
+   "data": "2025-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011908.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011908.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011908.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 3 sobre taxes / Inclou text refós de totes les ordenances",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-84b1e5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — OF núm. 6, taxa per expedició de documents administratius i utilització d'espais d'equipaments i edificis municipals (BOPG 10)",
+   "data": "2026-01-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/10/202610099.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/10/202610099.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/10/202610099.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "OF núm. 6, taxa per expedició de documents administratius i utilització d'espais d'equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 10
+    }
+   }
+  },
+  {
+   "id": "OF-2026-885e34",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 6, taxa per expedició de documents administratius i utilització d'espais d'equipaments i edificis municipals (BOPG 217)",
+   "data": "2026-11-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709826.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709826.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709826.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-DOCUMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 6, taxa per expedició de documents administratius i utilització d'espais d'equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 217
+    }
+   }
+  }
+ ]
+}

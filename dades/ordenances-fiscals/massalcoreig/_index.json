@@ -1,0 +1,302 @@
+{
+ "municipi": {
+  "ine": "25131",
+  "nom": "Massalcoreig",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.massalcoreig.cat",
+  "slug_portal": "massalcoreig"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/massalcoreig/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 16,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-90891e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per a l'ús de la sala de vetlla municipal (BOPL 179)",
+   "data": "2025-09-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/179/202517907528.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/179/202517907528.pdf",
+   "fitxer": "documents/OF-2025-90891e.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "4a87af9c60215b08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20090501",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa per a l'ús de la sala de vetlla municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 179
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8d6663",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics per la prestació del servei de rellotges assistencials (BOPL 179)",
+   "data": "2025-09-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/179/202517907527.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/179/202517907527.pdf",
+   "fitxer": "documents/OF-2025-8d6663.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "e3e0b8a4353ca196",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20090501",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics per la prestació del servei de rellotges assistencials",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 179
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5a3470",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per la prestació del servei de rellotges assistencials (BOPL 9)",
+   "data": "2026-01-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/9/202690146.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/9/202690146.pdf",
+   "fitxer": "documents/OF-2026-5a3470.md",
+   "pagines": 4,
+   "paraules": 1123,
+   "sha256": "6afd441c7c29c2f3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20090501",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per la prestació del servei de rellotges assistencials",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 9
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f3597c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per a l'ús de la sala de vetlla municipal (BOPL 9)",
+   "data": "2026-01-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/9/202690150.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/9/202690150.pdf",
+   "fitxer": "documents/OF-2026-f3597c.md",
+   "pagines": 4,
+   "paraules": 1085,
+   "sha256": "c5e6af702b49d1c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20090501",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per a l'ús de la sala de vetlla municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 9
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6abed6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 3 sobre taxes (BOPL 206)",
+   "data": "2025-10-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/206/202520608800.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/206/202520608800.pdf",
+   "fitxer": "documents/OF-2025-6abed6.md",
+   "pagines": 1,
+   "paraules": 346,
+   "sha256": "ca5c9aea943dd33f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20524401",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 206
+    }
+   }
+  },
+  {
+   "id": "OF-2025-488613",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 3 sobre taxes (BOPL 244)",
+   "data": "2025-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010536.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010536.pdf",
+   "fitxer": "documents/OF-2025-488613.md",
+   "pagines": 5,
+   "paraules": 1095,
+   "sha256": "e2be39dba8d24599",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20524401",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
+    }
+   }
+  }
+ ]
+}
