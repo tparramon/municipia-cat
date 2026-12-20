@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43176",
+  "nom": "Vimbodí i Poblet",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.vimbodiipoblet.cat",
+  "slug_portal": "vimbodiipoblet"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vimbodiipoblet/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 21,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-e09f4a",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament de Vimbodí i Poblet per a l'execució del Pla ImpulsDipta 2024-2027 al municipi.",
+   "data": "2024-08-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2479/2024_11_2479_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2479/2024_11_2479_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "8c1b22503992236f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-6f654f",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Vimbodí i Poblet.",
+   "data": "2022-01-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3973/2022_11_3973_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3973/2022_11_3973_0.pdf",
+   "fitxer": "documents/CVL-2022-6f654f.md",
+   "pagines": 11,
+   "paraules": 4987,
+   "sha256": "3630bc51d9a80ae9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2009-8ed1ed",
+   "titol": "Conveni de col·laboració entre el Ministeri de Foment i el Departament de Política Territorial i Obres Públiques de la Generalitat de Catalunya i l'Ajuntament de Vimbodí i Poblet, per a l'ampliació del pas subterrani del ferrocarril a Vimbodí.",
+   "data": "2009-11-27",
+   "url": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fila no porta cap enllas.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

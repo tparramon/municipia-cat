@@ -1,0 +1,37 @@
+---
+id: "PR-2025-afcb3e"
+tipus: "pressupost"
+municipi: "43006"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 2/25 (BOPT 0)"
+data: "2025-11-10"
+font:
+  url: "https://www.dipta.cat/bopt/web/anunci/352350"
+  pdf: "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352350"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "49876094e40290b2"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/18692877"
+---
+
+<!-- pàgina 1 -->
+
+## AJUNTAMENT 
+
+D’ALDOVER 
+
+Plaça de l’Església, núm. 3 Telèfon: 977 47 32 02 
+
+# **8. ANUNCI D’APROVACIÓ INICIAL** 
+
+En data 30/10/2025 Ple de l’Ajuntament ha aprovat inicialment l'expedient de suplement de crèdit finançat amb romanent de tresoreria per a despeses generals. 
+
+L’expedient de referència, s'exposa al públic a la Secretaria de l'Ajuntament, durant el termini de quinze dies hàbils des de la publicació al BOP, durant els quals s'admetran reclamacions davant d'aquesta corporació. 
+
+En el supòsit que no es presentin reclamacions, l'acord inicial esdevindrà definitiu. 
+
+L’alcaldessa, 2025.10.30 16:58:54 +01'00' 
+
+Rosalia Pegueroles Gisbert
