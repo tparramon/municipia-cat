@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 8,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 61,
+  "pagines": 69,
   "ocr": 0,
-  "pendents": 9
+  "pendents": 7
  },
- "pendents": 9,
+ "pendents": 7,
  "documents": [
   {
    "id": "RP-2026-14daa1",
@@ -291,6 +291,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425425"
+  },
+  {
+   "id": "RP-2023-305b01",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2023-04-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230428&anyp=2023&num=03400&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230428&anyp=2023&num=03400&v=i",
+   "fitxer": "documents/RP-2023-305b01.md",
+   "pagines": 4,
+   "paraules": 1224,
+   "sha256": "ab3f592429f64796",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425467"
+  },
+  {
+   "id": "RP-2023-12c01c",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova — Prova de català (BOPT 0)",
+   "data": "2023-04-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230420&anyp=2023&num=03118&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230420&anyp=2023&num=03118&v=i",
+   "fitxer": "documents/RP-2023-12c01c.md",
+   "pagines": 4,
+   "paraules": 1205,
+   "sha256": "470990fa3cfff8c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13425425"
   }

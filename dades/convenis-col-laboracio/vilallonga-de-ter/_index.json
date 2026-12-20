@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 17,
+  "total": 18,
   "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 118,
+  "pagines": 122,
   "ocr": 0,
-  "pendents": 17
+  "pendents": 16
  },
- "pendents": 17,
+ "pendents": 16,
  "documents": [
   {
    "id": "CVL-2024-00af8d",
@@ -348,6 +348,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-a1b577",
+   "titol": "Conveni entre el Consell Comarcal del Ripollès i l'Ajuntament de Vilallonga de Ter per al cofinançament dels serveis en matèria de joventut per a l'any 2019.",
+   "data": "2019-04-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1078/2019_11_1078_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1078/2019_11_1078_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "881eca49d91cd3a8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }
