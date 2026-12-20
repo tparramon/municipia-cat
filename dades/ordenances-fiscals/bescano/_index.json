@@ -1,0 +1,439 @@
+{
+ "municipi": {
+  "ine": "17020",
+  "nom": "Bescanó",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.bescano.cat",
+  "slug_portal": "bescano"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/bescano/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2024,
+   2025,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 10,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2024,
+  2025,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-605287",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 1 ordenances fiscals sobre impostos i 2 sobre taxes (5, 9 i 10) (BOPG 214)",
+   "data": "2023-11-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409447.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409447.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/214/202321409447.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenances fiscals sobre impostos i 2 sobre taxes (5, 9 i 10)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d865f2",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 1 ordenances fiscals sobre impostos i 2 sobre taxes (5, 9 i 10) (BOPG 7)",
+   "data": "2024-01-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/7/20247024.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/7/20247024.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/7/20247024.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenances fiscals sobre impostos i 2 sobre taxes (5, 9 i 10)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 7
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5be064",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 94)",
+   "data": "2024-05-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404036.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404036.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404036.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 94
+    }
+   }
+  },
+  {
+   "id": "OF-2024-de1eb1",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 138)",
+   "data": "2024-07-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/138/202413806163.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/138/202413806163.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/138/202413806163.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 138
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d76f61",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Preus públics pel no retorn o mal estat de gots cedits a les entitats per a l'organització d'actes (BOPG 155)",
+   "data": "2024-08-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/155/202415507042.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/155/202415507042.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/155/202415507042.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preus públics pel no retorn o mal estat de gots cedits a les entitats per a l'organització d'actes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 155
+    }
+   }
+  },
+  {
+   "id": "OF-2024-1eb9ff",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Preus públics de la tarja de la deixalleria (BOPG 156)",
+   "data": "2024-08-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607085.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607085.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607085.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Preus públics de la tarja de la deixalleria",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 156
+    }
+   }
+  },
+  {
+   "id": "OF-2024-66e8ad",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres i OF núm. 10, a taxa per la prestació del servei de prevenció dels incendis forestals en les urbanitzacions (BOPG 208)",
+   "data": "2024-10-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809385.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809385.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/208/202420809385.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres i OF núm. 10, a taxa per la prestació del servei de prevenció dels incendis forestals en les urbanitzacions",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 208
+    }
+   }
+  },
+  {
+   "id": "OF-2024-33bffa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres i OF núm. 10, a taxa per la prestació del servei de prevenció dels incendis forestals en les urbanitzacions (BOPG 243)",
+   "data": "2024-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011144.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011144.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011144.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres i OF núm. 10, a taxa per la prestació del servei de prevenció dels incendis forestals en les urbanitzacions",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1f69d6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 9, taxes per prestació de servei i realització d'activitats municipals (BOPG 195)",
+   "data": "2026-10-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508583.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508583.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508583.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 9, taxes per prestació de servei i realització d'activitats municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 195
+    }
+   }
+  },
+  {
+   "id": "OF-2026-14a677",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 9, taxes per prestació de servei i realització d'activitats municipals (BOPG 235)",
+   "data": "2026-12-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/235/2026235010453.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/235/2026235010453.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/235/2026235010453.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 9, taxes per prestació de servei i realització d'activitats municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 235
+    }
+   }
+  }
+ ]
+}
