@@ -1,0 +1,510 @@
+{
+ "municipi": {
+  "ine": "08063",
+  "nom": "Castellolí",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.castelloli.cat",
+  "slug_portal": "castelloli"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/castelloli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 48,
+  "publicacions": 10,
+  "publicacions_text": 10,
+  "amb_text": 10
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-0a644b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-10-23",
+   "url": "http://bop.diba.cat/anunci/3688113",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3688113",
+   "fitxer": "documents/OF-2024-0a644b.md",
+   "pagines": 2,
+   "paraules": 544,
+   "sha256": "9cd73e055932482d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "43"
+     ],
+     "TX-AIGUA": [
+      "17"
+     ],
+     "TX-DOCUMENTS": [
+      "22"
+     ],
+     "TX-ESPECTACLES": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e56941",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3708947",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3708947",
+   "fitxer": "documents/OF-2024-e56941.md",
+   "pagines": 55,
+   "paraules": 5853,
+   "sha256": "cb949eca7fd4aed7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (55 pàgines). S'ha transcrit el que fa referència a Castellolí (pàg. 31–32, 37–38, 43–47, 54–55); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "31–32, 37–38, 43–47, 54–55",
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "43"
+     ],
+     "TX-AIGUA": [
+      "17"
+     ],
+     "TX-ESPECTACLES": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f4e61b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 41, taxa per la prestació del servei de recollida d'animals (BOPB 0)",
+   "data": "2025-01-02",
+   "url": "https://bop.diba.cat/anunci/3714163/",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714163",
+   "fitxer": "documents/OF-2025-f4e61b.md",
+   "pagines": 1,
+   "paraules": 126,
+   "sha256": "12adab540ba869a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ANIMALS": [
+      "41"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 41, taxa per la prestació del servei de recollida d'animals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-41d839",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 41, taxa per la prestació del servei de recollida d'animals (BOPB 0)",
+   "data": "2025-01-16",
+   "url": "http://bop.diba.cat/anunci/3719609",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3719609",
+   "fitxer": "documents/OF-2025-41d839.md",
+   "pagines": 2,
+   "paraules": 727,
+   "sha256": "a22294f078b23643",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ANIMALS": [
+      "41"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 41, taxa per la prestació del servei de recollida d'animals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-928d4c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (16, 17 i 42) (BOPB 0)",
+   "data": "2025-05-29",
+   "url": "http://bop.diba.cat/anunci/3773676",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3773676",
+   "fitxer": "documents/OF-2025-928d4c.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "5c1e7260f5f2039d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (16, 17 i 42)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-11881e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (16, 17 i 42) (BOPB 0)",
+   "data": "2025-06-20",
+   "url": "http://bop.diba.cat/anunci/3783323",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3783323",
+   "fitxer": "documents/OF-2025-11881e.md",
+   "pagines": 8,
+   "paraules": 3540,
+   "sha256": "ee5dd8367539854d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (16, 17 i 42)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e3f478",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-11-06",
+   "url": "http://bop.diba.cat/anunci/3852310",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3852310",
+   "fitxer": "documents/OF-2025-e3f478.md",
+   "pagines": 2,
+   "paraules": 509,
+   "sha256": "a52341d354d60d4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20573198",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "43"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dff8a0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3877699",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877699",
+   "fitxer": "documents/OF-2025-dff8a0.md",
+   "pagines": 54,
+   "paraules": 7225,
+   "sha256": "d402ce0125422f26",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (54 pàgines). S'ha transcrit el que fa referència a Castellolí (pàg. 27–28, 35–36, 40–41, 44–45, 53–54); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "27–28, 35–36, 40–41, 44–45, 53–54",
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20573198",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-275e53",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-10-08",
+   "url": "http://bop.diba.cat/anunci/3998653",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3998653",
+   "fitxer": "documents/OF-2026-275e53.md",
+   "pagines": 2,
+   "paraules": 624,
+   "sha256": "ac381ef64fcfeafc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22297166",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "43"
+     ],
+     "TX-AIGUA": [
+      "17"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-706abe",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-01",
+   "url": "http://bop.diba.cat/anunci/4019582",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4019582",
+   "fitxer": "documents/OF-2026-706abe.md",
+   "pagines": 52,
+   "paraules": 4608,
+   "sha256": "d32d57e043f85d67",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (52 pàgines). S'ha transcrit el que fa referència a Castellolí (pàg. 30–31, 36–37, 39–41, 51–52); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "30–31, 36–37, 39–41, 51–52",
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22297166",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

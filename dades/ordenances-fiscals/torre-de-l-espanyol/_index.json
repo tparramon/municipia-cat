@@ -1,0 +1,429 @@
+{
+ "municipi": {
+  "ine": "43152",
+  "nom": "Torre de l'Espanyol",
+  "comarca": "Ribera d'Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www.torredelespanyol.cat",
+  "slug_portal": "torredelespanyol"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torredelespanyol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 127,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-534dcc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — 4 ordenances fiscals sobre impostos, 1 sobre taxes i de contribucions especials (BOPT 0)",
+   "data": "2024-10-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09761&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09761&v=i",
+   "fitxer": "documents/OF-2024-534dcc.md",
+   "pagines": 2,
+   "paraules": 453,
+   "sha256": "916367868ce51a9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347507",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4l"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "4 ordenances fiscals sobre impostos, 1 sobre taxes i de contribucions especials",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a4c150",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxes i preus públics (BOPT 0)",
+   "data": "2024-10-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09757&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09757&v=i",
+   "fitxer": "documents/OF-2024-a4c150.md",
+   "pagines": 2,
+   "paraules": 536,
+   "sha256": "9b3489f2804da1d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347507",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxes i preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b2c152",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes, preus públics i contribucions especials (BOPT 0)",
+   "data": "2024-12-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11780&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11780&v=i",
+   "fitxer": "documents/OF-2024-b2c152.md",
+   "pagines": 48,
+   "paraules": 13349,
+   "sha256": "ddfe66244ef15d17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 48,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347507",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "OGGIR",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2",
+      "3.2"
+     ],
+     "IVTM": [
+      "3",
+      "3.3"
+     ],
+     "ICIO": [
+      "4.1",
+      "4l"
+     ],
+     "CE": [
+      "3",
+      "5",
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2",
+      "6.2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes, preus públics i contribucions especials",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f3531e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Preu públic que regula la venda de samarretes per a activitats lúdiques, culturals i festives (BOPT 0)",
+   "data": "2025-07-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347930",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347930",
+   "fitxer": "documents/OF-2025-f3531e.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "fba6318a28571dcb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347507",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic que regula la venda de samarretes per a activitats lúdiques, culturals i festives",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7a2e94",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic que regula la venda de samarretes per a activitats lúdiques, culturals i festives (BOPT 0)",
+   "data": "2025-09-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350559",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350559",
+   "fitxer": "documents/OF-2025-7a2e94.md",
+   "pagines": 1,
+   "paraules": 322,
+   "sha256": "bad51f7e3b07b56d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347507",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic que regula la venda de samarretes per a activitats lúdiques, culturals i festives",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9b4bd7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 1 sobre taxes, l'Ordenança de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2025-11-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352769",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352769",
+   "fitxer": "documents/OF-2025-9b4bd7.md",
+   "pagines": 37,
+   "paraules": 13430,
+   "sha256": "a73d4930b6c20c41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20616086",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2",
+      "3.2"
+     ],
+     "IVTM": [
+      "3",
+      "3.3"
+     ],
+     "ICIO": [
+      "4.1",
+      "4a",
+      "4l"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "3",
+      "5",
+      "6",
+      "37"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2",
+      "6.2",
+      "7"
+     ],
+     "PP-ACTIVITATS": [
+      "7.14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes, l'Ordenança de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5417d3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 5 ordenances fiscals sobre impostos, 1 sobre taxes, l'Ordenança de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2025-12-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354873",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354873",
+   "fitxer": "documents/OF-2025-5417d3.md",
+   "pagines": 36,
+   "paraules": 13156,
+   "sha256": "22d91432d1c5a96b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 36,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20616086",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "OGGIR",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2",
+      "3.2"
+     ],
+     "IVTM": [
+      "3",
+      "3.3"
+     ],
+     "ICIO": [
+      "4.1",
+      "4l"
+     ],
+     "CE": [
+      "3",
+      "5",
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2",
+      "6.2"
+     ],
+     "PP-ACTIVITATS": [
+      "7.14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes, l'Ordenança de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

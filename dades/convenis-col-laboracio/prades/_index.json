@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43116",
+  "nom": "Prades",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://prades.cat",
+  "slug_portal": "prades"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/prades/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 39,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2021-47940d",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Prades.",
+   "data": "2021-06-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4410/2021_11_4410_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4410/2021_11_4410_0.pdf",
+   "fitxer": "documents/CVL-2021-47940d.md",
+   "pagines": 11,
+   "paraules": 5006,
+   "sha256": "133e5e011c8f8ef1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-6fac19",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament de Prades per a la gestió de la infraestructura municipal de sanejament en alta.",
+   "data": "2020-06-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3445/2020_11_3445_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3445/2020_11_3445_0.pdf",
+   "fitxer": "documents/CVL-2020-6fac19.md",
+   "pagines": 7,
+   "paraules": 3195,
+   "sha256": "f32c024126d1ee98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-160902",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament de Prades en matèria de serveis socials.",
+   "data": "2018-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_3132/2018_11_3132_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_3132/2018_11_3132_0.pdf",
+   "fitxer": "documents/CVL-2018-160902.md",
+   "pagines": 21,
+   "paraules": 9278,
+   "sha256": "ebed923d95308353",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

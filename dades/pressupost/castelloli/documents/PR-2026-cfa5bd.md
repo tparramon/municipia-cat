@@ -1,0 +1,33 @@
+---
+id: "PR-2026-cfa5bd"
+tipus: "pressupost"
+municipi: "08063"
+titol: "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 4/26 (BOPB 0)"
+data: "2026-04-30"
+font:
+  url: "http://bop.diba.cat/anunci/3932102"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3932102"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "e5a3575b541fd55e"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/20855445"
+---
+
+<!-- pàgina 1 -->
+
+# **EDICTE** 
+
+Aprovat inicialment pel Ple de la Corporació en sessió de data 21 d’abril de 2026,  l’expedient de modificació de crèdits nº. 4/26 del pressupost municipal de 2026, s'exposa al públic a la Secretaria d'aquest Ajuntament pel termini de quinze dies, a partir de l'endemà de la publicació d'aquest edicte en el Butlletí Oficial de la Província, durant els quals els interessats podran examinar-lo i presentar reclamacions davant l’alcalde, de conformitat amb allò que disposen els articles 180 i 158.2 de la Llei 39/1988, de 28 de desembre. 
+
+La qual cosa es fa pública per a general coneixement. 
+
+Castellolí, 23 d’abril de 2026 
+
+L'Alcalde, 
+
+Joan Serra Muset 
+
+Av. de la Unió, 60 – Tel. 938084000 – fax 938083111 – 08719 CASTELLOLÍ NIF: P-0806200-B e-mail: castelloli@diba.cat
