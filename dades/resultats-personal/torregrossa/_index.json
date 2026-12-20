@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1,
   "ocr": 0,
-  "pendents": 24
+  "pendents": 23
  },
- "pendents": 24,
+ "pendents": 23,
  "documents": [
   {
    "id": "RP-2026-94cc1d",
@@ -185,6 +185,25 @@
    "titol": "Borsa de treball de places de Peó de neteja i llar de jubilats — Llista d'admesos i exclosos. Data de la prova — Prova de català (TA 0)",
    "data": "2025-10-31",
    "url": "https://tauler.seu-e.cat/detall?idEns=2523040003&idEdicte=594861",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2025-f1083a",
+   "titol": "Borsa de treball de places de Peó de neteja i llar de jubilats — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2025-10-16",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2523040003&idEdicte=591842",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

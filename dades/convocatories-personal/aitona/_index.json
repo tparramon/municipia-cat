@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 17,
   "ocr": 0,
-  "pendents": 168
+  "pendents": 167
  },
- "pendents": 168,
+ "pendents": 167,
  "documents": [
   {
    "id": "CP-2026-d1d1b2",
@@ -204,6 +204,25 @@
    "titol": "1 plaça de Tècnic d'educació infantil (TEI). Programa jove en pràctiques — Llista d'admesos i exclosos. Data de la prova — Entrevistes: 11/02/2026 (TA 0)",
    "data": "2026-02-09",
    "url": "https://tauler.seu-e.cat/detall?idEns=2503870005&idEdicte=2503870005_11806",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2026-0d1eff",
+   "titol": "1 plaça de Tècnic d'educació infantil (TEI). Programa jove en pràctiques — Bases específiques. Convocatòria (TA 0)",
+   "data": "2026-01-29",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2503870005&idEdicte=2503870005_11726",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
