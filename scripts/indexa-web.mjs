@@ -3,7 +3,10 @@
 //
 //   web/public/dades/index.json            mapa ine -> slug dels municipis
 //   web/public/dades/<slug>/index.json     arbre del portal (families > blocs > seccions)
-//   web/public/dades/<slug>/taules/<t>.json taules grans (pressupostos, plantilles)
+//   web/public/dades/<slug>/taules.json   totes les taules grans del municipi
+//                                         (pressupostos, plantilles...), un sol
+//                                         fitxer per no passar el topall de
+//                                         20.000 fitxers de Cloudflare Pages
 //
 // El text dels documents NO es copia aqui: cada document porta la `ruta` del seu
 // `.md` a `dades/`, i la web el demana a `/text/<ine>/<id>.md`. Aixi el
@@ -394,7 +397,12 @@ let totalDocs = 0
 
 for (const [ine, dadesMunicipi] of municipis) {
   const destiMun = resolve(DESTI, dadesMunicipi.slug)
-  await mkdir(resolve(destiMun, 'taules'), { recursive: true })
+  await mkdir(destiMun, { recursive: true })
+  // Les taules grans d'aquest municipi, per id de tipus. Es desen totes juntes
+  // en un sol `taules.json`: amb un fitxer per tipus i municipi eren prop de
+  // 18.000 fitxers i el desplegament de Cloudflare Pages en té un topall de
+  // 20.000 (el 20/12 va caure per això, amb 21.368).
+  const taulesMunicipi = {}
   mapa[ine] = dadesMunicipi.slug
 
   // Els enllacos al portal (la portada i la font de cada seccio) es construeixen
@@ -527,13 +535,7 @@ for (const [ine, dadesMunicipi] of municipis) {
           if (tipus.id !== 'planejament-rpuc') {
             resumPortal = { ...(resumPortal ?? {}), ...tipus.resum }
           }
-          if (tipus.taula) {
-            await writeFile(
-              resolve(destiMun, 'taules', `${tipus.id}.json`),
-              `${JSON.stringify(tipus.taula)}\n`,
-              'utf8'
-            )
-          }
+          if (tipus.taula) taulesMunicipi[tipus.id] = tipus.taula
           for (const grup of tipus.grups) {
             const documents = []
             for (const doc of grup.documents) {
@@ -864,6 +866,9 @@ for (const [ine, dadesMunicipi] of municipis) {
   sortida.resum.puntuacio = puntuacioDe(sortida.resum)
 
   await writeFile(resolve(destiMun, 'index.json'), `${JSON.stringify(sortida)}\n`, 'utf8')
+  if (Object.keys(taulesMunicipi).length) {
+    await writeFile(resolve(destiMun, 'taules.json'), `${JSON.stringify(taulesMunicipi)}\n`, 'utf8')
+  }
   resums[ine] = {
     slug: dadesMunicipi.slug,
     nom: dadesMunicipi.municipi.nom,
