@@ -1,0 +1,251 @@
+{
+ "municipi": {
+  "ine": "43164",
+  "nom": "Vespella de Gaià",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "http://www.vespella.altanet.org",
+  "slug_portal": "vespelladegaia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vespelladegaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2026
+  ],
+  "pagines": 10,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2024,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-c89f02",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa recollida d'escombraries (BOPT 0)",
+   "data": "2023-12-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231213&anyp=2023&num=10856&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231213&anyp=2023&num=10856&v=i",
+   "fitxer": "documents/OF-2023-c89f02.md",
+   "pagines": 2,
+   "paraules": 506,
+   "sha256": "2ff0889dfb1e7603",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16533699",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-042dc4",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Taxa recollida d'escombraries (BOPT 0)",
+   "data": "2024-03-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240326&anyp=2024&num=02530&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240326&anyp=2024&num=02530&v=i",
+   "fitxer": "documents/OF-2024-042dc4.md",
+   "pagines": 4,
+   "paraules": 1429,
+   "sha256": "06eb47e31c630f9a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16533699",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e1ebd5",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Tarifes de subministrament d'aigua (BOPT 0)",
+   "data": "2024-08-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240805&anyp=2024&num=06762&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240805&anyp=2024&num=06762&v=i",
+   "fitxer": "documents/OF-2024-e1ebd5.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "9b1172ce0d50bd23",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16533699",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Tarifes de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-fafade",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — Tarifes de subministrament d'aigua (BOPT 0)",
+   "data": "2024-09-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240930&anyp=2024&num=08438&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240930&anyp=2024&num=08438&v=i",
+   "fitxer": "documents/OF-2024-fafade.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "2389a6961f839123",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16533699",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f458e8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Tarifes de subministrament d'aigua (BOPT 0)",
+   "data": "2026-05-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359095",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359095",
+   "fitxer": "documents/OF-2026-f458e8.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "f453091027449141",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21523752",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Tarifes de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f96ec6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Tarifes de subministrament d'aigua (BOPT 0)",
+   "data": "2026-06-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361589",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361589",
+   "fitxer": "documents/OF-2026-f96ec6.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "21bc8d5a55351012",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21523752",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

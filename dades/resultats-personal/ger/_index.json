@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "17078",
+  "nom": "Ger",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.ajger.cat",
+  "slug_portal": "ger"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/ger/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2025-2999d8",
+   "titol": "Borsa de treball de places de Socorrista aquàtic",
+   "data": "2025-05-21",
+   "url": "https://ajger.eadministracio.cat/board",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2025-5d6293",
+   "titol": "Borsa de treball de places de Socorrista aquàtic — Bases específiques. Convocatòria. Temari (BOPG 68)",
+   "data": "2025-04-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/68/20256803083.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/68/20256803083.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/68/20256803083.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

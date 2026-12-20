@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43172",
+  "nom": "Vilaverd",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://vilaverd.cat",
+  "slug_portal": "vilaverd"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vilaverd/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 37,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-e86678",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament de Vilaverd per a l'execució del Pla Impulsdipta 2024-2027 al Municipi.",
+   "data": "2024-09-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2462/2024_11_2462_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2462/2024_11_2462_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "073110230be95f3d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-b6831d",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona i l'Ajuntament Vilaverd per a l'execució del Pla Impulsa 2024-2027 al municipi.",
+   "data": "2024-09-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2432/2024_11_2432_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2432/2024_11_2432_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "e3c01e61fa77921d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-b6c4df",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Vilaverd per a la implantació del primer cicle de l'educació infantil a l'escola rural del Montgoi - ZER Poblet, 43005017.",
+   "data": "2024-04-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0472/2024_5_0472_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0472/2024_5_0472_0.pdf",
+   "fitxer": "documents/CVL-2024-b6c4df.md",
+   "pagines": 6,
+   "paraules": 2491,
+   "sha256": "0c2c1fec767d8e46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-180303",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Vilaverd.",
+   "data": "2021-08-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4420/2021_11_4420_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4420/2021_11_4420_0.pdf",
+   "fitxer": "documents/CVL-2021-180303.md",
+   "pagines": 11,
+   "paraules": 4948,
+   "sha256": "ef1d8c8efa7eed3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

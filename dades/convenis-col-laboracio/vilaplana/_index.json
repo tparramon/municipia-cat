@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43169",
+  "nom": "Vilaplana",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://www.vilaplana.cat/ca",
+  "slug_portal": "vilaplana"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vilaplana/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 24,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-0118c4",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Vilaplana per a la implantació del primer cicle de l'educació infantil a l'escola rural Cingle Roig - Baix Camp Nord, 43010621.",
+   "data": "2024-04-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0592/2024_5_0592_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0592/2024_5_0592_0.pdf",
+   "fitxer": "documents/CVL-2024-0118c4.md",
+   "pagines": 5,
+   "paraules": 2269,
+   "sha256": "bd6a9c66227a5051",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-81ee3f",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament de Vilaplana, per a la itinerància de l'exposició Llum a l'ànima. Palmira Jaquetti, 1895-1963.",
+   "data": "2023-09-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1710/2023_5_1710_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1710/2023_5_1710_0.pdf",
+   "fitxer": "documents/CVL-2023-81ee3f.md",
+   "pagines": 3,
+   "paraules": 1282,
+   "sha256": "0cd710027239d43f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-7697a9",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Vilaplana.",
+   "data": "2022-02-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3965/2022_11_3965_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3965/2022_11_3965_0.pdf",
+   "fitxer": "documents/CVL-2022-7697a9.md",
+   "pagines": 11,
+   "paraules": 4544,
+   "sha256": "8bf1ba71fd2e02c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-c0dd56",
+   "titol": "Conveni entre BASE-Gestió d'Ingressos i l'Ajuntament de Vilaplana per a la implantació de caixers automàtics",
+   "data": "2018-02-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2873/2018_11_2873_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2873/2018_11_2873_0.pdf",
+   "fitxer": "documents/CVL-2018-c0dd56.md",
+   "pagines": 5,
+   "paraules": 1500,
+   "sha256": "94052a2ed7785a07",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
