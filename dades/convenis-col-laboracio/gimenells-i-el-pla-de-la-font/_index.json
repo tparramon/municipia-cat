@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25912",
+  "nom": "Gimenells i el Pla de la Font",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.gimenells.cat",
+  "slug_portal": "gimenellsielpladelafont"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/gimenellsielpladelafont/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2025-1b417f",
+   "titol": "Acte d'adhesió de l'Ajuntament de Ajuntament de Gimenells i el Pla de la Font al Conveni de col·laboració de 19 de desembre de 2024, entre el Consorci Localret i el Departament d'Empresa i Treball de la Generalitat de Catalunya.",
+   "data": "2025-09-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0762/2025_5_0762_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0762/2025_5_0762_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "cd7425174649c924",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-d66762",
+   "titol": "Conveni de col·laboració entre l'Associació Reintegra, Troca, Empresa d'Inserció, el Consell Comarcal del Segrià, l'Ajuntament d'Aitona i l'Ajuntament de Gimenells i el Pla de la Font per a l'actuació formativa en el marc del programa 'Treball i Formació Línia joves tutelats i extutelats 2022'.",
+   "data": "2023-04-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1452/2023_11_1452_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1452/2023_11_1452_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 6,
+   "sha256": "b5f13ef6fd034df9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

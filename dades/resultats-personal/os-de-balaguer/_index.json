@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "25156",
+  "nom": "Os de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.osbalaguer.cat",
+  "slug_portal": "osdebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/osdebalaguer/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 1,
+  "sense_document": 3,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2026-0d08b4",
+   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic",
+   "data": "2026-07-20",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2515690004&idEdicte=640387",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2026-9ff9e1",
+   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "data": "2026-07-15",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2515690004&idEdicte=639561",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2026-87dd49",
+   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "data": "2026-06-26",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2515690004&idEdicte=636050",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2026-58cea0",
+   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Bases específiques. Convocatòria (BOPL 104)",
+   "data": "2026-06-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404511.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404511.pdf",
+   "fitxer": "documents/RP-2026-58cea0.md",
+   "pagines": 10,
+   "paraules": 4663,
+   "sha256": "acdc0f1c46b27ae4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21692423"
+  }
+ ]
+}

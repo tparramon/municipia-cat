@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "17050",
+  "nom": "Cervià de Ter",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.cerviadeter.cat",
+  "slug_portal": "cerviadeter"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/cerviadeter/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2019-db3a45",
+   "titol": "1 plaça d'Agutzil (encarregat dels serveis municipals)",
+   "data": "2019-04-05",
+   "url": "http://webspobles2.ddgi.cat/cerviadeter/media/sites/127/08.1-CERVI%C3%80-Agutzil-Llista-aprovats-.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://webspobles2.ddgi.cat/cerviadeter/media/sites/127/08.1-CERVI%C3%80-Agutzil-Llista-aprovats-.pdf (http://webspobles2.ddgi.cat/cerviadeter/media/sites/127/08.1-CERVI%C3%80-Agutzil-Llista-aprovats-.pdf: webspobles2.ddgi.cat: 6 fallades seguides; no es torna a provar en aquest",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2019-7dad76",
+   "titol": "1 plaça d'Agutzil (encarregat dels serveis municipals) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2019-03-21",
+   "url": "http://webspobles2.ddgi.cat/cerviadeter/media/sites/127/Edicte-llista-admesos.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://webspobles2.ddgi.cat/cerviadeter/media/sites/127/Edicte-llista-admesos.pdf (http://webspobles2.ddgi.cat/cerviadeter/media/sites/127/Edicte-llista-admesos.pdf: webspobles2.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2019-c188ac",
+   "titol": "1 plaça d'Agutzil (encarregat dels serveis municipals) — Bases específiques. Convocatòria (BOPG 28)",
+   "data": "2019-02-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/28/2019280791.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/28/2019280791.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/28/2019280791.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
