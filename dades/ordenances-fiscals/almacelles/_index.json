@@ -1,0 +1,257 @@
+{
+ "municipi": {
+  "ine": "25019",
+  "nom": "Almacelles",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.almacelles.cat",
+  "slug_portal": "almacelles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/almacelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 18,
+  "publicacions": 6,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-751ef0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 23, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic (BOPL 231)",
+   "data": "2024-11-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/231/202423109854.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/231/202423109854.pdf",
+   "fitxer": "documents/OF-2024-751ef0.md",
+   "pagines": 7,
+   "paraules": 1755,
+   "sha256": "a33a8f1ca6beb1de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18512680",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 231
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dca8a0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 23, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic (BOPL 40)",
+   "data": "2025-02-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/40/20254001642.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/40/20254001642.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 1956,
+   "sha256": "357409b6caa1311e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18512680",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 40
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c0afa5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic dels entrepans que es venguin en el marc de celebracions de festes, activitats i altres (BOPL 41)",
+   "data": "2025-02-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/41/20254101706.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/41/20254101706.pdf",
+   "fitxer": "documents/OF-2025-c0afa5.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "c725a79aad02eb0e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18512680",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic dels entrepans que es venguin en el marc de celebracions de festes, activitats i altres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8a297e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per dinars i sopars populars, casetes per les penyes i gots reutilitzables (BOPL 169)",
+   "data": "2025-09-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/169/202516907332.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/169/202516907332.pdf",
+   "fitxer": "documents/OF-2025-8a297e.md",
+   "pagines": 1,
+   "paraules": 291,
+   "sha256": "26fa3f1b75ea78cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18512680",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per dinars i sopars populars, casetes per les penyes i gots reutilitzables",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 169
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f2ecc1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, Parc de Nadal (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010791.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010791.pdf",
+   "fitxer": "documents/OF-2025-f2ecc1.md",
+   "pagines": 1,
+   "paraules": 209,
+   "sha256": "6083d504c8933417",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18512680",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, Parc de Nadal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-efdd9b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pel sopar popular de les Festes de l'Aigua 2026 (BOPL 39)",
+   "data": "2026-02-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/39/20263901433.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/39/20263901433.pdf",
+   "fitxer": "documents/OF-2026-efdd9b.md",
+   "pagines": 1,
+   "paraules": 262,
+   "sha256": "e63f202268e5abfd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21153606",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pel sopar popular de les Festes de l'Aigua 2026",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 39
+    }
+   }
+  }
+ ]
+}

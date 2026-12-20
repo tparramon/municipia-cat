@@ -1,0 +1,742 @@
+{
+ "municipi": {
+  "ine": "08108",
+  "nom": "Lliçà de Vall",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.llissadevall.cat",
+  "slug_portal": "llicadevall"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/llicadevall/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 150,
+  "publicacions": 16,
+  "publicacions_text": 16,
+  "amb_text": 16
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b64bbf",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-28",
+   "url": "http://bop.diba.cat/anunci/3689850",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689850",
+   "fitxer": "documents/OF-2024-b64bbf.md",
+   "pagines": 28,
+   "paraules": 8594,
+   "sha256": "fbacc116a0c345df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306542",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IVTM": [
+      "1.2"
+     ],
+     "ICIO": [
+      "1.3"
+     ],
+     "OGGIR": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "3.20"
+     ],
+     "TX-AIGUA": [
+      "3.10"
+     ],
+     "TX-CEMENTIRI": [
+      "3.5"
+     ],
+     "TX-DOCUMENTS": [
+      "3.1"
+     ],
+     "TX-URBANISME": [
+      "3.3"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5c00c2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3691814",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691814",
+   "fitxer": "documents/OF-2024-5c00c2.md",
+   "pagines": 4,
+   "paraules": 1034,
+   "sha256": "b301ec14e2da48ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306542",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ac12f9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3714992",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714992",
+   "fitxer": "documents/OF-2024-ac12f9.md",
+   "pagines": 129,
+   "paraules": 7706,
+   "sha256": "a8a315bdf589aef4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (129 pàgines). S'ha transcrit el que fa referència a Lliçà de Vall (pàg. 20–22, 33–34, 41–42, 51–52, 59–62, 64–66, 69–70, 75–76, 128–129); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "20–22, 33–34, 41–42, 51–52, 59–62, 64–66, 69–70, 75–76, 128–129",
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306542",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "3.3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-aec1b6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic 4.16 per la prestació del servei del Casal d'Estiu Jove (BOPB 0)",
+   "data": "2025-04-01",
+   "url": "http://bop.diba.cat/anunci/3751417",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3751417",
+   "fitxer": "documents/OF-2025-aec1b6.md",
+   "pagines": 4,
+   "paraules": 1379,
+   "sha256": "53d8fbc377138bcd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306542",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic 4.16 per la prestació del servei del Casal d'Estiu Jove",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3acd26",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic 4.17, del sopar jove de Festa Major (BOPB 0)",
+   "data": "2025-06-06",
+   "url": "http://bop.diba.cat/anunci/3778762",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778762",
+   "fitxer": "documents/OF-2025-3acd26.md",
+   "pagines": 2,
+   "paraules": 847,
+   "sha256": "6d4f58ad15a1e681",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306542",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic 4.17, del sopar jove de Festa Major",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0303b8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic 4.18, servei de dinar popular per la Fira de Nadal (BOPB 0)",
+   "data": "2025-12-02",
+   "url": "http://bop.diba.cat/anunci/3868611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3868611",
+   "fitxer": "documents/OF-2025-0303b8.md",
+   "pagines": 3,
+   "paraules": 879,
+   "sha256": "fceedda9f3ddbda1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306542",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "4.18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic 4.18, servei de dinar popular per la Fira de Nadal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f061db",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3847027",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3847027",
+   "fitxer": "documents/OF-2025-f061db.md",
+   "pagines": 29,
+   "paraules": 9175,
+   "sha256": "7940aa009c714835",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525612",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IAE": [
+      "1.5"
+     ],
+     "IVTM": [
+      "1.2"
+     ],
+     "TX-RESIDUS": [
+      "3.20"
+     ],
+     "TX-DOCUMENTS": [
+      "3.1"
+     ],
+     "TX-URBANISME": [
+      "3.3"
+     ],
+     "TX-GRUA": [
+      "3.8"
+     ],
+     "TX-ANIMALS": [
+      "3.13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dec5f8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3878287",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878287",
+   "fitxer": "documents/OF-2025-dec5f8.md",
+   "pagines": 134,
+   "paraules": 6605,
+   "sha256": "e140c4117bebbe44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (134 pàgines). S'ha transcrit el que fa referència a Lliçà de Vall (pàg. 12–14, 57–58, 60–61, 65–70, 73–74, 82–83, 133–134); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "12–14, 57–58, 60–61, 65–70, 73–74, 82–83, 133–134",
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525612",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "3.3"
+     ],
+     "TX-ANIMALS": [
+      "3.13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-09015a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic 4.21 pel servei de sortida d'esquiada Jove (BOPB 0)",
+   "data": "2026-03-12",
+   "url": "http://bop.diba.cat/anunci/3910067",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910067",
+   "fitxer": "documents/OF-2026-09015a.md",
+   "pagines": 3,
+   "paraules": 983,
+   "sha256": "913b2ea1ebc050be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525612",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic 4.21 pel servei de sortida d'esquiada Jove",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c66830",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics 4.20, sortides i/o activitats de caire divulgatiu organitzats per l'Àrea de Medi Ambient (BOPB 0)",
+   "data": "2026-04-17",
+   "url": "http://bop.diba.cat/anunci/3929288",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3929288",
+   "fitxer": "documents/OF-2026-c66830.md",
+   "pagines": 3,
+   "paraules": 785,
+   "sha256": "926cc3ba811b9fea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525612",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics 4.20, sortides i/o activitats de caire divulgatiu organitzats per l'Àrea de Medi Ambient",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-df1a02",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic 4.16, servei del casal d'estiu jove (BOPB 0)",
+   "data": "2026-06-01",
+   "url": "http://bop.diba.cat/anunci/3949924",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3949924",
+   "fitxer": "documents/OF-2026-df1a02.md",
+   "pagines": 4,
+   "paraules": 1351,
+   "sha256": "de28006a958fd67e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525612",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic 4.16, servei del casal d'estiu jove",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-88bb02",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — OF núm. 4.22, preu públic, servei de dinar popular de la Festa del Glaç (BOPB 0)",
+   "data": "2026-10-05",
+   "url": "http://bop.diba.cat/anunci/3997159",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3997159",
+   "fitxer": "documents/OF-2026-88bb02.md",
+   "pagines": 2,
+   "paraules": 768,
+   "sha256": "e61c507da6ab2226",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277540",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "OF núm. 4.22, preu públic, servei de dinar popular de la Festa del Glaç",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1201d3",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — OF núm. 4.23, preu públic, servei de sortides i activitats, organitzades per Joventut fora del municipi (BOPB 0)",
+   "data": "2026-10-20",
+   "url": "http://bop.diba.cat/anunci/4003935",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4003935",
+   "fitxer": "documents/OF-2026-1201d3.md",
+   "pagines": 4,
+   "paraules": 1194,
+   "sha256": "170ecc60ad7578a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277540",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "OF núm. 4.23, preu públic, servei de sortides i activitats, organitzades per Joventut fora del municipi",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-503a13",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — OF núm. 4.24, preu públic, servei de sortides i excursions organitzades des del Servei de Benestar Social i Gent Gran (BOPB 0)",
+   "data": "2026-10-20",
+   "url": "http://bop.diba.cat/anunci/4003934",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4003934",
+   "fitxer": "documents/OF-2026-503a13.md",
+   "pagines": 3,
+   "paraules": 956,
+   "sha256": "d06233955a97c663",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277540",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "OF núm. 4.24, preu públic, servei de sortides i excursions organitzades des del Servei de Benestar Social i Gent Gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-53dd3f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança de contribucions especials (BOPB 0)",
+   "data": "2026-11-05",
+   "url": "http://bop.diba.cat/anunci/4011609",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011609",
+   "fitxer": "documents/OF-2026-53dd3f.md",
+   "pagines": 16,
+   "paraules": 4755,
+   "sha256": "e08385ddf915921e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277540",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IVTM": [
+      "1.2"
+     ],
+     "IIVTNU": [
+      "1.4"
+     ],
+     "TX-DOCUMENTS": [
+      "3.1"
+     ],
+     "TX-URBANISME": [
+      "3.3"
+     ],
+     "TX-GRUA": [
+      "3.8"
+     ],
+     "TX-AUTOTAXI": [
+      "3.19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f508ae",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — OF núm. 4.19, preu públic, servei de casal de Nadal, Setmana Santa i dies de lliure disposició a les escoles d'infantil i primària (BOPB 0)",
+   "data": "2026-11-10",
+   "url": "http://bop.diba.cat/anunci/4013768",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4013768",
+   "fitxer": "documents/OF-2026-f508ae.md",
+   "pagines": 4,
+   "paraules": 1773,
+   "sha256": "b51ff952c9a0d6c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277540",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RASES": [
+      "4.19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "OF núm. 4.19, preu públic, servei de casal de Nadal, Setmana Santa i dies de lliure disposició a les escoles d'infantil i primària",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
