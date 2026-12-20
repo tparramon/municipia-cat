@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "08255",
+  "nom": "Santa Maria de Merlès",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.santamariademerles.cat",
+  "slug_portal": "santamariademerles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/santamariademerles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2022-56239c",
+   "titol": "2 places d'Informador turístic (PFO)",
+   "data": "2022-06-21",
+   "url": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2963/21.06.2022__LLista__qualificacions_finals.pdf",
+   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2963/21.06.2022__LLista__qualificacions_finals.pdf",
+   "fitxer": "documents/RP-2022-56239c.md",
+   "pagines": 1,
+   "paraules": 147,
+   "sha256": "08c28bb7f345d2b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13483686"
+  },
+  {
+   "id": "RP-2022-587429",
+   "titol": "2 places d'Informador turístic (PFO) — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2022-06-20",
+   "url": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2959/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos.pdf",
+   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2959/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos.pdf",
+   "fitxer": "documents/RP-2022-587429.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "30ea53a4a5ab4fe7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13483686"
+  },
+  {
+   "id": "RP-2022-41ff87",
+   "titol": "2 places d'Informador turístic (PFO) — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2022-06-09",
+   "url": "http://bop.diba.cat/anunci/3253860",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3253860",
+   "fitxer": "documents/RP-2022-41ff87.md",
+   "pagines": 6,
+   "paraules": 2545,
+   "sha256": "3799d5e124c9b196",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13483686"
+  }
+ ]
+}

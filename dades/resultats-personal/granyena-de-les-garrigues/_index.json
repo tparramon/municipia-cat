@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25105",
+  "nom": "Granyena de les Garrigues",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://granyenagarrigues.ddl.net",
+  "slug_portal": "granyenadelesgarrigues"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal-resultats"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/granyenadelesgarrigues/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "RP-2026-05adfe",
+   "titol": "Borsa de treball de places d'Administratiu",
+   "data": "2026-09-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/167/202616707384.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/167/202616707384.pdf",
+   "fitxer": "documents/RP-2026-05adfe.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "d6b851fc9f77e8e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21109246"
+  },
+  {
+   "id": "RP-2026-172e93",
+   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria (BOPL 33)",
+   "data": "2026-02-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/33/20263301216.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/33/20263301216.pdf",
+   "fitxer": "documents/RP-2026-172e93.md",
+   "pagines": 17,
+   "paraules": 6855,
+   "sha256": "13ebfdf1baf60241",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21109246"
+  }
+ ]
+}
