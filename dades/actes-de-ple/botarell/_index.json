@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 13,
+  "total": 20,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 3115,
+  "pagines": 3183,
   "ocr": 0,
-  "pendents": 78
+  "pendents": 76
  },
- "pendents": 78,
+ "pendents": 76,
  "documents": [
   {
    "id": "AP-2023-5b3381",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2021-39518d",
+   "titol": "Acta del Ple ordinària del 31 de març de 2021",
+   "data": "2021-03-31",
+   "url": "https://media.seu-e.cat/acteca/4303320002/2021/e65805a5-b429-4211-a002-cf0cf814f441/Acta%20Ple%2002-2021%20de%2031%20de%20mar%e7%20de%202021.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4303320002/2021/e65805a5-b429-4211-a002-cf0cf814f441/Acta%20Ple%2002-2021%20de%2031%20de%20mar%e7%20de%202021.pdf",
+   "fitxer": "documents/AP-2021-39518d.md",
+   "pagines": 64,
+   "paraules": 28268,
+   "sha256": "b023b09c998c19d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 64,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2021-74da41",
+   "titol": "Acta del Ple urgent del 20 de gener de 2021",
+   "data": "2021-01-20",
+   "url": "https://media.seu-e.cat/acteca/4303320002/2021/8826448f-9c28-4453-855d-a90fb6a26e3b/Acta%20Ple%2001-2021%20de%2020%20de%20gener%20de%202021.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4303320002/2021/8826448f-9c28-4453-855d-a90fb6a26e3b/Acta%20Ple%2001-2021%20de%2020%20de%20gener%20de%202021.pdf",
+   "fitxer": "documents/AP-2021-74da41.md",
+   "pagines": 4,
+   "paraules": 1383,
+   "sha256": "ed314f09c04d45ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

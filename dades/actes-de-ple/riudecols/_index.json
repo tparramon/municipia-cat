@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 750,
+  "pagines": 785,
   "ocr": 0,
-  "pendents": 125
+  "pendents": 124
  },
- "pendents": 125,
+ "pendents": 124,
  "documents": [
   {
    "id": "AP-2024-58102a",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 57,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-d95ea6",
+   "titol": "Acta del Ple extraordinària del 19 de maig de 2022",
+   "data": "2022-05-19",
+   "url": "https://media.seu-e.cat/acteca/4312860009/2022/1ca08792-adf7-4af0-89ff-4ebd725f34cc/Acta.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4312860009/2022/1ca08792-adf7-4af0-89ff-4ebd725f34cc/Acta.pdf",
+   "fitxer": "documents/AP-2022-d95ea6.md",
+   "pagines": 35,
+   "paraules": 16271,
+   "sha256": "2e5f6690cca4fee5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 35,
    "motor": "3",
    "fitxa": null
   }

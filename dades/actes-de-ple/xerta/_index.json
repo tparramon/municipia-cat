@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 820,
+  "pagines": 826,
   "ocr": 0,
-  "pendents": 255
+  "pendents": 254
  },
- "pendents": 255,
+ "pendents": 254,
  "documents": [
   {
    "id": "AP-2026-73c6a2",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-7a7286",
+   "titol": "Acta del Ple ordinària del 28 de novembre de 2025",
+   "data": "2025-11-28",
+   "url": "https://media.seu-e.cat/acteca/4305210007/2025/15c81c09-17c9-49d9-b37b-a6ed5a220565/25_14_Acta_Ple_ordinari_28-11-25.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4305210007/2025/15c81c09-17c9-49d9-b37b-a6ed5a220565/25_14_Acta_Ple_ordinari_28-11-25.pdf",
+   "fitxer": "documents/AP-2025-7a7286.md",
+   "pagines": 6,
+   "paraules": 2063,
+   "sha256": "b52df951395c2856",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }

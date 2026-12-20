@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 96,
+  "pagines": 101,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 2
  },
- "pendents": 3,
+ "pendents": 2,
  "documents": [
   {
    "id": "CVL-2026-c3ea64",
@@ -266,6 +266,25 @@
    "pagines": 5,
    "paraules": 2007,
    "sha256": "8e0a00c9f55341c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-afc4dc",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de la Ribera d'Ebre i l'Ajuntament de Tivissa en matèria de polítiques de joventut, d'acord amb la fitxa 43 de suport a plans locals i comarcals de joventut, anualitat 2018.",
+   "data": "2019-01-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2971/2019_11_2971_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2971/2019_11_2971_0.pdf",
+   "fitxer": "documents/CVL-2019-afc4dc.md",
+   "pagines": 5,
+   "paraules": 2018,
+   "sha256": "224b34de7340489c",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
