@@ -1,0 +1,49 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d7e9aa"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08047"
+titol: "04.09.2023"
+url: "https://www.seu-e.cat/documents/9567221/17190212/04.09.2023.pdf/86cad020-1ce5-4b8c-bbf2-406b5bf904dd"
+data: "2023"
+pdf: "https://www.seu-e.cat/documents/9567221/17190212/04.09.2023.pdf/86cad020-1ce5-4b8c-bbf2-406b5bf904dd"
+pagines: 2
+paraules: 259
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<mark>RESUM ACORDS JUNTA DE GOVERN Document anonimitzat</mark>** 
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|JGL/2023/31|La junta de govern local|
+
+
+||**DADES DE LA CONVOCATÒRIA**|
+|---|---|
+|**Tipus de**<br>**convocatòria**|Ordinària|
+|**Data i hora**|4 de setembre de 2023 a les 17:30 hores|
+|**Lloc**|Sala de reunions de l'Ajuntament de Cardona<br>No admet participació a distància|
+
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1. APROVACIÓ DE L'ACTA NÚM. 30 CORRESPONENT A LA SESSIÓ ANTERIOR CELEBRADA EL DIA 28 D'AGOST DE 2023. 
+
+2. EXPEDIENT 472/2023. PROPOSTA DE LA REGIDORIA DE DRETS SOCIALS RELATIVA A LA COMPROVACIÓ I APROVACIÓ DE LA DOCUMENTACIÓ JUSTIFICATIVA DELS AJUTS ATORGATS D’ACORD AMB LA CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN EL MARC DE LES BASES REGULADORES DE LES PRESTACIONS SOCIALS DE CARÀCTER ECONÒMIC DE L’AJUNTAMENT DE CARDONA, ANY 2023. 
+
+3. EXPEDIENT 85/2023. PROPOSTA DE LA REGIDORIA DE DRETS SOCIALS RELATIVA A LA RESOLUCIÓ DE LA CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN EL MARC DE LES BASES REGULADORES DE LES PRESTACIONS SOCIALS DE CARÀCTER ECONÒMIC DE L’AJUNTAMENT DE CARDONA, ANY 2023. 
+
+4. EXPEDIENT 1773/2023. PROPOSTA DE LA REGIDORIA D’EMPRESA I OCUPACIÓ RELATIVA A LA PRESENTACIÓ DE LA SOL·LICITUD DE PRÒRROGA DELS AGENTS D’OCUPACIÓ I DESENVOLUPAMENT LOCAL DELS PROJECTES “DESENVOLUPAMENT INDUSTRIAL I EMPRESARIAL DEL TERRITORI SOLCAR”, “COORDINACIÓ, DIRECCIÓ I IMPULS DEL PLA ESTRATÈGIC DE L’ADLSOLCAR” I “DESENVOLUPAMENT SOCIAL DEL TERRITORI SOLCAR.
+
+<!-- pàgina 2 -->
+
+**B) ACTIVITAT DE CONTROL C) ASSUMPTES SOBREVINGUTS D) PRECS I PREGUNTES** 
+
+**DOCUMENT SIGNAT ELECTRÒNICAMENT**
+
