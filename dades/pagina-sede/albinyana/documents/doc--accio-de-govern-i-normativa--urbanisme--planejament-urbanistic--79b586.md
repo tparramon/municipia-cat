@@ -1,0 +1,772 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--79b586"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43002"
+titol: "MEMORIA-200825"
+url: "https://albinyana.eadministracio.cat/preview-document/05190803-8876-460b-bf4a-711a163bb9c0"
+pdf: "https://albinyana.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh1qRlhvBdPQACa_5mAW6_aJzkxoQ7IPMum2IXSznMAaoz5nJgPYNEOfh2cDG-al42xBcahb6P1Bdm4H3A-xDMwqAWORPXG5q05SyDhcFexnLZ7N5xjFrXd55ZwmsHYDJi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 24
+paraules: 7489
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT D’ALBINYANA 
+
+**MODIFICACIO PUNTUAL DEL POUM REFERENT A LA TIPOLOGIA DE TANCAMENTS PERIMETRALS DE LES FINQUES AL MUNICIPI i LA INCLUSIÓ DE L’US D’INDÚSTRIES AGRÀRIES VITIVINICOLES EN LA CLAU 20** 
+
+DOCUMENT PER L’APROVACIÓ INICIAL 
+
+AGOST 2025 
+
+SERVEIS TÉCNICS MUNICIPALS
+
+<!-- pàgina 2 -->
+
+# **Sumario** 
+
+|MODIFICACIO PUNTUAL DEL POUM REFERENT A LA TIPOLOGIA DE<br>|
+|---|
+|TANCAMENTS PERIMETRALS DE LES FINQUES AL MUNICIPI i LA INCLUSIÓ DE<br>|
+|L’US D’INDÚSTRIES AGRÀRIES VITIVINICOLES EN LA CLAU 20...............................1<br>MEMÒRIA D’INFORMACIÓ..............................................................................................3|
+|Introducció.........................................................................................................................3|
+|Objecte general de la modificació puntual........................................................................4|
+|Estat actual – Planejament vigent......................................................................................4|
+|Reportatge fotogràfic.........................................................................................................8<br>|
+|MEMÒRIA DE L’ORDENACIÓ.........................................................................................11<br>|
+|Àmbit de la modificació..................................................................................................11|
+|Objectius i criteris de la modificació...............................................................................11|
+|Justificació de la necessitat i conveniència de la modificació.........................................13|
+|Justificació Jurídica.........................................................................................................15|
+|Participació ciutadana.....................................................................................................16|
+|Informe ambiental............................................................................................................16|
+|Justificació del compliment dels criteris de perspectiva de génere.................................16|
+|Justificació d’adaptació a la Llei del Canvi Climàtic......................................................18|
+|Justificació viabilitat económica.....................................................................................20|
+|NORMATIVA PROPOSADA...................................................................................................21|
+
+<!-- pàgina 3 -->
+
+# **MEMÒRIA D’INFORMACIÓ** 
+
+## **Introducció.** 
+
+El municipi d'Albinyana es troba dins la Denominació d’origen Penedés. Es tracta d’una zona eminentment agrària i amb una gran tradició vitivinícola que forma part del patrimoni cultural i econòmic del municipi. Aquesta activitat secular ha configurat històricament el paisatge, l'economia local i la identitat territorial, constituint un element definitori del caràcter i la vocació del municipi. Aquesta circumstància confereix als terrenys del municipi un valor agrícola específic que justifica i legitima les activitats vitivinícoles com a ús propi i tradicional del territori. 
+
+Actualment, no s’admet l'ús d'indústries vitivinícoles en la clau 20 del planejament urbanístic municipal, fet que limita el desenvolupament del territori amb una activitat tradicionalment admesa a tot el territori. 
+
+A més, el municipi presenta una morfologia urbana heterogènia caracteritzada per la coexistència de nuclis antics d'origen històric i diverses urbanitzacions de desenvolupament més recent, la qual cosa ha generat una diversitat tipològica pel que fa a les característiques del parcel·lari i, conseqüentment, en els elements de tancament i delimitació de les parcel·les. 
+
+La regulació actual de les tanques i tancaments es troba dispersa per la coexistència de nuclis antics d'origen històric (Albinyana i Les Peces) i diverses urbanitzacions de desenvolupament més recent (Bonaterra, La Papiola i altres àmbits residencials), la qual cosa ha generat una diversitat tipològica en les característiques del parcel·lari i, conseqüentment, en els elements de tancament i delimitació de les parcel·les. 
+
+Durant aquests anys, s’ha procedit a desenvolupar gran part dels planejaments derivats existents i executar les obres d’Urbanització. Aquesta gestió del dia a dia, ha aflorat alguns ajustos del planejament que ajudaran a la gestió municipal. 
+
+Entre aquests hi ha les tanques que estan comportant molts problemes de gestió perquè no s’ajusta a les necessitats actuals.
+
+<!-- pàgina 4 -->
+
+## **Objecte general de la modificació puntual** 
+
+La present modificació puntual té per objecte principal incloure expressament l'ús d'indústries vitivinícoles en la clau 20 del planejament urbanístic municipal, després d'haver estat exclòs en la redacció anterior de l'instrument de planejament i la supressió de la regulació específica sobre alçades i tipologies de tanques continguda en la normativa urbanística vigent, traslladant aquesta regulació a una ordenança municipal específica que permeti un tractament més detallat i flexible d'aquesta matèria dins el terme municipal d’Albinyana. 
+
+Aquesta modificació no altera els paràmetres urbanístics fonamentals ni les determinacions estructurants del planejament, limitant-se exclusivament als aspectes relacionats amb els tancaments de parcel·la i els usos agraris del territori, mantenintse inalterades la resta de determinacions urbanístiques. 
+
+## **Estat actual – Planejament vigent** 
+
+El Planejament que regula el municipi d’Albinyana és el POUM, aprovat en data 5 de novembre de 2003 i la seva publicació el 28 de gener de 2004. 
+
+Les tanques es regulen, a nivell general, a l’apartat del Sistema d’ordenació d’edificacio aïllada, a l’art. 72 i només a la clau 10 te´una regulació específica que especifica a l’art. 154.7. En la resta d’ordenacions no hi ha especificacions. 
+
+##### **<u>Art. 72.  Tanques:</u>** 
+
+> **1.** Les tanques que donin a espais públics s'hauràn de subjectar en tota la seva longitud a les alineacions i rasants seves, encara que, en determinats casos, es permetrà de tirar-les enrera o recular-les en part amb la finalitat de relacionar més bé l'edificació principal o les edificacions auxiliars a l'alineació de vial.  En aquests casos, l'espai intermig entre edificació i alineació pública s'haurà de mantenir, sistematitzat amb jardineria a compte del propietari del sòl. 
+
+L'alçada màxima de les tanques serà d'1'80 m., si bé solament podràn ser opaques fins una alçada de 0'80 m., havent-se de construïr la resta amb elements calats com reixes, tela metàlica i vegetació, etc. 
+
+**2.** L'alçada màxima de les tanques opaques als límits restants en cap cas no podrà ultrapassar l'alçada d'1'50 m., amidats des de la cota natural del terreny en aquest límit. 
+
+##### **_<u>Art. 154.  Zona d'ordenació residencial oberta unifamiliar.  (clau 10)</u>_** 
+
+##### _<u>1. Definició:</u>_ 
+
+_Comprèn els sectors de sòl urbà que han estat objecte d'operacions de parcel.lació característiques de la segona residència i que el planejament pretén mantenir._ 
+
+##### _<u>2. Sistema d'ordenació:</u>_ 
+
+_S'aplica el sistema d'ordenació de l'edificació aïllada.  Es permet l'edificació aparellada en nombre màxim de dues, sense reducció de superfície mínima de parcel.la ni augment de l’edificabilitat ni del nombre d'habitatges.  Es distingueixen, en base a les característiques edificatòries, dues subzones:_ 
+
+- _subzona intensitat -1- (clau 10a)_ 
+
+> _- subzona intensitat -2- (clau 10b)_ 
+
+> _- subzona intensitat -3- (clau 10c)_ 
+
+> _- subzona intensitat -4- (clau 10d)_ 
+
+> _- subzona intensitat -5- (clau 10e)_ 
+
+- _subzona comercial      (clau 10t)_
+
+<!-- pàgina 5 -->
+
+##### _<u>3. Condicions d'edificació per les diferents subzones:</u>_ 
+
+||**_Subzona_**<br>**_10a_**|**_Subzona_**<br>**_10b_**|**_Subzona_**<br>**_10c_**|**_Subzona_**<br>**_10d_**|**_Subzona_**<br>**_10e_**|**_Subzona_**<br>**_10t_**|
+|---|---|---|---|---|---|---|
+|_Parcel·la mínima (m2)_|_250_|_400_|_600_|_400_|_300_|_*_|
+|_Ocupació màxima_|_35%_|_30%_|_30%_|_20%_|_30%_|_35%_|
+|_Alçada màxima (m)_|_7,50_|_7,50_|_7,50_|_7,50_|_7,50_|_7,50_|
+|_Nombre de plantes_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|
+|_Façana parcel·la (m)_|_12_|_14_|_16_|_24_|_12_|_14_|
+|_Vial (m)_|_4_|_4_|_4_|_4_|_4_|_4_|
+|_Fons (m)_|_3_|_3_|_3_|_3_|_3_|_3_|
+|_Laterals (m)_|_2_|_3_|_3_|_3_|_2_|_3_|
+|_Separació entre edificis_|_4_|_6_|_6_|_6_|_4_|_6_|
+|_Edif. auxiliars (ocupació)_|_5%_|_5%_|_5%_|_5%_|_5%_|_5%_|
+|_Edif. auxiliars (alçada)_|_3_|_3_|_3_|_3_|_3_|_3_|
+|_Edificabilitat (m2s/m2s)_|_0,65_|_0,60_|_0,55_|_0,30_|_0,50_|_0,70_|
+
+
+_En qualsevol de les subzones es permet l'aprofitament de les golfes en una superfície que no excedeixi del 10% de la total superficie del sostre edificable, que computarà a efectes del percentatge total d'edificabilitat, i quedarà inscrita en el diedre de 30% de coberta. En la subzona 10t s’admet, solament pels supòsits d’ús hoteler, una alçada de 10,50 m., equivalents a Pb+2PP._ 
+
+_* Parcel·la única i només s’admet un habitatge vinculat a l’activitat que es desenvolupi als terreny qualificats amb aquesta clau._ 
+
+##### _<u>4. Condicions d'edificació comunes a totes les subzones:</u>_ 
+
+_A més de les condicions d'edificació establertes per a cada subzona en l'article precedent, es fixen les següents condicions que son d'aplicació en totes les subzones:_ 
+
+1. _L'alçada màxima de les edificacions auxiliars es fixa en 3 m., i en cap cas podrà destinar-se a usos residencials._ 
+
+2. _L'alçada lliure mínima entre plantes serà de 2’55 m._ 
+
+##### _<u>5. Condicions d'ús:</u>_ 
+
+_A les subzones 10a, 10b i 10c s'admet solament l'ús d'habitatge unifamiliar, el de garatge particular lligat a l'ús d'habitatge, així com els usos núms. 3, 4, 5, 9, 11 i 15._ 
+
+_A la subzona 10t s’admeten, a més a més, els usos núm. 2, 12, 13 i 14._ 
+
+##### _<u>6. Separacions de les edificacions auxiliars:</u>_ 
+
+_Les edificacions auxiliars es podràn adossar als llinders veïns. En aquests supòsits, la paret que faci de mitgera o tanca s’haurà de tractar com a façana.  En tot cas s’haurà de mantenir lliure d’edificacions la faixa de 4 m. paral.lela a vial._ 
+
+##### _<u>7. Tanques:</u>_ 
+
+_Les tanques a vial podràn tenir una alçada opaca d’obra d’un màxim de 90 cm.  En el supòsit de desnivell de la rasant, l’alçada promig serà de 90 cm. i en cap punt s’ultrapassarà l’1’20 m. d’alçada. Les tanques a veïns hauràn de tenir 1,80 m. d’alçada._ 
+
+_La resta fins a una alçada màxima de 2 m., s’haurà de realitzar amb materials calats tals com reixats, gelosies, vegetació, filats, etc._
+
+<!-- pàgina 6 -->
+
+Els usos vitivinícoles es regulen, a nivell general, al titol quart de regulació d’usos a 
+
+l’art. 84 i en el sòl no urbanitzable. I es prohibeix expressament a l’art. 189, referent a la clau 20. 
+
+##### **<u>Art. 84.  Classes d'usos:</u>** 
+
+##### **A. SEGONS LA SEVA FUNCIO:** 
+
+**1.** Us de vivenda, que comprèn l'edifici destinat a habitatge o residència familiar, s'estableixen les categoríes següents: 
+
+   - a) Habitatge unifamiliar.  Es l'edifici per habitatge, situat en parcel.la independent, en edifici aïllat o agrupat  horitzontalment i amb  accès independent o exclussiu. 
+
+   - b) Habitatge. Es l'edifici per habitatge plurifamiliar amb accès i elements comuns. 
+
+**2.** Us hoteler, que comprèn els edificis destinats a allotjament temporal per a transeunts, com poden ésser hotels, apart-hotels, motels, i, en general, els del ram d'hosteleria. 
+
+**3.** Us de bar, restaurants i similars. 
+
+**4.** Us comercial.  Son establiments comercials tots els locals i les instal·lacions, coberts o sense cobrir, oberts al públic que són a l’exterior o a l’interior d’una edificació on s’exerceix regularment la venda al detall.  En resten exclosos els establiments dedicats exclussivament a la venda a l’engrós.  Els establiments poden ésser de caràcter individual o col·lectiu. 
+
+   - El tipus d’establiments comercials que s’han de tenir en compte per aquest municipi són el següents: 
+
+   - Grans establiments comercials, individuals o col·lectius, són aquells que tenen una superfície de venda igual o superior als 800 m2. 
+
+   - Els establiments comercials dedicats essencialment a la venda d’automòbils i d’altres vehicles, de maquinària, de material per a la construcció i articles de sanejament, de mobiliari, d’articles de ferretería i els centres de jardineria, son grans establiments comercials quan tenen una superfície de venda superior als 2.500 m2.  Si es dóna el supòsit que constitueixin un de col·lectiu, sense superar individualment els 2.500 m2 de superfície de venda, el conjunt és un gran establiment comercial si supera  els 5.000 m2. de superfície de venda. 
+
+   - Establiments comercials mitjans, individuals o col·lectius, són aquells que tenen una superfície de venda igual o superior als 400 m2. 
+
+   - El creixement de l’oferta comercial al detall, a l’àmbit d’Albinyana en format de mitjà i gran establiment comercial, estarà subjecte, incloses les excepcions previstes a allò que determina la normativa del Pla territorial sectorial d’equipaments comercials 2001-2004. 
+
+**5.** Us d'oficina.  En aquest ús s'inclou el de les activitats administratives i burocràtiques de caràcter públic o privat, els de banca, borsa i assegurances, els que, amb caràcter anàleg, pertanyen a empreses privades o públiques i als despatxos professionals. 
+
+   - En aquest ús es distingeix entre el supòsit en el que l'ús d'oficina coincideix amb altres usos en el mateix edifici i l'ús d'oficines exclusiu, que implica la completa adscripció de l'edifici a aquest ús. 
+
+**6.** Us de magatzem. 1.- Es l'ús que correspon a locals oberts al públic, destinats al comerç, no inclosos a l'apartat precedent, els locals de comerç a l'engròs i els magatzems no inclosos ni directament lligats a l'activitat  manufacturera. 
+
+   - 2.- Els usos comercials i de magatzem que, per llurs característiques, matèries manipulades o emmagatzemades o mitjans emprats originin molèsties o generin riscs a la salubritat o a la seguretat de les persones o de les coses, es regiràn pel que s'estableix per a l'ús industrial. 
+
+**7.** Us industrial: 
+
+   - S'hi comprenen les següents activitats: 
+
+      - Els magatzems destinats a la conservació, guarda i distribució de productes, amb exclusiu forniment a detallistes, majoristes, instal.ladors, fabricants o distribuïdors o sense servei de venda directa (stokage). 
+
+      - Indústries de materials per a la construcció. 
+
+      - Garatges. 
+
+      - Els tallers de reparació i de les estacions de servei. 
+
+      - Agències de transport. 
+
+      - Les indústries d'obtenció, transformació i transport de béns. 
+
+      - Les activitats que pels materials utilitzats, manipulats o despatxats, o pels elements tècnics emprats, puguin ocasionar molèsties, perills o incomoditats a les persones o danys als béns. 
+
+**8.** Us industrial vitivinicola i agrícola en general. Aquest ús comprèn totes les activitats de manipulació, dipòsit i elaboració de productes derivats de la vinya, vinculades a l’explotació de la finca on s’emplacen (cellers i bodegues de criança 
+
+Resta exclosa d’aquest ús la producció exclusiva de vins i d’altres begudes alcohòliques mitjançant la manipulació d’alcohols i altres productes no provinents de la pròpia explotació de la finca.  Aquesta modalitat no serà considerada com a activitat agrícola i no serà admissible la seva implantació en sòls no urbanitzables d’interès agrícola, forestal o paisatgístic. 
+
+**9.** Us sanitari-assistencial: 
+
+1. Us sanitari-assistèncial es el corresponent al tractament o allotjament de malalts.  Comprèn els hospitals, sanatoris, clíniques, dispensaris, consultoris i similars.
+
+<!-- pàgina 7 -->
+
+2. L'ús sanitari-assistencial també inclou les clíniques veterinàries i establiments similars. 
+
+   3. També comprèn els edificis destinats a allotjament comunitari, com asils, llars d'avis, etc. 
+
+**10.** Us educatiu.  Aquest ús comprèn l'ensenyament en tots els  graus i modalitats. 
+
+**11.** Us socio-cultural.  Aquest ús comprèn les instal.lacions com museus, biblioteques, sales de conferències, sales d'art i similars, i el d'activitats de tipus social, com poden ésser els centres d'associacions, agrupacions, col.legis i similars. 
+
+**12.** Us religiós.  Aquest ús comprèn les activitats de cults o directament lligades als temples i esglésies. 
+
+**13.** Us recreatiu.  L'ús recreatiu es el referent a les manifestacions comunitàries del lleure i de l'esplai no comprès en cap altra qualificació.  Aquest ús inclou el dels espectacles de tota mena, així com els campings. 
+
+**14.** Us esportiu.  Aquest ús inclou el dels locals o edificis condicionats per a la pràctica i ensenyament dels exercicis de cultura física i esports. 
+
+**15.** Us administratiu.  omprèn les instal.lacions afectes a qualsevol Administració pública. 
+
+**16.** Abastament. Comprèn es instal.lacions com mercats i escorxadors. 
+
+**17.** Bombers. 
+
+**18.** Cementiri. 
+
+**19.** Us agricola, forestal i ramader.  Inclou totes les activitats de conreu i directament derivades d'aquestes, així com les explotacions forestals i les granjes. 
+
+**20.** Us de vialitat.  Es l'ús que correspon als espais utilitzats exclusivament pel trànsit de vehicles i persones. 
+
+**21.** Us extractiu.  Aquest ús comprèn les activitats d'extracció de zones i moviments de terres en general. 
+
+##### **B. PER LA SEVA NATURALESA:** 
+
+**1.** Per la seva naturalesa, els usos es divideixen en públics, col.lectius, privats i comunitaris. 
+
+**2.** Es consideren usos públics aquells que es desenvolupen en terrenys i instal.lacions de propietat pública. 
+
+**3.** Es considera ús col.lectiu el de caràcter privat relacionat amb un grup determinat de persones, relació que es defineix normalment pel pagament de quotes, preus o taxes. 
+
+**4.** Es considera ús privat el que es desenvolupa en béns de propietat privada. 
+
+**5.** Es considera ús comunitari el que es desenvolupa en béns de propietat privada, de forma mancomunada, associada o comuna per part dels seus titulars. 
+
+##### **<u>Art. 189.  Sòl d'especial protecció valor agrícola. (clau 20).</u>** 
+
+Aquestes àrees de sòl no urbanitzable son objecte de protecció especial perquè constitueix objectiu del Pla d’Ordenació Urbanística Municipal la conservació de les actuals característiques agrícoles i forestals de conformitat amb el que preveu el punt 2 de l’article 9 de la Llei 6/1998 sobre règim del sòl i valoracions. 
+
+##### <u>1. Usos permesos:</u> 
+
+Es permeten els usos següents: 
+
+- a) Agricola, forestal i ramader.  No es permeten les instal·lacions d’indústries agràries vitivinícoles, etc. 
+
+- b) Habitatge unifamiliar, sempre que estigui directament i justificadament associats a una de les activitats d’explotació enumerades a la lletra a) de l’article 47.6 de la Llei d’Urbanisme. 
+
+- c) Les infrastructures d’accessibilitat. 
+
+- d) Els serveis tècnics que s’inclouen en l’article 47.4.d) de la Llei d’Urbanisme. 
+
+<u>2. Condicions d'ordenació i edificació:</u> 
+
+**1.** Les iniciatives que es produeixin en aquest tipus de sòl, llevat el que es disposa al punt 3 de l’article 186, hauràn d'observar a més de les condicions que els siguin aplicables per raons de procediment o de caràcter general, les prescripcions següents, que tenen caràcter de requisits necessaris però no suficients per aconseguir la pertinent autorització: 
+
+- a) La finca mínima es fixa en 4’5 hectàrees de terres de secà, una hectàrea en terres de regadiu i de 25 hectàrees en el supòsit de terrenys forestals. Tanmateix, limitat a l'ús d'habitatge, podràn autoritzar-se edificacions en finques de dimensions superiors a 10.000 m2., sempre que s'acrediti la seva inscripció registral com a finca independent, el moment de l'aprovació inicial del Pla d’Ordenació Urbanística Municipal. 
+
+- b) L'alçada màxima de l'edificació serà de 7 m., equivalents a Pb+1P.   La superfície de la planta pis no podrà superar el terç de la de planta baixa.  L'alçada màxima només es pot sobrepassar per instal.lacions tècniques, com ara dipòsits, xemeneies, etc., éssemt la projecció horitzontal en planta, menor del 10% de la construcció a edificar. 
+
+- c) Els terrenys no ocupats per l'edificació hauràn d'ordenar-se amb arbres, d'acord amb les característiques rurals, o bé mantenirse com sòl conreat, però es prendrà el compromís de no deixar la resta de terrenys com a sòl vacant. 
+
+- d) Son d'aplicació les condicions 5 i 7 del punt 2 de l'article 188. 
+
+2. Es d'aplicació el que es preveu al punt 3 de l'article 188 sobre construccions agràries.
+
+<!-- pàgina 8 -->
+
+Reportatge fotogràfic
+
+y2 9p g euibed J euonse5 oolgndse euuvoyeyeid el 8p sep jusvueoiUQN99/9 JLUBIS JUSLUNIOQ
+peo'orvensiuivupes'eueAuiqje//:Ssdny :019C91)U9A
+
+<!-- pàgina 9 -->
+
+y2 9p 6 euibed / euonse5 oolgndse euuoyejeid el 8p Sep jusvueoIU099J9 JLUBIS JUSLUNIOQ
+peo'orvensiuivupes'eueAuiqje//:Ssdny :019C91)U9A
+XHVSVXA49191HMZ€49199H4y4 :019EPIJEA IPOS
+
+<!-- pàgina 10 -->
+
+pc 9p 04 euifed l euonse5 ooijqndse euvoJejejd ej ap sep )uSLueD1U01398/9 jeuSis juelunD0Q
+heo'olvensiuivupes'eueAuiqgje//:sdqu
+XHVSVXA49191HMZ€49199H4y4 :019EPIJEA IPO9
+
+<!-- pàgina 11 -->
+
+# **MEMÒRIA DE L’ORDENACIÓ** 
+
+## **Àmbit de la modificació** 
+
+L’àmbit de la modificació és tot el terme municipal d’Albinyana. 
+
+## **Objectius i criteris de la modificació** 
+
+_Respecte la modificació de les tanques_ 
+
+L'anàlisi del planejament urbanístic vigent ha posat de manifest l'existència d'una regulació fragmentària i insuficient de les tanques i tancaments. Actualment, només la Clau 10 (Zona d'ordenació residencial oberta unifamiliar) disposa d'una regulació específica i detallada sobre tanques a l'article 154.7 de les Normes, 
+
+Per contra, les Claus 7 (ordenació antiga i tradicional), 8 (ordenació en illes tancades), 9 (ordenació cases en filera) i 12 (implantació industrial) no compten amb regulació específica sobre tancaments i s’han de regir per es regeix per l’article 72 del mateix POUM que en dóna unes característiques comunes, provocant un buit normatiu que dificulta la gestió administrativa i genera inseguretat jurídica tant per a l'administració com per als ciutadans. 
+
+La present modificació puntual té per objecte principal la modificació de la regulació específica sobre alçades i tipologies de tanques continguda a l'article 72 de les Normes urbanístiques vigents (Clau 10), així com l'establiment del marc normatiu adequat per al desenvolupament d'una ordenança municipal específica que reguli de manera integral i flexible aquesta matèria. 
+
+La modificació traslladarà la regulació dels tancaments de parcel·la a una ordenança municipal que permetrà: 
+
+- Un tractament més detallat i específic per a cada zona urbana 
+
+- L'adaptació a les característiques particulars dels diferents nuclis i urbanitzacions 
+
+- La incorporació de criteris d'integració paisatgística diferenciats 
+
+- La flexibilitat necessària per respondre a l'evolució de les necessitats urbanes
+
+<!-- pàgina 12 -->
+
+_Respecte la inclusió d’usos d’indústries vitivinícoles_ 
+
+La inclusió de les indústries vitivinícoles preten: 
+
+- Preservar l'activitat tradicional del territori 
+
+- Mantenir el paisatge vitivinícola característic de la comarca 
+
+- Potenciar l'economia rural basada en la viticultura 
+
+- Evitar la pèrdua de patrimoni cultural immaterial 
+
+Aquesta modificació corregeix una omissió injustificada. L'exclusió expressa de l'ús d'indústries vitivinícoles en la clau 20 constitueix una contradicció amb la realitat territorial i sectorial del municipi, que es troba en una zona de reconeguda vocació vitivinícola protegida per denominació d'origen. 
+
+És un contrasentit que dins el mateix POUM, la clau 19 es permetin aquestes activitats i en canvi en la clau 20, que es destina expressament al valor agrícola no es permeti, quan es tracta d’activitats eminentment agràries, pel que es manté el mateix redactat que a l’art. 188, referent als usos de la clau 19. 
+
+La modificació proposada garanteix la coherència entre el planejament urbanístic municipal i la legislació sectorial que regula la Denominació d'Origen Penedès, evitant conflictes normatius i facilitant el desenvolupament de l'activitat vitivinícola legalment reconeguda i no comporta riscos ambientals o territorials, sinó que reforça els valors existents
+
+<!-- pàgina 13 -->
+
+## **Justificació de la necessitat i conveniència de la modificació.** 
+
+En compliment de l’art. 97 del DECRET LEGISLATIU 1/2010, de 3 d'agost, pel qual s'aprova el Text refós de la Llei d'urbanisme, les modificacions del Planejament han de “... _raonar i justificar la necessitat de la iniciativa, i l’oportunitat i la conveniència amb relació als interessos públics i privats concurrents.”_ 
+
+Es justifica l’interés públic segons els següents criteris: 
+
+- 1) Reducció de la vulnerabilitat dels habitatges davant d'actes vandàlics o delictius 
+
+- 2) Protecció efectiva de la intimitat familiar 
+
+- 3) Contribució a la percepció de seguretat en l'espai residencial 
+
+- 4) Eliminació de conflictes derivats de l'aplicació rígida de normatives obsoletes 
+
+- 5) Reconeixement de les necessitats reals dels ciutadans 
+
+- 6) Millora del benestar i la tranquil·litat en l'àmbit domèstic 
+
+- 7) Homogeneïtzació i millora estètica dels fronts urbans 
+
+- 8) Eliminació d'elements discordants o provisionals 
+
+- 9) Disminució de la càrrega litigiosa en matèria urbanística 
+
+- 10)Es dóna oportunitats a noves activitats econòmiques o a les existents que volen promoure altres fonts d’ingressos. 
+
+- 11)S’incrementarà el sentiment de pertanyença al territori, permetent que joves agricultors es quedin al territori. 
+
+La valoració tampoc comporta l’incompliment de cap dels supòsits que marca l’art. 97.2 i que valoren negativament les propostes de modificació, pel que pot tirar-se endavant.
+
+<!-- pàgina 14 -->
+
+Supòsits que comporten una valoració negativa en les modificacions de planejament
+d'acord a l'art. 97.2
+
+Supòsits valoració
+
+a) Si comporten un increment del sostre edificable, de la densitat de
+l'ús residencial o de la intensitat dels usos o la transformació global
+dels usos previstos anteriorment en el supòsit que el planejament
+anterior no s'hagi executat i es tracti de terrenys, bé de titularitat
+pública on s'hagi adjudicat la concessió de la gestió urbanística, bé de
+titularitat privada que en els cinc anys anteriors van formar part d'un
+patrimoni públic de sòl i d'habitatge, sense que hi concorrin
+circumstàncies sobrevingudes que objectivament en legitimin la
+modificació.
+
+b) Quan l'ordenació proposada no és coherent amb el model
+d'ordenació establert pel planejament urbanístic general vigent o entra
+en contradicció amb els principis de desenvolupament urbanístic
+sostenible.
+
+c) Quan l'ordenació proposada comporta una actuació excepcional
+d'acord amb el planejament territorial, sense que s'hagin apreciat raons
+d'interès territorial o estratègic, d'acord amb les normes d'ordenació
+territorial.
+
+d) Quan en la proposta no hi ha una projecció adequada dels
+interessos públics.
+
+Compliment dels requisits de l'art. 97.2 bis per modificació de sistemes
+
+Requisits valoració
+
+a) S'ha de donar un compliment adequat a les exigències que estableix
+l'article 98.1 amb relació al manteniment de la superfície i de la
+funcionalitat dels espais lliures, les zones verdes o els equipaments
+esportius considerats pel planejament urbanístic com a sistemes
+urbanístics generals o locals.
+
+b) No es pot reduir, en un àmbit d'actuació urbanística, la superfície
+dels sòls qualificats de sistema d'espais lliures públics o de sistema
+d'equipaments públics en compliment dels estàndards mínims legals,
+llevat que la qualificació de sistema d'equipament se substitueixi per la
+d'habitatge dotacional públic, amb els límits i les justificacions que
+estableix aquesta llei.
+
+c) Si la modificació consisteix en un canvi de localització d'un
+equipament de titularitat pública, no es poden empitjorar les condicions
+de qualitat o de funcionalitat per a la implantació dels usos propis
+d'aquesta qualificació, i Si els sòls ja eren de titularitat pública s'ha de
+garantir aquesta titularitat per als nous terrenys que es proposa de
+qualificar d'equipaments abans que la modificació Sigui executiva.
+
+d) Si la modificació consisteix en la reducció, en l'àmbit del pla, de la
+superfície dels sòls qualificats d'equipaments de titularitat pública, la
+reducció ha de quedar convenientment justificada.
+
+e) Si es pretén compensar la supressió de la qualificació d'equipament
+de sòls que ja són de titularitat pública mitjançant la qualificació com a
+equipaments d'altres sòls de titularitat privada, la modificació ha de
+garantir la titularitat pública dels sòls abans que la modificació Sigui
+executiva.
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 14 de 24
+
+x
+z
+E
+in
+LL
+6
+r
+o
+x
+X
+N
+(se)
+LL.
+6
+el
+co
+o
+dx
+x
+I
+-
+o
+5)
+io
+BS)
+s
+s
+he
+Q
+6
+
+Verificació: https://albinyana.eadministracio.cat/
+
+<!-- pàgina 15 -->
+
+## **Justificació Jurídica** 
+
+La present Modificació es formula i es tramita de conformitat amb el que estableixen els article 96 i 97 del TRLU, i el Reglament de la Llei d’urbanisme, aprovat per Decret 305/2006, de 18 de juliol (en endavant, RLU). 
+
+La proposta es refereix a articles presents en el Planejament general municipal i  La Modificació del planejament general constitueix l’instrument adequat per establir els canvis en l’ordenació detallada del sòl que es proposen. 
+
+En tot cas, cal constatar que la proposta d’ordenació que formula aquesta Modificació, pel seu reduït abast i pels seus objectius i contingut, no altera en absolut la coherència de l’estructura general de l’ordenació que estableix l’instrument de planejament general que es modifica. 
+
+La Modificació proposada no correspon a cap dels supòsits específics relacionats en l’article 96. En concret, no es preveu un increment del sostre edificable, de la densitat de l’ús residencial o de la intensitat dels usos, o la transformació dels usos, així com tampoc hi ha modificació dels sistemes urbanístics d’espais lliures, zones verdes o equipaments esportius. Per tant, no són d’aplicació les particularitats establertes en els articles 98, 99 i 100 del TRLU i, en especial, no és exigible un increment de les reserves per a sistemes urbanístics. 
+
+Es considera que les tanques no afecten a aspectes d’ordenació i per tant, en compliment de l’artícle 71.2 del TRLU, els Ajuntaments poden aprovar ordenances per regular els plans d'ordenació urbanística municipal, sense contradir-ne ni alterarne les determinacions. La present modificació té la intenció que aquests aspectes es regulin per mitjà d’una ordenança municipal i quedin exempts de les determinacions del Planejament municipal. 
+
+Aquesta proposta s'emmarca en les determinacions del Text refós de la Llei d'Urbanisme de Catalunya, especialment en l'article 32.1.c, que estableix que constitueixen sòl no urbanitzable "els terrenys que el pla d'ordenació urbanística municipal considera necessari classificar com a sòl no urbanitzable per raó de [...] el valor agrícola dels terrenys inclosos en indicacions geogràfiques protegides o denominacions d'origen". 
+
+D'acord amb l'article 3 del Text refós de la Llei d'Urbanisme, el desenvolupament urbanístic sostenible comporta "la preservació dels recursos naturals i dels valors paisatgístics, arqueològics, històrics i culturals" i "la preservació i la millora dels
+
+<!-- pàgina 16 -->
+
+sistemes de vida tradicionals a les àrees rurals". La proposta de modificació és coherent amb aquest desenvolupament. 
+
+En conclusió, la modificacio del planejament per la inclusió de les indústries vitivinícoles en la clau 20 respon directament a aquests principis. 
+
+## **Participació ciutadana** 
+
+La participació de la ciutadania en relació amb aquest document es garantirà mitjançant el mateix procés de tramitació, en el qual es du a terme el tràmit d’informació pública del document aprovat inicialment. 
+
+El caràcter puntual i l’abast específic de les modificacions que s’incorporen justifiquen que no sigui necessari complimentar altres mesures addicionals de participació. 
+
+## **Informe ambiental** 
+
+Tenint en compte l’abast de les modificacions proposades i la seva incidència, s’ha de fer constar que no s’incorpora cap canvi que afecti ni al model d’utilització del territori derivat del planejament vigent, ni a cap element o valor objecte de protecció ambiental. Per tant, atenent al seu abast i objectius, la present Modificació del POUM no està subjecta a avaluació ambiental estratègica d’acord amb la Disposició addicional vuitena de la Llei 16/2015. 
+
+## **Justificació del compliment dels criteris de perspectiva de génere** 
+
+En aquesta modificació del POUM es té en compte la perspectiva de gènere com la presa en consideració de les diferències entre dones i homes per a l’anàlisi, la planificació, el disseny i l’execució de polítiques, tenint en compte la manera en què les diverses actuacions, situacions i necessitats afecten les dones. 
+
+La perspectiva de gènere permet de visualitzar dones i homes en llur dimensió biològica, psicològica, històrica, social i cultural, i també permet de trobar línies de reflexió i d'actuació per erradicar les desigualtats. Un enfocament que permet identificar les necessitat i la realitat de tothom, tenint en compte la complexitat de cada persona.
+
+<!-- pàgina 17 -->
+
+En compliment del principi de perspectiva de gènere i per assolir la igualtat efectiva entre dones i homes, sense cap tipus de discriminació per raó de sexe o gènere, les polítiques i actuacions dels poders públics s’han de regir pels principis establerts a Llei 17/2015, de 21 de juliol, d’igualtat efectiva entre homes i dones que es resumeixen en: 
+
+- Transversalitat de la perspectiva de gènere i de les polítiques d'igualtat de gènere. 
+
+- Equilibri entre el treball de mercat i el treball domèstic i de cura de persones i corresponsabilitat en el treball. 
+
+- Erradicació de la violència masclista. 
+
+- Apoderament de les dones. 
+
+- Democràcia paritària i participació paritària de dones i homes en els afers públics. 
+
+- Perspectiva de les dones. 
+
+- Justícia social i redistribució de la riquesa. 
+
+- Ús no sexista ni estereotipat del llenguatge. 
+
+Aquesta modificació vetlla, en aquesta línia, per la incorporació de la perspectiva de gènere en la seva elaboració i en la seva execució i per a complir les mesures referenciades respecte de les polítiques urbanístiques. 
+
+En compliment d’aquests preceptes, la modificació garanteix: 
+
+- Minimitzar els impactes diferencials en l’actuació urbanística. 
+
+Amb aplicació d’aquesta modificació es fomenta la protecció i la seguretat de les persones a l’interior dels seus habitatges. 
+
+Per tant, l'objectiu de totes les mesures comentades és la creació d'un entorn, solidari que evita la segregació, la desigualtat i la pèrdua d'identitat, en resum un municipi de qualitat que respongui a les demandes actuals i futures de la població més vulnerable i amb més dificultats d'assolir el benestar. 
+
+Per tant, la modificació garanteix el compliment al principi de perspectiva de gènere en el disseny dels espais públics.
+
+<!-- pàgina 18 -->
+
+## **Justificació d’adaptació a la Llei del Canvi Climàtic** 
+
+Per tal de donar compliment a la Llei 16/2017 de l’1 d’agost pel Canvi Climàtic, es fa una avaluació de les característiques de la modificació puntual a aquest.: 
+
+La modificació proposada estableix un marc normatiu que incentiva la implementació de tancaments perimetrals. Aquesta aproximació reconeix que els tancaments no són elements aïllats, sinó que formen part integral del microclima de la parcel·la i poden contribuir significativament a l'eficiència energètica global del conjunt edificatori. 
+
+La nova regulació fomenta l'ús de materials constructius que presentin un baix impacte de carboni al llarg de tot el seu cicle de vida, des de l'extracció de matèries primeres fins a la seva disposició final. Aquesta consideració holística implica avaluar no només les emissions directes durant la fabricació, sinó també les associades al transport, instal·lació, manteniment i eventual reciclatge o disposició dels materials. La normativa ha de promoure aquelles solucions de disseny bioclimàtic que permetin reduir la necessitat de climatització artificial en les edificacions. Això s'aconsegueix mitjançant la implementació de tancaments que proporcionin ombra estratègica durant els mesos més càlids, protegeixin de vents freds a l'hivern, i facilitin la ventilació natural creuada. Aquestes mesures passives poden representar estalvis energètics significatius i contribuir directament a la reducció de les emissions de gasos d'efecte hivernacle. 
+
+Addicionalment, la modificació busca minimitzar la generació de residus de construcció i demolició mitjançant l'establiment de tipologies normatives que evitin la necessitat de renovació innecessària de tancaments. Això s'aconsegueix permetent solucions constructives que, sent funcionals i estèticament apropiades, tinguin una vida útil prolongada i puguin adaptar-se a futures necessitats sense requerir la seva completa substitució. 
+
+Els Objectius que busca la llei del canvi climàtic es compleixen en la modificació ja que s’aconsegueix: 
+
+Respecte l’Economia Circular i Ús Sostenible de Recursos 
+
+- Incentiu de l'ús de materials reciclables i d'origen renovable. 
+
+- Promoció de solucions constructives que permetin el desmuntatge i la reutilització.
+
+<!-- pàgina 19 -->
+
+- Reducció del consum de recursos naturals mitjançant l'establiment de tipologies duradores i adaptables. 
+
+Respecte la Resistència a Fenòmens Meteorològics Extrems 
+
+- Establiment de criteris de resistència al vent per a tancaments, considerant l'increment previst d'episodis de vents forts. 
+
+- Promoció de materials i sistemes constructius resistents a les precipitacions intenses. 
+
+- Adaptació a les variacions tèrmiques extremes mitjançant solucions constructives apropiades. 
+
+- Promoure la ocupació del territori amb usos agrícoles que vetllin per evitar els fenòmens meteorològics extrems. 
+
+### Respecte el Confort Climàtic i Habitabilitat 
+
+- Foment de tancaments que proporcionin ombra i protecció solar. 
+
+- Promoció de solucions que facilitin la ventilació natural. 
+
+A més, es contribueix als Objectius de Mitigació Eficiència Energètica i Reducció d'Emissions amb diverses mesures que s’apliquen: 
+
+- Foment de l'ús de materials de baix impacte de carboni en el seu cicle de vida. 
+
+- Minimització de residus de construcció i demolició perquè s’evita la renovació innecessària de tancaments. 
+
+- Incentiu de l'ús de materials reciclables i d'origen renovable. 
+
+- Promoció de solucions constructives que permetin el desmuntatge i la reutilització. 
+
+- Reducció del consum de recursos naturals mitjançant l'establiment de tipologies duradores i adaptables. 
+
+- Possibilitat d'incorporar elements vegetals en els tancaments (murs verds, tanques naturals). 
+
+- Foment d’activitats agrícoles.
+
+<!-- pàgina 20 -->
+
+## **Justificació viabilitat económica** 
+
+_Art. 99.1c Una avaluació econòmica de la rendibilitat de l’operació, en la qual s’ha de justificar, en termes comparatius, el rendiment econòmic derivat de l’ordenació vigent i el que resulta de la nova ordenació. Aquesta avaluació s’ha d’incloure en el document de l’avaluació econòmica i financera, com a separata._ 
+
+_Art. 76.3 L’avaluació econòmica i financera del pla d’ordenació urbanística municipal conté: - l’estimació del cost econòmic de les actuacions previstes, - la determinació del caràcter públic o privat de les inversions necessàries per a l’execució del pla, - les previsions de finançament públic, - l’anàlisi de la viabilitat financera de les actuacions derivades de l’execució del pla._ 
+
+La modificació no afecta a temes econòmics, ja que es limita a millorar el sistema de tanques de les finques i per tant, no afecta a increment del sostre edificable, densitat de l'ús residencial o de la intensitat, o la transformació dels usos. 
+
+### SERVEIS TÉCNICS MUNICIPALS 
+
+Joan Prous Cañellas, Arquitecte municipal (Assistència técnica comarcal) 
+
+### **DOCUMENT SIGNAT ELECTRÓNICAMENT**
+
+<!-- pàgina 21 -->
+
+## **NORMATIVA PROPOSADA** 
+
+#### **<u>Art. 72.  Tanques:</u>** 
+
+1. Les tanques es regulen per l’Ordenança corresponent. 
+
+2. En cas que no hi hagi ordenança o l’ordenança no especifiqui com ha de ser la tanca, s’aplicarà el següent: 
+
+1. Les tanques que donin a espais públics s'hauràn de subjectar en tota la seva longitud a les alineacions i rasants seves, encara que, en determinats casos, es permetrà de tirar-les enrera o recular-les en part amb la finalitat de relacionar més bé l'edificació principal o les edificacions auxiliars a l'alineació de vial.  En aquests casos, l'espai intermig entre edificació i alineació pública s'haurà de mantenir, sistematitzat amb jardineria a compte del propietari del sòl. 
+
+L'alçada màxima de les tanques serà d'1'80 m., si bé solament podràn ser opaques fins una alçada de 0'80 m., havent-se de construïr la resta amb elements calats com reixes, tela metàlica i vegetació, etc. 
+
+2. L'alçada màxima de les tanques opaques als límits restants en cap cas no podrà ultrapassar l'alçada d'1'50 m., amidats des de la cota natural del terreny en aquest límit. 
+
+#### **_<u>Art. 154.  Zona d'ordenació residencial oberta unifamiliar.  (clau 10)</u>_** 
+
+#### _<u>1. Definició:</u>_ 
+
+_Comprèn els sectors de sòl urbà que han estat objecte d'operacions de parcel.lació característiques de la segona residència i que el planejament pretén mantenir._ 
+
+#### _<u>2. Sistema d'ordenació:</u>_ 
+
+_S'aplica el sistema d'ordenació de l'edificació aïllada.  Es permet l'edificació aparellada en nombre màxim de dues, sense reducció de superfície mínima de parcel.la ni augment de l’edificabilitat ni del nombre d'habitatges.  Es distingueixen, en base a les característiques edificatòries, dues subzones:_ 
+
+- _subzona intensitat -1- (clau 10a)_ 
+
+- _subzona intensitat -2- (clau 10b)_ 
+
+- _subzona intensitat -3- (clau 10c)_ 
+
+- _subzona intensitat -4- (clau 10d)_ 
+
+- _subzona intensitat -5- (clau 10e)_ 
+
+- _subzona comercial      (clau 10t)_
+
+<!-- pàgina 22 -->
+
+#### _<u>3. Condicions d'edificació per les diferents subzones:</u>_ 
+
+||**_Subzona_**<br>**_10a_**|**_Subzona_**<br>**_10b_**|**_Subzona_**<br>**_10c_**|**_Subzona_**<br>**_10d_**|**_Subzona_**<br>**_10e_**|**_Subzona_**<br>**_10t_**|
+|---|---|---|---|---|---|---|
+|_Parcel·la mínima (m2)_|_250_|_400_|_600_|_400_|_300_|_*_|
+|_Ocupació màxima_|_35%_|_30%_|_30%_|_20%_|_30%_|_35%_|
+|_Alçada màxima (m)_|_7,50_|_7,50_|_7,50_|_7,50_|_7,50_|_7,50_|
+|_Nombre de plantes_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|_Pb+1PP_|
+|_Façana parcel·la (m)_|_12_|_14_|_16_|_24_|_12_|_14_|
+|_Vial (m)_|_4_|_4_|_4_|_4_|_4_|_4_|
+|_Fons (m)_|_3_|_3_|_3_|_3_|_3_|_3_|
+|_Laterals (m)_|_2_|_3_|_3_|_3_|_2_|_3_|
+|_Separació entre edificis_|_4_|_6_|_6_|_6_|_4_|_6_|
+|_Edif. auxiliars (ocupació)_|_5%_|_5%_|_5%_|_5%_|_5%_|_5%_|
+|_Edif. auxiliars (alçada)_|_3_|_3_|_3_|_3_|_3_|_3_|
+|_Edificabilitat (m2s/m2s)_|_0,65_|_0,60_|_0,55_|_0,30_|_0,50_|_0,70_|
+
+
+_En qualsevol de les subzones es permet l'aprofitament de les golfes en una superfície que no excedeixi del 10% de la total superficie del sostre edificable, que computarà a efectes del percentatge total d'edificabilitat, i quedarà inscrita en el diedre de 30% de coberta._ 
+
+_En la subzona 10t s’admet, solament pels supòsits d’ús hoteler, una alçada de 10,50 m., equivalents a Pb+2PP._ 
+
+_* Parcel·la única i només s’admet un habitatge vinculat a l’activitat que es desenvolupi als terreny qualificats amb aquesta clau._ 
+
+#### _<u>4. Condicions d'edificació comunes a totes les subzones:</u>_ 
+
+_A més de les condicions d'edificació establertes per a cada subzona en l'article precedent, es fixen les_ 
+
+_següents condicions que son d'aplicació en totes les subzones:_ 
+
+_L'alçada màxima de les edificacions auxiliars es fixa en 3 m., i en cap cas podrà destinar-se a usos residencials._ 
+
+_L'alçada lliure mínima entre plantes serà de 2’55 m._ 
+
+#### _<u>5. Condicions d'ús:</u>_ 
+
+_A les subzones 10a, 10b i 10c s'admet solament l'ús d'habitatge unifamiliar, el de garatge particular lligat a l'ús d'habitatge, així com els usos núms. 3, 4, 5, 9, 11 i 15._ 
+
+_A la subzona 10t s’admeten, a més a més, els usos núm. 2, 12, 13 i 14._
+
+<!-- pàgina 23 -->
+
+#### _<u>6. Separacions de les edificacions auxiliars:</u>_ 
+
+_Les edificacions auxiliars es podràn adossar als llinders veïns. En aquests supòsits, la paret que faci de mitgera o tanca s’haurà de tractar com a façana.  En tot cas s’haurà de mantenir lliure d’edificacions la faixa de 4 m. paral.lela a vial._ 
+
+#### _<u>7. Tanques:</u>_ 
+
+1. Les tanques es regulen per l’Ordenança corresponent. 
+
+2. En cas que no hi hagi ordenança o l’ordenança no especifiqui com ha de ser la tanca, s’aplicarà el següent: 
+
+_Les tanques a vial podràn tenir una alçada opaca d’obra d’un màxim de 90 cm.  En el supòsit de desnivell de la rasant, l’alçada promig serà de 90 cm. i en cap punt s’ultrapassarà l’1’20 m. d’alçada._ 
+
+_Les tanques a veïns hauràn de tenir 1,80 m. d’alçada._ 
+
+_La resta fins a una alçada màxima de 2 m., s’haurà de realitzar amb materials calats tals com reixats, gelosies, vegetació, filats, etc._ 
+
+#### **_<u>Art. 189.  Sòl d'especial protecció valor agrícola. (clau 20).</u>_** 
+
+_Aquestes àrees de sòl no urbanitzable son objecte de protecció especial perquè constitueix objectiu del Pla d’Ordenació Urbanística Municipal la conservació de les actuals característiques agrícoles i forestals de conformitat amb el que preveu el punt 2 de l’article 9 de la Llei 6/1998 sobre règim del sòl i valoracions._ 
+
+_1. Usos permesos:_ 
+
+_Es permeten els usos següents:_ 
+
+- b) _Agricola, forestal i ramader._ Adhuc granges, instal.lacions, magatzems o indústries agropecuàries i d’industries vitivinícoles a que fa referència l’article 84.A.8. 
+
+- _c) Habitatge unifamiliar, sempre que estigui directament i justificadament associats a una de les activitats d’explotació enumerades a la lletra a) de l’article 47.6 de la Llei d’Urbanisme._ 
+
+- _e) Les infrastructures d’accessibilitat._ 
+
+- _f) Els serveis tècnics que s’inclouen en l’article 47.4.d) de la Llei d’Urbanisme._ 
+
+_2. Condicions d'ordenació i edificació:_ 
+
+_1. Les iniciatives que es produeixin en aquest tipus de sòl, llevat el que es disposa al punt 3 de l’article 186, hauràn d'observar a més de les condicions que els siguin aplicables per raons de procediment o de caràcter general, les prescripcions següents, que tenen caràcter de requisits necessaris però no suficients per aconseguir la pertinent autorització:_ 
+
+- _c) La finca mínima es fixa en 4’5 hectàrees de terres de secà, una hectàrea en terres de regadiu i de 25 hectàrees en el supòsit de terrenys forestals. Tanmateix, limitat a l'ús d'habitatge, podràn autoritzar-se_
+
+<!-- pàgina 24 -->
+
+_edificacions en finques de dimensions superiors a 10.000 m2., sempre que s'acrediti la seva inscripció registral com a finca independent, el moment de l'aprovació inicial del Pla d’Ordenació Urbanística Municipal._ 
+
+- _d) L'alçada màxima de l'edificació serà de 7 m., equivalents a Pb+1P.   La superfície de la planta pis no podrà superar el terç de la de planta baixa.  L'alçada màxima només es pot sobrepassar per instal.lacions tècniques, com ara dipòsits, xemeneies, etc., éssemt la projecció horitzontal en planta, menor del 10% de la construcció a edificar._ 
+
+- _e) Els terrenys no ocupats per l'edificació hauràn d'ordenar-se amb arbres, d'acord amb les característiques rurals, o bé mantenir-se com sòl conreat, però es prendrà el compromís de no deixar la resta de terrenys com a sòl vacant._ 
+
+- _f) Son d'aplicació les condicions 5 i 7 del punt 2 de l'article 188._ 
+
+_2. Es d'aplicació el que es preveu al punt 3 de l'article 188 sobre construccions agràries._
+
