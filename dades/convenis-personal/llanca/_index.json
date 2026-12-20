@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "17092",
+  "nom": "Llançà",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.llanca.cat",
+  "slug_portal": "llanca"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/llanca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2010-73781f",
+   "titol": "Ajuntament de Llançà, personal laboral",
+   "data": "2010-03-08",
+   "url": "https://cido.diba.cat/convenis_collectius/9514",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_11_20031105_DOGC_20031105_020_024.pdf",
+   "fitxer": "documents/CV-2010-73781f.md",
+   "pagines": 5,
+   "paraules": 7198,
+   "sha256": "9551d615b84d93ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2010-7143ca",
+   "titol": "Ajuntament de Llançà, personal funcionari",
+   "data": "2010-03-01",
+   "url": "https://cido.diba.cat/convenis_collectius/9366",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_08_20030821_DOGC_20030821_007_012.pdf",
+   "fitxer": "documents/CV-2010-7143ca.md",
+   "pagines": 6,
+   "paraules": 8115,
+   "sha256": "37d856d51eb2c0aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
