@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 11,
+  "total": 20,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 243,
+  "pagines": 268,
   "ocr": 0,
-  "pendents": 163
+  "pendents": 161
  },
- "pendents": 163,
+ "pendents": 161,
  "documents": [
   {
    "id": "AP-2026-017ea3",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 74,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-ca408f",
+   "titol": "Acta del Ple extraordinària del 13 de maig de 2024",
+   "data": "2024-05-13",
+   "url": "https://media.seu-e.cat/acteca/1721800000/2024/595cda0f-1294-41e9-a46b-5fca11d110eb/AC130524.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721800000/2024/595cda0f-1294-41e9-a46b-5fca11d110eb/AC130524.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 4439,
+   "sha256": "67fc5470b6c63703",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-faa68e",
+   "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
+   "data": "2024-04-15",
+   "url": "https://media.seu-e.cat/acteca/1721800000/2024/406a488a-f04d-45c9-b1ca-76a41060c748/AC150424.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721800000/2024/406a488a-f04d-45c9-b1ca-76a41060c748/AC150424.pdf",
+   "fitxer": "documents/AP-2024-faa68e.md",
+   "pagines": 15,
+   "paraules": 5386,
+   "sha256": "209cfa5dec4593bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
    "motor": "3",
    "fitxa": null
   }

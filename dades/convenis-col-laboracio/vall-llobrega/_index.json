@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 64,
+  "pagines": 73,
   "ocr": 0,
-  "pendents": 11
+  "pendents": 9
  },
- "pendents": 11,
+ "pendents": 9,
  "documents": [
   {
    "id": "CVL-2025-b54539",
@@ -253,6 +253,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-d8395c",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal i l'Ajuntament de Vall-llobrega per a la prestació de serveis d'assistència i assessorament en l'aplicació de la normativa de transparència, accés a la informació pública i bon govern",
+   "data": "2021-03-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1291/2021_11_1291_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1291/2021_11_1291_0.pdf",
+   "fitxer": "documents/CVL-2021-d8395c.md",
+   "pagines": 3,
+   "paraules": 1141,
+   "sha256": "39057de9f9b69514",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-8f83c5",
+   "titol": "Conveni entre l'Ajuntament de Vall-llobrega i el Consell Comarcal del Baix Empordà, d'encàrrec de prestació de serveis d'assistència i assessorament en arquitectura i urbanisme.",
+   "data": "2021-01-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0382/2021_11_0382_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0382/2021_11_0382_0.pdf",
+   "fitxer": "documents/CVL-2021-8f83c5.md",
+   "pagines": 6,
+   "paraules": 1636,
+   "sha256": "dd363baf6363e65e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }

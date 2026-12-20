@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 6,
+  "total": 21,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 14,
-  "pagines": 21,
+  "pagines": 26,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-73373b",
@@ -407,6 +407,25 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/109851"
+  },
+  {
+   "id": "CF-2003-82c68f",
+   "titol": "Calendari i padrons fiscals per a l'any 2003",
+   "data": "2003-03-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030306/BOPG_20030306_015_019.pdf&837a46a10a66316b302d9cd2f0aa61114139b7d94ef534b6cc233ee982fc825a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_03_20030306_BOPG_20030306_015_019.pdf",
+   "fitxer": "documents/CF-2003-82c68f.md",
+   "pagines": 5,
+   "paraules": 2649,
+   "sha256": "584a7588fd9ab3ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/64424"
   }
  ]
 }
