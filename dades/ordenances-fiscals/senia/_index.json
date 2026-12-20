@@ -1,0 +1,979 @@
+{
+ "municipi": {
+  "ine": "43044",
+  "nom": "Sénia",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "https://lasenia.cat/web",
+  "slug_portal": "lasenia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lasenia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 101,
+  "publicacions": 26,
+  "publicacions_text": 26,
+  "amb_text": 26
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-1672b9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost sobre Béns Immobles (IBI) (BOPT 0)",
+   "data": "2024-10-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09558&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09558&v=i",
+   "fitxer": "documents/OF-2024-1672b9.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "339f6a24f445b1f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre Béns Immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b16d1c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles (BOPT 0)",
+   "data": "2024-10-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09557&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09557&v=i",
+   "fitxer": "documents/OF-2024-b16d1c.md",
+   "pagines": 1,
+   "paraules": 234,
+   "sha256": "a2e5cb4b5b256fa8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2e7bd1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per retirada i immobilització de vehicles abandonats o estacionats defectuosament o abusivament a la via pública (BOPT 0)",
+   "data": "2024-10-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09556&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09556&v=i",
+   "fitxer": "documents/OF-2024-2e7bd1.md",
+   "pagines": 1,
+   "paraules": 228,
+   "sha256": "270c0112074ead46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per retirada i immobilització de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-0d1be0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost sobre vehicles de tracció mecànica (IVTM) (BOPT 0)",
+   "data": "2024-10-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09555&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09555&v=i",
+   "fitxer": "documents/OF-2024-0d1be0.md",
+   "pagines": 1,
+   "paraules": 219,
+   "sha256": "3f0343c68839cba8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre vehicles de tracció mecànica (IVTM)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-05bc1b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT 0)",
+   "data": "2024-10-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09554&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241028&anyp=2024&num=09554&v=i",
+   "fitxer": "documents/OF-2024-05bc1b.md",
+   "pagines": 1,
+   "paraules": 256,
+   "sha256": "3c310f6b975623c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-804dfb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la prestació del servei de recollida i gestió de residus municipals (BOPT 0)",
+   "data": "2024-11-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10300&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10300&v=i",
+   "fitxer": "documents/OF-2024-804dfb.md",
+   "pagines": 1,
+   "paraules": 241,
+   "sha256": "5c27a8312eed46b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de recollida i gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a92115",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF T14, taxa per retirada i immobilització de vehicles abandonats o estacionats defectuosament o abusivament a la via pública (BOPT 0)",
+   "data": "2024-12-18",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11592&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11592&v=i",
+   "fitxer": "documents/OF-2024-a92115.md",
+   "pagines": 3,
+   "paraules": 1261,
+   "sha256": "9d7eedc0b805bcc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF T14, taxa per retirada i immobilització de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8b4bab",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF T5, taxa per entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles (BOPT 0)",
+   "data": "2024-12-18",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11591&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11591&v=i",
+   "fitxer": "documents/OF-2024-8b4bab.md",
+   "pagines": 4,
+   "paraules": 1591,
+   "sha256": "29288c300099a0f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF T5, taxa per entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e0b13f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF I1, Impost sobre Béns Immobles (IBI) (BOPT 0)",
+   "data": "2024-12-18",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11590&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11590&v=i",
+   "fitxer": "documents/OF-2024-e0b13f.md",
+   "pagines": 18,
+   "paraules": 8500,
+   "sha256": "be4594553592937b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF I1, Impost sobre Béns Immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-841b97",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — I3, Impost sobre vehicles de tracció mecànica (IVTM) (BOPT 0)",
+   "data": "2024-12-18",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11594&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11594&v=i",
+   "fitxer": "documents/OF-2024-841b97.md",
+   "pagines": 9,
+   "paraules": 3620,
+   "sha256": "454ad79ec6552cc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "I3, Impost sobre vehicles de tracció mecànica (IVTM)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-9e7713",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF T6, taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT 0)",
+   "data": "2024-12-18",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11593&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241218&anyp=2024&num=11593&v=i",
+   "fitxer": "documents/OF-2024-9e7713.md",
+   "pagines": 7,
+   "paraules": 2736,
+   "sha256": "6cf80f1323102765",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF T6, taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f5b6a9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. T8, Taxa per la prestació del servei de recollida i gestió de residus municipals (BOPT 0)",
+   "data": "2024-12-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12341&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12341&v=i",
+   "fitxer": "documents/OF-2024-f5b6a9.md",
+   "pagines": 7,
+   "paraules": 2563,
+   "sha256": "d2deecff14c6bf69",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. T8, Taxa per la prestació del servei de recollida i gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1150cc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics d'entrenaments personals i de desplaçament a festes de pobles veïns (BOPT 0)",
+   "data": "2025-05-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345237",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345237",
+   "fitxer": "documents/OF-2025-1150cc.md",
+   "pagines": 11,
+   "paraules": 3846,
+   "sha256": "e8d26867f44a7918",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics d'entrenaments personals i de desplaçament a festes de pobles veïns",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-29585e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. T15, taxa de la llar d'infants (BOPT 0)",
+   "data": "2025-08-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349066",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349066",
+   "fitxer": "documents/OF-2025-29585e.md",
+   "pagines": 1,
+   "paraules": 239,
+   "sha256": "130929826a80063d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. T15, taxa de la llar d'infants",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-65337c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. T15, taxa de la llar d'infants (DOGC 9477)",
+   "data": "2025-08-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022475&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022475&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-65337c.md",
+   "pagines": 1,
+   "paraules": 255,
+   "sha256": "9747511d562fe9e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. T15, taxa de la llar d'infants",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9477
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bac8cc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. T15, taxa de la llar d'infants (BOPT 0)",
+   "data": "2025-10-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351026",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351026",
+   "fitxer": "documents/OF-2025-bac8cc.md",
+   "pagines": 4,
+   "paraules": 1052,
+   "sha256": "9a7389597a8af4f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. T15, taxa de la llar d'infants",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-09bcf6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. T15, taxa de la llar d'infants (DOGC 9523)",
+   "data": "2025-10-20",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027209&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027209&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-09bcf6.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "ed155f8a10b59d7c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18314740",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. T15, taxa de la llar d'infants",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9523
+    }
+   }
+  },
+  {
+   "id": "OF-2025-01a890",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles (DOGC 9535)",
+   "data": "2025-11-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028536&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028536&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-01a890.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "60d256b33d4fabed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9535
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4e4c6a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. T12, taxa d'expedició de documents administratius (DOGC 9535)",
+   "data": "2025-11-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028497&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028497&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-4e4c6a.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "45d7d206ebd41d61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. T12, taxa d'expedició de documents administratius",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9535
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7e92e8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles (BOPT 0)",
+   "data": "2025-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352220",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352220",
+   "fitxer": "documents/OF-2025-7e92e8.md",
+   "pagines": 1,
+   "paraules": 266,
+   "sha256": "fc97a74ae800f6fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6066ce",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. T12, taxa de l'expedició de documents administratius (BOPT 0)",
+   "data": "2025-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352222",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352222",
+   "fitxer": "documents/OF-2025-6066ce.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "64ef4d8bcbcb8915",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. T12, taxa de l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-11067f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354519",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354519",
+   "fitxer": "documents/OF-2025-11067f.md",
+   "pagines": 5,
+   "paraules": 1625,
+   "sha256": "8517df8e5c2eeaaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e53738",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. T12, taxa d'expedició de documents administratius (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354554",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354554",
+   "fitxer": "documents/OF-2025-e53738.md",
+   "pagines": 6,
+   "paraules": 1799,
+   "sha256": "0a96a5297b8da312",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. T12, taxa d'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-912141",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. T12, taxa d'expedició de documents administratius (DOGC 9578)",
+   "data": "2026-01-08",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033786&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033786&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-912141.md",
+   "pagines": 1,
+   "paraules": 235,
+   "sha256": "1ecbf8257417240a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. T12, taxa d'expedició de documents administratius",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9578
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a9a535",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles (DOGC 9578)",
+   "data": "2026-01-08",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033837&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033837&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-a9a535.md",
+   "pagines": 1,
+   "paraules": 272,
+   "sha256": "98d2f76643aa60fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. T5, taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu i parada de vehicles",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9578
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ab39a8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPT 0)",
+   "data": "2026-04-20",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358535",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358535",
+   "fitxer": "documents/OF-2026-ab39a8.md",
+   "pagines": 12,
+   "paraules": 4134,
+   "sha256": "c26b517d7115e72d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20574334",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

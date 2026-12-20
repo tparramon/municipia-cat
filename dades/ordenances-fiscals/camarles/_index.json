@@ -1,0 +1,331 @@
+{
+ "municipi": {
+  "ine": "43903",
+  "nom": "Camarles",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "https://camarles.cat",
+  "slug_portal": "camarles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/camarles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 52,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-36b1fe",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxes per la recollida d'escombraries i per la llar d'infants municipal (BOPT 0)",
+   "data": "2024-11-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09939&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09939&v=i",
+   "fitxer": "documents/OF-2024-36b1fe.md",
+   "pagines": 1,
+   "paraules": 212,
+   "sha256": "34e21aec9c4e5338",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348761",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxes per la recollida d'escombraries i per la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2d1f29",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxes per la recollida d'escombraries i per la llar d'infants municipal (BOPT 0)",
+   "data": "2024-12-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11870&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11870&v=i",
+   "fitxer": "documents/OF-2024-2d1f29.md",
+   "pagines": 8,
+   "paraules": 2811,
+   "sha256": "91edee149e6337a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348761",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxes per la recollida d'escombraries i per la llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f3089f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos (BOPT 0)",
+   "data": "2025-11-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352304",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352304",
+   "fitxer": "documents/OF-2025-f3089f.md",
+   "pagines": 1,
+   "paraules": 342,
+   "sha256": "1281cc72acc0359a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20556592",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9fc902",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos (BOPT 0)",
+   "data": "2025-12-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354653",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354653",
+   "fitxer": "documents/OF-2025-9fc902.md",
+   "pagines": 38,
+   "paraules": 22106,
+   "sha256": "c11b6c7b118db9f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 38,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20556592",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5",
+      "5a"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3875cd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per activitats festives, culturals i gastronòmiques de Camarles i els Lligallos (BOPT 0)",
+   "data": "2026-06-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360999",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360999",
+   "fitxer": "documents/OF-2026-3875cd.md",
+   "pagines": 2,
+   "paraules": 541,
+   "sha256": "aef8c8dc472f2c59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20556592",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per activitats festives, culturals i gastronòmiques de Camarles i els Lligallos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0ac45b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per les activitats festives, culturals i gastronòmiques de l'eclipsi solar l'11 i 12.08.2026 (BOPT 0)",
+   "data": "2026-07-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362522",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362522",
+   "fitxer": "documents/OF-2026-0ac45b.md",
+   "pagines": 1,
+   "paraules": 353,
+   "sha256": "c13566c632a50fa9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20556592",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per les activitats festives, culturals i gastronòmiques de l'eclipsi solar l'11 i 12.08.2026",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4942ff",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics per les activitats gastronòmiques de Xoco Fusió (BOPT 0)",
+   "data": "2026-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366376",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366376",
+   "fitxer": "documents/OF-2026-4942ff.md",
+   "pagines": 1,
+   "paraules": 320,
+   "sha256": "a63b03e2a077e919",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22469837",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics per les activitats gastronòmiques de Xoco Fusió",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

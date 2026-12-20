@@ -1,0 +1,544 @@
+{
+ "municipi": {
+  "ine": "08235",
+  "nom": "Sant Pol de Mar",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.santpol.cat",
+  "slug_portal": "santpoldemar"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santpoldemar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 139,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-52d917",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 7 sobre taxes (BOPB 0)",
+   "data": "2024-11-12",
+   "url": "http://bop.diba.cat/anunci/3696272",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3696272",
+   "fitxer": "documents/OF-2024-52d917.md",
+   "pagines": 45,
+   "paraules": 19136,
+   "sha256": "b942a0a9d5c82b07",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (45 pàgines). S'ha transcrit el que fa referència a Sant Pol de Mar (pàg. 1–45); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–45",
+   "pagines_text": 45,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390893",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-OVP-MATERIALS",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "23"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "33"
+     ],
+     "TX-ESTACIONAMENT": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4ccf9c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 7 sobre taxes (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3716792",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716792",
+   "fitxer": "documents/OF-2024-4ccf9c.md",
+   "pagines": 43,
+   "paraules": 18902,
+   "sha256": "2575253704ad4685",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (43 pàgines). S'ha transcrit el que fa referència a Sant Pol de Mar (pàg. 1–43); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–43",
+   "pagines_text": 43,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390893",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-OVP-MATERIALS",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "23"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "33"
+     ],
+     "TX-ESTACIONAMENT": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-eec178",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2025-02-06",
+   "url": "http://bop.diba.cat/anunci/3730057",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3730057",
+   "fitxer": "documents/OF-2025-eec178.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "321b034f8d04d11b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390893",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8ea736",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les sortides de la gent gran (BOPB 0)",
+   "data": "2026-04-10",
+   "url": "http://bop.diba.cat/anunci/3924447",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3924447",
+   "fitxer": "documents/OF-2026-8ea736.md",
+   "pagines": 1,
+   "paraules": 405,
+   "sha256": "73e4c45c1e485c9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per les sortides de la gent gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-821cb3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics per les sortides de la gent gran (BOPB 0)",
+   "data": "2026-06-04",
+   "url": "http://bop.diba.cat/anunci/3949711",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3949711",
+   "fitxer": "documents/OF-2026-821cb3.md",
+   "pagines": 9,
+   "paraules": 2756,
+   "sha256": "005ea55fed46d51c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per les sortides de la gent gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-bbf3c3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal (BOPB 0)",
+   "data": "2026-06-10",
+   "url": "http://bop.diba.cat/anunci/3953109",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3953109",
+   "fitxer": "documents/OF-2026-bbf3c3.md",
+   "pagines": 1,
+   "paraules": 409,
+   "sha256": "6099862ab0a8602b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ab1f94",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 14, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPB 0)",
+   "data": "2026-07-09",
+   "url": "http://bop.diba.cat/anunci/3965549",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3965549",
+   "fitxer": "documents/OF-2026-ab1f94.md",
+   "pagines": 2,
+   "paraules": 403,
+   "sha256": "9bb36a09df94ca2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6cb2e6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal (BOPB 0)",
+   "data": "2026-07-31",
+   "url": "http://bop.diba.cat/anunci/3976457",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3976457",
+   "fitxer": "documents/OF-2026-6cb2e6.md",
+   "pagines": 14,
+   "paraules": 5425,
+   "sha256": "e73507671c753c61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4af78d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les sortides de la gent gran (BOPB 0)",
+   "data": "2026-08-06",
+   "url": "http://bop.diba.cat/anunci/3979403",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3979403",
+   "fitxer": "documents/OF-2026-4af78d.md",
+   "pagines": 1,
+   "paraules": 405,
+   "sha256": "71fd592fa47b864d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per les sortides de la gent gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b5ce2a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 14, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPB 0)",
+   "data": "2026-09-09",
+   "url": "http://bop.diba.cat/anunci/3988617",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3988617",
+   "fitxer": "documents/OF-2026-b5ce2a.md",
+   "pagines": 7,
+   "paraules": 2840,
+   "sha256": "1b795a9e8263885d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "14"
+     ],
+     "TX-ESTACIONAMENT": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9e9625",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics per les sortides de la gent gran (BOPB 0)",
+   "data": "2026-10-05",
+   "url": "http://bop.diba.cat/anunci/3995970",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3995970",
+   "fitxer": "documents/OF-2026-9e9625.md",
+   "pagines": 14,
+   "paraules": 5402,
+   "sha256": "bfde8e2de0e16ca0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per les sortides de la gent gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-203f3f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les sortides de la gent gran (BOPB 0)",
+   "data": "2026-11-12",
+   "url": "http://bop.diba.cat/anunci/4014988",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4014988",
+   "fitxer": "documents/OF-2026-203f3f.md",
+   "pagines": 1,
+   "paraules": 405,
+   "sha256": "ac21c083771d4070",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21388569",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics per les sortides de la gent gran",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
