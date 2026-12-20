@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 12,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 160,
+  "pagines": 162,
   "ocr": 0,
-  "pendents": 50
+  "pendents": 49
  },
- "pendents": 50,
+ "pendents": 49,
  "documents": [
   {
    "id": "CP-2026-1530f1",
@@ -388,6 +388,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2024-aaee47",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples",
+   "data": "2024-02-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240228&anyp=2024&num=01524&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240228&anyp=2024&num=01524&v=i",
+   "fitxer": "documents/CP-2024-aaee47.md",
+   "pagines": 2,
+   "paraules": 591,
+   "sha256": "ac30d4a1f725828a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16047662"
   },
   {
    "id": "CP-2024-247d17",

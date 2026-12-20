@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
-  "amb_text": 8,
+  "total": 18,
+  "amb_text": 10,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 54,
+  "pagines": 66,
   "ocr": 0,
-  "pendents": 32
+  "pendents": 30
  },
- "pendents": 32,
+ "pendents": 30,
  "documents": [
   {
    "id": "RP-2024-862fc9",
@@ -331,6 +331,44 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12663864"
+  },
+  {
+   "id": "RP-2023-a7b19d",
+   "titol": "2 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2023-10-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231013&anyp=2023&num=08678&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231013&anyp=2023&num=08678&v=i",
+   "fitxer": "documents/RP-2023-a7b19d.md",
+   "pagines": 6,
+   "paraules": 1499,
+   "sha256": "ffc374104146a6bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12663864"
+  },
+  {
+   "id": "RP-2023-75d013",
+   "titol": "1 plaça d'Operari de neteja de dependències municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2023-10-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231013&anyp=2023&num=08679&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231013&anyp=2023&num=08679&v=i",
+   "fitxer": "documents/RP-2023-75d013.md",
+   "pagines": 6,
+   "paraules": 1514,
+   "sha256": "813bb18214321424",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12663870"
   }
  ]
 }

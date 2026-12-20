@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 27,
-  "amb_text": 21,
-  "sense_document": 6,
+  "total": 29,
+  "amb_text": 22,
+  "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 115,
+  "pagines": 120,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-65e5f7",
@@ -540,6 +540,44 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9395880"
+  },
+  {
+   "id": "CP-2019-287992",
+   "titol": "1 plaça de Tècnic d'educació infantil per al servei d'acollida matinal de la llar infants",
+   "data": "2019-09-02",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=219560&idens=2590590004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2017-546aeb",
+   "titol": "1 plaça de Secretari interventor de l'agrupació dels municipis de Ribera d'Ondara i Talavera",
+   "data": "2017-11-28",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_229_8274",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_229_8274",
+   "fitxer": "documents/CP-2017-546aeb.md",
+   "pagines": 5,
+   "paraules": 2509,
+   "sha256": "0178aef988fd8313",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7408364"
   }
  ]
 }

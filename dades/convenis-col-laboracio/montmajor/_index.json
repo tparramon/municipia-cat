@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 271,
+  "pagines": 275,
   "ocr": 0,
-  "pendents": 19
+  "pendents": 17
  },
- "pendents": 19,
+ "pendents": 17,
  "documents": [
   {
    "id": "CVL-2024-b14056",
@@ -253,6 +253,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-682688",
+   "titol": "Conveni entre el Consell Comarcal del Berguedà i l'Ajuntament de Montmajor de delegació de la formalització de la sol·licitud del recurs Nexes.",
+   "data": "2022-05-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1740/2022_11_1740_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1740/2022_11_1740_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "4c1c515616113d1a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-68969a",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Berguedà i l'Ajuntament de Montmajor en el marc de l'activitat Autocars de Patum.",
+   "data": "2022-05-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0568/2022_11_0568_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0568/2022_11_0568_0.pdf",
+   "fitxer": "documents/CVL-2022-68969a.md",
+   "pagines": 2,
+   "paraules": 410,
+   "sha256": "52e0fdb7820f5761",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   }

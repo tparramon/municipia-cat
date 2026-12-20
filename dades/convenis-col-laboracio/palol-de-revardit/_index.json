@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 62,
-  "ocr": 3,
-  "pendents": 23
+  "pagines": 68,
+  "ocr": 4,
+  "pendents": 22
  },
- "pendents": 23,
+ "pendents": 22,
  "documents": [
   {
    "id": "CVL-2025-2f9b62",
@@ -310,6 +310,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-14881b",
+   "titol": "Conveni de col·laboració interadministrativa entre el Consell Comarcal del Pla de l'Estany i els ajuntaments de la comarca per al desenvolupament del Projecte Bus Nit.",
+   "data": "2023-05-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2480/2023_11_2480_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2480/2023_11_2480_0.pdf",
+   "fitxer": "documents/CVL-2023-14881b.md",
+   "pagines": 6,
+   "paraules": 1580,
+   "sha256": "3b7808246df922da",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }
