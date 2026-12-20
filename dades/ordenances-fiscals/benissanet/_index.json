@@ -1,0 +1,590 @@
+{
+ "municipi": {
+  "ine": "43026",
+  "nom": "Benissanet",
+  "comarca": "Ribera d'Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www.benissanet.cat",
+  "slug_portal": "benissanet"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/benissanet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 31,
+  "publicacions": 14,
+  "publicacions_text": 14,
+  "amb_text": 14
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-fc023c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa de recollida de residus sòlids urbans i OF núm. 25, taxa de gestió dels residus de la construcció (BOPT 0)",
+   "data": "2024-11-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09946&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09946&v=i",
+   "fitxer": "documents/OF-2024-fc023c.md",
+   "pagines": 1,
+   "paraules": 255,
+   "sha256": "07859dbaca555daf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9",
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa de recollida de residus sòlids urbans i OF núm. 25, taxa de gestió dels residus de la construcció",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f7ce3e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3, impost de construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2024-11-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09945&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09945&v=i",
+   "fitxer": "documents/OF-2024-f7ce3e.md",
+   "pagines": 1,
+   "paraules": 237,
+   "sha256": "514dfa90a9c3101f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f58063",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3, impost de construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12124&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12124&v=i",
+   "fitxer": "documents/OF-2024-f58063.md",
+   "pagines": 6,
+   "paraules": 2913,
+   "sha256": "da6e5a64363f7471",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d63eea",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa de recollida de residus sòlids urbans i OF núm. 25, taxa de gestió dels residus de la construcció (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12123&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12123&v=i",
+   "fitxer": "documents/OF-2024-d63eea.md",
+   "pagines": 3,
+   "paraules": 796,
+   "sha256": "221466e358a0d052",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9",
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa de recollida de residus sòlids urbans i OF núm. 25, taxa de gestió dels residus de la construcció",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6adee8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge (BOPT 0)",
+   "data": "2025-06-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347320",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347320",
+   "fitxer": "documents/OF-2025-6adee8.md",
+   "pagines": 1,
+   "paraules": 235,
+   "sha256": "83893b20b75d33d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-50cf30",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 39, preus públics per la prestació del servei de recàrrega (BOPT 0)",
+   "data": "2025-08-11",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349144",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349144",
+   "fitxer": "documents/OF-2025-50cf30.md",
+   "pagines": 1,
+   "paraules": 242,
+   "sha256": "985a7a67b42aa030",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "39"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 39, preus públics per la prestació del servei de recàrrega",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-be19b5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge (BOPT 0)",
+   "data": "2025-09-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350040",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350040",
+   "fitxer": "documents/OF-2025-be19b5.md",
+   "pagines": 1,
+   "paraules": 374,
+   "sha256": "b6f053f598685500",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a9c307",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 39, preus públics per la prestació del servei de recàrrega (BOPT 0)",
+   "data": "2025-10-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351030",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351030",
+   "fitxer": "documents/OF-2025-a9c307.md",
+   "pagines": 5,
+   "paraules": 1630,
+   "sha256": "5ca2a8ccbcd6aa63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "39"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 39, preus públics per la prestació del servei de recàrrega",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-42bfa8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 18, taxa de subministrament d'aigua potable (BOPT 0)",
+   "data": "2026-04-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358097",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358097",
+   "fitxer": "documents/OF-2026-42bfa8.md",
+   "pagines": 1,
+   "paraules": 238,
+   "sha256": "3870e8789434ddf2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21385635",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa de subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dd4763",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 18, taxa de subministrament d'aigua potable (BOPT 0)",
+   "data": "2026-05-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360267",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360267",
+   "fitxer": "documents/OF-2026-dd4763.md",
+   "pagines": 2,
+   "paraules": 499,
+   "sha256": "6ae380b7599e25c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21385635",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 18, taxa de subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-597549",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (DOGC 9772)",
+   "data": "2026-10-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056727&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056727&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-597549.md",
+   "pagines": 2,
+   "paraules": 630,
+   "sha256": "fe99a4121a45f122",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9772
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8899b0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (BOPT 0)",
+   "data": "2026-10-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365093",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365093",
+   "fitxer": "documents/OF-2026-8899b0.md",
+   "pagines": 2,
+   "paraules": 622,
+   "sha256": "8aeca60d4770d290",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-912aea",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (BOPT 0)",
+   "data": "2026-12-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367256",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367256",
+   "fitxer": "documents/OF-2026-912aea.md",
+   "pagines": 4,
+   "paraules": 1341,
+   "sha256": "3d18c9c94df11630",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d128a6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (DOGC 9815)",
+   "data": "2026-12-15",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061619&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061619&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-d128a6.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "7f73754d00db755a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9815
+    }
+   }
+  }
+ ]
+}
