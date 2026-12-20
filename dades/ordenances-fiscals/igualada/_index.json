@@ -1,0 +1,240 @@
+{
+ "municipi": {
+  "ine": "08102",
+  "nom": "Igualada",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.igualada.cat",
+  "slug_portal": "igualada"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/igualada/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 479,
+  "publicacions": 6,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b5f053",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3691747",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691747",
+   "fitxer": "documents/OF-2024-b5f053.md",
+   "pagines": 1,
+   "paraules": 370,
+   "sha256": "a1b46b3ddaa6a5b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342591",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-607093",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 13 ordenances sobre taxes i 3 sobre preus públics (BOPB 0)",
+   "data": "2024-12-19",
+   "url": "http://bop.diba.cat/anunci/3712030",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712030",
+   "fitxer": null,
+   "pagines": 168,
+   "paraules": 27865,
+   "sha256": "5d2a951d867660db",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (168 pàgines). S'ha transcrit el que fa referència a Igualada (pàg. 1–3, 6–7, 14–15, 23–25, 35–37, 50–56, 58–59, 65–71, 78–79, 82–87, 91–93, 95–99, 101–112, 114–121, 124–125, 130–131, 151–153, 157–163, 165–166); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–3, 6–7, 14–15, 23–25, 35–37, 50–56, 58–59, 65–71, 78–79, 82–87, 91–93, 95–99, 101–112, 114–121, 124–125, 130–131, 151–153, 157–163, 165–166",
+   "pagines_text": 81,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342591",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "13 ordenances sobre taxes i 3 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1f3d45",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 22 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3846985",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3846985",
+   "fitxer": "documents/OF-2025-1f3d45.md",
+   "pagines": 1,
+   "paraules": 366,
+   "sha256": "6831a8930e955ee4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525432",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 22 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b1023e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 22 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3878356",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878356",
+   "fitxer": null,
+   "pagines": 183,
+   "paraules": 86924,
+   "sha256": "c22ed861d13fa55f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (183 pàgines). S'ha transcrit el que fa referència a Igualada (pàg. 1–183); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–183",
+   "pagines_text": 183,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525432",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 22 sobre taxes, 5 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-96831f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 20 sobre taxes i 4 sobre preus públics (BOPB 0)",
+   "data": "2026-08-25",
+   "url": "http://bop.diba.cat/anunci/3978416",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3978416",
+   "fitxer": "documents/OF-2026-96831f.md",
+   "pagines": 1,
+   "paraules": 366,
+   "sha256": "63d8cd0b367f383c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22130444",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 20 sobre taxes i 4 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-340f9d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 20 sobre taxes i 4 sobre preus públics (BOPB 0)",
+   "data": "2026-11-05",
+   "url": "http://bop.diba.cat/anunci/4008671",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008671",
+   "fitxer": null,
+   "pagines": 212,
+   "paraules": 100573,
+   "sha256": "e830e6ee14f0a1c8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (212 pàgines). S'ha transcrit el que fa referència a Igualada (pàg. 1–212); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–212",
+   "pagines_text": 212,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22130444",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 20 sobre taxes i 4 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
