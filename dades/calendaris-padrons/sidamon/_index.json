@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 12,
+  "total": 22,
+  "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 110,
+  "pagines": 124,
   "ocr": 0,
-  "pendents": 104
+  "pendents": 102
  },
- "pendents": 104,
+ "pendents": 102,
  "documents": [
   {
    "id": "CF-2026-9bb69d",
@@ -405,6 +405,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19158010"
+  },
+  {
+   "id": "CF-2025-922b50",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícula de l'Impost sobre Activitats Econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 68)",
+   "data": "2025-04-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/68/20256802946.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/68/20256802946.pdf",
+   "fitxer": "documents/CF-2025-922b50.md",
+   "pagines": 6,
+   "paraules": 1227,
+   "sha256": "8a41ebaea5ed4cf2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19158010"
+  },
+  {
+   "id": "CF-2025-92e14f",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 33)",
+   "data": "2025-02-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/33/20253301370.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/33/20253301370.pdf",
+   "fitxer": "documents/CF-2025-92e14f.md",
+   "pagines": 8,
+   "paraules": 2488,
+   "sha256": "11fb348fb318b637",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/19158010"
   }

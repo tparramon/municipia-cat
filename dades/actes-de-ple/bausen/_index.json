@@ -4,7 +4,8 @@
   "nom": "Bausen",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://bausen.ddl.net"
+  "web": "https://bausen.ddl.net",
+  "slug_portal": "bausen"
  },
  "font": {
   "datasets": [
@@ -13,35 +14,20 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 26,
   "amb_text": 26,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 499,
-  "ocr": 9
+  "ocr": 9,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
-  {
-   "id": "AP-2026-02f43e",
-   "titol": "Acta del Ple urgent del 30 de novembre de 2026",
-   "data": "2026-11-30",
-   "url": "https://media.seu-e.cat/acteca/2504500000/2026/b9d98e01-c405-4879-803b-844f3c137ce3/20261130_Acta_Esborrany%20d%27acta.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2504500000/2026/b9d98e01-c405-4879-803b-844f3c137ce3/20261130_Acta_Esborrany%20d%27acta.pdf",
-   "fitxer": "documents/AP-2026-02f43e.md",
-   "pagines": 25,
-   "paraules": 6852,
-   "sha256": "b066082cc5934bb7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 25,
-   "motor": "3"
-  },
   {
    "id": "AP-2026-4169ae",
    "titol": "Acta del Ple urgent del 30 de novembre de 2026",
@@ -58,7 +44,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 25,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2026-02f43e",
+   "titol": "Acta del Ple urgent del 30 de novembre de 2026",
+   "data": "2026-11-30",
+   "url": "https://media.seu-e.cat/acteca/2504500000/2026/b9d98e01-c405-4879-803b-844f3c137ce3/20261130_Acta_Esborrany%20d%27acta.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504500000/2026/b9d98e01-c405-4879-803b-844f3c137ce3/20261130_Acta_Esborrany%20d%27acta.pdf",
+   "fitxer": "documents/AP-2026-02f43e.md",
+   "pagines": 25,
+   "paraules": 6852,
+   "sha256": "b066082cc5934bb7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2026-dae680",
@@ -76,7 +82,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 52,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-09d923",
@@ -94,7 +101,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2018-39224f",
@@ -112,7 +120,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-89d8c1",
@@ -130,25 +139,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
-  },
-  {
-   "id": "AP-2017-792f4c",
-   "titol": "Acta del Ple extraordinària del 16 de octubre de 2017",
-   "data": "2017-10-16",
-   "url": "https://media.seu-e.cat/acteca/2504500000/2017/d4f6accd-d118-4217-888a-9fde1f74a6c6/Acta%20num%20017_2017_2015-2019%20Ple%20Extraordinari%2016%20d%27octubre%20de%202017.docx",
-   "pdf": "https://media.seu-e.cat/acteca/2504500000/2017/d4f6accd-d118-4217-888a-9fde1f74a6c6/Acta%20num%20017_2017_2015-2019%20Ple%20Extraordinari%2016%20d%27octubre%20de%202017.docx",
-   "fitxer": "documents/AP-2017-792f4c.md",
-   "pagines": null,
-   "paraules": 12678,
-   "sha256": "0720e808eea64bfb",
-   "extraccio": "docx",
-   "estat": "extret",
-   "error": null,
-   "format": "docx",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-ffc2fe",
@@ -166,7 +158,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 40,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2017-792f4c",
+   "titol": "Acta del Ple extraordinària del 16 de octubre de 2017",
+   "data": "2017-10-16",
+   "url": "https://media.seu-e.cat/acteca/2504500000/2017/d4f6accd-d118-4217-888a-9fde1f74a6c6/Acta%20num%20017_2017_2015-2019%20Ple%20Extraordinari%2016%20d%27octubre%20de%202017.docx",
+   "pdf": "https://media.seu-e.cat/acteca/2504500000/2017/d4f6accd-d118-4217-888a-9fde1f74a6c6/Acta%20num%20017_2017_2015-2019%20Ple%20Extraordinari%2016%20d%27octubre%20de%202017.docx",
+   "fitxer": "documents/AP-2017-792f4c.md",
+   "pagines": null,
+   "paraules": 12678,
+   "sha256": "0720e808eea64bfb",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-0c4ecb",
@@ -184,7 +196,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-091966",
@@ -202,7 +215,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-2219a5",
@@ -220,7 +234,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2017-bf598e",
@@ -238,7 +253,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 25,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-4953d4",
@@ -256,7 +272,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-d2bfe8",
@@ -274,7 +291,8 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-5c98b6",
@@ -292,7 +310,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 18,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-79db21",
@@ -310,7 +329,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 67,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-41f221",
@@ -328,7 +348,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-e89a22",
@@ -346,7 +367,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 22,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2016-5aa82f",
@@ -364,7 +386,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 30,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-6f3a76",
@@ -382,7 +405,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 68,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-6c903a",
@@ -400,7 +424,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-bd1e61",
@@ -418,7 +443,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 31,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-1d94a3",
@@ -436,7 +462,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 37,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-4c0ab8",
@@ -454,7 +481,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-040ce7",
@@ -472,7 +500,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 14,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "AP-2015-95c2bd",
@@ -490,7 +519,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

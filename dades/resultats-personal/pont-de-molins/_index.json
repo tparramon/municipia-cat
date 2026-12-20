@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 3,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 3,
   "ocr": 0,
-  "pendents": 54
+  "pendents": 53
  },
- "pendents": 54,
+ "pendents": 53,
  "documents": [
   {
    "id": "RP-2025-93f597",
@@ -288,6 +288,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305489.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/113/202511305489.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2025-2273c6",
+   "titol": "1 plaça d'Auxiliar de serveis i neteja — Bases específiques. Convocatòria. Temari (TA 0)",
+   "data": "2025-06-11",
+   "url": "http://tauler.seu-e.cat/detall?idEns=1713520002&idEdicte=1713520002_581627",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 23,
-  "amb_text": 15,
-  "sense_document": 8,
+  "total": 25,
+  "amb_text": 16,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 187,
+  "pagines": 188,
   "ocr": 0,
-  "pendents": 36
+  "pendents": 34
  },
- "pendents": 36,
+ "pendents": 34,
  "documents": [
   {
    "id": "CP-2026-b46f99",
@@ -464,6 +464,44 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12664484"
+  },
+  {
+   "id": "CP-2024-7ecdda",
+   "titol": "2 places de Mestre Llar d'infants — Llista d'admesos i exclosos. Tribunal — Plaça 03.01.01 (TA 0)",
+   "data": "2024-02-12",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=479343&idens=4309820002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-0344df",
+   "titol": "1 plaça d'Arquitecte",
+   "data": "2023-02-07",
+   "url": "https://www.boe.es/boe/dias/2023/02/07/pdfs/BOE-A-2023-3216.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2023/02/07/pdfs/BOE-A-2023-3216.pdf",
+   "fitxer": "documents/CP-2023-0344df.md",
+   "pagines": 1,
+   "paraules": 240,
+   "sha256": "817182b279a60665",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12664451"
   }
  ]
 }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
+  "total": 17,
   "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 17,
+  "pagines": 18,
   "ocr": 0,
-  "pendents": 145
+  "pendents": 144
  },
- "pendents": 145,
+ "pendents": 144,
  "documents": [
   {
    "id": "PR-2026-90537d",
@@ -331,6 +331,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18598444"
+  },
+  {
+   "id": "PR-2025-11efc8",
+   "titol": "Pressupost i plantilla per a l'any 2024",
+   "data": "2025-09-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/184/202518407801.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/184/202518407801.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "79d771311f3f7621",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16586191"
   }
  ]
 }

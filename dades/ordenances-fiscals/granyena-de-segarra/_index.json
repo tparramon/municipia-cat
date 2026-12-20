@@ -4,7 +4,7 @@
   "nom": "Granyena de Segarra",
   "comarca": "Segarra",
   "provincia": "Lleida",
-  "web": "http://granyenasegarra.ddl.net",
+  "web": "https://granyenasegarra.ddl.net",
   "slug_portal": "granyenadesegarra"
  },
  "font": {
@@ -14,16 +14,55 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/granyenadesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 1,
   "exercicis": [
    2027
   ],
-  "pagines": 0
+  "pagines": 1,
+  "publicacions": 1,
+  "publicacions_text": 1,
+  "amb_text": 1
  },
  "exercicis": [
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2026-e78d0d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPL 214)",
+   "data": "2026-11-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409426.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/214/202621409426.pdf",
+   "fitxer": "documents/OF-2026-e78d0d.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "4ed1f2cea7b4191d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461167",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  }
+ ]
 }

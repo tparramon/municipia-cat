@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 12,
+  "total": 20,
+  "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 379,
+  "pagines": 396,
   "ocr": 0,
-  "pendents": 158
+  "pendents": 156
  },
- "pendents": 158,
+ "pendents": 156,
  "documents": [
   {
    "id": "AP-2026-35d2f3",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-007466",
+   "titol": "Acta del Ple ordinària del 20 de març de 2023",
+   "data": "2023-03-20",
+   "url": "https://media.seu-e.cat/acteca/1717290004/2023/86d41515-0e93-4a4b-9742-87ec1eab0e35/20230320-12.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1717290004/2023/86d41515-0e93-4a4b-9742-87ec1eab0e35/20230320-12.pdf",
+   "fitxer": "documents/AP-2023-007466.md",
+   "pagines": 8,
+   "paraules": 1903,
+   "sha256": "57ea5c6a1dbcd3d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-d24dac",
+   "titol": "Acta del Ple ordinària del 13 de març de 2023",
+   "data": "2023-03-13",
+   "url": "https://media.seu-e.cat/acteca/1717290004/2023/bf679e34-9016-4e95-8013-29d8b8d99f3a/20230313-11.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1717290004/2023/bf679e34-9016-4e95-8013-29d8b8d99f3a/20230313-11.pdf",
+   "fitxer": "documents/AP-2023-d24dac.md",
+   "pagines": 9,
+   "paraules": 2333,
+   "sha256": "b8b3db6fc00f5bf9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }
