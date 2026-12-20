@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 65,
+  "pagines": 71,
   "ocr": 0,
-  "pendents": 13
+  "pendents": 12
  },
- "pendents": 13,
+ "pendents": 12,
  "documents": [
   {
    "id": "CVL-2025-88f3e8",
@@ -196,6 +196,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-977137",
+   "titol": "Addenda del Conveni de col·laboració entre el Consell Comarcal del Pla d'Urgell i l'Ajuntament de Sidamon relatiu al Centre de Distribució d'Aliments.",
+   "data": "2021-09-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2682/2021_11_2682_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2682/2021_11_2682_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "9b7758d0374439e2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   },

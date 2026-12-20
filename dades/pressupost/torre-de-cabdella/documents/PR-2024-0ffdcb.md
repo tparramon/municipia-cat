@@ -1,0 +1,34 @@
+---
+id: "PR-2024-0ffdcb"
+tipus: "pressupost"
+municipi: "25227"
+titol: "Pressupost i plantilla per a l'any 2023"
+data: "2024-07-22"
+font:
+  url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106039.pdf"
+  pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106039.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "18cd4cd98b8d4aac"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/14506357"
+---
+
+<!-- pàgina 1 -->
+
+Exp. 330/2024 
+
+# **Ap** r **ovació** d **el Compte Gene** r **al** d **e 2023** 
+
+D’acord amb l’establer  t a l’article 212 d RD el L 2/2004 d  d e 5 e mar ç pel qual s’aprova el Text refós d e la Llei regulador d a e les hisendes locals, una vegad ra ealitzat el compte gener d al e l’exercici 2023 d e l’Ajuntament d  e la Torr d e e Capdella, i, informat per la Comissió Especial d e Comptes, s’obr e un períod de ’informació pública d e 15 dies hàbils. Durant aquest termini i vuit dies més, les persones interessades hi poden formular les objeccions i observacions que consider in oportunes. 
+
+Torr d e e Capdella, 16 d e juliol d e 2024 
+
+Josep Mar Dia almau Gil Alcalde 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per JOSEP MARIA DALMAU GIL -  (FIRMA) en data 16/07/2024

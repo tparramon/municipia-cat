@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 85,
+  "pagines": 111,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-998275",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-f653a9",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Alt Camp i l'Ajuntament de Bràfim per executar el projecte d'experiència laboral Neteja viària i recollida de residus urbans en el marc del programa Treball i Formació 2017",
+   "data": "2018-04-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1823/2018_11_1823_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1823/2018_11_1823_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "934bd05d3cf690e5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-7f2e00",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Alt Camp i l'Ajuntament de Bràfim en matèria de polítiques de joventut",
+   "data": "2018-02-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2089/2018_11_2089_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2089/2018_11_2089_0.pdf",
+   "fitxer": null,
+   "pagines": 18,
+   "paraules": 0,
+   "sha256": "6c2892a6ae9eb2ea",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 18 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
