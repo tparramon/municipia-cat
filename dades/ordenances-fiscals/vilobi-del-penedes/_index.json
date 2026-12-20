@@ -12,7 +12,13 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/vilobidelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/vilobidelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "305",
+   "nom": "VILOBÍ DEL PENEDÈS",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
  "revisat": "2026-12-20",
  "resum": {
@@ -21,10 +27,10 @@
    2024,
    2025
   ],
-  "pagines": 44,
-  "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "pagines": 111,
+  "publicacions": 11,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2024,
@@ -233,6 +239,208 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-bda3f3",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-bda3f3.md",
+   "pagines": 19,
+   "paraules": 6679,
+   "sha256": "bda3f34d5212776b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "305",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-9aa2f3",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-9aa2f3.md",
+   "pagines": 9,
+   "paraules": 3261,
+   "sha256": "9aa2f3e6b48e5cf9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "305",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-d0466e",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 21,
+   "paraules": 6509,
+   "sha256": "d0466e6a3ae9f839",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "305",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-3f0379",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 14,
+   "paraules": 4114,
+   "sha256": "3f037984ada90f72",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "305",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-bfca1f",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 1851,
+   "sha256": "bfca1ff5191f9930",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "305",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-8fa00d",
+   "titol": "Taxa per servei de clavegueram — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 1001,
+   "sha256": "8fa00d853df36783",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "305",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
    }
   }
  ]

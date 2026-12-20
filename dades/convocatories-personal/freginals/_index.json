@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
+  "total": 13,
   "amb_text": 3,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 51,
   "ocr": 0,
-  "pendents": 40
+  "pendents": 39
  },
- "pendents": 40,
+ "pendents": 39,
  "documents": [
   {
    "id": "CP-2026-d13947",
@@ -255,6 +255,25 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13583604"
+  },
+  {
+   "id": "CP-2024-920bbc",
+   "titol": "1 plaça d'Oficial 2a — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2024-11-06",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=530103&idens=4306290004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

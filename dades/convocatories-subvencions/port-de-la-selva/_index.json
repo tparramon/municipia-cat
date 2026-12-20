@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 39,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2025-daa411",
@@ -190,7 +192,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13156959 (https://docs.gestionaweb.cat/1349/fitxa-d-inscripcio-tramuntanart-2022-1779113.pdf: docs.gestionaweb.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13156959 (https://docs.gestionaweb.cat/1349/fitxa-d-inscripcio-tramuntanart-2022-1779113.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -228,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/10221909 (https://docs.gestionaweb.cat/1349/sol-licitud-ajut-llibres-curs-2018-19-i-curs-2019-20-1280881.pdf: docs.gestionaweb.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/10221909 (https://docs.gestionaweb.cat/1349/sol-licitud-ajut-llibres-curs-2018-19-i-curs-2019-20-1280881.pdf: docs.gestionaweb.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

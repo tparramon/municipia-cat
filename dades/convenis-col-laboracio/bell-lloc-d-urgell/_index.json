@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 72,
+  "pagines": 75,
   "ocr": 1,
-  "pendents": 32
+  "pendents": 31
  },
- "pendents": 32,
+ "pendents": 31,
  "documents": [
   {
    "id": "CVL-2025-24bfc9",
@@ -196,6 +196,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-33b8c4",
+   "titol": "Conveni entre el Consell Comarcal del Pla d'Urgell i l'Ajuntament de Bell-lloc d'Urgell per a la coordinació, la cooperació i la col·laboració en matèria de serveis socials bàsics, urgències socials i altres programes relatius al benestar social, establerts al Contracte Programa 2022-2025.",
+   "data": "2023-11-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2547/2023_11_2547_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2547/2023_11_2547_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 10,
+   "sha256": "df1387fb51d63f43",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": null
   },

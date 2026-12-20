@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 802,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-b9f770",
@@ -285,7 +287,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://elportdelaselva.eadministracio.cat/preview-document/9e2d4d91-c80d-4980-ab10-7eb21f23e883/ (https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi2v5NoZFNG9xLjR9jfpNh2Et2UWJkL7YZ9Meb3XGJLxYEEyuFbtJzAzPJUTahRPfWxBcahb6P1Bdm4H3A-xDMwrFwqmKFfcCywBdIeZx",
+   "error": "No s'ha pogut llegir https://elportdelaselva.eadministracio.cat/preview-document/9e2d4d91-c80d-4980-ab10-7eb21f23e883/ (https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl8mk5YVtZ3Pk7n-3rRkC8sfYCyQDspAqKpOJ_Mt_XnjopwirHgmMPSGH-VAHSjADmxBcahb6P1Bdm4H3A-xDMzy-P_6NQHLapSKFgbdp",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1273,7 +1275,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://elportdelaselva.eadministracio.cat/preview-document/bd7c7e51-80c1-49f9-9cf6-f1f8c23d200c/ (https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqBTfg3lF_ymp6c2ZvncNaqGBY-OG8dXXkaKt_r-VQ1HjvA1mXiNevTOjS_dzPPM1mxBcahb6P1Bdm4H3A-xDMwhS7d70EOD20im3ZDXj",
+   "error": "No s'ha pogut llegir https://elportdelaselva.eadministracio.cat/preview-document/bd7c7e51-80c1-49f9-9cf6-f1f8c23d200c/ (https://elportdelaselva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJszmBGthMEQPQfUIQC488CAktbgEzanh_8OSR8z3oSa476qI3zYDXoLJ4v85KXTSNmxBcahb6P1Bdm4H3A-xDMzwXy6ttyUJ_qVSRde58",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

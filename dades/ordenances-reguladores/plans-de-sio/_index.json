@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 20,
+  "total": 23,
+  "amb_text": 23,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 39,
+  "pagines": 44,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-eb28e0",
@@ -407,6 +407,63 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/7267232"
+  },
+  {
+   "id": "OR-2014-4b2f9b",
+   "titol": "Ordenança reguladora de l'Administració electrònica",
+   "data": "2014-12-29",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_247_11002",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_247_11002",
+   "fitxer": "documents/OR-2014-4b2f9b.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "547f1486753d0ded",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1694773"
+  },
+  {
+   "id": "OR-2005-80e862",
+   "titol": "Ordenança reguladora de l'atorgament de llicències d'ús d'ocupació d'edificis i instal·lacions",
+   "data": "2005-11-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/11/20051115/BOPL_20051115_033_033.pdf&c8abdd277ea7221dcf2916a02bb593574e69ccabbb1686f108e034b055edba41",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_11_20051115_BOPL_20051115_033_033.pdf",
+   "fitxer": "documents/OR-2005-80e862.md",
+   "pagines": 1,
+   "paraules": 1192,
+   "sha256": "39e6cdfeaba80aa8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/178446"
+  },
+  {
+   "id": "OR-2001-b4f545",
+   "titol": "Ordenança reguladora de la llicència municipal d'obertura d'establiments",
+   "data": "2001-06-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/06/20010605/BOPL_20010605_021_023.pdf&e3e5e60c986cd6e0784929dfcd62a3fa03f4b5ecdfb76466fd3ed0ae7c97df3b",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2001_06_20010605_BOPL_20010605_021_023.pdf",
+   "fitxer": "documents/OR-2001-b4f545.md",
+   "pagines": 3,
+   "paraules": 3442,
+   "sha256": "97c2e00122a03175",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1837"
   }
  ]
 }

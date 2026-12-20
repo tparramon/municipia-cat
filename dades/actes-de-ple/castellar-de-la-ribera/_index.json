@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 16,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 2,
+  "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 326,
+  "pagines": 362,
   "ocr": 0,
-  "pendents": 89
+  "pendents": 87
  },
- "pendents": 89,
+ "pendents": 87,
  "documents": [
   {
    "id": "AP-2025-08ccc6",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-e7b0e6",
+   "titol": "Acta del Ple ordinària del 19 de gener de 2024",
+   "data": "2024-01-19",
+   "url": "https://media.seu-e.cat/acteca/2506420002/2024/a9598c46-b00e-4145-a4de-f78b96b9ff7a/Acta_PLN-2024-1%20SD.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2506420002/2024/a9598c46-b00e-4145-a4de-f78b96b9ff7a/Acta_PLN-2024-1%20SD.pdf",
+   "fitxer": "documents/AP-2024-e7b0e6.md",
+   "pagines": 21,
+   "paraules": 4226,
+   "sha256": "f816df25f8f9a398",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-96202f",
+   "titol": "Acta del Ple ordinària del 4 de octubre de 2023",
+   "data": "2023-10-04",
+   "url": "https://media.seu-e.cat/acteca/2506420002/2023/ac864bb2-de88-46be-bc29-5ef913dc6872/N%fam.%2012-23%20de%2004.10.2023_ordinaria%20SD.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2506420002/2023/ac864bb2-de88-46be-bc29-5ef913dc6872/N%fam.%2012-23%20de%2004.10.2023_ordinaria%20SD.pdf",
+   "fitxer": null,
+   "pagines": 15,
+   "paraules": 4275,
+   "sha256": "57eda5f1192290af",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
    "motor": "3",
    "fitxa": null
   }

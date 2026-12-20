@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 16,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 106,
+  "pagines": 124,
   "ocr": 1,
-  "pendents": 23
+  "pendents": 21
  },
- "pendents": 23,
+ "pendents": 21,
  "documents": [
   {
    "id": "CVL-2024-af651e",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-fd15ca",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de la Garrotxa i l'Ajuntament d'Argelaguer per la convocatòria per l'any 2021 del Programa Treball i Formació del SOC",
+   "data": "2022-05-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2546/2022_11_2546_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2546/2022_11_2546_0.pdf",
+   "fitxer": "documents/CVL-2022-fd15ca.md",
+   "pagines": 9,
+   "paraules": 3473,
+   "sha256": "c53882e076c98996",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-cd25b3",
+   "titol": "Conveni de delegació de competències municipals de l'Ajuntament d'Argelaguer en matèria de sanejament d'aigües residuals a favor del Consell Comarcal de la Garrotxa.",
+   "data": "2022-05-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2007/2022_11_2007_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2007/2022_11_2007_0.pdf",
+   "fitxer": "documents/CVL-2022-cd25b3.md",
+   "pagines": 9,
+   "paraules": 4449,
+   "sha256": "2eab415c67ed791a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }

@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "43044",
+  "nom": "Sénia",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "https://lasenia.cat/web",
+  "slug_portal": "lasenia"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lasenia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 1,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2023-132a7f",
+   "titol": "Ajuntament de la Sénia, empleats públics",
+   "data": "2023-12-21",
+   "url": "https://cido.diba.cat/convenis_collectius/13353",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_10_20071015_DOGC_20071015_150_161.pdf",
+   "fitxer": "documents/CV-2023-132a7f.md",
+   "pagines": 12,
+   "paraules": 5567,
+   "sha256": "ba473bd7176bbed6",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

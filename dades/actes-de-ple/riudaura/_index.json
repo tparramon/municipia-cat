@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 7,
+  "total": 17,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 553,
+  "pagines": 570,
   "ocr": 1,
-  "pendents": 98
+  "pendents": 96
  },
- "pendents": 98,
+ "pendents": 96,
  "documents": [
   {
    "id": "AP-2026-ee0c9c",
@@ -310,6 +310,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 53,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-a7a4c7",
+   "titol": "Acta del Ple ordinària del 23 de març de 2022",
+   "data": "2022-03-23",
+   "url": "https://media.seu-e.cat/acteca/1714980001/2022/5ffbad46-299e-41e8-a5e0-7c8f050d8558/ACTA%20SG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714980001/2022/5ffbad46-299e-41e8-a5e0-7c8f050d8558/ACTA%20SG.pdf",
+   "fitxer": "documents/AP-2022-a7a4c7.md",
+   "pagines": 12,
+   "paraules": 6330,
+   "sha256": "21313e786b620ac4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-feabb5",
+   "titol": "Acta del Ple extraordinària del 24 de febrer de 2022",
+   "data": "2022-02-24",
+   "url": "https://media.seu-e.cat/acteca/1714980001/2022/3d658818-6f79-445b-b407-4166882398ed/02-2022%20ACTA%20PLE%20EXTRAORDINARI%2024022022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714980001/2022/3d658818-6f79-445b-b407-4166882398ed/02-2022%20ACTA%20PLE%20EXTRAORDINARI%2024022022.pdf",
+   "fitxer": "documents/AP-2022-feabb5.md",
+   "pagines": 5,
+   "paraules": 1668,
+   "sha256": "0a1a6fce47a937b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }

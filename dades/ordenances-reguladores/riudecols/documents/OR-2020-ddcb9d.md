@@ -1,0 +1,76 @@
+---
+id: "OR-2020-ddcb9d"
+tipus: "ordenances-reguladores"
+municipi: "43128"
+titol: "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal, SUD-IND 1 i SUDIND-2 (BOPT 0)"
+data: "2020-11-24"
+font:
+  url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20201124&anyp=2020&num=08674&v=i"
+  pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20201124&anyp=2020&num=08674&v=i"
+  format: "pdf"
+  finestra: null
+  pagines_text: 4
+  pagines: 4
+  sha256: "7d3ef0a61f7713bf"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/8413112"
+---
+
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE RIUDECOLS (Baix Camp)** 
+
+N.I.F. P-4313000-D 
+
+Número de Registre de Entitat Local 01431286 
+
+# **EDICTE** 
+
+# **INFORMACIÓ PÚBLICA DE L'ACORD D'APROVACIÓ INICIAL  DE LA MODIFICACIÓ PUNTUAL DEL POUM SUD-IND-1 I SUD-IND-2** 
+
+El Ple de l’Ajuntament de Riudecols, en sessió de data 12 de novembre de 2013, va aprovar inicialment la modificació del Pla d’ordenació urbanística municipal, el qual se sotmet a informació pública pel termini d'un mes durant el qual es poden presentar les al·legacions que es considerin adients. 
+
+Així mateix, va acordar suspendre pel termini d'un any la tramitació de plans urbanístics derivats concrets i de projectes de gestió urbanística i d’urbanització, com també de suspendre l’atorgament de llicències de parcel·lació de terrenys, d’edificació, reforma, rehabilitació o enderrocament de construccions, d’instal·lació o ampliació d’activitats o usos concrets i d’altres autoritzacions municipals connexes establertes per la legislació sectorialen els àmbits següents, en què les noves determinacions comporten una modificació del règim urbanístic: SUD-IND 1 i SUDIND-2. 
+
+Contra l’acord de suspensió de llicències, per tractar-se d’un acte administratiu de tràmit qualificat, es pot interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar des del dia següent de la seva notificació. Alternativament, i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar des del dia següent de la seva notificació. 
+
+Contra la resta d’acords, per tractar-se d’actes administratius de tràmit no qualificats, no procedeix la interposició de cap tipus de recurs. 
+
+C/ La Parra, 2. 43390 RIUDECOLS  Tel. 977.81.70.09 e-mail:ajuntament@riudecols.cat    web: www.riudecols.cat 
+
+SIGNAT ELECTRÒNICAMENT PER: Núria Camacho del Solar - DNI ** (SIG) el dia 13/11/2020 a les 08:36:40
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE RIUDECOLS (Baix Camp)** 
+
+
+_________________________________________________________________________________ La documentació completa de l’expedient es pot consultar a les oficines de l’Ajuntament de Riudecols, al C. La Parra núm. 2, els dilluns, dimecres i divendres, de 10 a 13 hores i al web www.riudecols.cat 
+
+Riudecols, 13 de novembre de 2020 
+
+Núria Camacho del Solar Secretària interventora 
+
+C/ La Parra, 2. 43390 RIUDECOLS  Tel. 977.81.70.09 e-mail:ajuntament@riudecols.cat    web: www.riudecols.cat
+
+<!-- pàgina 3 -->
+
+**AJUNTAMENT DE RIUDECOLS (Baix Camp)** N.I.F. P-4313000-D 
+
+
+_________________________________________________________________________________ UNIFICACIÓ DELS ÀMBITS SUD-IND 1 I SUD-IND 2 EN SUD-IND-1-2 
+
+1. PLANEJAMENT ACTUAL: SUD IND-1 I SUD-IND-2 
+
+
+C/ La Parra, 2. 43390 RIUDECOLS  Tel. 977.81.70.09 e-mail: <u>ajuntament@riudecols.cat</u> web: www.riudecols.cat
+
+<!-- pàgina 4 -->
+
+**AJUNTAMENT DE RIUDECOLS (Baix Camp)** 
+
+
+- _________________________________________________________________________________ 2. UNIFICACIÓ:  SUD-IND 1-2 
+
+
+C/ La Parra, 2. 43390 RIUDECOLS  Tel. 977.81.70.09 e-mail: <u>ajuntament@riudecols.cat</u> web: www.riudecols.cat

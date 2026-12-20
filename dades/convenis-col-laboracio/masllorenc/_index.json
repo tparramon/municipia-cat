@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 86,
+  "pagines": 92,
   "ocr": 0,
-  "pendents": 11
+  "pendents": 9
  },
- "pendents": 11,
+ "pendents": 9,
  "documents": [
   {
    "id": "CVL-2025-8dbea9",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-002265",
+   "titol": "Addenda de modificació i pròrroga del Conveni de col·laboració per a l'assistència tècnica en l'àmbit urbanístic entre el Consell Comarcal del Baix Penedès i diversos ajuntaments de la comarca i la Mancomunitat de l'Albornar, per a l'any 2020. Ajuntament de Masllorenç.",
+   "data": "2020-05-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3252/2020_11_3252_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3252/2020_11_3252_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "0a4fb239d86c7c09",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-235cc6",
+   "titol": "Addenda de modificació i pròrroga del Conveni de col·laboració per a l'assistència tècnica en l'àmbit de l'enginyeria entre el Consell Comarcal del Baix Penedès i diversos ajuntaments de la comarca i la Mancomunitat de l'Albornar, per a l'any 2020. Ajuntament de Masllorenç.",
+   "data": "2020-05-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3226/2020_11_3226_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3226/2020_11_3226_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "da051706a70a8b43",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

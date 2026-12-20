@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 4,
+  "total": 11,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 82,
-  "ocr": 0,
-  "pendents": 1
+  "pagines": 91,
+  "ocr": 1,
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-675786",
@@ -215,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-910d56",
+   "titol": "Conveni de col·laboració entre l'Ajuntament del Catllar i el Consell Comarcal del Tarragonès regulador de la delegació i encàrrec de gestió en diferents serveis mediambientals.",
+   "data": "2017-05-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0217/2017_11_0217_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0217/2017_11_0217_0.pdf",
+   "fitxer": "documents/CVL-2017-910d56.md",
+   "pagines": 9,
+   "paraules": 3174,
+   "sha256": "40d10306d5565c25",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }

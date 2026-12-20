@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 145,
+  "pagines": 161,
   "ocr": 0,
-  "pendents": 182
+  "pendents": 181
  },
- "pendents": 182,
+ "pendents": 181,
  "documents": [
   {
    "id": "AP-2026-c50736",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-6e1dc1",
+   "titol": "Acta del Ple ordinària del 22 de maig de 2025",
+   "data": "2025-05-22",
+   "url": "https://media.seu-e.cat/acteca/1711560009/2025/3e8e5642-b2e6-4e72-8682-0b7bd8179efa/AC220525.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1711560009/2025/3e8e5642-b2e6-4e72-8682-0b7bd8179efa/AC220525.pdf",
+   "fitxer": "documents/AP-2025-6e1dc1.md",
+   "pagines": 16,
+   "paraules": 6448,
+   "sha256": "7f65efc41f3a39b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
    "motor": "3",
    "fitxa": null
   }

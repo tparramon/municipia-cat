@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 91,
+  "pagines": 99,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-8424d5",
@@ -215,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-55a676",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Alt Camp i l'Ajuntament de Querol per executar el projecte d'experiència laboral Neteja viària i recollida de residus urbans en el marc del programa Treball i Formació 2017",
+   "data": "2018-04-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1960/2018_11_1960_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1960/2018_11_1960_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "b907181285f57905",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

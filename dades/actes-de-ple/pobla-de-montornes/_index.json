@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 79,
+  "pagines": 92,
   "ocr": 0,
-  "pendents": 55
+  "pendents": 54
  },
- "pendents": 55,
+ "pendents": 54,
  "documents": [
   {
    "id": "AP-2016-e4f1ae",
@@ -212,6 +212,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2015-8785d7",
+   "titol": "Acta del Ple extraordinària del 25 de juny de 2015",
+   "data": "2015-06-25",
+   "url": "https://media.seu-e.cat/acteca/4311140003/2015/9e96eeab-7ef3-4485-b669-218c08780ce5/SE25062015.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4311140003/2015/9e96eeab-7ef3-4485-b669-218c08780ce5/SE25062015.pdf",
+   "fitxer": null,
+   "pagines": 13,
+   "paraules": 0,
+   "sha256": "9ba67ddcec6dbff2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 13 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

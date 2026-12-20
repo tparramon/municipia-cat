@@ -1,0 +1,36 @@
+---
+id: "PR-2023-0fdfad"
+tipus: "pressupost"
+municipi: "25200"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 4/23 (BOPL 176)"
+data: "2023-09-08"
+font:
+  url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/176/202317607702.pdf"
+  pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/176/202317607702.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "6b4e0cc9bef45bca"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/14449474"
+---
+
+<!-- pàgina 1 -->
+
+# **_Anunci d’aprovació definitiva de modificació de crèdit 4/2023_** 
+
+El Ple Municipal de la Corporació, en sessió extraordinària celebrada el dia 07/08/2023, va acordar l’aprovació inicial de l’expedient de modificació de crèdit mitjançant la modalitat de suplement de crèdit, finançats amb càrrec al romanent líquid de tresoreria. 
+
+Aprovat inicialment l’expedient de modificació de crèdit i havent transcorregut el termini per presentar reclamacions, i sense que se n’hagin presentat, l’expedient ha quedat definitivament aprovat. 
+
+Sarroca de Lleida, a data de signatura electrònica 
+
+Maria Teresa Cullerés Esteve 
+
+Carrer Monsenyor Vilaplana, 30 25175 Sarroca de Lleida Tel. 973 126001 Fax. 973126235 ajuntament@sarrocalleida.ddl.net 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per MARIA TERESA CULLERÉS ESTEVE en data 07/09/2023

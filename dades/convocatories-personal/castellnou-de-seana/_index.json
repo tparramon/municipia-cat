@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 8,
+  "total": 11,
+  "amb_text": 9,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 62,
+  "pagines": 63,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-39f9c8",
@@ -209,6 +209,25 @@
    "pagines": 1,
    "paraules": 274,
    "sha256": "56694244e661cf35",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13489317"
+  },
+  {
+   "id": "CP-2022-93db99",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPL 101)",
+   "data": "2022-05-26",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_101_4118",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_101_4118",
+   "fitxer": "documents/CP-2022-93db99.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "c90f49b6916f3b44",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

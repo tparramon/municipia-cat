@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
-  "sense_document": 8,
+  "total": 13,
+  "amb_text": 4,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 10,
+  "pagines": 37,
   "ocr": 0,
-  "pendents": 55
+  "pendents": 52
  },
- "pendents": 55,
+ "pendents": 52,
  "documents": [
   {
    "id": "CP-2025-4b0c0e",
@@ -217,6 +217,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19327538"
+  },
+  {
+   "id": "CP-2025-2d049b",
+   "titol": "1 plaça de Secretari-interventor — Bases específiques. Convocatòria (BOPL 78)",
+   "data": "2025-04-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/78/20257803440.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/78/20257803440.pdf",
+   "fitxer": "documents/CP-2025-2d049b.md",
+   "pagines": 19,
+   "paraules": 9167,
+   "sha256": "e9691c479b065304",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19327538"
+  },
+  {
+   "id": "CP-2024-a91fda",
+   "titol": "2 places de Controlador d'accés de les piscines municipals",
+   "data": "2024-05-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=498981&idens=2518260009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-d2868a",
+   "titol": "2 places de Controlador d'accés de les piscines municipals — Bases específiques. Convocatòria (BOPL 87)",
+   "data": "2024-05-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/87/20248703723.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/87/20248703723.pdf",
+   "fitxer": "documents/CP-2024-d2868a.md",
+   "pagines": 8,
+   "paraules": 3048,
+   "sha256": "ce4d4596d9c8c275",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17369927"
   }
  ]
 }

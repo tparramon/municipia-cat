@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 3,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 50,
+  "pagines": 55,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2023-4c6219",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-3f5956",
+   "titol": "Addenda al Conveni de col·laboració entre el Consell Comarcal del Gironès i l'Ajuntament de Cervià de Ter, per a la pròrroga del projecte de foment a la lectura 'Al Gironès Llegim!'",
+   "data": "2018-04-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1887/2018_11_1887_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1887/2018_11_1887_0.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "5a10ce3ff4c3bd67",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-b9a34e",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Gironès i l'Ajuntament de Cervià de Ter en matèria de promoció turística 2018 - 2019.",
+   "data": "2018-02-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_3067/2018_11_3067_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_3067/2018_11_3067_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 572,
+   "sha256": "2f55e6ec3f4e1dc3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

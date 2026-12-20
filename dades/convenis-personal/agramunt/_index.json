@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25003",
+  "nom": "Agramunt",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.agramunt.cat",
+  "slug_portal": "agramunt"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/agramunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 65,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2025-c9abfd",
+   "titol": "Ajuntament d'Agramunt, personal funcionari i personal laboral",
+   "data": "2025-11-21",
+   "url": "https://cido.diba.cat/convenis_collectius/20665951",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/223/202522309507.pdf",
+   "fitxer": "documents/CV-2025-c9abfd.md",
+   "pagines": 49,
+   "paraules": 16979,
+   "sha256": "c70c542269fcca4c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 49,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-1319e0",
+   "titol": "Ajuntament d'Agramunt, personal funcionari",
+   "data": "2009-03-04",
+   "url": "https://cido.diba.cat/convenis_collectius/11992",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_06_20060623_DOGC_20060623_237_244.pdf",
+   "fitxer": "documents/CV-2009-1319e0.md",
+   "pagines": 8,
+   "paraules": 9785,
+   "sha256": "30e63dbcafc57a10",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-8dcaaf",
+   "titol": "Ajuntament d'Agramunt, personal laboral",
+   "data": "2009-02-26",
+   "url": "https://cido.diba.cat/convenis_collectius/12010",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_06_20060629_DOGC_20060629_044_051.pdf",
+   "fitxer": "documents/CV-2009-8dcaaf.md",
+   "pagines": 8,
+   "paraules": 10524,
+   "sha256": "9751726dbb669c00",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

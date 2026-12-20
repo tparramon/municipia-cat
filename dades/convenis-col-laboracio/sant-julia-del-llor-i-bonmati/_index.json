@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 63,
+  "pagines": 72,
   "ocr": 0,
-  "pendents": 28
+  "pendents": 27
  },
- "pendents": 28,
+ "pendents": 27,
  "documents": [
   {
    "id": "CVL-2025-012728",
@@ -177,6 +177,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-3a0fd1",
+   "titol": "Conveni entre el Consell Comarcal de la Selva i l'Ajuntament de Sant Julià del Llor i Bonmatí de formalització de l'encàrrec de gestió per l'assistència i assessorament en enginyeria. Any 2024.",
+   "data": "2024-09-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3466/2024_11_3466_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3466/2024_11_3466_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "d393986a46ece215",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   },
