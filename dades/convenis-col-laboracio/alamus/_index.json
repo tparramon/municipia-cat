@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "25004",
+  "nom": "Alamús",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.alamus.cat",
+  "slug_portal": "alamus"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/alamus/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 1,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2023-e0cfc0",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament dels Alamús per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (Rescat) per a la coordinació en matèria de protecció civil.",
+   "data": "2023-02-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0538/2023_5_0538_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0538/2023_5_0538_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "18e3e6b7a67e54ba",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-f84c9d",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Artesa de Lleida i l'Ajuntament dels Alamús.",
+   "data": "2023-01-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0086/2023_11_0086_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0086/2023_11_0086_0.pdf",
+   "fitxer": "documents/CVL-2023-f84c9d.md",
+   "pagines": 2,
+   "paraules": 674,
+   "sha256": "71e232744bdfffed",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-14c3a1",
+   "titol": "Conveni de col·laboració interadministrativa entre la Diputació de Girona i l'Ajuntament dels Alamús (Lleida) per al subministrament de documentació per a l'exercici del control intern a les entitats locals",
+   "data": "2019-07-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1777/2019_11_1777_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1777/2019_11_1777_0.pdf",
+   "fitxer": "documents/CVL-2019-14c3a1.md",
+   "pagines": 4,
+   "paraules": 1706,
+   "sha256": "988c944bcb3f9ee4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-66a3d1",
+   "titol": "Conveni entre el Consell Comarcal del Segrià i l'Ajuntament dels Alamús per la prestació del servei de recollida de residus pel sistema de recollida porta a porta.",
+   "data": "2017-04-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0723/2017_11_0723_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0723/2017_11_0723_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "ff5543e24daf9331",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
