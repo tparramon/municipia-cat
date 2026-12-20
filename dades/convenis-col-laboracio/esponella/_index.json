@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
+  "total": 16,
   "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 65,
+  "pagines": 70,
   "ocr": 4,
-  "pendents": 25
+  "pendents": 24
  },
- "pendents": 25,
+ "pendents": 24,
  "documents": [
   {
    "id": "CVL-2026-0479f7",
@@ -310,6 +310,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-4a2719",
+   "titol": "Conveni d'encomana de gestió per a la prestació d'assistència tècnica per a la redacció de la modificació puntual de planejament general entre el Consell Comarcal del Pla de l'Estany i l'Ajuntament d'Esponellà.",
+   "data": "2023-12-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3320/2023_11_3320_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3320/2023_11_3320_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 1527,
+   "sha256": "0a83d95e45bd261b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }

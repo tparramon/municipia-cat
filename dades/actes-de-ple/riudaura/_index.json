@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 17,
-  "amb_text": 9,
+  "total": 19,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 570,
+  "pagines": 587,
   "ocr": 1,
-  "pendents": 96
+  "pendents": 94
  },
- "pendents": 96,
+ "pendents": 94,
  "documents": [
   {
    "id": "AP-2026-ee0c9c",
@@ -348,6 +348,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-61e1fc",
+   "titol": "Acta del Ple ordinària del 28 de gener de 2022",
+   "data": "2022-01-28",
+   "url": "https://media.seu-e.cat/acteca/1714980001/2022/8dc90c01-9908-43ee-9341-d4b2184348d3/ACTA_PLE_ORDINARI_28012022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714980001/2022/8dc90c01-9908-43ee-9341-d4b2184348d3/ACTA_PLE_ORDINARI_28012022.pdf",
+   "fitxer": "documents/AP-2022-61e1fc.md",
+   "pagines": 9,
+   "paraules": 3760,
+   "sha256": "71b6b9133d912aba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2021-0d4584",
+   "titol": "Acta del Ple ordinària del 20 de maig de 2021",
+   "data": "2021-05-20",
+   "url": "https://media.seu-e.cat/acteca/1714980001/2021/7054deca-7c6f-4e62-9f08-2d66319701c6/ACTA_PLE_RIUDAURA.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714980001/2021/7054deca-7c6f-4e62-9f08-2d66319701c6/ACTA_PLE_RIUDAURA.pdf",
+   "fitxer": "documents/AP-2021-0d4584.md",
+   "pagines": 8,
+   "paraules": 2584,
+   "sha256": "0cbd07b8182acb7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }
