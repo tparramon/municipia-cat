@@ -1,0 +1,388 @@
+{
+ "municipi": {
+  "ine": "43065",
+  "nom": "Garcia",
+  "comarca": "Ribera d'Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www.garcia.cat",
+  "slug_portal": "garcia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/garcia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 19,
+  "publicacions": 9,
+  "publicacions_text": 8,
+  "amb_text": 8
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e01be2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 8, taxa per recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPT 0)",
+   "data": "2024-11-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09639&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09639&v=i",
+   "fitxer": "documents/OF-2024-e01be2.md",
+   "pagines": 2,
+   "paraules": 456,
+   "sha256": "f409d917fe1260cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348183",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-de7ca9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 8, taxa per recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11948&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11948&v=i",
+   "fitxer": "documents/OF-2024-de7ca9.md",
+   "pagines": 1,
+   "paraules": 386,
+   "sha256": "aa3a5b13a3053cc2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348183",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ba0e29",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 21, taxa per l'aprofitament especial del domini públic local (BOPT 0)",
+   "data": "2024-12-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12065&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12065&v=i",
+   "fitxer": "documents/OF-2024-ba0e29.md",
+   "pagines": 1,
+   "paraules": 298,
+   "sha256": "8a2f7df812406204",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348183",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per l'aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-114b8c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 21, taxa per l'aprofitament especial del domini públic local (BOPT 0)",
+   "data": "2025-02-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01523&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01523&v=i",
+   "fitxer": "documents/OF-2025-114b8c.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "00f52f978f9eaa2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348183",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa per l'aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d95da2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per l'ús i funcionament del gimnàs municipal (BOPT 0)",
+   "data": "2025-04-02",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250402&anyp=2025&num=02640&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250402&anyp=2025&num=02640&v=i",
+   "fitxer": "documents/OF-2025-d95da2.md",
+   "pagines": 4,
+   "paraules": 2072,
+   "sha256": "e2de3f819f4b583c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348183",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'ús i funcionament del gimnàs municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8bc2e7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per l'ús i funcionament del gimnàs municipal (BOPT 0)",
+   "data": "2025-05-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346148",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346148",
+   "fitxer": "documents/OF-2025-8bc2e7.md",
+   "pagines": 4,
+   "paraules": 1902,
+   "sha256": "faaf4fa82f9f44cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348183",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'ús i funcionament del gimnàs municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-338782",
+   "titol": "Ordenances fiscals per a l'any 2025 — Exposició al públic — Sentència sobre el recurs de cassació contra la OF núm. 21, taxa per l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPT 0)",
+   "data": "2025-10-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350799",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350799",
+   "fitxer": "documents/OF-2025-338782.md",
+   "pagines": 1,
+   "paraules": 440,
+   "sha256": "9f5f50e5c2348733",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348183",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "exposicio",
+    "detall": "Sentència sobre el recurs de cassació contra la OF núm. 21, taxa per l'aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ad24f8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per ocupació privativa i aprofitament especial del domini públic, amb taules i cadires (BOPT 0)",
+   "data": "2026-05-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359001",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359001",
+   "fitxer": "documents/OF-2026-ad24f8.md",
+   "pagines": 1,
+   "paraules": 304,
+   "sha256": "03d86fcba95d3019",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21515019",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per ocupació privativa i aprofitament especial del domini públic, amb taules i cadires",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cf0566",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa pel subministrament de l'aigua (BOPT 0)",
+   "data": "2026-05-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359000",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359000",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 1398,
+   "sha256": "1303b82d2a1b5a03",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21515019",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa pel subministrament de l'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

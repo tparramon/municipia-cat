@@ -1,0 +1,1812 @@
+{
+ "municipi": {
+  "ine": "17024",
+  "nom": "Bolvir",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.bolvir.cat",
+  "slug_portal": "bolvir"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/bolvir/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 34,
+  "publicacions": 44,
+  "publicacions_text": 20,
+  "amb_text": 20
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-3e2b01",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 36, taxa del servei de llar d'infants municipal L'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília (DOGC 9279)",
+   "data": "2024-10-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998204&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998204&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-3e2b01.md",
+   "pagines": 1,
+   "paraules": 429,
+   "sha256": "44e661fa101d549f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa del servei de llar d'infants municipal L'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9279
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6d1661",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (DOGC 9279)",
+   "data": "2024-10-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998205&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998205&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-6d1661.md",
+   "pagines": 1,
+   "paraules": 403,
+   "sha256": "0d599f67e61de198",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9279
+    }
+   }
+  },
+  {
+   "id": "OF-2024-0e2f48",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 211)",
+   "data": "2024-11-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109287.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109287.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109287.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2024-512cd7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 36, taxa del servei de llar d'infants municipal L'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília (BOPG 211)",
+   "data": "2024-11-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109305.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109305.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109305.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa del servei de llar d'infants municipal L'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4505b9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 247)",
+   "data": "2024-12-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011413.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011413.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011413.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a299d2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència — OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (DOGC 9323)",
+   "data": "2025-01-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003507&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003507&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-a299d2.md",
+   "pagines": 1,
+   "paraules": 139,
+   "sha256": "400e584f9fdce2b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9323
+    }
+   }
+  },
+  {
+   "id": "OF-2025-13e3b7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 39, taxa dels equipaments culturals (BOPG 45)",
+   "data": "2025-03-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501758.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501758.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/45/20254501758.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "39"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 39, taxa dels equipaments culturals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 45
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e8e44a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 39, taxa dels equipaments culturals (DOGC 9365)",
+   "data": "2025-03-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008147&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008147&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-e8e44a.md",
+   "pagines": 1,
+   "paraules": 398,
+   "sha256": "95aca5dde00dc179",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "39"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 39, taxa dels equipaments culturals",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9365
+    }
+   }
+  },
+  {
+   "id": "OF-2025-93753c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 15, taxa pel subministrament d'aigua (DOGC 9366)",
+   "data": "2025-03-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008316&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008316&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-93753c.md",
+   "pagines": 1,
+   "paraules": 387,
+   "sha256": "9ed1faa5898458b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9366
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0d2d72",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 15, taxa pel subministrament d'aigua (BOPG 47)",
+   "data": "2025-03-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/47/20254701857.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/47/20254701857.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/47/20254701857.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 47
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dab1fc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 39, taxa dels equipaments culturals (BOPG 84)",
+   "data": "2025-05-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/84/20258403740.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/84/20258403740.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/84/20258403740.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "39"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 39, taxa dels equipaments culturals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 84
+    }
+   }
+  },
+  {
+   "id": "OF-2025-135972",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 15, taxa pel subministrament d'aigua (BOPG 84)",
+   "data": "2025-05-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/84/20258403742.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/84/20258403742.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/84/20258403742.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 15, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 84
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1bed59",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 31, taxa per la prestació del casal d'estiu (BOPG 89)",
+   "data": "2025-05-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/89/20258904002.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/89/20258904002.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/89/20258904002.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació del casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 89
+    }
+   }
+  },
+  {
+   "id": "OF-2025-00dfa7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 31, taxa per la prestació del casal d'estiu (DOGC 9433)",
+   "data": "2025-06-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1016726&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1016726&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-00dfa7.md",
+   "pagines": 1,
+   "paraules": 395,
+   "sha256": "7bd04cf8f1c2fb64",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació del casal d'estiu",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9433
+    }
+   }
+  },
+  {
+   "id": "OF-2025-59d4c3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència — OF núm. 15, taxa pel subministrament d'aigua (DOGC 9437)",
+   "data": "2025-06-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1017251&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1017251&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-59d4c3.md",
+   "pagines": 1,
+   "paraules": 134,
+   "sha256": "62c89d6abf3e1f32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9437
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6da153",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, prestació de serveis a la piscina municipal (DOGC 9456)",
+   "data": "2025-07-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1019911&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1019911&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-6da153.md",
+   "pagines": 1,
+   "paraules": 373,
+   "sha256": "6a3b34c0cfd27072",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, prestació de serveis a la piscina municipal",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9456
+    }
+   }
+  },
+  {
+   "id": "OF-2025-52f31e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 36, taxa per la utilització del servei de la llar d'infants municipal Oreneta (DOGC 9458)",
+   "data": "2025-07-21",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1020098&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1020098&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-52f31e.md",
+   "pagines": 1,
+   "paraules": 402,
+   "sha256": "089bc2dedcd6f6d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per la utilització del servei de la llar d'infants municipal Oreneta",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9458
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f10a38",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, prestació de serveis a la piscina municipal (BOPG 139)",
+   "data": "2025-07-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906550.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906550.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, prestació de serveis a la piscina municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 139
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e27469",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 36, taxa per la utilització del servei de la llar d'infants municipal Oreneta (BOPG 139)",
+   "data": "2025-07-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906551.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906551.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/139/202513906551.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per la utilització del servei de la llar d'infants municipal Oreneta",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 139
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1f4589",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per llicencies urbanístiques (DOGC 9461)",
+   "data": "2025-07-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1020490&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1020490&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-1f4589.md",
+   "pagines": 1,
+   "paraules": 376,
+   "sha256": "280934106c82b153",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per llicencies urbanístiques",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9461
+    }
+   }
+  },
+  {
+   "id": "OF-2025-32b9d4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per llicencies urbanístiques (BOPG 142)",
+   "data": "2025-07-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/142/202514206746.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/142/202514206746.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/142/202514206746.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per llicencies urbanístiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 142
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c8bf97",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (DOGC 9490)",
+   "data": "2025-09-01",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1023463&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1023463&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-c8bf97.md",
+   "pagines": 1,
+   "paraules": 381,
+   "sha256": "8cf4b459a6099b32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9490
+    }
+   }
+  },
+  {
+   "id": "OF-2025-badfb9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 167)",
+   "data": "2025-09-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/167/202516707879.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/167/202516707879.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/167/202516707879.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 167
+    }
+   }
+  },
+  {
+   "id": "OF-2025-55878c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 31, taxa per la prestació del casal d'estiu (BOPG 175)",
+   "data": "2025-09-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/175/202517508189.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/175/202517508189.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/175/202517508189.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació del casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 175
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4849ee",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència — OF núm. 31, taxa per la prestació del casal d'estiu (DOGC 9514)",
+   "data": "2025-10-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025800&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025800&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-4849ee.md",
+   "pagines": 1,
+   "paraules": 130,
+   "sha256": "47d2b50f0a1245be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9514
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1cfd8b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 31, taxa pel casal d'estiu (DOGC 9599)",
+   "data": "2026-02-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036044&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036044&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-1cfd8b.md",
+   "pagines": 1,
+   "paraules": 124,
+   "sha256": "0471bd065e6770b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18340162",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa pel casal d'estiu",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9599
+    }
+   }
+  },
+  {
+   "id": "OF-2026-293414",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 36, taxa per la utilització del servei de la llar d'infants municipal Oreneta (BOPG 51)",
+   "data": "2026-03-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/51/20265101861.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/51/20265101861.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/51/20265101861.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per la utilització del servei de la llar d'infants municipal Oreneta",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 51
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d05c6b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa de recollida, tractament, i eliminació d'escombraries i altres residus urbans (BOPG 134)",
+   "data": "2026-07-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/134/202613406112.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/134/202613406112.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/134/202613406112.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa de recollida, tractament, i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 134
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3df5a0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 26, taxa del gimnàs municipal (BOPG 189)",
+   "data": "2025-10-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908711.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908711.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908711.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "26"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 26, taxa del gimnàs municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 189
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e6a24f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 32, taxa pel lloguer d'equipaments municipals i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpies i altres elements similars (BOPG 70)",
+   "data": "2026-04-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002765.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002765.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002765.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-TAULES": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 32, taxa pel lloguer d'equipaments municipals i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpies i altres elements similars",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 70
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6515c2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 31, taxa per la prestació de servei de casal d'estiu (BOPG 70)",
+   "data": "2026-04-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002767.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002767.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002767.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació de servei de casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 70
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3a7bf0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 31, taxa per la prestació de servei de casal d'estiu (DOGC 9646)",
+   "data": "2026-04-16",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1041978&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1041978&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-3a7bf0.md",
+   "pagines": 4,
+   "paraules": 1322,
+   "sha256": "4b3e9302d6ea1f3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367994",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació de servei de casal d'estiu",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9646
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e8ec43",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 32, taxa pel lloguer d'equipaments municipals i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpies i altres elements similars (DOGC 9646)",
+   "data": "2026-04-16",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042009&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042009&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-e8ec43.md",
+   "pagines": 5,
+   "paraules": 1765,
+   "sha256": "d08fa509d0fc3bc2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367994",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-TAULES": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 32, taxa pel lloguer d'equipaments municipals i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpies i altres elements similars",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9646
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eed87d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 36, taxa per la utilització del servei de llar d'infants municipal l'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília (DOGC 9646)",
+   "data": "2026-04-16",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042057&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042057&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-eed87d.md",
+   "pagines": 4,
+   "paraules": 1502,
+   "sha256": "0c873bf0d68203fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367994",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per la utilització del servei de llar d'infants municipal l'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9646
+    }
+   }
+  },
+  {
+   "id": "OF-2026-adf52b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 36, taxa per la utilització del servei de llar d'infants municipal l'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília (BOPG 73)",
+   "data": "2026-04-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/73/20267302881.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/73/20267302881.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/73/20267302881.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per la utilització del servei de llar d'infants municipal l'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 73
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c57bd9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 32, taxa pel lloguer d'equipaments municipals i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpies i altres elements similars (BOPG 87)",
+   "data": "2026-05-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703640.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703640.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/87/20268703640.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-TAULES": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 32, taxa pel lloguer d'equipaments municipals i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpies i altres elements similars",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 87
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e7d4d3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 31, taxa per la prestació de servei de casal d'estiu (BOPG 88)",
+   "data": "2026-05-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803707.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803707.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803707.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació de servei de casal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 88
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e251c0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 36, taxa per la utilització del servei de llar d'infants municipal l'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília (BOPG 124)",
+   "data": "2026-07-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/124/202612405700.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/124/202612405700.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/124/202612405700.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 36, taxa per la utilització del servei de llar d'infants municipal l'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 124
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f6141d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 36, taxa per la utilització del servei de llar d'infants municipal l'Oreneta de Bolvir i del servei de menjador de l'escola Santa Cecília (DOGC 9707)",
+   "data": "2026-07-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049789&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049789&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-f6141d.md",
+   "pagines": 1,
+   "paraules": 138,
+   "sha256": "6cec47898e4cef6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367994",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "36"
+     ]
+    },
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9707
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b61217",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 32, taxa pel lloguer d'equipaments municipals i béns mobles, i l'ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpes i altres elements similars (DOGC 9711)",
+   "data": "2026-07-20",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1050281&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1050281&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-b61217.md",
+   "pagines": 5,
+   "paraules": 2352,
+   "sha256": "8127b4bd8ccb614b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367994",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-TAULES": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 32, taxa pel lloguer d'equipaments municipals i béns mobles, i l'ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpes i altres elements similars",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9711
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cad798",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 32, taxa pel lloguer d'equipaments municipals i béns mobles, i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpes i altres elements similars (BOPG 138)",
+   "data": "2026-07-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/138/202613806270.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/138/202613806270.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/138/202613806270.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-TAULES": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 32, taxa pel lloguer d'equipaments municipals i béns mobles, i ocupació del domini públic local amb taules, cadires, tribunes, taulells, carpes i altres elements similars",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 138
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b89b7e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 11, taxa de recollida, tractament, i eliminació d'escombraries i altres residus urbans (DOGC 9713)",
+   "data": "2026-07-22",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1050571&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1050571&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-b89b7e.md",
+   "pagines": 1,
+   "paraules": 144,
+   "sha256": "5fd61581e954ea2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20367994",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9713
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e662f7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 39, taxa dels equipaments culturals (BOPG 180)",
+   "data": "2026-09-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/180/202618007994.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/180/202618007994.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/180/202618007994.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "39"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 39, taxa dels equipaments culturals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 180
+    }
+   }
+  },
+  {
+   "id": "OF-2026-95cdfb",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 39, taxa pels equipaments culturals (DOGC 9786)",
+   "data": "2026-11-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1058291&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1058291&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-95cdfb.md",
+   "pagines": 1,
+   "paraules": 406,
+   "sha256": "8c1346e6b18f2723",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22429196",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "39"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 39, taxa pels equipaments culturals",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9786
+    }
+   }
+  }
+ ]
+}

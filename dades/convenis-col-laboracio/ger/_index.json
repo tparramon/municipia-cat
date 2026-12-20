@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "17078",
+  "nom": "Ger",
+  "comarca": "Cerdanya",
+  "provincia": "Girona",
+  "web": "http://www.ajger.cat",
+  "slug_portal": "ger"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/ger/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 23,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2023-8fc9f1",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Ger per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2023-06-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1617/2023_5_1617_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1617/2023_5_1617_0.pdf",
+   "fitxer": "documents/CVL-2023-8fc9f1.md",
+   "pagines": 6,
+   "paraules": 2399,
+   "sha256": "49e71db1f53a3294",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-6c23bd",
+   "titol": "Conveni de cessió gratuïta d'ús de desfibril·ladors i gestió de la seva xarxa a favor de l'Ajuntament de Ger.",
+   "data": "2021-03-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3211/2021_11_3211_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3211/2021_11_3211_0.pdf",
+   "fitxer": "documents/CVL-2021-6c23bd.md",
+   "pagines": 9,
+   "paraules": 3761,
+   "sha256": "748859c283977c99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-5ad762",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Ger, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Ger en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1217/2020_5_1217_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1217/2020_5_1217_0.pdf",
+   "fitxer": "documents/CVL-2020-5ad762.md",
+   "pagines": 8,
+   "paraules": 4199,
+   "sha256": "de9471e657939c90",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
