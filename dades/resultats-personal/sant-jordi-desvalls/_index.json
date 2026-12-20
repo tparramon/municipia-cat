@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
+  "total": 18,
   "amb_text": 3,
-  "sense_document": 8,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 5,
+  "errors": 6,
   "pagines": 3,
   "ocr": 0,
-  "pendents": 35
+  "pendents": 33
  },
- "pendents": 35,
+ "pendents": 33,
  "documents": [
   {
    "id": "RP-2026-0ae09b",
@@ -331,6 +331,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/15427264"
+  },
+  {
+   "id": "RP-2024-09be66",
+   "titol": "1 plaça de Tècnic d'Administració General — Bases específiques. Convocatòria. Temari (BOPG 30)",
+   "data": "2024-02-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/30/20243001205.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/30/20243001205.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/30/20243001205.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2023-d39090",
+   "titol": "1 plaça de Subaltern",
+   "data": "2023-10-19",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1716680001_380387&idens=1716680001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

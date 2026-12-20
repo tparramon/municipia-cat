@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
+  "total": 16,
   "amb_text": 2,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 4,
   "pagines": 13,
   "ocr": 0,
-  "pendents": 13
+  "pendents": 12
  },
- "pendents": 13,
+ "pendents": 12,
  "documents": [
   {
    "id": "CP-2026-48d979",
@@ -299,6 +299,25 @@
    "titol": "1 plaça d'Administratiu de dinamització i comunicació — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "data": "2022-04-04",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1710190004_234967&idens=1710190004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2022-1431f1",
+   "titol": "1 plaça de Cap de brigada municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-03-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1710190004_230348&idens=1710190004",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

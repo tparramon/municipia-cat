@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 13,
   "amb_text": 3,
-  "sense_document": 7,
+  "sense_document": 9,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 29,
+  "pagines": 51,
   "ocr": 0,
-  "pendents": 82
+  "pendents": 79
  },
- "pendents": 82,
+ "pendents": 79,
  "documents": [
   {
    "id": "CP-2026-0fe52e",
@@ -217,6 +217,63 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20521376"
+  },
+  {
+   "id": "CP-2025-010bd1",
+   "titol": "1 plaça d'Arquitecte",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3845898",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3845898",
+   "fitxer": null,
+   "pagines": 22,
+   "paraules": 10757,
+   "sha256": "c6d80b64add15e6c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20521399"
+  },
+  {
+   "id": "CP-2025-6bb9cc",
+   "titol": "Borsa de treball de places de Conserge",
+   "data": "2025-07-21",
+   "url": "http://tauler.seu-e.cat/detall?idEns=804840003&idEdicte=59949",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2025-f98b10",
+   "titol": "Borsa de treball de places d'Operari de neteja",
+   "data": "2025-07-21",
+   "url": "http://tauler.seu-e.cat/detall?idEns=804840003&idEdicte=59948",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

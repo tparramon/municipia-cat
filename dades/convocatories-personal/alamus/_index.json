@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
-  "amb_text": 9,
-  "sense_document": 7,
+  "total": 19,
+  "amb_text": 11,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 33,
+  "pagines": 39,
   "ocr": 0,
-  "pendents": 20
+  "pendents": 17
  },
- "pendents": 20,
+ "pendents": 17,
  "documents": [
   {
    "id": "CP-2026-a1ca24",
@@ -314,6 +314,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/17731282"
   },
   {
+   "id": "CP-2024-7fed6e",
+   "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2024-10-16",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=525672&idens=2500450006",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2024-d89109",
    "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Llista d'admesos i exclosos — Definitiva (TA 0)",
    "data": "2024-10-16",
@@ -331,6 +350,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2024-90153a",
+   "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Llista d'admesos i exclosos. Tribunal (BOPL 184)",
+   "data": "2024-09-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/184/202418407584.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/184/202418407584.pdf",
+   "fitxer": "documents/CP-2024-90153a.md",
+   "pagines": 4,
+   "paraules": 1312,
+   "sha256": "a80d49b62c804cbf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17731282"
+  },
+  {
+   "id": "CP-2024-27d7cc",
+   "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Correcció d'errades — Anunci 23/09/2024 (BOPL 184)",
+   "data": "2024-09-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/184/202418407607.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/184/202418407607.pdf",
+   "fitxer": "documents/CP-2024-27d7cc.md",
+   "pagines": 2,
+   "paraules": 559,
+   "sha256": "bfda3ee7c9c0d2d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17731282"
   }
  ]
 }
