@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 32,
+  "pagines": 35,
   "ocr": 0,
-  "pendents": 184
+  "pendents": 183
  },
- "pendents": 184,
+ "pendents": 183,
  "documents": [
   {
    "id": "CVL-2025-48f417",
@@ -209,6 +209,25 @@
    "pagines": 3,
    "paraules": 6,
    "sha256": "c4961a3b802735ac",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-bf1453",
+   "titol": "Convèni de collaboracion entre er Ajuntament de Vielha e Mijaran e era Associació Volentaris Val d'Aran.",
+   "data": "2024-09-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1680/2024_11_1680_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1680/2024_11_1680_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 8,
+   "sha256": "a8d361938c7c374e",
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",

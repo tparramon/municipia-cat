@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 333,
+  "pagines": 377,
   "ocr": 0,
-  "pendents": 143
+  "pendents": 142
  },
- "pendents": 143,
+ "pendents": 142,
  "documents": [
   {
    "id": "AP-2025-41234f",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 22,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-3a76aa",
+   "titol": "Acta del Ple ordinària del 22 de març de 2024",
+   "data": "2024-03-22",
+   "url": "https://media.seu-e.cat/acteca/2522710007/2024/5b2f473e-09b5-4d12-a87d-334ed318ed1e/20240410_Acta_ACTA%20DEL%20PLE%202024-0002%20[ACTA_PLE_22032024].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2522710007/2024/5b2f473e-09b5-4d12-a87d-334ed318ed1e/20240410_Acta_ACTA%20DEL%20PLE%202024-0002%20[ACTA_PLE_22032024].pdf",
+   "fitxer": "documents/AP-2024-3a76aa.md",
+   "pagines": 44,
+   "paraules": 16103,
+   "sha256": "0a730134853a3508",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 44,
    "motor": "3",
    "fitxa": null
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 14,
+  "total": 20,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 449,
+  "pagines": 475,
   "ocr": 0,
-  "pendents": 79
+  "pendents": 78
  },
- "pendents": 79,
+ "pendents": 78,
  "documents": [
   {
    "id": "AP-2026-ac394b",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 44,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-3c0066",
+   "titol": "Acta del Ple ordinària del 27 de gener de 2025",
+   "data": "2025-01-27",
+   "url": "https://media.seu-e.cat/acteca/1701820002/2025/fe686b1b-09e2-41a6-a46a-0ecccd5a694a/ord%20gener_ACTA.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1701820002/2025/fe686b1b-09e2-41a6-a46a-0ecccd5a694a/ord%20gener_ACTA.pdf",
+   "fitxer": "documents/AP-2025-3c0066.md",
+   "pagines": 26,
+   "paraules": 10089,
+   "sha256": "982fc2daffd65e06",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
    "motor": "3",
    "fitxa": null
   }

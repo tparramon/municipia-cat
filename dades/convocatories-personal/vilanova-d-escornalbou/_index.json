@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 17,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 56,
+  "pagines": 63,
   "ocr": 0,
-  "pendents": 12
+  "pendents": 9
  },
- "pendents": 12,
+ "pendents": 9,
  "documents": [
   {
    "id": "CP-2025-ce4263",
@@ -350,6 +350,63 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13382538"
+  },
+  {
+   "id": "CP-2023-7e67fc",
+   "titol": "1 plaça d'Oficial 2a",
+   "data": "2023-03-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02093&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02093&v=i",
+   "fitxer": "documents/CP-2023-7e67fc.md",
+   "pagines": 2,
+   "paraules": 532,
+   "sha256": "bda67ffecd94fdcb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13382504"
+  },
+  {
+   "id": "CP-2023-93646a",
+   "titol": "1 plaça d'Oficial 1a",
+   "data": "2023-03-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230321&anyp=2023&num=02076&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230321&anyp=2023&num=02076&v=i",
+   "fitxer": "documents/CP-2023-93646a.md",
+   "pagines": 2,
+   "paraules": 531,
+   "sha256": "136181cc175e748a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13382489"
+  },
+  {
+   "id": "CP-2022-d90b58",
+   "titol": "1 plaça de Director de llar d'infants — Convocatòria (DOGC 8815)",
+   "data": "2022-12-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=945588&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=945588&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-d90b58.md",
+   "pagines": 3,
+   "paraules": 564,
+   "sha256": "7cc4fa1b8391af81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13382423"
   }
  ]
 }

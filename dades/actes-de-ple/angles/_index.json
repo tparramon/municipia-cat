@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 1096,
+  "pagines": 1186,
   "ocr": 0,
-  "pendents": 165
+  "pendents": 164
  },
- "pendents": 165,
+ "pendents": 164,
  "documents": [
   {
    "id": "AP-2025-f92a0a",
@@ -215,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-f6281a",
+   "titol": "Acta del Ple ordinària del 28 de gener de 2025",
+   "data": "2025-01-28",
+   "url": "https://media.seu-e.cat/acteca/1700840003/2025/e150f03b-94a2-48a6-927a-5ed06254e4d3/PLE2025000001.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1700840003/2025/e150f03b-94a2-48a6-927a-5ed06254e4d3/PLE2025000001.pdf",
+   "fitxer": null,
+   "pagines": 91,
+   "paraules": 30670,
+   "sha256": "7934937846be9ef9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 90,
    "motor": "3",
    "fitxa": null
   }

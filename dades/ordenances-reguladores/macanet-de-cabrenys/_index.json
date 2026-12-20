@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 4,
+  "total": 22,
+  "amb_text": 7,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 14,
-  "pagines": 18,
+  "pagines": 21,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-f88510",
@@ -388,6 +388,63 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/249722"
+  },
+  {
+   "id": "OR-2005-00e608",
+   "titol": "Ordenança reguladora de l'atorgament de llicències de primera ocupació",
+   "data": "2005-08-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/08/20050824/BOPG_20050824_059_059.pdf&38c4af8d826aa6c1a2b91d56c66757acf57bdc9b5a4927ab228a8a04e698cb39",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_08_20050824_BOPG_20050824_059_059.pdf",
+   "fitxer": "documents/OR-2005-00e608.md",
+   "pagines": 1,
+   "paraules": 954,
+   "sha256": "66965f0f369f1405",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/165889"
+  },
+  {
+   "id": "OR-2005-d81945",
+   "titol": "Reglament del registre municipal de parelles de fet",
+   "data": "2005-03-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050331/BOPG_20050331_055_055.pdf&0b1574379714e28b689dffe3591b70a46e0c4e2e55ea60370dbbd94d23ed6c43",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050331_BOPG_20050331_055_055.pdf",
+   "fitxer": "documents/OR-2005-d81945.md",
+   "pagines": 1,
+   "paraules": 1012,
+   "sha256": "ef4e608e27c26993",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/154079"
+  },
+  {
+   "id": "OR-2005-258145",
+   "titol": "Reglament del cementiri municipal — Aprovació inicial (BOPG 5)",
+   "data": "2005-01-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/01/20050110/BOPG_20050110_039_039.pdf&6da12316c06ea19c7a115edc2464bd32e8af7ebac01b16f4ec9ae47de377af17",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_01_20050110_BOPG_20050110_039_039.pdf",
+   "fitxer": "documents/OR-2005-258145.md",
+   "pagines": 1,
+   "paraules": 890,
+   "sha256": "a25e9fc7ec5f4c63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/148328"
   }
  ]
 }

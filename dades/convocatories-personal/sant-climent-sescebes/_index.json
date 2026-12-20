@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 2,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 2,
   "ocr": 0,
-  "pendents": 26
+  "pendents": 25
  },
- "pendents": 26,
+ "pendents": 25,
  "documents": [
   {
    "id": "CP-2024-544fc6",
@@ -280,6 +280,25 @@
    "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "data": "2023-07-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1715820002_348007&idens=1715820002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-7afc30",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2023-06-27",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1715820002_340187&idens=1715820002",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

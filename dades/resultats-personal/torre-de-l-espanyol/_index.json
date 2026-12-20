@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 11,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 3,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 16,
+  "pagines": 17,
   "ocr": 0,
-  "pendents": 33
+  "pendents": 32
  },
- "pendents": 33,
+ "pendents": 32,
  "documents": [
   {
    "id": "RP-2026-bc3c99",
@@ -236,6 +236,25 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/21741589"
+  },
+  {
+   "id": "RP-2026-521bd7",
+   "titol": "Borsa de treball de places d'Administratiu de gestió — Convocatòria (DOGC 9622)",
+   "data": "2026-03-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1039150&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1039150&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-521bd7.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "6bced37f4de39953",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21228454"
   }
  ]
 }

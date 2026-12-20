@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 20,
+  "total": 22,
+  "amb_text": 22,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 92,
+  "pagines": 94,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-22a9ec",
@@ -407,6 +407,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/326807"
+  },
+  {
+   "id": "OR-2009-3bb4f1",
+   "titol": "Reglament regulador del Registre municipal de parelles de fet — Aprovació inicial (BOPT 34)",
+   "data": "2009-02-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090211/BOPT_20090211_072_072.pdf&aeb4ab70821a78c0d040db3dd7651b61c8b067d6468647fb6ce5520443174656",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2009_02_20090211_BOPT_20090211_072_072.pdf",
+   "fitxer": "documents/OR-2009-3bb4f1.md",
+   "pagines": 1,
+   "paraules": 745,
+   "sha256": "6e082e30d2ee50ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/326807"
+  },
+  {
+   "id": "OR-2003-83ba2f",
+   "titol": "Reglament de règim intern de les residències municipals d'avis",
+   "data": "2003-04-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030402/DOGC_20030402_095_095.pdf&236cb927cbc3e75a9056a2c7d3ab0b6f39e5d4da812692c03be3a5908b6806a0",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_04_20030402_DOGC_20030402_095_095.pdf",
+   "fitxer": "documents/OR-2003-83ba2f.md",
+   "pagines": 1,
+   "paraules": 1148,
+   "sha256": "03d3ab9872876f04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/67553"
   }
  ]
 }
