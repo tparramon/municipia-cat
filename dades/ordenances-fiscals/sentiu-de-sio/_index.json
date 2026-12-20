@@ -1,0 +1,599 @@
+{
+ "municipi": {
+  "ine": "25035",
+  "nom": "Sentiu de Sió",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.sentiu.cat",
+  "slug_portal": "lasentiudesio"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lasentiudesio/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 34,
+  "publicacions": 13,
+  "publicacions_text": 13,
+  "amb_text": 13
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-79b66b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPL 211)",
+   "data": "2024-10-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108855.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/211/202421108855.pdf",
+   "fitxer": "documents/OF-2024-79b66b.md",
+   "pagines": 1,
+   "paraules": 356,
+   "sha256": "78d46790a7c29219",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342930",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "13"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2024-7e6c78",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPL 244)",
+   "data": "2024-12-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/244/2024244010503.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/244/2024244010503.pdf",
+   "fitxer": "documents/OF-2024-7e6c78.md",
+   "pagines": 4,
+   "paraules": 1839,
+   "sha256": "7e6f167303be2e56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342930",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "13"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e42c50",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres (BOPL 212)",
+   "data": "2025-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521209114.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521209114.pdf",
+   "fitxer": "documents/OF-2025-e42c50.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "545b1dd2070fc0ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2025-285d22",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 10, taxa per la prestació del servei de gestió de residus municipals (BOPL 212)",
+   "data": "2025-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521209115.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521209115.pdf",
+   "fitxer": "documents/OF-2025-285d22.md",
+   "pagines": 1,
+   "paraules": 307,
+   "sha256": "c7d6ccc48ad2938d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c9db19",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 24, taxa pel servei de distribució d'aigua (BOPL 212)",
+   "data": "2025-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521209116.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/212/202521209116.pdf",
+   "fitxer": "documents/OF-2025-c9db19.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "a091f2637495323b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa pel servei de distribució d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2fcc3d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres (BOPL 244)",
+   "data": "2025-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010703.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010703.pdf",
+   "fitxer": "documents/OF-2025-2fcc3d.md",
+   "pagines": 4,
+   "paraules": 1537,
+   "sha256": "7e92f188c3f75fe4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
+    }
+   }
+  },
+  {
+   "id": "OF-2025-68ce64",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 10, taxa per la prestació del servei de gestió de residus municipals (BOPL 244)",
+   "data": "2025-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010706.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010706.pdf",
+   "fitxer": "documents/OF-2025-68ce64.md",
+   "pagines": 6,
+   "paraules": 2642,
+   "sha256": "6696b97660b312a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
+    }
+   }
+  },
+  {
+   "id": "OF-2025-859fa7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 24, taxa pel servei de distribució d'aigua (BOPL 244)",
+   "data": "2025-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010707.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/244/2025244010707.pdf",
+   "fitxer": "documents/OF-2025-859fa7.md",
+   "pagines": 2,
+   "paraules": 749,
+   "sha256": "b1b126da53e5c897",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa pel servei de distribució d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
+    }
+   }
+  },
+  {
+   "id": "OF-2025-076187",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 23/12/2025 / OF núm. 24, taxa pel servei de distribució d'aigua (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010796.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010796.pdf",
+   "fitxer": "documents/OF-2025-076187.md",
+   "pagines": 2,
+   "paraules": 850,
+   "sha256": "eadcfdeae77f1691",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 23/12/2025 / OF núm. 24, taxa pel servei de distribució d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2025-89d8f6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 06/11/2025 / OF núm. 10, taxa per la prestació del servei de gestió de residus municipals (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010797.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010797.pdf",
+   "fitxer": "documents/OF-2025-89d8f6.md",
+   "pagines": 6,
+   "paraules": 2743,
+   "sha256": "cab36750ad625d9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 06/11/2025 / OF núm. 10, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6934f0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis anàlegs / Inclou derogació de l'OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis municipals similars (BOPL 96)",
+   "data": "2026-05-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/96/20269604102.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/96/20269604102.pdf",
+   "fitxer": "documents/OF-2026-6934f0.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "4363a1ab04c9874f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis anàlegs / Inclou derogació de l'OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis municipals similars",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 96
+    }
+   }
+  },
+  {
+   "id": "OF-2026-72bcb2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis anàlegs / Inclou derogació de l'OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis municipals similars (BOPL 147)",
+   "data": "2026-08-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/147/202614706592.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/147/202614706592.pdf",
+   "fitxer": "documents/OF-2026-72bcb2.md",
+   "pagines": 4,
+   "paraules": 1361,
+   "sha256": "e54645605ee2fe43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584047",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "23",
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis anàlegs / Inclou derogació de l'OF núm. 23, taxa per la prestació dels serveis de piscines, instal·lacions esportives i altres serveis municipals similars",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 147
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5ae506",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 24, taxa pel servei de distribució d'aigua (BOPL 216)",
+   "data": "2026-11-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609554.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/216/202621609554.pdf",
+   "fitxer": "documents/OF-2026-5ae506.md",
+   "pagines": 1,
+   "paraules": 276,
+   "sha256": "7e9536c59f374968",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22476199",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "24"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa pel servei de distribució d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
+  }
+ ]
+}

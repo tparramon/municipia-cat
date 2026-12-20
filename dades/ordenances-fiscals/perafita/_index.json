@@ -1,0 +1,468 @@
+{
+ "municipi": {
+  "ine": "08160",
+  "nom": "Perafita",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "https://www.perafita.cat",
+  "slug_portal": "perafita"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/perafita/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 227,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-5b5ea7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-16",
+   "url": "http://bop.diba.cat/anunci/3684014",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3684014",
+   "fitxer": "documents/OF-2024-5b5ea7.md",
+   "pagines": 2,
+   "paraules": 721,
+   "sha256": "2cdf3f046b6fbe46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240579",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-EQUIPAMENTS": [
+      "50"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-95303f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-02",
+   "url": "http://bop.diba.cat/anunci/3704054",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3704054",
+   "fitxer": "documents/OF-2024-95303f.md",
+   "pagines": 115,
+   "paraules": 51100,
+   "sha256": "4c4fbf2eedc95ecf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (115 pàgines). S'ha transcrit el que fa referència a Perafita (pàg. 1–115); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–115",
+   "pagines_text": 115,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240579",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-EQUIPAMENTS": [
+      "50"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-96ee77",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 2/12/2024 (BOPB 0)",
+   "data": "2024-12-16",
+   "url": "http://bop.diba.cat/anunci/3709249",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3709249",
+   "fitxer": "documents/OF-2024-96ee77.md",
+   "pagines": 2,
+   "paraules": 593,
+   "sha256": "5668ee227a8280d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240579",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 2/12/2024",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-eb591d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 7 sobre taxes (BOPB 0)",
+   "data": "2025-10-13",
+   "url": "http://bop.diba.cat/anunci/3830891",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3830891",
+   "fitxer": "documents/OF-2025-eb591d.md",
+   "pagines": 2,
+   "paraules": 685,
+   "sha256": "51c6284fdd744353",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20418659",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "TX-URBANISME",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "51"
+     ],
+     "TX-EQUIPAMENTS": [
+      "50"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d48f9b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals (BOPB 0)",
+   "data": "2025-12-01",
+   "url": "http://bop.diba.cat/anunci/3867302",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3867302",
+   "fitxer": "documents/OF-2025-d48f9b.md",
+   "pagines": 103,
+   "paraules": 40194,
+   "sha256": "33988b29695f9063",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (103 pàgines). S'ha transcrit el que fa referència a Perafita (pàg. 1–103); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–103",
+   "pagines_text": 103,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20418659",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "51"
+     ],
+     "TX-EQUIPAMENTS": [
+      "50"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-59647c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics de les claus d'accés del pavelló i a l'àrea d'aportació de residus (BOPB 0)",
+   "data": "2026-05-14",
+   "url": "http://bop.diba.cat/anunci/3938117",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3938117",
+   "fitxer": "documents/OF-2026-59647c.md",
+   "pagines": 1,
+   "paraules": 91,
+   "sha256": "3a937ce085cdfd27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20418659",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics de les claus d'accés del pavelló i a l'àrea d'aportació de residus",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4bb3a4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 24 (BOPB 0)",
+   "data": "2026-11-06",
+   "url": "http://bop.diba.cat/anunci/4012095",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4012095",
+   "fitxer": "documents/OF-2026-4bb3a4.md",
+   "pagines": 2,
+   "paraules": 591,
+   "sha256": "8730354ff347617f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453175",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-CLAVEGUERAM": [
+      "27"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 24",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

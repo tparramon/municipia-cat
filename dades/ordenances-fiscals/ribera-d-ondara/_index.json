@@ -1,0 +1,495 @@
+{
+ "municipi": {
+  "ine": "25905",
+  "nom": "Ribera d'Ondara",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://www.ajriberaondara.net",
+  "slug_portal": "riberadondara"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/riberadondara/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2026
+  ],
+  "pagines": 20,
+  "publicacions": 13,
+  "publicacions_text": 13,
+  "amb_text": 13
+ },
+ "exercicis": [
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2026-2a132b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per l'ús de la Sala de Plens (BOPL 55)",
+   "data": "2026-03-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/55/20265502132.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/55/20265502132.pdf",
+   "fitxer": "documents/OF-2026-2a132b.md",
+   "pagines": 1,
+   "paraules": 231,
+   "sha256": "ec5022da5438aa93",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per l'ús de la Sala de Plens",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 55
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3cf168",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per l'ús de la bàscula municipal (BOPL 55)",
+   "data": "2026-03-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/55/20265502133.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/55/20265502133.pdf",
+   "fitxer": "documents/OF-2026-3cf168.md",
+   "pagines": 1,
+   "paraules": 229,
+   "sha256": "0ec2ddd74b915a6f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per l'ús de la bàscula municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 55
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2172fe",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa d'aigua potable (BOPL 55)",
+   "data": "2026-03-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/55/20265502134.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/55/20265502134.pdf",
+   "fitxer": "documents/OF-2026-2172fe.md",
+   "pagines": 1,
+   "paraules": 170,
+   "sha256": "56d41003575da67b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 55
+    }
+   }
+  },
+  {
+   "id": "OF-2026-913ba1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa d'aigua potable (BOPL 56)",
+   "data": "2026-03-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602165.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602165.pdf",
+   "fitxer": "documents/OF-2026-913ba1.md",
+   "pagines": 1,
+   "paraules": 170,
+   "sha256": "67e4590f40ddaabb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 56
+    }
+   }
+  },
+  {
+   "id": "OF-2026-44b159",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per l'ús de la bàscula municipal (DOGC 9633)",
+   "data": "2026-03-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1040374&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1040374&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-44b159.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "0ef126ee66d818fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per l'ús de la bàscula municipal",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9633
+    }
+   }
+  },
+  {
+   "id": "OF-2026-544604",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per l'ús de la Sala de Plens (DOGC 9633)",
+   "data": "2026-03-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1040375&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1040375&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-544604.md",
+   "pagines": 1,
+   "paraules": 171,
+   "sha256": "490d73d2c0584353",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per l'ús de la Sala de Plens",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9633
+    }
+   }
+  },
+  {
+   "id": "OF-2026-91d2ac",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa d'aigua potable (DOGC 9633)",
+   "data": "2026-03-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1040376&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1040376&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-91d2ac.md",
+   "pagines": 1,
+   "paraules": 173,
+   "sha256": "b2abe36a7e93f242",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'aigua potable",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9633
+    }
+   }
+  },
+  {
+   "id": "OF-2026-de8f17",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per l'ús de la Sala de Plens (BOPL 89)",
+   "data": "2026-05-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/89/20268903739.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/89/20268903739.pdf",
+   "fitxer": "documents/OF-2026-de8f17.md",
+   "pagines": 7,
+   "paraules": 2261,
+   "sha256": "b659324f9073f38d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per l'ús de la Sala de Plens",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 89
+    }
+   }
+  },
+  {
+   "id": "OF-2026-20420b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per l'ús de la bàscula municipal (BOPL 89)",
+   "data": "2026-05-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/89/20268903742.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/89/20268903742.pdf",
+   "fitxer": "documents/OF-2026-20420b.md",
+   "pagines": 2,
+   "paraules": 636,
+   "sha256": "9874eeabef64c627",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per l'ús de la bàscula municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 89
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d0d2da",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa d'aigua potable (BOPL 91)",
+   "data": "2026-05-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/91/20269103907.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/91/20269103907.pdf",
+   "fitxer": "documents/OF-2026-d0d2da.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "2be2663ec6c13961",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 91
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e06a2b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa d'aigua potable (BOPL 124)",
+   "data": "2026-07-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/124/202612405581.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/124/202612405581.pdf",
+   "fitxer": "documents/OF-2026-e06a2b.md",
+   "pagines": 1,
+   "paraules": 150,
+   "sha256": "e4d9db8abba81582",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 124
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d589cd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa d'aigua potable (BOPL 170)",
+   "data": "2026-09-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/170/202617007482.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/170/202617007482.pdf",
+   "fitxer": "documents/OF-2026-d589cd.md",
+   "pagines": 1,
+   "paraules": 283,
+   "sha256": "63fdbce7165d821d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 170
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a2374e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa d'aigua potable (BOPL 172)",
+   "data": "2026-09-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/172/202617207540.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/172/202617207540.pdf",
+   "fitxer": "documents/OF-2026-a2374e.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "0b0069ef5b6dc906",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21284097",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 172
+    }
+   }
+  }
+ ]
+}

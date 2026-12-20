@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "25208",
+  "nom": "Soriguera",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "https://soriguera.ddl.net",
+  "slug_portal": "soriguera"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/soriguera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 29,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-9e2848",
+   "titol": "Conveni de col·laboració entre el Centre de Ciència i Tecnologia Forestal de Catalunya i l'Ajuntament de Soriguera.",
+   "data": "2024-08-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1515/2024_5_1515_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1515/2024_5_1515_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "48e8d839f7e81a19",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-6e4de6",
+   "titol": "Conveni de gestió entre el Departament d'Acció Climàtica, Alimentació i Agenda Rural i l'Ajuntament de Soriguera per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+   "data": "2023-06-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1624/2023_5_1624_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1624/2023_5_1624_0.pdf",
+   "fitxer": "documents/CVL-2023-6e4de6.md",
+   "pagines": 6,
+   "paraules": 2402,
+   "sha256": "5ed7585581d087df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-84e2f9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Soriguera i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions (CE Castellviny).",
+   "data": "2021-09-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1521/2021_5_1521_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1521/2021_5_1521_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "8c096fde1a693d74",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-38446d",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Soriguera, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Soriguera en un context de control dels rebrots de la malaltia.",
+   "data": "2021-05-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1707/2021_5_1707_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_5_1707/2021_5_1707_0.pdf",
+   "fitxer": "documents/CVL-2021-38446d.md",
+   "pagines": 8,
+   "paraules": 4254,
+   "sha256": "7f53d321fe65a99d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
