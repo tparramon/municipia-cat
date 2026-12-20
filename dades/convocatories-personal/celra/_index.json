@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 388,
+  "total": 390,
   "amb_text": 66,
-  "sense_document": 233,
+  "sense_document": 234,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 89,
+  "errors": 90,
   "pagines": 69,
   "ocr": 0,
-  "pendents": 16
+  "pendents": 14
  },
- "pendents": 16,
+ "pendents": 14,
  "documents": [
   {
    "id": "CP-2026-ed1366",
@@ -7380,6 +7380,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6432311"
+  },
+  {
+   "id": "CP-2016-1a821f",
+   "titol": "1 plaça de Tècnic auxiliar de cultura — Correcció d'errades — Anunci 11/05/2016 (TA 0)",
+   "data": "2016-05-24",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=70651&idens=1704990004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2016-a12799",
+   "titol": "1 plaça de Tècnic auxiliar de cultura — Bases específiques. Convocatòria. Temari (BOPG 90)",
+   "data": "2016-05-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/90/20169003718.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/90/20169003718.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/90/20169003718.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CP-2016-dfba23",

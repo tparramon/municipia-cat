@@ -10,19 +10,19 @@
  "font": {
   "plataforma": "seu-e",
   "tipus": "plens",
-  "origen": "taules"
+  "origen": "actes+taules"
  },
  "revisat": "2026-12-20",
  "resum": {
-  "sessions": 218,
-  "amb_documents": 150,
-  "documents": 339,
+  "sessions": 227,
+  "amb_documents": 159,
+  "documents": 349,
   "amb_ordre_del_dia": 0,
   "sense_data": 1,
   "data_no_plausible": 0,
   "anys": {
    "sense-any": 1,
-   "2026": 24,
+   "2026": 33,
    "2025": 26,
    "2024": 29,
    "2023": 25,
@@ -128,6 +128,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-11-03",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 3 de novembre de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/b5747aaa-dabd-4bd1-9f31-fc36b82fd1af/AP2026.11.03.pdf",
+     "id": "AP-2026-6db507"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-11-03--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "2026/12",
    "data": "2026-10-29",
    "any": "2026",
@@ -145,6 +164,25 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2026-10-29--ple--2026-12"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-10-29",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 29 de octubre de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/40632daf-5ffc-4837-a65d-6909852a3a46/AP2026.10.29.pdf",
+     "id": "AP-2026-928b37"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-10-29--ple"
   },
   {
    "organ": "Junta de Govern Local",
@@ -210,6 +248,25 @@
    "id": "2026-09-24--ple--2026-11"
   },
   {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-09-24",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 24 de setembre de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/d72fa38e-afd1-4fcb-8330-f957b221c093/AP2026.09.24.pdf",
+     "id": "AP-2026-04d037"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-09-24--ple"
+  },
+  {
    "organ": "Junta de Govern Local",
    "numero": null,
    "data": "2026-09-17",
@@ -271,6 +328,30 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2026-07-30--ple--2026-10"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-07-30",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 30 de juliol de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/9fc097ab-7546-4cf2-ad54-c2fab00af481/Cambio%20usuario%20esPublico.pdf",
+     "id": "AP-2026-da462d"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 30 de juliol de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/2fa19e74-f951-4909-a022-620f4ae4d717/AP2026.07.30.pdf",
+     "id": "AP-2026-b6dab0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-07-30--ple"
   },
   {
    "organ": "Junta de Govern Local",
@@ -337,6 +418,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-07-16",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 16 de juliol de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/6ef8a9ee-862b-48fb-a7ae-3c506a8cdb05/AP2026.07.16.pdf",
+     "id": "AP-2026-a434dd"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-07-16--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "2026/8",
    "data": "2026-06-04",
    "any": "2026",
@@ -354,6 +454,25 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2026-06-04--ple--2026-8"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-06-04",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 4 de juny de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/826170d3-6ef0-480d-b0ec-b173edfc33c7/AP2026.06.04.pdf",
+     "id": "AP-2026-2f5d1b"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-06-04--ple"
   },
   {
    "organ": "Junta de Govern Local",
@@ -420,6 +539,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2026-05-21",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 21 de maig de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/cb461951-f9a1-461b-a266-43c7d1bddaf8/AP2026.05.21.pdf",
+     "id": "AP-2026-a0fed5"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-05-21--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "2026/6",
    "data": "2026-05-07",
    "any": "2026",
@@ -437,6 +575,25 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2026-05-07--ple--2026-6"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-05-07",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 7 de maig de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/6beb3c89-9745-42f4-a21c-c4251bcd8637/AP2026.05.07.pdf",
+     "id": "AP-2026-b07b72"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-05-07--ple"
   },
   {
    "organ": "Junta de Govern Local",
@@ -500,6 +657,25 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2026-04-30--ple--2026-5"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-04-30",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 30 de abril de 2026",
+     "url": "https://media.seu-e.cat/acteca/804460009/2026/ad11036d-cf38-4a66-970b-e124c0cc8421/AP2026.04.30.pdf",
+     "id": "AP-2026-21e3dd"
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-04-30--ple"
   },
   {
    "organ": "Junta de Govern Local",
@@ -3604,7 +3780,9 @@
     },
     {
      "titol": "ACORDS JUNTA 2022-02-16",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-02-16/223bd7c2-23fd-4a15-be13-959d68e32208"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-02-16/223bd7c2-23fd-4a15-be13-959d68e32208",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a8279a",
+     "paraules": 15719
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3627,15 +3805,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2022-09-28",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-28/b41aa8e5-f323-461b-a903-d67ca4a6588b"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-28/b41aa8e5-f323-461b-a903-d67ca4a6588b",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b273a5",
+     "paraules": 12809
     },
     {
      "titol": "ACORDS JUNTA 2022-05-25",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-25/99d0932a-03f9-4bea-8c74-af28aa6010b6"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-25/99d0932a-03f9-4bea-8c74-af28aa6010b6",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f4d1d1",
+     "paraules": 2792
     },
     {
      "titol": "ACORDS JUNTA 2022-02-09",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-02-09/4700c776-5da6-452b-a09d-488953f6bab5"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-02-09/4700c776-5da6-452b-a09d-488953f6bab5",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f97834",
+     "paraules": 19983
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3683,15 +3867,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2022-09-21",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-21/c84e05e3-aba7-4487-80ef-ad653f8a21fb"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-21/c84e05e3-aba7-4487-80ef-ad653f8a21fb",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c6f8f6",
+     "paraules": 2916
     },
     {
      "titol": "ACORDS JUNTA 2022-05-18",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-18/b501e0cd-feec-49da-9e5d-c1ff8986b0d0"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-18/b501e0cd-feec-49da-9e5d-c1ff8986b0d0",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a51366",
+     "paraules": 2515
     },
     {
      "titol": "ACORDS JUNTA 2022-02-02",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-02-02/2dc94026-3179-472e-a466-fd758a1c00e0"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-02-02/2dc94026-3179-472e-a466-fd758a1c00e0",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--82d4ea",
+     "paraules": 18350
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3714,15 +3904,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2022-09-14",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-14/edcffa91-64bc-4b11-936c-9d3d991b010d"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-14/edcffa91-64bc-4b11-936c-9d3d991b010d",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--91fb81",
+     "paraules": 14697
     },
     {
      "titol": "ACORDS JUNTA 2022-05-11",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-11/72846aea-b167-4685-91c1-52aa83abbffa"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-11/72846aea-b167-4685-91c1-52aa83abbffa",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b6b904",
+     "paraules": 14305
     },
     {
      "titol": "ACORDS JUNTA 2022-01-26",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-01-26/4233a05f-3586-444b-97c1-c76919558f26"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-01-26/4233a05f-3586-444b-97c1-c76919558f26",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5821e7",
+     "paraules": 2486
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3745,15 +3941,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2022-09-07",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-07/ea36fdcd-0ed1-410c-8759-ff0d155df471"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-09-07/ea36fdcd-0ed1-410c-8759-ff0d155df471",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b5e434",
+     "paraules": 2842
     },
     {
      "titol": "ACORDS JUNTA 2022-05-04",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-04/bd43d862-68e3-4981-9a00-70cf262621af"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-05-04/bd43d862-68e3-4981-9a00-70cf262621af",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--698481",
+     "paraules": 18364
     },
     {
      "titol": "ACORDS JUNTA 2022-01-19",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-01-19/374060f2-1269-4043-887f-9c74b11ed4c9"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-01-19/374060f2-1269-4043-887f-9c74b11ed4c9",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--55e86c",
+     "paraules": 2401
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3776,15 +3978,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2022-08-05_19.37",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-08-05_19.37/a3a5de16-4cae-49ee-aa9e-4c8175f6e0fd"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-08-05_19.37/a3a5de16-4cae-49ee-aa9e-4c8175f6e0fd",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1fe68e",
+     "paraules": 15432
     },
     {
      "titol": "ACORDS JUNTA 2022-04-27",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-04-27/1e92b5fa-609a-4598-ae59-2a36907bbf5e"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-04-27/1e92b5fa-609a-4598-ae59-2a36907bbf5e",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7ed3da",
+     "paraules": 1345
     },
     {
      "titol": "ACORDS JUNTA 2022-01-12",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-01-12/3badc65a-8173-4e66-935d-1ef41809a5fa"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-01-12/3badc65a-8173-4e66-935d-1ef41809a5fa",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--085fab",
+     "paraules": 1818
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3902,15 +4110,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2022-12-21",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-12-21/46f860c4-dbb4-4635-be3e-81a2a336d572"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-12-21/46f860c4-dbb4-4635-be3e-81a2a336d572",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b8b94a",
+     "paraules": 4604
     },
     {
      "titol": "ACORDS JUNTA 2022-08-05_16.00",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-08-05_16.00/cfa57556-c484-4a8a-be95-cddc42396293"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-08-05_16.00/cfa57556-c484-4a8a-be95-cddc42396293",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4cf866",
+     "paraules": 5191
     },
     {
      "titol": "ACORDS JUNTA 2022-04-20",
-     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-04-20/d2952a52-c530-48a6-8ecc-64381540a4a6"
+     "url": "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-04-20/d2952a52-c530-48a6-8ecc-64381540a4a6",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b7b409",
+     "paraules": 2944
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4048,11 +4262,15 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-09-08",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-08/3e2d3a9e-83ba-4a04-8849-54ccd7a29df3"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-08/3e2d3a9e-83ba-4a04-8849-54ccd7a29df3",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--08cad6",
+     "paraules": 3692
     },
     {
      "titol": "ACORDS JUNTA 2021-04-21",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-21/b7ba4879-f083-4698-a529-5926f186bfef"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-21/b7ba4879-f083-4698-a529-5926f186bfef",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c7e806",
+     "paraules": 2166
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4075,15 +4293,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-12-30",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-30/652e904f-252c-4c47-9ccf-789f5a951b28"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-30/652e904f-252c-4c47-9ccf-789f5a951b28",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bd554e",
+     "paraules": 3371
     },
     {
      "titol": "ACORDS JUNTA 2021-08-04",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-08-04/1f8b9bd1-1d38-4eaa-beda-e561e2dd8bdd"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-08-04/1f8b9bd1-1d38-4eaa-beda-e561e2dd8bdd",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e745a3",
+     "paraules": 21121
     },
     {
      "titol": "ACORDS JUNTA 2021-04-14",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-14/8a513e64-ccfe-4a75-864c-f23710a96c40"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-14/8a513e64-ccfe-4a75-864c-f23710a96c40",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--14a186",
+     "paraules": 2743
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4131,15 +4355,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-12-23",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-23/7e80de0d-8c22-42b5-8c00-c7e41e8e43d2"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-23/7e80de0d-8c22-42b5-8c00-c7e41e8e43d2",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2da363",
+     "paraules": 3430
     },
     {
      "titol": "ACORDS JUNTA 2021-07-28",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-28/5493c5ee-9a4e-456b-9a6d-4ecccc68a892"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-28/5493c5ee-9a4e-456b-9a6d-4ecccc68a892",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--747c84",
+     "paraules": 1783
     },
     {
      "titol": "ACORDS JUNTA 2021-04-07",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-07/718d3180-e976-4056-a376-72e1ee986dc5"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-07/718d3180-e976-4056-a376-72e1ee986dc5",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--523721",
+     "paraules": 13367
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4162,15 +4392,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-12-13",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-13/0b5c965a-5d44-4ba4-8b0f-eebc07fa7718"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-13/0b5c965a-5d44-4ba4-8b0f-eebc07fa7718",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ddde63",
+     "paraules": 6225
     },
     {
      "titol": "ACORDS JUNTA 2021-07-2",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-21/475891d4-afed-415f-bf80-4970d4e6b231"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-21/475891d4-afed-415f-bf80-4970d4e6b231",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--106b54",
+     "paraules": 2577
     },
     {
      "titol": "ACORDS JUNTA 2021-03-31",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-31/e615bce8-e543-47ed-a67d-9ef8145272af"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-31/e615bce8-e543-47ed-a67d-9ef8145272af",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--500e10",
+     "paraules": 1768
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4218,15 +4454,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-12-01",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-01/218ded34-f71a-4419-b026-dc812cec7e2c"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-12-01/218ded34-f71a-4419-b026-dc812cec7e2c",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--da2416",
+     "paraules": 5273
     },
     {
      "titol": "ACORDS JUNTA 2021-07-14",
-     "url": "http://seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-14/996d6296-b763-4215-80bd-63c32826fdc9"
+     "url": "http://seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-14/996d6296-b763-4215-80bd-63c32826fdc9",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5067f5",
+     "paraules": 1924
     },
     {
      "titol": "ACORDS JUNTA 2021-03-24",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-24/fb784e5b-ed8d-4997-ba05-71b69f7220e8"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-24/fb784e5b-ed8d-4997-ba05-71b69f7220e8",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c9782b",
+     "paraules": 2349
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4249,15 +4491,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-11-24",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-24/99a70aeb-de21-485a-b69a-a12e97bcd847"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-24/99a70aeb-de21-485a-b69a-a12e97bcd847",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8495ae",
+     "paraules": 39287
     },
     {
      "titol": "ACORDS JUNTA 2021-07-07",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-07/95a51035-8d86-4e01-a8ea-248201912f33"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-07-07/95a51035-8d86-4e01-a8ea-248201912f33",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--681704",
+     "paraules": 9643
     },
     {
      "titol": "ACORDS JUNTA 2021-03-17",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-17/4921a009-45ec-4180-a3c2-4c6ed9dd9a25"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-17/4921a009-45ec-4180-a3c2-4c6ed9dd9a25",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3a2726",
+     "paraules": 3195
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4280,15 +4528,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-11-17",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-17/b92d7e8c-e973-4835-9ac3-4b5e29cef763"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-17/b92d7e8c-e973-4835-9ac3-4b5e29cef763",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c814e5",
+     "paraules": 3765
     },
     {
      "titol": "ACORDS JUNTA 2021-06-30",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-30/9543edf0-3652-4170-99ee-a1b0fc126315"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-30/9543edf0-3652-4170-99ee-a1b0fc126315",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--876759",
+     "paraules": 1182
     },
     {
      "titol": "ACORDS JUNTA 2021-03-10",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-10/783cd0da-5ef0-42fd-89fa-54bed7505fa5"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-10/783cd0da-5ef0-42fd-89fa-54bed7505fa5",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f84e70",
+     "paraules": 1496
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4336,15 +4590,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-11-10",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-10/55ce1436-c3e6-4bc5-b8d3-f48588949192"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-10/55ce1436-c3e6-4bc5-b8d3-f48588949192",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0261cd",
+     "paraules": 6477
     },
     {
      "titol": "ACORDS JUNTA 2021-06-22",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-22/5d94b158-e5fc-4946-becd-b7a0467b3ac4"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-22/5d94b158-e5fc-4946-becd-b7a0467b3ac4",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--502aba",
+     "paraules": 998
     },
     {
      "titol": "ACORDS JUNTA 2021-03-01",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-01/9d2bcd07-0ed6-469b-87e2-83b14896b9fa"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-03-01/9d2bcd07-0ed6-469b-87e2-83b14896b9fa",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d09e31",
+     "paraules": 1764
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4367,15 +4627,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-11-03",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-03/be925a4d-f589-48a7-a483-615f2fa6b5de"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-11-03/be925a4d-f589-48a7-a483-615f2fa6b5de",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--59aca1",
+     "paraules": 2621
     },
     {
      "titol": "ACORDS JUNTA 2021-06-16",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-16/3ea0f7d5-f2ce-443b-a9ab-0af099dc106b"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-16/3ea0f7d5-f2ce-443b-a9ab-0af099dc106b",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--db7cf1",
+     "paraules": 3757
     },
     {
      "titol": "ACORDS JUNTA 2021-02-24",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-24/47122e76-7140-486d-af0b-32a4feeea92f"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-24/47122e76-7140-486d-af0b-32a4feeea92f",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--48f928",
+     "paraules": 3712
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4398,15 +4664,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-10-27",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-27/002fdb7c-5314-4c1d-997b-18c9d4317c19"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-27/002fdb7c-5314-4c1d-997b-18c9d4317c19",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5cf100",
+     "paraules": 3017
     },
     {
      "titol": "ACORDS JUNTA 2021-06-09",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-09/59e01a59-b902-4d47-8e7d-a21e54c990f6"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-09/59e01a59-b902-4d47-8e7d-a21e54c990f6",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--778edf",
+     "paraules": 11356
     },
     {
      "titol": "ACORDS JUNTA 2021-02-17",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-17/153f01de-9d98-46f6-bd0e-36608566c6df"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-17/153f01de-9d98-46f6-bd0e-36608566c6df",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e882ef",
+     "paraules": 736
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4429,15 +4701,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-10-20",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-20/cf216d2a-064b-4c40-91ac-880a1300d705"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-20/cf216d2a-064b-4c40-91ac-880a1300d705",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2de9c9",
+     "paraules": 2337
     },
     {
      "titol": "ACORDS JUNTA 2021-06-02",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-02/f72e356b-b23c-4302-a470-fbdb690763cf"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-06-02/f72e356b-b23c-4302-a470-fbdb690763cf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--58b063",
+     "paraules": 2072
     },
     {
      "titol": "ACORDS JUNTA 2021-02-10",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-10/d1653702-5123-4a0b-b6b9-53a62936c1c7"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-10/d1653702-5123-4a0b-b6b9-53a62936c1c7",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--682a08",
+     "paraules": 682
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4460,15 +4738,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-10-13",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-13/756c4a09-1005-41a0-a69b-612f752bf6c6"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-13/756c4a09-1005-41a0-a69b-612f752bf6c6",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--598618",
+     "paraules": 2387
     },
     {
      "titol": "ACORDS JUNTA 2021-05-26",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-26/bfea77c5-36b1-413a-9002-ace21d3abcc2"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-26/bfea77c5-36b1-413a-9002-ace21d3abcc2",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2b932a",
+     "paraules": 8345
     },
     {
      "titol": "ACORDS JUNTA 2021-02-03",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-03/5b54d51e-99f5-4e92-928d-0bc777f367e4"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-02-03/5b54d51e-99f5-4e92-928d-0bc777f367e4",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--19be2a",
+     "paraules": 1164
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4516,15 +4800,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-10-06",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-06/298daab0-224f-41aa-8e8e-5fb9930e4ae1"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-10-06/298daab0-224f-41aa-8e8e-5fb9930e4ae1",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f6da41",
+     "paraules": 8256
     },
     {
      "titol": "ACORDS JUNTA 2021-05-19",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-19/6d30fc8d-2430-484c-8894-88c2277d3589"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-19/6d30fc8d-2430-484c-8894-88c2277d3589",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--378699",
+     "paraules": 3403
     },
     {
      "titol": "ACORDS JUNTA 2021-01-27",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-27/57444e92-b195-4c03-8adc-b1999b616b16"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-27/57444e92-b195-4c03-8adc-b1999b616b16",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9b03d3",
+     "paraules": 2424
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4547,15 +4837,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-09-29",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-29/d7d5d34c-8314-4a18-8ecf-4f4738aeb0dc"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-29/d7d5d34c-8314-4a18-8ecf-4f4738aeb0dc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2591f1",
+     "paraules": 5022
     },
     {
      "titol": "ACORDS JUNTA 2021-05-12",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-12/31208fd6-44c9-477e-8954-56140c3ec790"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-12/31208fd6-44c9-477e-8954-56140c3ec790",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ed7557",
+     "paraules": 11023
     },
     {
      "titol": "ACORDS JUNTA 2021-01-20",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-20/32cfa349-25c7-4f57-af50-d82698a0f194"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-20/32cfa349-25c7-4f57-af50-d82698a0f194",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cc908f",
+     "paraules": 1627
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4578,15 +4874,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-09-22",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-22/4e64a823-7be6-4e64-ba00-865ce062c01a"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-22/4e64a823-7be6-4e64-ba00-865ce062c01a",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0e4c02",
+     "paraules": 2689
     },
     {
      "titol": "ACORDS JUNTA 2021-05-05",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-05/b6581851-9aa0-4df8-83b0-63dc3420faad"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-05-05/b6581851-9aa0-4df8-83b0-63dc3420faad",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--729a08",
+     "paraules": 6057
     },
     {
      "titol": "ACORDS JUNTA 2021-01-14",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-14/115ca64f-f5e7-42c2-897b-cf75c443a942"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-14/115ca64f-f5e7-42c2-897b-cf75c443a942",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5da3e3",
+     "paraules": 2673
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4609,15 +4911,21 @@
    "documents": [
     {
      "titol": "ACORDS JUNTA 2021-09-15",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-15/5608cc98-2792-42c6-b322-306c214feeaa"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-09-15/5608cc98-2792-42c6-b322-306c214feeaa",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--70f453",
+     "paraules": 1633
     },
     {
      "titol": "ACORDS JUNTA 2021-04-28",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-28/afa9c876-3448-4c08-a437-36a62a598300"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-04-28/afa9c876-3448-4c08-a437-36a62a598300",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c38f39",
+     "paraules": 1662
     },
     {
      "titol": "ACORDS JUNTA 2021-01-07",
-     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-07/9a08f3de-47c6-492f-8803-fb809fce257c"
+     "url": "https://www.seu-e.cat/documents/27911/11632468/ACORDS+JUNTA+2021-01-07/9a08f3de-47c6-492f-8803-fb809fce257c",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b90e73",
+     "paraules": 634
     }
    ],
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
