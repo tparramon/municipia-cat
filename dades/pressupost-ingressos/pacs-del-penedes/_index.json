@@ -1,0 +1,23 @@
+{
+ "municipi": {
+  "ine": "08154",
+  "nom": "Pacs del Penedès",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.pacsdelpenedes.cat",
+  "slug_portal": "pacsdelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "ge-p-pressupostos-per-principals-ingressos-tributaris"
+  ],
+  "seccio": "gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
+  "portal": "https://seu-e.cat/ca/web/pacsdelpenedes/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/ingressos-classificacio-economica"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 119,
+  "columnes": 7
+ },
+ "documents": []
+}

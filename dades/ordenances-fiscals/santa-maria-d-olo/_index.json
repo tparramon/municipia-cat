@@ -1,0 +1,575 @@
+{
+ "municipi": {
+  "ine": "08258",
+  "nom": "Santa Maria d'Oló",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "https://www.olo.cat",
+  "slug_portal": "santamariadolo"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santamariadolo/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 170,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-112f0a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3691881",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691881",
+   "fitxer": "documents/OF-2024-112f0a.md",
+   "pagines": 2,
+   "paraules": 427,
+   "sha256": "ab87b35d2ec50a77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343282",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ENSENYAMENT": [
+      "31"
+     ],
+     "TX-EQUIPAMENTS": [
+      "42"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e66400",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3711389",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711389",
+   "fitxer": "documents/OF-2024-e66400.md",
+   "pagines": 90,
+   "paraules": 34375,
+   "sha256": "d2b24f0b3a3209a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 90,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18343282",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ENSENYAMENT": [
+      "31"
+     ],
+     "TX-EQUIPAMENTS": [
+      "42"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b189a3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia (BOPB 0)",
+   "data": "2025-10-09",
+   "url": "http://bop.diba.cat/anunci/3823977",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3823977",
+   "fitxer": "documents/OF-2025-b189a3.md",
+   "pagines": 1,
+   "paraules": 255,
+   "sha256": "48c58477371badf4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-98f192",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-06",
+   "url": "http://bop.diba.cat/anunci/3848862",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3848862",
+   "fitxer": "documents/OF-2025-98f192.md",
+   "pagines": 1,
+   "paraules": 385,
+   "sha256": "485e08f65f18a3f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ],
+     "TX-ENSENYAMENT": [
+      "31"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e86eee",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia (BOPB 0)",
+   "data": "2025-12-04",
+   "url": "http://bop.diba.cat/anunci/3865917",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865917",
+   "fitxer": "documents/OF-2025-e86eee.md",
+   "pagines": 2,
+   "paraules": 774,
+   "sha256": "37bf0b6483f0d0c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-63f287",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3881860",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3881860",
+   "fitxer": "documents/OF-2025-63f287.md",
+   "pagines": 63,
+   "paraules": 27407,
+   "sha256": "88138b13d84cf5d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 63,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ],
+     "TX-ENSENYAMENT": [
+      "31"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e006fb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia (BOPB 0)",
+   "data": "2026-03-06",
+   "url": "http://bop.diba.cat/anunci/3904467",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3904467",
+   "fitxer": "documents/OF-2026-e006fb.md",
+   "pagines": 1,
+   "paraules": 296,
+   "sha256": "aad66d92d725c483",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-92e02a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia (BOPB 0)",
+   "data": "2026-04-24",
+   "url": "http://bop.diba.cat/anunci/3932196",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3932196",
+   "fitxer": "documents/OF-2026-92e02a.md",
+   "pagines": 2,
+   "paraules": 789,
+   "sha256": "07e31360f83ddcd5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 40, preu públic del Centre de serveis d'àmbit rural per a la gent gran i centre de dia",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a5b7ac",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 24, taxa per la prestació del servei d'escola bressol (BOPB 0)",
+   "data": "2026-05-04",
+   "url": "http://bop.diba.cat/anunci/3932979",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3932979",
+   "fitxer": "documents/OF-2026-a5b7ac.md",
+   "pagines": 1,
+   "paraules": 260,
+   "sha256": "aa5adc6b9a4e79b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fde0e1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 24, taxa per la prestació del servei d'escola bressol (BOPB 0)",
+   "data": "2026-06-25",
+   "url": "http://bop.diba.cat/anunci/3959588",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3959588",
+   "fitxer": "documents/OF-2026-fde0e1.md",
+   "pagines": 5,
+   "paraules": 1820,
+   "sha256": "42d19b4c85b13eb5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3ea8ea",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 24, taxa per la prestació del servei d'escola bressol (DOGC 9699)",
+   "data": "2026-07-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048701&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048701&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-3ea8ea.md",
+   "pagines": 1,
+   "paraules": 340,
+   "sha256": "4858d33edf5d29b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401227",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9699
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5ef536",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-12",
+   "url": "http://bop.diba.cat/anunci/4015026",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4015026",
+   "fitxer": "documents/OF-2026-5ef536.md",
+   "pagines": 1,
+   "paraules": 336,
+   "sha256": "86f4a69984ee9eb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22482207",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
