@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 8,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 48,
+  "pagines": 58,
   "ocr": 0,
-  "pendents": 47
+  "pendents": 45
  },
- "pendents": 47,
+ "pendents": 45,
  "documents": [
   {
    "id": "RP-2026-3196e0",
@@ -293,6 +293,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2025-d1c1e4",
+   "titol": "1 plaça de Peó polivalent, Pla local d'ocupació — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2025-01-10",
+   "url": "http://bop.diba.cat/anunci/3719409",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3719409",
+   "fitxer": "documents/RP-2025-d1c1e4.md",
+   "pagines": 8,
+   "paraules": 3701,
+   "sha256": "7c65e641fd11971c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18714875"
+  },
+  {
+   "id": "RP-2024-75083a",
+   "titol": "1 plaça de Peó polivalent, Pla local d'ocupació",
+   "data": "2024-01-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=977316&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=977316&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2024-75083a.md",
+   "pagines": 2,
+   "paraules": 644,
+   "sha256": "6ab2c85721773d79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16593894"
   }
  ]
 }

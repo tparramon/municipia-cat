@@ -18,13 +18,15 @@
  "resum": {
   "total": 36,
   "amb_text": 25,
-  "sense_document": 9,
+  "sense_document": 11,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
+  "errors": 0,
   "pagines": 166,
-  "ocr": 6
+  "ocr": 6,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-3aa674",
@@ -227,8 +229,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "vallromanes.cat: 9 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -265,8 +267,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

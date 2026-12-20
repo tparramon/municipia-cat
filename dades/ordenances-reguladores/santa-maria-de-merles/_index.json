@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 19,
+  "total": 22,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 1,
+  "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 89,
+  "pagines": 92,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-058382",
@@ -407,6 +407,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/306821"
+  },
+  {
+   "id": "OR-2004-106613",
+   "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats — Aprovació inicial d'adhesió (BOPB 29)",
+   "data": "2004-02-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/02/20040203/BOPB_20040203_069_070.pdf&cc3b97a84cd2797258bf9eefa55882faeda930af5c50f3867b857689eed9cb6a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_02_20040203_BOPB_20040203_069_070.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 2982,
+   "sha256": "a454e8db6e02dff6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/103964"
+  },
+  {
+   "id": "OR-2004-ac9516",
+   "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
+   "data": "2004-02-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/02/20040203/DOGC_20040203_078_078.pdf&65406235b535829ce32f7074b38f6583c7e3ae1ebdd16f21bfa7f0808fe24dc3",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_02_20040203_DOGC_20040203_078_078.pdf",
+   "fitxer": "documents/OR-2004-ac9516.md",
+   "pagines": 1,
+   "paraules": 1222,
+   "sha256": "b97cba4e93111965",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/103964"
   }
  ]
 }

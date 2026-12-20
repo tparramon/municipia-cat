@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 184,
+  "pagines": 205,
   "ocr": 0,
-  "pendents": 105
+  "pendents": 104
  },
- "pendents": 105,
+ "pendents": 104,
  "documents": [
   {
    "id": "AP-2026-897e7b",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-cc7d4b",
+   "titol": "Acta del Ple ordinària del 28 de maig de 2024",
+   "data": "2024-05-28",
+   "url": "https://media.seu-e.cat/acteca/2521200000/2024/943ea1f4-f797-41ea-b08e-20631170c644/ACTA%20DEL%20PLE%2028-05-2024.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2521200000/2024/943ea1f4-f797-41ea-b08e-20631170c644/ACTA%20DEL%20PLE%2028-05-2024.pdf",
+   "fitxer": "documents/AP-2024-cc7d4b.md",
+   "pagines": 21,
+   "paraules": 8015,
+   "sha256": "cf35f381878ee244",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
    "motor": "3",
    "fitxa": null
   }

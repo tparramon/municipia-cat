@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
+  "total": 14,
   "amb_text": 4,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 55,
   "ocr": 0,
-  "pendents": 58
+  "pendents": 57
  },
- "pendents": 58,
+ "pendents": 57,
  "documents": [
   {
    "id": "RP-2026-a107a5",
@@ -261,6 +261,25 @@
    "titol": "Borsa de treball de places de Tècnic mitjà d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "data": "2026-05-12",
    "url": "https://tauler.seu-e.cat/detall?idEns=4390390004&idEdicte=627054",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2026-7a215f",
+   "titol": "Borsa de treball de places d'Infermer",
+   "data": "2026-05-05",
+   "url": "https://tauler.seu-e.cat/detall?idEns=4390390004&idEdicte=625744",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

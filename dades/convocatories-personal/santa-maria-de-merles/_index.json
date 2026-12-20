@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 15,
+  "total": 19,
+  "amb_text": 16,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 66,
+  "pagines": 67,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-31a9ff",
@@ -361,6 +361,25 @@
    "pagines": 1,
    "paraules": 143,
    "sha256": "4ebc50e98537cb1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13629397"
+  },
+  {
+   "id": "CP-2022-6d3f22",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB 0)",
+   "data": "2022-05-31",
+   "url": "http://bop.diba.cat/anunci/3247521",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3247521",
+   "fitxer": "documents/CP-2022-6d3f22.md",
+   "pagines": 1,
+   "paraules": 132,
+   "sha256": "9bf0a79ac406ad64",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
