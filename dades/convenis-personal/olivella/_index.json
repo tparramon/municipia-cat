@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08148",
+  "nom": "Olivella",
+  "comarca": "Garraf",
+  "provincia": "Barcelona",
+  "web": "https://www.olivella.cat",
+  "slug_portal": "olivella"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/olivella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 22,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2026-fbd33c",
+   "titol": "Ajuntament d'Olivella, personal laboral",
+   "data": "2026-10-22",
+   "url": "https://cido.diba.cat/convenis_collectius/12760",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_04_20070403_DOGC_20070403_223_233.pdf",
+   "fitxer": "documents/CV-2026-fbd33c.md",
+   "pagines": 11,
+   "paraules": 14929,
+   "sha256": "ac858d08f7831f6e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2026-c967fb",
+   "titol": "Ajuntament d'Olivella, personal funcionari",
+   "data": "2026-10-22",
+   "url": "https://cido.diba.cat/convenis_collectius/12747",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_03_20070330_DOGC_20070330_064_074.pdf",
+   "fitxer": "documents/CV-2026-c967fb.md",
+   "pagines": 11,
+   "paraules": 15030,
+   "sha256": "687a3cadab3201f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
