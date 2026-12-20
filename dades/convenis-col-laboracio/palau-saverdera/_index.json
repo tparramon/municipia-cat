@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 15,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 98,
+  "pagines": 110,
   "ocr": 1,
-  "pendents": 29
+  "pendents": 27
  },
- "pendents": 29,
+ "pendents": 27,
  "documents": [
   {
    "id": "CVL-2026-a5469e",
@@ -272,6 +272,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-aeb103",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Palau-saverdera i Humana  Fundación Pueblo para Pueblo, per al foment del reciclatge i el comportament sostenible.",
+   "data": "2022-07-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0795/2022_11_0795_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0795/2022_11_0795_0.pdf",
+   "fitxer": "documents/CVL-2022-aeb103.md",
+   "pagines": 6,
+   "paraules": 2132,
+   "sha256": "9af365116bff3800",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-8a8fa1",
+   "titol": "Conveni de col·laboració per a la realització del casal d'estiu entre l'Ajuntament de Palau-saverdera, l'Ajuntament de Pau i Ludis Lleure i Esport.",
+   "data": "2022-07-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1346/2022_11_1346_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1346/2022_11_1346_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "a60b39c14ddbcad5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

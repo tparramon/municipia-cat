@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
-  "amb_text": 7,
+  "total": 18,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 68,
+  "pagines": 81,
   "ocr": 4,
-  "pendents": 22
+  "pendents": 20
  },
- "pendents": 22,
+ "pendents": 20,
  "documents": [
   {
    "id": "CVL-2025-2f9b62",
@@ -329,6 +329,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-8c0734",
+   "titol": "Addenda al Conveni per a la delegació de competències per a la contractació del servei de redacció del Pla Director del servei municipal d'abastament d'aigua i de sol·licitud de subvenció per sufragar les despeses derivades de la redacció i actualització del Pla Director entre el Consell Comarcal del Pla de l'Estany i l'Ajuntament de Palol de Revardit.",
+   "data": "2023-05-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2478/2023_11_2478_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2478/2023_11_2478_0.pdf",
+   "fitxer": "documents/CVL-2023-8c0734.md",
+   "pagines": 2,
+   "paraules": 718,
+   "sha256": "53fc7e3dae8f6848",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-6c30c4",
+   "titol": "Conveni de cooperació per a la delegació de les facultats de prestació del servei de jardineria, manteniment d'espais verds, manteniment de recs i franges perimetrals contra incendis de l'Ajuntament de Palol de Revardit al Consell Comarcal del Pla de l'Estany.",
+   "data": "2023-05-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2451/2023_11_2451_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2451/2023_11_2451_0.pdf",
+   "fitxer": null,
+   "pagines": 14,
+   "paraules": 4508,
+   "sha256": "d0913ca243dca5dc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
    "motor": "3",
    "fitxa": null
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
+  "total": 19,
   "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 130,
+  "pagines": 137,
   "ocr": 0,
-  "pendents": 24
+  "pendents": 23
  },
- "pendents": 24,
+ "pendents": 23,
  "documents": [
   {
    "id": "CVL-2024-60a5ae",
@@ -367,6 +367,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-8beffc",
+   "titol": "Conveni d'encàrrec de gestió entre l'Ajuntament de Sant Pau de Segúries i el Consell Comarcal del Ripollès per a la prestació dels servei de confecció de nòmines i assessorament laboral.",
+   "data": "2020-10-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1324/2020_11_1324_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1324/2020_11_1324_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "bfa66478ebc47c08",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": null
   }

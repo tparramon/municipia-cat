@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 22,
-  "amb_text": 14,
+  "total": 26,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 124,
+  "pagines": 135,
   "ocr": 0,
-  "pendents": 102
+  "pendents": 98
  },
- "pendents": 102,
+ "pendents": 98,
  "documents": [
   {
    "id": "CF-2026-9bb69d",
@@ -428,6 +428,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19158010"
   },
   {
+   "id": "CF-2025-40fe0e",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 33)",
+   "data": "2025-02-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/33/20253301369.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/33/20253301369.pdf",
+   "fitxer": "documents/CF-2025-40fe0e.md",
+   "pagines": 5,
+   "paraules": 1522,
+   "sha256": "2d80f8780a5eb431",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19158010"
+  },
+  {
    "id": "CF-2025-92e14f",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 33)",
    "data": "2025-02-18",
@@ -445,6 +464,63 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/19158010"
+  },
+  {
+   "id": "CF-2024-9e8fb7",
+   "titol": "Calendari i padrons fiscals per a l'any 2023",
+   "data": "2024-02-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/40/20244001622.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/40/20244001622.pdf",
+   "fitxer": "documents/CF-2024-9e8fb7.md",
+   "pagines": 4,
+   "paraules": 1592,
+   "sha256": "db2e7104cb32ab2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15358528"
+  },
+  {
+   "id": "CF-2024-5b489b",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — 3 padrons fiscals (BOPL 8)",
+   "data": "2024-01-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/8/202480118.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/8/202480118.pdf",
+   "fitxer": "documents/CF-2024-5b489b.md",
+   "pagines": 1,
+   "paraules": 520,
+   "sha256": "1b1270a759d4863b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15358528"
+  },
+  {
+   "id": "CF-2023-2e1c3f",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa pel servei de recollida domiciliària de brossa urbana, 3r quadrimestre (BOPL 244)",
+   "data": "2023-12-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/244/2023244010587.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/244/2023244010587.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "e596c98b7131162a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15358528"
   }
  ]
 }

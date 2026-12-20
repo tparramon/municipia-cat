@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 1,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 4,
   "pagines": 1,
   "ocr": 0,
-  "pendents": 23
+  "pendents": 22
  },
- "pendents": 23,
+ "pendents": 22,
  "documents": [
   {
    "id": "RP-2026-9fe9cb",
@@ -280,6 +280,25 @@
    "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos (TA 0)",
    "data": "2024-06-03",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1716800000_471507&idens=1716800000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-98b77b",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2024-05-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1716800000_466707&idens=1716800000",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
