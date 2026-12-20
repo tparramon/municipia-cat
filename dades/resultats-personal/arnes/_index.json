@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 8,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 42,
+  "pagines": 54,
   "ocr": 0,
-  "pendents": 34
+  "pendents": 32
  },
- "pendents": 34,
+ "pendents": 32,
  "documents": [
   {
    "id": "RP-2024-862fc9",
@@ -276,6 +276,25 @@
    "fitxa": null
   },
   {
+   "id": "RP-2023-1bb92a",
+   "titol": "2 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2023-10-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231024&anyp=2023&num=09272&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231024&anyp=2023&num=09272&v=i",
+   "fitxer": "documents/RP-2023-1bb92a.md",
+   "pagines": 6,
+   "paraules": 1508,
+   "sha256": "5946635c62e07b2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12663864"
+  },
+  {
    "id": "RP-2023-55c81b",
    "titol": "1 plaça d'Operari de neteja de dependències municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
    "data": "2023-10-24",
@@ -293,6 +312,25 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12663870"
+  },
+  {
+   "id": "RP-2023-2b37b1",
+   "titol": "2 places d'Auxiliar administratiu — Modificació — Llista d'admesos i exclosos i data de la prova (BOPT 0)",
+   "data": "2023-10-16",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231016&anyp=2023&num=08960&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231016&anyp=2023&num=08960&v=i",
+   "fitxer": "documents/RP-2023-2b37b1.md",
+   "pagines": 6,
+   "paraules": 1508,
+   "sha256": "99cd14a043ae93f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12663864"
   }
  ]
 }
