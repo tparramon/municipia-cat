@@ -1,0 +1,845 @@
+{
+ "municipi": {
+  "ine": "17012",
+  "nom": "Avinyonet de Puigventós",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.avinyonetdepuigventos.cat",
+  "slug_portal": "avinyonetdepuigventos"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/avinyonetdepuigventos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "exercicis": [
+   2021,
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 13,
+  "publicacions": 23,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2021,
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2006-a2c375",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació inicial de modificació (BOPG 56)",
+   "data": "2006-03-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060321/BOPG_20060321_029_029.pdf&01219ffaa824afdd7d8e47cc5f26fe75c385c891a08d960c3c30be0447d25aeb",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_03_20060321_BOPG_20060321_029_029.pdf",
+   "fitxer": "documents/OF-2006-a2c375.md",
+   "pagines": 1,
+   "paraules": 510,
+   "sha256": "2388fa728d74269f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 56
+    }
+   }
+  },
+  {
+   "id": "OF-2006-36b899",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació inicial de modificació (BOPG 101)",
+   "data": "2006-05-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060526/BOPG_20060526_049_049.pdf&d1d8786c91ec3277cd27c536827ee177f730417a081ae4c42399694aa5c93b20",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_05_20060526_BOPG_20060526_049_049.pdf",
+   "fitxer": "documents/OF-2006-36b899.md",
+   "pagines": 1,
+   "paraules": 623,
+   "sha256": "04a1488bc378f46a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 101
+    }
+   }
+  },
+  {
+   "id": "OF-2006-bec92b",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (BOPG 104)",
+   "data": "2006-05-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060531/BOPG_20060531_016_016.pdf&3ccedf17ffb9070f325a559f9cf96dcba9e58c89c1b95d1817a3da9444c50dd0",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_05_20060531_BOPG_20060531_016_016.pdf",
+   "fitxer": "documents/OF-2006-bec92b.md",
+   "pagines": 1,
+   "paraules": 504,
+   "sha256": "42e23dedc9747110",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 104
+    }
+   }
+  },
+  {
+   "id": "OF-2006-d6429b",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació inicial de modificació (BOPG 158)",
+   "data": "2006-08-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060818/BOPG_20060818_059_059.pdf&a2eaf7993b07769d7864522cb146248ac217af1ce4bd8f5fa904428f4c5287ba",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_08_20060818_BOPG_20060818_059_059.pdf",
+   "fitxer": "documents/OF-2006-d6429b.md",
+   "pagines": 1,
+   "paraules": 783,
+   "sha256": "0a4949e1ca3be7d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 158
+    }
+   }
+  },
+  {
+   "id": "OF-2006-1b59b0",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (BOPG 166)",
+   "data": "2006-08-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060830/BOPG_20060830_006_006.pdf&81c35fe3baef90db5825b58f6d7f3f7398e060c966ad45196a85e1f5e78c84ec",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_08_20060830_BOPG_20060830_006_006.pdf",
+   "fitxer": "documents/OF-2006-1b59b0.md",
+   "pagines": 1,
+   "paraules": 973,
+   "sha256": "b61b8fc4b39ea0d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 166
+    }
+   }
+  },
+  {
+   "id": "OF-2006-50e60d",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (BOPG 192)",
+   "data": "2006-10-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/10/20061006/BOPG_20061006_011_011.pdf&44e64cece9683d7eba433784d59dcaa80c01c8f361628a2b45a2e0a54268e571",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_10_20061006_BOPG_20061006_011_011.pdf",
+   "fitxer": "documents/OF-2006-50e60d.md",
+   "pagines": 1,
+   "paraules": 1021,
+   "sha256": "64c0be68b4983d98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 192
+    }
+   }
+  },
+  {
+   "id": "OF-2007-ad4501",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació inicial de modificació (BOPG 85)",
+   "data": "2007-04-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070430/BOPG_20070430_019_019.pdf&bef3fce5c2d14788c3b38ad14c1152a7b3faf4eb0f94660713b70a09e22e3356",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2007_04_20070430_BOPG_20070430_019_019.pdf",
+   "fitxer": "documents/OF-2007-ad4501.md",
+   "pagines": 1,
+   "paraules": 937,
+   "sha256": "c5569dad38cef5dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 85
+    }
+   }
+  },
+  {
+   "id": "OF-2007-4155d1",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació inicial de modificació (DOGC 4874)",
+   "data": "2007-05-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070502/DOGC_20070502_038_038.pdf&f721219e45416ed50e939347f207b5ab2e1f7c5f41e0206eb84e0ef54e71fad2",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_05_20070502_DOGC_20070502_038_038.pdf",
+   "fitxer": "documents/OF-2007-4155d1.md",
+   "pagines": 1,
+   "paraules": 1175,
+   "sha256": "56eb6258a91faf21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 4874
+    }
+   }
+  },
+  {
+   "id": "OF-2007-dafc9f",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (BOPG 127)",
+   "data": "2007-06-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070627/BOPG_20070627_042_042.pdf&78235659aa6e471a1a5684ecf42ea210b30778ceb95e0799ea03bfee8f2abbe5",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2007_06_20070627_BOPG_20070627_042_042.pdf",
+   "fitxer": "documents/OF-2007-dafc9f.md",
+   "pagines": 1,
+   "paraules": 527,
+   "sha256": "803d6d0e3bbef171",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 127
+    }
+   }
+  },
+  {
+   "id": "OF-2007-cde44f",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (DOGC 4913)",
+   "data": "2007-06-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070627/DOGC_20070627_041_042.pdf&d62d5b3b2bc6b6875beca2f8a7e5990714eadc76763e61aaa932a2d2316f0235",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_06_20070627_DOGC_20070627_041_042.pdf",
+   "fitxer": "documents/OF-2007-cde44f.md",
+   "pagines": 2,
+   "paraules": 2031,
+   "sha256": "f725e692f4e69a11",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 4913
+    }
+   }
+  },
+  {
+   "id": "OF-2008-b84c89",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació inicial de modificació (BOPG 103)",
+   "data": "2008-05-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080528/BOPG_20080528_030_030.pdf&ea52f6151b5ec58049f67555fd2ac7aa953190917d8c4a2dcc978279f0e02458",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2008_05_20080528_BOPG_20080528_030_030.pdf",
+   "fitxer": "documents/OF-2008-b84c89.md",
+   "pagines": 1,
+   "paraules": 964,
+   "sha256": "9b592bc340edb42a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 103
+    }
+   }
+  },
+  {
+   "id": "OF-2008-6134f3",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (BOPG 138)",
+   "data": "2008-07-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/07/20080717/BOPG_20080717_008_008.pdf&73933defc0fcb2dd19b4a71cd2a95fa44e336856d96fa1b1a4aeb2eadd69f680",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2008_07_20080717_BOPG_20080717_008_008.pdf",
+   "fitxer": "documents/OF-2008-6134f3.md",
+   "pagines": 1,
+   "paraules": 938,
+   "sha256": "80baf75e47f5e7dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259054",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 138
+    }
+   }
+  },
+  {
+   "id": "OF-2020-4316ae",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació inicial de modificació (BOPG 220)",
+   "data": "2020-11-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/220/202022008250.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/220/202022008250.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/220/202022008250.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 220
+    }
+   }
+  },
+  {
+   "id": "OF-2021-2f8a36",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació — Epígraf 1, utilitzacions privatives i aprofitament especial (BOPG 83)",
+   "data": "2021-05-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/83/20218303439.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/83/20218303439.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/83/20218303439.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Epígraf 1, utilitzacions privatives i aprofitament especial",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 83
+    }
+   }
+  },
+  {
+   "id": "OF-2024-407fe5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa del servei de recollida d'escombraries (BOPG 215)",
+   "data": "2024-11-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/215/202421509847.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/215/202421509847.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/215/202421509847.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 215
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f0be46",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa de recollida de residus - Article 6 (BOPG 249)",
+   "data": "2024-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011655.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011655.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011655.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa de recollida de residus — Article 6",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e4dbe1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost de béns immobles (BOPG 213)",
+   "data": "2025-11-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010202.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010202.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010202.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9ea1b6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost de béns immobles (BOPG 245)",
+   "data": "2025-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011943.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011943.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011943.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost de béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-70c1e0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost de béns immobles / Article 11 (BOPG 181)",
+   "data": "2026-09-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108045.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108045.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108045.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de béns immobles / Article 11",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 181
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eaebad",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxes i preus públics / Epígraf 3r (BOPG 181)",
+   "data": "2026-09-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108046.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108046.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108046.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxes i preus públics / Epígraf 3r",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 181
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4db386",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost de béns immobles / Article 11 (BOPG 214)",
+   "data": "2026-11-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409700.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409700.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409700.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost de béns immobles / Article 11",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f10501",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost de construccions, instal·lacions i obres / Article 4 (BOPG 219)",
+   "data": "2026-11-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909727.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909727.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909727.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de construccions, instal·lacions i obres / Article 4",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 219
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c6cfe5",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Preu públics per l'assistència al casal municipal d'estiu (BOPG 219)",
+   "data": "2026-11-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909674.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909674.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909674.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públics per l'assistència al casal municipal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 219
+    }
+   }
+  }
+ ]
+}
