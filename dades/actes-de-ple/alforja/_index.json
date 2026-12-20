@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 994,
+  "pagines": 1118,
   "ocr": 0,
-  "pendents": 154
+  "pendents": 153
  },
- "pendents": 154,
+ "pendents": 153,
  "documents": [
   {
    "id": "AP-2026-583e42",
@@ -215,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 57,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2026-34370c",
+   "titol": "Acta del Ple extraordinària del 25 de febrer de 2026",
+   "data": "2026-02-25",
+   "url": "https://media.seu-e.cat/acteca/4300940003/2026/c1e9afe5-3a54-4095-b472-b2ee908c9c1e/ACTA%20PLE%202%202026%20DE%2025%20DE%20FEBRER%20(EXTRAORDINARI).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4300940003/2026/c1e9afe5-3a54-4095-b472-b2ee908c9c1e/ACTA%20PLE%202%202026%20DE%2025%20DE%20FEBRER%20(EXTRAORDINARI).pdf",
+   "fitxer": null,
+   "pagines": 133,
+   "paraules": 37744,
+   "sha256": "52c60317302700f1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 124,
    "motor": "3",
    "fitxa": null
   }
