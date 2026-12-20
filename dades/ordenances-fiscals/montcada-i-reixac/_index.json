@@ -1,0 +1,535 @@
+{
+ "municipi": {
+  "ine": "08125",
+  "nom": "Montcada i Reixac",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.montcada.cat",
+  "slug_portal": "montcadaireixac"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/montcadaireixac/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 101,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-69028a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-25",
+   "url": "http://bop.diba.cat/anunci/3689299",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689299",
+   "fitxer": "documents/OF-2024-69028a.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "6e41630434bf898e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4de13b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3714134",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714134",
+   "fitxer": "documents/OF-2024-4de13b.md",
+   "pagines": 256,
+   "paraules": 14155,
+   "sha256": "fd691cec7084d36b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (256 pàgines). S'ha transcrit el que fa referència a Montcada i Reixac (pàg. 1–2, 82–83, 110–111, 133–134, 147–148, 172–175, 183–184, 196–197, 214–215, 221–224, 233–234, 241–242, 255–256); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 82–83, 110–111, 133–134, 147–148, 172–175, 183–184, 196–197, 214–215, 221–224, 233–234, 241–242, 255–256",
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-acffc5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 20, taxa per l'ocupació de terrenys d'ús públic amb taules i cadires, tendals, tribunes i elements anàlegs annexes a establiments, amb finalitat lucrativa i OF núm. 21, taxa per parades, barraques, casetes de venda, instal·lacions per a espectacles o atraccions, situats en terrenys d'ús públic, indústries del carrer i activitats ambulants, instal·lació d'aparells automàtics, rodatge cinematogràfic, i pràctiques d'autoescoles (BOPB 0)",
+   "data": "2025-02-28",
+   "url": "http://bop.diba.cat/anunci/3738676",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3738676",
+   "fitxer": "documents/OF-2025-acffc5.md",
+   "pagines": 1,
+   "paraules": 439,
+   "sha256": "0323691b5360db10",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES",
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-TAULES": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per l'ocupació de terrenys d'ús públic amb taules i cadires, tendals, tribunes i elements anàlegs annexes a establiments, amb finalitat lucrativa i OF núm. 21, taxa per parades, barraques, casetes de venda, instal·lacions per a espectacles o atraccions, situats en terrenys d'ús públ",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2e76f1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a llicència o comunicació (BOPB 0)",
+   "data": "2025-04-03",
+   "url": "http://bop.diba.cat/anunci/3752006",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3752006",
+   "fitxer": "documents/OF-2025-2e76f1.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "9b4cdb5ae6183903",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a llicència o comunicació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-401e45",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 15, taxa per utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPB 0)",
+   "data": "2025-04-03",
+   "url": "http://bop.diba.cat/anunci/3752012",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3752012",
+   "fitxer": "documents/OF-2025-401e45.md",
+   "pagines": 1,
+   "paraules": 251,
+   "sha256": "f03ee8610d247bf5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c22bc6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 20, taxa per l'ocupació de terrenys d'ús públic amb taules i cadires, tendals, tribunes i elements anàlegs annexes a establiments, amb finalitat lucrativa i OF núm. 21, taxa per parades, barraques, casetes de venda, instal·lacions per a espectacles o atraccions, situats en terrenys d'ús públic, indústries del carrer i activitats ambulants, instal·lació d'aparells automàtics, rodatge cinematogràfic, i pràctiques d'autoescoles (BOPB 0)",
+   "data": "2025-04-25",
+   "url": "http://bop.diba.cat/anunci/3761681",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3761681",
+   "fitxer": "documents/OF-2025-c22bc6.md",
+   "pagines": 9,
+   "paraules": 4324,
+   "sha256": "08f8f5e46b1c7138",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES",
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-TAULES": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per l'ocupació de terrenys d'ús públic amb taules i cadires, tendals, tribunes i elements anàlegs annexes a establiments, amb finalitat lucrativa i OF núm. 21, taxa per parades, barraques, casetes de venda, instal·lacions per a espectacles o atraccions, situats en terrenys d'ús públ",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c8f405",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a llicència o comunicació (BOPB 0)",
+   "data": "2025-06-10",
+   "url": "http://bop.diba.cat/anunci/3780438",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780438",
+   "fitxer": "documents/OF-2025-c8f405.md",
+   "pagines": 10,
+   "paraules": 3995,
+   "sha256": "43c5dcf06724829f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a llicència o comunicació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cea352",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 15, taxa per utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPB 0)",
+   "data": "2025-06-11",
+   "url": "http://bop.diba.cat/anunci/3780759",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780759",
+   "fitxer": "documents/OF-2025-cea352.md",
+   "pagines": 7,
+   "paraules": 2977,
+   "sha256": "1377d04d360d60a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c99792",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a llicència o comunicació (BOPB 0)",
+   "data": "2025-06-11",
+   "url": "http://bop.diba.cat/anunci/3780757",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780757",
+   "fitxer": "documents/OF-2025-c99792.md",
+   "pagines": 8,
+   "paraules": 3956,
+   "sha256": "274ac66e7ae5fee6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304992",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 9, taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a llicència o comunicació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6e0ed0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 7 ordenances fiscals sobre impostos, 18 sobre taxes, 8 sobre preus públics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-27",
+   "url": "http://bop.diba.cat/anunci/3842223",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3842223",
+   "fitxer": "documents/OF-2025-6e0ed0.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "45ccae44711c8f02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20499313",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "7 ordenances fiscals sobre impostos, 18 sobre taxes, 8 sobre preus públics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4316a6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 7 ordenances fiscals sobre impostos, 18 sobre taxes, 8 sobre preus públics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3878494",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878494",
+   "fitxer": "documents/OF-2025-4316a6.md",
+   "pagines": 261,
+   "paraules": 13698,
+   "sha256": "80893f4ed290330f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (261 pàgines). S'ha transcrit el que fa referència a Montcada i Reixac (pàg. 1–2, 82–83, 111–112, 137–138, 154–155, 180–182, 189–190, 204–205, 217–220, 225–227, 237–238, 243–247); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 82–83, 111–112, 137–138, 154–155, 180–182, 189–190, 204–205, 217–220, 225–227, 237–238, 243–247",
+   "pagines_text": 31,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20499313",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "7 ordenances fiscals sobre impostos, 18 sobre taxes, 8 sobre preus públics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ec34b4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial (BOPB 0)",
+   "data": "2026-10-13",
+   "url": "http://bop.diba.cat/anunci/4000334",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4000334",
+   "fitxer": "documents/OF-2026-ec34b4.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "522d7b24e8799d06",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315528",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
