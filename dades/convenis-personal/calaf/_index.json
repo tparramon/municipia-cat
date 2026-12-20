@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "08031",
+  "nom": "Calaf",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.calaf.cat",
+  "slug_portal": "calaf"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/calaf/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-b149df",
+   "titol": "Ajuntament de Calaf, empleats públics",
+   "data": "2023-08-23",
+   "url": "https://cido.diba.cat/convenis_collectius/15943884",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2007-af6697",
+   "titol": "Ajuntament de Calaf, personal laboral",
+   "data": "2007-08-13",
+   "url": "https://cido.diba.cat/convenis_collectius/13153",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

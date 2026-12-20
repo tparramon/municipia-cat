@@ -1,0 +1,219 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a5bed6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17083"
+titol: "JGL 22/06/2020"
+url: "https://seu-e.cat/documents/7738142/10217312/JGL22062020.pdf/25c2061b-c180-4030-aaf6-4513f2e1fe97"
+data: "2020-06-22"
+pdf: "https://seu-e.cat/documents/7738142/10217312/JGL22062020.pdf/25c2061b-c180-4030-aaf6-4513f2e1fe97"
+pagines: 30
+paraules: 2108
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 1 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 2 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 3 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 4 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 5 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 6 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 6 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 7 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 7 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 8 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 9 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 10 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 10 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 11 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 12 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 13 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 13 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 14 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 14 de 30
+
+<!-- pàgina 15 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 15 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 16 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 16 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 17 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 18 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 19 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 20 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 21 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 21 de 30 
+
+ÒRGAN 
+
+SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 22 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 22 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 23 -->
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 23 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 24 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 24 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 25 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 25 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 26 -->
+
+ÒRGAN 
+
+REFERÈNCIA 1470-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 26 de 30 
+
+SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 27 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 27 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 28 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 28 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+
+<!-- pàgina 29 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 29 de 30
+
+<!-- pàgina 30 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 31bead00-f5e7-47f0-a55a-69018f54289d Origen: Administració Identificador document original: ES_L01081000_2020_8582273 Data d'impressió: 10/07/2020 13:03:55 Pàgina 30 de 30 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1470-000002-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 30/06/2020 08:55 2.- NIL PAPIOL CHAMPAGNE - DNI 41577195A (SIG) (Alcalde), 30/06/2020 09:32
+

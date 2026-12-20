@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "17137",
+  "nom": "Porqueres",
+  "comarca": "Pla de l'Estany",
+  "provincia": "Girona",
+  "web": "http://www.porqueres.cat",
+  "slug_portal": "porqueres"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/porqueres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2023-cbed96",
+   "titol": "Ajuntament de Porqueres, empleats públics",
+   "data": "2023-01-02",
+   "url": "https://cido.diba.cat/convenis_collectius/14548569",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/14548569 (https://ssl4.ddgi.cat/bopV1/pdf/2023/1/20231011879.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

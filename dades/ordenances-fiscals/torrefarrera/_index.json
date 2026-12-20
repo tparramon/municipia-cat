@@ -1,0 +1,115 @@
+{
+ "municipi": {
+  "ine": "25228",
+  "nom": "Torrefarrera",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.torrefarrera.cat",
+  "slug_portal": "torrefarrera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torrefarrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2025
+  ],
+  "pagines": 3,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-fc3aa2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 10, taxa pel servei de recollida d'escombraries (BOPL 216)",
+   "data": "2024-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609157.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609157.pdf",
+   "fitxer": "documents/OF-2024-fc3aa2.md",
+   "pagines": 1,
+   "paraules": 238,
+   "sha256": "947828504405b475",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8e04d9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 10, taxa pel servei de recollida d'escombraries (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010980.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010980.pdf",
+   "fitxer": "documents/OF-2024-8e04d9.md",
+   "pagines": 2,
+   "paraules": 773,
+   "sha256": "d45c9c1298551da8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375656",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
+  }
+ ]
+}

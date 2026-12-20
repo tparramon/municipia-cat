@@ -1,0 +1,68 @@
+{
+ "municipi": {
+  "ine": "25228",
+  "nom": "Torrefarrera",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.torrefarrera.cat",
+  "slug_portal": "torrefarrera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/torrefarrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-2001-ae1529",
+   "titol": "Estatuts d'Obres i Equipaments Torrefarrera, SL",
+   "data": "2001-11-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/11/20011117/BOPL_20011117_032_034.pdf&dc12ffa4ab0500894564615f386b9259e3b62ac069809db82c4d76c5104af922",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2001_11_20011117_BOPL_20011117_032_034.pdf",
+   "fitxer": "documents/ET-2001-ae1529.md",
+   "pagines": 3,
+   "paraules": 3485,
+   "sha256": "8bb7138c37e27678",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/26409"
+  },
+  {
+   "id": "ET-2001-652bb2",
+   "titol": "Estatuts d'Obres i Equipaments Torrefarrera, SL — Aprovació inicial i creació d'un ens (DOGC 3512)",
+   "data": "2001-11-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/11/20011113/DOGC_20011113_054_054.pdf&8ad64d4cbf2584c17cd4e7666fe2fda94497cbae2914adf98aa441c9379f772d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_11_20011113_DOGC_20011113_054_054.pdf",
+   "fitxer": "documents/ET-2001-652bb2.md",
+   "pagines": 1,
+   "paraules": 1129,
+   "sha256": "cd2e3765e80f0236",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/26409"
+  }
+ ]
+}

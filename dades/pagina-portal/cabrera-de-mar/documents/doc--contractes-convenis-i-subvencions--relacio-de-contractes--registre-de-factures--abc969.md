@@ -1,0 +1,636 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--abc969"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08029"
+titol: "33. Relació de despeses del 14 al 18 de maig de 2018"
+url: "https://seu-e.cat/documents/3343497/9199979/33.+Relaci%C3%B3+de+despeses+del+14+al+18+de+maig+de+2018/87f4fa14-2330-4a89-8293-b993b8e123db"
+data: "2018"
+pdf: "https://seu-e.cat/documents/3343497/9199979/33.+Relaci%C3%B3+de+despeses+del+14+al+18+de+maig+de+2018/87f4fa14-2330-4a89-8293-b993b8e123db"
+pagines: 12
+paraules: 2721
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Unitat Administrativa
+Ajuntament de Referència: CRG
+
+Cabrera de Mar
+
+e —2018/394 Aprovar la relació de despeses del 14 al 18 de maig de 2018
+
+Identificació de l'expedient
+
+Expedient 2018/628 relatiu Aprovació de despeses del 14 al 18 de maig de 2018.
+
+Fets
+
+1. S'ha confeccionat relació de despeses per autoritzar, disposar, reconèixer l'obligació i ordenar el pagament
+per import total de 370.768,41 euros.
+
+2. L'alcalde és l'òrgan competent per aquesta aprovació d'acord amb l'article 53.1 g del Decret Legislatiu
+2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei Municipal i de Règim local de Catalunya, els
+articles 60.1 i 62 del Reial Decret 500/1990 de 20 d'abril i la resolució d'alcaldia de data 25 d'abril de 2017.
+
+De conformitat amb l'article 175 del Reial Decret 2586/1986, de 28 de novembre, pel què s'aprova el
+Reglament d'organització, funcionament i règim jurídic de les entitats locals, es proposa a l'alcalde l'adopció
+
+de la resolució seguent per tant, resolc:
+
+1. Aprovar l'autorització, disposició, reconeixement de l'obligació i ordenació del pagament de les factures
+que han seguit el procediment del circuit de la despesa establert.
+
+APLICAC. DESCOMP.
+Núm. Cognoms i nom o raó
+Entrada Social Núm. doc. j Org. Prog. Econ. Euros
+Data Conceptes
+registre Text explicatiu . Data doc. RC,A,D descompte Euros
+CERRAJEROS GP
+F/2018/1369 l B66739806 SEGURIDAD S.L 000237 54,45
+SERVICIO ASISTENCIA
+15/05/2018. J CARRER GERMA FRANCISCO.
+MATARO.
+SPE / 2310 227990 30,00
+VEGA BATISTE
+F/2018/1299 l 34733666D XAVIER MANUEL 275 30,00
+catering el castellet 11/05/18. 3
+11/05/2018 Í persones
+SAN / 3120 227990 408,00
+F/2018/1212 Í F08828493 LA PAU SCCL Berep. 408,00
+COBERTURA SANITÀRIA EL 19
+D'ABRIL DE 2018 AMB MOTIU
+08/05/2018. j DE LA PUJADA DE LA GENT
+GRAN A BURRIAC CELEBRAT A
+LA PLAÇA DE LA FÀB
+SPE / 2310 227990 685,90
+
+<!-- pàgina 2 -->
+
+Ajuntament de
+
+
+Referència: CRG
+
+TELEVIDA SERVICIO
+F/2018/1281 ( B80925977 SOCIOSANITARIOS, FC-027570 685,90
+S.L.
+SERVEI DE TELEASSISTENCIA
+DOMICILIARIA ( SERVEI DE
+11/05/2018) TELEASSISTENCIA
+DOMICILIARIA )
+SPE / 2310 227990 100,00
+VEGA BATISTE
+F/2018/1244 l 34733666D XAVIER MANUEL 274 100,00
+08/05/2018 / catering castellet 8/05/18 10 pax
+CUL / 3340 226090 300,00
+MIQUEL FAGEDA
+F/2018/1265 j 43628090B GUIFRÉ 2018/3029 300,00
+GUANYADOR PREMI LITERARI
+10/08/2018 Í ANTON ISERN 2018
+FES / 3380 227990 150,00
+CARBONELL
+F/2018/1266 J 39402417J PUIGVENTOS ARNAU 2018/3276 150,00
+PREMI EN LA CATEGORIA
+10/05/2018 CERTAMEN LITERATURA
+ANTON ISERN 2018
+OPS / 1532 619120 163,35
+F/2018/1383 l B60670809 UNICAL GRAPHIC,S.L. I 18/317 163,35
+Urbanització de l'avinguda Pare
+07/05/2018 J Jaume Català (davant
+ajuntament)
+OPS / 1532 619120 6.548,22
+CONSTRUCCIONS
+F/2018/1170 l B60718202 TEIXIDO FLAMERICH 1989 6.548,22
+SL
+Treballs Av. Pare Jaume Català,
+Or0S/2018 Pi Ajuntament i La Riera
+SOS / 1720 227990 257,51
+FOTOGRABADOS
+F/2018/1381 l A08842577 IGUAL, S.A. B/5927 257,51
+VINILS TRITURADORA
+16/05/2018 ALB55734
+OPS / 1710 210000 1.045,22
+MADUENO BAENA
+F/2018/1300 J 38863637P PEDRO 20 1.045,22
+
+<!-- pàgina 3 -->
+
+Referència: CRG
+
+11/05/2018
+
+Factura corresponent al mes de
+desembre 2017. — Servei de
+manteniment al jardí i parterres de
+Sta Margarida, de Cabrer
+
+OPS / 1710 210000
+
+1.947,00
+
+F/2018/1301
+
+38863637P
+
+MADUENO BAENA
+PEDRO
+
+21
+
+1.947,00
+
+11/05/2018
+
+Factura corresponent al mes de
+gener 2018 Servei de
+manteniment al jardí i parterres de
+Sta Margarida, de Cab
+
+OPS / 1710 210000
+
+1.947,00
+
+F/2018/1302
+
+38863637P
+
+MADUENO BAENA
+PEDRO
+
+22
+
+1.947,00
+
+11/05/2018
+
+Factura corresponent al mes de
+febrer 2018 Servei de
+manteniment al jardí i parterres de
+Sta Margarida, de Ca
+
+OPS / 1710 210000
+
+1.947,00
+
+F/2018/1303
+
+38863637P
+
+MADUENO BAENA
+PEDRO
+
+23
+
+1.947,00
+
+11/05/2018
+
+Factura corresponent al mes de
+març 2018 Servei de
+manteniment al jardí i parterres de
+Sta Margarida, de Cabr
+
+OPS / 1710 210000
+
+1.947,00
+
+F/2018/1304
+
+38863637P
+
+MADUENO BAENA
+PEDRO
+
+24
+
+1.947,00
+
+11/05/2018
+
+Factura corresponent al mes de
+abril 2018 Servei de
+manteniment al jardí i parterres de
+Sta Margarida, de Cab
+
+SOS / 1720 227990
+
+254,10
+
+F/2018/1360
+
+A08842577
+
+FOTOGRABADOS
+IGUAL, S.A.
+
+B/5923
+
+254,10
+
+14/05/2018
+
+ROLLS UPS TRASTOS 1
+FRACCIO VERDA
+
+SOS / 1720 227990
+
+423,50
+
+F/2018/1371
+
+B60999562
+
+ELS AVIS DE LA
+FUSTA, S.L.
+
+2018/015
+
+423,50
+
+<!-- pàgina 4 -->
+
+Referència: CRG
+
+Actuacions d'urgència als camins
+(Cabrils i Can Segarra) després
+49/0512015 de les pluges de la primera
+quinzena d'abril.
+OPS / 1710 210000 15.245,44
+FEDERACIÓ DE LES
+F/2018/1285 J G61995684 ADF DEL MARESME 47 15.245,44
+1 SERVEI DE MANTENIMENT
+DE L'ARBRAT VIARI. TREBALLS
+11/05/2018 DE PODA I RECOLLIDA 1
+TRACTAMENT IN SITU DE
+RESTES VEGETALS. 2on tra
+SOS / 1720 227990 289,71
+FOTOGRABADOS
+F/2018/1382 ( A08842577 IGUAL, S.A. b/5885 289,71
+ADHESIU 112 NEGRE
+16/05/2018) TROQUELATS. ALB 55609 I
+55610
+PRO / 1710 210000 620,73
+MADUENO BAENA
+F/2018/1297 j 38863637P PEDRO 54 620,73
+11/05/2018 /j Plantes per viles florides
+OPS / 1710 210000 525,47
+MADUENO BAENA
+F/2018/1295 ( 38863637P PEDRO 539 525,47
+11/05/2018. / Material reg plaça la industria
+OPS / 1710 210000 619,10
+MADUENO BAENA
+F/2018/1294 ( 38863637P PEDRO 538 619,10
+Plantes i material reg zona
+11/05/2018 cementiri
+OPS / 1710 210000 883,89
+MADUENO BAENA
+F/2018/1296 i 38863637P PEDRO 540 883,89
+Muntatge tanca i arrenjament
+11/05/2018 jardineres Pare Jaume Català
+OPS / 1710 210000 52,76
+F/2018/1188 l 859776658 ARRIAS CENTER, 5276
+REF. VILA FLORIDA / TIERRA
+universal SOL /
+08/05/2018.) OSTEOSPERMUM ectlonis C-1L
+/ POLYGALA myrtifolia C-15L
+
+<!-- pàgina 5 -->
+
+Referència: CRG
+
+FES l 3380 227990 363,00
+MUSICS DE GIRONA,
+F/2018/1140 J F17459991 STAT. COOP. C LTDA, l 4303088 363,00
+IMPORT DE L'ACTUACIÓ
+REALITZADA PER AITOR
+30/04/2018 FRANCH EL DIA 28 D'ABRIL DE
+2018.
+CUL Í 3321 220010 745,62
+F/2018/1374 l B66550294 DORIA LLIBRES SL 59/1 745,62
+15/05/2018. J DORIA LLIBRES. ALBARA 10
+FES / 3380 227990 453,75 20003 56,25
+ELOI ROMANÀ
+F/2018/1380 l 38873656E MUNIESA 2018-010 453,75
+Base
+Imponible: 375,00
+bal 15,00
+Descuento: :
+REPAS GEGANT. SUBJECCIO
+16/05/2018. Í LLBRE.
+OPS / 9200 212000 507,68
+PROSEGUR ALARMAS
+F/2018/1283 ( B87222006 ESPANA S.L 507,68
+SERVICIOS PRESTADOS
+SEGÚN CONTRATO -
+CONEXION A CENTRAL DE
+11/05/2018 ALARMAS: Lugar de
+Instalación: AV BURRIAC 33
+COLEGIO 8 AV
+h SIN Í 9200 203000 39,81
+F/2018/1273 l A85127629 GRENRE RENT, S.A. 39,81
+10/05/2018. Í Lloguer maig 134003607
+SIN Í 9200 203000 39,81
+F/2018/1272 l A85127629 GRENRE RENT, S.A. 39,81
+10/05/2018 / lloguer maig 134006288 :
+SIN l 9200 203000 39,81
+F/2018/1275 l A85127629 GRENRE RENT, S.A. 39,81
+10/05/2018 J Lloguer maig 134007207
+SIN l 9200 203000 39,81
+F/2018/1276 l A85127629 GRENRE RENT, S.A. 39,81
+10/05/2018. I Lloguer maig 134007636
+SIN l 9200 203000 39,81
+F/2018/1274 l A85127629 GRENHE RENT, S.A. 39,81
+
+<!-- pàgina 6 -->
+
+Ajuntament de Referència: CRG
+
+
+10/05/2018. 1 Lloguer maig 134003764
+ALC Í 9200 226040 607,70
+GABINET PELL 8
+F/2018/1278 l B63145569 peca EET B4937 607,70
+10/05/2018 J Rebut salaris abril
+SIN 1710 203000 266,81
+GERMANS HOMS
+LLOGUER DE
+F/2018/1216 Í B65258188 ae rigsa, — l'S200ss 266,81
+S.L.
+CASETA SANIT 2.35x6(6 TAZAS)
+08/05/2018 N-4 / Suplemento de cobertura
+FES Í 3380 227990 202,29
+Emit-1
+F/2018/1187 l B63596100 OFFICE MATARO, S.L. Í sego 202,29
+DPTO.DE FESTES - CAN
+MARTINET / SAFATA
+POLIPROPILE 460x305x175 /
+08/05/2018. / DESCOMPTE 10 / SAFATA
+POLIPROPILE 460x305:175 /
+DESCOM
+FES Í 3380 227990 100,00
+F/2018/1267 Í 39400493R DS PAGET 2018/3273 100,00
+3ER PREMI DE GRUP O
+10/05/2018. Í COMPARÇA CARNESTOLTES
+2018
+PRO Í 4320 227990 90,75
+F/2018/1284 l B65171175 MAGIC PHIL GOOD, SL l 291/2018 90,75
+11/05/2018. Í SERVEI PUNT INFORMACIÓ .
+FES Í 3380 227990 858,00
+ROSA COROMINAS
+F/2018/1268 l 38796821F car 2830 858,00
+MENU ESPECIAL. 120UDS..
+10/05/2018.) CATERING ROSER.
+FES Í 3380 227990 99,97
+F/2018/1256 l A08623928 ROTECNOMIGUAL 99,97
+09/05/2018. Í MATERIAL CORREFOCS R
+F/2018/1257 l A08623928 DROTECNICAIGUAL, 301,46
+09/05/2018. Í MATERIAL CORREFOCS B
+FES Í 3380 227990 163,35
+
+<!-- pàgina 7 -->
+
+Referència: CRG
+
+F/2018/1291 l 36971882A ANNA RIBOT URBITA T3-105 163,35
+arts, jocs i fantasies medievals.
+11/05/2018 ANNA RIBOT.
+PRO / 4320 625020 68,06
+F/2018/1149 Í 863596100 OFFICE MATARO, S.L. Í Emtgo 68.06
+CINTA DOBLE CARA PLICO
+02/05/2018 ( 30mm / PERCHERO METALICO
+RODES EXTE
+FES /J 3380 623008 308,00
+GARRIDO RAMOS :
+F/2018/1359 ( 47812032T DANIEL (Creaciones 2018005 308,00
+Tallaferro)
+14/05/2018 J Millora geganta.
+FES / 3380 623008 198,00
+GARRIDO RAMOS
+F/2018/1357 j 47812032T DANIEL (Creaciones 2018008 198,00
+Tallaferro)
+REPARACIO
+14/05/2018 l ROSEGAESCROTS DE
+CABRERA.
+FES / 3380 623008 495,00
+GARRIDO RAMOS
+F/2018/1358 J 47812032T DANIEL (Creaciones 2018007 495,00
+Tallaferro)
+14/05/2018. / Millora rosegaescrots-
+FES / 3380 227990 330,33
+COPISTERIA PRIMS
+F/2018/1270 ( B63958367 QUER, S.L. G04881 330,33
+10/05/2018 / Fiyers "Vull rebre info. municipal"
+CUL / 3321 227990 121,00 20003 15,00
+F/2018/1355 J 38089143Q PUJADAS CID MERCE / 16 121,00
+Base
+Imponible: 199,00
+So
+Descuento: 15.00
+Dinamització xarxes socials
+19/05/2018 1 Biblioteca llturo abri
+CUL 3321 227990 683,55 20003 102,53
+F/2018/1365 ( 40523588A SALA ISERN ANTONI 2018 13 683,55
+Base
+Imponible: 683,55
+fo
+Descuento: 1500
+grups de lectura, num.operació
+19/05/2018 l 200180000504
+CUL / 3340 226090 262,50
+F/2018/1171 l B65271744 ISNASIPASTISSER — / 090748 262,50
+
+<!-- pàgina 8 -->
+
+Referència: CRG
+
+Bosses de carmels (cultura Ignasi
+07/08/2018 Í Postesen
+CUL Í 3340 226090 7587
+AGRICOLA DE
+F/2018/1214 Í F60436573 CABRERA DE MAR, — 1655459 75,87
+SCCL.
+PORTELL CAVA BRUT NATURE.
+08/05/2018. 1 CAVA PREMI LITERARI
+CUL Í 3340 226090 109,44
+SINTELEC
+F/2018/1076 Í B61161022 Mracica St. 1989 109,44
+EBOOR BILLOM 67 EINA Eo3T
+4GB TÀCTIL (SN/E03T1700533-
+20/04/2018 1 1097849) / TASAS COMPRA
+MATERIAL INFORMATICO
+SOS Í 1623 227001) —/9.129,84
+CONSORCI
+F/2018/1362 Í P5812001E TRACTAMENT DE 1471148 9.129,84
+RESIDUS SOLIDS
+RESTA. CABRERA DE MAR.
+14/05/2018. I RES GE Pat
+SOS l 1623 227001). —/3.426,49
+CONSORCI RERES
+F/2018/1364 Í P5812001E TRACTAMENT DE — 3.426,49
+RESIDUS SOLIDS
+REBUIG. CABRERA DE MAR.
+14/05/2018 Í RARÇ 2018
+SOS l 1623 227001 204,62
+CONSORCI
+F/2018/1363 Í P5812001E TRACTAMENT DE 1511152 204,62
+RESIDUS SOLIDS
+VIDRE. CABRERA DE MAR.
+14/05/2018 Í MARÇ 2013
+OPS Í 1710 210000 440,00
+F/2018/1277 Í 39418603F HERNANDEZ LLINES (4 440,00
+ENRIC
+10/05/2018. I Treballs jardineria febrer
+SOS Í 1720 227990. — 1.886,39
+ALEMANY FITO
+F/2018/1055 Í B60143187 ee ter 180451 1.886,39
+
+<!-- pàgina 9 -->
+
+Referència: CRG
+
+Tractament destiu /
+COMMENTÍPres. n. 2812017-
+19/04/2018. ( 2822017 / COMMENTI13/04/2018
+1À2Às tract. 2018 /
+COMMENTIPI. Nova / COMMENT
+ALC Í 9200 226040 1.411,67
+PEREZ LOPEZ
+F/2018/1153 l B62732227 ABOGADOS 51 1.411,67
+ASOCIADOS SLP
+Minuta d'honoraris per a la
+realització de servei
+02/05/2018 / d'assessorament jurídic per a
+l'Administració municipal de
+l'Ajuntamen
+CUL / 3340 226090 12,00
+F/2018/1293 Í B65271744 IQUSIPASTISSER — Liotouams 12.00
+MINICROISSANTS SALATS.
+11/09/2018) IGNASI PASTISSER.
+ENS l 3260 227060 480,00 20003 72,00
+PUJOL BATLLE
+F/2018/1245 l 46108591P MANUEL 2 480,00
+Base
+Imponible: 480,90
+94
+Descuento: 15,00
+08/05/2018 Classes d'anglès escola d'adults
+abril
+CUL / 3340 226090 48,36
+F/2018/1073 / B63596100 OFFICE MATARO, S.L. J EMit-1 48,36
+807155
+COPA CAVA 150cc 10u 005A401
+Í VASO 220cc TRANSPARENT
+20/04/2015) 190u / PAPEL FOTO APLI 04458
+2809 25h / Ref. 22018001457
+CUL / 3340 226090 32,70
+ROIG ROCA
+F/2018/1286 l G60228202 GERMANS, S.C.P. 18-16 32,70
+11/05/2018. l CATERING PREMI LITERARI.
+CUL / 3321 220010 18,00
+ROIG ROCA
+F/2018/1287 l G60228202 GERMANS, S.C.P. 18-15 18,00
+AIGUA VILADRAU PER LA
+11/05/2018. Í BIBLIOTECA.
+
+<!-- pàgina 10 -->
+
+Referència: CRG
+
+CUL Í 3321 220010 96,00
+F/2018/1288 Í B65271744 IQUASIPASTI SER l2ameots 96,00
+11/05/2018. J CATERING BIBLIOTECA
+CUL Í 3340 226090 387,50
+MONTSERRAT
+F/2018/1289 Í 38793961E ESA rALjA: -D28S 387,50
+11/05/2018. Í ROSES SANT JORDI
+CUL Í 3340 226090 27.34
+LLIBRE CANALS
+F/2018/1290 Í 38779480P cesc 01016409 27,34
+CAN LLIBRE. PREMIS
+11/05/2018 (CAN LLIBRE
+CUL /Í 3321 227990 363,00 20003 21,00
+ROSA VENDRELL
+F/2018/1282 Í 46630081L os 13 363,00
+Base
+Imponible: 300,00
+za
+Descuento: 7.00
+DINAMITZACIÓ ENTREGA
+11/05/2018. Í PREMIS LITERARIS. ROSA
+VENDRELL MIRET
+CUL / 3340 226090 324,75
+JUANOLA VVESLEY
+F/2018/1292 Í 38880136Q ao F18-0169 324,75
+PA DE PESSIC VAINILLA,
+11/05/2018. Í XOCOLATA. SIVEET SIVEEDEN.
+GOV Í 1330 221990). —/3.085,50
+F/2018/1211 Í 866922451 SABAVIAL S.L 81091 3.085,50
+JORNADA DE PINTURA VIARIA
+AMB PINTURA BICOLOR
+08/05/2018. Í ACRILICA CIUTAT I
+DOSSIFICACIÓ 1250 grm/m2.
+Gov Í 1330 221990). —2.057,30
+F/2018/1210 l B66922451 SABAVIAL S.L B1090 2.057,30
+TREBALLS DE PINTURA VIARIA
+SEGONS PRESSUPOST 2045
+08/05/2018. I AMB APLICACIÓ DE PINTURA
+VIARIA ACRILICA CIUTAT I
+DOSSIFICACIÓ 1250 GR
+
+<!-- pàgina 11 -->
+
+Ajuntament de Referència: CRG
+
+
+OPS / 1532 210000 567,54
+F/2018/1386 l A08946238 INDUSTRIAL OREINSÓ l4s9 567,54
+LLOSA TRAMA, PALLET.
+17/05/2018 BREINCO
+GOV /J 1330 227010 624,98
+GRUES ALT r
+F/2018/1144 ( B60676988 MARESME SL Emit- 53 624,98
+202129 20/04/18 09:04 VVolvagen
+Golf 9818-GTZ BV-5021, 12,
+01/05/2018. 08349 Cabrera de Mar,
+Barcelona, Espa HHora-09:37
+fLoccBV-502
+SAN / 3110 227990 187,79
+SERVEIS VIALS DEL
+F/2018/916 l B62175575 VALLÈS, S.L. 2018//180711 187,79
+--— N. Operació: 220180002212
+—( )/000 - Placa plana
+04/04/2018 d'alumini 400x300 rotulada a una
+cara per anar enrsada a
+TOTAL 68.512,39 266,78 68.868,30
+
+2. Aprovar l'autorització, disposició, reconeixement de l'obligació i ordenació del pagament a la Sra. Isabel
+Torres en concepte de despeses en productes per a un servei urgent de neteja domiciliària i per import de
+10,78 euros (deu amb setanta-vuit) que ha seguit el procediment del circuit de la despesa establert.
+
+3. Aprovar l'autorització, disposició, reconeixement de l'obligació i ordenació del pagament no pressupostari
+de les retencions i ingressos a compte de l'IRPF i per import de 21.109,97 euros (vint-i-un mil cent nou amb
+noranta-set) que ha seguit el procediment del circuit de la despesa establert.
+
+4. Aprovar l'autorització, disposició, reconeixement de l'obligació i ordenació del pagament no pressupostari
+en concepte de Liquidacions de les Cotitzacions a la Tresoreria de la Seguretat Social per import de
+42.658,12 euros a càrrec del Ministerio de Empleo y Seguridad Social que han seguit el procediment del
+circuit de la despesa establert.
+
+Cabrera de Mar, 18 de maig de 2018
+
+L'alcalde, En dono fe,
+El secretari-interventor
+
+— na)
+
+—
+
+Jordi Mir i Boix
+
+ne
+
+Albert Mustarós Gel
+

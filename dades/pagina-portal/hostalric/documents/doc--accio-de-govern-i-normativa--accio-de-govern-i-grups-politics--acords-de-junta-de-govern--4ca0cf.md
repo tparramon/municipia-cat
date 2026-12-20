@@ -1,0 +1,313 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4ca0cf"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17083"
+titol: "JGL 27/07/2020"
+url: "https://seu-e.cat/documents/7738142/10217312/JGL20200727.pdf/952132a5-5f39-4c34-98f2-4d1f3df6a310"
+data: "2020-07-27"
+pdf: "https://seu-e.cat/documents/7738142/10217312/JGL20200727.pdf/952132a5-5f39-4c34-98f2-4d1f3df6a310"
+pagines: 44
+paraules: 2532
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 1 de 44
+
+<!-- pàgina 2 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 2 de 44
+
+<!-- pàgina 3 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 3 de 44
+
+<!-- pàgina 4 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 4 de 44
+
+<!-- pàgina 5 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 5 de 44
+
+<!-- pàgina 6 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 6 de 44
+
+<!-- pàgina 7 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 7 de 44
+
+<!-- pàgina 8 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 8 de 44
+
+<!-- pàgina 9 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 9 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 10 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 10 de 44
+
+<!-- pàgina 11 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 11 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 12 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 12 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 13 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 13 de 44
+
+<!-- pàgina 14 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 14 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 15 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 15 de 44
+
+<!-- pàgina 16 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 16 de 44
+
+<!-- pàgina 17 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 17 de 44
+
+<!-- pàgina 18 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 18 de 44
+
+<!-- pàgina 19 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 19 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 20 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 20 de 44
+
+<!-- pàgina 21 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 21 de 44
+
+<!-- pàgina 22 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 22 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 23 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 23 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 24 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 24 de 44
+
+<!-- pàgina 25 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 25 de 44
+
+<!-- pàgina 26 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 26 de 44
+
+<!-- pàgina 27 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 27 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 28 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 28 de 44
+
+<!-- pàgina 29 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 29 de 44
+
+<!-- pàgina 30 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 30 de 44
+
+<!-- pàgina 31 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 31 de 44
+
+<!-- pàgina 32 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 32 de 44
+
+<!-- pàgina 33 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 33 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 34 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 34 de 44
+
+<!-- pàgina 35 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 35 de 44
+
+<!-- pàgina 36 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 36 de 44
+
+<!-- pàgina 37 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 37 de 44
+
+<!-- pàgina 38 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 38 de 44
+
+<!-- pàgina 39 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 39 de 44
+
+<!-- pàgina 40 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 40 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 41 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 41 de 44
+
+<!-- pàgina 42 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 42 de 44
+
+<!-- pàgina 43 -->
+
+REFERÈNCIA 1046-000026-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 43 de 44 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00
+
+<!-- pàgina 44 -->
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1046-000026-2020 SIGNATURES 1.- CARLES MITJÀ SARVISÉ - DNI 77530973C (SIG) (Secretari), 19/08/2020 11:00 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6541673b-9020-4c2a-9e27-23821a1143fc Origen: Administració Identificador document original: ES_L01081000_2020_9001313 Data d'impressió: 08/09/2020 10:12:39 Pàgina 44 de 44
+

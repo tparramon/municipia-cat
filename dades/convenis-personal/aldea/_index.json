@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "43904",
+  "nom": "Aldea",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "https://laldea.cat",
+  "slug_portal": "aldea"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/aldea/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2022-1e2f93",
+   "titol": "Ajuntament de l'Aldea, empleats públics",
+   "data": "2022-08-02",
+   "url": "https://cido.diba.cat/convenis_collectius/7718025",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=935259&type=01&language=ca_ES",
+   "fitxer": "documents/CV-2022-1e2f93.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "ad3ded77f281335d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

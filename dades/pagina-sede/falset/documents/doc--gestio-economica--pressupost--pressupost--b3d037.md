@@ -1,0 +1,45 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--b3d037"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43055"
+titol: "RESUM PRESSUPOST 2016"
+url: "https://falset.eadministracio.cat/preview-document/e9f4e97d-62a1-4a39-8d22-6497b0cb2702"
+pdf: "https://falset.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJthS6wEj78HYgtRSoarOQPi7VI1PiVSCnPfV2aSlRtJfcp2Iw_WxTDEtloUYYjjAhGxBcahb6P1Bdm4H3A-xDMygqXPpQ9IpEtM9ZTWnrAZHMqyX4Cyrlp0bDntI849heC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 1
+paraules: 93
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **RESUM DEL PRESSUPOST ANY 2016** 
+
+# **<mark>DESPESES</mark>** 
+
+|ACTIUSFINANCERS|0,00€|
+|---|---|
+|DESPESES CORRENTSEN BÉNSISERVEIS|1.115.961,32€|
+|DESPESESDE PERSONAL|972.179,21€|
+|DESPESESFINANCERES|62.521,93€|
+|FONSDECONTINGÈNCIA I ALTRESIMPREVISTOS|0.00€|
+|INVERSIONSREALS|30.300,00€|
+|PASSIUSFINANCERS|210.762,11€|
+|TRANSFERENCIES CORRENTS|65.100,00€|
+|TRANSFERENCIESDECAPITAL|56.982,82€|
+
+
+# **<mark>INGRESSOS</mark>** 
+
+|ACTIUSFINANCERS|0,00€|
+|---|---|
+|ALIENACIÓ D'INVERSIONS REALS|0,00€|
+|IMPOSTOSDIRECTES|887.580,00€|
+|IMPOSTOSINDIRECTES|30.000,00€|
+|INGRESSOSPATRIMONIALS|24.903,00€|
+|PASSIUS FINANCERS|0,00€|
+|TAXES,PREUSPÚBLICSI ALTRESINGRESSOS|846.799,06€|
+|TRANSFERENCIES CORRENTS|724.525,33€|
+|TRANSFERENCIESDECAPITAL|0,00€|
+

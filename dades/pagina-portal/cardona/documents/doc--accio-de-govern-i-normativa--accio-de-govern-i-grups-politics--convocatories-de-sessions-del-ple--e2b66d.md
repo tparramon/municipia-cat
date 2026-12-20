@@ -1,0 +1,93 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e2b66d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08047"
+titol: "20250306_Convo Ple Ordinari.pdf"
+url: "https://seu-e.cat/documents/9567221/20469148/20250306_Convo+Ple+Ordinari.pdf/a5b36111-cf0a-4fbd-b462-ea98a37051f3"
+data: "2025-03-06"
+pdf: "https://seu-e.cat/documents/9567221/20469148/20250306_Convo+Ple+Ordinari.pdf/a5b36111-cf0a-4fbd-b462-ea98a37051f3"
+pagines: 3
+paraules: 572
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+**Expedient núm. Òrgan col·legiat** PLE/2025/2 El ple 
+
+## **FERRAN ESTRUCH TORRENTS, EN QUALITAT DE PRESIDENT D’AQUEST ÒRGAN, DISPOSO:** 
+
+**PRIMER.** Que es convoqui la propera sessió d’aquest òrgan col·legiat: 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+## **Tipus de convocatòria:** 
+
+Ordinària 
+
+## **Data i hora:** 
+
+6 de març de 2025 a les 20:00 hores 
+
+## **Lloc:** 
+
+Saló de Sessions de l'Ajuntament de Cardona 
+
+## **Participació a distància:** 
+
+No admet participació a distància 
+
+**SEGON.** Que es duguin a terme els tràmits legals oportuns per a efectuar la convocatòria i la notificació als membres d’aquest òrgan col·legiat. 
+
+**TERCER.** Fixar l’ordre del dia següent: 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS: ACTA NÚM. 01 /2025 PLE ORDINARI DEL DIA 16 DE GENER DE 2025.- 
+
+2.  EXPEDIENT 462/2025. DICTAMEN RELATIU A L’APROVACIÓ DE LA REVISIÓ DEL DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL (DUPROCIM) DE CARDONA.- 
+
+3.  EXPEDIENT 463/2025. DICTAMEN RELATIU A LA RENOVACIÓ DEL CONVENI DE COL•LABORACIÓ AMB ASSOCIACIÓ CENTRE DE PROTECCIÓ D’ANIMALS A L’ANOIA (APAN).-
+
+<!-- pàgina 2 -->
+
+4.  EXPEDIENT 481/2025. DICTAMEN RELATIU A L’APROVACIÓ DE LES BASES REGULADORES PER A LA CONCESSIÓ DE SUBVENCIONS PER A LA PROMOCIÓ DE L’ACTIVITAT EMPRESARIAL A CARDONA I LA COROMINA.- 
+
+5.  EXPEDIENT 511/2025. MOCIÓ PER UN PREU DE TRANSPORT ESCOLAR JUST DAVANT L’INCREMENT DESMESURAT DE PREUS.- 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+6.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE L'ALCALDIA DEL NÚM. 0648 AL NUM. 0716 DE L'ANY 2024.- 
+
+7.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE L'ALCALDIA DEL NÚM. 0001 AL NUM. 0088 DE L'ANY 2025.- 
+
+8.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE LA PRIMERA TINENT D'ALCALDE DEL NÚM. 0001 AL NÚM. 0005 DE L'ANY 2025, QUE FIGUREN AL LLIBRE DE DECRETS DE LA PRIMERA TINENT D'ALCALDE DE 2025.- 
+
+9.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DEL SEGON TINENT D'ALCALDE DEL NÚM. 0001 AL NÚM. 0003 DE L'ANY 2025, QUE FIGUREN AL LLIBRE DE DECRETS DEL SEGON TINENT D'ALCALDE DE 2025.- 
+
+10.  DONAR COMPTE DE LA RELACIÓ DE DECRETS DE LA TERCERA TINENT D'ALCALDE DEL NÚM. 0001 AL NÚM. 0021 DE L'ANY 2025, QUE FIGUREN AL LLIBRE DE DECRETS DE LA TERCERA TINENT D'ALCALDE DE 2025.- 
+
+11.  DONAR COMPTE DE LA RELACIÓ DELS ACORDS DE LES ACTES DE LA JUNTA DE GOVERN LOCAL NUM. 47 AL NÚM. 49 DE L'ANY 2024 QUE FIGUREN AL LLIBRE D'ACTES DE LA JUNTA DE GOVERN LOCAL DE L'ANY 2024.- 
+
+12.  DONAR COMPTE DE LA RELACIÓ DELS ACORDS DE LES ACTES DE LA JUNTA DE GOVERN LOCAL NUM. 01 AL NÚM. 07 DE L'ANY 2025 QUE FIGUREN AL LLIBRE D'ACTES DE LA JUNTA DE GOVERN LOCAL DE L'ANY 2025.- 
+
+13.  DONAR COMPTE DE L’INFORME DE LA SINDICATURA DE COMPTES RELATIU AL COMPTE GENERAL 2022 DE LES CORPORACIONS LOCALS.- 
+
+## **C) ASSUMPTES SOBREVINGUTS** 
+
+## **D) PRECS I PREGUNTES** 
+
+14.  1.FRANCISCO JOSE VALDIVIA LEDESMA (27.02.2025): IMPORT TRANSMISSIONS PATRIMONIAL PER L'ADQUISICIÓ DE LA CASA UBICADA A LA PLAÇA SANT JAUME 1 DE CARDONA - PLE ORDINARI 06.03.2025.-
+
+<!-- pàgina 3 -->
+
+Ho decreta i ho signa, l’Alcalde-President, Sr. Ferran Estruch i Torrents, davant meu, el secretari-interventor, Sr. Martí Serra Casanovas, que certifica, a Cardona a data de la signatura electrònica. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

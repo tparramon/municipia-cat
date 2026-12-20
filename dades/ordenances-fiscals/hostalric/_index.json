@@ -1,0 +1,672 @@
+{
+ "municipi": {
+  "ine": "17083",
+  "nom": "Hostalric",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "https://www.hostalric.cat",
+  "slug_portal": "hostalric"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/hostalric/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 17,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-84489a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — 5 ordenances fiscals sobre impostos / Inclou derogació de 6 ordenances (BOPG 193)",
+   "data": "2024-10-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308644.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/193/202419308644.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "5 ordenances fiscals sobre impostos / Inclou derogació de 6 ordenances",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 193
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a927c1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes (6 i 32) i 2 sobre preus públics (21 i 31) (BOPG 194)",
+   "data": "2024-10-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/194/202419408693.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/194/202419408693.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/194/202419408693.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (6 i 32) i 2 sobre preus públics (21 i 31)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 194
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8da96c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes (6 i 32) i 2 sobre preus públics (21 i 31) (BOPG 232)",
+   "data": "2024-12-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/232/2024232010528.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/232/2024232010528.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/232/2024232010528.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (6 i 32) i 2 sobre preus públics (21 i 31)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 232
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3f36d8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — 5 ordenances fiscals sobre impostos / Inclou derogació de 6 ordenances (BOPG 232)",
+   "data": "2024-12-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/232/2024232010529.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/232/2024232010529.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/232/2024232010529.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "5 ordenances fiscals sobre impostos / Inclou derogació de 6 ordenances",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 232
+    }
+   }
+  },
+  {
+   "id": "OF-2024-00e49b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3.7, taxa per la prestació del servei municipal d'escola bressol pública El Patufet (BOPG 234)",
+   "data": "2024-12-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/234/2024234010667.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/234/2024234010667.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/234/2024234010667.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "3.7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.7, taxa per la prestació del servei municipal d'escola bressol pública El Patufet",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 234
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a4ba37",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes (2.1 i 11) (BOPG 238)",
+   "data": "2024-12-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/238/2024238010878.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/238/2024238010878.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/238/2024238010878.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (2.1 i 11)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 238
+    }
+   }
+  },
+  {
+   "id": "OF-2025-35d0d5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa per la prestació del servei municipal de sanejament (BOPG 32)",
+   "data": "2025-02-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201287.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201287.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201287.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la prestació del servei municipal de sanejament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 32
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f208d2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 3.7, taxa per la prestació del servei municipal d'escola bressol pública El Patufet (BOPG 33)",
+   "data": "2025-02-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/33/20253301313.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/33/20253301313.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/33/20253301313.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "3.7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 3.7, taxa per la prestació del servei municipal d'escola bressol pública El Patufet",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 33
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d49354",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 2.1, taxa per l'execució d'obres en Terrenys de Domini Públic Local (BOPG 33)",
+   "data": "2025-02-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/33/20253301321.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/33/20253301321.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/33/20253301321.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "2.1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 2.1, taxa per l'execució d'obres en Terrenys de Domini Públic Local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 33
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0166a0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 36, tarifes de l'escola municipal de música (BOPG 106)",
+   "data": "2025-06-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/106/202510604986.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/106/202510604986.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/106/202510604986.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "36"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 36, tarifes de l'escola municipal de música",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 106
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c0ee62",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 36, tarifes de l'escola municipal de música (BOPG 173)",
+   "data": "2025-09-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/173/202517308228.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/173/202517308228.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/173/202517308228.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "36"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 36, tarifes de l'escola municipal de música",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 173
+    }
+   }
+  },
+  {
+   "id": "OF-2025-68d5bd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 15 ordenances fiscals sobre taxes / Inclou derogació d'ordenances reguladores de taxes vigents (BOPG 190)",
+   "data": "2025-10-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008957.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008957.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008957.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "15 ordenances fiscals sobre taxes / Inclou derogació d'ordenances reguladores de taxes vigents",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 190
+    }
+   }
+  },
+  {
+   "id": "OF-2025-012398",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 15 ordenances fiscals sobre taxes / Inclou derogació d'ordenances reguladores de taxes vigents (BOPG 227)",
+   "data": "2025-11-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010755.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010755.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010755.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "15 ordenances fiscals sobre taxes / Inclou derogació d'ordenances reguladores de taxes vigents",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 227
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9ffb84",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3.5, taxa per la prestació del servei municipal de recollida, transport i tractament dels residus municipals (BOPG 111)",
+   "data": "2026-06-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/111/202611105130.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/111/202611105130.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/111/202611105130.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3.5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.5, taxa per la prestació del servei municipal de recollida, transport i tractament dels residus municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 111
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1a9b6b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3.5, taxa per la prestació del servei municipal de recollida, transport i tractament dels residus municipals (BOPG 153)",
+   "data": "2026-08-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/153/202615307061.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/153/202615307061.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/153/202615307061.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3.5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.5, taxa per la prestació del servei municipal de recollida, transport i tractament dels residus municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 153
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f64710",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 1 sobre taxes / Inclou derogació de les 4 ordenances fiscals anteriors (BOPG 197)",
+   "data": "2026-10-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/197/202619708612.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/197/202619708612.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/197/202619708612.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 1 sobre taxes / Inclou derogació de les 4 ordenances fiscals anteriors",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 197
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1a19cb",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 1 sobre taxes / Inclou derogació de les 4 ordenances fiscals anteriors (BOPG 238)",
+   "data": "2026-12-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/238/2026238010600.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/238/2026238010600.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/238/2026238010600.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 1 sobre taxes / Inclou derogació de les 4 ordenances fiscals anteriors",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 238
+    }
+   }
+  }
+ ]
+}

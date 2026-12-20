@@ -1,0 +1,356 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ef6785"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43100"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/4310090004/2015/25f102f4-af35-46d4-8065-481aa3236d30/201510021203-2.pdf"
+data: "2015"
+pdf: "https://media.seu-e.cat/acteca/4310090004/2015/25f102f4-af35-46d4-8065-481aa3236d30/201510021203-2.pdf"
+pagines: 6
+paraules: 773
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE MUNICIPAL,
+CELEBRADA EL DIA 1 DE SETEMBRE DE 2015
+
+Núm.: 10/2015
+Assisteixen:
+Alcalde-President:
+
+Josep Maria Nolla Cabellos
+Regidors:
+
+Antonio Tenorio Recuero
+
+Maite Llonch Simó
+
+Miquel Antoni Granero Zapata
+F. Xavier Marcos Tuebols
+Inmaculada Sànchez Fernàndez
+Jaume Domínguez Ruiz
+
+Jordi Sans Ferrer
+
+Ma Jesús Coronado Fuentes
+Jaume Ensefiat Fernàndez
+Jaime J. Vidal Guiamet
+
+Secretària accidental:
+Celia Maria Villa Sànchez
+
+Els Pallaresos, essent les 18 hores del dia 1 de setembre de 2015, es
+
+reuneixen en primera convocatòria, a la Casa Consistorial, les persones que tot
+dL — Seguit es relacionen, a l'objecte de celebrar la sessió extraordinària del Ple al
+i: qual han estat convocats.
+
+Obert l'acte per la Presidència, es dóna compte dels assumptes inclosos a l'ordre
+del dia, i es van adoptar els seguents acords:
+
+SORTEIG DELS MEMBRES DE LA MESA ELECTORAL PER A LES
+ELECCIONS PER AL PARLAMENT DE CATALUNYA 2015
+
+A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la
+vigent Llei Orgànica 5/1985, del règim electoral general, una vegada
+complertes totes les formalitats legals establertes, es procedeix al sorteig públic
+per a la formació de les meses electorals que es constituiran el dia 27 de
+setembre de 2015, per a les eleccions convocades mitjançant Decret 174/2015
+
+NO 911201 E
+
+<!-- pàgina 2 -->
+
+as
+
+de data 3 d'agost, resultant les persones que s'expressen i per als càrrecs que
+
+es detallen.
+
+SECCIÓ: 1
+MESA: A
+
+TITULARS:
+
+PRESIDENT: HERNANDEZ SANCHEZ, VANESSA
+
+DNI 39730391F
+
+1R VOCAL: CASTRO TERRE, ROSALIA
+
+DNI 77877395Q
+
+2N VOCAL: ARTIGAS RUE, PEDRO
+
+DNI 77782906B
+
+SUPLENTS:
+
+DEL PRESIDENT: ESTREM NOLLA, ALBA
+
+DNI 48012844E
+
+DEL PRESIDENT: CHACON BRICAT, MIQUEL
+
+DNI 48015132X
+
+DEL 1R VOCAL: BARCO FORTUNY, DAVID
+
+DNI 48278167V
+
+DEL 1R VOCAL: DIAZ ASTASIO, ANTONIO
+
+DNI 39663306J
+
+DEL 2N VOCAL: GALLARDO LOPEZ, SANDRA
+
+DNI 47773572L
+
+DEL 2N VOCAL: CALVO OLLES, VICENTE PASCUA
+
+DNI 39666198F
+
+SECCIÓ: 1
+MESA: B
+
+TITULARS:
+
+PRESIDENT: LOPEZ VEGAS, SANDRA
+
+DNI 39734713M
+
+1R VOCAL: SANZ ESCARTIN, MIREIA
+
+DNI 38132293H
+
+2N VOCAL: QUILES LAZARO, EDGAR
+
+DNI 48014674N
+
+<!-- pàgina 3 -->
+
+SUPLENTS:
+
+DEL PRESIDENT: MADORRAN GIL, SILVIA
+
+DNI 39672570P
+
+DEL PRESIDENT: PINTO GOMEZ, PATRICIO
+
+DNI 39724945N
+
+DEL 1R VOCAL: SALINAS FERRUS, JESSICA
+
+DNI 39912685A
+
+DEL 1R VOCAL: LEAL PALLEJA, CARLOTA
+
+DNI 39727295Q
+
+DEL 2N VOCAL: ROMERO FELGUERA, FRANCISCO
+
+DNI 39850558E
+
+DEL 2N VOCAL: ZAPATA PEREZ, MARIA
+
+DNI 48135374P
+
+SECCIÓ: 2
+MESA: A
+
+TITULARS:
+
+PRESIDENT: GIRON AGUILAR, VERONICA
+
+DNI 47772661M
+
+1R VOCAL: GONZALEZ LOIS, GUILLERMO ANTONIO
+
+DNI 48010987M
+
+2N VOCAL: CASANOVA LOPEZ, JAVIER
+
+DNI 48009920L
+
+SUPLENTS:
+
+DEL PRESIDENT: ALVAREZ MURILLO, ANA BELEN
+
+DNI 47755183F
+
+DEL PRESIDENT: ALFAGEME ABELLO, MARC
+
+DNI 48018217J
+
+DEL 1R VOCAL:HERRERA GARCIA, ELISABET
+
+DNI 39726677L
+
+DEL 1R VOCAL: CALVO ARNAIZ, FATIMA
+
+DNI 39696260P
+
+DEL 2N VOCAL: BOTELLA FERNANDEZ, JOSE
+
+DNI 39686098N
+
+DEL 2N VOCAL: GARCIA ALEXANDRE, JESUS
+
+DNI 43417319N
+
+NO 911202 E
+
+<!-- pàgina 4 -->
+
+SECCIÓ: 2
+MESA: B
+
+TITULARS:
+
+PRESIDENT: SERRADA DE ANDRES, CLAUDIA
+
+DNI 48012721Z
+
+1R VOCAL: MATEU SANCHEZ, JOAN MIQUEL
+
+DNI 77782677N
+
+2N VOCAL: MUNOZ SANCHEZ, RUPERTO
+
+DNI 39658618V
+
+SUPLENTS:
+
+DEL PRESIDENT: MOLERO BERNALDEZ, MARGARITA
+
+DNI 47765408C
+
+DEL PRESIDENT: PULIDO CASTANO, ELISA ISABEL
+
+DNI 50832267J
+
+DEL 1R VOCAL: RIBAS MORENO, MONTSERRAT
+
+DNI 39703000D
+
+DEL 1R VOCAL: TARIFA ORTIZ, RAFAEL
+
+DNI 39697416Z
+
+DEL 2N VOCAL: MERINO ELGARRISTA, MARC
+
+DNI 39737956M
+
+DEL 2N VOCAL:MOLINA RUBIO, LUIS
+
+DNI 39626457X
+
+SECCIÓ: 3
+MESA: A
+
+TITULARS:
+
+PRESIDENT: GRAU ALASA, MARIA
+
+DNI 48006378L
+
+1R VOCAL: ARIMANY PEREZ, ALFONS
+
+DNI 39705597F
+
+2N VOCAL: JIMENEZ TERUEL, OMAR
+
+DNI 39732686VV
+
+<!-- pàgina 5 -->
+
+SUPLENTS:
+
+DEL PRESIDENT: DIAZ GIMENEZ, ALFONSO
+
+DNI 39652728S
+
+DEL PRESIDENT: GONZALEZ SANCHEZ, JOSEFA
+
+DNI 39677823V
+
+DEL 1R VOCAL: BERLANGA MONTIEL, ANGELES
+
+DNI 39708281T
+
+DEL 1R VOCAL: EXPOSITO MONTALVO, MONICA
+
+DNI 39730338T
+
+DEL 2N VOCAL: JIMENEZ FERNANDEZ, SAMUEL
+
+DNI 47765654J
+
+DEL 2N VOCAL: GRACIA RODRIGO, MANUEL
+
+DNI 17749658Y
+
+SECCIÓ: 3
+MESA: B
+
+TITULARS:
+
+PRESIDENT: MARTIN DE LA FUENTE, OSCAR JAVIER
+
+DNI 13121472H
+
+1R VOCAL: SAN MARTIN PASCUAL, JOSE MARIA
+
+DNI 39655033C
+
+2N VOCAL: VAZQUEZ HERNANDEZ, JESUS
+
+DNI 397299398
+
+ SUPLENTS:
+
+DEL PRESIDENT: VENTURA GONZALEZ, MARIA ALBA
+
+DNI 47761533D
+
+DEL PRESIDENT: VALDERRAMA GALEOTE, PEDRO
+
+DNI 39699045X
+
+DEL 1R VOCAL: ZARZA ANDREU, JOSE
+
+DNI 39679203V
+
+DEL 1R VOCAL: RUIZ VILLAR, MARIA DEL MAR
+
+DNI 48139471B
+
+DEL 2N VOCAL: REY HERRERO, LEIRE
+
+DNI 16058412L
+
+DEL 2N VOCAL: RULL CORREDOR, MARIA CARMEN
+
+DNI 39700482R
+
+No 911203 E
+
+<!-- pàgina 6 -->
+
+Segon. Comunicar aquest acord a la Junta Electoral de Zona, mitjançant
+certificat acreditatiu del mateix.
+
+I no havent-hi més assumptes que tractar, s'aixeca la sessió essent les 18.20
+hores, del contingut de la qual s'aixeca la present acta que signen tots els
+assistents i jo, la Secretària acctal., que dono fe.
+
+Visti plau
+/ L'ALCALDE LA SECRETÀRIA ACCIDENTAL
+
+X
+Ne
+

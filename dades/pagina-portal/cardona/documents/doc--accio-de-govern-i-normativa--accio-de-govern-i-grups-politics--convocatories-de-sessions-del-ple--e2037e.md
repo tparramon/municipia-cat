@@ -1,0 +1,112 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e2037e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08047"
+titol: "20180505_Ple Ordinari 6"
+url: "https://seu-e.cat/documents/9567221/11282741/20180505_Ple+Ordinari+6/10a16ad3-d5ec-4f78-9853-7d2ee0675ca2"
+data: "2018-05-03"
+pdf: "https://seu-e.cat/documents/9567221/11282741/20180505_Ple+Ordinari+6/10a16ad3-d5ec-4f78-9853-7d2ee0675ca2"
+pagines: 2
+paraules: 435
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|Oscar Campos Planes (1 de 1)<br>Secretari-Interventor<br>Data Signatura: 30/04/2018<br>HASH: e411ef66fcfe1fad35c15cbd6a508376|
+|---|
+
+
+|**ANUNCI**|
+|---|
+
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|PLE/2018/6|EL PLE|
+|**DAD**|**ES DE LA CONVOCATÒRIA**|
+|**Tipus de convocatòria**|Ordinària|
+|**Data i hora**|3 de maig de 2018 a les 20:00 hores|
+|**Lloc**|Saló de Sessions de l'Ajuntament de Cardona<br>No admet participació a distància|
+
+
+|**ASSUMPTES DE LA CONVOCATÒRIA**|
+|---|
+
+
+|**A) PART RESOLUTIVA**|
+|---|
+
+
+|1. APROVACIÓ DE LES ACTES DE LES SESSIONS ANTERIORS: PLE|
+|---|
+|EXTRAORDINARI CELEBRAT EL DIA 20 DE FEBRER DE 2018 I PLE|
+|ORDINARI DEL DIA 1 DE MARÇ DE 2018.|
+
+
+|2. EXPEDIENT 700/2018. ACCEPTACIÓ DE LA RENUNCIA PRESENTADA<br>|
+|---|
+|AL CÀRREC DE REGIDOR DE L’AJUNTAMENT DE CARDONA PEL SR.|
+|JORDI RUIZ SANTANDREU, REGIDOR DEL GRUP MUNICIPAL DEL<br>PDECAT.|
+
+
+|3. EXPEDIENT 668/2018.<br>A L’ATORGAMENT<br>|APROVACIÓ DE LES BASES REGULADORES PER<br>DE SUBVENCIONS PER CONCURRÈNCIA<br>|
+|---|---|
+|COMPETITIVA PER A L<br>ESPORTIVES D’ESTIU<br>CARDONA.|A REDUCCIÓ DE LA QUOTA DE LES ACTIVITATS<br>ORGANITZADES PER L’AJUNTAMENT DE|
+
+
+|4. EXPEDIENT 667/2018. APROVACIÓ DE LES BASES REGULADORES PER<br>|
+|---|
+|A L’ATORGAMENT DE SUBVENCIONS PER CONCURRÈNCIA<br>|
+|COMPETITIVA PER A L’ADQUISICIÓ DE LLIBRES, MATERIAL ESCOLAR,|
+|LLIBRE VERD I/O REUTILITZACIÓ I QUOTA AMPA PER AL CURS<br>ESCOLAR A CARDONA.|
+
+
+|5. EXPEDIENT 727/2018. AUTORITZACIÓ LES TARIFES PRESENTADES|
+|---|
+|PER LA LLAR D’INFANTS MUNICIPAL ALIRET, PER AL CURS 2018-2019.|
+
+
+|6. EXPEDIENT 776/2018. AUTORITZACIÓ DE LES TARIFES PRESENTADES|
+|---|
+
+
+|Codi Validació: 6L944RC6EGRMFHRKQE32777HG | Verificació: http://cardona.eadministracio.cat/<br>Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 1 de 2|
+|---|
+
+<!-- pàgina 2 -->
+
+|PER L’ESCOLA MUNICIPAL DE|MÚSICA MUSICANT, PER AL CURS|
+|---|---|
+|2018-2019.||
+
+
+|7. EXPEDIENT 769/2018. APROVACIÓ DE L'INCREMENT DEL PREU DEL|
+|---|
+|SERVEI PÚBLIC DE LA RECOLLIDA DE LA FRACCIÓ ORGÀNICA (FORM).|
+
+
+|8. EXPEDIENT 669/2018. SOL·LICITUD A LA DELEGACIÓ TERRITORIAL|
+|---|
+|DEL GOVERN DE LA GENERALITAT A LA CATALUNYA CENTRAL,<br>|
+|L’AUTORITZACIÓ CORRESPONENT PER CELEBRAR, EN EL MARC DE|
+|LA FESTA MAJOR DE LA VILA, EL CORRE DE BOU 2018.|
+
+
+|9. EXPEDIENT 750/2018. DESIGNACIÓ DE LES FESTES LOCALS DEL<br>MUNICIPI DE CARDONA, CORRESPONENTS A L’ANY 2019.|
+|---|
+|10.<br>EXPEDIENT 2070/2017. RECTIFICACIÓ I DIVISIÓ DEL PROJECTE<br>DE LES MODIFICACIONS PUNTUALS DEL PLA D’ORDENACIÓ<br>URBANÍSTICA MUNICIPAL DE CARDONA APROVAT INICIALMENT PEL<br>PLE DEL 4 DE GENER DE 2018.|
+
+
+|**B) ACTIVITAT DE CONTROL**|
+|---|
+|11.<br>DONAR COMPTE DELS DECRETS DE L'ALCALDIA DEL NÚM.<br>0040 AL NÚM. 0092 DE 2018.|
+|**C) ASSUMPTES SOBREVINGUTS**|
+|**D) PRECS I PREGUNTES**|
+
+
+|**DOCUMENT SIGNAT ELECTRÒNICAMENT**|
+|---|
+

@@ -1,0 +1,91 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--f9632e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08261"
+titol: "llista_Patrimonials"
+url: "https://seu-e.cat/documents/3416283/5825190/llista_Patrimonials.pdf/66a7d0d9-7439-4dde-b54d-8b2f13cec8a4"
+pdf: "https://seu-e.cat/documents/3416283/5825190/llista_Patrimonials.pdf/66a7d0d9-7439-4dde-b54d-8b2f13cec8a4"
+pagines: 2
+paraules: 930
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE SANTA SUSANNA INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2012** 
+
+
+# **EPÍGRAF : 3.1 BÉNS PATRIMONIALS. IMMOBLES** 
+
+|**Núm. Ex**|**p.**<br>**Denominació**<br>**Adreça**|**Ref. Cad.**<br>**Fi**|**nca reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|
+|**72**|SOLAR CONSTRUCCIÓ ESGLÈSIA<br>PL CATALUNYA, DE, 4, PL. CATALUNYA|5795603DG7059N0001PS|401|220|32.310,60<br>€<br>€<br>0,00|
+|**74**|SOLAR - C. BOGA<br>C BOGÀ, DEL, 27, UR. VALL, LA FINCA 27|5906111DG7150N0001IW|1650|220|68.249,74<br>€<br>€<br>0,00|
+|**75**|SOLOR - C.PIRIENUS<br>C PIRINEUS, DELS, 20, UR. VALL, LA|6504420DG7160S0001JF|3101|220|81.280,90<br>€<br>€<br>0,00|
+|**76**|SOLAR - AV. DE LA FONT<br>AV FONT, DE LA, 5, AV. FONT FINCA 5|6504001DG7160S0001XF|3103|220|76.304,48<br>€<br>€<br>0,00|
+|**77**|SOLAR- C. SANT RAMON<br>C SANT RAMON , DE, 25, NUCLI|5697808DG7059N0001SS|3323|220|46.981,20<br>€<br>€<br>0,00|
+|**78**|SOLAR RBLA. MONTNEGRE<br>RBLA MONTNEGRE, DE, 2, UR. VALL , LA|5403070DG7150S0001UP|3953|220|261.469,80<br>€<br>€<br>0,00|
+|**79**|SOLAR PRIVATIUS - C. MILFULLES<br>C MIL FULLES, DE LES, 0, UR. VALL, LA|5910505DG7151S0001WR|5048|220|55.474,21<br>€<br>€<br>0,00|
+|**80**|SOLAR PRIVATIUS - C. GINESTA<br>C GINESTA, DE LA, 1, UR. VALL, LA|5605312DG7150N0001ZW|5048|220|63.399,09<br>€<br>€<br>0,00|
+|**81**|SOLAR PRIVATIUS - C. RABASSOT<br>C RABASSOT, DE, 0, UR. VALL ( FINCA 6 E. )|5603601DG7150S0001BP|5048|220|65.363,38<br>€<br>€<br>0,00|
+|**82**|SOLAR PRIVATIUS- C. MILFULLES<br>C MIL FULLES, DE LES, 3, UR. VALL, LA ( FINCA|2 )<br>5910507DG7151S0001BR|5048|220|64.415,09<br>€<br>€<br>0,00|
+|**83**|SOLAR PRIVATIUS - C. BOGA<br>C BOGÀ, DEL, 2, UR. VALL, LA|6008717DG7160N0001BY|5048|220|66.669,69<br>€<br>€<br>0,00|
+|**84**|SOLAR PRIVATIUS -C. LLIGABOSC<br>C LLIGABOSC, DE, 1, UR. VALL, LA  ( FINCA 16|)<br>5403071DG7150S0001HP|5048|220|205.380,00<br>€<br>€<br>0,00|
+|**88**|SOLAR - C. LLIGABOSC<br>C LLIGABOSC, DE, 61, UR.VALL, LA FINCA 61|5711804DG7151S0001ER||220|78.232,84<br>€<br>€<br>0,00|
+|**90**|SOLAR - C. MILFULLES<br>C MIL FULLES, DE LES, 2, UR. VALL , LA|5910501DG7151S0001SR||220|353.842,76<br>€<br>€<br>0,00|
+|**91**|SOLAR - C. FALGUERA<br>C FALGUERA, LA, 0, UR. VALL ,LA FINCA 9|6008705DG7160N0001IY||220|63.399,09<br>€<br>€<br>0,00|
+|**92**|SOLAR - C. MARINA<br>C MARINA, DE, 1, PLA DE LA TORRE|08261A004000010000AM|2686|220|878.010,00<br>€<br>€<br>0,00|
+|**93**|SOLAR - C. SANT RAMON<br>C SANT RAMON , DE, 12, NUCLI|5796713DG7059N0001DS||220|145.102,35<br>€<br>€<br>0,00|
+|93|CASA - C. SANT RAMON<br>C SANT RAMON , DE, 12, NUCLI|5796713DG7059N0001DS||221|18.106,14<br>€<br>€<br>0,00|
+|**94**|SOLAR RÚSTICA - CAN CASAS<br>DS AFORES, 1, CAN CASAS|08261A006001580000AZ|1329|220|246.152,39<br>€<br>€<br>0,00|
+
+
+**INVENTARI DE BÉNS I DRETS** 
+
+1 **/** 2 17/12/12  16:54 
+
+**AJUNTAMENT DE SANTA SUSANNA** 
+
+© ATC-SIG, S.L. Tots els drets reservats
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE SANTA SUSANNA INVENTARI DE BÉNS I DRETS** 
+
+**EXERCICI : 2012** 
+
+
+# **EPÍGRAF : 3.1 BÉNS PATRIMONIALS. IMMOBLES** 
+
+|**Núm. Exp.**|**Denominació**<br>**Adreça**|**Ref. Cad.**|**Finca**|**reg.**|**Subcompte**|**Am. Acum.**<br>**Valoració**|
+|---|---|---|---|---|---|---|
+|**95**|SOLAR CAN RATÉS<br>C PLA DE CAN RATÉS, 1, CAN RATÉS|5801501DG7150S0001DP||3411|220|3.453.983,40<br>€<br>€<br>0,00|
+|97|EDIFICI DE CAN RATÉS<br>C PLA DE CAN RATÉS, 0, CAN RATÉS|5801501DG7150S0001DP||3411|221|354.750,00<br>€<br>€<br>0,00|
+|**157**|SOLAR - C. ROMANÍ<br>C ROMANI, DEL, 21, UR. LA VALL|5804510DG7150S0001DP|||220|75.571,88<br>€<br>€<br>0,00|
+|**163**|SOLAR F-11 TORRENT DE CAN GELAT<br>C VISTAMAR, DE, 11, TORRENT DE CAN GELAT|6505101DG7160N0001IY||5351|220|147.203,70<br>€<br>€<br>0,00|
+|**164**|SOLAR F-12 TORRENT DE CAN GELAT<br>C VISTAMAR, DE, 12, TORRENT DE CAN GELAT|6505102DG7160N0001JY||5352|220|126.058,80<br>€<br>€<br>0,00|
+|**165**|SOLAR F-13 TORRENT DE CAN GELAT<br>C VISTAMAR, DE, 13, TORRENT DE CAN GELAT|6505103DG7160N0001EY||5353|220|126.037,80<br>€<br>€<br>0,00|
+|**166**|SOLAR F-14  TORRENT DE CAN GELAT<br>C VISTAMAR, DE, 14, TORRENT DE CAN GELAT|6505104DG7160N0001SY||5354|220|126.025,20<br>€<br>€<br>0,00|
+|**169**|SOLAR RÚSTIC -VALLDEMANIU<br>C VALLDEMANIU, 1, RÚSTICA VALLDEMANIU|--------------------|||220|588.000,00<br>€<br>€<br>0,00|
+|**170**|SOLAR RÚSTIC - MANSO CASTELLÓ<br>C MANSO CASTELLÓ, 1, RÚSTIC MANSO CAST|ELLÓ<br>--------------------||755|220|5.898.805,50<br>€<br>€<br>0,00|
+|**171**|SOLAR RÚSTIC<br>C MANSO CASTELLÓ, 2, MANSO CASTELLÓ|--------------------||927|220|10.332.357,00<br>€<br>€<br>0,00|
+|**172**|SOLAR RÚSTIC<br>C NUESTRA SENYORA  DE GRÀCIA, 1, MONTAÑ|A NUESTRA SEÑORA DE G<br>--------------------|RÁCIA|1303|220|3.198.300,00<br>€<br>€<br>0,00|
+|**173**|SOLAR RÚSTIC - MANSO CASTELLAR<br>C MANSO OLIVER, 1, MANSO CASTELLAR|--------------------||1340|220|690.690,00<br>€<br>€<br>0,00|
+|**175**|SOLAR - C. FARIGOLA<br>C FARIGOLA, LA, 2, Urbanització La Vall|5805731DG7150N0001MW|||220|283.819,54<br>€<br>€<br>0,00|
+|||**T**<br>**T**|**otal Val**<br>**otal amo**|**oració:**<br>**rtització**|<br>**:**|€<br>28.271.746,57<br>€<br>0,00|
+
+
+(*) Existeix més d´una Finca registral. 
+
+**INVENTARI DE BÉNS I DRETS** 
+
+2 **/** 2 17/12/12  16:54 
+
+**AJUNTAMENT DE SANTA SUSANNA** 
+
+© ATC-SIG, S.L. Tots els drets reservats
+

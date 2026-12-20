@@ -1,0 +1,24 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--agenda-institucional-dels-alts-carrecs"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
+municipi: "08148"
+titol: "Agenda institucional dels alts càrrecs"
+url: "https://seu-e.cat/ca/web/olivella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
+data: "2026-02-23"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 80
+extraccio: "html"
+motor: "6"
+---
+Agenda Institucional de l'Alcaldessa:
+
+[https://www.olivella.cat/ajuntament/alcaldia-oberta/agenda-de-lalcaldessa](http://www.olivella.cat/ajuntament/alcaldia-oberta/agenda-de-lalcaldessa)
+
+Agenda Institucional dels altres regidors i regidores:
+
+[www.olivella.cat/ajuntament/organitzacio-municipal/govern-municipal/regidors-i-regidores](http://www.olivella.cat/ajuntament/organitzacio-municipal/govern-municipal/regidors-i-regidores)
+
+La publicació de l'agenda institucional dels alts càrrecs és un principi d'actuació, i esdevé una obligació, que aquests han de seguir perquè la ciutadania pugui conèixer l’activitat institucional que duen a terme i que també pugui identificar les persones que hi interactuen en defensa dels seus interessos (grups d'interès) segons la vigent normativa de transparència (article 55.1.c de la Llei 19/2014 i article 33 del Decret 8/2021).

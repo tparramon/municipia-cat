@@ -1,0 +1,560 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3ca146"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "17092"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3565/2023_11_3565_0.pdf"
+data: "2023"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3565/2023_11_3565_0.pdf"
+pagines: 9
+paraules: 3978
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+CONVENI D'ENCOMANA DE GESTIÓ ENTRE EL CONSELL COMARCAL DE L'ALT EMPORDÀ
+I L'AJUNTAMENT DE LLANÇÀ PER A LA REALITZACIÓ
+DE DETERMINADES ACTUACIONS EN MATÈRIA DE JOVENTUT
+
+Figueres, a la data de la signatura electrònica.
+REUNITS
+D'una part,
+
+La il'lustríssima Senyora Sònia Martínez Juli, presidenta del Consell Comarcal de l'Alt Empordà (el
+YCCAE"), amb NIF P6700008C, actuant d'acord amb l'article 13.1.a del Decret Legislatiu 14/2003 de 4 de
+novembre, pel qual s'aprova el Text refós de la Llei sobre l'organització comarcal de Catalunya, i facultada
+per la Signatura del present Conveni en virtut de l'acord del Ple de la corporació de dala 31 de juliol de
+2018, assistida per la secretària de la corporació, la Sra.
+
+De l'altra,
+
+L'Il'lustríssima Senyora Núria Escarpanter i Olivet, alcaldessa de l'Ajuntament de Llançà, amb NIF
+P1709900C, en exercici de les facultats que li confereix l'article 21.1.b) de la Llei 7/1985, de 2 d'abril,
+reguladora de les Bases de Règim Local i l'article 53.1.a del Decret legislatiu 2/2003 de 28 d'abril, pel qual
+s'aprova el Text refós de la llei municipal i de règim local de Catalunya, i facultat per la signatura del present
+Conveni en virtut de l'acord del Ple de la corporació en data 15/06/2021 assistit pel secretari de la
+Corporació, el Sr.
+
+En endavant, l'Ajuntament i el CCAE, podran ser referits individualment com una "Part" i, conjuntament, com
+les "Parts".
+
+Ambdues Parts intervenen en virtut dels seus respectius càrrecs i en l'exercici de les facultats que tenen
+conferides per poder convenir i obligar-se en nom de les organitzacions que representen i, en virtut del
+nomenament expres, es reconeixen mutua i reciprocament la capacitat legal necessaria per a la formalització
+d'aquest conveni.
+
+MANIFESTEN
+
+I. Que l'Ajuntament és competent en matèria de polítiques de joventut en virtut de l'article 25.1 de la
+Llei 7/1985, de 2 d'abril, reguladora de les Bases del Règim Local (TLRBRL'), l'article 66.1 del Decret
+Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la llei municipal i de règim local de
+Catalunya CTRLMRLC") i l'article 7 de la Llei 33/2010, d'i d'octubre, de polítiques de joventut, que
+disposa que els governs locals de Catalunya també podran actuar en matèria de joventut, d'acord
+amb aquesta llei i la resta de legislació aplicable, enumerant l'article 13 les actuacions
+complementàries que poden dur a terme els municipis en matèria de joventut.
+
+<!-- pàgina 2 -->
+
+VI.
+
+VI
+
+Que el CCAE és competent en matèria de Joventut, en virtut de l'article 25, apartat 1.c, del Decret
+Legislatiu 4/2003, de 4 de novembre, pel qual s'aprova el Text refós de la Llei de l'organització
+comarcal de Catalunya ("TRLOCC") i en virtut de la Llei 33/2010, de l'1 d'octubre, de polítiques de
+joventut (article 14.2).
+
+L'article 14.1 de la Llei 33/2010, de polítiques de joventut, estableix que els ens locals
+supramunicipals han de vetllar perquè en els municipis de llur àmbit territorial es duguin a terme,
+amb nivells de qualitat homogenis, els serveis i les activitats complementàries en matèria de
+joventut dels ajuntaments.
+
+De conformitat amb l'article 11 de la LRJSP, la realització d'activitats de caràcter material o tècnic de
+la competència dels Òrgans administratius o de les entitats de dret públic podrà ser encomanada a
+altres Òrgans o entitats de dret públic de la mateixa o de diferent Administració, sempre que entre
+les seves competències estiguin aquestes activitats, per raons d'eficàcia o quan no es posseeixin els
+mitjans tècnics idonis per al seu exercici. En aquest sentit, quan l'encàrrec de gestió es faci entre
+Òrgans i entitats de dret públic de diferents administracions es formalitzarà mitjançant signatura del
+corresponent conveni entre elles. En termes similars es pronuncien els articles 10 i 116.2 de la Llei
+26/2010 de 3 d'agost, de règim jurídic i de procediment de les administracions públiques de
+Catalunya.
+
+Que, el CCAE i l'Ajuntament manifesten interès reciproc en que el CCAE li sigui encomanada la
+realització de determinades activitats en matèria de Joventut, les quals es detallaran en el Pacte 1
+del present Conveni, amb la finalitat de que les mateixes es duguin a terme amb major eficàcia i
+eficiència, i en benefici dels ciutadans, en tant que entitat supramunicipal de caràcter territorial més
+adient, agrupadora de municipis contigus i dotada d'equipament suficient a l'efecte.
+
+D'acord amb el manifestat anteriorment, les Parts pretenen contribuir en l'assoliment dels objectius
+esmentats en matèria de Joventut, en particular, garantir l'accés als serveis tècnics i
+desenvolupament de recursos i serveis pels joves de Llançà, i tot amb subjecció als criteris
+d'homogeneitat, qualitat, economia, eficiència i eficàcia.
+
+. Que degut a que en el nou Contracte Programa 2022-2025 en matèria de serveis socials i altres
+
+programes relatius al benestar social del Departament de Drets Socials, hi ha hagut reestructuració
+en les tasques pel que fa a les polítiques de joventut i modificacions en els seus territoris, s'haurà
+d'extingir el vigent Conveni de Delegació de Competències dels serveis de joventut de cadascun dels
+ajuntaments adherits, el termini del qual acabava l'any 2024, i, a través d'aquest nou conveni
+s'estableix una nova fórmula jurídica a través de la qual es formalitzarà la relació interadministrativa
+entre ambdues administracions, per tal de dur a terme les polítiques de joventut de la manera més
+eficaç i eficient possible.
+
+En virtut de tot l'exposat, i de conformitat amb l'article 11 de la Llei 40/2015, de 1 d'octubre, de règim jurídic
+del sector públic ("LRJSP") i l'article 10 de la Llei 26/2010, de 3 d'agost, de règim jurídic i de procediment de
+les administracions públiques de Catalunya, ambdues Parts subscriuen el present Conveni d'encomana de
+gestió ("Conveni"), que es regirà pels seguents
+
+PACTES
+
+<!-- pàgina 3 -->
+
+1.1.
+
+1.2.
+
+1.3.
+
+21.
+
+3.1.
+
+Objecte i naturalesa jurídica
+
+L'objecte d'aquest conveni és la formalització d'una encomana de gestió al Consell Comarcal de l'Alt
+Empordà per part de l'Ajuntament de Llançà, per a la realització de determinades activitats i
+projectes, de caràcter material i tècnic, en matèria de Joventut, en funció de les necessitats i les
+característiques del municipi i la seva població, concretament les seguents:
+
+a) Dissenyar i redactar el Pla Local de Joventut o bé, el Pla de Dinamització Juvenil, segons
+correspongui, a l'Ajuntament de Llançà, així com els diferents plans d'actuació anuals.
+
+b) Dissenyar serveis adreçats a la població juvenil en general que esdevinguin un recurs del
+qual puguin beneficiar-se els joves de Llançà.
+
+c) Desenvolupar accions, propostes i activitats participatives amb joves consensuades amb els
+representants de l'Ajuntament.
+
+d) Dur a terme activitats d'informació i assessorament als joves a través d'un discurs homogeni
+a tota la comarca.
+
+Les raons que justifiquen la formalització del present conveni son les seguents:
+
+a) Desenvolupar polítiques específiques adreçades als joves en el propi municipi de Llançà.
+
+b) Garantir l'equitat territorial i el reequilibri a la comarca en matèria de polítiques de joventut.
+
+c) Proveir el suport necessari als municipis per assolir el desplegament comarcal de les
+polítiques de joventut
+
+d) Es pretén garantir l'accés als ciutadans als serveis i programes de joventut de forma
+homogènia per a la globalitat de l'àmbit territorial del CCAE.
+
+e) Té per finalitat evitar o eliminar duplicitats administratives, procurar una gestió pública més
+eficient, facilitar la utilització conjunta de mitjans i serveis públics i contribuir a la realització
+d'activitats d'utilitat pública, de conformitat amb allò establert a l'article 57.
+
+El present conveni no implica la cessió de la titularitat de les competències de les Parts signatàries.
+Competència
+
+D'acord amb allò establert a les manifestacions I i II, la competència en la que es fonamenta
+l'actuació duta a terme per les Parts s'engloba dins de l'àmbit competencial de les mateixes.
+
+Obligacions de les Parts
+
+Per a l'assoliment dels objectius del Conveni, les Parts es comprometen a assumir les segients
+obligacions:
+
+Obligacions del ( ( dE:
+
+3.2.
+
+Sens perjudici d'altres obligacions previstes en el cos del present Conveni, el CCAE assumeix les
+seguents:
+
+a) Complir amb les accions i obligacions establertes en el present Conveni en els termes que
+recull la legislació.
+
+<!-- pàgina 4 -->
+
+b) Elaborar i planificar l'execució dels serveis i programes comarcals en matèria de joventut
+que es desenvolupin al municipi.
+
+c) Designar un tècnic compartit, personal del Consell Comarcal, de referència al municipi de
+Llançà. Aquest desenvoluparà la seva tasca de suport i impuls de polítiques de joventut a
+Llançà, d'acord amb el Pla Local de Joventut o bé en el disseny del Pla de Dinamització
+Juvenil, segons correspongui.
+
+d) Elaborar, planificar i gestionar el procés de contractació del tècnic compartit de joventut, si
+escau.
+
+e) Proporcionar la formació necessària al tècnic/a de joventut compartit/da per tal que pugui
+resoldre la seva tasca al municipi amb la màxima eficàcia.
+
+f) Realitzar totes les tasques necessàries per treballar de manera coordinada (reunions de
+seguiment, etc.), amb el/la tècnic/a compartit/da de joventut com també la coordinació amb
+la resta de tècnics de joventut de la comarca.
+
+g) Establir reunions periòdiques entre el tècnic de joventut compartit i el responsable designat
+per l'ajuntament de Llançà per tal de planificar i avaluar les accions en matèria de joventut
+que es duen a terme al municipi.
+
+h) Proporcionar el suport, assessorament i experiència, en la competència comarcal
+d'assistència i cooperació a l'Ajuntament, necessàries en el disseny de les accions adreçades
+a la població juvenil.
+
+i) Planificació, disseny i redacció del Pla Local de Joventut o del Pla de Dinamització Juvenil,
+segons correspongui.
+
+jj Respectar l'autonomia municipal en la presa de decisions de les accions que s'han de dur a
+terme en matèria de joventut, sempre i quan l'acció a realitzar entri dins els plantejaments o
+objectius del Pla Comarcal de Joventut i respecti els acords apuntats en aquest conveni.
+L'Ajuntament, com a ens delegant, podrà dictar els actes i resolucions de caràcter jurídic
+que donin suport o concretin l'activitat objecte d'encomana, però en cap cas no podrà
+alterar els termes del present conveni, en especial pel que fa a les activitats objecte
+d'encomana (pacte 1), sense l'oportuna modificació del mateix.
+
+x) Canviar, Si s'escau i atenent a raons d'ordenació geogràfica i/o criteris metodològics amb la
+finalitat de garantir el compliment de la present encomana de gestió, el tècnic de referència
+al municipi per un altre que formi part del mateix Servei de Joventut del Consell Comarcal
+de l'Alt Empordà.
+
+I) Complir totes les altres obligacions que resultin d'aquest conveni.
+
+obligacions de l'A
+
+33.
+
+Sens perjudici d'altres obligacions previstes en el cos del present Conveni, l'Ajuntament assumeix les
+seguents:
+a) Donar suport i facilitar la tasca del tècnic compartit de joventut en l'elaboració i execució
+del Pla Local de Joventut o bé el Pla de Dinamització Juvenil.
+b) Aprovar el Pla Local de Joventut, o bé el Pla de Dinamització Juvenil per l'òrgan de govern
+facultat per a fer-ho.
+c) Habilitar un espai equipat per tal que el tècnic compartit de joventut pugui realitzar la
+seva tasca.
+d) Dotar el tècnic compartit de joventut dels recursos necessaris per poder desenvolupar les
+tasques que se li encomanin.
+
+<!-- pàgina 5 -->
+
+3.4.
+
+35.
+
+3.6.
+
+4.
+
+4.1.
+
+4.2.
+
+5.1.
+
+e) Desenvolupar el Pla Local de Joventut segons correspongui al seu municipi.
+
+f) Crear una partida i destinar una part del pressupost anual per a l'execució del Pla Local de
+Joventut.
+
+g) Assumir totes les tasques administratives que se'n derivin del treball del tècnic compartit
+de joventut.
+
+h) Designar una persona, que actuarà com a interlocutor amb el Consell Comarcal i com a
+responsable polític de Joventut.
+
+i) Facilitar tota la documentació necessària per tal de fer correctament el Pla Local de
+Joventut i la seva posterior justificació.
+
+j) Respectar els horaris i el calendari de treball del tècnic compartit de joventut.
+
+R) Aportar la quantitat econòmica acordada per sufragar les despeses que genera la
+formalització de la present encomana.
+
+I) Col-laborar i participar amb el Consell Comarcal en tot allò que se'l requereixi en relació
+amb l'encomana objecte del present Conveni.
+
+m) Complir totes les altres obligacions que resultin d'aquest conveni.
+
+Per contribuir a l'acompliment dels objectius del present conveni durant la seva vigència, l'Ajuntament
+aportarà anualment al CCAE, mitjançant rebut bancari o transferència bancària, la quantitat de dotze
+mil vuitanta-un euros amb cinguanta-quatre cèntims (12.081,54€), per a l'any 2023. Aquesta
+aportació anirà destinada a cobrir les despeses derivades de la consecució de l'objecte d'aquest
+conveni que, bàsicament, es concreten les despeses derivades de la contractació i coordinació del
+tècnic.
+
+Per als seguents exercicis, la quantificació exacta de l'aportació assenyalada es farà en una addenda
+econòmica a aquest Conveni, que serà aprovada amb caràcter anual pels plens de l'Ajuntament i del
+CCAE.
+
+La quantitat acordada en aquest conveni no cobreix substitucions per baixes de personal. En cas de
+necessitat de substitució per baixa del personal assignat, el cost de substitució anirà a càrrec de
+l'ajuntament.
+
+Aplicació pressupostaria
+
+Les obligacions econòmiques derivades de l'aplicació del present Conveni en l'exercici en curs es
+carregaran a les seguents partides pressupostàries
+
+a) Partida 227.06 del pressupost de despeses de l'Ajuntament de Llançà.
+b) Partida 60 46 210 del pressupost d'ingressos del CCAE.
+
+La despesa corresponent a cada un dels segiients exercicis en que es mantingui en vigor el present
+Conveni queda condicionada a l'existència del corresponent crèdit adequat o suficient.
+
+Seguiment, vigilància i control
+
+Per al seguiment, vigilància i control de l'execució del Conveni es crea una Comissió de seguiment,
+que tindrà per finalitat vetllar pel compliment dels objectius d'aquell, efectuar un seguiment efectiu
+
+<!-- pàgina 6 -->
+
+del grau de compliment dels objectius i dels compromisos adquirits per cadascuna de les Parts, així
+com resoldre els dubtes i/o discrepàncies que puguin sorgir en l'aplicació, la interpretació i el
+compliment d'aquest Conveni.
+
+5.2. La citada Comissió estarà formada per dues persona/es representant/s de cada una de les Parts,
+designada per les presidències, direccions o gerències respectives.
+
+5.3. Aquesta Comissió es reunirà com a mínim dues vegades l'any i es regirà pel que estableix la
+LRJPAPC.
+
+5.4. En particular, la Comissió serà l'encarregada de:
+
+a)
+b)
+C)
+d)
+
+e)
+
+La coordinació i gestió del present Conveni.
+
+El seguiment dels objectius establerts en aquest Conveni.
+
+La coordinació, intercanvi, informació i seguiment tècnic de la programació de les activitats
+que es porten a terme en el municipi en matèria de Joventut.
+
+L'anàlisi de la realitat social del territori, les demandes, les noves necessitats, el funcionament
+i l'organització.
+
+Resoldre les controvèrsies que puguin sorgir en la interpretació i el compliment d'aquest
+Conveni.
+
+6. Vigència del conveni
+
+6.1. La vigència del present Conveni s'iniciarà el dia 1 de gener de 2023 i tindrà una durada inicial de quatre
+
+(4) anys.
+
+6.2. En qualsevol moment abans del venciment del termini inicial de vigència indicat, les Parts podran
+acordar prorrogar el Conveni per un període de, com a màxim, 4 anys addicionals.
+
+6.3. Les possibles pròrrogues, així com la renovació anual, estaran condicionades a l'existència de crèdit
+suficient i adequat a les corresponents aplicacions pressupostàries de les entitats signants.
+
+7 Causes de resolució i consegiiències aplicables en cas d'incompliment de les obligacions
+i compromisos del Conveni.
+
+7.41. El present Conveni s'extingirà pel compliment de les actuacions que conformen el seu objecte o per
+incórrer en una de les seguents causes de resolució:
+
+a)
+b)
+C)
+
+d)
+e)
+ij)
+
+El transcurs del termini de vigència del Conveni sense haver-se'n acordat la pròrroga.
+L'acord unànime dels signants.
+
+L'incompliment de les obligacions i compromisos assumits per part d'alguns dels signants o
+les reiterades deficiències en l'execució de les actuacions objecte del Conveni.
+
+Per decisió judicial declaratòria de la nul'litat del Conveni.
+
+L'impossibilitat d'aconseguir l'objecte o la finalitat prevista del Conveni.
+
+Qualsevol altra causa diferent a les anteriors previstes en el conveni o a les lleis.
+
+<!-- pàgina 7 -->
+
+7.2.
+
+73.
+
+8.1.
+
+9.1.
+
+10.
+
+10.1.
+
+10.2.
+
+10.3.
+
+10.4.
+
+En cas d'extinció anticipada del Conveni, els Òrgans competents de cadascuna de les Administracions
+acordaran i establiran de forma consensuada la forma de finalitzar les actuacions i compromisos en
+Curs, i en tot cas, fixaran un termini improrrogable per a la seva consecució, prèvia proposta de la
+Comissió de seguiment, en el cas que s'hagi constituit.
+
+En els supòsits d'extinció anticipada per causa imputable a una de les Parts aquesta indemnitzarà a
+l'altra pels danys i perjudicis que se li irroguin. En tots els casos d'extinció anticipada del Conveni
+s'evitarà que els abonaments, indemnitzacions o possibles compensacions previstes en aquesta
+clàusula suposin l'enriquiment i correlatiu empobriment injust per a les parts signants.
+
+Règim de modificació
+
+La modificació del present Conveni requerirà l'acord unànime de les Parts, haurà de constar per escrit
+en forma d'addenda i haurà de ser aprovat pels respectius Òrgans corporatius competents.
+
+Miscel'lània
+
+La signatura del present Conveni comporta la revocació de qualsevol conveni que, en relació amb la
+mateixa matèria, hagin firmat les Parts amb anterioritat.
+
+Protecció de dades de caràcter personal
+
+Totes dues parts s'obliguen al compliment del que estableix el Reglament (UE) 2016/679, del
+Parlament Europeu i del Consell, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques
+pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades (RGPD) i la Llei
+Orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i Garantia dels Drets Digitals
+(LOPD-GDD) i normativa complementària.
+
+Cada part tractarà les dades personals identificatives dels interlocutors i del personal de l'altra part
+amb la finalitat de gestionar l'encomana objecte del present Conveni. Per a obtenir més informació
+del tractament o per a accedir, rectificar, Suprimir i exercir la resta dels seus drets, els interessats es
+podran adreçar al Delegat de Protecció de Dades de cada part.
+
+L'entitat o Òrgan encomanat, és a dir Consell Comarcal de l'Alt Empordà, tindrà la condició
+d'encarregat del tractament de les dades de caràcter personal a les que pogués tenir accés en
+execució de l'encomana de gestió, i li és aplicable el que disposa la normativa de protecció de dades
+de caràcter personal.
+
+En aquest sentit, i tenint en compte que el Consell Comarcal de l'Alt Empordà gestionarà les activitats
+en matèria de Joventut, el Consell Comarcal assumirà les responsabilitats associades en el tractament
+de dades personals i garantia de la confidencialitat de la informació i les dades personals,
+principalment:
+a) Informar als usuaris de l'encomana objecte del present Conveni del tractament de dades que
+es portarà a terme, la identitat del responsable i les finalitats del tractament d'acord amb allò
+establert a la legislació.
+
+<!-- pàgina 8 -->
+
+b) Portar a terme el tractament de la informació i les dades personals únicament i exclusivament
+per a les finalitats relacionades directament amb l'encomana objecte del present Conveni,
+restant expressament prohibit utilitzar-los per a finalitats diferents.
+
+c) Garantir la confidencialitat, reserva i estricte secret professional respecte a la informació i les
+dades personal. Les obligacions de confidencialitat tindran una durada indefinida.
+
+d) Garantir l'aplicació de las mesures de seguretat que siguin d'aplicació en funció del nivell de
+risc associat a la informació.
+
+e) No realitzar transferència internacional de les dades fora de l'Espai Econòmic Europeu.
+
+f) Realitzar la gestió de les violacions de seguretat de dades, comunicant-les — si s'escau — a
+l'Autoritat Catalana de Protecció de Dades i als interessats en un termini màxim de 72 hores.
+
+g) Garantir i donar resposta en l'exercici dels seus drets d'acord amb la legislació vigent en
+matèria de protecció de dades.
+
+h) Regular i gestionar tota subcontractació de l'encomana objecte del present Conveni d'acord a
+la legislació vigent.
+
+11. Publicacions i Registre
+
+11.1.
+
+11.2.
+
+11.3.
+
+El present Conveni es publicarà integrament al Portal de Transparència d'ambdues Parts, de
+conformitat amb l'article 8 de la Llei 19/2014, del 29 de desembre, de transparència, accés a la
+informació pública i bon govern. Així mateix, i de conformitat amb l'article 14 i la Disposició addicional
+9 de la mateixa llei, el present Conveni s'haurà de trametre al Registre de Convenis de la Generalitat
+de Catalunya.
+
+Aquest conveni s'ha de publicar en el Diari Oficial de la Generalitat, d'acord amb el que estableix
+l'article 110.3 de la Llei 26/2010, del 3 d'agost, de règim jurídic i de procediment de les
+administracions públiques de Catalunya i en el BOP Girona, de conformitat amb l'article 11.3.b) de la
+Llei 40/2015, d'1 d'octubre, del Règim Jurídic del Sector Públic.
+
+Les Parts acorden que les obligacions previstes en aquest apartat relatives a la publicació al Registre
+de Convenis de la Generalitat de Catalunya, al Diari Oficial de la Generalitat i al BOP Girona seran
+dutes a terme per part del Consell Comarcal de l'Alt Empordà.
+
+12. Règim Jurídic
+
+12.1.
+
+El present Conveni li és d'aplicació la seguent normativa:
+
+a) Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic, en particular l'article 11
+(LRJSP).
+
+b) Llei 7/85, de 2 d'abril, reguladora de les Bases de Règim Local, en particular l'article 57
+(LRBRL).
+
+<!-- pàgina 9 -->
+
+C)
+
+d)
+
+e)
+
+)
+
+9)
+
+h)
+
+Llei 26/2010, de 3 d'agost, de Règim Jurídic i de Procediment de les Administracions
+Públiques a Catalunya, en particular l'erticle 10 (L26/2010).
+
+Decret legislatiu 2/2003, de 28 d'abril, pel que s'aprova el text refós de la llei municipal i de
+règim local de Catalunya (TRLMRLCat).
+
+Reial Decret 781/1986, de 18 d'abril, pel qual s'aprova el Text Refós de les disposicions
+legals vigents en matèria de règim local (RD 781/1986).
+
+Reial Decret 2568/1986, de 28 de novembre, que aprova el Reglament d'Organització,
+Funcionament i Règim jurídic de les Entitats Locals (ROFRJEL).
+
+Llei 39/2015, d'1 d'octubre, de Procediment Administratiu Comú de les Administracions
+Públiques (LPAC).
+
+La resta de normativa que sigui materialment aplicable a l'objecte del conveni.
+
+13. Jurisdicció competent
+
+13.1. Per a qualsevol questió o divergència que pugu derivar-se de la interpretació, aplicació O compliment
+de les presents condicions, les Parts se sotmeten a la jurisdicció contenciosa administrativa.
+
+len prova de conformitat amb el contingut del present Conveni, les Parts el signen per duplicat i a un sol
+
+efecte.
+Per part del Consell Comarcal de l'Alt Empordà Per part de l'Ajuntament de Llançà,
+Sònia Martínez — Signat digitalment per ds Teia por
+Juli - DNI Sònia Martínez Juli - sCarpantel. — Núria Escarpanter
+un DNI CAT) Olivet - DNI Olivet - DNI
+Data: 2023.01.17 eeharanaa ee)
+TCAT 12:35:19 4-01'00' (AUT) 13:22:47 40200"
+(TCAT)
+Sra. Sònia Martínez i Juli Sra. Núria Escarpanter i Olivet
+
+Dracirdanta Alcaldessa
+
+(Signat electrònicament pels presidents de les dues entitats i els respectius secretaris)
+

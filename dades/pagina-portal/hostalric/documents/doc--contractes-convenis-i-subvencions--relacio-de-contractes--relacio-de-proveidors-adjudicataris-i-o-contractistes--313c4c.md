@@ -1,0 +1,47 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--313c4c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "17083"
+titol: "Relació proveïdors exercici 2015"
+url: "https://seu-e.cat/documents/7738142/7990140/Relaci%C3%B3+prove%C3%AFdors+exercici+2015/67af9b19-52b2-4d90-94a3-c8eacb36191b"
+data: "2015"
+pdf: "https://seu-e.cat/documents/7738142/7990140/Relaci%C3%B3+prove%C3%AFdors+exercici+2015/67af9b19-52b2-4d90-94a3-c8eacb36191b"
+pagines: 1
+paraules: 347
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT D'HOSTALRIC
+DECLARACIÓ ANUAL D'OPERACIONS EXERCICI 2015:
+
+NIF
+
+COGNOMS I NOM O RAO SOCIAL
+
+MUNICIPI 1R TRIMESTRE/J 2N TRIMESTRE (3R TRIMESTREIA4T TRIMESTRE TOTAL
+B55149561 (LA PERRUQUERA GIRONA 0,00 El — 2.420,00€).—2.843,50€).—1.089,00 €l.—6.352,50 €
+B55135644 (ELECTRÒNICA GIRONA GIRONA 296,45 € 145,20 €l.— 6.638,29 € 0,00 El) — 7.079,94 €
+. o 83B (JOANBIGAS un HOSTALRIC 709,51 € 2.091,00 € 730,05 El — 4.184,51€).— 7.715,07 €
+B55134969 ISELVAMETALL HOSTALRIC 206,96 € 204,06 €)— 3.818,80 € 254,72 €) — 4.484,54 €
+B17144932 lEXCAVACIONS HOSTALRIC, SL HOSTALRIC 8.859,65 El — 25.730.54€).— 10.131,09€).—13.130,93€) 57.852,21 €
+B17826611 J SERVEIS INFORMÀTICS MIRSA, SL HOSTALRIC 0). —22.628,59€).— 5.892,44€l.—9.999,15€) 38.520,18 €
+Q1769001A Í SEGURETAT SOCIAL GIRONA lo 40.459.08€). —61.497,53€)—64.724,33€l 8107355 €) 247.754.49 €l
+B17425034 j CÀNOVAS ASSESSORAMENT I GESTIÓ, SL GIRONA 3.086,23 € 4.146,43 El —5.058,29 €).—5.606,18€).17.807,13 €
+B55022073 / LOGÍSTICA DE GUERRILLA, SL. HOSTALRIC 811,91 € 0,00 €).—3.028,03 € 948,64 €).— 4.788,58 €
+A17061557 / SISTEMES D'OFICINA DE GIRONA GIRONA 2751,08€). —— 1.630,85 € 135,42 €) — 4.173,76€).— 9.291,11 €
+A08015497 / GAS NATURAL, SDG, SA BLANES 2.22461€). —11.502,39 € 813,51 € 514,03 El. 15.054,54 €l
+A62332580 j NEXUS ENERGIA, SA BARCELONA 34.010,70 €l—29.579,70€).—39.190,01 €).—72.494,75 €) 175.275,16 €
+B209227323 l ICATEL NETVVORIC GIRONA 4.462,82 €)—6.213,89€) —3.79494€). —7.673,57 €)21.145,22€
+17931833 / MOTOR SPORI-MADÍ ss HOSTALRIC 595,77 € 1.118,77 El —1,106,24€). — 441,77 €) —3.262,55 €
+A55054241 J SERV. MEDJAMB.DE LA SELVA, NORA SA LLORET DE MAR 35.599,66 El. — 53.399,49 €).—54.020,98 €).—71.387,02 6) 214.408,05 €
+
+Hostalric, 23 de febràr de 2016
+
+L'Alcald
+
+Josep Antoni Frias I
+

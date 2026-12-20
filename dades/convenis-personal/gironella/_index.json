@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08092",
+  "nom": "Gironella",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://gironella.cat",
+  "slug_portal": "gironella"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/gironella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2016-8d91e1",
+   "titol": "Ajuntament de Gironella, empleats públics",
+   "data": "2016-04-21",
+   "url": "https://cido.diba.cat/convenis_collectius/6367882",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&04/062016000106.pdf&1&1b7fe5c8c850a303afed9885a43b71e1e5fa27a976a3a1176b2a1109bd2d717a",
+   "fitxer": "documents/CV-2016-8d91e1.md",
+   "pagines": 2,
+   "paraules": 948,
+   "sha256": "d2d9eba5dc6ce8a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

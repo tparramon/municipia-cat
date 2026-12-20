@@ -1,0 +1,88 @@
+---
+id: "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "08047"
+titol: "Ordenances fiscals"
+url: "https://seu-e.cat/ca/web/cardona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+data: "2026-12-19"
+font_ens: "https://cido.diba.cat/"
+pagines: 1
+paraules: 276
+extraccio: "html"
+motor: "6"
+---
+Consulta el text complet de les ordenances
+
+[OOFF 1 IMPOST SOBRE BENS IMMOBLES 2025](https://www.seu-e.cat/documents/9567221/19721201/OF+1+IMPOST+SOBRE+BENS+IMMOBLES+2025.pdf/da507d2d-1a1b-498f-921e-23e8749ae95e)
+
+[OOFF 2 IMPOST ACTIVITATS ECONÒMIQUES 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+2+IMPOST+ACTIVITATS+ECON%C3%92MIQUES+2024.pdf/337f60ee-f756-4b2c-8c74-c81b8f9b7dbb)
+
+[OOFF 3 IMPOST VEHICLES TRACCIO MECANICA 2025](https://www.seu-e.cat/documents/9567221/19721201/OF+3+IMPOST+VEHICLES+TRACCIO+MECANICA+2025.pdf/c62204a1-d305-407d-ab75-c57f39a484f2)
+
+[OOFF 4 IMPOST INCREMENT VALOR TERRENYS NATURALESA URBANA 2025](https://www.seu-e.cat/documents/9567221/19721201/OF+4+IMPOST+INCREMENT+VALOR+TERRENYS+NATURALESA+URBANA+2025.pdf/f7221d7a-d5ed-42ac-8619-4847462a3ca8)
+
+[OOFF 5 IMPOST CONSTRUCCIONS INSTAL.LACIONS I OBRES (ICIO) 2025](https://www.seu-e.cat/documents/9567221/19721201/OF+5+IMPOST+CONSTRUCCIONS+INSTAL.LACIONS+I+OBRES+%28ICIO%29+2025.pdf/9e542e79-6fd0-4aca-97f2-b2201d2391f7)
+
+[OOFF 6 C ESPECIALS 2023](https://www.seu-e.cat/documents/9567221/19721201/OF+6+C+ESPECIALS+2023.pdf/541aeeaa-a984-40ed-8e4a-9abb01f62837)
+
+[OOFF 7 SERVEIS GENERALS 2022](https://www.seu-e.cat/documents/9567221/19721201/OF+7+SERVEIS+GENERALS+2022.pdf/1e2ce198-9055-4c62-9c48-b07cefff08f1)
+
+[OOFF 8 TAXA INTERVENCIO ACTIVITATS 2025](https://www.seu-e.cat/documents/9567221/19721201/OF+8+TAXA+INTERVENCIO+ACTIVITATS+2025.pdf/f2df156b-4282-4295-a5c0-44cbc770ce1c)
+
+[OOFF 9 TAXA PISCINA 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+9+TAXA+PISCINA+2024.pdf/352da401-4a34-4379-a2d4-7feace9f5e72)
+
+[OOFF 10 TAXA SUBSOL SOL VOLADA 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+10+TAXA+SUBSOL+SOL+VOLADA+2024.pdf/8c4bea26-f5f3-482e-89d4-249fd3655e1d)
+
+[OOFF 11 TAXA APROFITAMENT ESPECIAL 2022](https://www.seu-e.cat/documents/9567221/19721201/OF+11+TAXA+APROFITAMENT+ESPECIAL+2022.pdf/b8576a78-5121-4b48-bfc2-6a6366b0d98d)
+
+[OOFF 12 TAXA EXPEDICIO DOCUMENTS 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+12+TAXA+EXPEDICIO+DOCUMENTS+2024.pdf/2faf268d-54e5-475d-841a-6ff0a43598ed)
+
+[OOFF 13 TAXA LLICENCIA AUTOTAXI 2020](https://www.seu-e.cat/documents/9567221/19721201/OF+13+TAXA+LLICENCIA+AUTOTAXI+2020.pdf/b9dcce8d-f65b-4ec8-b4e4-67a738b9b714)
+
+[OOFF 14 TAXA SERVEIS ESPECIALS VIGILANCIA 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+14+TAXA+SERVEIS+ESPECIALS+VIGILANCIA+2024.pdf/d34c3032-d1d2-4896-973d-c8d94f332d92)
+
+[OOFF 15 TAXA CEMENTIRI 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+15+TAXA+CEMENTIRI+2024.pdf/ffb9ab25-4ecc-499a-81c4-de55cf566274)
+
+[OOFF 16 TAXA SERVEI GESTIO RESIDUS 2025 +annexes](https://www.seu-e.cat/documents/9567221/19721201/OF+16+TAXA+SERVEI+GESTIO+RESIDUS+2025+%2Bannexes.pdf/b4eae2b7-1f4b-4d5f-bb2f-a69ce574ef18)
+
+[OOFF 17 TAXA RETIRADA VEHICLES 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+17+TAXA+RETIRADA+VEHICLES+2024.pdf/fc2ad489-8427-4b9f-a0aa-1963d36a8873)
+
+[OOFF 18 TAXA SONDATGES I RASES 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+18+TAXA+SONDATGES+I+RASES+2024.pdf/b3ae882d-d878-45be-aae6-1d5644c48efc)
+
+[OOFF 19 TAXA OCUPACIO MATERIAL CONSTRUCCIO 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+19+TAXA+OCUPACIO+MATERIAL+CONSTRUCCIO+2024.pdf/7392a8e4-a6e0-4e3d-96d4-8f6abad1d1c9)
+
+[OOFF 20 TAXA ENTRADES VEHICLES 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+20+TAXA+ENTRADES+VEHICLES+2024.pdf/b3fbb2a1-c8ac-453e-b0d3-51accf363f93)
+
+[OOFF 21 TAXA OCUPACIO TAULES I CADIRES 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+21+TAXA+OCUPACIO+TAULES+I+CADIRES+2024.pdf/aeebfafb-97ee-47aa-b1ec-9bbc1009e7f9)
+
+[OOFF 22 TAXA QUIOSCOS 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+22+TAXA+QUIOSCOS+2024.pdf/55a6e055-4776-48ab-ab20-dda2b0c74b90)
+
+[OOFF 23 TAXA OCUPACIO PARADES 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+23+TAXA+OCUPACIO+PARADES+2024.pdf/6360cd91-7ae7-4d76-8921-7136c3b77c72)
+
+[OOFF 24 TAXA VITRINES 2024](https://www.seu-e.cat/documents/9567221/19721201/OF+24+TAXA+VITRINES+2024.pdf/428bb572-1541-47c3-8c08-6f7a8316fd40)
+
+[OOFF 25 TAXA PUBLICITAT EMISSORA 2012](https://www.seu-e.cat/documents/9567221/19721201/OF+25+TAXA+PUBLICITAT+EMISSORA+2012.pdf/41f3fada-3b54-4758-afe6-41b18c95b46d)
+
+[OOFf 26 TAXA LLICENCIES URBANISTIQUES 2024](https://www.seu-e.cat/documents/9567221/19721201/Of+26+TAXA+LLICENCIES+URBANISTIQUES+2024.pdf/8b8ad55a-4618-45a9-8c10-cf3efc1beac9)
+
+[OOFF 27 P PUBLIC APARCAMENT CAN BADIA 2014](https://www.seu-e.cat/documents/9567221/19721201/OF+27+P+PUBLIC++APARCAMENT+CAN+BADIA+2014.pdf/3b445329-fc05-4d05-a976-515ce4f1fb10)
+
+[OOFF 28 TAXA ESTACIONAMENT ZONA BLAVA 2018](https://www.seu-e.cat/documents/9567221/19721201/OF+28+TAXA+ESTACIONAMENT+ZONA+BLAVA+2018.pdf/737bb9a2-d75f-4683-a7c8-d01b343f4c8e)
+
+[OOFF 29 TAXA ANIMALS DE COMPANYIA 2013](https://www.seu-e.cat/documents/9567221/19721201/OF+29+TAXA+ANIMALS+DE+COMPANYIA+2013.pdf/e29ac1d3-fb32-447a-8002-4afedad865f3)
+
+[OOFF 30 TAXA SERVEI CLAVEGUERAM 2025](https://www.seu-e.cat/documents/9567221/19721201/OF+30+TAXA+SERVEI+CLAVEGUERAM+2025.pdf/b429dd43-54c2-45c3-9fe0-8cf3bdc3445a)
+
+[OOFF 31 TAXA COWORKING 2022](https://www.seu-e.cat/documents/9567221/19721201/OF+31+TAXA+COWORKING+2022.pdf/846c3e8b-e230-4952-ad5b-bc4278162022)
+
+[OOFF 32 P PUBLIC ATENCIO DOMICILIARIA 2025](https://www.seu-e.cat/documents/9567221/19721201/Ord.+32++P+PUBLIC+ATENCIO+DOMICILIARIA++2025.pdf/2efe065e-e1ba-42e7-afb6-5b1740bf11f0)
+
+[ORDENANÇA GENERAL 2025](https://www.seu-e.cat/documents/9567221/19721201/ORDENAN%C3%87A+GENERAL+2025.pdf/be2b1896-3004-4d21-b342-e634c803642f)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22481718) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-10-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20538335) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-02-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18328503) | True |

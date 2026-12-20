@@ -1,0 +1,51 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--2900c5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "08145"
+titol: "Any 2022: Quart Trimestre. Capítol 6: Despesa de capital"
+url: "https://seu-e.cat/documents/9592283/0/cap+6+4t_Censurado.pdf/7a8e24a8-5140-4add-908e-1b1f46e50bc3"
+data: "2022"
+pdf: "https://seu-e.cat/documents/9592283/0/cap+6+4t_Censurado.pdf/7a8e24a8-5140-4add-908e-1b1f46e50bc3"
+pagines: 1
+paraules: 204
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DATA OBTENCIÓ: 14/04/2023 
+
+PÀG: 1 
+
+# **Ajuntament d´Olèrdola** 
+
+## RELACIÓ D´OBLIGACIONS RECONEGUDES AMB TERCERS 
+
+PER CAPÍTOLS, ARTICLES O CONCEPTES ECONÒMICS DEL PRESSUPOST DE DESP. DE L´EXERCICI CORRENT SELECCIONAT:CAPÍTOL 6 
+
+DES DEL DIA 01/10/2022 FINS EL 31/12/2022 
+
+|CIF|NOM O RAÓ SOCIAL||OBLIGACIONS<br>RECONEGUDES|
+|---|---|---|---|
+|F|ANTONI COLOME POCH||1.276,55|
+|F60705415|CET NOU VERD SCCL||9.845,55|
+|B67315705|DIPE INGENIERIA SLP||6.049,24|
+|B82846817|EDISTRIBUCION REDES DIGITALES, S.L.U.||452,55|
+|B60143377|EXCAVACIONS CHE, S.L.||52.509,47|
+|A61505418|GESTIO INTEGRAL D'AIGUES DE CATALUNYA (GIACSA)||193.416,75|
+|B64461312|GRUP VIADA MATARO, SL||770,79|
+|B99045379|HIBERUS SISTEMAS INFORMÁTICOS SL||4.392,30|
+|B55160071|ID WASTE SL||1.180,84|
+|C|JOSEP MA ORTIZ PRAT||2.178,00|
+|B43825199|OFIGRAFIC SERVEIS PERL'OFICINA S.L.||14.666,41|
+|B58847161|PELLISA RAFOLS S.L.||72,60|
+|B64161250|PUNT INFORMATIC I CREATIU SL||7.511,58|
+|B67138503|QTM FACILITY SL||36.492,44|
+|A25012386|ROMÀ INFRAESTRUCTURES I SERVEIS, SAU||131.050,57|
+|B64582216|RUTER TECNOLOGIA SL||3.932,50|
+|B43682590|SERVEIS INFORMATICS JOSEP OLAYA CASALS SL||6.503,63|
+|B08948267|URCOTEX INMOBILIARIA SLU||15.596,57|
+|||TOTAL|487.898,34|
+

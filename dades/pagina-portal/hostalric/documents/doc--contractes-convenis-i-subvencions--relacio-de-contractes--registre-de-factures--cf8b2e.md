@@ -1,0 +1,59304 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--cf8b2e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "17083"
+titol: "Registre de factures (en format ods)."
+url: "https://www.seu-e.cat/documents/7738142/12997355/REGISTRE+DE+FACTURES+2021+ODS/8d6a99f4-afd5-438e-b40a-4a71fe43147f"
+data: "2021"
+pdf: "https://www.seu-e.cat/documents/7738142/12997355/REGISTRE+DE+FACTURES+2021+ODS/8d6a99f4-afd5-438e-b40a-4a71fe43147f"
+pagines: 1
+paraules: 76516
+extraccio: "odt"
+motor: "6"
+---
+N. d'entrada
+
+Data
+
+N. de document
+
+Data doc.
+
+Import total
+
+Tercer
+
+Nom
+
+Text Explicatiu
+
+Exercici
+
+Orgànica
+
+Programa
+
+Econòmica
+
+F/2020/1
+
+05/10/2020
+
+4262/2020
+
+26/08/2020
+
+54,55 €
+
+MARIA ELISA ANDRES ROMERO
+
+Certificació de càrregues
+
+2020
+
+0
+
+920
+
+2269902
+
+F/2020/10
+
+21/10/2020
+
+F00384/20
+
+21/10/2020
+
+1.894,86 €
+
+J63177232
+
+VILA-SALBANYÀ-MARTÍ ADVOCATS ASSOC.SCP
+
+Honoraris jurídics recurs llar d'infants
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/100
+
+16/12/2020
+
+1001153918
+
+01/12/2020
+
+170,01 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança accidents treballs comun. pòlissa 516709 3/12/20 a 3/12/2
+
+2020
+
+0
+
+920
+
+22401
+
+F/2020/101
+
+03/12/2020
+
+A1662
+
+26/11/2020
+
+893,65 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Lots de Nadal
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/102
+
+16/12/2020
+
+T10
+
+02/12/2020
+
+43,76 €
+
+BASILE DUTOYA
+
+Taller butacada mes de novembre
+
+2020
+
+0
+
+334
+
+47902
+
+F/2020/103
+
+16/12/2020
+
+21
+
+12/12/2020
+
+35,64 €
+
+EULÀLIA PARERA
+
+Flors per la via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/104
+
+16/12/2020
+
+A200333
+
+30/11/2020
+
+363,00 €
+
+LUIS FERNANDEZ PIÑEIRO
+
+Servei de recollida de vehicles mes de novembre
+
+2020
+
+0
+
+133
+
+2279901
+
+F/2020/105
+
+16/12/2020
+
+1465
+
+10/12/2020
+
+653,40 €
+
+B17428749
+
+EQUIP TECNIC TOPOGRAFIC,SL.
+
+Aixecament topogràfic abocador costat zona esportiva
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/106
+
+16/12/2020
+
+2020120752
+
+07/12/2020
+
+358,18 €
+
+B65469553
+
+BESTWIND SOLUTIONS
+
+Reparació desfibrador baixada de l'Estació
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/107
+
+16/12/2020
+
+712
+
+09/12/2020
+
+12,10 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Reparació vehicle Ford Transit matrícula 0953FGF
+
+2020
+
+0
+
+920
+
+21401
+
+F/2020/108
+
+16/12/2020
+
+107
+
+30/11/2020
+
+2.914,91 €
+
+B55028393
+
+CORSUNSKY
+
+Reparació i defensa jurídica Mancomunitat Verge dels Socors
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/109
+
+16/12/2020
+
+10085
+
+30/11/2020
+
+346,06 €
+
+B60151081
+
+PALAUPUBLIECO, SL
+
+Vestuari guies
+
+2020
+
+0
+
+334
+
+2210502
+
+F/2020/11
+
+25/11/2020
+
+200492
+
+31/10/2020
+
+885,72 €
+
+G17053588
+
+CET MONTSENY-GUILLERIES
+
+Desinfecció zona esportiva mes d'octubre
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/110
+
+16/12/2020
+
+836
+
+05/12/2020
+
+105,88 €
+
+B17772203
+
+SERVISYSTEM LLORET, SL
+
+Reparació camares de seguretat
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/111
+
+16/12/2020
+
+842
+
+05/12/2020
+
+145,20 €
+
+B17772203
+
+SERVISYSTEM LLORET, SL
+
+Reparació camares de seguretat
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/112
+
+16/12/2020
+
+200538
+
+30/11/2020
+
+442,86 €
+
+G17053588
+
+CET MONTSENY-GUILLERIES
+
+Desinfecció zona esportiva mes de novembre
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/113
+
+03/12/2020
+
+1201100376
+
+30/11/2020
+
+53,78 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions edificis
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/114
+
+17/12/2020
+
+2020-00472
+
+04/12/2020
+
+144,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs gestió de l'estrès per comandaments
+
+2020
+
+0
+
+920
+
+1620001
+
+F/2020/115
+
+17/12/2020
+
+979
+
+30/11/2020
+
+240,65 €
+
+JOAN BIGAS VIDAL
+
+Ajuda de llibres a l'IES Vescomtat de Cabrera
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/116
+
+17/12/2020
+
+1201200025
+
+15/12/2020
+
+186,47 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Focus carrosses reis
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/117
+
+17/12/2020
+
+PLR001N0565453
+
+14/12/2020
+
+109,88 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça de la Vila periode: 09/11/2020 a 10/12/2020
+
+2020
+
+0
+
+165
+
+2210001
+
+F/2020/118
+
+17/12/2020
+
+PNR001N0415478
+
+14/12/2020
+
+26,38 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça Bous periode: 12/10/2020 a 10/12/2020
+
+2020
+
+0
+
+165
+
+2210001
+
+F/2020/119
+
+17/12/2020
+
+1201200192
+
+15/12/2020
+
+350,46 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material magatzem
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/12
+
+25/11/2020
+
+B5
+
+23/11/2020
+
+484,00 €
+
+Pere Rifà
+
+Redacció plec administratiu per la licitació cami dels ollers
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/120
+
+17/12/2020
+
+1201200070
+
+15/12/2020
+
+18,88 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions altres instal·lacions
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/121
+
+17/12/2020
+
+03/12,2020
+
+14/12/2020
+
+1.391,50 €
+
+RAFAEL PÉREZ SÁNCHEZ
+
+Creació de continguts editorial per ús a nivell comunicatiu a turisme
+
+2020
+
+0
+
+334
+
+2210502
+
+F/2020/122
+
+17/12/2020
+
+105
+
+15/12/2020
+
+1.800,48 €
+
+B17605544
+
+TANCATS DE LA SELVA, SL
+
+Substitució filat malmès zona esportiva municipal
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/123
+
+17/12/2020
+
+23
+
+14/12/2020
+
+332,64 €
+
+J55186100
+
+CARNISSERIA LLACH, SC
+
+Lots de Nadal Can Llach
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/124
+
+23/12/2020
+
+106
+
+30/11/2020
+
+3.569,50 €
+
+B55028393
+
+CORSUNSKY
+
+Honoraris jurídics contenciosos Mancomunitat
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/125
+
+23/12/2020
+
+15
+
+14/12/2020
+
+273,90 €
+
+B17747072
+
+AGRO BREDA SL - CAN TUSELL
+
+Carn. Can Tusell Lots Nadal
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/126
+
+23/12/2020
+
+646
+
+16/12/2020
+
+13.575,10 €
+
+B17502675
+
+AUFUCE, SL
+
+Taxa de manteniment i conservació del cementiri 2020.
+
+2020
+
+0
+
+1522
+
+2279901
+
+F/2020/127
+
+23/12/2020
+
+F20110476-dup
+
+30/11/2020
+
+2.690,00 €
+
+52309769966
+
+NEU NOUVELLES ÉDITIONS D
+
+Publicitat al mercat francès
+
+2020
+
+0
+
+334
+
+2210502
+
+F/2020/128
+
+23/12/2020
+
+67
+
+05/12/2020
+
+261,36 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica sefarí Pitarra novembre
+
+2020
+
+0
+
+338
+
+2279901
+
+F/2020/129
+
+23/12/2020
+
+32-478/20
+
+16/12/2020
+
+332,75 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Tríptics de Nadal
+
+2020
+
+0
+
+920
+
+2229902
+
+F/2020/13
+
+25/11/2020
+
+B6
+
+23/11/2020
+
+484,00 €
+
+Pere Rifà
+
+Redacció plec administratiu licitació del projecte Talús de can llens
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/130
+
+29/12/2020
+
+200592
+
+30/11/2020
+
+125,84 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/131
+
+29/12/2020
+
+2704
+
+24/12/2020
+
+278,30 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari per a la policia
+
+2020
+
+0
+
+920
+
+2210401
+
+F/2020/132
+
+23/12/2020
+
+PLR001N0573805
+
+21/12/2020
+
+74,71 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. semàfor periode: 15/10/2020 a 15/12/2020
+
+2020
+
+0
+
+165
+
+2210001
+
+F/2020/133
+
+29/12/2020
+
+2020023806
+
+22/12/2020
+
+1.038,31 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+quota educador social mes de novembre
+
+2020
+
+0
+
+231
+
+46502
+
+F/2020/134
+
+29/12/2020
+
+2020023772
+
+22/12/2020
+
+359,22 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratiu B.Social novembre
+
+2020
+
+0
+
+231
+
+46510
+
+F/2020/135
+
+29/12/2020
+
+PMR001N0535363
+
+17/12/2020
+
+125,97 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas pavelló periode: 06/11/2020 a 11/12/2020
+
+2020
+
+0
+
+920
+
+2210201
+
+F/2020/136
+
+29/12/2020
+
+PMR001N0535364
+
+17/12/2020
+
+490,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas can llensa periode: 06/11/2020 a 11/12/2020
+
+2020
+
+0
+
+920
+
+2210201
+
+F/2020/137
+
+29/12/2020
+
+2050
+
+24/12/2020
+
+786,50 €
+
+JUAN BASTIDA LAPLAZA
+
+Coordinació de seguretat i salut obres construcció deixalleria munic
+
+2020
+
+0
+
+162
+
+60901
+
+F/2020/138
+
+29/12/2020
+
+695
+
+28/12/2020
+
+4.440,70 €
+
+DAVID ALBURNÀ I MARCO (MAD)
+
+Adquisició d'una centraleta de veu IP
+
+2020
+
+0
+
+920
+
+64101
+
+F/2020/139
+
+05/01/2021
+
+T11
+
+29/12/2020
+
+180,00 €
+
+BASILE DUTOYA
+
+Tallers batucada mes de desembre
+
+2020
+
+0
+
+334
+
+47902
+
+F/2020/14
+
+25/11/2020
+
+2020020984
+
+17/11/2020
+
+1.328,08 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa inspeccions tributàries mes de setembre
+
+2020
+
+0
+
+920
+
+46501
+
+F/2020/140
+
+05/01/2021
+
+24993
+
+18/12/2020
+
+130,70 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Copies copiadores oficines, 1r i 2n pis
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/141
+
+05/01/2021
+
+A/20200010991
+
+09/12/2020
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Edicte procés selectiu d'una plaça oficial de segona
+
+2020
+
+0
+
+920
+
+2200101
+
+F/2020/142
+
+05/01/2021
+
+95
+
+24/12/2020
+
+217,80 €
+
+B55018105
+
+MONMART SERVEIS JARDINERIA I FORESTAL,SL
+
+Triturar i apilar branques amb tractor
+
+2020
+
+0
+
+171
+
+2279901
+
+F/2020/143
+
+29/12/2020
+
+17
+
+27/12/2020
+
+2.400,00 €
+
+MANEL CASTANYER NEGRE
+
+Obsequi gent gran
+
+2020
+
+0
+
+338
+
+2260901
+
+F/2020/144
+
+29/12/2020
+
+5
+
+20/12/2020
+
+3.695,64 €
+
+B55299994
+
+ALCA SERVIAUDIT
+
+Assessorament de comptabilitat i intervenció
+
+2020
+
+0
+
+920
+
+2279905
+
+F/2020/145
+
+05/01/2021
+
+41
+
+28/12/2020
+
+1.210,00 €
+
+GREGORI AMENGOL PERELLÓ
+
+Actuació de l'espectacle IMPRO SIDE STORY el 27 de desembre de 2020
+
+2020
+
+0
+
+334
+
+47901
+
+F/2020/146
+
+05/01/2021
+
+2051
+
+24/12/2020
+
+3.388,00 €
+
+JUAN BASTIDA LAPLAZA
+
+Projecte executiu reposició talus aparcament de Can Llensa
+
+2020
+
+0
+
+1522
+
+61903
+
+F/2020/147
+
+05/01/2021
+
+5793
+
+28/12/2020
+
+106,29 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Cinta doble cara i puntura spray negra
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/148
+
+31/12/2020
+
+5795
+
+28/12/2020
+
+189,49 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material d'oficina
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/149
+
+07/01/2021
+
+1137
+
+28/12/2020
+
+2.268,00 €
+
+JOAN BIGAS VIDAL
+
+Subministrament dels calendaris de l'any 2021
+
+2020
+
+0
+
+920
+
+2229902
+
+F/2020/15
+
+26/11/2020
+
+664
+
+17/11/2020
+
+28.749,25 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Serveis gestió de residus mes d'octubre
+
+F/2020/150
+
+07/01/2021
+
+483
+
+23/12/2020
+
+452,24 €
+
+B62400262
+
+MODI, SL
+
+Ampliació xarxa corporativa - Dipòsit
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/151
+
+07/01/2021
+
+56NO/20
+
+24/12/2020
+
+231,00 €
+
+JOAN BOHER FRIGOLA (CIA L'ESCARBAT)
+
+Sessió contes infantils a la sala serafí pitarra
+
+2020
+
+0
+
+334
+
+47905
+
+F/2020/152
+
+07/01/2021
+
+S20C04035
+
+28/12/2020
+
+171,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia ovh gata
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/153
+
+03/12/2020
+
+1201100259
+
+30/11/2020
+
+663,81 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Cablejat ajuntament
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/154
+
+07/01/2021
+
+201245
+
+22/12/2020
+
+283,14 €
+
+B67152173
+
+CROUS EXPERT SL
+
+Bancs parcs infantils
+
+2020
+
+0
+
+171
+
+63501
+
+F/2020/155
+
+12/01/2021
+
+2020023164
+
+15/12/2020
+
+312,50 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei suport i assistència gestió patrimoni documental
+
+2020
+
+0
+
+231
+
+46520
+
+F/2020/156
+
+12/01/2021
+
+2020-0019
+
+14/02/2020
+
+385,00 €
+
+MARTA ESMARATS BIGAS
+
+Espectacle al teatre per alumnes educació infantil CEIP
+
+2020
+
+0
+
+334
+
+47905
+
+F/2020/157
+
+12/01/2021
+
+4010135
+
+15/12/2020
+
+160,47 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua potable
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/158
+
+13/01/2021
+
+2020028
+
+29/12/2020
+
+4.556,05 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Instal·lar fibra òptica a la deixalleria municipal
+
+2020
+
+0
+
+162
+
+60901
+
+F/2020/159
+
+13/01/2021
+
+CREF20000385
+
+28/12/2020
+
+435,50 €
+
+A08721177
+
+CONDIS SUPERMERCATS SA 561
+
+Compra aliments per carites
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/16
+
+26/11/2020
+
+2020021390
+
+23/11/2020
+
+7.000,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació cofinançament proj. Vescomtat de Cabrera 2020
+
+2020
+
+0
+
+231
+
+46513
+
+F/2020/160
+
+13/01/2021
+
+1138
+
+28/12/2020
+
+156,79 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina i jocs per infants
+
+F/2020/161
+
+13/01/2021
+
+SIN_DOCU
+
+13/01/2021
+
+25,00 €
+
+SIN_NIF
+
+FACEBOOK IRELAND LIMITED
+
+Publicitat Turisme
+
+2020
+
+0
+
+334
+
+2210502
+
+F/2020/162
+
+18/01/2021
+
+1139
+
+28/12/2020
+
+14,00 €
+
+JOAN BIGAS VIDAL
+
+Material oficina biblioteca
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/163
+
+22/12/2020
+
+2675
+
+22/12/2020
+
+82,28 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Roba per la brigada municipal
+
+2020
+
+0
+
+920
+
+2210401
+
+F/2020/164
+
+18/01/2021
+
+201244
+
+22/12/2020
+
+1.633,50 €
+
+B67152173
+
+CROUS EXPERT SL
+
+Bancs mobiliari urbà
+
+2020
+
+0
+
+171
+
+21501
+
+F/2020/165
+
+18/01/2021
+
+2020-147101
+
+24/11/2020
+
+360,57 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Material reparacions edificis
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/166
+
+18/01/2021
+
+5684
+
+18/12/2020
+
+550,48 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions altres instal·lacions
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/167
+
+18/01/2021
+
+11709
+
+14/12/2020
+
+111,68 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Material reparacions altres instal·lacions
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/168
+
+17/12/2020
+
+S20C04001
+
+17/12/2020
+
+107,98 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirugia castració gats de la colònia de gats d'Hostalric
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/169
+
+18/01/2021
+
+20015
+
+30/11/2020
+
+100,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Taller de memòria gent gran, mes de novembre
+
+2020
+
+0
+
+231
+
+2279902
+
+F/2020/17
+
+26/11/2020
+
+2020021402
+
+23/11/2020
+
+3.500,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació servei dinamització empresarial any 2020
+
+2020
+
+0
+
+231
+
+46517
+
+F/2020/170
+
+27/01/2021
+
+20/2020
+
+31/12/2020
+
+2.016,63 €
+
+JORDI CASASSAYAS CABANAS
+
+Servei coordinador de turisme d'Hostalric mes de desembre
+
+2020
+
+0
+
+334
+
+2279901
+
+F/2020/171
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+958,46 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Fracció paper i cartró 2020
+
+2020
+
+0
+
+1621
+
+46502
+
+F/2020/172
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+1.550,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes de novembre
+
+2020
+
+0
+
+231
+
+46501
+
+F/2020/173
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+108.651,18 €
+
+A48027056
+
+ELECNOR, SA
+
+Primera fase renovació enllumenat públic exterior
+
+2020
+
+0
+
+1522
+
+61907
+
+F/2020/174
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+180,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller batucada mes de desembre
+
+2020
+
+0
+
+334
+
+47902
+
+F/2020/175
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+10,91 €
+
+MARIA ELISA ANDRES ROMERO
+
+Honoraris registre de la propiertat
+
+2020
+
+0
+
+920
+
+2269902
+
+F/2020/176
+
+27/01/2021
+
+133-2020
+
+31/12/2020
+
+100,01 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i coordinació projecte gat desembre 2020
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/177
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+266,06 €
+
+B66541988
+
+ZOOETHICS ETHICAL ANIMAL
+
+Servei control de coloms mes de desembre
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/178
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+127,78 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Tinta impressores
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/179
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+3.079,93 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Adquisició de dos portàtils
+
+2020
+
+0
+
+920
+
+64101
+
+F/2020/18
+
+26/11/2020
+
+2020021012
+
+17/11/2020
+
+312,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació serv. extraord. recollida animals 3r T
+
+2020
+
+0
+
+231
+
+46506
+
+F/2020/180
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+1.355,88 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Compra d'un commutador per la centraleta de veu IP
+
+2020
+
+0
+
+920
+
+2200201
+
+F/2020/181
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica
+
+2020
+
+0
+
+920
+
+2279902
+
+F/2020/182
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+1.108,03 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica
+
+2020
+
+0
+
+920
+
+2279902
+
+F/2020/183
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+90,75 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Registre domini ipunthostalric.cat
+
+2020
+
+0
+
+920
+
+2279902
+
+F/2020/184
+
+27/01/2021
+
+371
+
+31/12/2020
+
+15,17 €
+
+B17455015
+
+AGROBOTIGA EL MAGATZEM SL .
+
+Abonament de plantes
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/185
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+367,94 €
+
+B17444746
+
+SERVICOM GIRONA 95 INSTAL.I MAQ.SLU
+
+Lloguer grups electrògens cavalcada reis
+
+2020
+
+0
+
+334
+
+47901
+
+F/2020/186
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+364,24 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social novembre
+
+2020
+
+0
+
+231
+
+46504
+
+F/2020/187
+
+27/01/2021
+
+SIN_DOCU
+
+27/01/2021
+
+1.143,49 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Tractament FORM mes de novembre
+
+2020
+
+0
+
+1623
+
+46502
+
+F/2020/188
+
+27/01/2021
+
+130146
+
+27/11/2020
+
+386,81 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Material reparacions altres instal·lacions
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/189
+
+27/01/2021
+
+A 440983
+
+15/12/2020
+
+1.286,84 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Material higiènic per a la via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/19
+
+26/11/2020
+
+2020020998
+
+17/11/2020
+
+50,79 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T09 actualit. cadastral octubre
+
+2020
+
+0
+
+920
+
+46502
+
+F/2020/190
+
+27/01/2021
+
+A 440943
+
+09/12/2020
+
+758,67 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Material higiènic per la via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/191
+
+27/01/2021
+
+2020022499
+
+09/12/2020
+
+270,89 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. voluminosos octubre
+
+2020
+
+0
+
+1623
+
+46503
+
+F/2020/192
+
+27/01/2021
+
+A 200235
+
+15/12/2020
+
+758,67 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Higienitzant via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/193
+
+29/12/2020
+
+54
+
+28/12/2020
+
+3.005,64 €
+
+ABDELALI BOUGHAFOUR
+
+Feines de desbrossar zones verdes
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/194
+
+27/01/2021
+
+5791
+
+28/12/2020
+
+394,76 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Pantalles facials per les eleccions
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/195
+
+22/12/2020
+
+2674
+
+22/12/2020
+
+23,75 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Pala pistola policia local
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/196
+
+27/01/2021
+
+47
+
+30/11/2020
+
+108,90 €
+
+SALVADOR SALA TORRENT
+
+Servei camió grua manteniment via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/197
+
+27/01/2021
+
+53
+
+14/12/2020
+
+408,32 €
+
+FRANCESC BASSAS SAPE
+
+Torrons pels lots de Nadal
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/198
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+181,40 €
+
+A17040361
+
+GERSAL, SA
+
+Material per reparar fuita C/ La Selva
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/199
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+106,70 €
+
+A17040361
+
+GERSAL, SA
+
+Material pel servei d'abastament d'aigua potable
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/2
+
+19/11/2020
+
+12
+
+16/11/2020
+
+1.847,63 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer casal dels avis mes de desembre
+
+2020
+
+0
+
+150
+
+20201
+
+F/2020/20
+
+26/11/2020
+
+F20342
+
+17/11/2020
+
+2.904,00 €
+
+B17646563
+
+A.B.M. SERVEIS D'ENGINYERIA I CONSULTING SLU
+
+informe tècnic causes bolcament dels talús del mur del castell
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/200
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+100,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP, taller de memòria per la gent gran, mes de desembre 202
+
+2020
+
+0
+
+231
+
+2279902
+
+F/2020/201
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+216,59 €
+
+ESG17053588
+
+ASS. MONTSENY GUILLERIES
+
+Desinfecció quinzenal ZEM mes de desembre
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/202
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+295,02 €
+
+ESG17053588
+
+ASS. MONTSENY GUILLERIES
+
+Servei de control de plagues
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/203
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+27,49 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+material reparacions altres instal·lacions dels edificis
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/204
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+147,08 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Material per al servei d'aigua
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/205
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+569,98 €
+
+B55134969
+
+SELVAMETALL, SL
+
+reparacions via pública i edificis
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/206
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+14.581,02 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Construcció deixalleria municipal
+
+2020
+
+0
+
+162
+
+60901
+
+F/2020/207
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei d'assessoria i gestoria laboral i fiscal any 2020
+
+2020
+
+0
+
+920
+
+2279901
+
+F/2020/208
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+1.699,66 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Treballs manteniment via pública mes de desembre
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/209
+
+28/01/2021
+
+20091
+
+02/12/2020
+
+102,85 €
+
+B62809827
+
+ES NOU VIDRES I ALUMINIS, SLU
+
+Reparació finestra sala de plens
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/21
+
+26/11/2020
+
+1200276394
+
+25/07/2020
+
+63,78 €
+
+G28029643
+
+SOCIETAT GENERAL D'AUTORS I EDITORS
+
+Drets d'autor racó del casal, 3r trimestre
+
+2020
+
+0
+
+338
+
+2269901
+
+F/2020/210
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+109,41 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+liquidació quota teleassistència mes de novembre
+
+2020
+
+0
+
+231
+
+46503
+
+F/2020/211
+
+28/01/2021
+
+0684/2020
+
+30/11/2020
+
+1.078,03 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Reparacions via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/212
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+187,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Servei transport col·lectiu urbà de viatgers
+
+2020
+
+0
+
+441
+
+2279901
+
+F/2020/213
+
+28/01/2021
+
+202724
+
+31/12/2020
+
+459,38 €
+
+B55218317
+
+CIS INFORMATICA I SISTEMES SL
+
+Paquet ADOBE per turisme
+
+2020
+
+0
+
+920
+
+2200201
+
+F/2020/214
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+191,25 €
+
+JAUME COSTA PONT
+
+taller de fotografia teatre Serafí Pitarra
+
+2020
+
+0
+
+334
+
+47902
+
+F/2020/215
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+278,64 €
+
+B30515316
+
+ANARPLAST, SL
+
+paper reciclat
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/216
+
+28/01/2021
+
+196
+
+01/12/2020
+
+195,00 €
+
+B22226518
+
+AB INGENIERIA CIVIL SL
+
+Imán per aixecar les tapes de la clavagueres
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/217
+
+28/01/2021
+
+975
+
+28/11/2020
+
+132,22 €
+
+JOAN BIGAS VIDAL
+
+Tinta casal dels avis
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/218
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+383,52 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+servei postal mes de desembre de 2020
+
+2020
+
+0
+
+920
+
+2229901
+
+F/2020/219
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+654,61 €
+
+B58504127
+
+PORTES ESCRICHE, SL
+
+reparació porta
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/22
+
+26/11/2020
+
+S20C03548
+
+17/11/2020
+
+107,98 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirugia castració gat de la colònia de gats
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/220
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+45,98 €
+
+JOSEP MA. FERNANDEZ PUJOLAR(FERR.PUJOLAR
+
+reparació porta
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/221
+
+28/01/2021
+
+2020024193
+
+30/12/2020
+
+7.679,88 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+tractament fracció resta mes de novembre
+
+2020
+
+0
+
+1623
+
+46501
+
+F/2020/222
+
+28/01/2021
+
+775
+
+16/12/2020
+
+28.749,25 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei gestió de residus mes de novembre
+
+F/2020/223
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+92,93 €
+
+Q0801175A
+
+CONSORCI ADMINISTRACIÓ OBERTA CATALUNYA
+
+T-CAT Laia, M.Angels i Mònica
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/224
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+200,00 €
+
+R05800395E
+
+FUNDACIO PERE TARRES
+
+curs monitor/a de lleure
+
+2020
+
+0
+
+334
+
+47902
+
+F/2020/225
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+183,91 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+netejador de frens
+
+2020
+
+0
+
+920
+
+21401
+
+F/2020/226
+
+28/01/2021
+
+AL/37209
+
+18/12/2020
+
+2.297,06 €
+
+B58811241
+
+FERRETERIA GRIMAL SL.
+
+Aixacament de la tanca perimetral de la graderia del camp de futbol
+
+2020
+
+0
+
+1522
+
+61910
+
+F/2020/227
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+479,40 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+còpies de seguretat
+
+2020
+
+0
+
+920
+
+2279902
+
+F/2020/228
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+1.293,44 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+llicències office tots els pc's
+
+2020
+
+0
+
+920
+
+2279902
+
+F/2020/229
+
+28/01/2021
+
+20107104
+
+15/12/2020
+
+133,86 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua
+
+2020
+
+0
+
+920
+
+2210101
+
+F/2020/23
+
+26/11/2020
+
+S20C03568
+
+19/11/2020
+
+225,98 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Esterilització gats de la colònia de gats
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/230
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+464,60 €
+
+A08721177
+
+CONDIS SUPERMERCATS SA 561
+
+carites
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/231
+
+28/01/2021
+
+4010136
+
+15/12/2020
+
+396,98 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/232
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+993,02 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+reparació via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/233
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+81,68 €
+
+B67321349
+
+COSTA BRAVA BEER COMPANY SL
+
+caixes de cerveza
+
+2020
+
+0
+
+334
+
+2210501
+
+F/2020/234
+
+21/12/2020
+
+138556
+
+17/12/2020
+
+363,94 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Material reparacions altres instal·lacions
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/235
+
+28/01/2021
+
+07/12,2020
+
+22/12/2020
+
+544,50 €
+
+RAFAEL PÉREZ SÁNCHEZ
+
+Segona part gravació de vídeo promocional Hostalric
+
+2020
+
+0
+
+334
+
+2210502
+
+F/2020/236
+
+28/01/2021
+
+2056
+
+24/12/2020
+
+907,50 €
+
+JUAN BASTIDA LAPLAZA
+
+Elaboració tarifes aigua
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/237
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+132,91 €
+
+A08665838
+
+BON PREU, SAU
+
+carites
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/238
+
+28/01/2021
+
+SIN_DOCU
+
+28/01/2021
+
+726,00 €
+
+JUAN BASTIDA LAPLAZA
+
+pla emergencia casal avis Hostalric
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/239
+
+28/01/2021
+
+201246
+
+22/12/2020
+
+239,58 €
+
+B67152173
+
+CROUS EXPERT SL
+
+Dos seients gronxadors pels parcs publics
+
+2020
+
+0
+
+171
+
+63501
+
+F/2020/24
+
+26/11/2020
+
+T/345
+
+24/11/2020
+
+81,02 €
+
+JORDI APARICIO FOTÒGRAF
+
+Reportatge fotogràfic 11 setembre i inaguració mural esglèsia
+
+2020
+
+0
+
+334
+
+47901
+
+F/2020/240
+
+28/01/2021
+
+A63
+
+30/11/2020
+
+1.649,06 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+reparacions via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/241
+
+03/12/2020
+
+1201100374
+
+30/11/2020
+
+288,59 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions altres instal·lacions
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/243
+
+29/01/2021
+
+2020-00479
+
+07/12/2020
+
+360,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs d'educació viària policia local
+
+2021
+
+920
+
+16200
+
+F/2020/244
+
+29/01/2021
+
+A 440914
+
+30/11/2020
+
+918,39 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Detergent bactericida desinfecció COVID-19
+
+2021
+
+920
+
+22110
+
+F/2020/245
+
+31/01/2021
+
+VED-1889172
+
+31/12/2020
+
+1.084,33 €
+
+A08665838
+
+BON PREU, SAU
+
+Consum combustible i carburants mes de desembre
+
+2021
+
+920
+
+22103
+
+F/2020/246
+
+31/01/2021
+
+A20496
+
+31/12/2020
+
+962,88 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes de desembre
+
+2021
+
+920
+
+22102
+
+F/2020/247
+
+31/01/2021
+
+A002790108
+
+31/12/2020
+
+240,67 €
+
+A79707345
+
+SOLRED S.A.
+
+Consum combustible i carburants mes de desembre
+
+2021
+
+920
+
+22103
+
+F/2020/248
+
+29/12/2020
+
+A 200264
+
+29/12/2020
+
+1.270,50 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Producte de reparació i conservació de la via pública
+
+2021
+
+1532
+
+210
+
+F/2020/249
+
+29/12/2020
+
+A 441043
+
+29/12/2020
+
+686,07 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Producte higienitzant via pública
+
+2021
+
+1532
+
+210
+
+F/2020/25
+
+26/11/2020
+
+1485
+
+20/11/2020
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de premsa i comunicació. Mes de novembre.
+
+2020
+
+0
+
+920
+
+2279903
+
+F/2020/254
+
+31/01/2021
+
+SIN_DOCU
+
+31/01/2021
+
+901,93 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica Serafí Pitarra mes de desembre
+
+2020
+
+0
+
+338
+
+2279901
+
+F/2020/255
+
+31/01/2021
+
+PLR001N0566272
+
+14/12/2020
+
+415,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb. C/Relliguer, període: 12/10/2020 al 10/12/2020
+
+2021
+
+165
+
+22100
+
+F/2020/256
+
+31/01/2021
+
+PNR001N0414993
+
+14/12/2020
+
+201,78 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric dependències policia,període: 12/10/2020 al 07/12/202
+
+2020
+
+0
+
+165
+
+2210001
+
+F/2020/257
+
+31/01/2021
+
+PMR001N0531259
+
+14/12/2020
+
+96,24 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb.Av.Coronel Estrada, període:12/10/2020 al 10/12/2020
+
+2020
+
+0
+
+165
+
+2210001
+
+F/2020/258
+
+31/01/2021
+
+PNR001N0414615
+
+14/12/2020
+
+128,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric can Sua, període: 09/11/2020 al 10/12/2020
+
+2021
+
+165
+
+22100
+
+F/2020/259
+
+31/01/2021
+
+PLR001N0570679
+
+17/12/2020
+
+60,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric escola de música, període: 15/10/2020 al 15/12/2020
+
+2020
+
+0
+
+165
+
+2210001
+
+F/2020/26
+
+26/11/2020
+
+2020160
+
+20/11/2020
+
+361,33 €
+
+B59902767
+
+VIENA SERVEIS EDITORIALS, SL
+
+Compra de 25 llibres ""castell de Catalunya""
+
+2020
+
+0
+
+920
+
+2200101
+
+F/2020/260
+
+31/01/2021
+
+PLR001N0570612
+
+17/12/2020
+
+176,27 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric pistes petanca, període: 15/10/2020 al 14/12/2020
+
+2021
+
+165
+
+22100
+
+F/2020/261
+
+30/12/2020
+
+PMR001N0543069
+
+28/12/2020
+
+314,26 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric casal dels avis, període: 23/11/2020 al 22/12/2020
+
+2021
+
+165
+
+22100
+
+F/2020/262
+
+01/02/2021
+
+2020025218
+
+30/12/2020
+
+1.215,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació SIAD atenció a les dones segon semestre 2020
+
+2020
+
+0
+
+231
+
+46511
+
+F/2020/263
+
+01/02/2021
+
+2020024443
+
+30/12/2020
+
+155,47 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa tractament de voluminosos mes de novembre
+
+2020
+
+0
+
+1623
+
+46503
+
+F/2020/264
+
+31/12/2020
+
+4044625514
+
+07/08/2020
+
+50,79 €
+
+A08472276
+
+WÜRTH ESPAÑA, SA
+
+Gel hidroalcohòlic COVID-19
+
+2020
+
+0
+
+920
+
+2211001
+
+F/2020/265
+
+31/12/2020
+
+32
+
+14/12/2020
+
+721,60 €
+
+MARIÀ CASAS TORRENT
+
+Torró lots de Nadal
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/266
+
+31/12/2020
+
+372
+
+31/12/2020
+
+315,70 €
+
+B17455015
+
+AGROBOTIGA EL MAGATZEM SL .
+
+Melmelada pels lots de Nadal
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/267
+
+01/02/2021
+
+61
+
+31/12/2020
+
+308,00 €
+
+JOAN MARTÍ ROSSELL
+
+Pernil salat pels lots de Nadal
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/268
+
+01/02/2021
+
+200588
+
+31/12/2020
+
+1.068,30 €
+
+G17053588
+
+CET MONTSENY-GUILLERIES
+
+Servei de control integral de plagues 4t trimestre
+
+2021
+
+311
+
+22700
+
+F/2020/269
+
+31/12/2020
+
+20202740
+
+31/12/2020
+
+133,61 €
+
+A64894736
+
+DULECENTRE, SA
+
+Productes i estris de neteja
+
+2020
+
+0
+
+920
+
+2210401
+
+F/2020/27
+
+26/11/2020
+
+A00165/20
+
+24/11/2020
+
+18,88 €
+
+J59438820
+
+GESTIÓ VILA-SALBANYA-MARTI SCP.
+
+Despeses d'enviar documentació a la procuradora de Barcelona
+
+2020
+
+0
+
+920
+
+2229901
+
+F/2020/270
+
+01/02/2021
+
+A-2860
+
+30/12/2020
+
+720,76 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions edificis
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/272
+
+01/02/2021
+
+20/2020
+
+31/12/2020
+
+0,04 €
+
+JORDI CASASSAYAS CABANAS
+
+Diferència preu contracte i l'import facturat contracte tècnic turism
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/273
+
+02/02/2021
+
+SIN_DOCU
+
+02/02/2021
+
+5.052,30 €
+
+B62488333
+
+J.NADAL
+
+Ajudes llibres
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/274
+
+02/02/2021
+
+SIN_DOCU
+
+02/02/2021
+
+87,92 €
+
+B62488333
+
+J.NADAL
+
+ajuda llibres
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/275
+
+02/02/2021
+
+SIN_DOCU
+
+02/02/2021
+
+4.000,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+liquidació projectes técnics compartits joventuts 2020
+
+2020
+
+0
+
+231
+
+46519
+
+F/2020/276
+
+02/02/2021
+
+SIN_DOCU
+
+02/02/2021
+
+1.575,73 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Material manteniment informàtic
+
+2020
+
+0
+
+920
+
+2279902
+
+F/2020/277
+
+02/02/2021
+
+SIN_DOCU
+
+02/02/2021
+
+1.900,98 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+liquidació T17 comptabilitat energetica 2020
+
+2020
+
+0
+
+231
+
+46515
+
+F/2020/278
+
+02/02/2021
+
+SIN_DOCU
+
+02/02/2021
+
+2.912,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+conveni protecció civil DUPROCIM
+
+2020
+
+0
+
+231
+
+46520
+
+F/2020/279
+
+02/02/2021
+
+SIN_DOCU
+
+02/02/2021
+
+1.957,49 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació projecte ruta de la Tordera i riera Arbucies 2020
+
+2020
+
+0
+
+231
+
+46518
+
+F/2020/28
+
+26/11/2020
+
+2020/0001/019987
+
+24/11/2020
+
+595,40 €
+
+A17735135
+
+CITYLIFT, S.A.
+
+Reparació ascensor can Llensa
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/280
+
+31/12/2020
+
+2020026030
+
+05/02/2021
+
+5.600,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació xarxa SIO any 2020
+
+2020
+
+0
+
+231
+
+46522
+
+F/2020/281
+
+08/02/2021
+
+2020018305
+
+08/10/2020
+
+1.225,93 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació SAD dependència mes d'agost
+
+2020
+
+0
+
+231
+
+46505
+
+F/2020/282
+
+08/02/2021
+
+202001219
+
+03/02/2021
+
+1.369,55 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació SAD dependència mes de novembre
+
+2020
+
+0
+
+231
+
+46505
+
+F/2020/283
+
+31/12/2020
+
+NA/6
+
+31/12/2020
+
+12.010,84 €
+
+B55299994
+
+ALCA SERVIAUDIT
+
+Assessorament de comptabilitat i intervenció
+
+2020
+
+0
+
+920
+
+2279905
+
+F/2020/284
+
+10/02/2021
+
+1425
+
+13/01/2021
+
+540,00 €
+
+ANNA PLA LEÓN (M.PLA CORTINES I TEIXITS)
+
+Reparació i confecció de les cortines del pavelló 1
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/29
+
+26/11/2020
+
+100096372
+
+04/11/2020
+
+2.050,00 €
+
+G59716761
+
+FUNDACIÓ ESADE
+
+Programadirecció i gestió de la col·laboració pública-privada, Alcald
+
+2020
+
+0
+
+920
+
+1620001
+
+F/2020/3
+
+25/11/2020
+
+2020019989
+
+04/11/2020
+
+1.280,65 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa tractament form mes de setembre
+
+2020
+
+0
+
+1623
+
+46502
+
+F/2020/30
+
+26/11/2020
+
+4
+
+25/11/2020
+
+923,91 €
+
+B55299994
+
+ALCA SERVIAUDIT
+
+Assessorament de comptabilitat i intervenció
+
+2020
+
+0
+
+920
+
+2279905
+
+F/2020/31
+
+01/12/2020
+
+4835
+
+06/11/2020
+
+484,44 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+material reparació edificis
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/32
+
+01/12/2020
+
+124288
+
+16/11/2020
+
+583,23 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+material de la brigada de serveis
+
+2020
+
+0
+
+1522
+
+21302
+
+F/2020/33
+
+01/12/2020
+
+5161
+
+20/11/2020
+
+144,73 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+armilla reflectant, abraçadores zincat
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/34
+
+01/12/2020
+
+1201100183
+
+20/11/2020
+
+111,53 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+material reparació edificis
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/35
+
+01/12/2020
+
+1201100060
+
+15/11/2020
+
+412,85 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+materials llums de Nadal
+
+2020
+
+0
+
+165
+
+2219901
+
+F/2020/36
+
+01/12/2020
+
+20009263
+
+17/11/2020
+
+348,48 €
+
+A58768946
+
+APLICLOR WATER SOLUTIONS, SA
+
+Clor pel tractament del servei d'aigua
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/37
+
+01/12/2020
+
+201186
+
+15/11/2020
+
+1.884,70 €
+
+B60575826
+
+COFRELEC GRANOLLERS, S.L
+
+material reparacions enll. pub. i edificis
+
+F/2020/38
+
+01/12/2020
+
+404008
+
+23/11/2020
+
+146,41 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+cartell subvenció europea
+
+2020
+
+0
+
+920
+
+2269905
+
+F/2020/39
+
+01/12/2020
+
+403999
+
+23/11/2020
+
+48,40 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Targetes de comerç
+
+2020
+
+0
+
+430
+
+47901
+
+F/2020/4
+
+25/11/2020
+
+2020012845
+
+03/08/2020
+
+359,22 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació Conveni administratiu Benestar Social juliol
+
+2020
+
+0
+
+231
+
+46510
+
+F/2020/40
+
+01/12/2020
+
+202015
+
+15/11/2020
+
+592,90 €
+
+B63078992
+
+DOMINI AMBIENTAL, SL
+
+contador únic d'aigua
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/41
+
+01/12/2020
+
+5321
+
+27/11/2020
+
+412,49 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+epis bota negra pell
+
+2020
+
+0
+
+920
+
+2210401
+
+F/2020/42
+
+01/12/2020
+
+5323
+
+27/11/2020
+
+49,97 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+material reparacions edificis
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/43
+
+01/12/2020
+
+2402
+
+30/11/2020
+
+78,63 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+vestuari per a la brigada
+
+2020
+
+0
+
+920
+
+2210401
+
+F/2020/44
+
+01/12/2020
+
+1021
+
+30/11/2020
+
+1.341,78 €
+
+B17235813
+
+CUBAS Y CONTENEDORES PALLARÉS, SL
+
+neteja clavegueran
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/45
+
+01/12/2020
+
+200490
+
+30/11/2020
+
+459,69 €
+
+M.JOSE BLANCHAR GARCIA
+
+Tramitació del recurs contencios administratiu
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/46
+
+01/12/2020
+
+2082746
+
+26/11/2020
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica periòde: 01/12/2020 al 31/12/2020
+
+2020
+
+0
+
+920
+
+2229901
+
+F/2020/47
+
+01/12/2020
+
+1488
+
+01/12/2020
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG. Quota mensual
+
+2020
+
+0
+
+920
+
+2279902
+
+F/2020/48
+
+01/12/2020
+
+74
+
+01/12/2020
+
+968,00 €
+
+B63082531
+
+PROJECTES URBANS, ARQUITECTURA I TERRITORI, SLP
+
+Determinar preu expropiatori dels sòls de l'antic Ateneu
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/49
+
+01/12/2020
+
+1392
+
+30/11/2020
+
+266,06 €
+
+B66541988
+
+ZOOETHICS ETHICAL ANIMAL
+
+Control plaga de coloms mes de novembre
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/5
+
+25/11/2020
+
+2020020625
+
+12/11/2020
+
+247,28 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa tractament de voluminosos mes de setembre
+
+2020
+
+0
+
+1623
+
+46503
+
+F/2020/50
+
+01/12/2020
+
+2020/IS/97964
+
+26/11/2020
+
+45,00 €
+
+V28572766
+
+FEDERACIÓN DE GREMIOS EDITORES DE ESPAÑA
+
+Sol·licitud ISBN
+
+2020
+
+0
+
+3321
+
+47901
+
+F/2020/51
+
+27/11/2020
+
+130/20
+
+27/11/2020
+
+5.953,20 €
+
+B55049134
+
+CONSTRUCCIONS LLOVE-PUIGTIO, SL
+
+Enderrocar sostres de la casa del carrer Major, 40
+
+2020
+
+0
+
+1522
+
+61901
+
+F/2020/52
+
+27/11/2020
+
+129/20
+
+27/11/2020
+
+4.706,90 €
+
+B55049134
+
+CONSTRUCCIONS LLOVE-PUIGTIO, SL
+
+Reparació del paviment a l'entrada poliesportiu 1
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/53
+
+01/12/2020
+
+12
+
+30/11/2020
+
+256,21 €
+
+E55329981
+
+VILA TUSELL CB
+
+Llet infantil càrites
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/54
+
+01/12/2020
+
+121-2020
+
+30/11/2020
+
+100,01 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Coordinació i gestió projecte gat
+
+2020
+
+0
+
+311
+
+2270001
+
+F/2020/55
+
+02/12/2020
+
+65479256
+
+27/10/2020
+
+202,63 €
+
+B82080177
+
+RICOH España S.L.U.
+
+tinta per la impressora del jutjat de pau
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/56
+
+02/12/2020
+
+5666
+
+15/11/2020
+
+163,93 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Reparació màquina kaicher
+
+2020
+
+0
+
+1522
+
+21302
+
+F/2020/57
+
+02/12/2020
+
+20-01560
+
+30/11/2020
+
+556,81 €
+
+A08522955
+
+ETRA BONAL S.A.
+
+Reparació semàfors via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/58
+
+02/12/2020
+
+20231
+
+30/11/2020
+
+467,30 €
+
+B67156935
+
+UP RENT LLOGUERS, S.L.
+
+Lloguer camió cistella per muntar llums de nadal
+
+2020
+
+0
+
+165
+
+2219901
+
+F/2020/59
+
+26/11/2020
+
+2010993
+
+26/11/2020
+
+375,03 €
+
+B55255251
+
+ENVIROCAT SERVEIS, SL
+
+Reparació màquina escombradora
+
+2020
+
+0
+
+1522
+
+21302
+
+F/2020/6
+
+25/11/2020
+
+2020019965
+
+03/11/2020
+
+352,27 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes de setembre
+
+2020
+
+0
+
+231
+
+46504
+
+F/2020/60
+
+02/12/2020
+
+661
+
+17/11/2020
+
+18,15 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Reparació vehicle mercedes sprintes matrícula 6121-BDP
+
+2020
+
+0
+
+920
+
+21401
+
+F/2020/61
+
+02/12/2020
+
+CREF20000267
+
+31/10/2020
+
+234,25 €
+
+A08721177
+
+CONDIS SUPERMERCATS SA 561
+
+Aliments per càrites
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/62
+
+02/12/2020
+
+176
+
+20/11/2020
+
+217,80 €
+
+B66055591
+
+AUBRAS TECHNOLOGY SL
+
+Mascaretes per la policia local covid-19
+
+2020
+
+0
+
+920
+
+2210401
+
+F/2020/63
+
+02/12/2020
+
+22030799
+
+09/11/2020
+
+162,75 €
+
+B58507575
+
+EXTINTORES SANT ADRIÀ, SL
+
+Reparació bateria incendis Domus
+
+2020
+
+0
+
+1522
+
+21301
+
+F/2020/64
+
+02/12/2020
+
+1201000347
+
+31/10/2020
+
+790,54 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material enllumenat nadal
+
+2020
+
+0
+
+165
+
+2219901
+
+F/2020/65
+
+02/12/2020
+
+Q000187/2021
+
+27/11/2020
+
+299,47 €
+
+FARMÀCIA Mª VICTORIA
+
+Atenció social a Olaya Haso, medicaments
+
+2020
+
+0
+
+231
+
+4801
+
+F/2020/66
+
+12/11/2020
+
+200541
+
+10/11/2020
+
+106,24 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització via pública
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/67
+
+02/12/2020
+
+E20/000165
+
+01/12/2020
+
+19.602,00 €
+
+A59740217
+
+OBRES I PAV.BROSSA SA.
+
+Arranjament asfalt carrer Guilleries i Pintor Guinart
+
+2020
+
+0
+
+1522
+
+61901
+
+F/2020/68
+
+02/12/2020
+
+E20/000166
+
+01/12/2020
+
+2.193,13 €
+
+A59740217
+
+OBRES I PAV.BROSSA SA.
+
+Reparació de l'asfalt dels carrers Guilleries i Pintor Guinart
+
+2020
+
+0
+
+1522
+
+61901
+
+F/2020/69
+
+27/11/2020
+
+1617
+
+19/11/2020
+
+188,83 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Reparar comptador zona esportiva
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/7
+
+25/11/2020
+
+2020020452
+
+10/11/2020
+
+1.249,87 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes de setembre
+
+2020
+
+0
+
+231
+
+46505
+
+F/2020/70
+
+03/12/2020
+
+1201114523
+
+30/11/2020
+
+25,94 €
+
+B64471840
+
+GRUPO ELECTRO-STOCKS, SL
+
+Controlador llums de nadal
+
+2020
+
+0
+
+165
+
+2219901
+
+F/2020/71
+
+03/12/2020
+
+88
+
+01/12/2020
+
+113,05 €
+
+J55147516
+
+FUSTER I DEC.REGÀS BUSQUETS SC.
+
+Material reparació zona esportiva
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/72
+
+02/12/2020
+
+A20411
+
+30/11/2020
+
+215,90 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Energia tèrmica de la caldera de biomassa de la zona esportiva
+
+2020
+
+0
+
+920
+
+2210201
+
+F/2020/73
+
+03/12/2020
+
+A- 2020001
+
+01/12/2020
+
+110,00 €
+
+Montserrat Mas
+
+Xerrada activitat infància
+
+2020
+
+0
+
+334
+
+47905
+
+F/2020/74
+
+03/12/2020
+
+2020022078
+
+01/12/2020
+
+111,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes d'octubre
+
+2020
+
+0
+
+231
+
+46503
+
+F/2020/75
+
+03/12/2020
+
+2020021944
+
+30/11/2020
+
+383,49 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes d'octubre
+
+2020
+
+0
+
+231
+
+46504
+
+F/2020/76
+
+03/12/2020
+
+5756
+
+30/11/2020
+
+277,70 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Reparació equip de neteja brigada
+
+2020
+
+0
+
+1522
+
+21302
+
+F/2020/77
+
+03/12/2020
+
+A1566
+
+28/10/2020
+
+69,63 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua i envasos sant aniol
+
+2020
+
+0
+
+920
+
+2210101
+
+F/2020/78
+
+03/12/2020
+
+N,S, 20-036
+
+30/11/2020
+
+374,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà mes de novembre
+
+2020
+
+0
+
+441
+
+2279901
+
+F/2020/79
+
+03/12/2020
+
+8
+
+03/12/2020
+
+440,44 €
+
+B58504127
+
+PORTES ESCRICHE, SL
+
+Reparació de porta corredera policia local
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/8
+
+29/10/2020
+
+2019-00266
+
+30/05/2019
+
+1.483,55 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs de Caporal/a de policia. Joan marmolejo Garrido
+
+2020
+
+0
+
+920
+
+1620001
+
+F/2020/80
+
+09/12/2020
+
+4009660
+
+30/11/2020
+
+206,93 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparació servei d'aigua
+
+2020
+
+0
+
+161
+
+21301
+
+F/2020/81
+
+03/12/2020
+
+1201100377
+
+30/11/2020
+
+5,67 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions Ajuntament
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/82
+
+03/12/2020
+
+1201100375
+
+30/11/2020
+
+129,65 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions cablejat telefònic Ajuntament
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/83
+
+03/12/2020
+
+2020027
+
+30/11/2020
+
+27.787,76 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Tercera certificació construcció deixalleria municipal
+
+2020
+
+0
+
+162
+
+60901
+
+F/2020/84
+
+15/12/2020
+
+1035
+
+30/11/2020
+
+831,60 €
+
+B17235813
+
+CUBAS Y CONTENEDORES PALLARÉS, SL
+
+neteja de clavegueram a la població
+
+2020
+
+0
+
+153
+
+21001
+
+F/2020/85
+
+15/12/2020
+
+4012
+
+28/09/2020
+
+74,75 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+materials (brida rislan)
+
+2020
+
+0
+
+1522
+
+21201
+
+F/2020/86
+
+15/12/2020
+
+2020022363
+
+04/12/2020
+
+1.302,03 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes d'octubre
+
+2020
+
+0
+
+231
+
+46505
+
+F/2020/87
+
+15/12/2020
+
+404188
+
+03/12/2020
+
+44,77 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Targetes de comerç
+
+2020
+
+0
+
+334
+
+2210503
+
+F/2020/88
+
+15/12/2020
+
+977
+
+30/11/2020
+
+67,65 €
+
+JOAN BIGAS VIDAL
+
+Material per a la brigada
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/89
+
+15/12/2020
+
+SIN_DOCU
+
+24/11/2020
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió ple ordinari de 23/11/2020
+
+2020
+
+0
+
+920
+
+2229901
+
+F/2020/9
+
+19/10/2020
+
+F00383/20
+
+19/10/2020
+
+4.682,70 €
+
+J63177232
+
+VILA-SALBANYÀ-MARTÍ ADVOCATS ASSOC.SCP
+
+Honoraris jurídics recurs llar d'infants
+
+2020
+
+0
+
+920
+
+2279904
+
+F/2020/90
+
+15/12/2020
+
+11b
+
+03/12/2020
+
+1.404,00 €
+
+MARIANO PAGÉS D'URSO
+
+15 llibres ""castells del Montseny""
+
+2020
+
+0
+
+334
+
+2210502
+
+F/2020/91
+
+15/12/2020
+
+A2639
+
+30/11/2020
+
+1.467,23 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Albarans mes de novembre
+
+F/2020/92
+
+15/12/2020
+
+978
+
+30/11/2020
+
+37,45 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina biblioteca i joventut
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/93
+
+15/12/2020
+
+976
+
+30/11/2020
+
+72,44 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina tinta i sobre america
+
+2020
+
+0
+
+920
+
+2200001
+
+F/2020/94
+
+15/12/2020
+
+PMR001N0525239
+
+10/12/2020
+
+651,44 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/Montnegre periode: 31/10/2020 a 30/11/2020
+
+2020
+
+0
+
+165
+
+2210001
+
+F/2020/95
+
+16/12/2020
+
+2020022330
+
+03/12/2020
+
+1.166,59 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa tractament FORM octubre
+
+2020
+
+0
+
+1623
+
+46502
+
+F/2020/96
+
+16/12/2020
+
+1503
+
+09/12/2020
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de comunicació i gestió de xarxes socials mes de desembre
+
+2020
+
+0
+
+920
+
+2279903
+
+F/2020/97
+
+16/12/2020
+
+FN20-01523
+
+30/11/2020
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei d'assessoria i gestoria i fiscal mes de novembre
+
+2020
+
+0
+
+920
+
+2279901
+
+F/2020/98
+
+16/12/2020
+
+A19/21
+
+09/12/2020
+
+280,00 €
+
+Dolors Cabrera Soriano
+
+Club de lectura infantil
+
+2020
+
+0
+
+3321
+
+47901
+
+F/2020/99
+
+03/12/2020
+
+VED-1800486
+
+30/11/2020
+
+165,07 €
+
+A08665838
+
+BON PREU, SAU
+
+Cafès per la policia i galetes projecte Rossinyol
+
+F/2021/100
+
+20/02/2021
+
+082035898139 0351 PMR108N0003228
+
+16/02/2021
+
+35,22 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Montnegre del 28/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/1000
+
+13/05/2021
+
+082035898407 0385 PMR108N0008505
+
+11/05/2021
+
+43,39 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1002
+
+13/05/2021
+
+A/20210005429
+
+12/05/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Anunci sobre l'aprovació inicial de les bases específiques reguladores de les ajudes al teixit cial d'hostalric
+
+2021
+
+920
+
+22001
+
+F/2021/1003
+
+13/05/2021
+
+A/20210005431
+
+12/05/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Anunci sobre l'aprovació inicial de les Bases per la concessió d'ajudes individuals per a l'assistència al casal d'estiu
+
+2021
+
+920
+
+22001
+
+F/2021/1004
+
+13/05/2021
+
+85
+
+13/05/2021
+
+836,93 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Servei dinamització Punt d'Informació de la Gent Gran i Cuiadors mes de maig
+
+2021
+
+231
+
+2279901
+
+F/2021/1005
+
+14/05/2021
+
+082035898407 0391 PMR101N0197192
+
+12/05/2021
+
+276,18 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 10/03/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1006
+
+14/05/2021
+
+2021007926
+
+13/05/2021
+
+1.443,22 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes de febrer
+
+2021
+
+231
+
+46505
+
+F/2021/1007
+
+14/05/2021
+
+6
+
+14/05/2021
+
+1.943,72 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer casal dels avis mes de juny
+
+2021
+
+150
+
+202
+
+F/2021/1008
+
+14/05/2021
+
+411778
+
+10/05/2021
+
+130,68 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Díptics casal estiu 2021
+
+2021
+
+326
+
+47902
+
+F/2021/1009
+
+14/05/2021
+
+SUB 100187
+
+10/05/2021
+
+144,00 €
+
+B55107502
+
+MAIG 2011, SLL
+
+La República - Biblioteca Modes Saldes i Camarase Subscripció del 08/05
+
+2021
+
+920
+
+22001
+
+F/2021/101
+
+20/02/2021
+
+082035371188 0445 PNR108N0003016
+
+16/02/2021
+
+32,31 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Carretera C-35 del 28/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/1010
+
+15/05/2021
+
+2021 89
+
+01/05/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions maig 2021
+
+2021
+
+920
+
+22001
+
+F/2021/1011
+
+16/05/2021
+
+082035897990 0423 PLR101N0218124
+
+13/05/2021
+
+97,36 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Plaça de la Vila del 13/04/2021 al 11/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1012
+
+16/05/2021
+
+082035371116 0411 PNR101N0152344
+
+13/05/2021
+
+67,42 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llun Can Sua del 13/04/2021 al 11/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1013
+
+16/05/2021
+
+082035370545 0300 PLR101N0218635
+
+13/05/2021
+
+406,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Depuradora del 10/03/2021 al 11/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1014
+
+16/05/2021
+
+082035370165 0294 PLR108N0015089
+
+13/05/2021
+
+724,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Germans Valls i Forner del 31/12/2020 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1015
+
+16/05/2021
+
+082035370526 0300 PLR101N0218634
+
+13/05/2021
+
+171,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Relliguer del 10/03/2021 al 11/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1016
+
+16/05/2021
+
+082035370296 0300 PLR108N0015090
+
+13/05/2021
+
+34,49 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Nau C/ Pompeu Fabra del 16/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1017
+
+16/05/2021
+
+082035371095 0293 PNR101N0152601
+
+13/05/2021
+
+207,82 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Dependències Policia Local del 10/03/2021 al 11/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1018
+
+16/05/2021
+
+2110
+
+16/05/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris arquitecte municipal mes de maig
+
+2021
+
+151
+
+2270601
+
+F/2021/1019
+
+17/05/2021
+
+A 450356
+
+15/05/2021
+
+400,50 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Liquid higienitzant Covid-19
+
+2021
+
+920
+
+22110
+
+F/2021/102
+
+20/02/2021
+
+082035371057 0263 PNR108N0003643
+
+16/02/2021
+
+9,81 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum plaça dels bous del 10/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/1020
+
+17/05/2021
+
+A - 190
+
+15/05/2021
+
+79,38 €
+
+B17293556
+
+SERVEI I MANTENIMENT PISCINES BLANES, SCP
+
+Material tractament servei aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/1021
+
+17/05/2021
+
+FA 21000217
+
+29/01/2021
+
+534,83 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material per l'aparcament del final de C/Ravalet
+
+2021
+
+1532
+
+210
+
+F/2021/1022
+
+17/05/2021
+
+FA 21000656
+
+16/02/2021
+
+1.375,89 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material per la rotonda del Bon Preu
+
+2021
+
+1532
+
+210
+
+F/2021/1023
+
+17/05/2021
+
+FA 21000681
+
+17/02/2021
+
+878,25 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material per la rotonda del Bon Preu
+
+2021
+
+1532
+
+210
+
+F/2021/1024
+
+17/05/2021
+
+FA 21001157
+
+03/03/2021
+
+61,82 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material reparacions camí de la riera
+
+2021
+
+1532
+
+210
+
+F/2021/1025
+
+17/05/2021
+
+FA 21002271
+
+15/04/2021
+
+113,30 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material reparacions deixalleria municipal
+
+2021
+
+1522
+
+212
+
+F/2021/1026
+
+17/05/2021
+
+FA 21003040
+
+06/05/2021
+
+497,38 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material reparació via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1027
+
+17/05/2021
+
+2021007778
+
+11/05/2021
+
+295,18 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes de febrer
+
+2021
+
+231
+
+46504
+
+F/2021/1028
+
+17/05/2021
+
+T21C02238
+
+17/05/2021
+
+174,98 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incineració catracuin gat i ovh gata
+
+2021
+
+311
+
+22700
+
+F/2021/1029
+
+17/05/2021
+
+V-FAC+ 21/03044
+
+13/05/2021
+
+1.512,50 €
+
+B60985421
+
+ROCA JUNYENT, S.L.P.
+
+Servei Intervenció professional en la redacció de convenis transaccionals amb diversos propietaris del carrer Nou
+
+2021
+
+920
+
+2279904
+
+F/2021/103
+
+20/02/2021
+
+082035371116 0333 PNR108N0003015
+
+16/02/2021
+
+186,29 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Can Sua del 10/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/1030
+
+18/05/2021
+
+1 73
+
+31/01/2020
+
+23,45 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Material pels vehicles
+
+2021
+
+920
+
+214
+
+F/2021/1031
+
+18/05/2021
+
+1 576
+
+15/11/2020
+
+28,81 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Material pels vehicles
+
+2021
+
+920
+
+214
+
+F/2021/1032
+
+18/05/2021
+
+1 436
+
+31/03/2021
+
+84,88 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Material pels vehicles
+
+2021
+
+920
+
+214
+
+F/2021/1033
+
+18/05/2021
+
+1 648
+
+15/05/2021
+
+6,36 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Material pels vehicles
+
+2021
+
+920
+
+214
+
+F/2021/1034
+
+18/05/2021
+
+B 2415336
+
+01/03/2021
+
+1.225,95 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes de febrer
+
+2021
+
+920
+
+2229901
+
+F/2021/1035
+
+18/05/2021
+
+B 2414514
+
+01/02/2021
+
+1.125,22 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes de gener
+
+2021
+
+920
+
+2229901
+
+F/2021/1036
+
+18/05/2021
+
+76
+
+30/04/2021
+
+121,00 €
+
+SALVADOR SALA TORRENT
+
+Serveis grua treure cartells can sempere i jerseys condis
+
+2021
+
+1532
+
+210
+
+F/2021/1037
+
+18/05/2021
+
+75
+
+30/04/2021
+
+165,46 €
+
+SALVADOR SALA TORRENT
+
+Manteniment, reparació enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/1038
+
+19/05/2021
+
+A 765
+
+30/04/2021
+
+261,80 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari brigada
+
+2021
+
+920
+
+22104
+
+F/2021/1039
+
+19/05/2021
+
+A 7360354
+
+25/01/2021
+
+682,62 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia del 18/12/2021 al 17/01/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/104
+
+20/02/2021
+
+082035371095 0261 PNR108N0003644
+
+16/02/2021
+
+100,68 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum policia local del 07/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/1040
+
+19/05/2021
+
+1 1210500086
+
+15/05/2021
+
+24,91 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/1041
+
+19/05/2021
+
+104104117
+
+15/05/2021
+
+151,33 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1042
+
+19/05/2021
+
+104104356
+
+15/05/2021
+
+54,21 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1045
+
+19/05/2021
+
+411996
+
+17/05/2021
+
+98,01 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Flayers activitat 17 M
+
+2021
+
+334
+
+47906
+
+F/2021/1046
+
+19/05/2021
+
+38
+
+14/05/2021
+
+193,42 €
+
+J55147516
+
+FUSTER I DEC.REGÀS BUSQUETS SC.
+
+Fer fustes igual mostra, Rampa accés torre dels Frares i Pany porta despatx
+
+2021
+
+1522
+
+212
+
+F/2021/1047
+
+20/05/2021
+
+082035370389 0334 PLR101N0224611
+
+18/05/2021
+
+162,16 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pistes petanca del 10/03/2021 al 16/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1048
+
+20/05/2021
+
+082035818396 0268 PLR101N0224456
+
+18/05/2021
+
+63,14 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Escola de musica del 10/03/2021 al 16/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1049
+
+20/05/2021
+
+082035370296 0315 PLR108N0015159
+
+17/05/2021
+
+41,09 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Nau C/ Pompeu Fabra del 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/105
+
+20/02/2021
+
+082035806004 0370 PPR101N0024017
+
+18/02/2021
+
+161,78 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Av. Fortaleza del 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1050
+
+20/05/2021
+
+082035429229 0281 PMR101N0202899
+
+17/05/2021
+
+113,16 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 10/03/2021 al 11/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1051
+
+20/05/2021
+
+082035371057 0297 PNR101N0154604
+
+17/05/2021
+
+42,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Plaça dels Bous del 10/03/2021 al 11/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1052
+
+20/05/2021
+
+S21 3240
+
+20/05/2021
+
+148,23 €
+
+B17140906
+
+AGROSALVI, SL
+
+Adob floranid doble acció 25kg
+
+2021
+
+1532
+
+210
+
+F/2021/1054
+
+20/05/2021
+
+1 1210500233
+
+20/05/2021
+
+56,63 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Cable nu de coure de 35 mm
+
+2021
+
+165
+
+22199
+
+F/2021/1055
+
+20/05/2021
+
+FC 2210139459
+
+17/05/2021
+
+626,00 €
+
+B64076482
+
+Quirón Prevención, S.L.U
+
+Revisions mèdiques al personal de consistori
+
+2021
+
+920
+
+16009
+
+F/2021/1056
+
+20/05/2021
+
+121175814
+
+01/05/2021
+
+1.552,93 €
+
+B64076482
+
+Quirón Prevención, S.L.U
+
+Prevenció i vigilància de la salut del personal del 01/05/2021 al 31/07/2021
+
+2021
+
+920
+
+16009
+
+F/2021/1057
+
+20/05/2021
+
+15
+
+20/05/2021
+
+103,42 €
+
+E55329981
+
+VILA TUSELL CB
+
+Ajut econòmic a la Maria Josefina Moreno Ramirez per la compra de medicaments
+
+2021
+
+231
+
+48001
+
+F/2021/1058
+
+20/05/2021
+
+1611
+
+21/04/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de comunicació i gestió de xarxes socials mes de maig 2021
+
+2021
+
+920
+
+2279903
+
+F/2021/1059
+
+21/05/2021
+
+202100191
+
+30/04/2021
+
+1.005,99 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Instal·lació porta a l'edifici de l'aparcament de la Serradora
+
+2021
+
+1522
+
+212
+
+F/2021/106
+
+20/02/2021
+
+082035370184 0484 PLR101N0071997
+
+18/02/2021
+
+35,94 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Ravalet del 31/12/2020 al 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1060
+
+21/05/2021
+
+202100242
+
+21/05/2021
+
+268,33 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Dintell porta emergència deixalleria
+
+2021
+
+1522
+
+212
+
+F/2021/1061
+
+21/05/2021
+
+2021008392
+
+20/05/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social abril
+
+2021
+
+231
+
+46501
+
+F/2021/1062
+
+21/05/2021
+
+2021008379
+
+19/05/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratiu B. social abril
+
+2021
+
+231
+
+46510
+
+F/2021/1063
+
+21/05/2021
+
+2021008430
+
+20/05/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social abril
+
+2021
+
+231
+
+46502
+
+F/2021/1064
+
+21/05/2021
+
+A/20210006066
+
+21/05/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Anunci sobre l'aprovació definitiva del pla d'igualtat 2020-2023
+
+2021
+
+920
+
+22001
+
+F/2021/1065
+
+22/05/2021
+
+082035370429 0321 PLR101N0228634
+
+20/05/2021
+
+65,44 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum semàfor del 10/03/2021 al 16/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1066
+
+22/05/2021
+
+082035370296 0321 PLR101N0228932
+
+20/05/2021
+
+239,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament Nau C/ Pompeu Fabra del 10/03/2021 al 18/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1067
+
+23/05/2021
+
+CBK21 009073075
+
+21/05/2021
+
+0,73 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1068
+
+24/05/2021
+
+21NA 060429
+
+20/05/2021
+
+177,07 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Material reparacions vehicles municipals
+
+2021
+
+920
+
+214
+
+F/2021/1069
+
+24/05/2021
+
+21NA 060430
+
+20/05/2021
+
+158,49 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/107
+
+20/02/2021
+
+082035370389 0300 PLR101N0078963
+
+18/02/2021
+
+129,48 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pistes petanca del 31/12/2020 al 14/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1070
+
+24/05/2021
+
+T21C02353
+
+24/05/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incinaració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1071
+
+24/05/2021
+
+A 2996
+
+14/05/2021
+
+186,90 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions i altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1072
+
+24/05/2021
+
+2021008284
+
+18/05/2021
+
+106,11 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes de febrer
+
+2021
+
+231
+
+46503
+
+F/2021/1073
+
+24/05/2021
+
+RI 21040933
+
+15/05/2021
+
+39,26 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua de la policia municipal
+
+2021
+
+920
+
+22101
+
+F/2021/1074
+
+25/05/2021
+
+291
+
+25/05/2021
+
+36,30 €
+
+B17385501
+
+CONST.METAL.MASSACHS
+
+Suport farola enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/1075
+
+25/05/2021
+
+B 2413693
+
+01/01/2021
+
+1.081,59 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telèfons mes de desembre 2020
+
+2021
+
+920
+
+2229901
+
+F/2021/1076
+
+25/05/2021
+
+21003848
+
+25/05/2021
+
+348,48 €
+
+A58768946
+
+APLICLOR WATER SOLUTIONS, SA
+
+Clor pel servei d'abastament d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/1077
+
+25/05/2021
+
+2089787
+
+20/05/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes de juny
+
+2021
+
+920
+
+2229901
+
+F/2021/1078
+
+25/05/2021
+
+T21C02381
+
+25/05/2021
+
+69,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Eutanasia i incineració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1079
+
+26/05/2021
+
+082035898576 0385 PMR108N0008962
+
+24/05/2021
+
+34,67 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 28/02/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/108
+
+20/02/2021
+
+082035898031 0383 PLR101N0072010
+
+18/02/2021
+
+125,55 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Josep Forner del 31/12/2020 al 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1080
+
+26/05/2021
+
+CBK21 009198288
+
+25/05/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1081
+
+26/05/2021
+
+2021008739
+
+25/05/2021
+
+103,09 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes de març
+
+2021
+
+231
+
+46503
+
+F/2021/1082
+
+26/05/2021
+
+70
+
+01/04/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí local de subvencions mes d'abril
+
+2021
+
+920
+
+22001
+
+F/2021/1083
+
+26/05/2021
+
+FBADS-433-101399498
+
+26/04/2021
+
+40,00 €
+
+IE9692928F
+
+FACEBOOK
+
+Promoció turística a facebook de l'1 al 26 d'abril
+
+2021
+
+334
+
+2210502
+
+F/2021/1084
+
+26/05/2021
+
+FBADS-433-101409825
+
+02/05/2021
+
+40,00 €
+
+IE9692928F
+
+FACEBOOK
+
+Promoció turística a facebook del 26 d'abril al 2 de maig
+
+2021
+
+334
+
+2210502
+
+F/2021/1085
+
+26/05/2021
+
+FV2120404
+
+19/05/2021
+
+180,90 €
+
+A43501352
+
+T.Q.TECNOL, SA
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1086
+
+26/05/2021
+
+FV2120417
+
+19/05/2021
+
+42,88 €
+
+A43501352
+
+T.Q.TECNOL, SA
+
+Equipament mampara protec
+
+2021
+
+1522
+
+212
+
+F/2021/1087
+
+27/05/2021
+
+082035898504 0410 PMR109N0005221
+
+25/05/2021
+
+58,58 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum tanatori del 30/04/2021 al 20/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1088
+
+27/05/2021
+
+082035898576 0391 PMR108N0009015
+
+25/05/2021
+
+140,03 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1089
+
+27/05/2021
+
+A 2021/A/2200021
+
+30/04/2021
+
+5.142,50 €
+
+B59111559
+
+CENTROPLAG
+
+Eliminació males herbes de diverses zones del Castell
+
+2021
+
+311
+
+22700
+
+F/2021/109
+
+20/02/2021
+
+082035897990 0351 PLR101N0072269
+
+18/02/2021
+
+44,82 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum plaça de la vila del 31/12/2020 al 13/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1090
+
+27/05/2021
+
+2112
+
+27/05/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Honoraris enginyer tècnic mes de maig
+
+2021
+
+151
+
+2270602
+
+F/2021/1091
+
+27/05/2021
+
+412049
+
+24/05/2021
+
+42,35 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Rètol per comunicar la presència de caixes niu
+
+2021
+
+920
+
+2229902
+
+F/2021/1092
+
+27/05/2021
+
+121205544
+
+25/05/2021
+
+40,00 €
+
+B64076482
+
+Quirón Prevención, S.L.U
+
+Prevenció i vigilància de la salut del personal del 01/05/2021 al 31/05/2021
+
+2021
+
+920
+
+16009
+
+F/2021/1093
+
+27/05/2021
+
+A19/24
+
+27/05/2021
+
+280,00 €
+
+Dolors Cabrera Soriano
+
+Club de lectura
+
+2021
+
+3321
+
+47901
+
+F/2021/1094
+
+27/05/2021
+
+10/2021
+
+27/05/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Servei coordinador de turisme mes de maig
+
+2021
+
+334
+
+22799
+
+F/2021/1095
+
+27/05/2021
+
+2021008744
+
+25/05/2021
+
+471,52 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Recollida d'animals 1r trimestre 2021
+
+2021
+
+231
+
+46506
+
+F/2021/1096
+
+27/05/2021
+
+B11
+
+27/05/2021
+
+551,76 €
+
+Pere Rifà
+
+Redacció plec menjador escola i llar d'infants
+
+2021
+
+920
+
+2279904
+
+F/2021/1097
+
+27/05/2021
+
+2021008659
+
+25/05/2021
+
+1.473,32 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. FORM març
+
+2021
+
+1623
+
+46502
+
+F/2021/1098
+
+27/05/2021
+
+20210070
+
+27/05/2021
+
+375,10 €
+
+EVA BAUTISTA TORREMILANS
+
+Optimització web / Optimització Google Ads/Analytics
+
+2021
+
+334
+
+2210502
+
+F/2021/1099
+
+28/05/2021
+
+082035898407 0406 P6Z108Y0001319
+
+26/05/2021
+
+42,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/110
+
+20/02/2021
+
+082035898099 0364 PLR101N0072012
+
+18/02/2021
+
+113,64 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum les pinedes del 31/12/2020 al 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1100
+
+28/05/2021
+
+082035898576 0406 PMR101N0212996
+
+26/05/2021
+
+455,57 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1101
+
+28/05/2021
+
+2021/0001/005302
+
+27/05/2021
+
+179,06 €
+
+A17735135
+
+CITYLIFT, S.A.
+
+Reparar ascensor camí dels Ollers
+
+2021
+
+1522
+
+21301
+
+F/2021/1102
+
+28/05/2021
+
+2021001359
+
+10/05/2021
+
+6.793,00 €
+
+Q0818001J
+
+UNIVERSITAT DE BARCELONA
+
+Serveis formatius pel desenvolupament de competències emocionals interpersonals per agents comunitaris/es
+
+2021
+
+326
+
+47901
+
+F/2021/1103
+
+29/05/2021
+
+494
+
+29/05/2021
+
+447,81 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina
+
+2021
+
+920
+
+22000
+
+F/2021/1104
+
+29/05/2021
+
+495
+
+29/05/2021
+
+26,00 €
+
+JOAN BIGAS VIDAL
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1105
+
+29/05/2021
+
+496
+
+29/05/2021
+
+22,60 €
+
+JOAN BIGAS VIDAL
+
+Fotocopies i enquadernació policia local
+
+2021
+
+920
+
+22000
+
+F/2021/1106
+
+29/05/2021
+
+497
+
+29/05/2021
+
+12,00 €
+
+JOAN BIGAS VIDAL
+
+Llibres de Sant Jordi
+
+2021
+
+334
+
+47905
+
+F/2021/1107
+
+29/05/2021
+
+498
+
+29/05/2021
+
+31,52 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina funda plastificadora fellowes
+
+2021
+
+920
+
+22000
+
+F/2021/1108
+
+31/05/2021
+
+FAV-21300-001319
+
+31/05/2021
+
+230,41 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment comptabilitat, gestió tributària i subscripció a firm@ any 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/1109
+
+31/05/2021
+
+A-191
+
+31/05/2021
+
+343,54 €
+
+A17063421
+
+RADIO MARINA,SA
+
+Publicitat del municipi a la Ràdio Marina mes de maig
+
+2021
+
+334
+
+2210502
+
+F/2021/111
+
+20/02/2021
+
+082035898050 0379 PLR101N0072011
+
+18/02/2021
+
+100,10 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum les pinedes del 31/12/2020 al 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1110
+
+31/05/2021
+
+2021008945
+
+31/05/2021
+
+108,04 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes d'abril
+
+2021
+
+231
+
+46503
+
+F/2021/1111
+
+31/05/2021
+
+2021-051
+
+31/05/2021
+
+99,99 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i cordinació projecte gat mes de maig
+
+2021
+
+311
+
+22700
+
+F/2021/1112
+
+31/05/2021
+
+2021008530
+
+31/05/2021
+
+5.968,11 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T9 GT i gestió multes mes abril
+
+2021
+
+920
+
+46501
+
+F/2021/1113
+
+31/05/2021
+
+A 943
+
+31/05/2021
+
+156,72 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari policia local
+
+2021
+
+920
+
+22104
+
+F/2021/1114
+
+31/05/2021
+
+F00463/23
+
+31/05/2021
+
+377,87 €
+
+ESTHER SIRVENT CARBONELL
+
+Honoraris jurídics
+
+2021
+
+920
+
+2279904
+
+F/2021/1115
+
+31/05/2021
+
+A 3394
+
+28/05/2021
+
+198,56 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacins i altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1116
+
+31/05/2021
+
+21010
+
+31/05/2021
+
+200,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Taller de memòria mes de maig
+
+2021
+
+231
+
+2279902
+
+F/2021/1117
+
+31/05/2021
+
+23
+
+31/05/2021
+
+52,80 €
+
+EULÀLIA PARERA
+
+Ram per jubilació IES Vescomtat de Cabrera i Casament
+
+2021
+
+912
+
+2269901
+
+F/2021/1118
+
+01/06/2021
+
+082035898576 0410 PMR101N0214628
+
+27/05/2021
+
+401,89 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1119
+
+01/06/2021
+
+Factura 769
+
+01/06/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial any 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/112
+
+20/02/2021
+
+082035370108 0499 PLR101N0071996
+
+18/02/2021
+
+24,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Av. Coronel Estrada del 31/12/2020 al 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1120
+
+01/06/2021
+
+RI 21046481
+
+31/05/2021
+
+29,34 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua per l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/1121
+
+01/06/2021
+
+2021 277
+
+31/05/2021
+
+3.595,09 €
+
+B62400262
+
+MODI, SL
+
+Manteniment de la xarxa Wifi
+
+2021
+
+920
+
+2279902
+
+F/2021/1122
+
+01/06/2021
+
+13/21
+
+01/06/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de juliol
+
+2021
+
+150
+
+202
+
+F/2021/1123
+
+01/06/2021
+
+1540
+
+01/06/2021
+
+168,06 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparacions i manteniment vehicles
+
+2021
+
+920
+
+214
+
+F/2021/1124
+
+01/06/2021
+
+2021009004
+
+31/05/2021
+
+57,14 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T09 actualització cadastral març
+
+2021
+
+920
+
+46502
+
+F/2021/1125
+
+01/06/2021
+
+A A002790108
+
+31/12/2020
+
+240,67 €
+
+A79707345
+
+SOLRED S.A.
+
+Consum carburants mes de desembre de 2020
+
+2021
+
+920
+
+22103
+
+F/2021/1126
+
+01/06/2021
+
+A A000115480
+
+31/01/2021
+
+283,19 €
+
+A79707345
+
+SOLRED S.A.
+
+Consum carburants mes de gener
+
+2021
+
+920
+
+22103
+
+F/2021/1127
+
+01/06/2021
+
+81
+
+01/06/2021
+
+96,80 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica sala Serafí Pitarra mes de maig
+
+2021
+
+338
+
+22799
+
+F/2021/1128
+
+02/06/2021
+
+01/2021
+
+25/04/2021
+
+150,00 €
+
+G17053513
+
+GRUP DE TEATRE DE L'ASSOCIACIO RECREATIVA I CULTURAL LA LAGUNA
+
+Representació obra de teatre El Florido Pensil per Sant Jordi
+
+2021
+
+334
+
+47901
+
+F/2021/1129
+
+02/06/2021
+
+CBK21 010289123
+
+31/05/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/113
+
+20/02/2021
+
+082035818396 0234 PLR101N0078935
+
+18/02/2021
+
+41,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum escola de musica del 31/12/2020 al 14/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1130
+
+02/06/2021
+
+A 1018
+
+31/05/2021
+
+29,49 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari neteja
+
+2021
+
+920
+
+22104
+
+F/2021/1131
+
+02/06/2021
+
+1 210282
+
+31/05/2021
+
+63,53 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1132
+
+02/06/2021
+
+A 7363772
+
+24/05/2021
+
+672,98 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telèfons del 18/04/2021 al 17/05/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1133
+
+02/06/2021
+
+B 2417796
+
+01/06/2021
+
+846,33 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telèfons mes de maig
+
+2021
+
+920
+
+2229901
+
+F/2021/1134
+
+02/06/2021
+
+FN21-00509
+
+31/05/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei gestoria i assessoria laboral i fiscal any 2021
+
+2021
+
+920
+
+2279901
+
+F/2021/1135
+
+02/06/2021
+
+A 450399
+
+30/05/2021
+
+415,64 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Reparació paviment hormigó
+
+2021
+
+1532
+
+210
+
+F/2021/1136
+
+02/06/2021
+
+1/38
+
+31/05/2021
+
+419,34 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació via pública
+
+2021
+
+1522
+
+212
+
+F/2021/1137
+
+02/06/2021
+
+1/39
+
+31/05/2021
+
+1.288,65 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1138
+
+02/06/2021
+
+1/40
+
+31/05/2021
+
+60,50 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1139
+
+02/06/2021
+
+1/41
+
+31/05/2021
+
+314,60 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació via pública
+
+2021
+
+1532
+
+210
+
+F/2021/114
+
+20/02/2021
+
+082035370545 0275 PLR108N0010432
+
+17/02/2021
+
+437,14 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum depuradora del 10/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/1140
+
+02/06/2021
+
+1/42
+
+31/05/2021
+
+1.713,67 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1141
+
+02/06/2021
+
+1/43
+
+31/05/2021
+
+798,60 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació desaigua piscina municipal
+
+2021
+
+1522
+
+219
+
+F/2021/1142
+
+02/06/2021
+
+A21308
+
+31/05/2021
+
+289,58 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes de maig
+
+2021
+
+920
+
+22102
+
+F/2021/1143
+
+02/06/2021
+
+A A210120
+
+31/05/2021
+
+145,20 €
+
+LUIS FERNANDEZ PIÑEIRO
+
+Servei de retirada de vehicles mes de maig
+
+2021
+
+133
+
+22799
+
+F/2021/1144
+
+03/06/2021
+
+B 2416161
+
+01/04/2021
+
+993,42 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telèfons mes de març
+
+2021
+
+920
+
+2229901
+
+F/2021/1145
+
+03/06/2021
+
+C-08-21
+
+03/06/2021
+
+180,00 €
+
+CARMINA RABASSEDAS PAGÈS
+
+Taller de lectura de contes a la Llar d'infants
+
+2021
+
+334
+
+47905
+
+F/2021/1146
+
+03/06/2021
+
+104104594
+
+31/05/2021
+
+469,71 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1147
+
+03/06/2021
+
+104104595
+
+31/05/2021
+
+1.099,10 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1148
+
+03/06/2021
+
+104104860
+
+31/05/2021
+
+66,94 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1149
+
+03/06/2021
+
+1 1210500466
+
+31/05/2021
+
+300,93 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions enll. públic
+
+2021
+
+165
+
+22199
+
+F/2021/115
+
+20/02/2021
+
+082035370448 0465 PLR101N0071998
+
+18/02/2021
+
+5,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum via romana del 31/12/2020 al 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1150
+
+03/06/2021
+
+1 1210500468
+
+31/05/2021
+
+317,71 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Serveis socials
+
+2021
+
+231
+
+48001
+
+F/2021/1151
+
+03/06/2021
+
+1 1210500315
+
+31/05/2021
+
+160,33 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1152
+
+03/06/2021
+
+1 1210500467
+
+31/05/2021
+
+305,77 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Altres subministraments enllumenat public
+
+2021
+
+165
+
+22199
+
+F/2021/1153
+
+03/06/2021
+
+VED-2203885
+
+31/05/2021
+
+1.554,68 €
+
+A08665838
+
+BON PREU, SAU
+
+Combustible i carburants
+
+2021
+
+920
+
+22103
+
+F/2021/1154
+
+03/06/2021
+
+4003146095
+
+31/05/2021
+
+405,54 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Serveis correu postal mes de maig
+
+2021
+
+920
+
+2229901
+
+F/2021/1155
+
+04/06/2021
+
+A A000610884
+
+31/05/2021
+
+291,75 €
+
+A79707345
+
+SOLRED S.A.
+
+Consum carburants policia local mes de maig
+
+2021
+
+920
+
+22103
+
+F/2021/1156
+
+04/06/2021
+
+Emit- 369
+
+31/05/2021
+
+666,60 €
+
+B17235813
+
+CUBAS Y CONTENEDORES PALLARÉS, SL
+
+Treball de neteja a la piscina municipal
+
+2021
+
+1522
+
+219
+
+F/2021/1157
+
+04/06/2021
+
+412174
+
+31/05/2021
+
+90,75 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Adhesius posa folletons comerços
+
+2021
+
+334
+
+2210503
+
+F/2021/1158
+
+04/06/2021
+
+202100263
+
+31/05/2021
+
+3.714,70 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Treballs arranjament dels espais de la Domus
+
+2021
+
+334
+
+622
+
+F/2021/1159
+
+04/06/2021
+
+202100264
+
+31/05/2021
+
+367,83 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Reparar gàbia i Desmuntatge taula cuina Domus
+
+2021
+
+334
+
+622
+
+F/2021/116
+
+20/02/2021
+
+082035898139 0366 PMR101N0072093
+
+18/02/2021
+
+100,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll púb. c/montnegre periode 31/12/2020 a 10/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1160
+
+04/06/2021
+
+21/05-022
+
+31/05/2021
+
+480,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Servei de transport urbà de passatgers mes de maig
+
+2021
+
+4412
+
+22799
+
+F/2021/1161
+
+04/06/2021
+
+S21 2114
+
+08/04/2021
+
+31,08 €
+
+B17140906
+
+AGROSALVI, SL
+
+Liquid mata vespes asiàtiques
+
+2021
+
+1532
+
+210
+
+F/2021/1162
+
+04/06/2021
+
+10
+
+04/06/2021
+
+300,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de Batucada Hostalric mes de maig
+
+2021
+
+334
+
+47902
+
+F/2021/1163
+
+07/06/2021
+
+210151
+
+04/06/2021
+
+541,35 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1164
+
+07/06/2021
+
+A1265
+
+07/06/2021
+
+172,13 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material per l'activitat del 17 de maig, dia internacional contra la LGTBIfòbia
+
+2021
+
+334
+
+47906
+
+F/2021/1165
+
+07/06/2021
+
+A1268
+
+07/06/2021
+
+21,34 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions servei aigua
+
+2021
+
+161
+
+213
+
+F/2021/1166
+
+07/06/2021
+
+A1249
+
+07/06/2021
+
+211,04 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions edificis i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1167
+
+07/06/2021
+
+A1248
+
+07/06/2021
+
+152,18 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Reparació via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1168
+
+07/06/2021
+
+A1243
+
+07/06/2021
+
+273,85 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja i higiene
+
+2021
+
+920
+
+22110
+
+F/2021/1169
+
+07/06/2021
+
+63944
+
+05/06/2021
+
+74,89 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material reparacions
+
+2021
+
+1532
+
+210
+
+F/2021/117
+
+20/02/2021
+
+082035898217 0370 PMR101N0072809
+
+18/02/2021
+
+755,45 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll púb. camp de futbol periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1170
+
+07/06/2021
+
+2021009383
+
+04/06/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes maig
+
+2021
+
+231
+
+46501
+
+F/2021/1171
+
+07/06/2021
+
+210152
+
+04/06/2021
+
+289,49 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1172
+
+07/06/2021
+
+210153
+
+07/06/2021
+
+172,23 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Material reparacions edificis i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1173
+
+07/06/2021
+
+2021009411
+
+04/06/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes maig
+
+2021
+
+231
+
+46502
+
+F/2021/1174
+
+07/06/2021
+
+2021009441
+
+07/06/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratius B. Social maig
+
+2021
+
+231
+
+46510
+
+F/2021/1175
+
+07/06/2021
+
+210154
+
+04/06/2021
+
+28,74 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Material reparacions enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/1176
+
+07/06/2021
+
+2021-058
+
+07/06/2021
+
+244,69 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Compra gàbia trampa projecte gat
+
+2021
+
+311
+
+22700
+
+F/2021/1177
+
+07/06/2021
+
+VED-2199117
+
+31/05/2021
+
+70,24 €
+
+A08665838
+
+BON PREU, SAU
+
+Berenar cloenda projecte Rossinyol i cafès per la policia local
+
+F/2021/1178
+
+07/06/2021
+
+2021-66845
+
+30/04/2021
+
+245,46 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1179
+
+07/06/2021
+
+53140102375526
+
+07/06/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/06/2021 al 16/07/2021
+
+2021
+
+920
+
+206
+
+F/2021/118
+
+20/02/2021
+
+082035898177 0370 PMR101N0072094
+
+18/02/2021
+
+303,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. via romana periode 31/12/2020 a 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1180
+
+08/06/2021
+
+01 00000850
+
+31/05/2021
+
+215,92 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Material reparacions servei d'abastament d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/1181
+
+08/06/2021
+
+1 001372
+
+29/05/2021
+
+147,86 €
+
+B17829581
+
+J.VIÑAS MAGATZEM CONSTRUCCIÓ
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1182
+
+09/06/2021
+
+CBK21 010778647
+
+08/06/2021
+
+42,35 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries gestió codi llei
+
+2021
+
+920
+
+2269903
+
+F/2021/1183
+
+09/06/2021
+
+83
+
+31/05/2021
+
+138,57 €
+
+SALVADOR SALA TORRENT
+
+Servei camió grua recollida runa fuita d'aigua c/ Montnegre
+
+2021
+
+161
+
+213
+
+F/2021/1184
+
+09/06/2021
+
+412318
+
+07/06/2021
+
+130,68 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Vinil porta Domus
+
+2021
+
+1522
+
+212
+
+F/2021/1185
+
+09/06/2021
+
+SC2021 1860
+
+09/06/2021
+
+167,34 €
+
+B63421937
+
+CODINA I TORRUELLAS, SL
+
+Lloguer toro amb pala frontal i Col·locació de terra al passeig Joan Guitart
+
+2021
+
+1532
+
+210
+
+F/2021/1186
+
+09/06/2021
+
+1 2101161
+
+31/05/2021
+
+469,33 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Maquinaria per la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/1187
+
+09/06/2021
+
+082035429229 0296 PMR108N0012095
+
+04/06/2021
+
+27,19 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 11/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1188
+
+09/06/2021
+
+082035898314 0444 PMR101N0217988
+
+07/06/2021
+
+15,83 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 03/05/2021 al 29/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1189
+
+09/06/2021
+
+082035898595 0556 PMR108N0014191
+
+07/06/2021
+
+508,38 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum casal dels avis del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/119
+
+20/02/2021
+
+082035898831 0347 PMR101N0072817
+
+18/02/2021
+
+864,87 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. can llensa periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1190
+
+09/06/2021
+
+082035898139 0431 PMR108N0014184
+
+07/06/2021
+
+177,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Montnegre del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1191
+
+09/06/2021
+
+082035898616 0431 PMR108N0014192
+
+07/06/2021
+
+695,11 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pou nou del 22/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1192
+
+09/06/2021
+
+082035898407 0410 PMR108N0014189
+
+07/06/2021
+
+141,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1193
+
+09/06/2021
+
+082035898810 0431 PMR108N0014194
+
+07/06/2021
+
+220,51 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Girona del 03/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1194
+
+09/06/2021
+
+082035898177 0431 PMR108N0014185
+
+07/06/2021
+
+1.006,03 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Via Romana del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1195
+
+09/06/2021
+
+082035898859 0414 PMR108N0014196
+
+07/06/2021
+
+121,53 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Plaça Catalunya del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1196
+
+09/06/2021
+
+082035898217 0431 PMR108N0014187
+
+07/06/2021
+
+782,68 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum camp de futbol del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1197
+
+09/06/2021
+
+082035898576 0425 PMR108N0014190
+
+07/06/2021
+
+227,02 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1198
+
+09/06/2021
+
+082035898352 0431 PMR108N0014188
+
+07/06/2021
+
+218,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1199
+
+09/06/2021
+
+082035898669 0410 PMR108N0014193
+
+07/06/2021
+
+1.084,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Ajuntament del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/120
+
+20/02/2021
+
+082035898616 0370 PMR101N0072522
+
+18/02/2021
+
+702,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. pou nou periode 31/12/2020 al 24/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1200
+
+09/06/2021
+
+082035898831 0410 PMR108N0014195
+
+07/06/2021
+
+654,05 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llun Can Llensa del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1201
+
+09/06/2021
+
+082036104439 0367 PMR108N0017263
+
+07/06/2021
+
+472,02 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament punt càrrega vehicles elèctrics del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1202
+
+09/06/2021
+
+082035371188 0523 PNR108N0012531
+
+07/06/2021
+
+190,83 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Carretera C-35 del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1203
+
+09/06/2021
+
+082035371116 0426 PNR108N0012530
+
+07/06/2021
+
+23,43 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Can Sua del 11/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1204
+
+09/06/2021
+
+082035371095 0301 PNR108N0016972
+
+07/06/2021
+
+53,29 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum dependències policia local del 11/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1205
+
+09/06/2021
+
+082035806004 0431 PPR108N0005771
+
+07/06/2021
+
+168,24 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1206
+
+09/06/2021
+
+082035370448 0539 PLR108N0026160
+
+07/06/2021
+
+17,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Via Romana del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1207
+
+09/06/2021
+
+082035370389 0349 PLR108N0031677
+
+07/06/2021
+
+25,35 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pistes petanca del 16/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1208
+
+09/06/2021
+
+082035370108 0562 PLR108N0026158
+
+07/06/2021
+
+53,23 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1209
+
+09/06/2021
+
+082035370049 0321 PLR108N0031675
+
+07/06/2021
+
+13,20 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Ignasi Sagnier del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/121
+
+20/02/2021
+
+082035898255 0410 PMR101N0072810
+
+18/02/2021
+
+624,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. pou vell periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1210
+
+09/06/2021
+
+082035818396 0272 PLR108N0029964
+
+07/06/2021
+
+13,19 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb Escola de musica del 16/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1211
+
+09/06/2021
+
+082035370526 0315 PLR108N0031679
+
+07/06/2021
+
+45,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Relliguer del 11/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1212
+
+09/06/2021
+
+082035370296 0334 PLR108N0031676
+
+07/06/2021
+
+42,71 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Nau C/ Pompeu Fabra del 18/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1213
+
+09/06/2021
+
+082035370429 0334 PLR108N0031678
+
+07/06/2021
+
+15,06 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum semàfor del 16/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1214
+
+09/06/2021
+
+082035898050 0438 PLR108N0027898
+
+07/06/2021
+
+207,14 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. P. I. Les Pinedes del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1215
+
+09/06/2021
+
+082035370545 0315 PLR108N0031680
+
+07/06/2021
+
+91,62 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum depuradora del 11/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1216
+
+09/06/2021
+
+082035370184 0558 PLR108N0026159
+
+07/06/2021
+
+61,03 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Ravalet del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1217
+
+09/06/2021
+
+082035898031 0457 PLR108N0027897
+
+07/06/2021
+
+180,36 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Josep Forner del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1218
+
+10/06/2021
+
+B 2
+
+09/06/2021
+
+1.726,93 €
+
+P1700061C
+
+CONSORCI LA SOPA
+
+Estada al consorci sr. Achraf Sitachini del 8/01/21 AL 7/03/21
+
+2021
+
+231
+
+48001
+
+F/2021/1219
+
+10/06/2021
+
+CREF21000213
+
+31/05/2021
+
+415,80 €
+
+A08721177
+
+CONDIS SUPERMERCATS SA 561
+
+Aliments per carites mes de maig
+
+2021
+
+231
+
+48001
+
+F/2021/122
+
+20/02/2021
+
+082035898669 0351 PMR101N0072814
+
+18/02/2021
+
+2.001,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. ajuntament periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1220
+
+10/06/2021
+
+VED-2125895
+
+30/04/2021
+
+101,00 €
+
+A08665838
+
+BON PREU, SAU
+
+Compra de cafès per la policia local i la brigada municipal
+
+2021
+
+920
+
+2269905
+
+F/2021/1221
+
+10/06/2021
+
+102021001352
+
+31/05/2021
+
+1.573,00 €
+
+B60771201
+
+RECUPERACIONS MASNOU, SL
+
+Servei d'acopi i transferència de residus generats durant la recollida municipal de residus
+
+2021
+
+1621
+
+2279901
+
+F/2021/1222
+
+11/06/2021
+
+292
+
+11/06/2021
+
+816,75 €
+
+B17385501
+
+CONST.METAL.MASSACHS
+
+Canviar 2 panys antipànic compler, canviar i ajustar 2 jocs de picaporta a l'ajuntament
+
+2021
+
+1522
+
+212
+
+F/2021/1223
+
+11/06/2021
+
+2021009485
+
+09/06/2021
+
+2.007,15 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes de març
+
+2021
+
+231
+
+46505
+
+F/2021/1224
+
+11/06/2021
+
+T21C02747
+
+11/06/2021
+
+109,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia i analitica gata
+
+2021
+
+311
+
+22700
+
+F/2021/1225
+
+12/06/2021
+
+082035898314 0459 PMR108N0026538
+
+09/06/2021
+
+1,22 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 29/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1226
+
+12/06/2021
+
+086161882603 0751 PMR101N0219761
+
+09/06/2021
+
+104,51 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament gas pavelló del 06/05/2021 al 04/06/2021
+
+2021
+
+920
+
+22102
+
+F/2021/1227
+
+12/06/2021
+
+Reb- 1001273238
+
+11/06/2021
+
+1.067,77 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança defensa i reclamació Ajuntament del 22/06/21 al 22/06/22
+
+2021
+
+920
+
+224
+
+F/2021/1228
+
+13/06/2021
+
+082035897990 0438 PLR108N0043169
+
+10/06/2021
+
+69,76 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Plaça de la Vila del 11/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1229
+
+13/06/2021
+
+082035371057 0303 PNR108N0025594
+
+10/06/2021
+
+8,97 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Plaça dels Bous del 11/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/123
+
+20/02/2021
+
+082035898504 0351 PMR101N0072811
+
+18/02/2021
+
+112,45 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. tanatori periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1230
+
+13/06/2021
+
+2021 127
+
+13/06/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions abril
+
+2021
+
+920
+
+22001
+
+F/2021/1231
+
+13/06/2021
+
+2021 108
+
+01/06/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions juny
+
+2021
+
+920
+
+22001
+
+F/2021/1234
+
+14/06/2021
+
+073/21
+
+07/05/2021
+
+297,00 €
+
+B40572513
+
+BETECH INVESTIGACION Y DESARROLLO SL
+
+Productes de neteja i higiene
+
+2021
+
+920
+
+22110
+
+F/2021/1235
+
+14/06/2021
+
+12
+
+13/05/2021
+
+197,23 €
+
+B58504127
+
+PORTES ESCRICHE, SL
+
+Cambiar maneta porta policia local
+
+2021
+
+1522
+
+212
+
+F/2021/1236
+
+14/06/2021
+
+FA 21003226
+
+17/05/2021
+
+103,47 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material reparació via publica
+
+2021
+
+1532
+
+210
+
+F/2021/1237
+
+14/06/2021
+
+FA 21003435
+
+27/05/2021
+
+473,35 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Material reparació via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1238
+
+14/06/2021
+
+2021009587
+
+14/06/2021
+
+410,31 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes de març
+
+2021
+
+231
+
+46504
+
+F/2021/1239
+
+14/06/2021
+
+66517
+
+12/06/2021
+
+42,88 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material reparacions
+
+2021
+
+1522
+
+212
+
+F/2021/124
+
+20/02/2021
+
+082036104439 0301 PMR101N0073421
+
+18/02/2021
+
+444,69 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. punt càrrega vehicles elèctrics periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1240
+
+14/06/2021
+
+66518
+
+12/06/2021
+
+225,77 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material reparacions
+
+2021
+
+1532
+
+210
+
+F/2021/1241
+
+14/06/2021
+
+A19/25
+
+14/06/2021
+
+280,00 €
+
+Dolors Cabrera Soriano
+
+Club de lectura
+
+2021
+
+3321
+
+47901
+
+F/2021/1242
+
+14/06/2021
+
+550
+
+14/06/2021
+
+289,80 €
+
+B17877887
+
+VENDA I REPARACIÓ MOTONOU, SL
+
+Despeses generals manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1243
+
+14/06/2021
+
+A 3827
+
+11/06/2021
+
+241,95 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1244
+
+14/06/2021
+
+86
+
+14/06/2021
+
+871,81 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió del punt d'informació de gent gran i cuidadors mes de juny
+
+2021
+
+231
+
+2279901
+
+F/2021/1245
+
+15/06/2021
+
+CBK21 010959799
+
+14/06/2021
+
+3,99 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1246
+
+15/06/2021
+
+CBK21 010959798
+
+14/06/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1247
+
+15/06/2021
+
+7
+
+15/06/2021
+
+1.871,65 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer edifici casal dels avis mes de juliol
+
+2021
+
+150
+
+202
+
+F/2021/1248
+
+15/06/2021
+
+065/21
+
+03/06/2021
+
+2.093,30 €
+
+B55049134
+
+CONSTRUCCIONS LLOVE-PUIGTIO, SL
+
+Arranjament de les pendents del terra del primer i segon nivell de l'aparcament del castell
+
+2021
+
+336
+
+22799
+
+F/2021/1249
+
+15/06/2021
+
+064/21
+
+03/06/2021
+
+1.185,80 €
+
+B55049134
+
+CONSTRUCCIONS LLOVE-PUIGTIO, SL
+
+Realitzar cata als tubs de desaigua del vestidor del pavelló municipal
+
+2021
+
+1522
+
+21301
+
+F/2021/125
+
+20/02/2021
+
+082035898542 0366 PMR101N0072812
+
+18/02/2021
+
+351,35 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. c/ poeta ruyra periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1250
+
+15/06/2021
+
+20210083
+
+15/06/2021
+
+181,50 €
+
+EVA BAUTISTA TORREMILANS
+
+Manteniment SEM Maig
+
+2021
+
+334
+
+2210502
+
+F/2021/1251
+
+16/06/2021
+
+CBK21 011022131
+
+15/06/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1252
+
+16/06/2021
+
+CBK21 011022132
+
+15/06/2021
+
+3,27 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1253
+
+16/06/2021
+
+2021009539
+
+11/06/2021
+
+5.223,76 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta abril
+
+2021
+
+1623
+
+46501
+
+F/2021/1254
+
+16/06/2021
+
+41
+
+26/05/2021
+
+200,00 €
+
+OLGA CERCÓS BERNAL
+
+Activitat educativa de foment de la lectura. Dinamització a la lectura. ""Narval, l'unicorn marí""
+
+2021
+
+3321
+
+47901
+
+F/2021/1257
+
+16/06/2021
+
+210278
+
+04/06/2021
+
+193,86 €
+
+B61721643
+
+PERES SPORTS, SL
+
+Munició anual de la policia local
+
+2021
+
+920
+
+2269905
+
+F/2021/1258
+
+16/06/2021
+
+2021 29
+
+15/05/2021
+
+1.398,80 €
+
+B64222631
+
+VILANOVA EDIFICA, SL
+
+Lloguer solar en Av. Coronel Estrada, 305
+
+2021
+
+150
+
+200
+
+F/2021/1259
+
+16/06/2021
+
+6041
+
+14/06/2021
+
+33.828,25 €
+
+B66709601
+
+CATALANA D'INFRAESTRUCTURES I SERVEIS ASSOCIATS, SL
+
+Obres projecte camí dels Ollers
+
+2021
+
+1522
+
+61912
+
+F/2021/126
+
+20/02/2021
+
+082035898595 0497 PMR101N0072585
+
+18/02/2021
+
+221,44 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. casal dels avis periode 31/12/2020 al 26/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1260
+
+16/06/2021
+
+SDC2021 0043
+
+31/05/2021
+
+919,60 €
+
+F55686794
+
+SURTDECASA SCCL
+
+Servei de difusió d'Activitats culturals any 2021
+
+2021
+
+334
+
+2210502
+
+F/2021/1261
+
+17/06/2021
+
+2021/0016
+
+28/05/2021
+
+520,30 €
+
+Gerard Serra Gafarot
+
+2 packs premium directori ¿que visitar Hostalric?
+
+2021
+
+334
+
+2210502
+
+F/2021/1262
+
+17/06/2021
+
+104
+
+17/05/2021
+
+193,60 €
+
+B67364315
+
+COMPANYIA HOMENOTS SLU
+
+Hora del Conte 07/05/2021 - Biblioteca - Conte: ""En BUM i l'estel dels desitjos""
+
+2021
+
+3321
+
+47901
+
+F/2021/1263
+
+17/06/2021
+
+765-LV 42823036
+
+27/05/2021
+
+153,73 €
+
+A59555466
+
+TÜV RHEINLAND IBÉRICA INSPECCION
+
+Inspecció periòdica de l'aparell elevador situat al Cami del Ollers, s/n
+
+2021
+
+1522
+
+21301
+
+F/2021/1264
+
+17/06/2021
+
+T21C02872
+
+17/06/2021
+
+109,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia i analitica gata
+
+2021
+
+311
+
+22700
+
+F/2021/1265
+
+18/06/2021
+
+1 1210600070
+
+15/06/2021
+
+336,78 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/1266
+
+18/06/2021
+
+082035898099 0423 PLR108N0054059
+
+16/06/2021
+
+297,67 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. P. I. Les Pinedes del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1267
+
+18/06/2021
+
+104105095
+
+15/06/2021
+
+480,06 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1268
+
+18/06/2021
+
+104105096
+
+15/06/2021
+
+201,19 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1269
+
+18/06/2021
+
+104105097
+
+15/06/2021
+
+193,01 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparació servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/127
+
+20/02/2021
+
+082035898810 0366 PMR101N0072816
+
+18/02/2021
+
+446,89 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. c/girona periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1270
+
+18/06/2021
+
+104105352
+
+15/06/2021
+
+53,60 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1271
+
+19/06/2021
+
+CBK21 011127447
+
+18/06/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancaries presentacio rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1272
+
+20/06/2021
+
+2112
+
+20/06/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris arquitecte municipal mes de juny
+
+2021
+
+151
+
+2270601
+
+F/2021/1273
+
+21/06/2021
+
+293
+
+21/06/2021
+
+106,48 €
+
+B17385501
+
+CONST.METAL.MASSACHS
+
+Fer abraçadera i suport per collar a la paret amb passamà
+
+2021
+
+1522
+
+219
+
+F/2021/1274
+
+21/06/2021
+
+2021 211048
+
+15/06/2021
+
+596,08 €
+
+B63078992
+
+DOMINI AMBIENTAL, SL
+
+Comptadors pel servei d'abastaments d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/1275
+
+21/06/2021
+
+2021//425
+
+18/06/2021
+
+296,45 €
+
+B17903527
+
+ENDOTERAPIA VEGETAL
+
+Servei fisiosanitari
+
+2021
+
+311
+
+22700
+
+F/2021/1276
+
+21/06/2021
+
+201453
+
+03/06/2021
+
+278,64 €
+
+B30515316
+
+ANARPLAST, SL
+
+Paper reciclat
+
+2021
+
+920
+
+22000
+
+F/2021/1277
+
+21/06/2021
+
+69348
+
+19/06/2021
+
+173,51 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1278
+
+22/06/2021
+
+2021/4766
+
+16/02/2021
+
+192,01 €
+
+B17870502
+
+CANIS HOSPITAL VETERINARI S.L.
+
+Serveis fisiosanitaris
+
+2021
+
+311
+
+22700
+
+F/2021/1279
+
+22/06/2021
+
+1 1210600071
+
+15/06/2021
+
+33,50 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Edificis equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/128
+
+20/02/2021
+
+082035898352 0370 PMR101N0073666
+
+18/02/2021
+
+444,71 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. coronel estrada periode 31/12/2020 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1280
+
+22/06/2021
+
+2021010329
+
+21/06/2021
+
+44,44 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T09 actualització cadastral maig
+
+2021
+
+920
+
+46502
+
+F/2021/1281
+
+22/06/2021
+
+073/21
+
+21/06/2021
+
+12.760,13 €
+
+B55049134
+
+CONSTRUCCIONS LLOVE-PUIGTIO, SL
+
+Obres de pavimentació entrada principal de la zona esportiva i construcció d'una rampa d'accessibilitat
+
+2021
+
+1522
+
+61910
+
+F/2021/1282
+
+22/06/2021
+
+T21C02873
+
+22/06/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Inceneració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1283
+
+22/06/2021
+
+A/20210007473
+
+22/06/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Anunci sobre l'aprovació inicial de les Bases de la concessió d'ajudes per a l'adquisició llibres de text i llicències d
+
+2021
+
+920
+
+22001
+
+F/2021/1284
+
+22/06/2021
+
+1631
+
+22/06/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de comunicació i gestió de xarxes socials mes de juny.
+
+2021
+
+920
+
+2279903
+
+F/2021/1285
+
+22/06/2021
+
+45-2021
+
+21/06/2021
+
+423,50 €
+
+CLARA ALGABA TRIAS
+
+La Família de les germanes Algaba
+
+2021
+
+3321
+
+47901
+
+F/2021/1286
+
+23/06/2021
+
+1002568
+
+22/06/2021
+
+907,50 €
+
+B65829269
+
+IPSATIVA COMUNICACIÓN Y MARKETING, S.L.
+
+Diari Ara
+
+2021
+
+334
+
+2210502
+
+F/2021/1289
+
+23/06/2021
+
+RI 21053198
+
+15/06/2021
+
+49,18 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua per la policia local
+
+2021
+
+920
+
+22101
+
+F/2021/129
+
+20/02/2021
+
+082035898407 0351 PMR101N0073816
+
+18/02/2021
+
+203,90 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. coronel estrada periode 31/12/2020 al 02/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1290
+
+23/06/2021
+
+RI 21055836
+
+19/06/2021
+
+29,34 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrefes per les fonts d'aigua per turisme
+
+2021
+
+920
+
+22101
+
+F/2021/1291
+
+23/06/2021
+
+RI 21055838
+
+19/06/2021
+
+29,34 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua per l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/1292
+
+23/06/2021
+
+RI 21055837
+
+19/06/2021
+
+48,33 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua per la policia local
+
+2021
+
+920
+
+22101
+
+F/2021/1293
+
+25/06/2021
+
+CBK21 011270963
+
+23/06/2021
+
+260,51 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries servei de tributs
+
+2021
+
+920
+
+2269903
+
+F/2021/1294
+
+25/06/2021
+
+91792021 90000000190
+
+23/06/2021
+
+42,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs d'identificació d'estupefaents en la conducció agent Sergio Carmona Ramirez
+
+2021
+
+920
+
+23120
+
+F/2021/1295
+
+25/06/2021
+
+32474
+
+23/06/2021
+
+168,36 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores oficines 1r pis
+
+2021
+
+920
+
+22000
+
+F/2021/1296
+
+25/06/2021
+
+32475
+
+23/06/2021
+
+210,31 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores oficines 2n pis i planta baixa
+
+2021
+
+920
+
+22000
+
+F/2021/1297
+
+25/06/2021
+
+082035898747 0433 PMR108N0047018
+
+23/06/2021
+
+1.341,58 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou vell del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1298
+
+25/06/2021
+
+3239
+
+25/06/2021
+
+726,00 €
+
+B65519712
+
+Gent i terra S.L.
+
+Publicitat del municipin a la revista Vallesos
+
+2021
+
+334
+
+2210502
+
+F/2021/1299
+
+26/06/2021
+
+CBK21 011330438
+
+25/06/2021
+
+9,68 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/13
+
+20/02/2021
+
+81
+
+29/01/2021
+
+557,96 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Servei dinamització Punt Informació de la Gent Gran i Cuidadors mes de gener
+
+2021
+
+231
+
+2279901
+
+F/2021/130
+
+20/02/2021
+
+082035898576 0366 PMR101N0072813
+
+18/02/2021
+
+539,90 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. fortalesa periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1300
+
+28/06/2021
+
+FV2102636
+
+25/06/2021
+
+3.708,53 €
+
+B97611164
+
+INSIGNA UNIFORMES, SL
+
+Vestuari per la policia local
+
+2021
+
+920
+
+22104
+
+F/2021/1301
+
+28/06/2021
+
+2113
+
+28/06/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Honoraris enginyer municipal mes de juny
+
+2021
+
+151
+
+2270602
+
+F/2021/1303
+
+28/06/2021
+
+A 7364619
+
+25/06/2021
+
+691,62 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia del 18/05/2021 al 17/06/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1304
+
+28/06/2021
+
+1 210265
+
+28/06/2021
+
+170,31 €
+
+B55135644
+
+ELECTRÒNICA GIRONA 2012, SL
+
+Reparació vehicle Dacia Duster matrícula 4445JHJ
+
+2021
+
+920
+
+214
+
+F/2021/1305
+
+28/06/2021
+
+21NA 077283
+
+24/06/2021
+
+178,27 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/1306
+
+28/06/2021
+
+21NA 077284
+
+24/06/2021
+
+154,55 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Ulleres de protecció i màscares per la brigada municipal
+
+2021
+
+920
+
+22104
+
+F/2021/1307
+
+28/06/2021
+
+21NA 077285
+
+24/06/2021
+
+169,58 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1308
+
+28/06/2021
+
+440
+
+28/06/2021
+
+14,52 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Manteniment elements de transport
+
+2021
+
+920
+
+214
+
+F/2021/131
+
+20/02/2021
+
+082035898859 0355 PMR101N0072818
+
+18/02/2021
+
+163,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. plaça catalunya periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1310
+
+28/06/2021
+
+02/21
+
+26/05/2021
+
+110,11 €
+
+MARIA VIADER ARMENGOL
+
+Tintereria miquelets
+
+2021
+
+920
+
+2269905
+
+F/2021/1311
+
+28/06/2021
+
+12/2021
+
+28/06/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Servei coordinador de turisme mes de juny
+
+2021
+
+334
+
+22799
+
+F/2021/1312
+
+28/06/2021
+
+A 276
+
+28/06/2021
+
+560,29 €
+
+B17293556
+
+SERVEI I MANTENIMENT PISCINES BLANES, SCP
+
+Material tractament servei d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/1313
+
+29/06/2021
+
+PUB 102376
+
+25/06/2021
+
+1.028,50 €
+
+A17374547
+
+HERMES COMUNICACIONS, SA
+
+Especial Turisme a Casa - El Punt Avui
+
+2021
+
+334
+
+2210502
+
+F/2021/1314
+
+29/06/2021
+
+PUB 267
+
+29/06/2021
+
+968,00 €
+
+F64074982
+
+SAPIENS, SCCL
+
+Anunci a la revista i portals Descobrir, Sapiens i Arrels
+
+2021
+
+334
+
+2210502
+
+F/2021/1315
+
+29/06/2021
+
+2100525
+
+29/06/2021
+
+471,86 €
+
+B55255251
+
+ENVIROCAT SERVEIS, SL
+
+Manteniment elements de transport
+
+2021
+
+920
+
+214
+
+F/2021/1316
+
+29/06/2021
+
+20-100101-162
+
+31/12/2020
+
+738,00 €
+
+B55192611
+
+FORN NOE, S.L.
+
+Panettone pels lots de nadal del pesonal
+
+2021
+
+920
+
+2269905
+
+F/2021/1317
+
+29/06/2021
+
+A 2021/A/52462
+
+05/05/2021
+
+477,95 €
+
+B73553414
+
+GRUPO TELEFONICO SUEÑOS 07
+
+Caixa folis reciclats, mascarretes i bolis
+
+2021
+
+920
+
+22000
+
+F/2021/1318
+
+29/06/2021
+
+773-LV 42826312
+
+21/06/2021
+
+102,85 €
+
+A59555466
+
+TÜV RHEINLAND IBÉRICA INSPECCION
+
+Segona inspecció de l'aparell elevador situat a Raval, 45
+
+2021
+
+1522
+
+21301
+
+F/2021/1319
+
+30/06/2021
+
+FAV-21300-001477
+
+30/06/2021
+
+230,41 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment i Suport aplicació ABSIS Gestió tributària mes de juny
+
+2021
+
+920
+
+2279902
+
+F/2021/132
+
+20/02/2021
+
+082035898747 0374 PMR101N0072815
+
+18/02/2021
+
+1.507,25 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou vell periode 31/12/2020 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1320
+
+30/06/2021
+
+2021011067
+
+28/06/2021
+
+1.709,67 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes d'abril
+
+2021
+
+231
+
+46505
+
+F/2021/1321
+
+30/06/2021
+
+21/430
+
+23/06/2021
+
+1.264,91 €
+
+A08685273
+
+DEXTRON INGEN. DE LA TELECOMUNIC, SA
+
+Calibratge i subministrament de boquilles de l'alcoholímetre de la policia local
+
+2021
+
+920
+
+2269905
+
+F/2021/1322
+
+30/06/2021
+
+2021-3
+
+28/06/2021
+
+100,00 €
+
+G61093092
+
+Simplement Diables
+
+Espectacle malabars foc - Material i desplaçament.
+
+2021
+
+334
+
+47902
+
+F/2021/1323
+
+30/06/2021
+
+Reb- 1001283591
+
+29/06/2021
+
+416,62 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança accidents casal d'estiu del 28/06/2021 al 31/07/2021
+
+2021
+
+920
+
+224
+
+F/2021/1324
+
+30/06/2021
+
+A 1211
+
+30/06/2021
+
+30,01 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari neteja
+
+2021
+
+920
+
+22104
+
+F/2021/1325
+
+30/06/2021
+
+579
+
+30/06/2021
+
+48,27 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina per l'ajuntament
+
+2021
+
+920
+
+22000
+
+F/2021/1326
+
+30/06/2021
+
+580
+
+30/06/2021
+
+69,41 €
+
+JOAN BIGAS VIDAL
+
+Llibretes per la bibliocursa i cartes uno per la bibliopiscina
+
+2021
+
+3321
+
+47901
+
+F/2021/1327
+
+30/06/2021
+
+581
+
+30/06/2021
+
+5,90 €
+
+JOAN BIGAS VIDAL
+
+Copia de claus normals
+
+2021
+
+1522
+
+212
+
+F/2021/1328
+
+30/06/2021
+
+583
+
+30/06/2021
+
+476,00 €
+
+JOAN BIGAS VIDAL
+
+Cartell LGTBI i pulseres festa major
+
+F/2021/1329
+
+30/06/2021
+
+584
+
+30/06/2021
+
+274,39 €
+
+JOAN BIGAS VIDAL
+
+Estampar camisetes, globus i sobres casal sol solet
+
+2021
+
+326
+
+47902
+
+F/2021/133
+
+20/02/2021
+
+082035898314 0370 PMR101N0073665
+
+18/02/2021
+
+368,63 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. fortalesa periode 31/12/2020 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1330
+
+30/06/2021
+
+582
+
+30/06/2021
+
+120,00 €
+
+JOAN BIGAS VIDAL
+
+Premis literaris Nil Puigdemont i Leia Tomas
+
+2021
+
+3321
+
+47901
+
+F/2021/1331
+
+30/06/2021
+
+A-220
+
+30/06/2021
+
+343,54 €
+
+A17063421
+
+RADIO MARINA,SA
+
+Publicitat del municipi a la Ràdio Marina mes de juny
+
+2021
+
+334
+
+2210502
+
+F/2021/1332
+
+30/06/2021
+
+2021011092
+
+28/06/2021
+
+398,58 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes d'abril
+
+2021
+
+231
+
+46504
+
+F/2021/1334
+
+30/06/2021
+
+A 210093
+
+30/06/2021
+
+366,63 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1335
+
+30/06/2021
+
+2021-063
+
+30/06/2021
+
+99,99 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i coordinació Projecte Gat mes de juny
+
+2021
+
+311
+
+22700
+
+F/2021/1336
+
+01/07/2021
+
+Rect-Emit- 1002
+
+30/06/2021
+
+1.340,68 €
+
+B66668096
+
+S.E.P ESPORTS S.L
+
+Servei de secorrisme de la piscina mes de juny
+
+2021
+
+337
+
+22799
+
+F/2021/1337
+
+01/07/2021
+
+25/21
+
+01/07/2021
+
+294,70 €
+
+MIREIA GURDO CALLIS
+
+Cadira pel despatx d'urbanisme
+
+2021
+
+920
+
+22000
+
+F/2021/1338
+
+01/07/2021
+
+Factura 916
+
+01/07/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG. Quota mensual juliol
+
+2021
+
+920
+
+2279902
+
+F/2021/1339
+
+01/07/2021
+
+39
+
+01/05/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes de maig de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n. Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/134
+
+20/02/2021
+
+082035371116 0348 PNR101N0054878
+
+18/02/2021
+
+135,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. can sua periode 31/12/2020 al 13/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1340
+
+01/07/2021
+
+40
+
+01/06/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes de juny de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n. Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/1341
+
+01/07/2021
+
+41
+
+01/07/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes de juliol de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n. Hostalr
+
+2021
+
+150
+
+202
+
+F/2021/1342
+
+01/07/2021
+
+2021-0360
+
+01/07/2021
+
+45,98 €
+
+B55365167
+
+AREA LOCAL EXTERIOR SL
+
+Confecció i instal·lació de dues pancartes per la festa major
+
+2021
+
+338
+
+47901
+
+F/2021/1343
+
+01/07/2021
+
+2021010754
+
+22/06/2021
+
+1.886,81 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liq. conveni Ruta Tordera i riera Arbúcies 2021
+
+2021
+
+231
+
+46518
+
+F/2021/1344
+
+01/07/2021
+
+2021010769
+
+23/06/2021
+
+7.000,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni Servei Integral d'Ocupació-SIO
+
+2021
+
+231
+
+46522
+
+F/2021/1345
+
+01/07/2021
+
+3782
+
+28/04/2021
+
+141,30 €
+
+JOAN BIGAS VIDAL
+
+Resta de la factura 378 del 28/04/21
+
+2021
+
+326
+
+47901
+
+F/2021/1346
+
+01/07/2021
+
+A1504
+
+30/06/2021
+
+318,21 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Edificis, equipaments
+
+2021
+
+1522
+
+212
+
+F/2021/1347
+
+01/07/2021
+
+A1535
+
+30/06/2021
+
+5,32 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Reparació manteniment servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1348
+
+01/07/2021
+
+A1526
+
+30/06/2021
+
+33,03 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Reparació i manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1349
+
+01/07/2021
+
+A1521
+
+30/06/2021
+
+503,84 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja i higiene
+
+2021
+
+920
+
+22110
+
+F/2021/135
+
+20/02/2021
+
+082035371188 0451 PNR101N0054719
+
+18/02/2021
+
+90,70 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. carretera c-35 periode 31/12/2020 al 10/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1350
+
+01/07/2021
+
+A1518
+
+30/06/2021
+
+107,63 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Conservació i explotació piscina municipal
+
+2021
+
+1522
+
+219
+
+F/2021/1351
+
+01/07/2021
+
+A1517
+
+30/06/2021
+
+6,15 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Despeses casal sol solet
+
+2021
+
+326
+
+47902
+
+F/2021/1352
+
+01/07/2021
+
+200388
+
+31/01/2021
+
+816,75 €
+
+A17107111
+
+CMFERRER SA-CONST.METÀL.LIQUES
+
+Subministrament i instal·lació d'una porta de vianants al tancat sota les grades del camp de futbol
+
+2021
+
+1522
+
+212
+
+F/2021/1353
+
+01/07/2021
+
+11
+
+01/07/2021
+
+240,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de Batucada Hostalric mes de juny
+
+2021
+
+334
+
+47902
+
+F/2021/1354
+
+01/07/2021
+
+32639
+
+01/07/2021
+
+96,72 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores oficines planta baixa
+
+2021
+
+920
+
+22000
+
+F/2021/1355
+
+01/07/2021
+
+A 450475
+
+30/06/2021
+
+366,63 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1356
+
+01/07/2021
+
+2090947
+
+26/06/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra optica mes de juliol
+
+2021
+
+920
+
+2229901
+
+F/2021/1357
+
+01/07/2021
+
+15/21
+
+01/07/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes d'agost
+
+2021
+
+150
+
+202
+
+F/2021/1358
+
+01/07/2021
+
+CREF21000258
+
+30/06/2021
+
+693,00 €
+
+A08721177
+
+CONDIS SUPERMERCATS SA 561
+
+Compra aliments per càrites mes de juny
+
+2021
+
+231
+
+48001
+
+F/2021/1359
+
+01/07/2021
+
+VEN21 0000058
+
+30/06/2021
+
+18,98 €
+
+B17455015
+
+AGROBOTIGA EL MAGATZEM SL .
+
+Manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/136
+
+21/02/2021
+
+082035898831 0351 PMR101N0075836
+
+19/02/2021
+
+109,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. can llensa periode 31/01/2021 al 13/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1360
+
+02/07/2021
+
+086161882681 0842 PMR101N0223586
+
+30/06/2021
+
+469,65 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas Can Llensa, del 26/04/2021 al 25/06/2021
+
+2021
+
+920
+
+22102
+
+F/2021/1361
+
+02/07/2021
+
+CBK21 012369265
+
+30/06/2021
+
+18,15 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries emissió certificats
+
+2021
+
+920
+
+2269903
+
+F/2021/1362
+
+02/07/2021
+
+CBK21 012368888
+
+30/06/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1363
+
+02/07/2021
+
+Reb- 1001277120
+
+01/07/2021
+
+1.462,79 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança accidents regidors del 18/07/2021 al 18/07/2022
+
+2021
+
+920
+
+224
+
+F/2021/1364
+
+02/07/2021
+
+A A210152
+
+30/06/2021
+
+72,60 €
+
+LUIS FERNANDEZ PIÑEIRO
+
+Servei de retirada vehicles mes de juny
+
+2021
+
+133
+
+22799
+
+F/2021/1365
+
+02/07/2021
+
+A 1009
+
+02/07/2021
+
+84,64 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Manteniment element de transport Dacia duster 4445JHJ
+
+2021
+
+920
+
+214
+
+F/2021/1367
+
+02/07/2021
+
+1 1210600452
+
+30/06/2021
+
+226,22 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Edifici casal dels avis
+
+2021
+
+1522
+
+212
+
+F/2021/1368
+
+02/07/2021
+
+1 1210600453
+
+30/06/2021
+
+220,04 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions i altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1369
+
+02/07/2021
+
+A21345
+
+30/06/2021
+
+315,58 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes de juny
+
+2021
+
+920
+
+22102
+
+F/2021/137
+
+22/02/2021
+
+T21C00779
+
+22/02/2021
+
+53,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia castració Projecte Gat
+
+2021
+
+311
+
+22700
+
+F/2021/1370
+
+02/07/2021
+
+21/06-037
+
+30/06/2021
+
+600,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà de passatgers del 1 al 30 de juny
+
+2021
+
+4412
+
+22799
+
+F/2021/1371
+
+02/07/2021
+
+1/44
+
+30/06/2021
+
+426,38 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Conservació i explotació piscina municipal
+
+2021
+
+1522
+
+219
+
+F/2021/1373
+
+02/07/2021
+
+1/46
+
+30/06/2021
+
+755,04 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació i explotació de la piscina municipal
+
+2021
+
+1522
+
+219
+
+F/2021/1374
+
+03/07/2021
+
+4003164001
+
+30/06/2021
+
+748,58 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei correu postal mes de juny
+
+2021
+
+920
+
+2229901
+
+F/2021/1375
+
+03/07/2021
+
+21/ 00373
+
+03/07/2021
+
+614,08 €
+
+B17772203
+
+SERVISYSTEM LLORET, SL
+
+Subministrament de dues càmeres IP per poder veure els de xoriguers en streaming
+
+2021
+
+920
+
+641
+
+F/2021/1376
+
+03/07/2021
+
+21/ 00376
+
+03/07/2021
+
+52,18 €
+
+B17772203
+
+SERVISYSTEM LLORET, SL
+
+Reparació camara 2 de la policia local
+
+2021
+
+1522
+
+21301
+
+F/2021/1377
+
+03/07/2021
+
+F21 210661
+
+28/06/2021
+
+169,00 €
+
+B61515474
+
+USIS GIRAO, SL
+
+Botes per la policia local
+
+2021
+
+920
+
+22104
+
+F/2021/1378
+
+03/07/2021
+
+1 001720
+
+03/07/2021
+
+33,46 €
+
+B17829581
+
+J.VIÑAS MAGATZEM CONSTRUCCIÓ
+
+Reparacions i manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1379
+
+03/07/2021
+
+A A000741309
+
+30/06/2021
+
+439,30 €
+
+A79707345
+
+SOLRED S.A.
+
+Subministrament de carburants mes de juny
+
+2021
+
+920
+
+22103
+
+F/2021/138
+
+22/02/2021
+
+T21C00778
+
+22/02/2021
+
+161,97 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia castració Projecte Gat
+
+2021
+
+311
+
+22700
+
+F/2021/1380
+
+03/07/2021
+
+24
+
+03/07/2021
+
+83,60 €
+
+EULÀLIA PARERA
+
+Plantes per el despatx de secretaria
+
+2021
+
+920
+
+2269905
+
+F/2021/1381
+
+04/07/2021
+
+76602
+
+03/07/2021
+
+180,11 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Edificis, equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1382
+
+05/07/2021
+
+F1- 202100759
+
+30/06/2021
+
+328,92 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Despeses manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1383
+
+05/07/2021
+
+92
+
+05/07/2021
+
+544,50 €
+
+B67464909
+
+MIRALDA ESPAIS I SERVEIS, SL
+
+Manteniment Parcs Infantils mes de Juny
+
+2021
+
+1522
+
+212
+
+F/2021/1384
+
+05/07/2021
+
+210344
+
+30/06/2021
+
+1.068,30 €
+
+G17053588
+
+CET MONTSENY-GUILLERIES
+
+Servei de control de plagues 2n trimestre
+
+2021
+
+311
+
+22700
+
+F/2021/1385
+
+05/07/2021
+
+210992A00206485
+
+10/05/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Quota del rènting de la maquina escombradora del 09/04/2021 al 09/05/2021
+
+2021
+
+163
+
+203
+
+F/2021/1386
+
+05/07/2021
+
+210992A00254592
+
+09/06/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Quota del rènting de la maquina escombradora del 09/05/2021 al 09/06/2021
+
+2021
+
+163
+
+203
+
+F/2021/1387
+
+06/07/2021
+
+2021-95914
+
+16/06/2021
+
+72,94 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Despeses manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1388
+
+06/07/2021
+
+2021/0336
+
+03/07/2021
+
+6.050,00 €
+
+B60731767
+
+ARTS MANAGERS SLU
+
+Actuació del grup MARCEL I JÚLIA el dia 3 de juliol de 2021 a la localitat de Hostalric
+
+2021
+
+338
+
+47901
+
+F/2021/1389
+
+06/07/2021
+
+2021/0337
+
+04/07/2021
+
+6.050,00 €
+
+B60731767
+
+ARTS MANAGERS SLU
+
+Actuació del grup SUU el dia 4 de juliol de 2021 a la localitat de Hostalric
+
+2021
+
+338
+
+47901
+
+F/2021/1390
+
+06/07/2021
+
+637
+
+06/07/2021
+
+629,20 €
+
+JOSE FERNANDEZ FERNANDEZ
+
+Manteniment i reparació del projector de l'audiovisual del castell
+
+2021
+
+1522
+
+21301
+
+F/2021/1391
+
+06/07/2021
+
+298
+
+06/07/2021
+
+1.573,00 €
+
+B55047443
+
+REPÚBLICA DE GUERRILLA, SL
+
+Espectacle BONA GENT de Quim Masferrer representat el dia 2 de Juliol 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1392
+
+06/07/2021
+
+FN21-00724
+
+30/06/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei d'assessoria i gestoria laboral i fiscal
+
+2021
+
+920
+
+2279901
+
+F/2021/1393
+
+06/07/2021
+
+202100336
+
+30/06/2021
+
+995,91 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Instal·lació d'una porta a l'àrea de contenidors de l'institut
+
+2021
+
+1522
+
+212
+
+F/2021/1394
+
+06/07/2021
+
+1 2101478
+
+30/06/2021
+
+388,41 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Vestuari EPIS brigada
+
+2021
+
+920
+
+22104
+
+F/2021/1395
+
+06/07/2021
+
+A601617
+
+06/07/2021
+
+6.776,00 €
+
+F17678640
+
+MÚSICS DE CATALUNYA SCCL
+
+Actuació ""La Principal de la Bisbal"" per la festa major 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1396
+
+06/07/2021
+
+A600411
+
+06/07/2021
+
+1.400,00 €
+
+G17734948
+
+ASSOCIACIÓ CULTURAL DOS PER QUATRE
+
+Actuació realitzada per la cobla, 4 juliol de 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1397
+
+06/07/2021
+
+2021011933
+
+05/07/2021
+
+2.242,53 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. FORM abril
+
+2021
+
+1623
+
+46502
+
+F/2021/14
+
+20/02/2021
+
+T21C00277
+
+21/01/2021
+
+171,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia de dues gates per controlar la colònia de gats del municipi
+
+2021
+
+311
+
+22700
+
+F/2021/1402
+
+06/07/2021
+
+14-2020
+
+06/07/2021
+
+417,06 €
+
+G17261355
+
+ASSOC. SOCIO CULTURAL DE LA TERCERA EDAT
+
+Productes neteje Bar del Casal, Taller de Patchwork, dibuix i pintura primer semestre 2021
+
+F/2021/1403
+
+06/07/2021
+
+20210101
+
+06/07/2021
+
+181,50 €
+
+EVA BAUTISTA TORREMILANS
+
+Manteniment SEM Juliol
+
+2021
+
+334
+
+2210502
+
+F/2021/1404
+
+07/07/2021
+
+322
+
+05/07/2021
+
+30.137,83 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Serveis gestió de residus mes de març
+
+F/2021/1405
+
+07/07/2021
+
+1 1210600457
+
+30/06/2021
+
+56,41 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Edificis, equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1406
+
+07/07/2021
+
+1 1210600298
+
+30/06/2021
+
+27,75 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Manteniment servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1407
+
+07/07/2021
+
+1 1210600458
+
+30/06/2021
+
+18,60 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1408
+
+07/07/2021
+
+53140102448828
+
+07/07/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/072021 al 16/08/2021
+
+2021
+
+920
+
+206
+
+F/2021/1409
+
+07/07/2021
+
+356829
+
+06/07/2021
+
+785,10 €
+
+B33382433
+
+GAM ESPAÑA SERVICIOS DE MAQUINARIA, SLU
+
+Lloguer grup electrogen per la festa major
+
+2021
+
+338
+
+47901
+
+F/2021/1410
+
+08/07/2021
+
+S 2021/0003060
+
+01/07/2021
+
+125,95 €
+
+A61135521
+
+DIARI DE GIRONA
+
+Subscripciò Diari Girona, 3r trimestre
+
+2021
+
+920
+
+22001
+
+F/2021/1411
+
+08/07/2021
+
+20210047
+
+05/07/2021
+
+441,65 €
+
+Martí Lucas Feliu
+
+Joc de detectius 'El cas de la Pizzeria Tomassi' per a la Festa Major
+
+2021
+
+338
+
+47901
+
+F/2021/1412
+
+08/07/2021
+
+515
+
+04/07/2021
+
+3.823,60 €
+
+B61415576
+
+FESTES INFANTILS MOBILPARC SL
+
+Lloguer Splash Slide 75 metres 2 carrils
+
+2021
+
+338
+
+47901
+
+F/2021/1413
+
+08/07/2021
+
+F5009
+
+06/07/2021
+
+3.146,00 €
+
+B62411574
+
+TOT SONA RECORDS, SL
+
+Concert Dàmaris Gelabert ""Concert en família"" el 3 de juliol de 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1414
+
+08/07/2021
+
+2021070735
+
+07/07/2021
+
+499,13 €
+
+B65469553
+
+BESTWIND SOLUTIONS
+
+Manteniment anual 2021, Porta cabina AIVIA, amb adhesiu instructiu
+
+2021
+
+1522
+
+21301
+
+F/2021/1415
+
+08/07/2021
+
+294
+
+08/07/2021
+
+1.306,80 €
+
+B17385501
+
+CONST.METAL.MASSACHS
+
+Substitució de la porta amb marc per la Torre del Rellotge del castell
+
+2021
+
+336
+
+22799
+
+F/2021/1417
+
+09/07/2021
+
+83
+
+06/07/2021
+
+762,30 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica Serrafí Pitarra
+
+2021
+
+338
+
+22799
+
+F/2021/1418
+
+09/07/2021
+
+85
+
+09/07/2021
+
+317,63 €
+
+ERIC CORBELLA VIZCARRA
+
+Lloguer d'equipament tècnic per la Festa Major
+
+2021
+
+338
+
+47901
+
+F/2021/1419
+
+09/07/2021
+
+F F/2021/12147
+
+28/06/2021
+
+290,00 €
+
+A08605503
+
+ED.DEPORTIVAS CATALANAS
+
+Subscripció diari Sport
+
+2021
+
+920
+
+22001
+
+F/2021/1420
+
+09/07/2021
+
+639
+
+09/07/2021
+
+325,25 €
+
+JOSE FERNANDEZ FERNANDEZ
+
+Reparació de l'equipament informàtic de l'audiovisual del castell
+
+2021
+
+1522
+
+21301
+
+F/2021/1422
+
+09/07/2021
+
+A 4369
+
+30/06/2021
+
+297,37 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Edificis, equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1423
+
+09/07/2021
+
+111
+
+09/07/2021
+
+786,50 €
+
+B65780108
+
+CONSULTORIA I SERVEIS INFORMÀTICS ENGINY
+
+Manteniment i llicència d'ús anual. Seu Hostalric dins del marc de l'Ajuntament de Vidreres.
+
+2021
+
+920
+
+2279902
+
+F/2021/1424
+
+09/07/2021
+
+A21001081
+
+09/07/2021
+
+13,75 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua sala regidors
+
+2021
+
+920
+
+22101
+
+F/2021/1425
+
+09/07/2021
+
+21012
+
+30/06/2021
+
+200,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP Hostalric 2021, Taller de Memòria, Gestionat pel PIGGiC. Participació de l'Ajuntament mes actual
+
+2021
+
+231
+
+2279902
+
+F/2021/1426
+
+09/07/2021
+
+210992A00302831
+
+09/07/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Quota del rènting de la màquina escombradora del 09/06/2021 al 09/07/2021
+
+2021
+
+163
+
+203
+
+F/2021/1427
+
+11/07/2021
+
+2021019
+
+30/06/2021
+
+28.724,47 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+1º Certificació d'obres menors de l'abocament de la Riera d'Arbúcies
+
+2021
+
+1522
+
+61911
+
+F/2021/1428
+
+12/07/2021
+
+PUB 100056
+
+25/06/2021
+
+363,00 €
+
+B55107502
+
+MAIG 2011, SLL
+
+Anunci al suplement La República (Punt Diari)
+
+2021
+
+334
+
+2210502
+
+F/2021/1429
+
+12/07/2021
+
+340
+
+08/07/2021
+
+16.833,89 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Serveis gestió de residus mes d'abril
+
+F/2021/1431
+
+12/07/2021
+
+FA2107-3742
+
+09/07/2021
+
+302,50 €
+
+B66781899
+
+Ergates Tecnologia SL
+
+Promoció anual Ajuntament a femturisme.cat Campanya de promoció anual d'esdeveniments turístic
+
+2021
+
+334
+
+2210502
+
+F/2021/1432
+
+12/07/2021
+
+VED-2279041
+
+30/06/2021
+
+106,47 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres mercaderies
+
+2021
+
+920
+
+2269905
+
+F/2021/1433
+
+12/07/2021
+
+VED-2269132
+
+30/06/2021
+
+1.389,37 €
+
+A08665838
+
+BON PREU, SAU
+
+Carburants mes de juny
+
+2021
+
+920
+
+22103
+
+F/2021/1434
+
+12/07/2021
+
+11
+
+12/07/2021
+
+2.480,50 €
+
+B55329676
+
+TREBALLS SANT FELIU MC SL
+
+Serveis desbrossament marges diverses zones municipals
+
+2021
+
+171
+
+2279902
+
+F/2021/1435
+
+12/07/2021
+
+12
+
+12/07/2021
+
+302,50 €
+
+B55329676
+
+TREBALLS SANT FELIU MC SL
+
+Tractor desbrossadora avinguda Coronel Estrada - Semàfors - Bon preu
+
+2021
+
+171
+
+2279902
+
+F/2021/1436
+
+12/07/2021
+
+A244
+
+12/07/2021
+
+2.142,43 €
+
+B17492265
+
+ABASTAMENTS D'AIGUA DEL TORDERA, SL
+
+Servei de lectura comptadors d'aigua segon trimestre
+
+2021
+
+161
+
+22799
+
+F/2021/1438
+
+12/07/2021
+
+102021001699
+
+30/06/2021
+
+1.727,00 €
+
+B60771201
+
+RECUPERACIONS MASNOU, SL
+
+Servei d'acopi i transferència de residus generats durant la recollida municipal de residus
+
+2021
+
+1621
+
+2279901
+
+F/2021/1439
+
+12/07/2021
+
+79009
+
+10/07/2021
+
+165,77 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Conservació i explotació piscina municipal
+
+2021
+
+1522
+
+219
+
+F/2021/1440
+
+13/07/2021
+
+A 7365365
+
+01/07/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Altres despeses en comunicacions telèfon mes de juny
+
+2021
+
+920
+
+2229901
+
+F/2021/1441
+
+13/07/2021
+
+B 2418610
+
+01/07/2021
+
+820,55 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes juny 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1444
+
+13/07/2021
+
+2021156 1
+
+09/07/2021
+
+484,00 €
+
+Xavier casas muñoz
+
+Ampoller pel casal dels avis
+
+2021
+
+1522
+
+212
+
+F/2021/1446
+
+13/07/2021
+
+A 4629
+
+12/07/2021
+
+72,22 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1447
+
+13/07/2021
+
+E2021003607
+
+01/07/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió ple extraordinari de 30/06/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1448
+
+13/07/2021
+
+2021012602
+
+13/07/2021
+
+4.423,42 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T13 servei ordinari CAAS 2021
+
+2021
+
+231
+
+46506
+
+F/2021/1449
+
+13/07/2021
+
+2021012159
+
+07/07/2021
+
+6.100,16 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T9 GT i gestió multes mes maig
+
+2021
+
+920
+
+46501
+
+F/2021/1450
+
+13/07/2021
+
+2021012105
+
+07/07/2021
+
+115,46 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes de maig
+
+2021
+
+231
+
+46503
+
+F/2021/1451
+
+13/07/2021
+
+2021/0001/006867
+
+01/07/2021
+
+295,41 €
+
+A17735135
+
+CITYLIFT, S.A.
+
+Manteniment parquing tercer trimestre de 2021
+
+2021
+
+1522
+
+21301
+
+F/2021/1452
+
+14/07/2021
+
+2021/678
+
+12/07/2021
+
+580,80 €
+
+B43706498
+
+SEGURDADES, SL
+
+Servei delegat de protecció de dades 2021
+
+2021
+
+920
+
+2279904
+
+F/2021/1453
+
+14/07/2021
+
+Rect- 10
+
+14/07/2021
+
+21,43 €
+
+B66804295
+
+INSÍGNIES PUJOL, SL
+
+Despesses d'enviament Hostalriquenc Il·lustre albarà 20399
+
+2021
+
+338
+
+47901
+
+F/2021/1454
+
+14/07/2021
+
+Emit- 178
+
+14/07/2021
+
+677,60 €
+
+B66804295
+
+INSÍGNIES PUJOL, SL
+
+Medalla Hostalriquenc il·lustre 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1455
+
+14/07/2021
+
+086161882603 0764 PMR101N0226814
+
+09/07/2021
+
+119,11 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas pavelló
+
+2021
+
+920
+
+22102
+
+F/2021/1456
+
+14/07/2021
+
+E2021003828
+
+13/07/2021
+
+346,00 €
+
+G17291154
+
+ATLETIC CLUB HOSTALRIC
+
+Sopars festa major musics
+
+2021
+
+338
+
+47901
+
+F/2021/1457
+
+14/07/2021
+
+47
+
+15/06/2021
+
+175,45 €
+
+GERARD CORBELLA CASTILLEJO
+
+Reposició vitrina per la torre
+
+2021
+
+336
+
+22799
+
+F/2021/1458
+
+14/07/2021
+
+485
+
+14/07/2021
+
+32,67 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Oli per la maquinaria de la brigada
+
+2021
+
+1522
+
+21302
+
+F/2021/1459
+
+14/07/2021
+
+A21001129
+
+13/07/2021
+
+24,29 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigues per les visites del castell
+
+2021
+
+920
+
+2269904
+
+F/2021/1460
+
+14/07/2021
+
+FV2131787
+
+07/07/2021
+
+121,00 €
+
+A43501352
+
+T.Q.TECNOL, SA
+
+Despeses manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1461
+
+15/07/2021
+
+01 00001023
+
+30/06/2021
+
+86,13 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Abastament del servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1462
+
+15/07/2021
+
+1 1210700019
+
+15/07/2021
+
+1.737,46 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Subministrament de tèrmics i diferencials enll. públic
+
+2021
+
+165
+
+22199
+
+F/2021/1463
+
+15/07/2021
+
+1 1210700018
+
+15/07/2021
+
+30,63 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1464
+
+15/07/2021
+
+2021022
+
+30/06/2021
+
+11.030,36 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+2º Certificació de les obres de clausura d'un punt d'abocament incontrolat a la Riera d'Arbúcies
+
+2021
+
+1522
+
+61911
+
+F/2021/1465
+
+15/07/2021
+
+A 210105
+
+15/07/2021
+
+834,90 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Productes de neteja i higiene
+
+2021
+
+920
+
+22110
+
+F/2021/1466
+
+15/07/2021
+
+87
+
+15/07/2021
+
+871,81 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió Punt d'informació de la gent gran i els seus cuidadors mes de juliol
+
+2021
+
+231
+
+2279901
+
+F/2021/1467
+
+15/07/2021
+
+1/45
+
+30/06/2021
+
+1.674,64 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Obrir rasa per substituir tub d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1468
+
+15/07/2021
+
+2119
+
+15/07/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Honoraris enginyer municipal mes de juliol
+
+2021
+
+151
+
+2270602
+
+F/2021/1469
+
+15/07/2021
+
+2115
+
+09/07/2021
+
+1.815,00 €
+
+JUAN BASTIDA LAPLAZA
+
+Redacció del projecte de llicència ambiental i protecció contra incendis de la deixalleria municipal
+
+2021
+
+1522
+
+61903
+
+F/2021/147
+
+23/02/2021
+
+CBK21 000221826
+
+05/01/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1470
+
+15/07/2021
+
+210305
+
+15/07/2021
+
+302,50 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Quadríptics plegats acordió ""Mestressa i Senyor de la Vila Medieval""
+
+2021
+
+334
+
+2210502
+
+F/2021/1471
+
+15/07/2021
+
+210306
+
+15/07/2021
+
+338,80 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Tríptics català ""Castell d'Hostalric""
+
+2021
+
+334
+
+2210502
+
+F/2021/1472
+
+15/07/2021
+
+210307
+
+15/07/2021
+
+45,98 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Passamans ""visita'ns""
+
+2021
+
+326
+
+22609
+
+F/2021/1473
+
+15/07/2021
+
+2114
+
+15/07/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris arquitecte municipal mes de juliol
+
+2021
+
+151
+
+2270601
+
+F/2021/1474
+
+16/07/2021
+
+14/2021
+
+16/07/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Honoraris coordinador de turisme mes de juliol
+
+2021
+
+334
+
+22799
+
+F/2021/1475
+
+16/07/2021
+
+1651
+
+16/07/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de premsa i comunicació. Mes de juliol
+
+2021
+
+920
+
+2279903
+
+F/2021/1476
+
+17/07/2021
+
+082035897990 0442 PLR101N0248300
+
+15/07/2021
+
+20,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça de la Vila del 31/05/2021 al 08/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1477
+
+17/07/2021
+
+2021 133
+
+01/07/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions juliol
+
+2021
+
+920
+
+22001
+
+F/2021/1478
+
+19/07/2021
+
+2106475
+
+15/07/2021
+
+575,96 €
+
+A17045568
+
+Industrial GINES, S.A.U.
+
+Maquinaria de la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/1479
+
+19/07/2021
+
+1
+
+15/07/2021
+
+160,00 €
+
+Juan Miguel Roa Natividad
+
+Sessions Escola de Famílies
+
+2021
+
+334
+
+47905
+
+F/2021/148
+
+23/02/2021
+
+CBK21 000221671
+
+05/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1480
+
+19/07/2021
+
+2
+
+15/07/2021
+
+220,00 €
+
+Juan Miguel Roa Natividad
+
+Tallers Gestió Emocional Institut
+
+2021
+
+326
+
+47901
+
+F/2021/1483
+
+19/07/2021
+
+1 1210700078
+
+15/07/2021
+
+492,14 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material enll. públic
+
+2021
+
+165
+
+22199
+
+F/2021/1484
+
+19/07/2021
+
+0 202244
+
+16/07/2021
+
+2.770,90 €
+
+B67152173
+
+CROUS EXPERT SL
+
+Subministrament estructura pel parc infantil de davant de la zona esportiva
+
+2021
+
+171
+
+635
+
+F/2021/1485
+
+19/07/2021
+
+32901
+
+19/07/2021
+
+506,60 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores oficines 1r i 2n pis
+
+2021
+
+920
+
+22000
+
+F/2021/1486
+
+19/07/2021
+
+104106126
+
+15/07/2021
+
+155,85 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparació fuita aigua C/ Josep Forner
+
+2021
+
+161
+
+213
+
+F/2021/1487
+
+19/07/2021
+
+692
+
+19/07/2021
+
+242,19 €
+
+B17877887
+
+VENDA I REPARACIÓ MOTONOU, SL
+
+Revisió i passar ITV quad policia local
+
+2021
+
+920
+
+214
+
+F/2021/1488
+
+19/07/2021
+
+A 1110
+
+19/07/2021
+
+545,04 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Manteniment element de transport Dacia Duster 7899KFM
+
+2021
+
+920
+
+214
+
+F/2021/1489
+
+19/07/2021
+
+A 1111
+
+19/07/2021
+
+120,52 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Manteniment elements de transport Dacia Duster policia local
+
+2021
+
+920
+
+214
+
+F/2021/149
+
+23/02/2021
+
+CBK21 000221670
+
+05/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1490
+
+20/07/2021
+
+6054
+
+12/07/2021
+
+85.439,24 €
+
+B66709601
+
+CATALANA D'INFRAESTRUCTURES I SERVEIS ASSOCIATS, SL
+
+Segona certificació d'obres camí dels Ollers
+
+2021
+
+1522
+
+61912
+
+F/2021/1491
+
+20/07/2021
+
+1 1210700230
+
+20/07/2021
+
+136,13 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Conservació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1492
+
+20/07/2021
+
+1 1210700231
+
+20/07/2021
+
+7,22 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions casal de la gent gran
+
+2021
+
+1522
+
+212
+
+F/2021/1494
+
+20/07/2021
+
+2021013114
+
+20/07/2021
+
+1.512,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació SIAD atenció a les dones 1r sem. 2021
+
+2021
+
+231
+
+46511
+
+F/2021/1495
+
+21/07/2021
+
+RI 21063113
+
+16/07/2021
+
+266,73 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Lloguer manantials 2021
+
+2021
+
+920
+
+22101
+
+F/2021/1496
+
+21/07/2021
+
+RI 21063114
+
+16/07/2021
+
+19,42 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Consum d'aigua per la policia municipal
+
+2021
+
+920
+
+22101
+
+F/2021/1497
+
+21/07/2021
+
+RI 21066617
+
+19/07/2021
+
+45,58 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Consum d'aigua per l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/1498
+
+22/07/2021
+
+082035371095 0314 PNR101N0175464
+
+19/07/2021
+
+14,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Dependències policia local del 31/05/2021 al 08/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1499
+
+22/07/2021
+
+082035371116 0430 PNR101N0174476
+
+19/07/2021
+
+9,06 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can sua del 31/05/2021 al 08/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/15
+
+20/02/2021
+
+T21B00127
+
+22/01/2021
+
+66,00 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+3 sacs de 12 kg de pinso per la colònia de gats del municipi
+
+2021
+
+311
+
+22700
+
+F/2021/150
+
+23/02/2021
+
+CBK21 000221672
+
+05/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1500
+
+22/07/2021
+
+082035371057 0318 PNR101N0175463
+
+19/07/2021
+
+2,78 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. plaça dels Bous del 31/05/2021 al 08/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1501
+
+22/07/2021
+
+082035370389 0353 PLR101N0252494
+
+19/07/2021
+
+33,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pistes petanca del 31/05/2021 al 14/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1502
+
+22/07/2021
+
+082035370526 0321 PLR101N0251973
+
+19/07/2021
+
+13,77 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Relliguer del 31/05/2021 al 08/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1503
+
+22/07/2021
+
+082035370545 0321 PLR101N0251974
+
+19/07/2021
+
+29,98 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Depuradora del 31/05/2021 al 08/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1504
+
+22/07/2021
+
+082035370429 0349 PLR101N0252071
+
+19/07/2021
+
+9,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Semàfor del 31/05/2021 al 11/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1505
+
+22/07/2021
+
+082035818396 0287 PLR101N0252210
+
+19/07/2021
+
+8,93 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. escola de música del 31/05/2021 al 13/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1506
+
+22/07/2021
+
+082035370296 0349 PLR101N0252493
+
+19/07/2021
+
+34,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Nau C/ Pompeu Fabra del 31/05/2021 al 14/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1507
+
+22/07/2021
+
+082035897990 0457 PLR108N0062238
+
+19/07/2021
+
+55,48 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. plaça de la Vila del 08/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1508
+
+22/07/2021
+
+082035429229 0302 PMR101N0230815
+
+19/07/2021
+
+7,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/05/2021 al 08/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/151
+
+23/02/2021
+
+CBK21 000111287
+
+04/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1511
+
+22/07/2021
+
+2021-103592
+
+29/06/2021
+
+309,63 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Manteniment elements de transport i explotació piscina
+
+F/2021/1512
+
+22/07/2021
+
+2021013092
+
+20/07/2021
+
+1.540,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta maig
+
+2021
+
+1621
+
+46501
+
+F/2021/1513
+
+22/07/2021
+
+A 4861
+
+16/07/2021
+
+343,12 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Mascara facial ANDROMEDA / Filtre DIN normalitzat per la piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1514
+
+22/07/2021
+
+1100828589
+
+04/07/2021
+
+125,00 €
+
+B61475257
+
+LA VANGUARDIA
+
+Subscripció nº 0000617471 edició normal
+
+2021
+
+920
+
+22001
+
+F/2021/1515
+
+22/07/2021
+
+1541
+
+21/07/2021
+
+210,01 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Canvi dos pneumàtics vehicle Mercedes Sprinter 6121BDP
+
+2021
+
+920
+
+214
+
+F/2021/1516
+
+23/07/2021
+
+082035898314 0463 PMR108N0052444
+
+20/07/2021
+
+14,25 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Fortalesa del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1517
+
+23/07/2021
+
+T21C03382
+
+23/07/2021
+
+139,97 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incineració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1518
+
+24/07/2021
+
+082035371116 0445 PNR108N0041310
+
+21/07/2021
+
+25,54 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can sua del 08/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1519
+
+24/07/2021
+
+082035429229 0317 PMR108N0052950
+
+21/07/2021
+
+17,58 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Coronel Estrada del 08/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/152
+
+23/02/2021
+
+CBK21 000111286
+
+04/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts.
+
+2021
+
+920
+
+2269903
+
+F/2021/1520
+
+24/07/2021
+
+082035370296 0353 PLR108N0065241
+
+22/07/2021
+
+40,34 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Nau C/ Pompeu Fabra del 14/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1521
+
+24/07/2021
+
+082035370545 0334 PLR108N0064816
+
+21/07/2021
+
+98,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Depuradora del 08/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1522
+
+24/07/2021
+
+082035898314 0478 PMR101N0233065
+
+22/07/2021
+
+0,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Fortalesa del 30/06/2021 al 01/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1523
+
+24/07/2021
+
+082035371095 0329 PNR108N0041530
+
+21/07/2021
+
+46,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Dependències policia local del 08/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1524
+
+24/07/2021
+
+082035897990 0461 PLR101N0254009
+
+21/07/2021
+
+24,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça de la Vila del 30/06/2021 al 10/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1525
+
+26/07/2021
+
+22837
+
+26/07/2021
+
+3.841,75 €
+
+B57534125
+
+MENORCA ZEROS I UNS, SL
+
+Software de gestió i control del servei d'abastament d'aigua potable
+
+2021
+
+920
+
+2279902
+
+F/2021/1526
+
+26/07/2021
+
+FA 21005143
+
+26/07/2021
+
+42,35 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Manteniment Via Pública
+
+2021
+
+1532
+
+210
+
+F/2021/1527
+
+26/07/2021
+
+T/323
+
+26/07/2021
+
+84,02 €
+
+JORDI APARICIO FOTÒGRAF
+
+Arxius fotos Festa Major 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1528
+
+27/07/2021
+
+51779
+
+08/05/2021
+
+387,20 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Conservació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1529
+
+27/07/2021
+
+A2004790 2
+
+28/04/2021
+
+350,00 €
+
+Jose Carlos Fernandez Aldeguer
+
+Llaminadures
+
+2021
+
+920
+
+2269905
+
+F/2021/153
+
+23/02/2021
+
+CBK21 000111285
+
+04/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1530
+
+27/07/2021
+
+FV-68904
+
+26/07/2021
+
+210,99 €
+
+B74269002
+
+TALLERES TRANSGLASS
+
+Conjunt placa policarbonat compacte
+
+2021
+
+1522
+
+212
+
+F/2021/1531
+
+27/07/2021
+
+2021013519
+
+26/07/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratiu B. Social juny
+
+2021
+
+231
+
+46510
+
+F/2021/1532
+
+27/07/2021
+
+2021013532
+
+26/07/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes juny
+
+2021
+
+231
+
+46501
+
+F/2021/1533
+
+27/07/2021
+
+FA 21005161
+
+27/07/2021
+
+271,66 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1534
+
+27/07/2021
+
+2021013556
+
+26/07/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes juny
+
+2021
+
+231
+
+46502
+
+F/2021/1535
+
+27/07/2021
+
+E2021002786
+
+25/05/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió ple ordinari de 24/05/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1536
+
+27/07/2021
+
+F1- 202000720
+
+30/11/2020
+
+80,94 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Despeses espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1537
+
+28/07/2021
+
+RI 21063115
+
+16/07/2021
+
+143,52 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua Nau brigada
+
+2021
+
+920
+
+22101
+
+F/2021/1539
+
+29/07/2021
+
+413244
+
+26/07/2021
+
+142,78 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Foams A3 pressupostos participatius
+
+2021
+
+920
+
+2229902
+
+F/2021/154
+
+23/02/2021
+
+CBK21 000494977
+
+12/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1540
+
+29/07/2021
+
+413239
+
+26/07/2021
+
+124,63 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Butlleta de votació pressupostos participatius
+
+2021
+
+920
+
+2229902
+
+F/2021/1541
+
+29/07/2021
+
+082035370429 0353 PLR108N0066008
+
+26/07/2021
+
+16,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Semàfor del 11/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1542
+
+29/07/2021
+
+082035818396 0291 PLR108N0065725
+
+26/07/2021
+
+11,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. escola de música del 13/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1543
+
+29/07/2021
+
+082035370526 0334 PLR108N0066009
+
+26/07/2021
+
+36,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Relliguer del 08/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1544
+
+29/07/2021
+
+082035371116 0451 PNR101N0178243
+
+26/07/2021
+
+10,70 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can sua del 30/06/2021 al 10/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1545
+
+29/07/2021
+
+082035370389 0368 PLR108N0066007
+
+26/07/2021
+
+41,65 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pistes petanca de 14/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1546
+
+29/07/2021
+
+082035898810 0444 PMR101N0235802
+
+27/07/2021
+
+148,46 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 31/05/2021 al 29/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1547
+
+29/07/2021
+
+A 21002454
+
+29/07/2021
+
+93,90 €
+
+B61293841
+
+NIDEC, S.L.U.
+
+Bateria pistola Tactical policia local
+
+2021
+
+920
+
+2269905
+
+F/2021/1548
+
+29/07/2021
+
+A 1203
+
+29/07/2021
+
+48,40 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació airbag copilot vehicle Nissan Kubistar 4754FLH
+
+2021
+
+920
+
+214
+
+F/2021/1549
+
+29/07/2021
+
+F21 210796
+
+21/07/2021
+
+169,00 €
+
+B61515474
+
+USIS GIRAO, SL
+
+Botes per la Policia Local talla 39
+
+2021
+
+920
+
+22104
+
+F/2021/155
+
+23/02/2021
+
+CBK21 000446657
+
+11/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1550
+
+30/07/2021
+
+21NA 093752
+
+28/07/2021
+
+188,91 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Despeses manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1551
+
+30/07/2021
+
+21NA 093753
+
+28/07/2021
+
+227,53 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1552
+
+30/07/2021
+
+A 7365462
+
+27/07/2021
+
+677,50 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia del 18/06/2021 al 17/07/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1553
+
+30/07/2021
+
+2100637
+
+30/07/2021
+
+157,30 €
+
+B55255251
+
+ENVIROCAT SERVEIS, SL
+
+Manteniment màquina Hakomatic
+
+2021
+
+920
+
+214
+
+F/2021/1554
+
+30/07/2021
+
+33118
+
+30/07/2021
+
+367,14 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores oficines planta baixa
+
+2021
+
+920
+
+22000
+
+F/2021/1555
+
+30/07/2021
+
+A 210112
+
+30/07/2021
+
+292,58 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Conservació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1556
+
+30/07/2021
+
+2021013703
+
+28/07/2021
+
+3.693,36 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. FORM maig
+
+2021
+
+1623
+
+46502
+
+F/2021/1557
+
+30/07/2021
+
+21015
+
+30/07/2021
+
+220,88 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP Hostalric 2021 (Taller de Memòria) Gestionat pel PIGGiC Participació de l'Ajuntament correspo
+
+2021
+
+231
+
+2279902
+
+F/2021/1558
+
+30/07/2021
+
+Rect-Emit- 1146
+
+30/07/2021
+
+5.530,31 €
+
+B66668096
+
+S.E.P ESPORTS S.L
+
+Servei de socorrisme de la piscina municipal mes de juliol
+
+2021
+
+337
+
+22799
+
+F/2021/1559
+
+31/07/2021
+
+FAV-21300-001730
+
+31/07/2021
+
+230,41 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment i Suport aplicació ABSIS Gestió tributària
+
+2021
+
+920
+
+2279902
+
+F/2021/156
+
+23/02/2021
+
+CBK21 000446656
+
+11/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1560
+
+31/07/2021
+
+CBK21 014023836
+
+30/07/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1561
+
+31/07/2021
+
+082035370165 0300 PLR108N0067347
+
+29/07/2021
+
+151,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Germans Valls del 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1562
+
+31/07/2021
+
+8
+
+31/07/2021
+
+108,80 €
+
+J55186100
+
+CARNISSERIA LLACH, SC
+
+Sopar monitors casal d'estiu 2021
+
+2021
+
+326
+
+47902
+
+F/2021/1563
+
+31/07/2021
+
+2021-073
+
+31/07/2021
+
+99,99 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i coordinació projecte gat mes de juliol
+
+2021
+
+311
+
+22700
+
+F/2021/1564
+
+31/07/2021
+
+678
+
+31/07/2021
+
+285,33 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina
+
+2021
+
+920
+
+22000
+
+F/2021/1565
+
+31/07/2021
+
+679
+
+31/07/2021
+
+9,75 €
+
+JOAN BIGAS VIDAL
+
+Manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1566
+
+31/07/2021
+
+A1766
+
+31/07/2021
+
+92,42 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1567
+
+31/07/2021
+
+2021004
+
+31/07/2021
+
+1.309,28 €
+
+B17994518
+
+MUNTATGES I LLOGUERS LINESHA, SL
+
+Servei de lloguer de material per Festa Major d'Hostalric del 1 al 5 de Juliol de 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1568
+
+31/07/2021
+
+A1768
+
+31/07/2021
+
+14,50 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Mobiliari urbà
+
+2021
+
+171
+
+215
+
+F/2021/1569
+
+31/07/2021
+
+A1773
+
+31/07/2021
+
+79,29 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Conservació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/157
+
+23/02/2021
+
+CBK21 000446655
+
+11/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1570
+
+31/07/2021
+
+A1757
+
+31/07/2021
+
+698,12 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/1571
+
+31/07/2021
+
+A1774
+
+31/07/2021
+
+58,60 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Despeses casal d'estiu
+
+2021
+
+326
+
+47902
+
+F/2021/1572
+
+31/07/2021
+
+A1769
+
+31/07/2021
+
+79,29 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Consevació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1573
+
+01/08/2021
+
+082035370165 0315 PLR101N0264333
+
+30/07/2021
+
+467,95 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Germans Valls del 10/03/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1574
+
+01/08/2021
+
+082035898747 0448 PMR108N0054693
+
+30/07/2021
+
+1.376,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou vell del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1575
+
+01/08/2021
+
+082035898831 0425 PMR108N0054694
+
+30/07/2021
+
+703,30 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Llensa del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1576
+
+01/08/2021
+
+082035898616 0444 PMR108N0054691
+
+30/07/2021
+
+1.084,87 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou Nou del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1577
+
+01/08/2021
+
+082035898576 0431 PMR108N0054690
+
+30/07/2021
+
+471,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1578
+
+01/08/2021
+
+082035898407 0425 PMR108N0054689
+
+30/07/2021
+
+142,10 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1579
+
+01/08/2021
+
+082036104439 0371 PMR108N0055064
+
+30/07/2021
+
+280,91 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt càrrega vehicles elèctrics del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/158
+
+23/02/2021
+
+CBK21 000446454
+
+11/01/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1580
+
+01/08/2021
+
+082035898352 0444 PMR101N0238688
+
+30/07/2021
+
+134,73 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Coronel Estrada del 31/05/2021 al 22/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1581
+
+01/08/2021
+
+082035898669 0425 PMR108N0054692
+
+30/07/2021
+
+1.004,24 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Ajuntament del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1582
+
+01/08/2021
+
+082035898859 0429 PMR108N0054695
+
+30/07/2021
+
+129,89 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça Catalunya del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1583
+
+01/08/2021
+
+082035898217 0444 PMR108N0054688
+
+30/07/2021
+
+601,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Camp de futbol del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1584
+
+01/08/2021
+
+082035806004 0444 PPR108N0019216
+
+30/07/2021
+
+134,81 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1585
+
+01/08/2021
+
+082035371057 0322 PNR108N0043516
+
+30/07/2021
+
+7,67 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça dels Bous del 08/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1586
+
+01/08/2021
+
+Factura 1055
+
+01/08/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG. Quota mensual agost 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/1587
+
+02/08/2021
+
+86
+
+02/08/2021
+
+506,76 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica sala Serafi Pitarra mes de juliol
+
+2021
+
+338
+
+22799
+
+F/2021/1589
+
+02/08/2021
+
+Reb- 1001290812
+
+01/08/2021
+
+6.933,18 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança responsabilitat civil Ajuntament d'Hostalric
+
+2021
+
+920
+
+224
+
+F/2021/159
+
+23/02/2021
+
+CBK21 000617250
+
+15/01/2021
+
+0,73 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1590
+
+02/08/2021
+
+572
+
+30/07/2021
+
+217,80 €
+
+B60711843
+
+taelus sl
+
+Campanya visites Hostalric 40 principals del 9 de juliol al 24 de setembre 2021
+
+2021
+
+334
+
+2210502
+
+F/2021/1591
+
+02/08/2021
+
+680
+
+31/07/2021
+
+545,43 €
+
+JOAN BIGAS VIDAL
+
+Despeses casal sol solet
+
+2021
+
+326
+
+47902
+
+F/2021/1592
+
+02/08/2021
+
+681
+
+31/07/2021
+
+86,91 €
+
+JOAN BIGAS VIDAL
+
+Talonaris per la policia local
+
+2021
+
+920
+
+22000
+
+F/2021/1593
+
+02/08/2021
+
+682
+
+31/07/2021
+
+430,11 €
+
+JOAN BIGAS VIDAL
+
+Toner brother pel casal dels avis
+
+2021
+
+920
+
+22000
+
+F/2021/1595
+
+02/08/2021
+
+42
+
+02/08/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes d'agost de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n. Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/1596
+
+02/08/2021
+
+T21C03575
+
+02/08/2021
+
+53,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Serveis fisiosanitaris castració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1597
+
+02/08/2021
+
+A 21095
+
+02/08/2021
+
+1.620,02 €
+
+B62809827
+
+ES NOU VIDRES I ALUMINIS, SLU
+
+Porta de vidre escales Domus
+
+2021
+
+334
+
+622
+
+F/2021/1598
+
+02/08/2021
+
+17/21
+
+01/08/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Llogue escola de música mes de setembre
+
+2021
+
+150
+
+202
+
+F/2021/1599
+
+02/08/2021
+
+A 4860
+
+16/07/2021
+
+386,04 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/16
+
+20/02/2021
+
+T21C00406
+
+28/01/2021
+
+90,13 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia castració, analítica i tractament antiparastiari d'un gat de la colònia de gats del municipi
+
+2021
+
+311
+
+22700
+
+F/2021/160
+
+23/02/2021
+
+CBK21 000617251
+
+15/01/2021
+
+3,99 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1600
+
+02/08/2021
+
+001/21
+
+31/07/2021
+
+102,85 €
+
+ANTÒNIA GONZALEZ MADRENY
+
+Visita guiada a la Fortalesa Viatges Calsina
+
+2021
+
+920
+
+2269904
+
+F/2021/1601
+
+02/08/2021
+
+FFIS21-00568
+
+31/07/2021
+
+66,55 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Model 115 Retencions lloguers (30/06/21)
+
+2021
+
+920
+
+2279901
+
+F/2021/1602
+
+02/08/2021
+
+88111
+
+31/07/2021
+
+199,05 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Conservació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1603
+
+03/08/2021
+
+FA 21005565
+
+03/08/2021
+
+73,79 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Jardinera quadrada per la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1604
+
+03/08/2021
+
+3657
+
+31/07/2021
+
+935,33 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Generador per la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/1605
+
+03/08/2021
+
+FV2103294
+
+30/07/2021
+
+434,22 €
+
+B97611164
+
+INSIGNA UNIFORMES, SL
+
+Vestuari per la policia local
+
+2021
+
+920
+
+22104
+
+F/2021/1606
+
+03/08/2021
+
+21/07-024
+
+31/07/2021
+
+480,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà mes de juliol
+
+2021
+
+4412
+
+22799
+
+F/2021/1607
+
+03/08/2021
+
+21010276 / 2
+
+06/07/2021
+
+2.881,11 €
+
+B67293985
+
+WAKEFUL SEGURETAT, S.L.
+
+Servei control accessos al recinte de la fira d'atraccions per la festa major 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1608
+
+03/08/2021
+
+21010275 / 2
+
+06/07/2021
+
+1.606,88 €
+
+B67293985
+
+WAKEFUL SEGURETAT, S.L.
+
+Servei control accessos al recinte de la fira d'atraccions per la festa major 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1609
+
+03/08/2021
+
+21010296
+
+06/07/2021
+
+40,17 €
+
+B67293985
+
+WAKEFUL SEGURETAT, S.L.
+
+2 hores extres servei control accessos al recinte de la fira d'atraccions per la festa major 2021
+
+2021
+
+338
+
+47901
+
+F/2021/161
+
+23/02/2021
+
+CBK21 000617171
+
+15/01/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1610
+
+03/08/2021
+
+A A000864767
+
+31/07/2021
+
+313,79 €
+
+A79707345
+
+SOLRED S.A.
+
+Consum de carburants mes de juliol 2021
+
+2021
+
+920
+
+22103
+
+F/2021/1611
+
+03/08/2021
+
+4003183064
+
+31/07/2021
+
+392,97 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei postal mes de juliol 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1612
+
+04/08/2021
+
+CBK21 015118717
+
+03/08/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1613
+
+04/08/2021
+
+2021023
+
+04/08/2021
+
+1.404,86 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+3º Certificació i final d'Obres de clausura d'un punt d'abocament incontrolat a la Riera d'Arbúcies
+
+2021
+
+1522
+
+61911
+
+F/2021/1614
+
+04/08/2021
+
+20210109
+
+04/08/2021
+
+181,50 €
+
+EVA BAUTISTA TORREMILANS
+
+Manteniment SEM agost
+
+2021
+
+334
+
+2210502
+
+F/2021/1615
+
+04/08/2021
+
+2021024
+
+04/08/2021
+
+1.519,76 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Retirada de runa de l'acopi de les basures de les basses de les Pinedes
+
+2021
+
+920
+
+2269905
+
+F/2021/1616
+
+04/08/2021
+
+2021025
+
+04/08/2021
+
+3.375,90 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Reparació de l'asfalt a diferents barris del municipi
+
+2021
+
+1532
+
+210
+
+F/2021/1617
+
+04/08/2021
+
+VED-2340863
+
+31/07/2021
+
+431,07 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres mercaderies mes de juliol 2021
+
+F/2021/1618
+
+04/08/2021
+
+2021013884
+
+04/08/2021
+
+401,43 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social maig
+
+2021
+
+231
+
+46504
+
+F/2021/1619
+
+04/08/2021
+
+FN21-00884
+
+31/07/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei gestoria, assessoria laboral i fiscal mes de juliol
+
+2021
+
+920
+
+2279901
+
+F/2021/162
+
+23/02/2021
+
+CBK21 000666396
+
+18/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1620
+
+04/08/2021
+
+VED-2355744
+
+31/07/2021
+
+1.682,82 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres carburants mes de juliol 2021
+
+2021
+
+920
+
+22103
+
+F/2021/1621
+
+04/08/2021
+
+A 1252
+
+04/08/2021
+
+33,92 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vidre retrovisor vehicle brigada municipal
+
+2021
+
+920
+
+214
+
+F/2021/1622
+
+04/08/2021
+
+082035370165 0321 PLR108N0070636
+
+02/08/2021
+
+231,72 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ germans Valls i Forner del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1623
+
+04/08/2021
+
+13
+
+20/07/2021
+
+6.284,74 €
+
+JORDI POU RUBIO
+
+Excavació arquelògica a Mas Bossom
+
+2021
+
+231
+
+46514
+
+F/2021/1624
+
+04/08/2021
+
+14
+
+04/08/2021
+
+96,80 €
+
+JORDI POU RUBIO
+
+Visita guiada al jaciment arqueològic de les sitges de Mas Bossom (17/7/2021)
+
+2021
+
+231
+
+46514
+
+F/2021/1625
+
+05/08/2021
+
+2021013863
+
+04/08/2021
+
+1.847,83 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència maig
+
+2021
+
+231
+
+46505
+
+F/2021/1626
+
+05/08/2021
+
+21007203
+
+30/07/2021
+
+356,95 €
+
+A58768946
+
+APLICLOR WATER SOLUTIONS, SA
+
+Clor pel tractament del servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1627
+
+05/08/2021
+
+202100396
+
+31/07/2021
+
+452,26 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Cobriment pou servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1628
+
+05/08/2021
+
+202100397
+
+31/07/2021
+
+1.841,15 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Modificació barra bar casal avis
+
+2021
+
+1522
+
+212
+
+F/2021/1629
+
+05/08/2021
+
+104106903
+
+31/07/2021
+
+32,29 €
+
+A17040361
+
+GERSAL, SA
+
+Manteniment servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/163
+
+23/02/2021
+
+CBK21 000666397
+
+18/01/2021
+
+3,27 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1630
+
+05/08/2021
+
+2021013929
+
+05/08/2021
+
+114,22 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència juny
+
+2021
+
+231
+
+46503
+
+F/2021/1632
+
+05/08/2021
+
+01 00001209
+
+31/07/2021
+
+215,65 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Revisar aparell aire condicionat del casal dels avis
+
+2021
+
+1522
+
+21301
+
+F/2021/1633
+
+05/08/2021
+
+102021002068
+
+31/07/2021
+
+1.573,00 €
+
+B60771201
+
+RECUPERACIONS MASNOU, SL
+
+Servei d'acopi i transferència de residus generats durant la recollida municipal de residus mes de juliol
+
+2021
+
+1621
+
+2279901
+
+F/2021/1634
+
+06/08/2021
+
+CBK21 015252520
+
+05/08/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1635
+
+06/08/2021
+
+4046385057
+
+04/08/2021
+
+686,07 €
+
+A08472276
+
+WÜRTH ESPAÑA, SA
+
+Subministrament bastida mòbil amb rodes
+
+2021
+
+920
+
+2269905
+
+F/2021/1636
+
+06/08/2021
+
+2021-0022
+
+03/08/2021
+
+4.840,00 €
+
+B67467506
+
+DYNAMICS PROAUDIO, SL
+
+Serveis tècnics audiovisuals Festa Major d'Hostalric 2021
+
+2021
+
+338
+
+47901
+
+F/2021/1637
+
+06/08/2021
+
+2021013960
+
+06/08/2021
+
+87,04 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota transport adaptat juny 2021
+
+2021
+
+231
+
+46508
+
+F/2021/1638
+
+06/08/2021
+
+1 CP2021015
+
+09/07/2021
+
+5.808,00 €
+
+JOSEP BOADA PLANAS
+
+Acondicionar plaça davant de l'escola Mare de Déu dels Socors
+
+2021
+
+1522
+
+61902
+
+F/2021/1639
+
+06/08/2021
+
+2092107
+
+26/06/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes d'agost 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/164
+
+23/02/2021
+
+CBK21 000797984
+
+22/01/2021
+
+14,52 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1640
+
+06/08/2021
+
+R.P.O.26/07/2021
+
+27/07/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió ple ordinari de 26/07/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1641
+
+06/08/2021
+
+N000065/2021
+
+25/06/2021
+
+33,80 €
+
+E55329981
+
+VILA TUSELL CB
+
+Despeses casal d'estiu
+
+2021
+
+326
+
+47902
+
+F/2021/1642
+
+06/08/2021
+
+53140102513602
+
+06/08/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/08/2021 al 16/09/2021
+
+2021
+
+920
+
+206
+
+F/2021/1643
+
+06/08/2021
+
+T21C03691
+
+06/08/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Serveis fitosanitaris inceneració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1644
+
+06/08/2021
+
+1/49
+
+31/07/2021
+
+451,33 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparació fuita d'aigua C/ Josep Forner
+
+2021
+
+161
+
+213
+
+F/2021/1645
+
+06/08/2021
+
+082035898352 0459 PMR108N0055773
+
+03/08/2021
+
+48,64 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 22/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1646
+
+06/08/2021
+
+082035898595 0560 PMR108N0055774
+
+03/08/2021
+
+631,24 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Casal dels avis del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1647
+
+07/08/2021
+
+71
+
+07/08/2021
+
+484,00 €
+
+EXCAVACIONS J. VILA
+
+Per obrir i tapar catas d'arquelogia
+
+2021
+
+1532
+
+210
+
+F/2021/1648
+
+08/08/2021
+
+082035898352 0463 PMR101N0254577
+
+05/08/2021
+
+138,61 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Coronel Estrada del 30/06/2021 al 21/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1649
+
+08/08/2021
+
+082035898314 0482 PMR101N0255202
+
+05/08/2021
+
+14,72 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 01/07/2021 al 01/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/165
+
+23/02/2021
+
+CBK21 000797983
+
+22/01/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1650
+
+08/08/2021
+
+082035898810 0459 PMR108N0056358
+
+05/08/2021
+
+4,37 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 29/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1651
+
+09/08/2021
+
+082035898810 0463 PMR101N0258282
+
+06/08/2021
+
+162,33 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 30/06/2021 al 01/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1652
+
+09/08/2021
+
+VE/21066
+
+06/08/2021
+
+268,26 €
+
+B17705310
+
+AUDIT ENERGIA, SL
+
+Revisió punt de càrrega de vehicles elèctrics
+
+2021
+
+1522
+
+21301
+
+F/2021/1653
+
+09/08/2021
+
+1 1210700313
+
+31/07/2021
+
+101,82 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Edificis, equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1654
+
+09/08/2021
+
+1 1210700314
+
+31/07/2021
+
+424,19 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material manteniment enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/1655
+
+09/08/2021
+
+A 7366217
+
+01/08/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes de juliol
+
+2021
+
+920
+
+2229901
+
+F/2021/1656
+
+09/08/2021
+
+B 2419427
+
+01/08/2021
+
+812,37 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes de juliol 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1657
+
+09/08/2021
+
+1 1210700312
+
+31/07/2021
+
+395,50 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Columna endolls oficines Domus
+
+2021
+
+1522
+
+21301
+
+F/2021/1658
+
+09/08/2021
+
+1 1210700463
+
+31/07/2021
+
+451,87 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/1659
+
+09/08/2021
+
+2021013970
+
+05/08/2021
+
+1.707,57 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta juny
+
+2021
+
+1621
+
+46501
+
+F/2021/166
+
+23/02/2021
+
+CBK21 001007091
+
+29/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1660
+
+09/08/2021
+
+210992A00350494
+
+09/08/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Rènting màquina escombradora del 09/07/2021 al 09/08/2021
+
+2021
+
+163
+
+203
+
+F/2021/1661
+
+10/08/2021
+
+1 2101736
+
+31/07/2021
+
+138,55 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Manteniment maquinaria brigada
+
+2021
+
+1522
+
+21302
+
+F/2021/1662
+
+10/08/2021
+
+1 1021707
+
+31/07/2021
+
+59,65 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+maquinària brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/1663
+
+10/08/2021
+
+121286948
+
+01/08/2021
+
+1.552,94 €
+
+B64076482
+
+Quirón Prevención, S.L.U
+
+Prevención Técnica mutua laboral del 01-08-2021 al 31-10-2021
+
+2021
+
+920
+
+16009
+
+F/2021/1664
+
+10/08/2021
+
+91083
+
+07/08/2021
+
+139,39 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Conservació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1665
+
+10/08/2021
+
+1210378697
+
+06/08/2021
+
+827,63 €
+
+G28029643
+
+SOCIETAT GENERAL D'AUTORS I EDITORS
+
+Factura tancament 2020
+
+2021
+
+338
+
+22699
+
+F/2021/1667
+
+11/08/2021
+
+A1759.A
+
+05/07/2021
+
+663,89 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres de materials del 1 al 14 de juliol
+
+2021
+
+1522
+
+212
+
+F/2021/1668
+
+11/08/2021
+
+A1759.B
+
+05/07/2021
+
+663,88 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres de material del 15 al 31 de juliol 2021
+
+2021
+
+1522
+
+212
+
+F/2021/167
+
+23/02/2021
+
+CBK21 001007092
+
+29/01/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1670
+
+11/08/2021
+
+A1773A
+
+31/07/2021
+
+16,76 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1671
+
+11/08/2021
+
+2021 153
+
+01/08/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions agost 2021
+
+2021
+
+920
+
+22001
+
+F/2021/1672
+
+11/08/2021
+
+082035898576 0444 PMR101N0262303
+
+09/08/2021
+
+500,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Fortalesa del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1673
+
+11/08/2021
+
+082035898669 0431 PMR101N0262305
+
+09/08/2021
+
+1.268,27 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Ajuntament del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1674
+
+11/08/2021
+
+082036104439 0386 PMR101N0265119
+
+09/08/2021
+
+355,38 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt càrrega vehicles elèctrics del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1675
+
+11/08/2021
+
+082035898859 0433 PMR101N0262308
+
+09/08/2021
+
+134,77 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. plaça Catalunya del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1676
+
+11/08/2021
+
+082035898747 0452 PMR101N0262306
+
+09/08/2021
+
+2.019,93 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou vell del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1677
+
+11/08/2021
+
+082035898352 0478 PMR101N0262301
+
+09/08/2021
+
+67,91 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Coronel Estrada del 21/07/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1678
+
+11/08/2021
+
+082035898831 0431 PMR101N0262307
+
+09/08/2021
+
+1.028,12 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Llensa del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1679
+
+11/08/2021
+
+082035898407 0431 PMR101N0262302
+
+09/08/2021
+
+150,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Coronel Estrada del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/168
+
+23/02/2021
+
+CBK21 002143640
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1680
+
+11/08/2021
+
+082035806004 0459 PPR101N0085143
+
+09/08/2021
+
+143,37 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. av. Fortalesa del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1681
+
+12/08/2021
+
+S21 5447
+
+12/08/2021
+
+92,06 €
+
+B17140906
+
+AGROSALVI, SL
+
+Antivespes
+
+2021
+
+311
+
+22700
+
+F/2021/1682
+
+13/08/2021
+
+082035370184 0577 PLR101N0296830
+
+11/08/2021
+
+54,78 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ravalet del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1683
+
+13/08/2021
+
+082035898050 0457 PLR101N0297215
+
+11/08/2021
+
+210,84 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. públic Les Pinedes del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1684
+
+13/08/2021
+
+082035898050 0442 PLR108N0074286
+
+10/08/2021
+
+172,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Les Pinedes del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1685
+
+13/08/2021
+
+082035370184 0562 PLR108N0074203
+
+10/08/2021
+
+53,11 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ravalet del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1686
+
+13/08/2021
+
+082035370448 0543 PLR108N0074204
+
+10/08/2021
+
+17,06 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb Via Romana del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1687
+
+13/08/2021
+
+082035370165 0334 PLR108N0075832
+
+10/08/2021
+
+214,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb C/ Germans Valls del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1688
+
+13/08/2021
+
+082035370049 0334 PLR108N0075831
+
+10/08/2021
+
+11,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ignasi Sagnier del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1689
+
+13/08/2021
+
+082035898099 0438 PLR108N0074287
+
+10/08/2021
+
+131,44 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Les Pinedes del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/169
+
+23/02/2021
+
+CBK21 002143633
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1690
+
+13/08/2021
+
+086161882603 0779 PMR101N0273052
+
+10/08/2021
+
+108,03 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas pavelló del 07/07/2021 al 06/08/2021
+
+2021
+
+920
+
+22102
+
+F/2021/1691
+
+13/08/2021
+
+082035371188 0542 PNR101N0206305
+
+11/08/2021
+
+152,54 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C-35 del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1692
+
+13/08/2021
+
+082035371188 0538 PNR108N0045219
+
+10/08/2021
+
+142,52 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C-35 del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1693
+
+13/08/2021
+
+082035898810 0482 P6Z108Y0001613
+
+11/08/2021
+
+5,51 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 29/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1694
+
+13/08/2021
+
+082035898810 0478 P6Z101Y0007613
+
+10/08/2021
+
+143,29 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 31/05/2021 al 29/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1696
+
+13/08/2021
+
+CBK21 015461985
+
+12/08/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1697
+
+13/08/2021
+
+A312
+
+13/08/2021
+
+783,27 €
+
+B17492265
+
+ABASTAMENTS D'AIGUA DEL TORDERA, SL
+
+Treballs de comprovació i substitució de sonda de nivell diposit vell
+
+2021
+
+161
+
+22799
+
+F/2021/1698
+
+13/08/2021
+
+A21001406
+
+12/08/2021
+
+24,29 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigues castell
+
+2021
+
+334
+
+2210501
+
+F/2021/1699
+
+13/08/2021
+
+858
+
+30/06/2021
+
+156,59 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/17
+
+20/02/2021
+
+T21C00696
+
+16/02/2021
+
+53,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia castració gat de la colònia de gats del municipi
+
+2021
+
+311
+
+22700
+
+F/2021/170
+
+23/02/2021
+
+CBK21 002143636
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1700
+
+13/08/2021
+
+996
+
+31/07/2021
+
+17,39 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Material per vehicles
+
+2021
+
+920
+
+214
+
+F/2021/1701
+
+13/08/2021
+
+16/2021
+
+13/08/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Desenvolupament de les tasques de coordinació turística mes d'agost 2021
+
+2021
+
+334
+
+22799
+
+F/2021/1702
+
+13/08/2021
+
+88
+
+13/08/2021
+
+906,68 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió Punt Info Gent Gran i Cuidadors mes d'agost 2021
+
+2021
+
+231
+
+2279901
+
+F/2021/1703
+
+14/08/2021
+
+CBK21 015488751
+
+13/08/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1704
+
+14/08/2021
+
+082035371116 0464 PNR101N0209066
+
+12/08/2021
+
+27,19 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Sua del 10/07/2021 al 07/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1705
+
+14/08/2021
+
+082035898810 0497 P6Z101Y0007648
+
+12/08/2021
+
+161,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 30/06/2021 al 01/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1706
+
+14/08/2021
+
+082035897990 0476 PLR101N0300253
+
+12/08/2021
+
+66,15 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça de la Vila del 10/07/2021 al 06/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1707
+
+16/08/2021
+
+086161882603 0783 PMR101N0279563
+
+13/08/2021
+
+18,40 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas pavelló del 06/08/2021 al 11/08/2021
+
+2021
+
+920
+
+22102
+
+F/2021/1708
+
+16/08/2021
+
+93183
+
+15/08/2021
+
+22,58 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Manteniment i reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/1709
+
+16/08/2021
+
+1 1210800070
+
+15/08/2021
+
+35,90 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Manteniment i reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/171
+
+23/02/2021
+
+CBK21 002143634
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1710
+
+16/08/2021
+
+2116
+
+16/08/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Servei arquitecte mes d'agost 2021
+
+2021
+
+151
+
+2270601
+
+F/2021/1711
+
+16/08/2021
+
+T21C03917
+
+16/08/2021
+
+139,98 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia castració gat cirurgia ovh gata
+
+2021
+
+311
+
+22700
+
+F/2021/1712
+
+17/08/2021
+
+Emit- 645
+
+17/08/2021
+
+297,00 €
+
+B17235813
+
+CUBAS Y CONTENEDORES PALLARÉS, SL
+
+Manteniment i reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1713
+
+17/08/2021
+
+A21001426
+
+16/08/2021
+
+12,94 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigues per activitats a la Domus Sent Sovi
+
+2021
+
+326
+
+22609
+
+F/2021/1714
+
+17/08/2021
+
+B 2021732
+
+17/08/2021
+
+31,46 €
+
+B66970914
+
+INSTALSERVIS MUNTATGES VALLES, SL
+
+Revisió extintor policia local
+
+2021
+
+1522
+
+21301
+
+F/2021/1715
+
+17/08/2021
+
+94
+
+31/07/2021
+
+163,35 €
+
+SALVADOR SALA TORRENT
+
+Hores transport rampes camp de futbol
+
+2021
+
+1532
+
+210
+
+F/2021/1716
+
+19/08/2021
+
+082035370389 0372 PLR101N0304446
+
+17/08/2021
+
+128,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pistes petanca del 30/06/2021 al 14/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1717
+
+19/08/2021
+
+082035370429 0368 PLR101N0304447
+
+17/08/2021
+
+38,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Semàfors del 30/06/2021 al 14/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1718
+
+20/08/2021
+
+RI 21072811
+
+12/08/2021
+
+266,73 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Lloguer manantials 2021
+
+2021
+
+920
+
+22101
+
+F/2021/1719
+
+20/08/2021
+
+RI 21072812
+
+12/08/2021
+
+266,73 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Lloguer manantials 2021
+
+2021
+
+920
+
+22101
+
+F/2021/172
+
+23/02/2021
+
+CBK21 002143639
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1720
+
+20/08/2021
+
+2021014589
+
+20/08/2021
+
+29.096,77 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T9 GT i gestió multes mes juny
+
+2021
+
+920
+
+46501
+
+F/2021/1721
+
+21/08/2021
+
+082035370296 0368 PLR101N0307551
+
+19/08/2021
+
+116,89 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Nau C/ Pompeu Fabra del 30/06/2021 al 17/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1722
+
+21/08/2021
+
+CBK21 015652302
+
+20/08/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1723
+
+23/08/2021
+
+1672
+
+23/08/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de premsa i comunicació. Mes d'agost
+
+2021
+
+920
+
+2279903
+
+F/2021/1724
+
+23/08/2021
+
+A21390
+
+30/07/2021
+
+296,27 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes de juliol 2021
+
+2021
+
+920
+
+22102
+
+F/2021/1725
+
+23/08/2021
+
+104107112
+
+15/08/2021
+
+211,53 €
+
+A17040361
+
+GERSAL, SA
+
+Material edificis, equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1726
+
+23/08/2021
+
+104107113
+
+15/08/2021
+
+251,73 €
+
+A17040361
+
+GERSAL, SA
+
+Material servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1727
+
+24/08/2021
+
+B 15
+
+24/08/2021
+
+68,97 €
+
+Pere Rifà
+
+Redacció del contracte del servei de menjador de l'Escola Mare de Deu dels Socors i la Llar d'infants el Patufet
+
+2021
+
+920
+
+2279904
+
+F/2021/1728
+
+24/08/2021
+
+622
+
+24/08/2021
+
+285,56 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Revisió vehicle policia local Dacia Duster matrícula 4445JHJ i passar la ITV
+
+2021
+
+920
+
+214
+
+F/2021/1729
+
+24/08/2021
+
+RC2021 MC106
+
+12/08/2021
+
+154,51 €
+
+B25028366
+
+URQUIA Y BAS, SL
+
+Assegurança responsabilitat civil secretaria Anna Lopez Sanuy
+
+2021
+
+920
+
+224
+
+F/2021/173
+
+23/02/2021
+
+CBK21 002143638
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1730
+
+25/08/2021
+
+524
+
+25/08/2021
+
+4.003,70 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Obertura deixalleria Hostalric
+
+2021
+
+1621
+
+46504
+
+F/2021/1731
+
+25/08/2021
+
+T21C04096
+
+25/08/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incineració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1732
+
+26/08/2021
+
+A 7366305
+
+25/08/2021
+
+679,32 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia del 18/07/2021 al 17/08/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1733
+
+26/08/2021
+
+25
+
+26/08/2021
+
+55,00 €
+
+EULÀLIA PARERA
+
+Ram de flors comiat pare Anna López
+
+2021
+
+912
+
+2269901
+
+F/2021/1736
+
+27/08/2021
+
+2021015051
+
+25/08/2021
+
+3.254,07 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract.FORM juny
+
+2021
+
+1623
+
+46502
+
+F/2021/1737
+
+27/08/2021
+
+A325
+
+27/08/2021
+
+673,72 €
+
+B17492265
+
+ABASTAMENTS D'AIGUA DEL TORDERA, SL
+
+Subministrament de material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1738
+
+27/08/2021
+
+A 210076
+
+30/05/2021
+
+415,64 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Reparador de carrers color negre
+
+2021
+
+1532
+
+210
+
+F/2021/1739
+
+29/08/2021
+
+96924
+
+28/08/2021
+
+47,83 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/174
+
+23/02/2021
+
+CBK21 002143635
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1740
+
+30/08/2021
+
+96923
+
+28/08/2021
+
+179,08 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Conservació i explotació piscina
+
+2021
+
+1522
+
+219
+
+F/2021/1741
+
+30/08/2021
+
+2021015139
+
+27/08/2021
+
+60,45 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract.fracció vegetal juny
+
+2021
+
+1623
+
+46502
+
+F/2021/1742
+
+30/08/2021
+
+21002615
+
+30/08/2021
+
+91,48 €
+
+B17237983
+
+RUSSET, SL
+
+Ratafia 1842 clàssica
+
+2021
+
+334
+
+2210501
+
+F/2021/1743
+
+30/08/2021
+
+Emit- 1058
+
+30/08/2021
+
+5.186,76 €
+
+B66668096
+
+S.E.P ESPORTS S.L
+
+Servei socorrisme estiu mes d'agost
+
+2021
+
+337
+
+22799
+
+F/2021/1744
+
+30/08/2021
+
+J 000284
+
+30/08/2021
+
+859,51 €
+
+G61784898
+
+FUNDACIÓ ACCIÓ BAIX MONTSENY
+
+Reparació dels jocs del Parc de la Salut. X2021001532
+
+2021
+
+1522
+
+212
+
+F/2021/1745
+
+30/08/2021
+
+A 5606
+
+27/08/2021
+
+368,80 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1746
+
+30/08/2021
+
+A 5607
+
+27/08/2021
+
+232,34 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/1747
+
+30/08/2021
+
+A 5608
+
+27/08/2021
+
+382,26 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1748
+
+30/08/2021
+
+2021-122829
+
+29/07/2021
+
+323,86 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Despeses altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1749
+
+31/08/2021
+
+CBK21 015861637
+
+30/08/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/175
+
+23/02/2021
+
+CBK21 002143637
+
+01/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1750
+
+31/08/2021
+
+A 1726
+
+31/08/2021
+
+265,04 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari per la Policia Local
+
+2021
+
+920
+
+22104
+
+F/2021/1751
+
+31/08/2021
+
+659
+
+31/08/2021
+
+209,52 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Canvi dues rodes del vehicle C400 de la policia local
+
+2021
+
+920
+
+214
+
+F/2021/1752
+
+31/08/2021
+
+16
+
+31/08/2021
+
+120,37 €
+
+E55329981
+
+VILA TUSELL CB
+
+Ajut social per medicaments a Omar Ed Dobaji
+
+2021
+
+231
+
+48001
+
+F/2021/1753
+
+31/08/2021
+
+17
+
+31/08/2021
+
+17,57 €
+
+E55329981
+
+VILA TUSELL CB
+
+Ajut social a la Maria Josefina Moreno, compra de medicaments
+
+2021
+
+231
+
+48001
+
+F/2021/1754
+
+31/08/2021
+
+A 1327
+
+31/08/2021
+
+18,09 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Manteniment element de transport
+
+2021
+
+920
+
+214
+
+F/2021/1755
+
+01/09/2021
+
+F1- 202100952
+
+31/08/2021
+
+28,44 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1756
+
+01/09/2021
+
+43
+
+01/09/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes de setembre de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n.
+
+2021
+
+150
+
+202
+
+F/2021/1757
+
+01/09/2021
+
+A2013
+
+01/09/2021
+
+280,08 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Edificis i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1758
+
+01/09/2021
+
+A2006
+
+01/09/2021
+
+20,63 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Manteniment servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1759
+
+01/09/2021
+
+A2009
+
+01/09/2021
+
+119,06 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/176
+
+23/02/2021
+
+CBK21 002216577
+
+02/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1760
+
+01/09/2021
+
+Factura 1197
+
+01/09/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG. Quota mensual setembre 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/1762
+
+01/09/2021
+
+749
+
+30/08/2021
+
+47,31 €
+
+JOAN BIGAS VIDAL
+
+Material oficina
+
+2021
+
+920
+
+22000
+
+F/2021/1763
+
+01/09/2021
+
+750
+
+30/08/2021
+
+7,50 €
+
+JOAN BIGAS VIDAL
+
+Manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1764
+
+01/09/2021
+
+8
+
+31/08/2021
+
+1.871,65 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Renda Agost 2021 Local C/ Coronel Estrada, 126 Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/1765
+
+01/09/2021
+
+9
+
+01/09/2021
+
+1.871,65 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Renda Setembre 2021 Local C/ Coronel Estrada,126 Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/1766
+
+01/09/2021
+
+A2024
+
+01/09/2021
+
+33,07 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Despeses via pública mes d'agost 2021
+
+2021
+
+1532
+
+210
+
+F/2021/1767
+
+01/09/2021
+
+A2030
+
+01/09/2021
+
+3,39 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Conservació i explotació piscina mes d'agost 2021
+
+2021
+
+1522
+
+219
+
+F/2021/1768
+
+01/09/2021
+
+2021//212231
+
+31/08/2021
+
+427,88 €
+
+B62175575
+
+SERVEIS VIALS DEL VALLÈS, SLU
+
+Plaques de gual
+
+2021
+
+1532
+
+210
+
+F/2021/1769
+
+01/09/2021
+
+FAV-21300-001812
+
+31/08/2021
+
+230,41 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment i Suport aplicació ABSIS Gestió tributària mes d'agost 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/177
+
+23/02/2021
+
+CBK21 002372264
+
+05/02/2021
+
+3,99 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1770
+
+01/09/2021
+
+19/21
+
+01/09/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes d'octubre 2021
+
+2021
+
+150
+
+202
+
+F/2021/1771
+
+01/09/2021
+
+2108003
+
+31/08/2021
+
+203,12 €
+
+A17045568
+
+Industrial GINES, S.A.U.
+
+Material reparacions edificis, via pública i altres instal·lacions
+
+F/2021/1772
+
+01/09/2021
+
+2021- 30
+
+31/08/2021
+
+3.987,10 €
+
+B55028393
+
+CORSUNSKY
+
+Assessorament jurídic en la delegació de competències dels òrgans col·legiats
+
+2021
+
+920
+
+2279904
+
+F/2021/1773
+
+01/09/2021
+
+A 5710
+
+31/08/2021
+
+146,14 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Sistema per regar jardineres
+
+2021
+
+1522
+
+21302
+
+F/2021/1774
+
+01/09/2021
+
+A 5712
+
+31/08/2021
+
+16,26 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Edificis i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1775
+
+02/09/2021
+
+CBK21 016709848
+
+31/08/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1776
+
+02/09/2021
+
+082035898542 0431 PMR108N0058746
+
+31/08/2021
+
+158,16 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Poeta Ruyra del 03/05/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1777
+
+02/09/2021
+
+410092
+
+01/09/2021
+
+1.512,50 €
+
+B62994629
+
+GRUP ANSA 2002, SL
+
+Quota lloguer d'una porció del terreny situat al C/ Ignasi Sagnier del terme municipal d' Hostalric del 27/05 al 27/06
+
+2021
+
+150
+
+200
+
+F/2021/1778
+
+02/09/2021
+
+410093
+
+01/09/2021
+
+1.512,50 €
+
+B62994629
+
+GRUP ANSA 2002, SL
+
+Quota lloguer d'una porció del terreny situat al C/ Ignasi Sagnier del terme municipal d' Hostalric del 27/06 al 27/07
+
+2021
+
+150
+
+200
+
+F/2021/1779
+
+02/09/2021
+
+410091
+
+01/09/2021
+
+1.512,50 €
+
+B62994629
+
+GRUP ANSA 2002, SL
+
+Quota lloguer d'una porció del terreny situat al C/ Ignasi Sagnier del terme municipal d' Hostalric del 27/04 al 27/05
+
+2021
+
+150
+
+200
+
+F/2021/178
+
+23/02/2021
+
+CBK21 002372263
+
+05/02/2021
+
+0,73 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1780
+
+02/09/2021
+
+410094
+
+01/09/2021
+
+1.512,50 €
+
+B62994629
+
+GRUP ANSA 2002, SL
+
+Quota lloguer d'una porció del terreny situat al C/ Ignasi Sagnier del terme municipal d' Hostalric del 27/07 al 27/08
+
+2021
+
+150
+
+200
+
+F/2021/1781
+
+02/09/2021
+
+10
+
+01/09/2021
+
+217,80 €
+
+JOAN RIOS SALA
+
+Neteja parcel·la Nº 59 les Hortes urbanització Rabassa
+
+2021
+
+171
+
+2279902
+
+F/2021/1782
+
+02/09/2021
+
+11
+
+01/09/2021
+
+665,50 €
+
+JOAN RIOS SALA
+
+Neteja parcel·la Nº 57 de les hortes urbanització Rabassa
+
+2021
+
+171
+
+2279902
+
+F/2021/1783
+
+02/09/2021
+
+12
+
+01/09/2021
+
+338,80 €
+
+JOAN RIOS SALA
+
+Neteja parcel·la Nº 58 de les Hortes urbanització Rabassa
+
+2021
+
+171
+
+2279902
+
+F/2021/1784
+
+02/09/2021
+
+13
+
+01/09/2021
+
+217,80 €
+
+JOAN RIOS SALA
+
+Netejar parcel·la Nº 60 de les Hortes urbanització Rabassa
+
+2021
+
+171
+
+2279902
+
+F/2021/1785
+
+02/09/2021
+
+A21424
+
+31/08/2021
+
+323,06 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes d'agost 2021
+
+2021
+
+920
+
+22102
+
+F/2021/1786
+
+02/09/2021
+
+104107514
+
+31/08/2021
+
+233,53 €
+
+A17040361
+
+GERSAL, SA
+
+Servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1787
+
+02/09/2021
+
+104107515
+
+31/08/2021
+
+220,68 €
+
+A17040361
+
+GERSAL, SA
+
+Servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1788
+
+02/09/2021
+
+1/60
+
+31/08/2021
+
+312,18 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Picar vorera per fer rampa a l'escola
+
+2021
+
+1532
+
+210
+
+F/2021/1789
+
+03/09/2021
+
+4003200452
+
+31/08/2021
+
+2.418,32 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei correu postal mes d'agost 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/179
+
+23/02/2021
+
+CBK21 002372186
+
+05/02/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1790
+
+03/09/2021
+
+2021015631
+
+01/09/2021
+
+2.647,23 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta juliol
+
+2021
+
+1623
+
+46501
+
+F/2021/1791
+
+03/09/2021
+
+B 2420239
+
+01/09/2021
+
+847,41 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes d'agost 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1792
+
+03/09/2021
+
+086161882681 0857 PMR101N0292179
+
+01/09/2021
+
+477,19 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas Can Llensa del 25/06/2021 al 26/08/2021
+
+2021
+
+920
+
+22102
+
+F/2021/1793
+
+03/09/2021
+
+FN21-01016
+
+31/08/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Administració i gestió laboral mes d'agost
+
+2021
+
+920
+
+2279901
+
+F/2021/1794
+
+03/09/2021
+
+A A000991251
+
+31/08/2021
+
+239,95 €
+
+A79707345
+
+SOLRED S.A.
+
+Carburants vehicles policia local mes d'agost
+
+2021
+
+920
+
+22103
+
+F/2021/1795
+
+05/09/2021
+
+082035898352 0482 PMR101N0296525
+
+03/09/2021
+
+203,73 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1796
+
+05/09/2021
+
+082035898810 0503 PMR101N0296528
+
+03/09/2021
+
+179,61 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 01/08/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1797
+
+05/09/2021
+
+082035898747 0467 PMR101N0296527
+
+03/09/2021
+
+1.462,78 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou vell del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1798
+
+05/09/2021
+
+082035898669 0444 PMR101N0296526
+
+03/09/2021
+
+1.214,92 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Ajuntament del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1799
+
+05/09/2021
+
+082035898831 0444 PMR101N0296529
+
+03/09/2021
+
+711,54 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Llensa del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/18
+
+20/02/2021
+
+T21C00614
+
+16/02/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incineració gat de la colònia de gats del municipi
+
+2021
+
+311
+
+22700
+
+F/2021/180
+
+23/02/2021
+
+CBK21 002371949
+
+05/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1800
+
+05/09/2021
+
+082035370165 0349 PLR101N0324386
+
+03/09/2021
+
+478,12 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Germans Valls i Forner del 30/06/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1801
+
+06/09/2021
+
+RI 21077788
+
+30/08/2021
+
+49,18 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua per la policia municipal
+
+2021
+
+920
+
+22101
+
+F/2021/1802
+
+06/09/2021
+
+RI 21077787
+
+30/08/2021
+
+105,34 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua per l'Ajuntament d'Hostalric
+
+2021
+
+920
+
+22101
+
+F/2021/1803
+
+06/09/2021
+
+A21001603
+
+06/09/2021
+
+24,29 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua pel punt d'informació del castell
+
+2021
+
+334
+
+2210501
+
+F/2021/1804
+
+06/09/2021
+
+A 5824
+
+31/08/2021
+
+391,34 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Despeses manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1805
+
+06/09/2021
+
+A 5825
+
+31/08/2021
+
+94,38 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Despeses manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1806
+
+06/09/2021
+
+2021015786
+
+06/09/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes de juliol
+
+2021
+
+231
+
+46501
+
+F/2021/1807
+
+06/09/2021
+
+2021015615
+
+06/09/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes de juliol
+
+2021
+
+231
+
+46502
+
+F/2021/1808
+
+06/09/2021
+
+2021015834
+
+06/09/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratius Benestar Social mes de juliol
+
+2021
+
+231
+
+46510
+
+F/2021/1809
+
+06/09/2021
+
+21099
+
+06/09/2021
+
+72,60 €
+
+B62809827
+
+ES NOU VIDRES I ALUMINIS, SLU
+
+Reparacions portes pavelló 2
+
+2021
+
+1522
+
+212
+
+F/2021/181
+
+23/02/2021
+
+CBK21 002371948
+
+05/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1810
+
+06/09/2021
+
+21100
+
+06/09/2021
+
+691,83 €
+
+B62809827
+
+ES NOU VIDRES I ALUMINIS, SLU
+
+Reparar porta antipànic edifici Domus Sent Soví
+
+2021
+
+1522
+
+212
+
+F/2021/1811
+
+06/09/2021
+
+210224
+
+06/09/2021
+
+1.762,18 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1812
+
+06/09/2021
+
+210225
+
+06/09/2021
+
+241,20 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Edificis i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1813
+
+06/09/2021
+
+210226
+
+06/09/2021
+
+198,69 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Manteniment del servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1814
+
+06/09/2021
+
+A 1376
+
+06/09/2021
+
+719,95 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle de la policia local Dacia Duster matrícula 7899KFM
+
+2021
+
+920
+
+214
+
+F/2021/1815
+
+07/09/2021
+
+103
+
+07/09/2021
+
+544,50 €
+
+B67464909
+
+MIRALDA ESPAIS I SERVEIS, SL
+
+Manteniment Parcs Infantils mes d'Agost
+
+2021
+
+1522
+
+212
+
+F/2021/1816
+
+07/09/2021
+
+2021120
+
+22/07/2021
+
+1.028,50 €
+
+G17270059
+
+GREMI D'HOSTALERIA DE LLORET DE MAR
+
+Gremi d'Hostaleria de Lloret de Mar - Expositor 2021
+
+2021
+
+334
+
+2210502
+
+F/2021/1817
+
+07/09/2021
+
+2021/20
+
+07/04/2021
+
+139,76 €
+
+E17622275
+
+ORIGEN CAT,C.B.
+
+Imant rodó-xapa personalitzat
+
+2021
+
+334
+
+2210501
+
+F/2021/1818
+
+07/09/2021
+
+210209
+
+09/06/2021
+
+249,26 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Cartells i díptics piscina
+
+2021
+
+920
+
+2229902
+
+F/2021/1819
+
+07/09/2021
+
+21/08-015
+
+31/08/2021
+
+600,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà de la població d'Hostalric, tots els dimarts mes d'agost 2021
+
+2021
+
+4412
+
+22799
+
+F/2021/182
+
+23/02/2021
+
+CBK21 002371950
+
+05/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1820
+
+07/09/2021
+
+53140102580095
+
+07/09/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/09/2021 al 16/10/2021
+
+2021
+
+920
+
+206
+
+F/2021/1821
+
+08/09/2021
+
+082035898407 0444 PMR101N0300794
+
+06/09/2021
+
+470,63 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1822
+
+08/09/2021
+
+082035898576 0459 PMR101N0300795
+
+06/09/2021
+
+458,40 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1823
+
+08/09/2021
+
+082035806004 0463 PPR101N0097939
+
+06/09/2021
+
+136,83 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1824
+
+08/09/2021
+
+A 7367048
+
+01/09/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes d'agost 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1825
+
+08/09/2021
+
+210415
+
+06/09/2021
+
+156,39 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Entrades Castell
+
+2021
+
+334
+
+2210502
+
+F/2021/1826
+
+08/09/2021
+
+69
+
+08/09/2021
+
+162,14 €
+
+J55147516
+
+FUSTER I DEC.REGÀS BUSQUETS SC.
+
+Fer caixes de fusta segons mostra per la biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/1827
+
+09/09/2021
+
+20211937
+
+08/09/2021
+
+83,78 €
+
+A64894736
+
+DULECENTRE, SA
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/1828
+
+09/09/2021
+
+20211938
+
+08/09/2021
+
+99,22 €
+
+A64894736
+
+DULECENTRE, SA
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/1829
+
+09/09/2021
+
+3030074108
+
+31/07/2021
+
+242,00 €
+
+B08936643
+
+GODO STSRATEGIES, SLU
+
+Campanya ràdio visites castell
+
+2021
+
+334
+
+2210502
+
+F/2021/183
+
+23/02/2021
+
+CBK21 002469425
+
+08/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1830
+
+09/09/2021
+
+3030074270
+
+31/07/2021
+
+1.089,00 €
+
+B08936643
+
+GODO STSRATEGIES, SLU
+
+Campanya ràdio loc Bcn visites castell
+
+2021
+
+334
+
+2210502
+
+F/2021/1831
+
+09/09/2021
+
+3030074096
+
+31/07/2021
+
+36,30 €
+
+B08936643
+
+GODO STSRATEGIES, SLU
+
+Campanya ràdio loc Gir visites castell
+
+2021
+
+334
+
+2210502
+
+F/2021/1832
+
+09/09/2021
+
+3030074437
+
+31/07/2021
+
+544,50 €
+
+B08936643
+
+GODO STSRATEGIES, SLU
+
+Campanya ràdio visites castell
+
+2021
+
+334
+
+2210502
+
+F/2021/1833
+
+09/09/2021
+
+082035898314 0497 PMR101N0303617
+
+07/09/2021
+
+14,25 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 01/08/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1834
+
+09/09/2021
+
+082035898859 0448 PMR101N0303618
+
+07/09/2021
+
+135,76 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça Catalunya del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1835
+
+09/09/2021
+
+082036104439 0390 PMR101N0304472
+
+07/09/2021
+
+379,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt de càrrega de vehicles elèctrics del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1836
+
+09/09/2021
+
+162/21
+
+20/08/2021
+
+297,00 €
+
+B40572513
+
+BETECH INVESTIGACION Y DESARROLLO SL
+
+Líquid higienitzant
+
+2021
+
+920
+
+22110
+
+F/2021/1837
+
+09/09/2021
+
+210992A00398051
+
+09/09/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Rènting màquina escombradora del 09/08/2021 al 09/09/2021
+
+2021
+
+163
+
+203
+
+F/2021/1838
+
+10/09/2021
+
+2120
+
+10/09/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Servei mes d'agost
+
+2021
+
+151
+
+2270602
+
+F/2021/1839
+
+10/09/2021
+
+2121
+
+10/09/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Servei mes de setembre de 2021
+
+2021
+
+151
+
+2270602
+
+F/2021/184
+
+23/02/2021
+
+CBK21 002469426
+
+08/02/2021
+
+3,27 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1840
+
+12/09/2021
+
+20210122
+
+12/09/2021
+
+181,50 €
+
+EVA BAUTISTA TORREMILANS
+
+Manteniment SEM Setembre
+
+2021
+
+334
+
+2210502
+
+F/2021/1841
+
+12/09/2021
+
+102021002383
+
+31/08/2021
+
+1.727,00 €
+
+B60771201
+
+RECUPERACIONS MASNOU, SL
+
+Servei d'acopi i transferència de residus generats durant la recollida municipal de residus
+
+2021
+
+1621
+
+2279901
+
+F/2021/1843
+
+13/09/2021
+
+086161882603 0798 PMR101N0310564
+
+10/09/2021
+
+97,36 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas pavelló del 11/08/2021 al 07/09/2021
+
+2021
+
+920
+
+22102
+
+F/2021/1844
+
+13/09/2021
+
+082035898177 0444 PMR108N0059444
+
+10/09/2021
+
+1.063,64 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1846
+
+13/09/2021
+
+S21 772
+
+19/05/2021
+
+2.480,98 €
+
+B60183878
+
+EQUIPDRAULIC, SL
+
+Reparació grua camió de la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/1847
+
+13/09/2021
+
+1109
+
+31/08/2021
+
+508,30 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Manteniment via pública i altres instal·lacions
+
+F/2021/1848
+
+14/09/2021
+
+A 6057
+
+10/09/2021
+
+72,45 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/1849
+
+14/09/2021
+
+A 6058
+
+10/09/2021
+
+231,01 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Guants per la brigada municipal
+
+2021
+
+920
+
+22104
+
+F/2021/185
+
+23/02/2021
+
+CBK21 002516130
+
+09/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1850
+
+14/09/2021
+
+A 6059
+
+10/09/2021
+
+78,02 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1851
+
+14/09/2021
+
+A 6060
+
+10/09/2021
+
+127,96 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1852
+
+14/09/2021
+
+A 6062
+
+10/09/2021
+
+299,11 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1854
+
+14/09/2021
+
+Fact.LT-21028
+
+12/09/2021
+
+423,50 €
+
+J05492483
+
+LT MUSIC, SCP
+
+Contractació de l'actuació del duet QUARTS DE DUO a Hostalric el dia 11 de setembre de 2021.
+
+2021
+
+334
+
+47901
+
+F/2021/1855
+
+14/09/2021
+
+1579
+
+28/05/2021
+
+349,69 €
+
+B66541988
+
+ZOOETHICS ETHICAL ANIMAL
+
+Seguiment de l'evolució de la població de coloms al municipi d'Hostalric, primer semestre
+
+2021
+
+311
+
+22700
+
+F/2021/1856
+
+15/09/2021
+
+A21001668
+
+14/09/2021
+
+33,69 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Cava degustació DSS
+
+2021
+
+326
+
+22609
+
+F/2021/1857
+
+15/09/2021
+
+01 00001375
+
+31/08/2021
+
+66,17 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1858
+
+15/09/2021
+
+01 00001365
+
+31/08/2021
+
+91,48 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1859
+
+15/09/2021
+
+01 00001366
+
+31/08/2021
+
+52,74 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/186
+
+23/02/2021
+
+CBK21 002571349
+
+10/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1860
+
+15/09/2021
+
+082035371057 0337 PNR101N0234415
+
+13/09/2021
+
+23,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. plaça dels bous del 30/06/2021 al 04/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1861
+
+15/09/2021
+
+082035429229 0321 PMR101N0311559
+
+13/09/2021
+
+54,05 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 30/06/2021 al 08/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1862
+
+15/09/2021
+
+082035371116 0479 PNR101N0234182
+
+13/09/2021
+
+28,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Sua del 07/08/2021 al 07/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1863
+
+15/09/2021
+
+082035371095 0333 PNR101N0234441
+
+13/09/2021
+
+154,36 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Dependències Policia Local del 30/06/2021 al 07/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1864
+
+15/09/2021
+
+082035370545 0349 PLR101N0336441
+
+13/09/2021
+
+308,18 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Depuradora del 30/06/2021 al 07/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1865
+
+15/09/2021
+
+082035898177 0459 PMR101N0310869
+
+13/09/2021
+
+1.079,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1866
+
+15/09/2021
+
+082035897990 0480 PLR101N0335729
+
+13/09/2021
+
+73,30 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça de la Vila del 06/08/2021 al 05/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1867
+
+15/09/2021
+
+545
+
+08/09/2021
+
+732,68 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei de transport de residus a gestor (abril)
+
+2021
+
+1621
+
+2279901
+
+F/2021/1868
+
+15/09/2021
+
+546
+
+08/09/2021
+
+630,49 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei de transport de residus a gestor (maig)
+
+2021
+
+1621
+
+2279901
+
+F/2021/1869
+
+15/09/2021
+
+547
+
+08/09/2021
+
+200,74 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei de transport de residus a gestor (juny)
+
+2021
+
+1621
+
+2279901
+
+F/2021/187
+
+23/02/2021
+
+CBK21 002571348
+
+10/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1870
+
+15/09/2021
+
+Emit- 1086
+
+15/09/2021
+
+837,93 €
+
+B66668096
+
+S.E.P ESPORTS S.L
+
+Servei de socorrisme mes de setembre
+
+2021
+
+337
+
+22799
+
+F/2021/1871
+
+16/09/2021
+
+17/2021
+
+16/09/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Servei coordinador de turisme mes de setembre
+
+2021
+
+334
+
+22799
+
+F/2021/1872
+
+16/09/2021
+
+10
+
+16/09/2021
+
+1.871,65 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer casal dels avis mes d'octubre
+
+2021
+
+150
+
+202
+
+F/2021/1873
+
+16/09/2021
+
+2021120074
+
+16/09/2021
+
+2.395,80 €
+
+PERE SERRA IGLESIAS
+
+Desbrossar talus i marges al voltant de la Fortalessa (operi amb desbrossadora)
+
+2021
+
+336
+
+22799
+
+F/2021/1874
+
+16/09/2021
+
+2021120075
+
+16/09/2021
+
+392,04 €
+
+PERE SERRA IGLESIAS
+
+Debrossar parcel·la carrer Turo de l'Home 52 (operari amb desbrossadora)
+
+2021
+
+171
+
+2279902
+
+F/2021/1875
+
+16/09/2021
+
+2021120076
+
+16/09/2021
+
+588,06 €
+
+PERE SERRA IGLESIAS
+
+Desbrossar parcela Avda Coronel Estrada (parcela ajuntament) (operari amb desbrossadora)
+
+2021
+
+171
+
+2279902
+
+F/2021/1876
+
+16/09/2021
+
+2021120077
+
+16/09/2021
+
+217,80 €
+
+PERE SERRA IGLESIAS
+
+Desbrossar parcela Avda Coronel Estrada 100 (operari amb desbrossadora)
+
+2021
+
+171
+
+2279902
+
+F/2021/1877
+
+16/09/2021
+
+2021120078
+
+16/09/2021
+
+1.028,50 €
+
+PERE SERRA IGLESIAS
+
+Desbrossar Carrer Vescomptata de Cabrera ( 5 operaris amb desbrossadora)
+
+2021
+
+171
+
+2279902
+
+F/2021/1878
+
+16/09/2021
+
+2021120079
+
+16/09/2021
+
+605,00 €
+
+PERE SERRA IGLESIAS
+
+Desbrossar Recinte Firal amb tractor
+
+2021
+
+171
+
+2279902
+
+F/2021/1879
+
+16/09/2021
+
+2021120080
+
+16/09/2021
+
+283,14 €
+
+PERE SERRA IGLESIAS
+
+Desbrossar parcela plaça de la Vila (operari amb desbrossadora)
+
+2021
+
+171
+
+2279902
+
+F/2021/188
+
+23/02/2021
+
+CBK21 002638207
+
+12/02/2021
+
+14,52 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1880
+
+16/09/2021
+
+2021120081
+
+16/09/2021
+
+348,48 €
+
+PERE SERRA IGLESIAS
+
+Desbrossar parcela C/ Girona
+
+2021
+
+171
+
+2279902
+
+F/2021/1881
+
+16/09/2021
+
+T21C04412
+
+16/09/2021
+
+397,97 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia castració gat i OVH 4 gates
+
+2021
+
+311
+
+22700
+
+F/2021/1882
+
+16/09/2021
+
+T21C04413
+
+16/09/2021
+
+69,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Eutanàsia i inceneració gats
+
+2021
+
+311
+
+22700
+
+F/2021/1883
+
+16/09/2021
+
+T21C04415
+
+16/09/2021
+
+123,98 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Inceneració 2 gats castració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1884
+
+16/09/2021
+
+6066
+
+16/09/2021
+
+68.843,72 €
+
+B66709601
+
+CATALANA D'INFRAESTRUCTURES I SERVEIS ASSOCIATS, SL
+
+Actuacions en el camí dels ollers a Can Llensa. Certificació núm.3
+
+2021
+
+1522
+
+61912
+
+F/2021/1885
+
+16/09/2021
+
+A 1455
+
+16/09/2021
+
+61,54 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Manteniment vehicle DFSK C31, matrícula 2406KCK
+
+2021
+
+920
+
+214
+
+F/2021/1886
+
+16/09/2021
+
+2108428
+
+15/09/2021
+
+4.202,00 €
+
+A17045568
+
+Industrial GINES, S.A.U.
+
+Filtres per les entrades d'aigua potable de la zona esportiva
+
+2021
+
+1522
+
+212
+
+F/2021/1887
+
+16/09/2021
+
+2108613
+
+15/09/2021
+
+77,44 €
+
+A17045568
+
+Industrial GINES, S.A.U.
+
+Dosificador sabó
+
+2021
+
+1522
+
+212
+
+F/2021/1888
+
+17/09/2021
+
+FA 21006249
+
+17/09/2021
+
+96,11 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1889
+
+17/09/2021
+
+2119
+
+17/09/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris arquitecte municipal mes de setembre
+
+2021
+
+151
+
+2270601
+
+F/2021/189
+
+23/02/2021
+
+CBK21 002638205
+
+12/02/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1890
+
+17/09/2021
+
+2021017074
+
+15/09/2021
+
+663,72 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes de juny
+
+2021
+
+231
+
+46504
+
+F/2021/1891
+
+17/09/2021
+
+2021 211654
+
+15/09/2021
+
+427,13 €
+
+B63078992
+
+DOMINI AMBIENTAL, SL
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1892
+
+17/09/2021
+
+2021 211661
+
+15/09/2021
+
+350,90 €
+
+B63078992
+
+DOMINI AMBIENTAL, SL
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1893
+
+17/09/2021
+
+VED-2418967
+
+31/08/2021
+
+55,98 €
+
+A08665838
+
+BON PREU, SAU
+
+Cafès per la policia local
+
+2021
+
+920
+
+2269905
+
+F/2021/1894
+
+17/09/2021
+
+210441
+
+17/09/2021
+
+318,23 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Fira Sant Miquel 2.500 Tríptics
+
+2021
+
+338
+
+22609
+
+F/2021/1895
+
+17/09/2021
+
+13367
+
+17/09/2021
+
+1.174,47 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle de la policia local Dacia 4445JHJ
+
+2021
+
+920
+
+214
+
+F/2021/1896
+
+18/09/2021
+
+2021 171
+
+01/09/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions setembre
+
+2021
+
+920
+
+22001
+
+F/2021/1897
+
+18/09/2021
+
+26
+
+18/09/2021
+
+118,80 €
+
+EULÀLIA PARERA
+
+Ofrenes florals diada 11 de setembre
+
+2021
+
+334
+
+47901
+
+F/2021/1898
+
+19/09/2021
+
+21155
+
+19/09/2021
+
+96,80 €
+
+ELENA RUBIO BERMEJO
+
+Bosses custòdia per la policia local
+
+2021
+
+920
+
+2269905
+
+F/2021/1899
+
+20/09/2021
+
+082035898616 0459 PMR101N0318476
+
+17/09/2021
+
+1.357,26 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou nou del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/190
+
+23/02/2021
+
+CBK21 002638206
+
+12/02/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1900
+
+20/09/2021
+
+082035818396 0308 PLR101N0344329
+
+17/09/2021
+
+46,53 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. escola de música del 30/06/2021 al 09/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1901
+
+20/09/2021
+
+VED-2453635
+
+31/08/2021
+
+849,57 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres de carburants mes d'agost 2021
+
+2021
+
+920
+
+22103
+
+F/2021/1902
+
+20/09/2021
+
+4425
+
+15/09/2021
+
+104,93 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/1903
+
+20/09/2021
+
+RI 21084399
+
+15/09/2021
+
+45,58 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Aigua per l'ajuntament mes de setembre
+
+2021
+
+920
+
+22101
+
+F/2021/1904
+
+20/09/2021
+
+RI 21088138
+
+20/09/2021
+
+49,18 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Aigua per la policia mes de setembre
+
+2021
+
+920
+
+22101
+
+F/2021/1905
+
+21/09/2021
+
+2021017625
+
+21/09/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes d'agost
+
+2021
+
+231
+
+46501
+
+F/2021/1906
+
+21/09/2021
+
+2021017412
+
+20/09/2021
+
+115,32 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes de juliol
+
+2021
+
+231
+
+46503
+
+F/2021/1907
+
+21/09/2021
+
+1 1210800274
+
+31/08/2021
+
+11,98 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/1908
+
+21/09/2021
+
+2021017704
+
+21/09/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes d'agost
+
+2021
+
+231
+
+46502
+
+F/2021/1909
+
+21/09/2021
+
+25021017500
+
+20/09/2021
+
+119,31 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes d'agost
+
+2021
+
+231
+
+46503
+
+F/2021/191
+
+23/02/2021
+
+CBK21 002880882
+
+22/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1910
+
+21/09/2021
+
+2021017741
+
+21/09/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratius B. Social agost
+
+2021
+
+231
+
+46510
+
+F/2021/1911
+
+21/09/2021
+
+Z100 171/21
+
+21/09/2021
+
+359,37 €
+
+B40572513
+
+BETECH INVESTIGACION Y DESARROLLO SL
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/1912
+
+21/09/2021
+
+A 6332
+
+17/09/2021
+
+48,38 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Maquinària per la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/1913
+
+21/09/2021
+
+A 6333
+
+17/09/2021
+
+144,47 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Maquinària per la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/1914
+
+21/09/2021
+
+2021-0545
+
+21/09/2021
+
+123,42 €
+
+B55365167
+
+AREA LOCAL EXTERIOR SL
+
+Netejar i modificar dates lones fira de Sant Miquel
+
+2021
+
+338
+
+22609
+
+F/2021/1915
+
+21/09/2021
+
+A/20210010644
+
+21/09/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Publicació anunci sobre l'aprovació de la convocatòria tres places d'agent interí policia local
+
+2021
+
+920
+
+22001
+
+F/2021/1916
+
+22/09/2021
+
+082035370049 0349 PLR101N0351025
+
+20/09/2021
+
+35,84 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ignasi sagnier del 30/06/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1917
+
+22/09/2021
+
+082035898595 0575 PMR101N0322584
+
+20/09/2021
+
+1.107,65 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Casal dels avis del 30/06/2021 al 23/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1918
+
+22/09/2021
+
+082035898616 0463 PMR101N0323182
+
+20/09/2021
+
+1.019,33 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou nou del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1919
+
+22/09/2021
+
+082035898177 0463 PMR101N0323181
+
+20/09/2021
+
+1.034,50 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/192
+
+24/02/2021
+
+082035371188 0464 PNR101N0059372
+
+22/02/2021
+
+193,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. carretera c-35 periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1920
+
+22/09/2021
+
+082035371188 0557 PNR101N0243854
+
+20/09/2021
+
+161,07 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Carretera C-35 del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1921
+
+22/09/2021
+
+082035898050 0461 PLR101N0348718
+
+20/09/2021
+
+224,09 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. P.I. Les Pinedes del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1922
+
+22/09/2021
+
+21/114
+
+06/09/2021
+
+1.197,28 €
+
+B66538737
+
+CORTES MARTIN SASTRE, SL
+
+Subministrament aparell aire acondicionat per la nau de la brigada municipal
+
+2021
+
+1522
+
+21301
+
+F/2021/1923
+
+22/09/2021
+
+2021017811
+
+22/09/2021
+
+609,20 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació servei extraordinari recollida animals 2n trimestre 2021
+
+2021
+
+231
+
+46506
+
+F/2021/1924
+
+22/09/2021
+
+A 1486
+
+22/09/2021
+
+457,22 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle policial Dacia Duster 7899KFM
+
+2021
+
+920
+
+214
+
+F/2021/1925
+
+23/09/2021
+
+CBK21 017527159
+
+21/09/2021
+
+261,24 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries servei de tributs
+
+2021
+
+920
+
+2269903
+
+F/2021/1926
+
+23/09/2021
+
+A21001746
+
+22/09/2021
+
+27,72 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua per la fira Sant Miquel 2021
+
+2021
+
+338
+
+22609
+
+F/2021/1927
+
+23/09/2021
+
+A21001724
+
+21/09/2021
+
+76,56 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua per regidors
+
+2021
+
+920
+
+22101
+
+F/2021/1928
+
+23/09/2021
+
+839
+
+22/09/2021
+
+936,36 €
+
+JOAN BIGAS VIDAL
+
+Subvenció llibres de text
+
+2021
+
+231
+
+48001
+
+F/2021/1929
+
+23/09/2021
+
+2021017822
+
+23/09/2021
+
+8.577,65 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T9 GT i gestió multes mes de juliol
+
+2021
+
+920
+
+46501
+
+F/2021/193
+
+24/02/2021
+
+082035371116 0352 PNR101N0058918
+
+22/02/2021
+
+56,20 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. can sua periode 13/01/2021 al 21/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1930
+
+23/09/2021
+
+T21C04587
+
+23/09/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incineració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1931
+
+23/09/2021
+
+2021-139054
+
+08/09/2021
+
+220,28 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Adquisició d'una escala 3.80M
+
+2021
+
+1522
+
+21301
+
+F/2021/1932
+
+23/09/2021
+
+1689
+
+23/09/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de premsa i comunicació. Mes de setembre
+
+2021
+
+920
+
+2279903
+
+F/2021/1933
+
+24/09/2021
+
+A 1498
+
+24/09/2021
+
+4.743,44 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle Nissan Cabstar matrícula 1168GJR
+
+2021
+
+920
+
+214
+
+F/2021/1934
+
+24/09/2021
+
+A 1499
+
+24/09/2021
+
+1.187,98 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle Nissan Cabstar matrícula 1168GJR
+
+2021
+
+920
+
+214
+
+F/2021/1935
+
+25/09/2021
+
+844
+
+25/09/2021
+
+69,99 €
+
+JOAN BIGAS VIDAL
+
+Llibres Fira Sant Miquel
+
+2021
+
+338
+
+22609
+
+F/2021/1936
+
+26/09/2021
+
+21NA 113732
+
+22/09/2021
+
+183,15 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Vestuari per la brigada
+
+2021
+
+920
+
+22104
+
+F/2021/1937
+
+27/09/2021
+
+082035898595 0581 PMR101N0331016
+
+24/09/2021
+
+352,49 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Casal dels avis del 23/08/2021 al 10/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1938
+
+27/09/2021
+
+082035370184 0581 PLR101N0355483
+
+24/09/2021
+
+57,15 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ravalet del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1939
+
+27/09/2021
+
+1 1210900052
+
+15/09/2021
+
+347,09 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Despeses via pública
+
+2021
+
+1532
+
+210
+
+F/2021/194
+
+24/02/2021
+
+082035897990 0364 PLR101N0082386
+
+22/02/2021
+
+25,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. plaça de la vila periode 13/01/2021 al 20/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1940
+
+27/09/2021
+
+2010088
+
+27/09/2021
+
+2.576,78 €
+
+A58653676
+
+FIELDTURF POLIGRAS, SA
+
+Extracció del cautxú sobrant a la gespa artificial del camp de futbol
+
+2021
+
+1522
+
+61910
+
+F/2021/1941
+
+27/09/2021
+
+A 2021/A/54369
+
+17/09/2021
+
+485,19 €
+
+B73553414
+
+GRUPO TELEFONICO SUEÑOS 07
+
+6 caixes de folis
+
+2021
+
+920
+
+22000
+
+F/2021/1942
+
+27/09/2021
+
+A 6525
+
+24/09/2021
+
+235,39 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1943
+
+27/09/2021
+
+A 6526
+
+24/09/2021
+
+26,86 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Guants
+
+2021
+
+920
+
+22104
+
+F/2021/1944
+
+27/09/2021
+
+4 332
+
+27/09/2021
+
+10.224,50 €
+
+B62477831
+
+ARTISTIC EVENTS S.L.
+
+Per la gestio i organització de la Fira de Sant Miquel els dies 25, 26 i 27 de setembre
+
+2021
+
+338
+
+22609
+
+F/2021/1945
+
+28/09/2021
+
+2021018077
+
+27/09/2021
+
+1.844,39 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei comptabilitat energètica any 2021
+
+2021
+
+231
+
+46512
+
+F/2021/1946
+
+28/09/2021
+
+E2021- 536
+
+28/09/2021
+
+456,07 €
+
+B64837719
+
+OH DESAIGÜES 2003, SL
+
+Lloguer de cabines sanitàries confort, per la Fira de Sant Miquel, del 25 al 27 de setembre
+
+2021
+
+338
+
+22609
+
+F/2021/1947
+
+28/09/2021
+
+T21C04685
+
+28/09/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incineració gat
+
+2021
+
+311
+
+22700
+
+F/2021/1948
+
+28/09/2021
+
+624
+
+20/09/2021
+
+10.610,27 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Retirada contenidors i repartiments pel servei porta a porta
+
+2021
+
+1621
+
+46511
+
+F/2021/1949
+
+28/09/2021
+
+201165
+
+28/09/2021
+
+141,57 €
+
+B62361381
+
+IMPREX CATALAN
+
+Retolació portes Domus Sent Soví
+
+2021
+
+1522
+
+212
+
+F/2021/195
+
+24/02/2021
+
+082035370448 0471 PLR101N0083723
+
+22/02/2021
+
+12,12 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. via romana periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1950
+
+28/09/2021
+
+47
+
+28/09/2021
+
+1.115,00 €
+
+G17201377
+
+Cercle de cultura tradicional i popular Marboleny
+
+Actuació El Poble Balla el 25 de setembre de 2021
+
+2021
+
+338
+
+22609
+
+F/2021/1951
+
+29/09/2021
+
+2021018057
+
+29/09/2021
+
+3.294,91 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T9 GT i gestió multes mes d'agost
+
+2021
+
+920
+
+46501
+
+F/2021/1952
+
+29/09/2021
+
+002/21
+
+28/09/2021
+
+169,40 €
+
+ANTÒNIA GONZALEZ MADRENY
+
+Visites guiades Castell els dies 16/09, 18/09 i 26/09/2021
+
+2021
+
+920
+
+2269904
+
+F/2021/1953
+
+29/09/2021
+
+37
+
+29/09/2021
+
+20,02 €
+
+MARIÀ CASAS TORRENT
+
+Carquinyolis
+
+2021
+
+334
+
+2210501
+
+F/2021/1954
+
+29/09/2021
+
+Reb- 1001307826
+
+29/09/2021
+
+91,65 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança accidents voluntaris de la biblioteca del 30/09/2021 al 30/09/2022
+
+2021
+
+920
+
+224
+
+F/2021/1955
+
+30/09/2021
+
+082035898542 0444 PMR108N0060914
+
+28/09/2021
+
+127,15 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll púb. C/ Poeta Ruyra del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1956
+
+30/09/2021
+
+Fra. 2021-1088- 370
+
+24/09/2021
+
+400,00 €
+
+P6800004A
+
+CENTRO DE ESTUDIOS MUNICIPALES Y DE COOPERACIÓN INTERNACIONAL
+
+Formació ""disseny i simplificació dels precessos administratius"" Anna López Sanuy
+
+2021
+
+920
+
+16200
+
+F/2021/1957
+
+30/09/2021
+
+2093255
+
+23/08/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes de setembre 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/1958
+
+30/09/2021
+
+A 17
+
+20/09/2021
+
+61,31 €
+
+B08574634
+
+SELGA DHIN, SL
+
+Feines al servei d'aigües
+
+2021
+
+161
+
+213
+
+F/2021/1959
+
+30/09/2021
+
+AL/38579
+
+30/09/2021
+
+143,47 €
+
+B58811241
+
+FERRETERIA GRIMAL SL.
+
+Copia clau punt
+
+2021
+
+1522
+
+212
+
+F/2021/196
+
+24/02/2021
+
+082035898031 0398 PLR101N0083763
+
+22/02/2021
+
+269,26 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/ josep forner periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1960
+
+30/09/2021
+
+A21001749
+
+22/09/2021
+
+62,73 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Vi activitats gastronòmiques
+
+2021
+
+326
+
+22609
+
+F/2021/1961
+
+30/09/2021
+
+2021026
+
+29/09/2021
+
+308,55 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Reparació fuga d'aigua al costat de la riera del camp de futbol
+
+2021
+
+161
+
+213
+
+F/2021/1962
+
+30/09/2021
+
+2021027
+
+29/09/2021
+
+52,03 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Base de l'estatua les hortes
+
+2021
+
+1532
+
+210
+
+F/2021/1963
+
+30/09/2021
+
+A 450645
+
+30/09/2021
+
+689,70 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1964
+
+30/09/2021
+
+18
+
+30/09/2021
+
+13,90 €
+
+E55329981
+
+VILA TUSELL CB
+
+Vitamines per la Maria Josefina Moreno Ramirez
+
+2021
+
+231
+
+48001
+
+F/2021/1966
+
+30/09/2021
+
+A 1941
+
+30/09/2021
+
+111,71 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari per la Policia Local
+
+2021
+
+920
+
+22104
+
+F/2021/1967
+
+01/10/2021
+
+082035898542 0459 PMR101N0332690
+
+29/09/2021
+
+249,35 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll púb. C/ Poeta Ruyra del 30/06/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1968
+
+01/10/2021
+
+F1- 202101024
+
+30/09/2021
+
+74,65 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Material per el manteniment de la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1969
+
+01/10/2021
+
+Factura 1345
+
+01/10/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG. Quota mensual
+
+2021
+
+920
+
+2279902
+
+F/2021/197
+
+24/02/2021
+
+082035898050 0383 PLR101N0083764
+
+22/02/2021
+
+209,62 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. p.i les pinedes periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1970
+
+01/10/2021
+
+J 000337
+
+30/09/2021
+
+651,66 €
+
+G61784898
+
+FUNDACIÓ ACCIÓ BAIX MONTSENY
+
+Servei d'inspecció dels jocs del parc de La salut seguint el pressupost acceptat
+
+2021
+
+1522
+
+212
+
+F/2021/1971
+
+01/10/2021
+
+21/21
+
+01/10/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer Escola de Música del mes de novembre 2021
+
+2021
+
+150
+
+202
+
+F/2021/1972
+
+01/10/2021
+
+44
+
+01/10/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes d'octubre de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra
+
+2021
+
+150
+
+202
+
+F/2021/1973
+
+01/10/2021
+
+2021-087
+
+01/10/2021
+
+99,99 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i cordinació del projecte gat mes d'agost 2021
+
+2021
+
+311
+
+22700
+
+F/2021/1974
+
+01/10/2021
+
+2021-098
+
+01/10/2021
+
+150,00 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i cordinació projecte gat setembre 2021
+
+2021
+
+311
+
+22700
+
+F/2021/1975
+
+01/10/2021
+
+17
+
+01/10/2021
+
+280,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Classes de BATUCADA a l'IES Vescomptat de Cabrera (sessió de 4 hores) + (esperes entre classes i desplaça
+
+2021
+
+334
+
+47902
+
+F/2021/1976
+
+01/10/2021
+
+2108777
+
+30/09/2021
+
+414,36 €
+
+A17045568
+
+Industrial GINES, S.A.U.
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/1977
+
+02/10/2021
+
+CBK21 018556361
+
+30/09/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1978
+
+02/10/2021
+
+CBK21 018556360
+
+30/09/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/1979
+
+02/10/2021
+
+4003235130
+
+30/09/2021
+
+910,23 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei correu postal mes de setembre 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/198
+
+24/02/2021
+
+082035370108 0505 PLR101N0083722
+
+22/02/2021
+
+56,93 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. coronel estrada periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1980
+
+03/10/2021
+
+26604
+
+30/09/2021
+
+74,02 €
+
+A17979071
+
+SALTOKI BLANES, S.A.
+
+Material per la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/1981
+
+04/10/2021
+
+2000
+
+11/03/2020
+
+304,92 €
+
+G61443156
+
+CONFEDERACIO D HORTICULTURA ORNAMENTAL CATALUNYA
+
+Quota serveis viles florides
+
+2021
+
+1532
+
+210
+
+F/2021/1982
+
+04/10/2021
+
+2104326
+
+30/09/2021
+
+175,86 €
+
+B17571746
+
+SERVEIS PANELLA, SL
+
+Comprovar averia de funcionament d'aspiració
+
+2021
+
+1522
+
+212
+
+F/2021/1983
+
+04/10/2021
+
+855
+
+30/09/2021
+
+225,57 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina mes de setembre 2021
+
+2021
+
+920
+
+22000
+
+F/2021/1984
+
+04/10/2021
+
+856
+
+30/09/2021
+
+101,68 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina per la biblioteca
+
+2021
+
+920
+
+22000
+
+F/2021/1985
+
+04/10/2021
+
+857
+
+30/09/2021
+
+282,81 €
+
+JOAN BIGAS VIDAL
+
+Adquisició dues cadires d'oficina per la Policia Local
+
+2021
+
+920
+
+22000
+
+F/2021/1986
+
+04/10/2021
+
+858
+
+30/09/2021
+
+16,79 €
+
+JOAN BIGAS VIDAL
+
+Copies claus
+
+2021
+
+1522
+
+212
+
+F/2021/1987
+
+04/10/2021
+
+859
+
+30/09/2021
+
+40,00 €
+
+JOAN BIGAS VIDAL
+
+Plantilles escut de l'ajuntament
+
+2021
+
+1532
+
+210
+
+F/2021/1988
+
+04/10/2021
+
+860
+
+30/09/2021
+
+375,00 €
+
+JOAN BIGAS VIDAL
+
+Trofeus i placa, regidoria d'esports
+
+2021
+
+341
+
+47901
+
+F/2021/1989
+
+04/10/2021
+
+A 7367137
+
+30/09/2021
+
+685,24 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia del 18/08/2021 al 17/09/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/199
+
+24/02/2021
+
+082035370184 0499 PLR101N0083133
+
+22/02/2021
+
+55,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/ravalet periode 10/01/2021 al 31/01/2021
+
+2021
+
+165
+
+22100
+
+F/2021/1990
+
+04/10/2021
+
+A21487
+
+30/09/2021
+
+298,63 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes de setembre 2021
+
+2021
+
+920
+
+22102
+
+F/2021/1991
+
+04/10/2021
+
+202100529
+
+30/09/2021
+
+644,25 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Peça tancament porta, Reparació barana zona policia i Reparar porta zona esportiva
+
+2021
+
+1522
+
+212
+
+F/2021/1992
+
+04/10/2021
+
+21017
+
+30/09/2021
+
+200,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP Hostalric 2021 (Taller de Memòria)
+
+2021
+
+231
+
+2279902
+
+F/2021/1993
+
+04/10/2021
+
+14034
+
+01/10/2021
+
+163,35 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Revisió de càmeres al castell
+
+2021
+
+1522
+
+21301
+
+F/2021/1994
+
+04/10/2021
+
+200185
+
+30/08/2020
+
+610,58 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/1995
+
+04/10/2021
+
+VED-2512646
+
+30/09/2021
+
+1.286,52 €
+
+A08665838
+
+BON PREU, SAU
+
+Carburants mes de setembre
+
+2021
+
+920
+
+22103
+
+F/2021/1996
+
+04/10/2021
+
+A 6746
+
+30/09/2021
+
+422,29 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/1997
+
+04/10/2021
+
+3030077224
+
+30/09/2021
+
+544,50 €
+
+B08936643
+
+GODO STSRATEGIES, SLU
+
+Campanya ràdio loc. Bcn. visites castell
+
+2021
+
+334
+
+2210502
+
+F/2021/1998
+
+04/10/2021
+
+3030077071
+
+30/09/2021
+
+121,00 €
+
+B08936643
+
+GODO STSRATEGIES, SLU
+
+Campanya ràdio loc. Gir. visites castell
+
+2021
+
+334
+
+2210502
+
+F/2021/1999
+
+04/10/2021
+
+3030077343
+
+30/09/2021
+
+272,25 €
+
+B08936643
+
+GODO STSRATEGIES, SLU
+
+Campanya ràdio RAC105 visites castell
+
+2021
+
+334
+
+2210502
+
+F/2021/20
+
+20/02/2021
+
+71
+
+03/02/2021
+
+538,74 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica sala Serafí Pitarra mes de gener
+
+2021
+
+338
+
+22799
+
+F/2021/200
+
+24/02/2021
+
+082035898099 0379 PLR101N0083765
+
+22/02/2021
+
+247,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. p.i les pinedes periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2000
+
+04/10/2021
+
+VML-679820
+
+30/09/2021
+
+16,90 €
+
+A08665838
+
+BON PREU, SAU
+
+Material pel casal d'estiu ""Sol Solet""
+
+2021
+
+326
+
+47902
+
+F/2021/2001
+
+04/10/2021
+
+VED-2493892
+
+30/09/2021
+
+79,48 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres de cafès per la policia i berenar activitat consell infància
+
+F/2021/2002
+
+04/10/2021
+
+VML-679821
+
+30/09/2021
+
+14,74 €
+
+A08665838
+
+BON PREU, SAU
+
+Material pel casal sol solet
+
+2021
+
+326
+
+47902
+
+F/2021/2004
+
+04/10/2021
+
+A A001126060
+
+30/09/2021
+
+378,52 €
+
+A79707345
+
+SOLRED S.A.
+
+Carburants mes setembre 2021
+
+2021
+
+920
+
+22103
+
+F/2021/2005
+
+05/10/2021
+
+S 2021/0004502
+
+01/10/2021
+
+123,55 €
+
+A61135521
+
+DIARI DE GIRONA
+
+Subscripciò Diari de Girona 4rt Trimestre
+
+2021
+
+920
+
+22001
+
+F/2021/2006
+
+05/10/2021
+
+FA2107794 316
+
+05/10/2021
+
+781,66 €
+
+B96330725
+
+ENTIDAD MAYA SL
+
+Adquisició de 20 cubells de fracció vegetal
+
+2021
+
+1621
+
+46510
+
+F/2021/2008
+
+05/10/2021
+
+1 1210900267
+
+30/09/2021
+
+14,67 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2009
+
+05/10/2021
+
+1 1210900266
+
+30/09/2021
+
+13,89 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Pulsador 2 mod polar i bastidor universal plastic
+
+2021
+
+1522
+
+212
+
+F/2021/201
+
+24/02/2021
+
+082035898177 0385 PMR101N0077660
+
+22/02/2021
+
+672,68 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. via romana periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2010
+
+05/10/2021
+
+A2237
+
+05/10/2021
+
+15,57 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres mobiliari urbà mes de setembre 171-215-01
+
+2021
+
+171
+
+215
+
+F/2021/2011
+
+05/10/2021
+
+110641
+
+30/09/2021
+
+74,02 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2012
+
+05/10/2021
+
+A2245
+
+05/10/2021
+
+66,76 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres mes de setembre 1522-212-01
+
+2021
+
+1522
+
+212
+
+F/2021/2013
+
+05/10/2021
+
+A2247
+
+05/10/2021
+
+27,58 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres mes setembre pel manteniment via pública 1532-210-01
+
+2021
+
+1532
+
+210
+
+F/2021/2014
+
+05/10/2021
+
+A2248
+
+05/10/2021
+
+6,09 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres mes de setembre servei d'aigua 161-213-01
+
+2021
+
+161
+
+213
+
+F/2021/2015
+
+05/10/2021
+
+A2255
+
+05/10/2021
+
+5,83 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres mes de setembre 1522-213-01
+
+2021
+
+1522
+
+21301
+
+F/2021/2016
+
+05/10/2021
+
+A2264
+
+05/10/2021
+
+7,87 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres mes de setembre explotació piscina 1522-213-01
+
+2021
+
+1522
+
+219
+
+F/2021/2017
+
+05/10/2021
+
+A2242.A
+
+05/10/2021
+
+568,00 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres de productes de neteja del mes de setembre B 920-22110-01
+
+2021
+
+920
+
+22110
+
+F/2021/2018
+
+05/10/2021
+
+A2242B
+
+05/10/2021
+
+567,97 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres de productes de neteja el mes de setembre 920-22110-01
+
+2021
+
+920
+
+22110
+
+F/2021/2019
+
+06/10/2021
+
+17
+
+06/10/2021
+
+340,00 €
+
+MATTHIAS HESPE
+
+Taller de cuina paella amb All Events
+
+2021
+
+326
+
+22609
+
+F/2021/202
+
+24/02/2021
+
+082035898139 0370 PMR101N0077659
+
+22/02/2021
+
+209,40 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/montnegre periode 10/01/2021 al 01/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2020
+
+06/10/2021
+
+M/20209
+
+02/10/2021
+
+344,85 €
+
+B58080227
+
+SABACOINSA, S. L.
+
+Manteniment màquina de fitxar
+
+2021
+
+920
+
+2279902
+
+F/2021/2021
+
+06/10/2021
+
+A600937
+
+06/10/2021
+
+1.600,00 €
+
+G17734948
+
+ASSOCIACIÓ CULTURAL DOS PER QUATRE
+
+Actuació realitzada per grup d'Havaneres ""PORT-BO"" 5 de juliol 2021 festa major
+
+2021
+
+338
+
+47901
+
+F/2021/2022
+
+06/10/2021
+
+FA 21006755
+
+06/10/2021
+
+211,25 €
+
+B60995453
+
+BRUC JARDI, SLU
+
+Mobiliari urbà
+
+2021
+
+171
+
+215
+
+F/2021/2025
+
+06/10/2021
+
+1100875397
+
+03/10/2021
+
+125,00 €
+
+B61475257
+
+LA VANGUARDIA
+
+Subscripció nº 0000617471 edició normal
+
+2021
+
+920
+
+22001
+
+F/2021/2026
+
+06/10/2021
+
+10
+
+30/09/2021
+
+38,01 €
+
+MANEL CASTANYER NEGRE
+
+Racons d'Hostalric
+
+2021
+
+334
+
+2210501
+
+F/2021/2027
+
+06/10/2021
+
+B 2421046
+
+01/10/2021
+
+809,09 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum de telefonia mes de setembre 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/2028
+
+06/10/2021
+
+01 00001576
+
+30/09/2021
+
+271,04 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Brides per posar la senyalització policia local
+
+2021
+
+1532
+
+210
+
+F/2021/2029
+
+06/10/2021
+
+93
+
+06/10/2021
+
+1.010,66 €
+
+ERIC CORBELLA VIZCARRA
+
+Manteniment tècnic Pitarra mes de setembre
+
+2021
+
+338
+
+22799
+
+F/2021/203
+
+24/02/2021
+
+CBK21 002914337
+
+23/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2030
+
+06/10/2021
+
+A 37424
+
+05/10/2021
+
+23,23 €
+
+Q0801175A
+
+CONSORCI ADMINISTRACIÓ OBERTA CATALUNYA
+
+T-CAT P programari - C.M.F.
+
+2021
+
+920
+
+2269905
+
+F/2021/2031
+
+06/10/2021
+
+2021-152441
+
+30/09/2021
+
+356,62 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Maquinaria per la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/2032
+
+06/10/2021
+
+13221
+
+30/09/2021
+
+363,00 €
+
+FARNERS JOFRÉ CANTALOZELLA
+
+Gestió i coordinació campanya Turisme Visites a Hostalric 2021
+
+2021
+
+334
+
+2210502
+
+F/2021/2033
+
+07/10/2021
+
+1 2102154
+
+30/09/2021
+
+353,17 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/2034
+
+07/10/2021
+
+FRAE91
+
+19/07/2021
+
+1.041,33 €
+
+JORDI NEBOT SERRA (SER.INTEGRAL FESTES,-
+
+Lloguer cadires festa major
+
+2021
+
+334
+
+47901
+
+F/2021/2037
+
+07/10/2021
+
+FAV-21300-002135
+
+07/10/2021
+
+1.258,40 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Servei migració dades de l'exercici 2020 al programa de comptabilitat Sicalwin
+
+2021
+
+920
+
+22002
+
+F/2021/2038
+
+07/10/2021
+
+S21 1619
+
+07/10/2021
+
+344,85 €
+
+B60183878
+
+EQUIPDRAULIC, SL
+
+Reparació de grua KGR
+
+2021
+
+920
+
+214
+
+F/2021/2039
+
+07/10/2021
+
+102021002661
+
+30/09/2021
+
+1.595,00 €
+
+B60771201
+
+RECUPERACIONS MASNOU, SL
+
+Servei d'acopi i transferència de residus generats durant la recollida municipal de residus
+
+2021
+
+1621
+
+2279901
+
+F/2021/204
+
+24/02/2021
+
+04/2021
+
+24/02/2021
+
+2.016,63 €
+
+JORDI CASASSAYAS CABANAS
+
+Servei coordinador de turisme mes de febrer
+
+2021
+
+334
+
+22799
+
+F/2021/2040
+
+08/10/2021
+
+082035370448 0558 PLR101N0361329
+
+05/10/2021
+
+32,37 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 30/06/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2041
+
+08/10/2021
+
+EP 2021/EP/410
+
+07/10/2021
+
+210,65 €
+
+A17063579
+
+PROVEÏMENTS DAIGUA SA
+
+Factura corresponent a feines de telecontrol a les estacions de l'ajuntament d'Hostalric
+
+2021
+
+161
+
+213
+
+F/2021/2042
+
+08/10/2021
+
+F21 3346
+
+21/09/2021
+
+327,35 €
+
+B65956690
+
+PROTEC SEGURETAT INTEGRAL, SL
+
+Quota anual sobre l'alarma de les dependències policials
+
+2021
+
+920
+
+2269905
+
+F/2021/2043
+
+08/10/2021
+
+1 210500
+
+05/10/2021
+
+477,68 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització de via pública velocitat a 30
+
+2021
+
+1532
+
+210
+
+F/2021/2044
+
+08/10/2021
+
+53140102648111
+
+08/10/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/10/2021 al 16/11/2021
+
+2021
+
+920
+
+206
+
+F/2021/2046
+
+08/10/2021
+
+21/09-042
+
+30/09/2021
+
+480,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà de la població d'Hostalric, tots els dimarts, setembre 2021
+
+2021
+
+4412
+
+22799
+
+F/2021/2047
+
+08/10/2021
+
+1 210510
+
+08/10/2021
+
+482,31 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2048
+
+08/10/2021
+
+FN21-01212
+
+30/09/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei gestoria i assessoria laboral i fiscal any 2021
+
+2021
+
+920
+
+2279901
+
+F/2021/2049
+
+08/10/2021
+
+2021031
+
+08/10/2021
+
+26.359,45 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+1º Certificació reposició i millora del talus del parquing de Can Llensa
+
+2021
+
+1522
+
+61912
+
+F/2021/205
+
+25/02/2021
+
+082035371116 0367 PNR101N0061117
+
+23/02/2021
+
+129,76 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. can sua periode 21/01/2021 al 09/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2050
+
+10/10/2021
+
+082035898352 0497 PMR101N0340033
+
+07/10/2021
+
+192,15 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2051
+
+10/10/2021
+
+082035898747 0471 PMR101N0340035
+
+07/10/2021
+
+1.305,53 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou vell del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2052
+
+10/10/2021
+
+082035898576 0463 PMR101N0340034
+
+07/10/2021
+
+306,88 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2053
+
+10/10/2021
+
+082035898831 0459 PMR101N0340036
+
+07/10/2021
+
+639,73 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Llensa del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2054
+
+10/10/2021
+
+082035898859 0452 PMR101N0340037
+
+07/10/2021
+
+109,87 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça Catalunya del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2055
+
+10/10/2021
+
+082035898139 0444 PMR108N0061794
+
+07/10/2021
+
+142,72 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Montnegre del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2056
+
+10/10/2021
+
+082035806004 0478 PPR101N0109305
+
+07/10/2021
+
+105,06 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2057
+
+10/10/2021
+
+082035898031 0461 PLR108N0080185
+
+07/10/2021
+
+138,46 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Josep Forner
+
+2021
+
+165
+
+22100
+
+F/2021/2058
+
+11/10/2021
+
+20210138
+
+11/10/2021
+
+181,50 €
+
+EVA BAUTISTA TORREMILANS
+
+Manteniment SEM Octubre
+
+2021
+
+334
+
+2210502
+
+F/2021/2059
+
+11/10/2021
+
+210529
+
+30/09/2021
+
+1.068,30 €
+
+ESG17053588
+
+ASS. MONTSENY GUILLERIES
+
+Servei control de plagues 3T 2021
+
+2021
+
+311
+
+22700
+
+F/2021/206
+
+26/02/2021
+
+082035898616 0385 PMR101N0081292
+
+24/02/2021
+
+877,55 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou nou periode 24/01/2021 al 18/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2060
+
+11/10/2021
+
+10
+
+04/10/2021
+
+181,50 €
+
+JOAQUIM MASSAGUER BABIÀ
+
+Llenya i carbó per la fira de Sant Miquel
+
+2021
+
+338
+
+22609
+
+F/2021/2061
+
+11/10/2021
+
+4713
+
+30/09/2021
+
+163,96 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/2062
+
+11/10/2021
+
+210992A00453148
+
+11/10/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Rènting màquina escombradora
+
+2021
+
+163
+
+203
+
+F/2021/2063
+
+12/10/2021
+
+2021 192
+
+01/10/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions d'octubre
+
+2021
+
+920
+
+22001
+
+F/2021/2065
+
+13/10/2021
+
+CBK21 019124805
+
+11/10/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2066
+
+13/10/2021
+
+CBK21 019124806
+
+11/10/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2067
+
+13/10/2021
+
+2021/0001/007492
+
+13/10/2021
+
+295,41 €
+
+A17735135
+
+CITYLIFT, S.A.
+
+Manteniment ascensor aparcament can Llensa 4T 2021
+
+2021
+
+1522
+
+21301
+
+F/2021/2068
+
+13/10/2021
+
+A603666
+
+13/10/2021
+
+217,80 €
+
+F17678640
+
+MÚSICS DE CATALUNYA SCCL
+
+Treballs musicals realitzats per Mireia Peña ""KA-KE-KI KONTES""
+
+2021
+
+3321
+
+47901
+
+F/2021/2069
+
+13/10/2021
+
+726
+
+30/09/2021
+
+786,50 €
+
+B55250583
+
+Matall Serveis de Tall, S.L.
+
+Estàtua de ferro per la fira de Sant Miquel
+
+2021
+
+338
+
+22609
+
+F/2021/207
+
+26/02/2021
+
+082035897990 0379 PLR101N0087225
+
+23/02/2021
+
+66,27 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. plaça de la vila periode 20/01/2021 al 08/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2070
+
+13/10/2021
+
+A 6946
+
+08/10/2021
+
+146,36 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material per reparacions del servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2071
+
+13/10/2021
+
+2094396
+
+24/09/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes d'octubre
+
+2021
+
+920
+
+2229901
+
+F/2021/2072
+
+14/10/2021
+
+A 6952
+
+08/10/2021
+
+128,45 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Materials reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/2073
+
+14/10/2021
+
+89
+
+14/10/2021
+
+836,93 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió Punt informació de la gent gran i els seus cuidadors mes d'octubre 2021
+
+2021
+
+231
+
+2279901
+
+F/2021/2074
+
+14/10/2021
+
+2021019579
+
+14/10/2021
+
+383,24 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract.fracció vegetal juliol
+
+2021
+
+1621
+
+46523
+
+F/2021/2075
+
+14/10/2021
+
+FV2104206
+
+14/10/2021
+
+148,59 €
+
+B97611164
+
+INSIGNA UNIFORMES, SL
+
+Vestuari per la policia
+
+2021
+
+920
+
+22104
+
+F/2021/2076
+
+14/10/2021
+
+T/439
+
+14/10/2021
+
+594,03 €
+
+JORDI APARICIO FOTÒGRAF
+
+Reportatge equipaments municipals
+
+2021
+
+920
+
+2229902
+
+F/2021/2077
+
+15/10/2021
+
+2124
+
+15/10/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Servei mes d'octubre
+
+2021
+
+151
+
+2270602
+
+F/2021/2078
+
+15/10/2021
+
+A391
+
+15/10/2021
+
+2.014,47 €
+
+B17492265
+
+ABASTAMENTS D'AIGUA DEL TORDERA, SL
+
+Servei de lectura de comptadors d'aigua, ensobrar i repartiment de les cartes
+
+2021
+
+161
+
+22799
+
+F/2021/2079
+
+15/10/2021
+
+18/2021
+
+15/10/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Desenvolupament de les tasques de coordinació turística, segons l'establert en l'acord de Junta de Govern
+
+2021
+
+334
+
+22799
+
+F/2021/208
+
+26/02/2021
+
+2/0547
+
+26/02/2021
+
+50,00 €
+
+B55266357
+
+PARRUFU S.L.
+
+Premi guanyador concurs de pessebres
+
+2021
+
+334
+
+47901
+
+F/2021/2080
+
+15/10/2021
+
+A 7367868
+
+01/10/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia setembre 2021
+
+2021
+
+920
+
+2229901
+
+F/2021/2081
+
+15/10/2021
+
+Reb- 1001333076
+
+15/10/2021
+
+857,53 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança del 04/10/2021 al 13/08/2022
+
+2021
+
+920
+
+224
+
+F/2021/2082
+
+16/10/2021
+
+082035370108 0577 PLR108N0080666
+
+13/10/2021
+
+16,45 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/05/2021 al 11/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2083
+
+16/10/2021
+
+082035370448 0562 PLR101N0381308
+
+14/10/2021
+
+14,03 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2084
+
+16/10/2021
+
+082035370184 0596 PLR101N0381307
+
+14/10/2021
+
+54,57 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ravalet del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2085
+
+16/10/2021
+
+082035897990 0495 PLR101N0382276
+
+14/10/2021
+
+65,09 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça de la Vila del 05/09/2021 al 10/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2086
+
+16/10/2021
+
+082035898050 0476 PLR101N0381739
+
+14/10/2021
+
+221,66 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. P. I. Les Pinedes del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2087
+
+16/10/2021
+
+CBK21 019329790
+
+15/10/2021
+
+4,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2088
+
+17/10/2021
+
+082035898177 0478 PMR101N0355450
+
+14/10/2021
+
+830,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2089
+
+17/10/2021
+
+082035898810 0518 PMR101N0355451
+
+14/10/2021
+
+185,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/209
+
+26/02/2021
+
+4G 21020
+
+26/02/2021
+
+393,02 €
+
+B17444746
+
+SERVICOM GIRONA 95 INSTAL.I MAQ.SLU
+
+Lloguer grup electrògen cavalcada Reis 2021
+
+2021
+
+334
+
+47901
+
+F/2021/2090
+
+17/10/2021
+
+082035898314 0503 PMR101N0357015
+
+14/10/2021
+
+13,17 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 31/08/2021 al 01/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2091
+
+17/10/2021
+
+082035898542 0463 PMR101N0357016
+
+14/10/2021
+
+150,05 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Poeta Ruyra del 31/08/2021 al 01/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2092
+
+17/10/2021
+
+082035371188 0561 PNR101N0268940
+
+14/10/2021
+
+84,17 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Carretera C-35 del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2093
+
+17/10/2021
+
+082035371116 0483 PNR101N0270272
+
+14/10/2021
+
+30,37 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Sua del 07/09/2021 al 11/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2094
+
+17/10/2021
+
+2120
+
+17/10/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+En concepte d'honoraris per la Consultoria i Assistència Tècnica durant el mes d'octubre de 2021
+
+2021
+
+151
+
+2270601
+
+F/2021/2095
+
+18/10/2021
+
+082035370108 0581 PLR108N0081292
+
+15/10/2021
+
+13,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 11/06/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2096
+
+18/10/2021
+
+11
+
+18/10/2021
+
+1.871,65 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Renda Novembre 2021 Local C/ Coronel Estrada, 126 casal d'avis
+
+2021
+
+150
+
+202
+
+F/2021/2097
+
+18/10/2021
+
+2021019732
+
+18/10/2021
+
+3.768,91 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. FORM juliol
+
+2021
+
+1623
+
+46502
+
+F/2021/2098
+
+18/10/2021
+
+21NA 124887
+
+15/10/2021
+
+202,20 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/2099
+
+18/10/2021
+
+21NA 124888
+
+15/10/2021
+
+156,22 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/21
+
+20/02/2021
+
+6
+
+13/01/2021
+
+241,70 €
+
+XAVIER CANALETA CARDONA
+
+Esmorzar Reis
+
+2021
+
+334
+
+47901
+
+F/2021/210
+
+27/02/2021
+
+CBK21 003037310
+
+26/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2100
+
+18/10/2021
+
+2021- 34
+
+30/09/2021
+
+3.267,00 €
+
+B55028393
+
+CORSUNSKY
+
+Assessorament jurídic en la delegació de competències dels òrgans col·legiats mes d'agost i setembre
+
+2021
+
+920
+
+2279904
+
+F/2021/2101
+
+18/10/2021
+
+201198
+
+18/10/2021
+
+513,04 €
+
+B62361381
+
+IMPREX CATALAN
+
+Plafons exposició Rossendo
+
+2021
+
+338
+
+22609
+
+F/2021/2102
+
+18/10/2021
+
+2109242
+
+15/10/2021
+
+37,81 €
+
+A17045568
+
+Industrial GINES, S.A.U.
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2103
+
+18/10/2021
+
+2109586
+
+15/10/2021
+
+822,73 €
+
+A17045568
+
+Industrial GINES, S.A.U.
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2104
+
+19/10/2021
+
+CBK21 019377726
+
+18/10/2021
+
+5,45 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2105
+
+19/10/2021
+
+BPX1021 3301
+
+15/10/2021
+
+2.722,50 €
+
+B55189450
+
+BLAU PIXEL INTERNET, SL
+
+50% disseny i programació web municipal
+
+2021
+
+920
+
+22002
+
+F/2021/2106
+
+19/10/2021
+
+650
+
+19/10/2021
+
+35.633,96 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei de gestió de residus mes d'agost
+
+F/2021/2107
+
+19/10/2021
+
+A 2146
+
+19/10/2021
+
+4,40 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari per la Policia Local
+
+2021
+
+920
+
+22104
+
+F/2021/2108
+
+19/10/2021
+
+A 2147
+
+19/10/2021
+
+53,55 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari per la Policia Local
+
+2021
+
+920
+
+22104
+
+F/2021/2109
+
+19/10/2021
+
+T/445
+
+19/10/2021
+
+108,03 €
+
+JORDI APARICIO FOTÒGRAF
+
+Arxius digitals foto reportatge Fires i Sant Miquel i altres
+
+2021
+
+338
+
+22609
+
+F/2021/211
+
+27/02/2021
+
+CBK21 003037311
+
+26/02/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2110
+
+19/10/2021
+
+4714
+
+30/09/2021
+
+603,79 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/2111
+
+19/10/2021
+
+A 7086
+
+15/10/2021
+
+47,43 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Vestuari
+
+2021
+
+920
+
+22104
+
+F/2021/2112
+
+19/10/2021
+
+F00463/24
+
+19/10/2021
+
+498,87 €
+
+ESTHER SIRVENT CARBONELL
+
+Assessorament extern juridic
+
+2021
+
+920
+
+2279904
+
+F/2021/2113
+
+19/10/2021
+
+F00463/25
+
+19/10/2021
+
+350,90 €
+
+ESTHER SIRVENT CARBONELL
+
+Assessorament extern juridic
+
+2021
+
+920
+
+2279904
+
+F/2021/2114
+
+20/10/2021
+
+E20214919
+
+20/09/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió Ple ordinari del dia 20/09/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/2115
+
+20/10/2021
+
+1 210537
+
+20/10/2021
+
+3.474,73 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Instal·lació bandes reductores de velocitat al carrer Major
+
+2021
+
+1532
+
+210
+
+F/2021/2116
+
+20/10/2021
+
+12
+
+20/10/2021
+
+550,00 €
+
+J55186100
+
+CARNISSERIA LLACH, SC
+
+Lot de secallona + botifarra blanca festa dels avis
+
+2021
+
+231
+
+47901
+
+F/2021/2117
+
+20/10/2021
+
+1100881873
+
+11/10/2021
+
+295,00 €
+
+B61475257
+
+LA VANGUARDIA
+
+Subscripció de la Vanguardia 3r trimestre
+
+2021
+
+920
+
+22001
+
+F/2021/2118
+
+20/10/2021
+
+FRAE105
+
+20/10/2021
+
+1.309,28 €
+
+JORDI NEBOT SERRA (SER.INTEGRAL FESTES,-
+
+Lloguer d'un escenari per la festa de la gent gran
+
+2021
+
+231
+
+47901
+
+F/2021/2119
+
+20/10/2021
+
+98
+
+20/10/2021
+
+1.331,00 €
+
+ERIC CORBELLA VIZCARRA
+
+Espectacle infantil Ludus de la companyia Jordi del Rio, per la festa major
+
+2021
+
+338
+
+47901
+
+F/2021/212
+
+27/02/2021
+
+82
+
+27/02/2021
+
+871,81 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió del Punt d'Informació de la Gent Gran i Cuidadors mes de febrer
+
+2021
+
+231
+
+2279901
+
+F/2021/2120
+
+21/10/2021
+
+082036104439 0407 PMR101N0362013
+
+18/10/2021
+
+279,24 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt càrrega vehicles elèctrics del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2121
+
+21/10/2021
+
+2021019996
+
+21/10/2021
+
+776,12 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació serveis extraordinaris recollida animals 3r trimestre 2021
+
+2021
+
+231
+
+46506
+
+F/2021/2122
+
+21/10/2021
+
+FRAE92
+
+19/07/2021
+
+459,55 €
+
+JORDI NEBOT SERRA (SER.INTEGRAL FESTES,-
+
+Subministrament material per la festa major
+
+2021
+
+338
+
+47901
+
+F/2021/2123
+
+21/10/2021
+
+33
+
+01/10/2021
+
+363,00 €
+
+Edgard Massot Casademont
+
+Activitat lúdica ""Let's play"" 4h amb dos monitors per explicar, ensenyar els jocs i ludoteca ajustada a les edats
+
+2021
+
+338
+
+22609
+
+F/2021/2124
+
+21/10/2021
+
+2021//212666
+
+14/10/2021
+
+508,07 €
+
+B62175575
+
+SERVEIS VIALS DEL VALLÈS, SLU
+
+Senyal d'acer galvanitzat, rectangular
+
+2021
+
+1532
+
+210
+
+F/2021/2125
+
+21/10/2021
+
+A 220
+
+15/10/2021
+
+11.718,92 €
+
+B59798280
+
+MANRESA I FILLS, SL
+
+1ª Certificació / Espai públic a Avda. Fortalesa, carrer Núria i carrer Turó de l'Home
+
+2021
+
+1522
+
+61902
+
+F/2021/2126
+
+21/10/2021
+
+A262021
+
+13/10/2021
+
+1.400,00 €
+
+G61562716
+
+ASSOCIACIÓ CULTURAL CORAL ELS PIRATES
+
+Concert d'Havarneres i cançó de tevernera 27 de setembre
+
+2021
+
+338
+
+22609
+
+F/2021/2127
+
+21/10/2021
+
+16
+
+16/10/2021
+
+605,00 €
+
+B17747072
+
+AGRO BREDA SL - CAN TUSELL
+
+Obsequis homenatge tercera edat
+
+2021
+
+231
+
+47901
+
+F/2021/2128
+
+22/10/2021
+
+082035370429 0372 PLR101N0391907
+
+19/10/2021
+
+41,26 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Semàfor del 14/08/2021 al 12/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2129
+
+22/10/2021
+
+082035370389 0387 PLR101N0392138
+
+19/10/2021
+
+143,55 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pistes petanca del 14/08/2021 al 15/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/213
+
+27/02/2021
+
+73
+
+27/02/2021
+
+42,45 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica sala Serafí Pitarra mes de febrer
+
+2021
+
+338
+
+22799
+
+F/2021/2130
+
+22/10/2021
+
+082035898595 0594 PMR101N0364870
+
+19/10/2021
+
+206,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Casal dels avis del 10/09/2021 al 22/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2132
+
+22/10/2021
+
+1709
+
+22/10/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de premsa i comunicació. Mes d'octubre.
+
+2021
+
+920
+
+2279903
+
+F/2021/2133
+
+22/10/2021
+
+667
+
+22/10/2021
+
+1.847,85 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Recollida de dues barques amb rebuig (neteja viària)
+
+2021
+
+1621
+
+46501
+
+F/2021/2134
+
+22/10/2021
+
+2021020083
+
+22/10/2021
+
+114,24 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota transport adaptat juliol
+
+2021
+
+231
+
+46508
+
+F/2021/2135
+
+22/10/2021
+
+F F/2021/31129
+
+20/10/2021
+
+476,00 €
+
+B66485343
+
+EL PERIODICO DE CATALUNYA
+
+Renovació subscripció 24/06/2
+
+2021
+
+920
+
+22001
+
+F/2021/2136
+
+25/10/2021
+
+082035370296 0372 PLR101N0395767
+
+21/10/2021
+
+130,34 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Nau C/ Pompeu Fabra del 17/08/2021 al 17/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2137
+
+25/10/2021
+
+082035898099 0442 PLR101N0396220
+
+22/10/2021
+
+183,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. P.I. Les Pinedes del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2138
+
+25/10/2021
+
+364/21
+
+30/09/2021
+
+1.080,00 €
+
+B17834979
+
+SERVIMED ASSISTANCE S.L
+
+Ambulancia de Suport Vital Basic amb dotació de 2 Tècnics per la Fira de Sant Miquel d'Hostalric
+
+2021
+
+338
+
+22609
+
+F/2021/2139
+
+25/10/2021
+
+S21 1699
+
+22/10/2021
+
+163,35 €
+
+B60183878
+
+EQUIPDRAULIC, SL
+
+Reparació grua KGR sobre camió NISSAN amb matricula 1168 GJR
+
+2021
+
+920
+
+214
+
+F/2021/214
+
+01/03/2021
+
+06/21
+
+01/03/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de març
+
+2021
+
+150
+
+202
+
+F/2021/2140
+
+25/10/2021
+
+950
+
+30/09/2021
+
+189,57 €
+
+B17877887
+
+VENDA I REPARACIÓ MOTONOU, SL
+
+Garrafa oli anova 2t 5l 02/08/21 Comandament starter, Brida tub, Joc cablejat
+
+2021
+
+1522
+
+21301
+
+F/2021/2141
+
+25/10/2021
+
+2021 593
+
+25/10/2021
+
+779,65 €
+
+B62400262
+
+MODI, SL
+
+Serveis per la reparació de les connexions de fibra òptica a la zona esportiva municipal
+
+2021
+
+1522
+
+212
+
+F/2021/2142
+
+25/10/2021
+
+31/21
+
+24/10/2021
+
+900,00 €
+
+G63052906
+
+COBLA PREMIÀ
+
+Audició de sardanes
+
+2021
+
+338
+
+22609
+
+F/2021/2143
+
+25/10/2021
+
+A 1643
+
+25/10/2021
+
+1.652,34 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació del vehicle de la Policia Local, Dacia Duster matrícula 7899 KFM
+
+2021
+
+920
+
+214
+
+F/2021/2144
+
+25/10/2021
+
+A 1647
+
+25/10/2021
+
+36,30 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparar averies centralitzat portes dacia duster 4445 JHJ
+
+2021
+
+920
+
+214
+
+F/2021/2145
+
+25/10/2021
+
+1 169
+
+25/10/2021
+
+1.028,50 €
+
+B64984420
+
+NOTIDIG, SL
+
+50% servei càrrega contingut a la nova web
+
+2021
+
+920
+
+22002
+
+F/2021/2146
+
+25/10/2021
+
+2021020227
+
+25/10/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratius Benestar Social mes de setembre
+
+2021
+
+231
+
+46510
+
+F/2021/2147
+
+25/10/2021
+
+FVE210073
+
+25/10/2021
+
+11.659,37 €
+
+G17761685
+
+FUNDACIÓ EMYS
+
+Projecte de conservació i restauració de les basses de Les Pinedes
+
+2021
+
+1522
+
+61909
+
+F/2021/2148
+
+25/10/2021
+
+34223
+
+25/10/2021
+
+704,98 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores Ajuntament
+
+2021
+
+920
+
+22000
+
+F/2021/2149
+
+25/10/2021
+
+2021//212770
+
+25/10/2021
+
+477,35 €
+
+B62175575
+
+SERVEIS VIALS DEL VALLÈS, SLU
+
+Senyal d'alumini, circular reflectant color natural
+
+2021
+
+1532
+
+210
+
+F/2021/2150
+
+26/10/2021
+
+2021/223
+
+22/10/2021
+
+226,88 €
+
+A17031246
+
+PATRONAT DE TURISME COSTA BRAVA
+
+Quota 2021 club costa Brava Girona
+
+2021
+
+334
+
+2210502
+
+F/2021/2151
+
+26/10/2021
+
+2021020177
+
+26/10/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes de setembre
+
+2021
+
+231
+
+46501
+
+F/2021/2152
+
+26/10/2021
+
+2021020126
+
+26/10/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes de setembre
+
+2021
+
+231
+
+46502
+
+F/2021/2153
+
+26/10/2021
+
+A 7274
+
+22/10/2021
+
+103,33 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/2154
+
+26/10/2021
+
+A2006380 3
+
+30/09/2021
+
+350,00 €
+
+Jose Carlos Fernandez Aldeguer
+
+Llaminadures
+
+2021
+
+920
+
+2269905
+
+F/2021/2155
+
+26/10/2021
+
+RI 21095454
+
+15/10/2021
+
+123,68 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes d'aigua per la brigada
+
+2021
+
+920
+
+22101
+
+F/2021/2156
+
+26/10/2021
+
+RI 21095453
+
+15/10/2021
+
+85,27 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes d'aigua per l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/2157
+
+27/10/2021
+
+2021020146
+
+25/10/2021
+
+1.887,30 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes de juny
+
+2021
+
+231
+
+46505
+
+F/2021/2158
+
+27/10/2021
+
+FV2153861
+
+20/10/2021
+
+177,87 €
+
+A43501352
+
+T.Q.TECNOL, SA
+
+Material manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2159
+
+27/10/2021
+
+65524696
+
+26/10/2021
+
+202,63 €
+
+B82080177
+
+RICOH España S.L.U.
+
+Cartutxos per la impresora del jutjat
+
+2021
+
+920
+
+22000
+
+F/2021/2160
+
+28/10/2021
+
+082035898099 0457 PLR101N0397425
+
+25/10/2021
+
+125,97 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. P.I. Les Pinedes del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2161
+
+28/10/2021
+
+082035898217 0459 PMR101N0372921
+
+26/10/2021
+
+706,76 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Camp de futbol del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2162
+
+28/10/2021
+
+082035898407 0459 P6Z101Y0011867
+
+26/10/2021
+
+152,02 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2163
+
+28/10/2021
+
+2021020364
+
+25/10/2021
+
+21,76 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota transport adaptat mes d'agost
+
+2021
+
+231
+
+46508
+
+F/2021/2164
+
+28/10/2021
+
+NA 10
+
+25/10/2021
+
+849,42 €
+
+B55299994
+
+ALCA SERVIAUDIT
+
+Execució encàrrec de referència a capçalera
+
+2021
+
+920
+
+2279905
+
+F/2021/2165
+
+28/10/2021
+
+A 1676
+
+28/10/2021
+
+1,88 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Bombeta per mercedes sprinter 6121BDP
+
+2021
+
+920
+
+214
+
+F/2021/2166
+
+29/10/2021
+
+22060
+
+27/10/2021
+
+127,05 €
+
+A08478067
+
+GRAFICAS ARCO, SA
+
+Impressió carnet PVC de 0,7 mic. , color 2 cares per la policia
+
+2021
+
+920
+
+2269905
+
+F/2021/2167
+
+29/10/2021
+
+A/210610
+
+28/10/2021
+
+792,51 €
+
+B55309082
+
+GIROVERD CÉSPED ARTIFICIAL SL
+
+Subministrament i isntal·lació de gespa artificial a l'entrada de la zona esportiva municipal
+
+2021
+
+1522
+
+212
+
+F/2021/2168
+
+29/10/2021
+
+958
+
+29/10/2021
+
+232,44 €
+
+JOAN BIGAS VIDAL
+
+Premis literaris biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/2169
+
+29/10/2021
+
+959
+
+29/10/2021
+
+7,46 €
+
+JOAN BIGAS VIDAL
+
+Subvenció llibres de text
+
+2021
+
+231
+
+48001
+
+F/2021/2170
+
+29/10/2021
+
+964
+
+29/10/2021
+
+27,00 €
+
+JOAN BIGAS VIDAL
+
+Tinta pel casal dels avis
+
+2021
+
+920
+
+22000
+
+F/2021/2171
+
+29/10/2021
+
+965
+
+29/10/2021
+
+20,35 €
+
+JOAN BIGAS VIDAL
+
+Copia claus i enquadernació
+
+2021
+
+1522
+
+212
+
+F/2021/2172
+
+29/10/2021
+
+966
+
+29/10/2021
+
+496,15 €
+
+JOAN BIGAS VIDAL
+
+Material per la Policia Local, Oficina de Turisme
+
+2021
+
+920
+
+22000
+
+F/2021/2173
+
+29/10/2021
+
+2021020496
+
+28/10/2021
+
+4.000,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació projecte tècnics compartits de joventut any 2021
+
+2021
+
+231
+
+46519
+
+F/2021/2174
+
+29/10/2021
+
+223/21
+
+29/10/2021
+
+444,00 €
+
+B40572513
+
+BETECH INVESTIGACION Y DESARROLLO SL
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/2175
+
+29/10/2021
+
+A- 21103
+
+30/06/2021
+
+1.998,90 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Subministrament components informàtics
+
+2021
+
+920
+
+641
+
+F/2021/2176
+
+29/10/2021
+
+A- 21102
+
+30/06/2021
+
+914,77 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Instal·lació wifi
+
+2021
+
+920
+
+641
+
+F/2021/2177
+
+29/10/2021
+
+A- 21101
+
+30/06/2021
+
+1.788,23 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Switxs, impressora Domus
+
+2021
+
+920
+
+641
+
+F/2021/2178
+
+29/10/2021
+
+T21C05256
+
+29/10/2021
+
+85,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirurgia OVH gata
+
+2021
+
+311
+
+22700
+
+F/2021/2179
+
+29/10/2021
+
+21 52
+
+29/10/2021
+
+550,00 €
+
+JOAN MARTÍ ROSSELL
+
+Lots embutits
+
+2021
+
+231
+
+47901
+
+F/2021/2180
+
+29/10/2021
+
+M-202109-000 300
+
+29/10/2021
+
+1.089,00 €
+
+B66818931
+
+BEECUBU, SL
+
+Ampliació de pressupost manteniment mostrarium 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/2181
+
+29/10/2021
+
+28-2021
+
+22/10/2021
+
+220,00 €
+
+LAURA RUBIO I TUGAS
+
+Contes i dites de tardor
+
+2021
+
+3321
+
+47901
+
+F/2021/2182
+
+30/10/2021
+
+082035898407 0478 PMR101N0375100
+
+27/10/2021
+
+135,69 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2183
+
+30/10/2021
+
+082035898099 0461 P5Z101Y0006330
+
+27/10/2021
+
+256,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. P. I. Les Pinedes del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2184
+
+30/10/2021
+
+082035898255 0478 PMR108N0065295
+
+27/10/2021
+
+766,66 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Poliesportiu del 30/04/2021 al 31/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2185
+
+30/10/2021
+
+CBK21 019724488
+
+29/10/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2186
+
+31/10/2021
+
+788
+
+31/10/2021
+
+9.985,53 €
+
+DAVID ALBURNÀ I MARCO (MAD)
+
+Instal·lació de sistema d'audio i vídeo sala de plens
+
+2021
+
+1522
+
+212
+
+F/2021/2187
+
+01/11/2021
+
+Factura 1486
+
+01/11/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG. Quota mensual
+
+2021
+
+920
+
+2279902
+
+F/2021/2188
+
+01/11/2021
+
+20
+
+01/11/2021
+
+210,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de Batucada HOSTALRIC Octubre
+
+2021
+
+334
+
+47902
+
+F/2021/2189
+
+01/11/2021
+
+2021-109
+
+01/11/2021
+
+50,00 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i cordinació projecte gat mes d'octubre
+
+2021
+
+311
+
+22700
+
+F/2021/2190
+
+02/11/2021
+
+CBK21 020741452
+
+01/11/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2191
+
+02/11/2021
+
+Reb- 1001334934
+
+01/11/2021
+
+101,82 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Mutua d'asegurançes generals, accidents voluntariat per la gent gran
+
+2021
+
+920
+
+214
+
+F/2021/2192
+
+02/11/2021
+
+A603935
+
+02/11/2021
+
+544,50 €
+
+F17678640
+
+MÚSICS DE CATALUNYA SCCL
+
+Música al cementiri 1 de novembre 2021
+
+2021
+
+334
+
+47901
+
+F/2021/2193
+
+02/11/2021
+
+21017
+
+28/10/2021
+
+56,00 €
+
+DAVID SANCHEZ DANIEL
+
+Servei de taxi a la familia Ndiaye
+
+2021
+
+231
+
+48001
+
+F/2021/2194
+
+02/11/2021
+
+400532
+
+08/02/2021
+
+486,99 €
+
+B73296063
+
+SERHUMAN GESTION Y SERVICIOS, SL
+
+Paper fotocopiadora
+
+2021
+
+920
+
+22000
+
+F/2021/2195
+
+02/11/2021
+
+39/21
+
+02/11/2021
+
+563,86 €
+
+MIREIA GURDO CALLIS
+
+Taula reunions de 120 diàmetre amb sobre melamina de 19mm i peu central
+
+2021
+
+920
+
+22000
+
+F/2021/2196
+
+02/11/2021
+
+F1- 202101115
+
+31/10/2021
+
+114,05 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Material manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2197
+
+02/11/2021
+
+23/21
+
+02/11/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de desembre
+
+2021
+
+150
+
+202
+
+F/2021/2198
+
+02/11/2021
+
+VEN21 000105
+
+31/10/2021
+
+426,96 €
+
+B17455015
+
+AGROBOTIGA EL MAGATZEM SL .
+
+Castanyes i moniatos
+
+2021
+
+334
+
+47901
+
+F/2021/2199
+
+02/11/2021
+
+A2460
+
+02/11/2021
+
+167,90 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Edificis, equipaments i altres construccions mes d'octubre
+
+2021
+
+1522
+
+212
+
+F/2021/2200
+
+02/11/2021
+
+A2461
+
+02/11/2021
+
+131,49 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Despeses manteniment espai públic mes d'octubre
+
+2021
+
+1532
+
+210
+
+F/2021/2201
+
+02/11/2021
+
+1367
+
+31/10/2021
+
+40,64 €
+
+B55161491
+
+JEL AUTORECAMBIOS, SL
+
+Manteniment de vehicles
+
+2021
+
+920
+
+214
+
+F/2021/2202
+
+02/11/2021
+
+A 1698
+
+02/11/2021
+
+446,20 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació i manteniment Nissan Cabstar 1168GJR
+
+2021
+
+920
+
+214
+
+F/2021/2203
+
+02/11/2021
+
+A2462
+
+02/11/2021
+
+94,86 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Mobiliari
+
+2021
+
+171
+
+215
+
+F/2021/2205
+
+02/11/2021
+
+A2486
+
+02/11/2021
+
+27,38 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Maquinària per la brigada de serveis mes d'octubre
+
+2021
+
+1522
+
+21302
+
+F/2021/2206
+
+02/11/2021
+
+A2472
+
+02/11/2021
+
+12,15 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Compres material pel servei d'aigua mes d'octubre
+
+2021
+
+161
+
+213
+
+F/2021/2207
+
+02/11/2021
+
+A21546
+
+31/10/2021
+
+346,30 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Gestió energètica venda tèrmica de la caldera de biomassa dela zona esportiva
+
+2021
+
+920
+
+22102
+
+F/2021/2208
+
+02/11/2021
+
+A 210144
+
+30/10/2021
+
+689,70 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Despeses via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2209
+
+02/11/2021
+
+A 12
+
+01/11/2021
+
+635,25 €
+
+B67161885
+
+ECOAHORROCARBURANTES, SL
+
+Tiones d'obsequi per la campanya de reactivació del comerç local
+
+2021
+
+334
+
+2210503
+
+F/2021/2210
+
+03/11/2021
+
+2021 91
+
+30/10/2021
+
+3.388,00 €
+
+B17123506
+
+ENIGEST
+
+Redacció informe patologies derivades d'un possible assentament diferencial a l'edifici de servei de la ZEM
+
+2021
+
+920
+
+2279904
+
+F/2021/2211
+
+03/11/2021
+
+2020-00012
+
+22/10/2021
+
+517,88 €
+
+CÈLIA SALVANYÀ MONTPLET
+
+Coordinació de seguretat i salut de la primera fase del projecte d'execució de la plaça de l'escola
+
+2021
+
+1522
+
+61903
+
+F/2021/2212
+
+03/11/2021
+
+21020
+
+31/10/2021
+
+200,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP Hostalric 2021 (Taller de Memòria) Gestionat pel PIGGiC
+
+2021
+
+231
+
+2279902
+
+F/2021/2213
+
+03/11/2021
+
+2021020634
+
+03/11/2021
+
+7.572,35 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T9 GT i gestió multes mes de setembre
+
+2021
+
+920
+
+46501
+
+F/2021/2214
+
+03/11/2021
+
+27
+
+29/10/2021
+
+44,00 €
+
+EULÀLIA PARERA
+
+Rams Homenatge la vellesa
+
+2021
+
+231
+
+47901
+
+F/2021/2215
+
+03/11/2021
+
+A/20210012069
+
+03/11/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Publicació anunci taxa normal 21.300.052 - ANUNCI sobre l'aprovació de diverses bases específiques
+
+2021
+
+920
+
+22001
+
+F/2021/2216
+
+03/11/2021
+
+A 450706
+
+30/10/2021
+
+903,87 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2217
+
+03/11/2021
+
+003/21
+
+02/11/2021
+
+254,10 €
+
+ANTÒNIA GONZALEZ MADRENY
+
+Visites guiades Antonia Gonzalez Madreny
+
+2021
+
+920
+
+2269904
+
+F/2021/2218
+
+03/11/2021
+
+4003255446
+
+31/10/2021
+
+490,21 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei de correus postal mes d'octubre
+
+2021
+
+920
+
+2229901
+
+F/2021/2219
+
+04/11/2021
+
+082035898595 0600 PMR101N0379174
+
+02/11/2021
+
+554,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Casal dels avis del 22/09/2021 al 28/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2220
+
+04/11/2021
+
+122
+
+04/11/2021
+
+544,50 €
+
+B67464909
+
+MIRALDA ESPAIS I SERVEIS, SL
+
+Manteniment parcs infantils Octubre
+
+2021
+
+1522
+
+212
+
+F/2021/2221
+
+04/11/2021
+
+202100592
+
+31/10/2021
+
+646,48 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Subministre de material, Fabricar orella anclatge valla, Reparar llums nadal i Reparar porta brigada
+
+F/2021/2222
+
+04/11/2021
+
+FN21-01294
+
+31/10/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei de gestoria Nòmines
+
+2021
+
+920
+
+2279901
+
+F/2021/2223
+
+04/11/2021
+
+20210155
+
+04/11/2021
+
+181,50 €
+
+EVA BAUTISTA TORREMILANS
+
+Manteniment SEM Novembre
+
+2021
+
+334
+
+2210502
+
+F/2021/2224
+
+04/11/2021
+
+A 7587
+
+29/10/2021
+
+164,37 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2225
+
+04/11/2021
+
+1210417
+
+04/11/2021
+
+36.349,14 €
+
+A17033473
+
+SALVADOR SERRA SA.
+
+Contracte d'obres consolidació talussos i reconstrucció del C/ Bonaventura Codina
+
+2021
+
+1522
+
+61912
+
+F/2021/2226
+
+04/11/2021
+
+FFIS21-00826
+
+31/10/2021
+
+66,55 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Model 115 Retencions lloguers (31/10/21)
+
+2021
+
+920
+
+2279901
+
+F/2021/2227
+
+05/11/2021
+
+A 7593
+
+29/10/2021
+
+275,88 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material pel manteniment de la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2228
+
+05/11/2021
+
+A 7367966
+
+25/10/2021
+
+594,73 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum tefonia del 18/09/2021 al 17/10/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/2229
+
+05/11/2021
+
+B 2421844
+
+01/11/2021
+
+840,99 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes d'octubre
+
+2021
+
+920
+
+2229901
+
+F/2021/2230
+
+05/11/2021
+
+1/69
+
+31/10/2021
+
+353,93 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2231
+
+05/11/2021
+
+1/70
+
+31/10/2021
+
+1.185,80 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Arranjaments diversos de la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2232
+
+05/11/2021
+
+1 210517
+
+05/11/2021
+
+649,29 €
+
+B55135644
+
+ELECTRÒNICA GIRONA 2012, SL
+
+Adquisició d'un dispositiu GPS posicionador
+
+2021
+
+920
+
+214
+
+F/2021/2233
+
+05/11/2021
+
+4976
+
+15/10/2021
+
+306,13 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Grapadora i grapes
+
+2021
+
+1522
+
+212
+
+F/2021/2234
+
+05/11/2021
+
+5231
+
+31/10/2021
+
+145,20 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Material manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2235
+
+05/11/2021
+
+5232
+
+31/10/2021
+
+544,50 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/2236
+
+05/11/2021
+
+99
+
+05/11/2021
+
+121,00 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica sala Serafi Pitarra
+
+2021
+
+338
+
+22799
+
+F/2021/2237
+
+06/11/2021
+
+082035898255 0482 PMR108N0067174
+
+03/11/2021
+
+714,42 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Poliesportiu del 31/05/2021 al 30/06/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2238
+
+06/11/2021
+
+CBK21 021072382
+
+05/11/2021
+
+4,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2239
+
+07/11/2021
+
+082035370165 0353 PLR101N0417573
+
+04/11/2021
+
+496,60 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Germans Valls del 31/08/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/224
+
+01/03/2021
+
+2020025218
+
+30/12/2020
+
+1.458,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació SIAD atenció a les dones 2n semestre 2020
+
+2021
+
+231
+
+46511
+
+F/2021/2240
+
+07/11/2021
+
+082035898031 0476 PLR108N0085745
+
+04/11/2021
+
+100,72 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Josep Forner del 30/06/2021 al 22/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2241
+
+07/11/2021
+
+082035898255 0497 PMR101N0383852
+
+04/11/2021
+
+1.076,59 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Poliesportiu del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2242
+
+07/11/2021
+
+082035898831 0463 PMR101N0384909
+
+04/11/2021
+
+453,37 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Llensa del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2243
+
+07/11/2021
+
+082035898177 0482 PMR101N0384907
+
+04/11/2021
+
+676,46 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2244
+
+07/11/2021
+
+082035898810 0522 PMR101N0384908
+
+04/11/2021
+
+189,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Girona del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2245
+
+07/11/2021
+
+082035898314 0518 PMR101N0387178
+
+04/11/2021
+
+11,70 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 01/10/2021 al 01/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2246
+
+07/11/2021
+
+082035898542 0478 PMR101N0387179
+
+04/11/2021
+
+147,46 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Poeta Ruyra del 01/10/2021 al 01/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2247
+
+07/11/2021
+
+082035898139 0459 PMR108N0067595
+
+04/11/2021
+
+102,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Montnegre del 30/06/2021 al 22/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2248
+
+07/11/2021
+
+082035371188 0576 PNR101N0291177
+
+04/11/2021
+
+138,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Carretera C-35 del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2249
+
+07/11/2021
+
+082035370184 0602 PLR101N0414923
+
+04/11/2021
+
+52,45 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ravalet del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/225
+
+01/03/2021
+
+2021001174
+
+02/02/2021
+
+1.550,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes de desembre
+
+2021
+
+231
+
+46501
+
+F/2021/2250
+
+07/11/2021
+
+082035370448 0577 PLR101N0414924
+
+04/11/2021
+
+11,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Via Romana del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2251
+
+07/11/2021
+
+082035898050 0480 PLR101N0415482
+
+04/11/2021
+
+220,76 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. P.I. Les Pinedes del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2252
+
+07/11/2021
+
+A19/27
+
+07/11/2021
+
+280,00 €
+
+Dolors Cabrera Soriano
+
+Club de lectura
+
+2021
+
+3321
+
+47901
+
+F/2021/2253
+
+07/11/2021
+
+2100903
+
+06/11/2021
+
+504,21 €
+
+B17571266
+
+ARTS GRAFIQUES. CASSA SL
+
+Sobres per cartes de correus postal
+
+2021
+
+920
+
+22000
+
+F/2021/2254
+
+07/11/2021
+
+A 21002
+
+31/01/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica mes de gener
+
+2021
+
+920
+
+2279902
+
+F/2021/2255
+
+07/11/2021
+
+A 21021
+
+31/01/2021
+
+453,60 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Rack oficines
+
+2021
+
+920
+
+22002
+
+F/2021/2256
+
+07/11/2021
+
+A 21067
+
+31/05/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica mes de febrer
+
+2021
+
+920
+
+2279902
+
+F/2021/2257
+
+07/11/2021
+
+A 21068
+
+31/05/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica mes de març
+
+2021
+
+920
+
+2279902
+
+F/2021/2258
+
+07/11/2021
+
+A 21069
+
+31/05/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica mes d'abril
+
+2021
+
+920
+
+2279902
+
+F/2021/2259
+
+07/11/2021
+
+A 21070
+
+31/05/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica mes de maig
+
+2021
+
+920
+
+2279902
+
+F/2021/226
+
+01/03/2021
+
+2021001039
+
+02/02/2021
+
+359,22 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratius Benestar Social mes de desembre
+
+2021
+
+231
+
+46510
+
+F/2021/2260
+
+07/11/2021
+
+A- 20334
+
+31/12/2020
+
+254,10 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Material informàtic
+
+2021
+
+920
+
+22002
+
+F/2021/2261
+
+08/11/2021
+
+082035370049 0353 PLR101N0425076
+
+05/11/2021
+
+15,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Ignasi Sagnier del 31/08/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2262
+
+08/11/2021
+
+082035898255 0503 PMR101N0388663
+
+05/11/2021
+
+899,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Poliesportiu del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2263
+
+08/11/2021
+
+082035898407 0482 PMR101N0390324
+
+05/11/2021
+
+130,57 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2264
+
+08/11/2021
+
+082035898352 0503 PMR101N0390323
+
+05/11/2021
+
+193,03 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2265
+
+08/11/2021
+
+082035898747 0486 PMR101N0390325
+
+05/11/2021
+
+1.051,11 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou vell del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2266
+
+08/11/2021
+
+082036104439 0411 PMR101N0392103
+
+05/11/2021
+
+217,46 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt de càrrega vehicles elèctrics del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2267
+
+08/11/2021
+
+45
+
+08/11/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes de novembre de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n.
+
+2021
+
+150
+
+202
+
+F/2021/2268
+
+08/11/2021
+
+2021020541
+
+08/11/2021
+
+3.500,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació servei dinamització empresarial any 2021
+
+2021
+
+231
+
+46517
+
+F/2021/2269
+
+08/11/2021
+
+1/66
+
+21/10/2021
+
+2.637,80 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Neteja de camins per la cursa de mushing
+
+2021
+
+341
+
+47901
+
+F/2021/227
+
+01/03/2021
+
+2021001065
+
+02/02/2021
+
+1.038,31 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes de desembre
+
+2021
+
+231
+
+46502
+
+F/2021/2270
+
+08/11/2021
+
+A2469
+
+02/11/2021
+
+896,44 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja mes d'octubre
+
+2021
+
+920
+
+22110
+
+F/2021/2271
+
+08/11/2021
+
+2021021078
+
+08/11/2021
+
+111,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes de setembre
+
+2021
+
+231
+
+46503
+
+F/2021/2272
+
+08/11/2021
+
+53140102714498
+
+08/11/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/11/2021 al 16/12/2021
+
+2021
+
+920
+
+206
+
+F/2021/2273
+
+08/11/2021
+
+2/0571
+
+08/11/2021
+
+200,00 €
+
+B55266357
+
+PARRUFU S.L.
+
+Val Regal Gent Gran
+
+2021
+
+231
+
+47901
+
+F/2021/2274
+
+08/11/2021
+
+2/0572
+
+08/11/2021
+
+616,00 €
+
+B55266357
+
+PARRUFU S.L.
+
+Dinar Reis
+
+2021
+
+334
+
+47901
+
+F/2021/2275
+
+08/11/2021
+
+FAV-21300-002227
+
+08/11/2021
+
+1.210,00 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Servei de Rendició de Comptes 2020
+
+2021
+
+920
+
+2279904
+
+F/2021/2276
+
+09/11/2021
+
+A A001255016
+
+31/10/2021
+
+465,93 €
+
+A79707345
+
+SOLRED S.A.
+
+Carburants mes d'octubre
+
+2021
+
+920
+
+22103
+
+F/2021/2277
+
+09/11/2021
+
+CBK21 021135852
+
+08/11/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2278
+
+09/11/2021
+
+CBK21 021135853
+
+08/11/2021
+
+4,72 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2279
+
+09/11/2021
+
+21/10-035
+
+31/10/2021
+
+360,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà de la població d'Hostalric, tots els dimarts , amb un autocar
+
+2021
+
+4412
+
+22799
+
+F/2021/2280
+
+09/11/2021
+
+1103
+
+09/11/2021
+
+140,09 €
+
+B17877887
+
+VENDA I REPARACIÓ MOTONOU, SL
+
+Cablejat, Bobina Fil Nylon Vortex i Ma d'obra desmontar i montar cablejat
+
+2021
+
+1522
+
+21302
+
+F/2021/2281
+
+09/11/2021
+
+A 7368681
+
+01/11/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Telefonia mòbil mes d'octubre
+
+2021
+
+920
+
+2229901
+
+F/2021/2282
+
+09/11/2021
+
+2211217
+
+05/11/2021
+
+113,74 €
+
+B65069122
+
+INSTALPONCE, SL
+
+Revisar el funcionament de 2 unitats de aerotermia kosner
+
+2021
+
+1522
+
+212
+
+F/2021/2283
+
+09/11/2021
+
+A 21071
+
+31/05/2021
+
+1.098,80 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Registre dominis
+
+2021
+
+920
+
+2279902
+
+F/2021/2284
+
+09/11/2021
+
+A 21104
+
+30/06/2021
+
+509,51 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Manteniment software backup dels servidors
+
+2021
+
+920
+
+22002
+
+F/2021/2285
+
+09/11/2021
+
+A 21105
+
+30/06/2021
+
+2.395,80 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Actualització servidor consistori
+
+2021
+
+920
+
+2279902
+
+F/2021/2286
+
+09/11/2021
+
+A 21106
+
+30/06/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica mes de juny
+
+2021
+
+920
+
+2279902
+
+F/2021/2287
+
+09/11/2021
+
+A 21139
+
+31/07/2021
+
+1.297,11 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Subministrament de cinc monitors informàtics
+
+2021
+
+920
+
+641
+
+F/2021/2288
+
+09/11/2021
+
+A 21140
+
+31/07/2021
+
+1.104,73 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Registre dominis
+
+2021
+
+920
+
+2279902
+
+F/2021/2289
+
+09/11/2021
+
+A 21141
+
+31/07/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica mes de juliol
+
+2021
+
+920
+
+2279902
+
+F/2021/2290
+
+09/11/2021
+
+A 21216
+
+31/10/2021
+
+3.324,17 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica agost, setembre i octubre
+
+2021
+
+920
+
+2279902
+
+F/2021/2291
+
+09/11/2021
+
+A 21217
+
+31/10/2021
+
+148,01 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Millores sistema informàtic
+
+2021
+
+920
+
+641
+
+F/2021/2292
+
+09/11/2021
+
+A 21218
+
+31/10/2021
+
+90,75 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Registre domini turismehostlaric.cat
+
+2021
+
+920
+
+2279902
+
+F/2021/2293
+
+09/11/2021
+
+A 21219
+
+31/10/2021
+
+1.024,81 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+3 pantalles oficines 2ª planta i un docking
+
+2021
+
+920
+
+641
+
+F/2021/2294
+
+09/11/2021
+
+102021002995
+
+31/10/2021
+
+1.705,00 €
+
+B60771201
+
+RECUPERACIONS MASNOU, SL
+
+Servei d'acopi i transferència de residus generats durant la recollida municipal de residus mes d'octubre
+
+2021
+
+1621
+
+2279901
+
+F/2021/2295
+
+09/11/2021
+
+210992A00501510
+
+09/11/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Rènting màquina escombradora del 09/10/2021 al 09/11/2021
+
+2021
+
+163
+
+203
+
+F/2021/2296
+
+10/11/2021
+
+221
+
+15/10/2021
+
+2.420,00 €
+
+FRANCISCO RABAT OLIVA
+
+Revisió i Modificació Projecte muralles Hostalric
+
+2021
+
+1522
+
+61903
+
+F/2021/2297
+
+10/11/2021
+
+57/21
+
+08/11/2021
+
+217,80 €
+
+Raúl Martínez Monje
+
+Sessió de contes ""LA REVOLUCIÓ DELS SABORS"" a la Biblioteca Modest Salse i Camarasa el dia 5 de novembre
+
+2021
+
+3321
+
+47901
+
+F/2021/2298
+
+10/11/2021
+
+2100930
+
+31/10/2021
+
+238,98 €
+
+B55255251
+
+ENVIROCAT SERVEIS, SL
+
+Comprovació de la màquina de neteja
+
+2021
+
+1522
+
+212
+
+F/2021/2299
+
+10/11/2021
+
+IFC2111-00423
+
+01/11/2021
+
+897,38 €
+
+B64734528
+
+EXCELENCIA Y GARANTIA PARA LA SALUD
+
+Servei de prevenció de riscos laborals
+
+2021
+
+920
+
+16009
+
+F/2021/23
+
+20/02/2021
+
+2
+
+15/01/2021
+
+1.847,63 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer edifici casal dels avis mes de febrer
+
+2021
+
+150
+
+202
+
+F/2021/230
+
+01/03/2021
+
+2021001295
+
+04/02/2021
+
+1.186,80 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. FORM desembre
+
+2021
+
+1623
+
+46502
+
+F/2021/2300
+
+10/11/2021
+
+A 7705
+
+05/11/2021
+
+145,20 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2301
+
+10/11/2021
+
+2095539
+
+24/10/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes de novembre
+
+2021
+
+920
+
+2229901
+
+F/2021/2302
+
+10/11/2021
+
+A A210339
+
+31/10/2021
+
+145,20 €
+
+LUIS FERNANDEZ PIÑEIRO
+
+Servei de retirada de vehicles
+
+2021
+
+133
+
+22799
+
+F/2021/2303
+
+11/11/2021
+
+082035898099 0476 PLR101N0427450
+
+08/11/2021
+
+462,07 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. P.I. Les Pinedes del 31/08/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2304
+
+11/11/2021
+
+082035898031 0480 PLR101N0425895
+
+08/11/2021
+
+153,65 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Josep Forner del 22/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2305
+
+11/11/2021
+
+082035898576 0478 PMR101N0395787
+
+08/11/2021
+
+377,67 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb Av. Fortalesa del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2306
+
+11/11/2021
+
+082035898139 0463 PMR101N0394939
+
+08/11/2021
+
+168,55 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Montnegre del 22/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2307
+
+11/11/2021
+
+082035898255 0518 PMR101N0395181
+
+08/11/2021
+
+597,22 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Poliesportiu del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2308
+
+11/11/2021
+
+082035806004 0482 PPR101N0127644
+
+08/11/2021
+
+86,39 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Fortalesa del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2309
+
+11/11/2021
+
+082035370108 0596 PLR101N0428721
+
+09/11/2021
+
+22,55 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 30/06/2021 al 31/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/231
+
+01/03/2021
+
+2021001680
+
+08/02/2021
+
+113,95 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes de desembre
+
+2021
+
+231
+
+46503
+
+F/2021/2310
+
+11/11/2021
+
+082035898031 0495 PLR101N0429022
+
+09/11/2021
+
+127,64 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Josep Forner del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2311
+
+11/11/2021
+
+082035898255 0522 PMR101N0398698
+
+09/11/2021
+
+490,35 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Poliesportiu del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2312
+
+11/11/2021
+
+082035898139 0478 PMR101N0398097
+
+09/11/2021
+
+139,55 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Montnegre del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2313
+
+11/11/2021
+
+2021021469
+
+10/11/2021
+
+3.500,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Cofinançament projecte Producte turístic-cultural Vescomtat de Cabrera 2021
+
+2021
+
+231
+
+46513
+
+F/2021/2314
+
+11/11/2021
+
+A604095
+
+10/11/2021
+
+5.082,00 €
+
+F17678640
+
+MÚSICS DE CATALUNYA SCCL
+
+Realització d'un concert amb motiu de la Festa de la Gent Gran
+
+2021
+
+231
+
+47901
+
+F/2021/2315
+
+11/11/2021
+
+A 1758
+
+11/11/2021
+
+112,37 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Manteniment vehicle mercedes sprinter 6121BDP
+
+2021
+
+920
+
+214
+
+F/2021/2316
+
+11/11/2021
+
+2021120094
+
+11/11/2021
+
+1.331,00 €
+
+PERE SERRA IGLESIAS
+
+Treballs de manteniment de rutes
+
+2021
+
+171
+
+2279901
+
+F/2021/2317
+
+11/11/2021
+
+2021120095
+
+11/11/2021
+
+411,40 €
+
+PERE SERRA IGLESIAS
+
+Treballs de desbrossar solar municipal
+
+2021
+
+171
+
+2279902
+
+F/2021/2318
+
+12/11/2021
+
+082035898031 0501 PLR101N0432462
+
+10/11/2021
+
+129,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Josep Forner del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2319
+
+12/11/2021
+
+082035370108 0602 PLR101N0431940
+
+10/11/2021
+
+25,49 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/07/2021 al 31/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/232
+
+01/03/2021
+
+13
+
+10/02/2021
+
+28.749,25 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Serveis de gestió de residus mes de desembre
+
+F/2021/2320
+
+12/11/2021
+
+2010280
+
+12/11/2021
+
+538,45 €
+
+A58653676
+
+FIELDTURF POLIGRAS, SA
+
+Reixetes camp de futbol pel desaigües
+
+2021
+
+1522
+
+61910
+
+F/2021/2321
+
+12/11/2021
+
+13685/2021
+
+19/10/2021
+
+1.542,75 €
+
+B65970741
+
+EMOZIONAT LAND, SL
+
+Adquisició de diverses banderes per les torres del municipi i l'Ajuntament
+
+2021
+
+912
+
+2269903
+
+F/2021/2322
+
+12/11/2021
+
+90
+
+12/11/2021
+
+836,93 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió Punt informació gent gran i cuidadors novembre 2021
+
+2021
+
+231
+
+2279901
+
+F/2021/2323
+
+13/11/2021
+
+CBK21 021313456
+
+12/11/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2324
+
+14/11/2021
+
+2021 210
+
+01/11/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions novembre
+
+2021
+
+920
+
+22001
+
+F/2021/2325
+
+15/11/2021
+
+082035897990 0501 PLR101N0435119
+
+12/11/2021
+
+45,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça de la Vila del 10/10/2021 al 09/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2326
+
+15/11/2021
+
+082035370545 0353 PLR101N0435797
+
+12/11/2021
+
+193,49 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Depuradora del 07/09/2021 al 09/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2327
+
+15/11/2021
+
+082035370108 0617 PLR101N0434312
+
+12/11/2021
+
+25,05 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2328
+
+15/11/2021
+
+082035429229 0336 PMR101N0406098
+
+12/11/2021
+
+51,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 08/09/2021 al 09/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2329
+
+15/11/2021
+
+082035371116 0498 PNR101N0305856
+
+12/11/2021
+
+21,59 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Sua del 11/10/2021 al 07/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/233
+
+01/03/2021
+
+2020026100
+
+12/02/2021
+
+3.281,25 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació programa TiF 2020 - projecte 6 agents cívics
+
+2021
+
+231
+
+46520
+
+F/2021/2330
+
+15/11/2021
+
+086161882681 0861 PMR108N0068578
+
+09/11/2021
+
+396,89 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas Can Llensa del 26/08/2021 al 30/09/2021
+
+2021
+
+920
+
+22102
+
+F/2021/2331
+
+15/11/2021
+
+082035371095 0348 PNR101N0306526
+
+12/11/2021
+
+140,98 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Dependències policia local del 07/09/2021 al 09/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2332
+
+15/11/2021
+
+21011412
+
+08/11/2021
+
+363,00 €
+
+A58768946
+
+APLICLOR WATER SOLUTIONS, SA
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2333
+
+15/11/2021
+
+1 1374
+
+04/11/2021
+
+216,12 €
+
+B86344132
+
+PROVISERV ECOLOGICAL S.L.
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/2334
+
+15/11/2021
+
+30
+
+08/11/2021
+
+1.113,20 €
+
+B17654021
+
+VIÑOLAS MESTRE D'OBRES, SL
+
+Treballs realitzats per tapiar amb mahó les portes i finestres de la casa c/ Carles Rahola, 21
+
+2021
+
+1522
+
+212
+
+F/2021/2335
+
+15/11/2021
+
+29
+
+08/11/2021
+
+1.149,50 €
+
+B17654021
+
+VIÑOLAS MESTRE D'OBRES, SL
+
+Treballs realitzats per tapar les portes i finestres de la casa del c/ Girona, 53
+
+2021
+
+1522
+
+212
+
+F/2021/2336
+
+15/11/2021
+
+91792021 90000000328
+
+15/11/2021
+
+240,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs agent de la policia local
+
+2021
+
+920
+
+16200
+
+F/2021/2337
+
+15/11/2021
+
+91792021 90000000338
+
+15/11/2021
+
+24,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs agent de la policia local
+
+2021
+
+920
+
+16200
+
+F/2021/2338
+
+15/11/2021
+
+2021021976
+
+15/11/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratius Benestar social mes d'octubre
+
+2021
+
+231
+
+46510
+
+F/2021/2339
+
+15/11/2021
+
+A 210147
+
+15/11/2021
+
+1.497,38 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Manteniment via pública
+
+2021
+
+1532
+
+210
+
+F/2021/234
+
+01/03/2021
+
+2020026148
+
+15/02/2021
+
+3.753,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació servei SIS any 2020
+
+2021
+
+231
+
+46520
+
+F/2021/2340
+
+15/11/2021
+
+127438
+
+13/11/2021
+
+178,61 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2341
+
+15/11/2021
+
+T21C05509
+
+15/11/2021
+
+34,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Incineració gat
+
+2021
+
+311
+
+22700
+
+F/2021/2342
+
+15/11/2021
+
+2121
+
+15/11/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Servei arquitecte municipal mes de novembre de 2021
+
+2021
+
+151
+
+2270601
+
+F/2021/2343
+
+16/11/2021
+
+91792021 90000000347
+
+15/11/2021
+
+36,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs agent policia local
+
+2021
+
+920
+
+16200
+
+F/2021/2345
+
+16/11/2021
+
+2021021913
+
+15/11/2021
+
+3.101,58 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. FORM agost
+
+2021
+
+1623
+
+46502
+
+F/2021/2346
+
+16/11/2021
+
+12
+
+16/11/2021
+
+1.871,65 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Renda Desembre 2021 Lloguer Local C/ Coronel Estrada,126 Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/2347
+
+16/11/2021
+
+A 7857
+
+12/11/2021
+
+377,12 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/2348
+
+16/11/2021
+
+CBK21 021403491
+
+15/11/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2349
+
+16/11/2021
+
+A 7860
+
+12/11/2021
+
+47,19 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Sabates negres
+
+2021
+
+920
+
+22104
+
+F/2021/235
+
+01/03/2021
+
+2021002258
+
+18/02/2021
+
+363,70 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. voluminosos desembre
+
+2021
+
+1623
+
+46503
+
+F/2021/2351
+
+16/11/2021
+
+A 7866
+
+12/11/2021
+
+133,10 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2352
+
+16/11/2021
+
+A 7867
+
+12/11/2021
+
+243,23 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Funda per cotxes
+
+2021
+
+1522
+
+212
+
+F/2021/2353
+
+17/11/2021
+
+082035370526 0349 PLR101N0436181
+
+15/11/2021
+
+16,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Relliguer del 30/06/2021 al 20/07/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2354
+
+17/11/2021
+
+082035370108 0621 PLR101N0436559
+
+15/11/2021
+
+24,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 30/09/2021 al 31/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2355
+
+17/11/2021
+
+21NA 139252
+
+15/11/2021
+
+248,40 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/2356
+
+17/11/2021
+
+21NA 139253
+
+15/11/2021
+
+202,20 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/2357
+
+17/11/2021
+
+414964
+
+02/11/2021
+
+222,64 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Diptics A4 plegat A5 / Ref dia de la infancia
+
+2021
+
+334
+
+47905
+
+F/2021/2358
+
+17/11/2021
+
+1 1211100070
+
+15/11/2021
+
+324,28 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2359
+
+17/11/2021
+
+415241
+
+15/11/2021
+
+266,20 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Cartells, fulletons i targetes campanya comerç nadal
+
+2021
+
+334
+
+2210503
+
+F/2021/236
+
+01/03/2021
+
+100100060
+
+15/01/2021
+
+286,56 €
+
+B60575826
+
+COFRELEC GRANOLLERS, S.L
+
+Material reparacions enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2360
+
+17/11/2021
+
+415242
+
+15/11/2021
+
+250,47 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Triptics Campanya Gossos
+
+2021
+
+311
+
+22700
+
+F/2021/2361
+
+17/11/2021
+
+2021034
+
+16/11/2021
+
+21.528,95 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+2º certificacio de Reposició i Millora del Talus del Parquing de Can Llensa
+
+2021
+
+1522
+
+61912
+
+F/2021/2362
+
+17/11/2021
+
+A 1786
+
+17/11/2021
+
+285,51 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Alternador Mercedes Sprinter 6121BDP
+
+2021
+
+920
+
+214
+
+F/2021/2363
+
+17/11/2021
+
+A00205/21
+
+17/11/2021
+
+61,32 €
+
+J59438820
+
+GESTIÓ VILA-SALBANYA-MARTI SCP.
+
+Despeses de retornar per missatgeria documentació a la procuradora Blanchar
+
+2021
+
+920
+
+2229901
+
+F/2021/2364
+
+17/11/2021
+
+F00410/21
+
+17/11/2021
+
+1.688,06 €
+
+J63177232
+
+VILA-SALBANYÀ-MARTÍ ADVOCATS ASSOC.SCP
+
+Estudi d'antecedents
+
+2021
+
+920
+
+2279904
+
+F/2021/2365
+
+17/11/2021
+
+20/2021
+
+17/11/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Desenvolupament de les tasques de coordinació turística mes de novembre
+
+2021
+
+334
+
+22799
+
+F/2021/2366
+
+18/11/2021
+
+082035371057 0341 PNR101N0307542
+
+15/11/2021
+
+18,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Plaça dels Bous del 04/09/2021 al 09/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2367
+
+18/11/2021
+
+2021022057
+
+18/11/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes d'octubre
+
+2021
+
+231
+
+46501
+
+F/2021/2368
+
+18/11/2021
+
+2021-0683
+
+18/11/2021
+
+78,65 €
+
+B55365167
+
+AREA LOCAL EXTERIOR SL
+
+Modificació dates lones mercat de Nadal
+
+2021
+
+334
+
+2210503
+
+F/2021/2369
+
+18/11/2021
+
+2021022187
+
+18/11/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes d'octubre
+
+2021
+
+231
+
+46502
+
+F/2021/237
+
+01/03/2021
+
+100100206
+
+15/02/2021
+
+393,06 €
+
+B60575826
+
+COFRELEC GRANOLLERS, S.L
+
+Led aparcament C/Ravalet
+
+2021
+
+165
+
+22199
+
+F/2021/2370
+
+18/11/2021
+
+2021022210
+
+18/11/2021
+
+1.560,21 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes de juliol
+
+2021
+
+231
+
+46505
+
+F/2021/2371
+
+18/11/2021
+
+2125
+
+18/11/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Servei mes de novembre
+
+2021
+
+151
+
+2270602
+
+F/2021/2372
+
+18/11/2021
+
+RI 21106328
+
+15/11/2021
+
+266,73 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Lloguer de manantials pel servei d'aigua
+
+2021
+
+920
+
+22101
+
+F/2021/2373
+
+18/11/2021
+
+RI 21106327
+
+15/11/2021
+
+29,34 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes d'aigua per la policia municipal
+
+2021
+
+920
+
+22101
+
+F/2021/2374
+
+18/11/2021
+
+415187
+
+15/11/2021
+
+159,72 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Flayers 25N posem-hi veu
+
+2021
+
+334
+
+47906
+
+F/2021/2375
+
+18/11/2021
+
+2021022238
+
+18/11/2021
+
+57,14 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T09 actualització cadastral octubre
+
+2021
+
+920
+
+46502
+
+F/2021/2376
+
+18/11/2021
+
+2126
+
+18/11/2021
+
+2.178,00 €
+
+JUAN BASTIDA LAPLAZA
+
+Servei de Coordinacio de Seguritat I Salut de les obres d'arrengament del Cami dels Ollers
+
+2021
+
+920
+
+2279904
+
+F/2021/2377
+
+19/11/2021
+
+082035370526 0353 PLR101N0437486
+
+16/11/2021
+
+13,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Relliguer del 20/07/2021 al 06/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2378
+
+19/11/2021
+
+082035818396 0312 PLR101N0440515
+
+17/11/2021
+
+35,84 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Escola de música del 09/09/2021 al 11/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2379
+
+19/11/2021
+
+92
+
+16/11/2021
+
+275,00 €
+
+GEORGINA CLOTET SULÉ
+
+Activitats dins la fira del còmic infantil i juvenil del 13 de novembre
+
+2021
+
+334
+
+47901
+
+F/2021/238
+
+01/03/2021
+
+100100218
+
+25/02/2021
+
+1.987,17 €
+
+B60575826
+
+COFRELEC GRANOLLERS, S.L
+
+Projector led pel Castell
+
+2021
+
+336
+
+22799
+
+F/2021/2380
+
+19/11/2021
+
+F841265
+
+11/11/2021
+
+1.582,68 €
+
+B61214664
+
+Onadis Barcelona Disseny S.L
+
+Adquisició d'una estructura posacubells per la recollida del porta a porta
+
+2021
+
+1522
+
+212
+
+F/2021/2381
+
+19/11/2021
+
+2575
+
+16/11/2021
+
+110,00 €
+
+B67576918
+
+EL CAMI PSICOLOGIA SLP
+
+Xerrada sobre el Bullying a càrrec del centre EL CAMÍ
+
+2021
+
+334
+
+47905
+
+F/2021/2382
+
+19/11/2021
+
+VED-2584687
+
+31/10/2021
+
+1.562,41 €
+
+A08665838
+
+BON PREU, SAU
+
+Consum carburants mes d'octubre
+
+2021
+
+920
+
+22103
+
+F/2021/2383
+
+19/11/2021
+
+VED-2578945
+
+31/10/2021
+
+166,42 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres de mercaderies mes d'octubre
+
+F/2021/2384
+
+19/11/2021
+
+1729
+
+19/11/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de premsa i comunicació. Mes de novembre
+
+2021
+
+920
+
+2279903
+
+F/2021/2385
+
+19/11/2021
+
+2021022348
+
+19/11/2021
+
+85,55 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció vegetal agost
+
+2021
+
+1621
+
+46523
+
+F/2021/2386
+
+19/11/2021
+
+A244 244
+
+19/11/2021
+
+6.595,84 €
+
+B59798280
+
+MANRESA I FILLS, SL
+
+2ª Certificació / Espai públic a Avda. Fortalesa, carrer Núria i carrer Turó de l'Home
+
+2021
+
+1522
+
+61902
+
+F/2021/2387
+
+19/11/2021
+
+2021022296
+
+19/11/2021
+
+119,68 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota transport adaptat mes de setembre
+
+2021
+
+231
+
+46508
+
+F/2021/2388
+
+20/11/2021
+
+082035370526 0368 PLR101N0440966
+
+18/11/2021
+
+27,10 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Relliguer del 06/08/2021 al 05/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2389
+
+20/11/2021
+
+CBK21 021591198
+
+19/11/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despese bancàries presentació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/239
+
+01/03/2021
+
+FFIS21-00060
+
+28/02/2021
+
+169,40 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Presentació model 115 i 180, retencions lloguers
+
+2021
+
+920
+
+2279901
+
+F/2021/2390
+
+21/11/2021
+
+082035370526 0372 PLR101N0442103
+
+19/11/2021
+
+28,77 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Relliguer del 05/09/2021 al 10/10/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2391
+
+22/11/2021
+
+2021022138
+
+17/11/2021
+
+486,96 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes de juliol
+
+2021
+
+231
+
+46504
+
+F/2021/2392
+
+22/11/2021
+
+91792021 90000000422
+
+21/11/2021
+
+390,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs agent de la policia local
+
+2021
+
+920
+
+16200
+
+F/2021/2393
+
+22/11/2021
+
+235
+
+19/11/2021
+
+121,00 €
+
+David Ramírez
+
+Activitats dins la fira del comic infantil i juvenil del 13 de novembre
+
+2021
+
+334
+
+47901
+
+F/2021/2394
+
+23/11/2021
+
+FV2104814
+
+23/11/2021
+
+1.086,41 €
+
+B97611164
+
+INSIGNA UNIFORMES, SL
+
+Armilles antibales policia local
+
+2021
+
+920
+
+2269905
+
+F/2021/2395
+
+23/11/2021
+
+1 2
+
+22/11/2021
+
+164,71 €
+
+Maria Rosa Cañadell Gimeno
+
+Taller Manga fira del còmic infantil i juvenil 13 de novembre
+
+2021
+
+334
+
+47901
+
+F/2021/2396
+
+23/11/2021
+
+A 8067
+
+19/11/2021
+
+130,20 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2397
+
+23/11/2021
+
+A 8069
+
+19/11/2021
+
+47,19 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Sabates negres pell
+
+2021
+
+920
+
+22104
+
+F/2021/2398
+
+23/11/2021
+
+A 8072
+
+19/11/2021
+
+141,33 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Mampara frontal pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/24
+
+20/02/2021
+
+1-A
+
+28/01/2021
+
+1.847,63 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer casal dels avis mes de gener
+
+2021
+
+150
+
+202
+
+F/2021/240
+
+01/03/2021
+
+210110
+
+01/03/2021
+
+496,40 €
+
+M.JOSE BLANCHAR GARCIA
+
+Tramitació recurs contenciós administratiu número 204/2019
+
+2021
+
+920
+
+2279904
+
+F/2021/2400
+
+23/11/2021
+
+2021022393
+
+18/11/2021
+
+1.999,98 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta agost
+
+2021
+
+1623
+
+46501
+
+F/2021/2402
+
+23/11/2021
+
+RI 21110600
+
+22/11/2021
+
+75,35 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes d'aigua per l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/2403
+
+23/11/2021
+
+RI 21110601
+
+22/11/2021
+
+49,18 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes d'aigua per l'Oficina de Turisme
+
+2021
+
+920
+
+22101
+
+F/2021/2404
+
+23/11/2021
+
+A 2436
+
+23/11/2021
+
+72,60 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Funda per la policia
+
+2021
+
+920
+
+22104
+
+F/2021/2405
+
+24/11/2021
+
+082035370526 0387 PLR101N0443222
+
+22/11/2021
+
+25,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Relliguer del 10/10/2021 al 09/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2406
+
+24/11/2021
+
+086161882603 0804 PMR108N0070448
+
+17/11/2021
+
+82,82 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas pavelló del 07/09/2021 al 30/09/2021
+
+2021
+
+920
+
+22102
+
+F/2021/2407
+
+24/11/2021
+
+2021022420
+
+22/11/2021
+
+2.173,78 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta setembre
+
+2021
+
+1623
+
+46501
+
+F/2021/2408
+
+24/11/2021
+
+21132
+
+23/11/2021
+
+51,43 €
+
+B62809827
+
+ES NOU VIDRES I ALUMINIS, SLU
+
+Subministrament i col·locació de maneta en la porta principal de la policia
+
+2021
+
+1522
+
+212
+
+F/2021/2409
+
+24/11/2021
+
+7
+
+24/11/2021
+
+365,61 €
+
+XAVIER CANALETA CARDONA
+
+Dinar seminari estudis medievals
+
+2021
+
+334
+
+47901
+
+F/2021/241
+
+02/03/2021
+
+A 944
+
+26/02/2021
+
+84,58 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Soldador portàtil de gas
+
+2021
+
+1522
+
+21302
+
+F/2021/2410
+
+24/11/2021
+
+2211274
+
+18/11/2021
+
+113,74 €
+
+B65069122
+
+INSTALPONCE, SL
+
+Revisió d'aire acondicionat centre cultural Serafí Pitarra
+
+2021
+
+1522
+
+21301
+
+F/2021/2411
+
+24/11/2021
+
+B 310130
+
+24/11/2021
+
+1.938,18 €
+
+B65183766
+
+ILCOVIA BARCELONA, SL
+
+Adquisició llums de nadal pels carrers del municipi
+
+2021
+
+165
+
+22199
+
+F/2021/2413
+
+25/11/2021
+
+1 210622
+
+25/11/2021
+
+128,26 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/2414
+
+25/11/2021
+
+A21-1
+
+05/01/2021
+
+363,00 €
+
+E55263438
+
+ALQUÍMIA MUSICAL
+
+Taller sons per a nadons (2 sessions) 4 de gener biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/2415
+
+25/11/2021
+
+A A210359
+
+25/11/2021
+
+72,60 €
+
+LUIS FERNANDEZ PIÑEIRO
+
+Servei de retirada de vehicles mes de setembre
+
+2021
+
+133
+
+22799
+
+F/2021/2416
+
+25/11/2021
+
+2021/1320
+
+25/11/2021
+
+1.472,38 €
+
+B43706498
+
+SEGURDADES, SL
+
+Serveis legals d'implantació i actualització de RGPD
+
+2021
+
+920
+
+2279904
+
+F/2021/2417
+
+26/11/2021
+
+E2021005982
+
+09/11/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió ple ordinari de 08/11/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/2418
+
+26/11/2021
+
+2021022685
+
+26/11/2021
+
+4.928,51 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T9 GT i gestió multes mes d'octubre
+
+2021
+
+920
+
+46501
+
+F/2021/2419
+
+26/11/2021
+
+191106
+
+12/08/2019
+
+18,60 €
+
+F60433745
+
+AGRARIA LA BAIXA TORDERA SCCL
+
+Material via pública
+
+2021
+
+1522
+
+61912
+
+F/2021/242
+
+02/03/2021
+
+9829
+
+17/02/2021
+
+96,00 €
+
+B62800024
+
+VIA PUBLICA DE PUBLICIDAD EXTERIOR S.L.
+
+Pancarta pel dia de la dona
+
+2021
+
+334
+
+47906
+
+F/2021/2420
+
+26/11/2021
+
+1/2021
+
+18/11/2021
+
+190,00 €
+
+LLUIS SALES I FAVA
+
+VII Seminari d'estudis medievals d'Hostalric 18 de novembre 2021
+
+2021
+
+334
+
+47901
+
+F/2021/2422
+
+26/11/2021
+
+1 57
+
+24/11/2021
+
+6.005,23 €
+
+ABDELALI BOUGHAFOUR HAMDI
+
+Poda arbrat
+
+2021
+
+171
+
+2279902
+
+F/2021/2423
+
+26/11/2021
+
+1 56
+
+18/11/2021
+
+3.599,75 €
+
+ABDELALI BOUGHAFOUR HAMDI
+
+Jardineria i poda arbrat municipal
+
+2021
+
+171
+
+2279902
+
+F/2021/2424
+
+26/11/2021
+
+801533
+
+20/10/2021
+
+428,52 €
+
+B73241507
+
+ALHABLA, S.L.
+
+5 caixes de paper
+
+2021
+
+920
+
+22000
+
+F/2021/2425
+
+26/11/2021
+
+2021022562
+
+24/11/2021
+
+3.410,76 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tractament FORM setembre
+
+2021
+
+1623
+
+46502
+
+F/2021/2426
+
+26/11/2021
+
+98
+
+26/11/2021
+
+69,58 €
+
+J55147516
+
+FUSTER I DEC.REGÀS BUSQUETS SC.
+
+Fer llistons per encofrar i fer fustes per tanca parc zona esportiva
+
+2021
+
+1532
+
+210
+
+F/2021/2427
+
+27/11/2021
+
+49NO/21
+
+27/11/2021
+
+192,50 €
+
+JOAN BOHER FRIGOLA (CIA L'ESCARBAT)
+
+Sessió contes infantils ""Contes Ratolins"" Biblioteca municipal
+
+2021
+
+3321
+
+47901
+
+F/2021/2428
+
+28/11/2021
+
+082035898595 0615 PMR101N0418867
+
+25/11/2021
+
+151,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Casal dels avis del 28/10/2021 al 22/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2429
+
+28/11/2021
+
+14120
+
+12/11/2021
+
+145,20 €
+
+B65970741
+
+EMOZIONAT LAND, SL
+
+Bandera Catalana
+
+2021
+
+912
+
+2269901
+
+F/2021/2430
+
+29/11/2021
+
+086161882681 0876 PMR101N0421233
+
+26/11/2021
+
+316,49 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas Can Llensa del 30/09/2021 al 28/10/2021
+
+2021
+
+920
+
+22102
+
+F/2021/2431
+
+29/11/2021
+
+086161882603 0819 PMR101N0421424
+
+26/11/2021
+
+119,95 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Gas pavelló del 30/09/2021 al 15/11/2021
+
+2021
+
+920
+
+22102
+
+F/2021/2432
+
+29/11/2021
+
+14509
+
+29/11/2021
+
+184,97 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Reparacions del sistema de videovigilància del municipi
+
+2021
+
+1522
+
+21301
+
+F/2021/2433
+
+29/11/2021
+
+132644
+
+27/11/2021
+
+494,43 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2434
+
+29/11/2021
+
+132645
+
+27/11/2021
+
+31,05 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2435
+
+29/11/2021
+
+2020-CC-45
+
+27/11/2021
+
+363,00 €
+
+G55253322
+
+Associació Cultivant Igualtat
+
+Tallers de coeducació i prevenció de violències masclistes
+
+2021
+
+334
+
+47906
+
+F/2021/2436
+
+29/11/2021
+
+2021023014
+
+29/11/2021
+
+375,00 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T21 servei PREST abril-desembre 2021
+
+2021
+
+231
+
+46520
+
+F/2021/2437
+
+29/11/2021
+
+A 11611
+
+25/11/2021
+
+3.237,48 €
+
+A17037268
+
+OFICINA I ARXIU, SA
+
+Mobiliari per l'oficina de turisme
+
+2021
+
+334
+
+622
+
+F/2021/2438
+
+29/11/2021
+
+34702
+
+29/11/2021
+
+109,28 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadora planta baixa
+
+2021
+
+920
+
+22000
+
+F/2021/2439
+
+30/11/2021
+
+2096741
+
+21/11/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes de desembre
+
+2021
+
+920
+
+2229901
+
+F/2021/244
+
+02/03/2021
+
+005-2021
+
+31/01/2021
+
+100,01 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i coordinació Projecte Gat mes de gener
+
+2021
+
+311
+
+22700
+
+F/2021/2440
+
+30/11/2021
+
+2021-120
+
+30/11/2021
+
+99,99 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i cordinació projecte gat mes de novembre
+
+2021
+
+311
+
+22700
+
+F/2021/2441
+
+30/11/2021
+
+1 000379
+
+30/11/2021
+
+199,90 €
+
+B17502675
+
+AUFUCE, SL
+
+Atenció social dret d'inhumació Araceli Jimènez
+
+2021
+
+231
+
+48001
+
+F/2021/2442
+
+30/11/2021
+
+25/2021
+
+15/10/2021
+
+300,00 €
+
+ALBA ALFAGEME I CASANOVA
+
+Xerrada sobre la violència masclistes i noves masculinitats
+
+2021
+
+334
+
+47906
+
+F/2021/2443
+
+30/11/2021
+
+A 7865
+
+12/11/2021
+
+47,19 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Sabates negres per la brigada
+
+2021
+
+920
+
+22104
+
+F/2021/2444
+
+30/11/2021
+
+Emit- 25
+
+29/11/2021
+
+112,04 €
+
+B67323485
+
+Trofeus i Equipament BDN SL
+
+Medalla vidre per activitats esportives
+
+2021
+
+341
+
+47901
+
+F/2021/2445
+
+30/11/2021
+
+A 8280
+
+26/11/2021
+
+423,38 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Maquinària per la brigada
+
+2021
+
+1522
+
+21302
+
+F/2021/2446
+
+30/11/2021
+
+34
+
+30/11/2021
+
+5.989,50 €
+
+B61566774
+
+STOA PROPOSTES CULTURALS I TURÍST,SL
+
+Redacció de continguts i disseny de senyalització turística
+
+2021
+
+334
+
+2210502
+
+F/2021/2447
+
+30/11/2021
+
+A 1862
+
+30/11/2021
+
+139,43 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Manteniment i reparació vehicle Ford 1008FGF
+
+2021
+
+920
+
+214
+
+F/2021/2448
+
+30/11/2021
+
+F1- 202101216
+
+30/11/2021
+
+60,35 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Manteniment via pública
+
+2021
+
+1522
+
+61912
+
+F/2021/2449
+
+30/11/2021
+
+004/21
+
+30/11/2021
+
+211,75 €
+
+ANTÒNIA GONZALEZ MADRENY
+
+Visites guiades al Castell
+
+2021
+
+920
+
+2269904
+
+F/2021/245
+
+02/03/2021
+
+018-2021
+
+28/02/2021
+
+99,99 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i coordinació projecte Gat mes de febrer
+
+2021
+
+311
+
+22700
+
+F/2021/2450
+
+30/11/2021
+
+21021
+
+30/11/2021
+
+200,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP Hostalric 2021 (Taller de Memòria) Gestionat pel PIGGiC
+
+2021
+
+231
+
+2279902
+
+F/2021/2451
+
+01/12/2021
+
+960363425
+
+30/11/2021
+
+96,27 €
+
+A28791069
+
+KONE ELEVADORES, SA
+
+Reparació ascensor Ajuntament
+
+2021
+
+1522
+
+21301
+
+F/2021/2452
+
+01/12/2021
+
+960363424
+
+30/11/2021
+
+96,27 €
+
+A28791069
+
+KONE ELEVADORES, SA
+
+Reparació ascensor torre dels Frares
+
+2021
+
+1522
+
+21301
+
+F/2021/2453
+
+01/12/2021
+
+1211114739
+
+30/11/2021
+
+130,92 €
+
+B64471840
+
+GRUPO ELECTRO-STOCKS, SL
+
+Enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2454
+
+01/12/2021
+
+Factura 1637
+
+01/12/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG. Quota mensual desembre
+
+2021
+
+920
+
+2279902
+
+F/2021/2455
+
+01/12/2021
+
+AL/38890
+
+30/11/2021
+
+5,29 €
+
+B58811241
+
+FERRETERIA GRIMAL SL.
+
+Claus Ajuntament per Montse Viader
+
+2021
+
+1522
+
+212
+
+F/2021/2457
+
+01/12/2021
+
+A21002137
+
+19/11/2021
+
+21,12 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua pels regidors
+
+2021
+
+920
+
+22101
+
+F/2021/2458
+
+01/12/2021
+
+A21002164
+
+24/11/2021
+
+998,84 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Compra d'ampolles de vi pels lots de nadal
+
+2021
+
+920
+
+2269905
+
+F/2021/2459
+
+01/12/2021
+
+13533
+
+30/07/2021
+
+166,02 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Reparació del sistema de videovigilància de la Domus
+
+2021
+
+1522
+
+21301
+
+F/2021/246
+
+02/03/2021
+
+1 1210100053
+
+15/01/2021
+
+1.040,60 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Projectors led per la deixalleria municipal
+
+2021
+
+165
+
+22199
+
+F/2021/2460
+
+01/12/2021
+
+46
+
+01/12/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes de desembre de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n.
+
+2021
+
+150
+
+202
+
+F/2021/2461
+
+01/12/2021
+
+VEN21 000121
+
+30/11/2021
+
+338,80 €
+
+B17455015
+
+AGROBOTIGA EL MAGATZEM SL .
+
+Melmelada per lots de nadal 88 unitats
+
+2021
+
+920
+
+2269905
+
+F/2021/2462
+
+01/12/2021
+
+VEN21 000122
+
+30/11/2021
+
+37,49 €
+
+B17455015
+
+AGROBOTIGA EL MAGATZEM SL .
+
+JP cyclamen mini
+
+2021
+
+334
+
+47906
+
+F/2021/2463
+
+01/12/2021
+
+VE/21102
+
+30/11/2021
+
+923,84 €
+
+B17705310
+
+AUDIT ENERGIA, SL
+
+Instal·lació i subministrament de dos controladors modo 3 i un modem 4G per a un urban T22 4G de circutor
+
+2021
+
+920
+
+214
+
+F/2021/2464
+
+01/12/2021
+
+A2725
+
+30/11/2021
+
+9,38 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Mobiliari urbà
+
+2021
+
+171
+
+215
+
+F/2021/2465
+
+01/12/2021
+
+A2716
+
+30/11/2021
+
+13,67 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material per l'enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2466
+
+01/12/2021
+
+A2709
+
+30/11/2021
+
+537,87 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/2467
+
+01/12/2021
+
+A2708
+
+30/11/2021
+
+47,48 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Maquinària per la brigada de serveis
+
+2021
+
+1522
+
+21302
+
+F/2021/2468
+
+01/12/2021
+
+A2698
+
+30/11/2021
+
+203,39 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Manteniment espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/2469
+
+01/12/2021
+
+A2705
+
+30/11/2021
+
+126,57 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Edificis i equipaments
+
+2021
+
+1522
+
+212
+
+F/2021/247
+
+02/03/2021
+
+1 1210100202
+
+31/01/2021
+
+89,66 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Caixa poliester per terminal fibra servei d'abastament d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/2470
+
+02/12/2021
+
+082035898217 0463 PMR109N0008416
+
+30/11/2021
+
+183,04 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Camp de futbol del 31/07/2021 al 11/08/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2471
+
+02/12/2021
+
+A 450765
+
+30/11/2021
+
+451,94 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2472
+
+02/12/2021
+
+Reb- 1001346853
+
+01/12/2021
+
+173,13 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança accidents que fara treballs en benefici de la comu. del 03/12/2021 al 03/12/2022
+
+2021
+
+920
+
+224
+
+F/2021/2473
+
+02/12/2021
+
+13/18
+
+01/12/2021
+
+665,50 €
+
+ÀNGEL GARCIA MARTÍNEZ
+
+Pintura despatx turisme
+
+2021
+
+334
+
+47901
+
+F/2021/2474
+
+02/12/2021
+
+25/21
+
+01/12/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de gener 2022
+
+2021
+
+150
+
+202
+
+F/2021/2475
+
+02/12/2021
+
+725
+
+02/12/2021
+
+35.646,15 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei de gestió de residus mes de setembre
+
+F/2021/2476
+
+02/12/2021
+
+210322
+
+02/12/2021
+
+484,00 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Material reparacions espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/2477
+
+02/12/2021
+
+210323
+
+02/12/2021
+
+990,71 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2478
+
+02/12/2021
+
+21028
+
+30/11/2021
+
+65,00 €
+
+DAVID SANCHEZ DANIEL
+
+Servei de taxi a la familia NDIAYE
+
+2021
+
+231
+
+48001
+
+F/2021/2479
+
+02/12/2021
+
+90 1
+
+02/12/2021
+
+462,00 €
+
+Can Bassas
+
+Torró per lots de nadal
+
+2021
+
+920
+
+2269905
+
+F/2021/248
+
+02/03/2021
+
+1 1210100317
+
+31/01/2021
+
+208,16 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2480
+
+02/12/2021
+
+FN21-01545
+
+30/11/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei de gestoria Nòmines novembre
+
+2021
+
+920
+
+2279901
+
+F/2021/2481
+
+02/12/2021
+
+415557
+
+30/11/2021
+
+169,40 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+300 Targetes campanya nadal i 2500 Flayers fem cagar el tio
+
+F/2021/2482
+
+02/12/2021
+
+104110247
+
+30/11/2021
+
+428,44 €
+
+A17040361
+
+GERSAL, SA
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2483
+
+03/12/2021
+
+2021-178203
+
+24/11/2021
+
+358,38 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/2484
+
+03/12/2021
+
+4003273922
+
+30/11/2021
+
+370,88 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei de correu postal mes de novembre
+
+2021
+
+920
+
+2229901
+
+F/2021/2485
+
+03/12/2021
+
+128
+
+03/12/2021
+
+1.197,90 €
+
+B67464909
+
+MIRALDA ESPAIS I SERVEIS, SL
+
+Subministrament i instal·lació balancí
+
+2021
+
+171
+
+635
+
+F/2021/2486
+
+03/12/2021
+
+CBK21 023101324
+
+01/12/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2487
+
+03/12/2021
+
+CBK21 022875961
+
+30/11/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2488
+
+03/12/2021
+
+CBK21 023181721
+
+02/12/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació reburts
+
+2021
+
+920
+
+2269903
+
+F/2021/2489
+
+03/12/2021
+
+23/2021
+
+03/12/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Desenvolupament de les tasques de coordinació turística desembre 2021
+
+2021
+
+334
+
+22799
+
+F/2021/249
+
+02/03/2021
+
+1 1210100318
+
+31/01/2021
+
+458,12 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Cable grup electrògen
+
+2021
+
+1522
+
+21301
+
+F/2021/2490
+
+03/12/2021
+
+2211313
+
+30/11/2021
+
+830,06 €
+
+B65069122
+
+INSTALPONCE, SL
+
+Reparació de l'aire acondicionat de l'ajuntament
+
+2021
+
+1522
+
+21301
+
+F/2021/2491
+
+03/12/2021
+
+A21600
+
+30/11/2021
+
+920,73 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica novembre
+
+2021
+
+920
+
+22102
+
+F/2021/2492
+
+03/12/2021
+
+28
+
+03/12/2021
+
+180,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de Batucada HOSTALRIC Novembre
+
+2021
+
+334
+
+47902
+
+F/2021/2493
+
+03/12/2021
+
+8
+
+03/12/2021
+
+256,91 €
+
+XAVIER CANALETA CARDONA
+
+29 esmorzars seminari d'estudis medievals
+
+2021
+
+334
+
+47901
+
+F/2021/2494
+
+03/12/2021
+
+A 38522
+
+02/12/2021
+
+46,46 €
+
+Q0801175A
+
+CONSORCI ADMINISTRACIÓ OBERTA CATALUNYA
+
+T-CAT P programari - Nil Papiol i Marta Garcia
+
+2021
+
+920
+
+2269905
+
+F/2021/2495
+
+03/12/2021
+
+1392
+
+24/11/2021
+
+70,66 €
+
+SALVADOR AMEZCUA CÁRDENAS
+
+Curs de defensa personal femenina
+
+2021
+
+334
+
+47906
+
+F/2021/2496
+
+03/12/2021
+
+1161
+
+03/12/2021
+
+455,43 €
+
+ANTONI LUNA (MOON MELUS)
+
+Caramels per reis
+
+2021
+
+334
+
+47901
+
+F/2021/2497
+
+03/12/2021
+
+1/2021
+
+19/11/2021
+
+250,00 €
+
+ROSA ALCOY PEDRÓS
+
+Activitat cultural del VII Seminari d'estudis medievals d'Hostalric 19/11/2021
+
+2021
+
+334
+
+47901
+
+F/2021/2498
+
+03/12/2021
+
+1093
+
+30/11/2021
+
+248,66 €
+
+JOAN BIGAS VIDAL
+
+Cartells 25N 1r batxillerat ies i despeses manteniment via pública
+
+F/2021/2499
+
+03/12/2021
+
+1094
+
+30/11/2021
+
+149,75 €
+
+JOAN BIGAS VIDAL
+
+Bibliocursa
+
+2021
+
+3321
+
+47901
+
+F/2021/25
+
+20/02/2021
+
+3
+
+15/02/2021
+
+1.847,63 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer casal dels avis mes març
+
+2021
+
+150
+
+202
+
+F/2021/250
+
+02/03/2021
+
+1 1210100319
+
+31/01/2021
+
+33,01 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/2500
+
+03/12/2021
+
+1095
+
+30/11/2021
+
+24,10 €
+
+JOAN BIGAS VIDAL
+
+Subvenció llibres de text
+
+2021
+
+231
+
+48001
+
+F/2021/2501
+
+03/12/2021
+
+1097
+
+30/11/2021
+
+23,79 €
+
+JOAN BIGAS VIDAL
+
+Fotocopies A3 i un USB 32GB per la policia local
+
+2021
+
+920
+
+22000
+
+F/2021/2502
+
+03/12/2021
+
+1098
+
+30/11/2021
+
+12,71 €
+
+JOAN BIGAS VIDAL
+
+Llibretes consell d'infancia i cartolina color
+
+2021
+
+334
+
+47902
+
+F/2021/2503
+
+03/12/2021
+
+1099
+
+30/11/2021
+
+205,10 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina per l'Ajuntament i biblioteca
+
+2021
+
+920
+
+22000
+
+F/2021/2504
+
+03/12/2021
+
+1100
+
+30/11/2021
+
+21,80 €
+
+JOAN BIGAS VIDAL
+
+Llibres per la biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/2505
+
+03/12/2021
+
+747
+
+03/12/2021
+
+997,38 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Servei de recollida de voluminosos mes d'octubre
+
+2021
+
+1621
+
+46503
+
+F/2021/2506
+
+03/12/2021
+
+1001247556_m
+
+03/12/2021
+
+767,56 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança ADF
+
+2021
+
+920
+
+224
+
+F/2021/2507
+
+03/12/2021
+
+A A001377342
+
+30/11/2021
+
+302,47 €
+
+A79707345
+
+SOLRED S.A.
+
+Consum de carburants mes de novembre
+
+2021
+
+920
+
+22103
+
+F/2021/2508
+
+03/12/2021
+
+1/75
+
+30/11/2021
+
+326,70 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2509
+
+03/12/2021
+
+21/11-041
+
+30/11/2021
+
+600,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà de la població d'Hostalric, tots els dimarts
+
+2021
+
+4412
+
+22799
+
+F/2021/251
+
+02/03/2021
+
+1 1210200006
+
+10/02/2021
+
+144,74 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Rellotge setmanal piscina
+
+2021
+
+1522
+
+219
+
+F/2021/2510
+
+04/12/2021
+
+CBK21 023256105
+
+03/12/2021
+
+5,08 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2511
+
+04/12/2021
+
+101
+
+02/12/2021
+
+1.772,65 €
+
+ERIC CORBELLA VIZCARRA
+
+Servei mensual del tècnic Pitarra
+
+2021
+
+338
+
+22799
+
+F/2021/2513
+
+04/12/2021
+
+103
+
+04/12/2021
+
+295,24 €
+
+ERIC CORBELLA VIZCARRA
+
+Material bolo Fel Faixedas Arranjaments actes Pitarra
+
+2021
+
+334
+
+47901
+
+F/2021/2514
+
+04/12/2021
+
+104
+
+04/12/2021
+
+353,32 €
+
+ERIC CORBELLA VIZCARRA
+
+Material concert de cap d'any
+
+2021
+
+334
+
+47901
+
+F/2021/2515
+
+06/12/2021
+
+082035898352 0518 PMR101N0430217
+
+03/12/2021
+
+217,92 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. Av. Coronel Estrada del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2516
+
+06/12/2021
+
+082035898831 0478 PMR101N0430218
+
+03/12/2021
+
+572,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Can Llensa del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2517
+
+06/12/2021
+
+082035898255 0537 PMR101N0430216
+
+03/12/2021
+
+536,84 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Poliesportiu del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2518
+
+06/12/2021
+
+082035898139 0497 PMR101N0430215
+
+03/12/2021
+
+156,73 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/ Montnegre del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2519
+
+06/12/2021
+
+082035370108 0636 PLR101N0463790
+
+03/12/2021
+
+27,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/252
+
+02/03/2021
+
+1 1210200007
+
+10/02/2021
+
+177,86 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/2520
+
+06/12/2021
+
+082035898099 0480 PLR101N0464619
+
+03/12/2021
+
+217,82 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. P.I. Les Pinedes del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2521
+
+07/12/2021
+
+CBK21 023393115
+
+06/12/2021
+
+4,72 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2522
+
+07/12/2021
+
+A 7368776
+
+24/11/2021
+
+608,82 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia del 18/10/2021 al 17/11/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/2523
+
+07/12/2021
+
+B 2422632
+
+01/12/2021
+
+889,74 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes de novembre
+
+2021
+
+920
+
+2229901
+
+F/2021/2524
+
+08/12/2021
+
+2021 231
+
+01/12/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions desembre
+
+2021
+
+920
+
+22001
+
+F/2021/2525
+
+09/12/2021
+
+29
+
+09/12/2021
+
+180,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de Batucada HOSTALRIC Desembre
+
+2021
+
+334
+
+47902
+
+F/2021/2526
+
+09/12/2021
+
+202100640
+
+30/11/2021
+
+490,23 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Fabricar tapes pilones Plaça de la Vila , Suport unió abraçaderes enllumenat de Nadal, Cargoleria carrossa etc
+
+2021
+
+1532
+
+210
+
+F/2021/2528
+
+09/12/2021
+
+53140102781131
+
+09/12/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores 17/12/2021 al 16/01/2022
+
+2021
+
+920
+
+206
+
+F/2021/2529
+
+09/12/2021
+
+1210544499
+
+09/12/2021
+
+4.289,73 €
+
+G28029643
+
+SOCIETAT GENERAL D'AUTORS I EDITORS
+
+L'SGAE
+
+2021
+
+338
+
+22699
+
+F/2021/253
+
+02/03/2021
+
+1 1210200075
+
+15/02/2021
+
+30,40 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions edificis i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/2530
+
+09/12/2021
+
+440/21
+
+30/11/2021
+
+250,00 €
+
+B17834979
+
+SERVIMED ASSISTANCE S.L
+
+Ambulancia de Suport Vital Basic amb dotació de dos tècnics per el Canicoss dut a terme en data 14.11.2021
+
+2021
+
+341
+
+47901
+
+F/2021/2531
+
+09/12/2021
+
+A 8457
+
+03/12/2021
+
+242,71 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/2532
+
+09/12/2021
+
+082035806004 0497 PPR101N0139442
+
+07/12/2021
+
+134,87 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa dek 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2533
+
+09/12/2021
+
+082035370184 0617 PLR101N0472160
+
+07/12/2021
+
+55,52 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Ravalet del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2534
+
+09/12/2021
+
+082035370448 0581 PLR101N0472161
+
+07/12/2021
+
+10,97 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Via Romana del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2535
+
+09/12/2021
+
+082035898050 0495 PLR101N0473527
+
+07/12/2021
+
+225,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. P.I. Les Pinedes del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2536
+
+09/12/2021
+
+082035898031 0516 PLR101N0473526
+
+07/12/2021
+
+142,19 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Josep Forner del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2537
+
+09/12/2021
+
+X2021002948 7
+
+09/12/2021
+
+91,10 €
+
+FORN DE PA MASSAGUER
+
+Bosses de Borregos per lots de nadal
+
+2021
+
+920
+
+2269905
+
+F/2021/2538
+
+09/12/2021
+
+210672
+
+09/12/2021
+
+1.770,70 €
+
+ESG17053588
+
+ASS. MONTSENY GUILLERIES
+
+Quota de manteniment, inspecció, control i reposició segons pla de control vigent 4 Trimestre, servei de control plagues
+
+2021
+
+311
+
+22700
+
+F/2021/2539
+
+09/12/2021
+
+5754
+
+30/11/2021
+
+603,90 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Maquinària brigada
+
+2021
+
+1522
+
+21302
+
+F/2021/254
+
+02/03/2021
+
+1 1210200217
+
+25/02/2021
+
+74,73 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/2540
+
+09/12/2021
+
+082035898576 0482 PMR101N0436311
+
+07/12/2021
+
+376,07 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2541
+
+09/12/2021
+
+082035898177 0497 PMR101N0436307
+
+07/12/2021
+
+642,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Via Romana del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2542
+
+09/12/2021
+
+082035898407 0497 PMR101N0436310
+
+07/12/2021
+
+137,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2543
+
+09/12/2021
+
+082035898747 0490 PMR101N0436313
+
+07/12/2021
+
+1.127,44 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou vell del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2544
+
+09/12/2021
+
+082036104439 0426 PMR101N0438428
+
+07/12/2021
+
+147,70 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt càrrega vehicles elèctrics del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2545
+
+09/12/2021
+
+1096
+
+30/11/2021
+
+2.420,00 €
+
+JOAN BIGAS VIDAL
+
+Calendaris 2022
+
+2021
+
+920
+
+2229902
+
+F/2021/2546
+
+09/12/2021
+
+17
+
+09/12/2021
+
+432,30 €
+
+J55186100
+
+CARNISSERIA LLACH, SC
+
+Pernil duroc envasat per lots de nadal
+
+2021
+
+920
+
+2269905
+
+F/2021/2547
+
+09/12/2021
+
+082035371188 0580 PNR101N0329111
+
+07/12/2021
+
+150,43 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Carretera C-35 del 31/10/2021 al 30/11/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2548
+
+09/12/2021
+
+210992A00549999
+
+09/12/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Rènting màquina escombradora del 09/11/2021 al 09/12/2021
+
+2021
+
+163
+
+203
+
+F/2021/2549
+
+10/12/2021
+
+CBK21 023534254
+
+09/12/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/2550
+
+10/12/2021
+
+1850
+
+10/12/2021
+
+349,69 €
+
+B66541988
+
+ZOOETHICS ETHICAL ANIMAL
+
+Seguiment de l'evolució de la població de coloms al municipi d'Hostalric
+
+2021
+
+311
+
+22700
+
+F/2021/2552
+
+10/12/2021
+
+14/A
+
+08/12/2021
+
+1.730,30 €
+
+JOSE LUIS LINARES SANCHEZ
+
+Lloguer, transport i montatge de 15 parades de fusta tradicionals per al Mercat de Nadal
+
+2021
+
+334
+
+2210503
+
+F/2021/2554
+
+10/12/2021
+
+1749
+
+10/12/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de premsa i comunicació. Mes de desembre.
+
+2021
+
+920
+
+2279903
+
+F/2021/2555
+
+10/12/2021
+
+FV21053681
+
+09/12/2021
+
+220,50 €
+
+Q0875010A
+
+COL.LEGI D'ARQUITECTES DE CATALUNYA
+
+Inscripció Curset Patrimoni 2021, Alumne: Montse Viader
+
+2021
+
+920
+
+16200
+
+F/2021/2557
+
+10/12/2021
+
+2130
+
+10/12/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Serveis mes de desembre
+
+2021
+
+151
+
+2270602
+
+F/2021/2558
+
+10/12/2021
+
+39
+
+10/12/2021
+
+871,20 €
+
+MARIÀ CASAS TORRENT
+
+Torró praliné d'avellanes amb arròs cruixent i neules per lots de nadal
+
+2021
+
+920
+
+2269905
+
+F/2021/2559
+
+10/12/2021
+
+2122
+
+10/12/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+En concepte d'honoraris per la Consultoria i Assistència Tècnica durant el mes de desembre de 2021
+
+2021
+
+151
+
+2270601
+
+F/2021/256
+
+02/03/2021
+
+3
+
+22/01/2021
+
+60,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de Batucada Hostalric mes de gener
+
+2021
+
+334
+
+47902
+
+F/2021/2561
+
+10/12/2021
+
+202100641
+
+30/11/2021
+
+2.166,86 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Arcs per carrossa
+
+2021
+
+334
+
+47901
+
+F/2021/2563
+
+10/12/2021
+
+G/1172
+
+30/11/2021
+
+72,60 €
+
+B58819533
+
+LEGA SISTEMES SL
+
+Reunió a Lega Sistemes SL d'Hostalric amb els guies turístics del poble i el representant de l'oficina de turisme
+
+2021
+
+920
+
+2279904
+
+F/2021/2566
+
+10/12/2021
+
+210601
+
+10/12/2021
+
+395,37 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+2.200 Tríptics de les activitats de Nadal
+
+2021
+
+920
+
+2229902
+
+F/2021/2567
+
+10/12/2021
+
+44
+
+10/12/2021
+
+1.573,00 €
+
+B63699342
+
+ACTUA PRODUCCIONS ARTIST
+
+Representació de l' espectacle ""El Petit Lilo"" en motiu del Mercat de Nadal d'Hostalric 2021
+
+2021
+
+334
+
+47901
+
+F/2021/2568
+
+11/12/2021
+
+21/ 00730
+
+11/12/2021
+
+1.566,45 €
+
+B17772203
+
+SERVISYSTEM LLORET, SL
+
+Manteniment del sistema de càmeres de seguretat de la zona esportiva municipal
+
+2021
+
+1522
+
+21301
+
+F/2021/2569
+
+12/12/2021
+
+16
+
+19/11/2021
+
+74,25 €
+
+MANEL CASTANYER NEGRE
+
+Coca de sucre Seminari estudis Medievals
+
+2021
+
+334
+
+47901
+
+F/2021/257
+
+02/03/2021
+
+5
+
+28/02/2021
+
+60,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de Batucada Hostalric mes de febrer
+
+2021
+
+334
+
+47902
+
+F/2021/2570
+
+12/12/2021
+
+18
+
+12/12/2021
+
+528,04 €
+
+MANEL CASTANYER NEGRE
+
+Torró individual cruixent de coco per lots de nadal
+
+2021
+
+920
+
+2269905
+
+F/2021/2571
+
+12/12/2021
+
+19
+
+12/12/2021
+
+48,00 €
+
+MANEL CASTANYER NEGRE
+
+Torró individual cruixent de coco per lots de nadal
+
+2021
+
+920
+
+2269905
+
+F/2021/2572
+
+12/12/2021
+
+1/84
+
+10/12/2021
+
+1.126,10 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Treballs Casal dels Avis i parking Parrufu
+
+2021
+
+1532
+
+210
+
+F/2021/2573
+
+13/12/2021
+
+082035898669 0459 PMR101N0443580
+
+10/12/2021
+
+588,48 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Ajuntament del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2574
+
+13/12/2021
+
+082035898616 0478 PMR101N0443579
+
+10/12/2021
+
+748,75 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Pou nou del 31/08/2021 al 30/09/2021
+
+2021
+
+165
+
+22100
+
+F/2021/2576
+
+13/12/2021
+
+E2021- 553
+
+13/12/2021
+
+246,99 €
+
+B64837719
+
+OH DESAIGÜES 2003, SL
+
+Lloguer de cabina sanitària pel Mercat de Nadal, el 12 de desembre de 2021 / 8% gestió de residus
+
+2021
+
+334
+
+2210503
+
+F/2021/2577
+
+13/12/2021
+
+2123
+
+13/12/2021
+
+8.373,20 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris per la direcció de les obres de consolidació del talus i reconstrucció del C/ Bonaventura Codina
+
+2021
+
+1522
+
+61903
+
+F/2021/2578
+
+13/12/2021
+
+FCT21/34735
+
+07/12/2021
+
+106,09 €
+
+B25810292
+
+PRODESSPA DECORATIUS I PINTURES, SL
+
+Reparació maquinària brigada
+
+2021
+
+1522
+
+21302
+
+F/2021/2579
+
+13/12/2021
+
+21022
+
+13/12/2021
+
+224,35 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP Hostalric 2021(Taller de Memòria) Gestionat pel PIGGiC
+
+2021
+
+231
+
+2279902
+
+F/2021/258
+
+02/03/2021
+
+A24
+
+22/01/2021
+
+2.190,83 €
+
+B17492265
+
+ABASTAMENTS D'AIGUA DEL TORDERA, SL
+
+Lectura comptadors aigua 4t trimestre 2020
+
+2021
+
+161
+
+22799
+
+F/2021/2580
+
+13/12/2021
+
+A 2021/A/2200092
+
+13/12/2021
+
+750,20 €
+
+B59111559
+
+CENTROPLAG
+
+Tractament amb productes específics pel control d'ailanthus altissima a zones de l'entorn floresta hostalric
+
+2021
+
+311
+
+22700
+
+F/2021/2581
+
+13/12/2021
+
+A 8542
+
+10/12/2021
+
+379,41 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2582
+
+13/12/2021
+
+21/12-004
+
+10/12/2021
+
+480,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Transport urbà de la població d'Hostalric, tots els dimarts
+
+2021
+
+4412
+
+22799
+
+F/2021/2583
+
+13/12/2021
+
+102021003328
+
+30/11/2021
+
+1.859,00 €
+
+B60771201
+
+RECUPERACIONS MASNOU, SL
+
+Servei complementari de residus transport, lloguer i quota mensual per transferencia dels residus
+
+2021
+
+1621
+
+2279901
+
+F/2021/2584
+
+13/12/2021
+
+210538
+
+13/12/2021
+
+954,57 €
+
+M.JOSE BLANCHAR GARCIA
+
+Tramitació del recurs contencios administratiu davan la sesció 1ª, Recurs 1567/2019-P
+
+2021
+
+920
+
+2279904
+
+F/2021/2585
+
+13/12/2021
+
+1151
+
+13/12/2021
+
+430,00 €
+
+JOAN BIGAS VIDAL
+
+Llibres biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/2586
+
+13/12/2021
+
+1152
+
+13/12/2021
+
+290,30 €
+
+JOAN BIGAS VIDAL
+
+Llibres biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/2587
+
+13/12/2021
+
+1153
+
+13/12/2021
+
+294,73 €
+
+JOAN BIGAS VIDAL
+
+Llibres biblioteca
+
+2021
+
+920
+
+2269905
+
+F/2021/2588
+
+14/12/2021
+
+167
+
+02/12/2021
+
+677,60 €
+
+SANTIAGO VILA ESCARRÀ
+
+Tapís nova carrossa de reis
+
+2021
+
+334
+
+47901
+
+F/2021/2590
+
+14/12/2021
+
+1
+
+14/12/2021
+
+1.871,65 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer Local C/ Coronel Estrada,126 Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/2591
+
+14/12/2021
+
+VED-2682202
+
+30/11/2021
+
+1.590,98 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres de carburants mes de novembre 2021
+
+2021
+
+920
+
+22103
+
+F/2021/2592
+
+14/12/2021
+
+VED-2643885
+
+30/11/2021
+
+159,43 €
+
+A08665838
+
+BON PREU, SAU
+
+Compres de mercaderies mes de novembre
+
+F/2021/2593
+
+14/12/2021
+
+21254
+
+30/11/2021
+
+1.372,43 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Renovació del software de backup del office 365
+
+2021
+
+920
+
+22002
+
+F/2021/2594
+
+15/12/2021
+
+1210485
+
+15/12/2021
+
+79.007,94 €
+
+A17033473
+
+SALVADOR SERRA SA.
+
+2n Certificació Obres de consolidació de talussos i reconstrucció del C/ Bonaventura Codina
+
+2021
+
+1522
+
+61912
+
+F/2021/2595
+
+15/12/2021
+
+C21E0332
+
+29/10/2021
+
+3.598,85 €
+
+B17612607
+
+CECAM
+
+Estudi geotècnic edifici de serveis de la zona esportiva municipal
+
+2021
+
+920
+
+2279904
+
+F/2021/2596
+
+15/12/2021
+
+2021024542
+
+14/12/2021
+
+97,92 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota transport adaptat mes d'octubre
+
+2021
+
+231
+
+46508
+
+F/2021/2597
+
+15/12/2021
+
+2021024501
+
+14/12/2021
+
+107,76 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes d'octubre
+
+2021
+
+231
+
+46503
+
+F/2021/2598
+
+15/12/2021
+
+1 3977
+
+30/11/2021
+
+1.015,28 €
+
+B86342748
+
+VESTA SUPPLIES, S.L.
+
+Insecticida
+
+2021
+
+1532
+
+210
+
+F/2021/2599
+
+15/12/2021
+
+212227
+
+31/10/2021
+
+459,38 €
+
+B55218317
+
+CIS INFORMATICA I SISTEMES SL
+
+Renovació Adobe de turisme del 07/12/2021 al 07/12/2022
+
+2021
+
+920
+
+2279902
+
+F/2021/26
+
+20/02/2021
+
+12-006
+
+20/01/2021
+
+819,90 €
+
+B17956392
+
+CASCAI TEATRE SL
+
+Funció de l'espectacle el comediant 27 de setembre
+
+2021
+
+334
+
+47901
+
+F/2021/260
+
+02/03/2021
+
+202100025
+
+31/01/2021
+
+128,05 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/2600
+
+15/12/2021
+
+A 450836
+
+15/12/2021
+
+912,70 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Material pel servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/2606
+
+16/12/2021
+
+1 003225
+
+16/12/2021
+
+18,15 €
+
+B17829581
+
+J.VIÑAS MAGATZEM CONSTRUCCIÓ
+
+Balas de palla Fira Sant Miquel
+
+2021
+
+338
+
+22609
+
+F/2021/2609
+
+17/12/2021
+
+E2021006660
+
+09/12/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió ple extraordinari de 09/12/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/2610
+
+17/12/2021
+
+9
+
+17/12/2021
+
+1.473,02 €
+
+XAVIER CANALETA CARDONA
+
+Factures Naturgy mes Agost i Setembre
+
+2021
+
+165
+
+22100
+
+F/2021/2612
+
+17/12/2021
+
+MA/000278
+
+01/12/2021
+
+387,20 €
+
+B55214233
+
+SOONTENN SPAIN, SL
+
+Manteniment plataforma elevadora del Castell
+
+2021
+
+1522
+
+21301
+
+F/2021/2613
+
+17/12/2021
+
+19602
+
+17/07/2021
+
+44,90 €
+
+A17979071
+
+SALTOKI BLANES, S.A.
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/262
+
+02/03/2021
+
+21/01-016
+
+31/01/2021
+
+480,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Servei transport públic mes de gener
+
+2021
+
+4412
+
+22799
+
+F/2021/2622
+
+20/12/2021
+
+51780
+
+08/05/2021
+
+42,88 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Equipaments i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/2623
+
+20/12/2021
+
+210020
+
+26/11/2021
+
+214,55 €
+
+G05378872
+
+ASSOC. DE MUNICIPIS I ENT. PER L'ENERGIA
+
+Quota ordinaria de l'associació de l'exercici 2021
+
+2021
+
+920
+
+2270601
+
+F/2021/2624
+
+20/12/2021
+
+21003656
+
+30/11/2021
+
+280,26 €
+
+A58486739
+
+Grau, maquinaria i serve
+
+Reparació maquinària
+
+2021
+
+1522
+
+21302
+
+F/2021/2625
+
+20/12/2021
+
+2021P93
+
+28/09/2021
+
+2.087,25 €
+
+ERIC CORBELLA VIZCARRA
+
+Realització de 2 tallers de circ i 1 espectacle de circ
+
+2021
+
+334
+
+47905
+
+F/2021/2627
+
+20/12/2021
+
+2021P94
+
+28/09/2021
+
+998,25 €
+
+ERIC CORBELLA VIZCARRA
+
+Realització d'un espectacle còmic de pallassos, titelles etc... dia infància
+
+2021
+
+334
+
+47901
+
+F/2021/2628
+
+20/12/2021
+
+21255
+
+30/11/2021
+
+58,99 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Material informàtic
+
+2021
+
+920
+
+22002
+
+F/2021/2629
+
+20/12/2021
+
+21256
+
+30/11/2021
+
+1.108,06 €
+
+B17826611
+
+SERVEIS INFORMATICS MIRSA, SL
+
+Servei manteniment xarxa informàtica novembre 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/263
+
+02/03/2021
+
+21/02-008
+
+28/02/2021
+
+480,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Servei de transport urbà de passatgers del 1 al 28 de febrer
+
+2021
+
+4412
+
+22799
+
+F/2021/2633
+
+21/12/2021
+
+20212517
+
+23/11/2021
+
+554,52 €
+
+A64894736
+
+DULECENTRE, SA
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/2635
+
+21/12/2021
+
+83263
+
+01/12/2021
+
+244,42 €
+
+A59165704
+
+CENTRACONTROL24, SA
+
+Servei de recepció d'alarmes, servei a C/Major 30, 3a planta, Serveis Socials
+
+2021
+
+1522
+
+21301
+
+F/2021/2639
+
+22/12/2021
+
+2021-3
+
+21/12/2021
+
+20.011,77 €
+
+U01720200
+
+UTE JOSE MARIA SÁNCHEZ GARCIA I ADRIANA VÀZQUEZ BALLÓ
+
+20% Addicional contracte projecte de la restauració del cavaller del castell
+
+2021
+
+1522
+
+68202
+
+F/2021/264
+
+02/03/2021
+
+FVE210004
+
+15/02/2021
+
+1.452,00 €
+
+G17761685
+
+FUNDACIÓ EMYS
+
+Redacció projecte mediambiental
+
+2021
+
+1522
+
+61903
+
+F/2021/2640
+
+22/12/2021
+
+2021-2
+
+21/12/2021
+
+40.023,53 €
+
+U01720200
+
+UTE JOSE MARIA SÁNCHEZ GARCIA I ADRIANA VÀZQUEZ BALLÓ
+
+20% contracte projecte de la restauració del cavaller del castell
+
+2021
+
+1522
+
+68201
+
+F/2021/267
+
+02/03/2021
+
+01 00000117
+
+31/01/2021
+
+49,26 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Material reparacions servei d'abastament d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/269
+
+02/03/2021
+
+2021003
+
+31/01/2021
+
+5.519,32 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Cinquena certificació d'obres de la construcció de la deixalleria municipal
+
+2021
+
+1621
+
+60901
+
+F/2021/27
+
+20/02/2021
+
+A 169
+
+15/01/2021
+
+66,33 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/270
+
+02/03/2021
+
+A 50
+
+13/01/2021
+
+6,35 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Líquid netejavidres
+
+2021
+
+920
+
+214
+
+F/2021/271
+
+02/03/2021
+
+A 120
+
+26/01/2021
+
+470,71 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Revisió vehicle Dacia Duster matrícula 7899KFM
+
+2021
+
+920
+
+214
+
+F/2021/272
+
+02/03/2021
+
+A 167
+
+03/02/2021
+
+160,01 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Canvi pneumàtics vehicle Dacia Duster matrícula 7899KFM
+
+2021
+
+920
+
+214
+
+F/2021/273
+
+02/03/2021
+
+A 184
+
+05/02/2021
+
+746,35 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Revisió vehicle Dacia Duster matrícula 4445JHJ
+
+2021
+
+920
+
+214
+
+F/2021/274
+
+02/03/2021
+
+A 217
+
+10/02/2021
+
+438,56 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Canvi alternador vehicle Dacia Duster 4445JHJ
+
+2021
+
+920
+
+214
+
+F/2021/275
+
+02/03/2021
+
+A 233
+
+15/02/2021
+
+27,23 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+reparació vehicle Nissan Cabstar matrícula 1168GJR
+
+2021
+
+920
+
+214
+
+F/2021/276
+
+02/03/2021
+
+Reb- 1001179763
+
+19/01/2021
+
+6.865,03 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança danys Ajuntament, pòlissa número 8-5395787, període: 01/01/2021 al 01/01/2022
+
+2021
+
+920
+
+224
+
+F/2021/277
+
+02/03/2021
+
+Reb- 1001197932
+
+04/02/2021
+
+2.156,08 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança responsabilitat civil autoritats i treballadors, pòlissa núm. EA18FA1111, període: 22/01/2021 al 22/01/2022
+
+2021
+
+920
+
+224
+
+F/2021/279
+
+02/03/2021
+
+1
+
+11/01/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió Ple ordinari del dia 11/01/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/28
+
+20/02/2021
+
+A 175
+
+15/01/2021
+
+395,78 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/280
+
+02/03/2021
+
+F1- 202100013
+
+20/01/2021
+
+141,02 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Flors i plantes per les jardineres de davant les dependències de la policia, tanatori i escola
+
+2021
+
+1532
+
+210
+
+F/2021/281
+
+02/03/2021
+
+F1- 202100037
+
+30/01/2021
+
+16,19 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Flors i plantes per les jardineres del carrer Cinto Verdaguer
+
+2021
+
+1532
+
+210
+
+F/2021/282
+
+02/03/2021
+
+F1- 202100111
+
+28/02/2021
+
+77,44 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Flors i plantes per les jardineres de la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/283
+
+02/03/2021
+
+1 210085
+
+25/02/2021
+
+106,24 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització via pública
+
+2021
+
+1532
+
+210
+
+F/2021/284
+
+02/03/2021
+
+A 450067
+
+30/01/2021
+
+2.123,55 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Líquid per fondre gel de la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/285
+
+02/03/2021
+
+A 450129
+
+15/02/2021
+
+526,35 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Rodenticida per rossegadors
+
+2021
+
+1522
+
+212
+
+F/2021/286
+
+02/03/2021
+
+A 450161
+
+15/02/2021
+
+380,00 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+21.01.32.22700 - Neteja CEIP 21.02.32.22700 - Neteja llar d' infants Mascaretes FFP3 per les eleccions del 14F
+
+2021
+
+920
+
+22104
+
+F/2021/287
+
+02/03/2021
+
+A 450169
+
+28/02/2021
+
+380,00 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Mascaretes FFP3 eleccions 14 de febrer
+
+2021
+
+920
+
+22104
+
+F/2021/288
+
+02/03/2021
+
+A 450195
+
+28/02/2021
+
+380,00 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Mascaretes FFP3 per les eleccions del 14F
+
+2021
+
+920
+
+22104
+
+F/2021/289
+
+02/03/2021
+
+A 450010
+
+02/01/2021
+
+352,84 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Producte antimiccions per gossos i gats
+
+2021
+
+1532
+
+210
+
+F/2021/29
+
+20/02/2021
+
+A 335
+
+22/01/2021
+
+228,22 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/290
+
+02/03/2021
+
+A 450019
+
+15/01/2021
+
+1.415,70 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Líquid per fondre el gel de la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/291
+
+02/03/2021
+
+B1
+
+08/01/2021
+
+484,00 €
+
+Pere Rifà
+
+Redacció plec administratiu obres Turó de l'Home
+
+2021
+
+920
+
+2279904
+
+F/2021/292
+
+02/03/2021
+
+B2
+
+07/02/2021
+
+1.057,54 €
+
+Pere Rifà
+
+Redacció plec de clàusules administratives per la licitació del programa tributari del servei de subministrament d'aigua
+
+2021
+
+920
+
+2279904
+
+F/2021/293
+
+02/03/2021
+
+2101
+
+09/02/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris servei d'arquitecte municipal mes de gener
+
+2021
+
+151
+
+2270601
+
+F/2021/294
+
+02/03/2021
+
+2103
+
+23/02/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris arquitecte municipal mes de febrer
+
+2021
+
+151
+
+2270601
+
+F/2021/295
+
+02/03/2021
+
+35
+
+04/01/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer nau P.I.Les Pinedes, mes de gener
+
+2021
+
+150
+
+202
+
+F/2021/296
+
+02/03/2021
+
+36
+
+02/02/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer nau P.I.Les Pinedes mes de febrer
+
+2021
+
+150
+
+202
+
+F/2021/297
+
+02/03/2021
+
+37
+
+01/03/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer nau P.I. Les Pinedes mes de març
+
+2021
+
+150
+
+202
+
+F/2021/299
+
+02/03/2021
+
+83
+
+29/01/2021
+
+1,15 €
+
+JOAN BIGAS VIDAL
+
+Cinta adhesiva per la brigada municipal
+
+2021
+
+1522
+
+212
+
+F/2021/30
+
+20/02/2021
+
+A 598
+
+05/02/2021
+
+583,00 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/300
+
+02/03/2021
+
+82
+
+29/01/2021
+
+259,66 €
+
+JOAN BIGAS VIDAL
+
+Ajuda per llibres alumne Asley Eden Ochoa
+
+2021
+
+231
+
+48001
+
+F/2021/301
+
+02/03/2021
+
+81
+
+29/01/2021
+
+1.334,68 €
+
+JOAN BIGAS VIDAL
+
+Paper reciclat i material d'oficina
+
+2021
+
+920
+
+22000
+
+F/2021/302
+
+02/03/2021
+
+80
+
+29/01/2021
+
+59,93 €
+
+JOAN BIGAS VIDAL
+
+Material oficina per la biblioteca
+
+2021
+
+920
+
+22000
+
+F/2021/303
+
+02/03/2021
+
+79
+
+29/01/2021
+
+17,19 €
+
+JOAN BIGAS VIDAL
+
+Material oficina policia local
+
+2021
+
+920
+
+22000
+
+F/2021/304
+
+02/03/2021
+
+177
+
+26/02/2021
+
+21,99 €
+
+JOAN BIGAS VIDAL
+
+Còpies de claus, piles pel poliesportiu i rotulació aparcament carrer Ravalet
+
+F/2021/305
+
+02/03/2021
+
+178
+
+26/02/2021
+
+32,82 €
+
+JOAN BIGAS VIDAL
+
+Material per la biblioteca
+
+2021
+
+920
+
+22000
+
+F/2021/306
+
+02/03/2021
+
+179
+
+26/02/2021
+
+23,80 €
+
+JOAN BIGAS VIDAL
+
+Material policia local
+
+2021
+
+920
+
+22000
+
+F/2021/307
+
+02/03/2021
+
+180
+
+26/02/2021
+
+10,66 €
+
+JOAN BIGAS VIDAL
+
+Material joventut
+
+2021
+
+920
+
+22000
+
+F/2021/308
+
+02/03/2021
+
+1062
+
+04/01/2021
+
+164,74 €
+
+B17877887
+
+VENDA I REPARACIÓ MOTONOU, SL
+
+Reparació maquinària brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/31
+
+20/02/2021
+
+A 604
+
+12/02/2021
+
+377,52 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Nebulitzador a bateria
+
+2021
+
+1522
+
+21302
+
+F/2021/310
+
+02/03/2021
+
+2021 30
+
+01/02/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions mes de febrer
+
+2021
+
+920
+
+22001
+
+F/2021/312
+
+02/03/2021
+
+A21066
+
+31/01/2021
+
+90,62 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Energia tèrmica mes de gener
+
+2021
+
+920
+
+22102
+
+F/2021/313
+
+02/03/2021
+
+1531
+
+20/01/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de comunicació i gestió de xarxes socials mes de gener
+
+2021
+
+920
+
+2279903
+
+F/2021/314
+
+02/03/2021
+
+1550
+
+19/02/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de comunicació i gestió de xarxes socials mes de febrer
+
+2021
+
+920
+
+2279903
+
+F/2021/315
+
+02/03/2021
+
+2021-308
+
+23/02/2021
+
+373,00 €
+
+G65739930
+
+ASSOC. MUNICIPIS PER LA INDEPENDÈNCIA
+
+Quota 2021 associació municipis per la independència
+
+2021
+
+920
+
+2270601
+
+F/2021/316
+
+02/03/2021
+
+A A/321
+
+02/03/2021
+
+18,15 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle matrícula DSFK 2406 KCK
+
+2021
+
+920
+
+214
+
+F/2021/317
+
+02/03/2021
+
+T21C00946
+
+02/03/2021
+
+53,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+castració gat fundació fauna
+
+2021
+
+311
+
+22700
+
+F/2021/318
+
+02/03/2021
+
+T21C00947
+
+02/03/2021
+
+85,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+cirugia gata projecte gat fundació fauna
+
+2021
+
+311
+
+22700
+
+F/2021/319
+
+02/03/2021
+
+Emit- 21001
+
+12/01/2021
+
+423,50 €
+
+B55022073
+
+LOGÍSTICA DE GUERRILLA, SL
+
+Lloguer i assistència equipament de so Reis
+
+2021
+
+334
+
+47901
+
+F/2021/32
+
+20/02/2021
+
+A 607
+
+12/02/2021
+
+133,10 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Equips de protecció individual per la brigada municipal
+
+2021
+
+920
+
+22104
+
+F/2021/321
+
+02/03/2021
+
+2083918
+
+22/12/2020
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes de gener
+
+2021
+
+920
+
+2229901
+
+F/2021/322
+
+02/03/2021
+
+2085085
+
+26/01/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes de febrer
+
+2021
+
+920
+
+2229901
+
+F/2021/323
+
+02/03/2021
+
+2086249
+
+24/02/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+fibra òptica mes de març
+
+2021
+
+920
+
+2229901
+
+F/2021/324
+
+02/03/2021
+
+F00463/21
+
+22/01/2021
+
+112,53 €
+
+ESTHER SIRVENT CARBONELL
+
+Procuradora recurs contenciós administratiu 162/19
+
+2021
+
+920
+
+2279904
+
+F/2021/326
+
+02/03/2021
+
+2100011
+
+13/01/2021
+
+130,50 €
+
+A08869042
+
+TALLERES PALAUTORDERA, SA
+
+Joc de xarxes de fúbol
+
+2021
+
+1522
+
+61910
+
+F/2021/327
+
+02/03/2021
+
+2021-0051
+
+20/01/2021
+
+413,46 €
+
+B55365167
+
+AREA LOCAL EXTERIOR SL
+
+Fabricació i instal.lació de vinils per la furgoneta i camió municipal
+
+2021
+
+920
+
+214
+
+F/2021/328
+
+02/03/2021
+
+7
+
+05/01/2021
+
+2.783,00 €
+
+B63699342
+
+ACTUA PRODUCCIONS ARTIST
+
+Cavalcada de Reis
+
+2021
+
+334
+
+47901
+
+F/2021/33
+
+20/02/2021
+
+2/0542
+
+14/01/2021
+
+122,50 €
+
+B55266357
+
+PARRUFU S.L.
+
+Dinar el dia 28/12/2020 Roger Torrent
+
+2021
+
+912
+
+2269901
+
+F/2021/333
+
+02/03/2021
+
+21002
+
+31/01/2021
+
+100,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Taller de memòria mes de gener
+
+2021
+
+231
+
+2279902
+
+F/2021/334
+
+03/03/2021
+
+2021/0001/000854
+
+14/01/2021
+
+1.067,22 €
+
+A17735135
+
+CITYLIFT, S.A.
+
+Manteniment ascensors Ajuntament, Can Llensa, Serafí Pitarra i torre dels Frares
+
+2021
+
+1522
+
+21301
+
+F/2021/335
+
+03/03/2021
+
+21000575
+
+31/01/2021
+
+348,48 €
+
+A58768946
+
+APLICLOR WATER SOLUTIONS, SA
+
+Clor pel servei d'abastament d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/336
+
+03/03/2021
+
+578
+
+15/02/2021
+
+202,53 €
+
+B17123498
+
+TALLERS RIDAURA
+
+reparació martell marca Bosch de la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/337
+
+03/03/2021
+
+2021/0001/001869
+
+15/01/2021
+
+275,88 €
+
+A17735135
+
+CITYLIFT, S.A.
+
+Manteniment Ascensor aparcament Can Llensa 1r trimestre 2021
+
+2021
+
+1522
+
+21301
+
+F/2021/338
+
+03/03/2021
+
+201727
+
+27/07/2020
+
+278,64 €
+
+B30515316
+
+ANARPLAST, SL
+
+Paper reciclat
+
+2021
+
+920
+
+22000
+
+F/2021/339
+
+03/03/2021
+
+Q2021/417
+
+25/01/2021
+
+493,86 €
+
+P5800043A
+
+LOCALRET
+
+Quota 2021
+
+2021
+
+920
+
+2270601
+
+F/2021/34
+
+20/02/2021
+
+2/0544
+
+12/02/2021
+
+100,00 €
+
+B55266357
+
+PARRUFU S.L.
+
+Dos dinars dels premis del concurs de pessebres
+
+2021
+
+334
+
+47901
+
+F/2021/340
+
+03/03/2021
+
+6
+
+13/01/2021
+
+124,51 €
+
+FORN DE PA MASSAGUER
+
+Borregos pels lots de Nadal del 2020 del pesonal
+
+2021
+
+920
+
+2269905
+
+F/2021/344
+
+03/03/2021
+
+CREF21000034
+
+31/01/2021
+
+455,40 €
+
+A08721177
+
+CONDIS SUPERMERCATS SA 561
+
+Compra aliments Càrites
+
+2021
+
+231
+
+48001
+
+F/2021/346
+
+03/03/2021
+
+1/6
+
+31/01/2021
+
+10.648,00 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Acondicionar parcel·la del carrer Ravalet 133 com aparcament
+
+2021
+
+1532
+
+210
+
+F/2021/347
+
+03/03/2021
+
+1/2
+
+31/01/2021
+
+1.765,68 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/348
+
+03/03/2021
+
+1/7
+
+28/02/2021
+
+2.254,13 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reapracions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/35
+
+20/02/2021
+
+2020-0461
+
+13/10/2020
+
+81,68 €
+
+B67321349
+
+COSTA BRAVA BEER COMPANY SL
+
+3 caixes de cerveses per l'activitat Som Cultura
+
+2021
+
+326
+
+22609
+
+F/2021/350
+
+03/03/2021
+
+26
+
+13/01/2021
+
+108,90 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Reparació vehicle Mercedes matrícula 6121BDP
+
+2021
+
+920
+
+214
+
+F/2021/351
+
+03/03/2021
+
+12
+
+19/01/2021
+
+121,00 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Revisió camió Nissan
+
+2021
+
+920
+
+214
+
+F/2021/352
+
+03/03/2021
+
+37
+
+19/01/2021
+
+210,73 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Reparació Nissan Kubistar matrícula 4754FLH
+
+2021
+
+920
+
+214
+
+F/2021/354
+
+03/03/2021
+
+A204
+
+30/01/2021
+
+1.035,91 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material de neteja, material reparacions via pública i d'edificis i altres construccions
+
+F/2021/355
+
+03/03/2021
+
+A467
+
+28/02/2021
+
+1.095,23 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material neteja i vestuari i de reparacions d'edificis, via pública i vehicles
+
+F/2021/356
+
+03/03/2021
+
+255
+
+18/02/2021
+
+600,00 €
+
+G17125832
+
+FONS CATALA DE COOP.AL DESENVOLUPAMENT
+
+quota soci 2021
+
+2021
+
+231
+
+48002
+
+F/2021/358
+
+03/03/2021
+
+CBK21 004097076
+
+01/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/359
+
+03/03/2021
+
+CBK21 004097073
+
+01/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/36
+
+20/02/2021
+
+A00008/21
+
+14/01/2021
+
+100,79 €
+
+J59438820
+
+GESTIÓ VILA-SALBANYA-MARTI SCP.
+
+Desplaçaments de l'advocada a la ciutat de la Justícia de Barcelona i a l'Ajuntament d'Hostalric
+
+2021
+
+920
+
+2279904
+
+F/2021/360
+
+03/03/2021
+
+CBK21 004097074
+
+01/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/361
+
+03/03/2021
+
+CBK21 004097075
+
+01/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/362
+
+03/03/2021
+
+CBK21 004097078
+
+01/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/363
+
+03/03/2021
+
+CBK21 004097077
+
+01/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/364
+
+03/03/2021
+
+1 000350
+
+15/02/2021
+
+23,16 €
+
+B17829581
+
+J.VIÑAS MAGATZEM CONSTRUCCIÓ
+
+material per la rotonda del Bon Preu
+
+2021
+
+1532
+
+210
+
+F/2021/365
+
+03/03/2021
+
+20210334
+
+15/02/2021
+
+377,57 €
+
+A64894736
+
+DULECENTRE, SA
+
+material per recollida brossa
+
+2021
+
+920
+
+22110
+
+F/2021/368
+
+03/03/2021
+
+CREF21000081
+
+28/02/2021
+
+646,31 €
+
+A08721177
+
+CONDIS SUPERMERCATS SA 561
+
+aliments carites mes de febrer
+
+2021
+
+231
+
+48001
+
+F/2021/369
+
+03/03/2021
+
+1 2100106
+
+31/01/2021
+
+65,95 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Reparació tractor tallagespa brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/37
+
+20/02/2021
+
+F00033/21
+
+05/01/2021
+
+2.478,08 €
+
+J63177232
+
+VILA-SALBANYÀ-MARTÍ ADVOCATS ASSOC.SCP
+
+Honoraris jurídics
+
+2021
+
+920
+
+2279904
+
+F/2021/370
+
+03/03/2021
+
+A 82
+
+29/01/2021
+
+32,20 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+Vestuari policia local
+
+2021
+
+920
+
+22104
+
+F/2021/371
+
+03/03/2021
+
+21NA 006638
+
+21/01/2021
+
+331,60 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Guants de nitril
+
+2021
+
+920
+
+22110
+
+F/2021/372
+
+03/03/2021
+
+21NA 006639
+
+21/01/2021
+
+169,80 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Líquid multiusos i senyalització lluminària via pública
+
+F/2021/373
+
+03/03/2021
+
+16340
+
+14/02/2021
+
+197,98 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+minorador de ph i clor granulat piscina
+
+2021
+
+1522
+
+219
+
+F/2021/374
+
+03/03/2021
+
+16341
+
+14/02/2021
+
+35,86 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+material reparacions Ajuntament
+
+2021
+
+1522
+
+212
+
+F/2021/375
+
+03/03/2021
+
+A 312
+
+28/02/2021
+
+195,45 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+vestuari brigada municipal
+
+2021
+
+920
+
+22104
+
+F/2021/376
+
+03/03/2021
+
+FAV-21300-000521
+
+31/01/2021
+
+819,28 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment i Suport aplicació ABSIS Firm@, Comptabilitat i Gestió tributària mes de gener
+
+2021
+
+920
+
+2279902
+
+F/2021/377
+
+03/03/2021
+
+FAV-21300-000671
+
+24/02/2021
+
+968,00 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Servei de tancament de l'exercici 2020
+
+2021
+
+920
+
+2279904
+
+F/2021/378
+
+03/03/2021
+
+FAV-21300-000683
+
+28/02/2021
+
+819,28 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment i suport aplicació ABSIS Firm@, Comptabilitat i Gestió tributària mes de febrer
+
+2021
+
+920
+
+2279902
+
+F/2021/379
+
+03/03/2021
+
+1210073055
+
+28/01/2021
+
+71,66 €
+
+G28029643
+
+SOCIETAT GENERAL D'AUTORS I EDITORS
+
+SGAE bar Racó del Casal, 1r trimestre
+
+2021
+
+338
+
+22699
+
+F/2021/38
+
+20/02/2021
+
+F00045/21
+
+12/01/2021
+
+1.367,30 €
+
+J63177232
+
+VILA-SALBANYÀ-MARTÍ ADVOCATS ASSOC.SCP
+
+Honoraris jurídics
+
+2021
+
+920
+
+2279904
+
+F/2021/380
+
+03/03/2021
+
+21NA 012346
+
+03/02/2021
+
+192,87 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+mono de protecció per les eleccions del 14F
+
+2021
+
+920
+
+22104
+
+F/2021/381
+
+03/03/2021
+
+21NA 019713
+
+19/02/2021
+
+191,34 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+material per reparacions d'edificis
+
+2021
+
+1522
+
+212
+
+F/2021/382
+
+03/03/2021
+
+A21106
+
+28/02/2021
+
+717,03 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes de febrer
+
+2021
+
+920
+
+22102
+
+F/2021/383
+
+03/03/2021
+
+21042
+
+01/03/2021
+
+371,47 €
+
+B67156935
+
+UP RENT LLOGUERS, S.L.
+
+Lloguer camió cistella 24,25 i 26 de febrer. Reparacions enll. públic
+
+2021
+
+165
+
+22199
+
+F/2021/384
+
+03/03/2021
+
+T/27
+
+19/01/2021
+
+108,03 €
+
+JORDI APARICIO FOTÒGRAF
+
+Foto reportatge substitució llums led
+
+2021
+
+920
+
+2229902
+
+F/2021/385
+
+03/03/2021
+
+T/79
+
+18/02/2021
+
+96,03 €
+
+JORDI APARICIO FOTÒGRAF
+
+Reportatge fotogràfic cavalcada Reis
+
+2021
+
+334
+
+47901
+
+F/2021/386
+
+03/03/2021
+
+6-P
+
+05/02/2021
+
+290,40 €
+
+JOSEP MA. FERNANDEZ PUJOLAR(FERR.PUJOLAR
+
+Candaus especials
+
+2021
+
+1522
+
+212
+
+F/2021/387
+
+03/03/2021
+
+F21012
+
+19/01/2021
+
+9.801,00 €
+
+B17646563
+
+A.B.M. SERVEIS D'ENGINYERIA I CONSULTING SLU
+
+Projecte de consolidació dels talussos i reconstrucció dels vials afectats pel temporal Glòria
+
+2021
+
+1522
+
+61903
+
+F/2021/389
+
+03/03/2021
+
+A19/22
+
+03/03/2021
+
+280,00 €
+
+Dolors Cabrera Soriano
+
+Club de lectura infantil
+
+2021
+
+3321
+
+47901
+
+F/2021/39
+
+20/02/2021
+
+2021-1
+
+15/02/2021
+
+30.017,64 €
+
+U01720200
+
+UTE JOSE MARIA SÁNCHEZ GARCIA I ADRIANA VÀZQUEZ BALLÓ
+
+30% projecte restauració del cavaller del castell
+
+2021
+
+1522
+
+68201
+
+F/2021/390
+
+03/03/2021
+
+A/20210000977
+
+04/02/2021
+
+327,60 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Edicte al DOGC aprovació inicial projecte consolidació talussos i reconstrucció C/Bonaventura Codina i Turó de l'Home
+
+2021
+
+920
+
+22001
+
+F/2021/391
+
+03/03/2021
+
+A/20210000978
+
+04/02/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Edicte DOGC informació pública instal·lació deixalleria
+
+2021
+
+920
+
+22001
+
+F/2021/392
+
+03/03/2021
+
+B 2021171
+
+23/02/2021
+
+470,69 €
+
+B66970914
+
+INSTALSERVIS MUNTATGES VALLES, SL
+
+revisió extintors
+
+2021
+
+1522
+
+21301
+
+F/2021/393
+
+03/03/2021
+
+30372
+
+26/01/2021
+
+920,30 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores Ajuntament
+
+2021
+
+920
+
+22000
+
+F/2021/394
+
+03/03/2021
+
+30496
+
+29/01/2021
+
+109,28 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies màquina LBP-6780X oficines
+
+2021
+
+920
+
+22000
+
+F/2021/395
+
+03/03/2021
+
+30822
+
+01/03/2021
+
+193,43 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Manteniment copiadores 1r i 2n pis Ajuntament
+
+2021
+
+1522
+
+21301
+
+F/2021/396
+
+03/03/2021
+
+171940126987
+
+15/02/2021
+
+399,00 €
+
+A28076420
+
+REPSOL BUTANO, SA
+
+30 bombones butà per serveis socials
+
+2021
+
+231
+
+48001
+
+F/2021/397
+
+03/03/2021
+
+RI 21000688
+
+15/01/2021
+
+97,51 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua de l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/398
+
+03/03/2021
+
+RI 21002278
+
+25/01/2021
+
+39,26 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua de l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/399
+
+03/03/2021
+
+RI 21011358
+
+15/02/2021
+
+68,60 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Garrafes per les fonts d'aigua de l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/400
+
+03/03/2021
+
+SC2021 378
+
+08/02/2021
+
+40,00 €
+
+B63421937
+
+CODINA I TORRUELLAS, SL
+
+Lloguer motoaixada per la rotonda del Bon Preu
+
+2021
+
+1532
+
+210
+
+F/2021/401
+
+03/03/2021
+
+B2102397
+
+25/02/2021
+
+65,10 €
+
+B64550247
+
+BOTIQUIN SANS, SLU
+
+mantes isotèrmiques policia local
+
+2021
+
+920
+
+2269905
+
+F/2021/402
+
+03/03/2021
+
+Emit- 535
+
+11/02/2021
+
+968,00 €
+
+B99469298
+
+GESMAR SERVICIOS CULTURALES, SL
+
+concert grup 4gami per cap d'any
+
+2021
+
+334
+
+47901
+
+F/2021/405
+
+03/03/2021
+
+RV21 175
+
+15/02/2021
+
+278,30 €
+
+B58561978
+
+RECLAM PUBLICITARI SL
+
+Publicació publicitària del municipi a la revista Reclam Magazine
+
+2021
+
+334
+
+2210502
+
+F/2021/406
+
+03/03/2021
+
+2102
+
+03/03/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Honoraris enginyer municipal mes de gener
+
+2021
+
+151
+
+2270602
+
+F/2021/407
+
+03/03/2021
+
+2103
+
+03/03/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Honoraris enginyer municipal mes de febrer
+
+2021
+
+151
+
+2270602
+
+F/2021/408
+
+03/03/2021
+
+2210113
+
+26/01/2021
+
+113,74 €
+
+B65069122
+
+INSTALPONCE, SL
+
+Revisió equip climatització
+
+2021
+
+1522
+
+21301
+
+F/2021/409
+
+03/03/2021
+
+0000 06
+
+03/03/2021
+
+544,50 €
+
+B55018105
+
+MONMART SERVEIS JARDINERIA I FORESTAL,SL
+
+Desbrossar zona del abocament incontrolat a la zona esportiva municipal
+
+2021
+
+1522
+
+61911
+
+F/2021/41
+
+20/02/2021
+
+FN21-00135
+
+31/01/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Administració i gestió laboral mes de gener
+
+2021
+
+920
+
+2279901
+
+F/2021/410
+
+04/03/2021
+
+1 1210200260
+
+28/02/2021
+
+20,18 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+material reparacions deixalleria
+
+2021
+
+1522
+
+212
+
+F/2021/411
+
+04/03/2021
+
+1 1210200384
+
+28/02/2021
+
+240,32 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+armari informàtica per la deixalleria
+
+2021
+
+1522
+
+212
+
+F/2021/412
+
+04/03/2021
+
+30843
+
+04/03/2021
+
+482,39 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+quota residual corresponent al contracte de renting de dos equip canon
+
+2021
+
+920
+
+206
+
+F/2021/413
+
+04/03/2021
+
+53140102084577
+
+05/02/2021
+
+482,39 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+lloguer copiadores, període 02/02/2021 al 01/03/2021
+
+2021
+
+920
+
+206
+
+F/2021/414
+
+04/03/2021
+
+53140102112320
+
+08/02/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+lloguer copiadores, període 17/02/2021 al 16/03/2021
+
+2021
+
+920
+
+206
+
+F/2021/415
+
+04/03/2021
+
+53140102020645
+
+11/01/2021
+
+482,39 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores, període: 02/01/2021 al 01/02/2021
+
+2021
+
+920
+
+206
+
+F/2021/416
+
+04/03/2021
+
+53140102049420
+
+12/01/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Quota lloguer copiadores, període: 17/01/2021 al 16/02/2021
+
+2021
+
+920
+
+206
+
+F/2021/417
+
+04/03/2021
+
+RI 21015448
+
+28/02/2021
+
+19,42 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+aigua per les fonts d'aigua del personal
+
+2021
+
+920
+
+22101
+
+F/2021/418
+
+04/03/2021
+
+1 210076
+
+04/03/2021
+
+114,35 €
+
+B55135644
+
+ELECTRÒNICA GIRONA 2012, SL
+
+Reparació vehicle Dacia Duster matrícula 7899KFM
+
+2021
+
+920
+
+214
+
+F/2021/419
+
+04/03/2021
+
+202100076
+
+28/02/2021
+
+610,86 €
+
+B55134969
+
+SELVAMETALL, SL
+
+reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/420
+
+04/03/2021
+
+2021002922
+
+04/03/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+liquidació conveni administratius Benestar Social gener
+
+2021
+
+231
+
+46510
+
+F/2021/421
+
+04/03/2021
+
+21003
+
+28/02/2021
+
+100,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+taller de memòria, programa PaP gestionat pel PIGG I C mes de febrer.
+
+2021
+
+231
+
+2279902
+
+F/2021/422
+
+04/03/2021
+
+A 33504
+
+03/03/2021
+
+23,23 €
+
+Q0801175A
+
+CONSORCI ADMINISTRACIÓ OBERTA CATALUNYA
+
+Targeta T-CAT Anna Lòpez Sanuy
+
+2021
+
+920
+
+2269905
+
+F/2021/423
+
+04/03/2021
+
+2021002876
+
+04/03/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes de gener
+
+2021
+
+231
+
+46502
+
+F/2021/424
+
+04/03/2021
+
+210038
+
+28/02/2021
+
+605,58 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/425
+
+05/03/2021
+
+CBK21 004177672
+
+02/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/426
+
+05/03/2021
+
+FN21-00256
+
+28/02/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei administració i gestió laboral mes de febrer
+
+2021
+
+920
+
+2279901
+
+F/2021/427
+
+05/03/2021
+
+01 00000285
+
+28/02/2021
+
+70,79 €
+
+A17050063
+
+INSTALACIONES ELECTRICAS CAT SA
+
+Material reparacions servei d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/428
+
+05/03/2021
+
+2021002929
+
+05/03/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes de gener
+
+2021
+
+231
+
+46501
+
+F/2021/429
+
+05/03/2021
+
+2100178
+
+26/02/2021
+
+389,52 €
+
+B55255251
+
+ENVIROCAT SERVEIS, SL
+
+Reparació Nissan Cabstar matrícula 1168 GJR
+
+2021
+
+920
+
+214
+
+F/2021/430
+
+05/03/2021
+
+Q 2021/Q/396
+
+10/02/2021
+
+749,00 €
+
+G66436064
+
+ASSOCIACIO CATALANA DE MUNICIPIS
+
+quota 2021
+
+2021
+
+920
+
+2270601
+
+F/2021/431
+
+05/03/2021
+
+12251
+
+19/02/2021
+
+135,52 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Manteniment anual sisternes de seguretat castell
+
+2021
+
+1522
+
+21301
+
+F/2021/432
+
+05/03/2021
+
+12255
+
+26/02/2021
+
+2.088,65 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Instal·lació sistema de seguretat deixalleria municipal
+
+2021
+
+1522
+
+61901
+
+F/2021/433
+
+05/03/2021
+
+12261
+
+01/03/2021
+
+802,23 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Manteniment anual sisternes de seguretat
+
+2021
+
+1522
+
+21301
+
+F/2021/434
+
+05/03/2021
+
+Emit- 137
+
+28/02/2021
+
+326,70 €
+
+B17235813
+
+CUBAS Y CONTENEDORES PALLARÉS, SL
+
+Inspecció canonades vestuaris zona esportiva
+
+2021
+
+1522
+
+21301
+
+F/2021/435
+
+05/03/2021
+
+65492752
+
+09/02/2021
+
+202,63 €
+
+B82080177
+
+RICOH España S.L.U.
+
+Tinta per la impressora de serveis socials
+
+2021
+
+920
+
+22000
+
+F/2021/436
+
+05/03/2021
+
+2021-0143
+
+05/03/2021
+
+340,01 €
+
+B55365167
+
+AREA LOCAL EXTERIOR SL
+
+Vinils portes deixalleria
+
+2021
+
+1522
+
+212
+
+F/2021/438
+
+08/03/2021
+
+CBK21 004369901
+
+05/03/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/439
+
+08/03/2021
+
+CBK21 004369721
+
+05/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/440
+
+08/03/2021
+
+CBK21 004369722
+
+05/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/441
+
+08/03/2021
+
+53140102177581
+
+08/03/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/03/2021 al 16/04/2021
+
+2021
+
+920
+
+206
+
+F/2021/442
+
+08/03/2021
+
+A 1320
+
+05/03/2021
+
+501,79 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/443
+
+09/03/2021
+
+01/2021
+
+22/01/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+servei coordinador de turisme mes de gener
+
+2021
+
+334
+
+22799
+
+F/2021/444
+
+09/03/2021
+
+S21 1177
+
+09/03/2021
+
+119,35 €
+
+B17140906
+
+AGROSALVI, SL
+
+liquid concentrador per atreure vespes
+
+2021
+
+1532
+
+210
+
+F/2021/445
+
+09/03/2021
+
+A 2020/A/50034
+
+10/12/2020
+
+477,93 €
+
+B73553414
+
+GRUPO TELEFONICO SUEÑOS 07
+
+Paper reciclat
+
+2021
+
+920
+
+22000
+
+F/2021/446
+
+09/03/2021
+
+A 2021/A/51099
+
+22/02/2021
+
+479,16 €
+
+B73553414
+
+GRUPO TELEFONICO SUEÑOS 07
+
+caixa de folis reciclats
+
+2021
+
+920
+
+22000
+
+F/2021/447
+
+09/03/2021
+
+410332
+
+01/02/2021
+
+175,45 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Díptics premis literaris
+
+2021
+
+3321
+
+47901
+
+F/2021/448
+
+09/03/2021
+
+410467
+
+15/02/2021
+
+269,83 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Placa metracrilat subvenció deixalleria municipal
+
+2021
+
+920
+
+2269905
+
+F/2021/449
+
+09/03/2021
+
+410532
+
+16/02/2021
+
+36,30 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Punts de llilbre per la biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/450
+
+09/03/2021
+
+410733
+
+01/03/2021
+
+59,29 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Cartells setmana lila
+
+2021
+
+334
+
+47906
+
+F/2021/451
+
+09/03/2021
+
+410732
+
+01/03/2021
+
+208,12 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Díptics setmana lila
+
+2021
+
+334
+
+47906
+
+F/2021/452
+
+09/03/2021
+
+AL/37627
+
+04/03/2021
+
+87,06 €
+
+B58811241
+
+FERRETERIA GRIMAL SL.
+
+Material per reparar estanteria can Sua
+
+2021
+
+1522
+
+212
+
+F/2021/453
+
+09/03/2021
+
+AtriumPres-21/0003
+
+24/02/2021
+
+500,00 €
+
+B08423550
+
+INTERNATIONAL EDITORS CO. SL
+
+Cessió de drets del conte La Creu de l'Stefan Zweig
+
+2021
+
+920
+
+22001
+
+F/2021/454
+
+09/03/2021
+
+2021 48
+
+01/03/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí local de subvencions mes de març
+
+2021
+
+920
+
+22001
+
+F/2021/455
+
+09/03/2021
+
+2021 78
+
+28/02/2021
+
+2.988,23 €
+
+B62400262
+
+MODI, SL
+
+Instal·lació de la fibra òptica a la deixalleria municipal
+
+2021
+
+1621
+
+60902
+
+F/2021/456
+
+09/03/2021
+
+Factura 364
+
+02/03/2021
+
+582,93 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial, mesos de gener a març
+
+2021
+
+920
+
+2279902
+
+F/2021/457
+
+09/03/2021
+
+4003047856
+
+31/01/2021
+
+1.373,39 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei correu postal mes de gener
+
+2021
+
+920
+
+2229901
+
+F/2021/458
+
+09/03/2021
+
+4003071752
+
+28/02/2021
+
+1.215,12 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei correu postal mes de febrer
+
+2021
+
+920
+
+2229901
+
+F/2021/460
+
+09/03/2021
+
+2021 202110059
+
+22/01/2021
+
+538,45 €
+
+B63558530
+
+Hidrotec Sanejament S.L
+
+Inspecció amb càmera de les coronades muralla
+
+2021
+
+161
+
+213
+
+F/2021/461
+
+09/03/2021
+
+2021- 8
+
+28/02/2021
+
+1.633,50 €
+
+B55028393
+
+CORSUNSKY
+
+Assessorament jurídic en la delegació de competències dels òrgans col·legiats
+
+2021
+
+920
+
+2279904
+
+F/2021/463
+
+09/03/2021
+
+4
+
+04/03/2021
+
+450,12 €
+
+B66920166
+
+Fetalpais S.L.
+
+Mascaretes per la setmana lila
+
+2021
+
+912
+
+2269901
+
+F/2021/464
+
+09/03/2021
+
+F/21/Q/231
+
+01/03/2021
+
+711,87 €
+
+G08797771
+
+FEDERACIO DE MUNICIPIS DE CATALUNYA
+
+quota soci federació de Municipis de Catalunya
+
+2021
+
+920
+
+2270601
+
+F/2021/465
+
+10/03/2021
+
+2021003027
+
+05/03/2021
+
+634,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Recollida d'animals 4t trimestre 2020
+
+2021
+
+231
+
+46506
+
+F/2021/466
+
+10/03/2021
+
+2021003292
+
+09/03/2021
+
+377,50 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes de desembre
+
+2021
+
+231
+
+46504
+
+F/2021/467
+
+10/03/2021
+
+2021002828
+
+02/03/2021
+
+1.272,11 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes de desembre
+
+2021
+
+231
+
+46505
+
+F/2021/468
+
+10/03/2021
+
+108
+
+10/03/2021
+
+4.789,18 €
+
+B17605544
+
+TANCATS DE LA SELVA, SL
+
+subministrament i col·locació xarxes camps de futbol
+
+2021
+
+1522
+
+61910
+
+F/2021/469
+
+10/03/2021
+
+12467
+
+10/03/2021
+
+30,25 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+aplicació anual de les alarmes
+
+2021
+
+1522
+
+21301
+
+F/2021/471
+
+10/03/2021
+
+A A000233986
+
+28/02/2021
+
+223,37 €
+
+A79707345
+
+SOLRED S.A.
+
+consum combustible policia local mes de febrer
+
+2021
+
+920
+
+22103
+
+F/2021/472
+
+10/03/2021
+
+210012
+
+01/03/2021
+
+302,50 €
+
+B61466561
+
+CONSTRUCCIONS RAMON RABIONET, SL
+
+col·locació llums camp de futbol
+
+2021
+
+1522
+
+21301
+
+F/2021/473
+
+10/03/2021
+
+A/20210002567
+
+10/03/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+edicte al DOGC projecte urbanització camí dels ollers
+
+2021
+
+920
+
+22001
+
+F/2021/474
+
+11/03/2021
+
+086161882603 0726 PMR101N0107849
+
+09/03/2021
+
+101,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+gas pavelló periode 05/02/2021 al 05/03/2021
+
+2021
+
+920
+
+22102
+
+F/2021/475
+
+11/03/2021
+
+CBK21 004476204
+
+09/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/476
+
+11/03/2021
+
+CBK21 004532585
+
+10/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/477
+
+11/03/2021
+
+CBK21 004532584
+
+10/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/478
+
+11/03/2021
+
+19
+
+01/01/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG, mes de gener
+
+2021
+
+920
+
+2279902
+
+F/2021/479
+
+11/03/2021
+
+11747
+
+01/01/2021
+
+160,45 €
+
+B55061519
+
+INSELEG SEGURIDAD, SL
+
+Manteniment anual sistema de seguretat de la piscina municipal
+
+2021
+
+1522
+
+21301
+
+F/2021/480
+
+11/03/2021
+
+9
+
+01/01/2021
+
+208,12 €
+
+B25567173
+
+SERRA & SULLÀ CONSULTORS, SL
+
+Butlletí Local de Subvencions mes de gener
+
+2021
+
+920
+
+22001
+
+F/2021/481
+
+11/03/2021
+
+2021/0000016
+
+01/01/2021
+
+122,50 €
+
+A61135521
+
+DIARI DE GIRONA
+
+Subscripció Diari de Girona, 1r timestre 2021
+
+2021
+
+920
+
+22001
+
+F/2021/482
+
+11/03/2021
+
+S 2021/0000016
+
+01/01/2021
+
+122,50 €
+
+A61135521
+
+DIARI DE GIRONA
+
+subscripció al Diari de Girona, 1r trimestre
+
+2021
+
+920
+
+22001
+
+F/2021/483
+
+11/03/2021
+
+63
+
+18/01/2021
+
+2.359,50 €
+
+ALEXIS BOURIO RUIZ
+
+Espectacle cavalcada de reis
+
+2021
+
+334
+
+47901
+
+F/2021/484
+
+11/03/2021
+
+410071
+
+11/01/2021
+
+101,64 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Lona obres reparacions danys Glòria
+
+2021
+
+920
+
+2229901
+
+F/2021/485
+
+11/03/2021
+
+1564
+
+11/03/2021
+
+695,75 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Programació i manteniment anual del web decidimhostalric.cat
+
+2021
+
+920
+
+2229902
+
+F/2021/486
+
+11/03/2021
+
+2021003380
+
+10/03/2021
+
+8.043,07 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta gener
+
+2021
+
+1621
+
+46501
+
+F/2021/487
+
+12/03/2021
+
+082035370184 0505 PLR108N0011640
+
+03/03/2021
+
+61,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/ravalet periode 31/01/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/488
+
+12/03/2021
+
+082035898407 0366 PMR101N0092192
+
+04/03/2021
+
+157,59 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. coronel estrada periode 02/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/489
+
+12/03/2021
+
+082035370448 0484 PLR108N0011641
+
+03/03/2021
+
+13,07 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. via romana periode 01/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/490
+
+12/03/2021
+
+082035370108 0511 PLR108N0011639
+
+03/03/2021
+
+59,40 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. coronel estrada periode 01/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/491
+
+12/03/2021
+
+082035898050 0398 PLR108N0011650
+
+03/03/2021
+
+250,22 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. p.i les pinedes periode 01/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/492
+
+12/03/2021
+
+082035898139 0385 PMR101N0087355
+
+03/03/2021
+
+236,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/montnegre periode 01/02/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/493
+
+12/03/2021
+
+082035898099 0383 PLR108N0011651
+
+03/03/2021
+
+312,42 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. p.i les pinedes periode 01/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/494
+
+12/03/2021
+
+082035898859 0361 PMR101N0092196
+
+04/03/2021
+
+150,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. plaça catalunya periode 31/01/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/495
+
+12/03/2021
+
+082035898314 0385 PMR101N0097478
+
+05/03/2021
+
+300,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. fortalesa periode 01/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/496
+
+12/03/2021
+
+082035898217 0385 PMR101N0095408
+
+05/03/2021
+
+865,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. camp de futbol periode 31/01/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/497
+
+12/03/2021
+
+082035898352 0385 PMR101N0101526
+
+08/03/2021
+
+360,59 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. coronel estrada periode 01/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/498
+
+12/03/2021
+
+082035898576 0370 PMR101N0095410
+
+05/03/2021
+
+466,54 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. fortalesa periode 31/01/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/499
+
+12/03/2021
+
+082035898595 0518 PMR101N0098553
+
+05/03/2021
+
+10,22 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. casal dels avis periode 02/03/2021 al 03/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/500
+
+12/03/2021
+
+082035898504 0366 PMR101N0092193
+
+04/03/2021
+
+110,52 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. tanatori periode 31/01/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/501
+
+12/03/2021
+
+082035898831 0366 PMR101N0087356
+
+03/03/2021
+
+348,36 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. can llensa periode 13/02/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/502
+
+12/03/2021
+
+082035898542 0370 PMR101N0092194
+
+04/03/2021
+
+300,30 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/poeta ruyra periode 31/01/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/503
+
+12/03/2021
+
+082035898255 0425 PMR101N0092191
+
+04/03/2021
+
+643,38 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou vell periode 31/01/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/504
+
+12/03/2021
+
+082035898669 0366 PMR101N0095411
+
+05/03/2021
+
+1.294,42 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. ajuntament periode 31/01/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/505
+
+12/03/2021
+
+082035898810 0370 PMR101N0092195
+
+04/03/2021
+
+388,58 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/girona periode 31/01/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/506
+
+12/03/2021
+
+082036104439 0314 PMR101N0092608
+
+04/03/2021
+
+453,60 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. punt carrega vehicles electrics periode 31/01/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/507
+
+12/03/2021
+
+082035898595 0503 PMR108N0005718
+
+04/03/2021
+
+353,45 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. casal dels avis periode 26/01/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/508
+
+12/03/2021
+
+082035898177 0391 PMR108N0005599
+
+03/03/2021
+
+855,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. via romana periode 01/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/509
+
+12/03/2021
+
+082035371188 0483 PNR101N0070060
+
+04/03/2021
+
+27,60 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. carretera c-35 periode 25/02/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/510
+
+12/03/2021
+
+082035371188 0479 PNR108N0005449
+
+03/03/2021
+
+211,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. carretera c-35 periode 01/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/511
+
+12/03/2021
+
+082035806004 0385 PPR101N0030182
+
+03/03/2021
+
+166,91 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. fortalesa periode 31/01/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/512
+
+12/03/2021
+
+082035370184 0511 PLR101N0101916
+
+04/03/2021
+
+8,69 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/ravalet periode 25/02/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/513
+
+12/03/2021
+
+082035898031 0404 PLR101N0097901
+
+03/03/2021
+
+310,99 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/josep forner periode 01/02/2021 al 28/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/514
+
+12/03/2021
+
+082035370108 0524 PLR101N0103387
+
+04/03/2021
+
+10,88 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. coronel estrada periode 25/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/515
+
+12/03/2021
+
+082035370448 0499 PLR101N0103388
+
+04/03/2021
+
+2,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. via romana periode 25/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/516
+
+12/03/2021
+
+A/20210002672
+
+12/03/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Edicte DOGC aprovació bases convocatoria plaça oficial segona brigada municipal
+
+2021
+
+920
+
+22001
+
+F/2021/518
+
+14/03/2021
+
+CBK21 004604338
+
+12/03/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/519
+
+14/03/2021
+
+CBK21 004604339
+
+12/03/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/520
+
+15/03/2021
+
+4
+
+15/03/2021
+
+1.847,63 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer local casal dels avis mes d'abril
+
+2021
+
+150
+
+202
+
+F/2021/522
+
+15/03/2021
+
+30976
+
+15/03/2021
+
+707,85 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Manteniment impressores canon 1r i 2n pis del 03/03/2021 al 02/03/2022
+
+2021
+
+1522
+
+21301
+
+F/2021/524
+
+15/03/2021
+
+A 450210
+
+15/03/2021
+
+762,30 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+Líquid higienitzant COVID-19
+
+2021
+
+920
+
+22110
+
+F/2021/525
+
+16/03/2021
+
+CBK21 004667469
+
+15/03/2021
+
+7,26 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/526
+
+16/03/2021
+
+CBK21 004667468
+
+15/03/2021
+
+1,09 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/528
+
+16/03/2021
+
+584
+
+12/03/2021
+
+2.722,50 €
+
+B67164384
+
+PERSONALITZACIÓ D ESPAIS PÚBLICS
+
+Manteniment i condicionament dels parcs infantils
+
+2021
+
+171
+
+635
+
+F/2021/529
+
+16/03/2021
+
+A 210031
+
+15/03/2021
+
+762,30 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Líquid higienitzant COVID-19
+
+2021
+
+920
+
+22110
+
+F/2021/53
+
+20/02/2021
+
+Emit- 21002
+
+18/01/2021
+
+3.630,00 €
+
+B62305248
+
+PHILAE, Ingeniería de Proyectos S.L.
+
+Direcció Facultativa i Coordinació de Seguretat i Salut de l'actuació de renovació de l'enllumenat exterior
+
+2021
+
+1522
+
+61907
+
+F/2021/531
+
+16/03/2021
+
+20210038
+
+12/03/2021
+
+447,70 €
+
+EVA BAUTISTA TORREMILANS
+
+Auditoria SEO web turisme
+
+2021
+
+334
+
+2210502
+
+F/2021/532
+
+16/03/2021
+
+03/21
+
+05/03/2021
+
+490,05 €
+
+MULLERA-CONSTRUCC I REFORMES
+
+Reparació voreres c/ravalet
+
+2021
+
+1532
+
+210
+
+F/2021/533
+
+16/03/2021
+
+202102523
+
+12/03/2021
+
+659,45 €
+
+G08546665
+
+INSTITUT DE TECNOLOGIA CONSTRUCC DE CAT.
+
+Renovació bases de dades BEDEC
+
+2021
+
+920
+
+2279902
+
+F/2021/535
+
+16/03/2021
+
+S21 1372
+
+16/03/2021
+
+236,94 €
+
+B17140906
+
+AGROSALVI, SL
+
+Líquid concentrat per atreure vespes
+
+2021
+
+1532
+
+210
+
+F/2021/536
+
+17/03/2021
+
+CBK21 004708986
+
+16/03/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/537
+
+17/03/2021
+
+0 201543
+
+15/03/2021
+
+1.312,85 €
+
+B67152173
+
+CROUS EXPERT SL
+
+Reparació tirolina del parc del Bon Repòs
+
+2021
+
+171
+
+215
+
+F/2021/538
+
+17/03/2021
+
+31036
+
+17/03/2021
+
+84,40 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Manteniment copiadora brigada municipal del 26/01/2021 al 25/01/2022
+
+2021
+
+1522
+
+21301
+
+F/2021/539
+
+17/03/2021
+
+3188
+
+17/03/2021
+
+1.028,50 €
+
+B65519712
+
+Gent i terra S.L.
+
+Publicitat a la revista Vallesos
+
+2021
+
+334
+
+2210502
+
+F/2021/54
+
+20/02/2021
+
+Emit- 189
+
+20/01/2021
+
+169,40 €
+
+B66055591
+
+AUBRAS TECHNOLOGY SL
+
+Tapacolls per la policia local i mascaretes per la brigada municipal
+
+2021
+
+920
+
+22104
+
+F/2021/540
+
+18/03/2021
+
+082035370389 0315 PLR108N0012533
+
+16/03/2021
+
+25,98 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pistes petanca periode 14/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/541
+
+18/03/2021
+
+082035897990 0383 PLR108N0012488
+
+15/03/2021
+
+59,47 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. plaça de la vila periode 08/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/542
+
+18/03/2021
+
+082035818396 0249 PLR108N0012532
+
+16/03/2021
+
+11,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. escola de música periode 14/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/543
+
+18/03/2021
+
+082035898747 0393 PMR101N0112332
+
+12/03/2021
+
+49,19 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou vell periode 02/03/2021 al 03/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/544
+
+18/03/2021
+
+082035371116 0386 PNR101N0086986
+
+15/03/2021
+
+61,49 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. can sua periode 25/02/2021 al 09/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/545
+
+18/03/2021
+
+082035898747 0389 PMR108N0006215
+
+11/03/2021
+
+1.477,35 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou vell periode 31/01/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/546
+
+18/03/2021
+
+082035371116 0371 PNR108N0006047
+
+12/03/2021
+
+80,95 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. can sua periode 09/02/2021 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/547
+
+18/03/2021
+
+210016
+
+15/02/2021
+
+425,05 €
+
+CARLES SALA TORRENT, MAT.CONSTRUCCIÓ
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/548
+
+18/03/2021
+
+410855
+
+15/03/2021
+
+208,12 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Diptics setmana lila
+
+2021
+
+334
+
+47906
+
+F/2021/549
+
+18/03/2021
+
+EM2021-069
+
+17/03/2021
+
+1.210,00 €
+
+B65576878
+
+Easypromos, S.L.
+
+Subscripció anual protecció xarxes socials
+
+2021
+
+920
+
+2279902
+
+F/2021/55
+
+20/02/2021
+
+Emit- 190
+
+02/02/2021
+
+292,82 €
+
+B66055591
+
+AUBRAS TECHNOLOGY SL
+
+9 Mascaretes transparents per la biblioteca i 20 blanques per l'OAC
+
+2021
+
+920
+
+22104
+
+F/2021/550
+
+18/03/2021
+
+13
+
+18/03/2021
+
+58,27 €
+
+E55329981
+
+VILA TUSELL CB
+
+Medicació 4t trimestre Josefina Moreno
+
+2021
+
+231
+
+48001
+
+F/2021/551
+
+18/03/2021
+
+14
+
+18/03/2021
+
+198,07 €
+
+E55329981
+
+VILA TUSELL CB
+
+Aliments càrites mes de març
+
+2021
+
+231
+
+48001
+
+F/2021/552
+
+19/03/2021
+
+082035370389 0321 PLR108N0012570
+
+17/03/2021
+
+31,06 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pistes petanca periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/553
+
+19/03/2021
+
+082035818396 0253 PLR108N0012569
+
+17/03/2021
+
+13,01 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. escola de música periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/554
+
+19/03/2021
+
+T21C01297
+
+19/03/2021
+
+131,97 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Castració gat fundació fauna, projecte gat
+
+2021
+
+311
+
+22700
+
+F/2021/555
+
+19/03/2021
+
+17/2021
+
+15/03/2021
+
+277,89 €
+
+EVA GONZÁLEZ ASENSIO
+
+Hora del conte a l'escola
+
+2021
+
+3321
+
+47901
+
+F/2021/556
+
+19/03/2021
+
+B 2021257
+
+19/03/2021
+
+13,92 €
+
+B66970914
+
+INSTALSERVIS MUNTATGES VALLES, SL
+
+revisió extintors
+
+2021
+
+1522
+
+21301
+
+F/2021/557
+
+19/03/2021
+
+1567
+
+19/03/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+Servei de comunicació i gestió de xarxes socials mes de març
+
+2021
+
+920
+
+2279903
+
+F/2021/558
+
+20/03/2021
+
+CBK21 004802265
+
+19/03/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/559
+
+20/03/2021
+
+CBK21 004802266
+
+19/03/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/560
+
+20/03/2021
+
+21/ 00190
+
+20/03/2021
+
+3.346,24 €
+
+B17772203
+
+SERVISYSTEM LLORET, SL
+
+Sistema videvigilància per al control de les instal·lacions de la deixalleria municipal
+
+2021
+
+1522
+
+61901
+
+F/2021/561
+
+22/03/2021
+
+BPX0321 2901
+
+15/03/2021
+
+2.722,50 €
+
+B55189450
+
+BLAU PIXEL INTERNET, SL
+
+50% disseny i programació web municipal
+
+2021
+
+920
+
+22002
+
+F/2021/562
+
+22/03/2021
+
+163
+
+17/03/2021
+
+1.784,75 €
+
+JORDI SANTASUSAGNA DAVINS
+
+Redacció d'un guió per a la producció d'una visita teatralitzada al Castell
+
+2021
+
+334
+
+2210502
+
+F/2021/563
+
+22/03/2021
+
+2021/004
+
+17/03/2021
+
+346,50 €
+
+ALBERT QUINTANA TARRÉS
+
+Sessió de contes a l'escola Mare de Deu dels Socors
+
+2021
+
+334
+
+47905
+
+F/2021/564
+
+22/03/2021
+
+2021003796
+
+17/03/2021
+
+1.159,88 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. FORM gener
+
+2021
+
+1621
+
+46508
+
+F/2021/565
+
+22/03/2021
+
+1 1210300071
+
+15/03/2021
+
+141,04 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Focus amb sensor zona esportiva municipal
+
+2021
+
+1522
+
+21301
+
+F/2021/566
+
+22/03/2021
+
+2021004270
+
+22/03/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes de febrer
+
+2021
+
+231
+
+46501
+
+F/2021/567
+
+22/03/2021
+
+A 1689
+
+22/03/2021
+
+289,67 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Tractament motors vehicles
+
+2021
+
+920
+
+214
+
+F/2021/568
+
+22/03/2021
+
+A 1690
+
+22/03/2021
+
+113,03 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Gas pel soldadors i grasa filtrant
+
+2021
+
+1522
+
+21301
+
+F/2021/569
+
+22/03/2021
+
+A 1691
+
+22/03/2021
+
+143,39 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/570
+
+23/03/2021
+
+1 53
+
+22/03/2021
+
+1.028,50 €
+
+B64984420
+
+NOTIDIG, SL
+
+50% servei càrrega de contingut a la nova web i l'acompanyament en el compliment dels indicadors de transparència
+
+2021
+
+920
+
+22002
+
+F/2021/571
+
+23/03/2021
+
+RI 21019791
+
+15/03/2021
+
+266,73 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Lloguer manantials
+
+2021
+
+920
+
+22101
+
+F/2021/572
+
+23/03/2021
+
+2105
+
+23/03/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Servei arquitecte municipal mes de març
+
+2021
+
+151
+
+2270601
+
+F/2021/573
+
+23/03/2021
+
+238
+
+23/03/2021
+
+169,99 €
+
+B17877887
+
+VENDA I REPARACIÓ MOTONOU, SL
+
+Manteniment maquinària brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/574
+
+23/03/2021
+
+85
+
+22/03/2021
+
+30.137,83 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Serveis gestió de residus mes de gener
+
+F/2021/575
+
+23/03/2021
+
+31131
+
+23/03/2021
+
+129,35 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Facturació còpies copiadores Ajuntament
+
+2021
+
+920
+
+22000
+
+F/2021/576
+
+23/03/2021
+
+4381
+
+18/03/2021
+
+123,42 €
+
+Aurora Alonso Matia
+
+Imans per la botiga de turisme
+
+2021
+
+334
+
+2210501
+
+F/2021/577
+
+24/03/2021
+
+210524717
+
+22/03/2021
+
+801,93 €
+
+B59987529
+
+BENITO URBAN, SLU
+
+Tapes clavagueram
+
+2021
+
+1532
+
+210
+
+F/2021/578
+
+24/03/2021
+
+Emit- 178
+
+24/03/2021
+
+415,80 €
+
+B17235813
+
+CUBAS Y CONTENEDORES PALLARÉS, SL
+
+Treball de neteja en els carrers coronel estrada, raval i vistarama
+
+2021
+
+1532
+
+210
+
+F/2021/579
+
+24/03/2021
+
+Emit- 179
+
+24/03/2021
+
+4.758,60 €
+
+B17235813
+
+CUBAS Y CONTENEDORES PALLARÉS, SL
+
+Treball de neteja de clavegueres en els carrers tordera i germans valls
+
+2021
+
+1532
+
+210
+
+F/2021/58
+
+20/02/2021
+
+082035898831 0332 PMR101N0004051
+
+05/01/2021
+
+830,31 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric Can Llensa, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/580
+
+24/03/2021
+
+RFL21-0313678
+
+17/03/2021
+
+1.721,47 €
+
+A79216651
+
+Lefebvre - El Derecho S.A.
+
+Publicació ""El dret administració pública"" editorial Lefebvre
+
+2021
+
+920
+
+22001
+
+F/2021/581
+
+24/03/2021
+
+21000090 1/21000090
+
+22/03/2021
+
+58.933,05 €
+
+A17060898
+
+EXCAVACIONES Y PINTURAS, SAU
+
+1a certificació obres projecte consolidació talussos i reconstrucció del C/Bonaventura Codina i C/Turó de l'Home
+
+2021
+
+1522
+
+61912
+
+F/2021/582
+
+24/03/2021
+
+21000091 1/21000091
+
+22/03/2021
+
+4.719,00 €
+
+A17060898
+
+EXCAVACIONES Y PINTURAS, SAU
+
+Pavimentació amb asfalt de diverses zones del municipi
+
+2021
+
+1532
+
+210
+
+F/2021/583
+
+24/03/2021
+
+Emit- 21029
+
+24/03/2021
+
+48,40 €
+
+B55022073
+
+LOGÍSTICA DE GUERRILLA, SL
+
+Reparació altaveu portàtil
+
+2021
+
+1522
+
+21301
+
+F/2021/584
+
+26/03/2021
+
+082035898616 0391 PMR108N0006613
+
+23/03/2021
+
+452,73 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou nou periode 18/02/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/585
+
+26/03/2021
+
+082035898810 0385 PMR108N0006614
+
+23/03/2021
+
+23,90 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/Girona, periode 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/586
+
+26/03/2021
+
+082035898542 0385 PMR108N0006655
+
+24/03/2021
+
+20,65 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/Poeta Ruyra, periode 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/587
+
+26/03/2021
+
+082035898616 0406 PMR108N0006657
+
+24/03/2021
+
+304,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou nou, periode 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/588
+
+26/03/2021
+
+082035898314 0391 PMR108N0006654
+
+24/03/2021
+
+20,99 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Fortalesa, periode 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/589
+
+26/03/2021
+
+082035898810 0391 PMR108N0006658
+
+24/03/2021
+
+103,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/Girona, periode 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/59
+
+20/02/2021
+
+082035898504 0347 PMR101N0006948
+
+07/01/2021
+
+120,81 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric tanatori, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/590
+
+26/03/2021
+
+2087433
+
+23/03/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes d'abril
+
+2021
+
+920
+
+2229901
+
+F/2021/591
+
+26/03/2021
+
+A600426
+
+25/03/2021
+
+242,00 €
+
+F17678640
+
+MÚSICS DE CATALUNYA SCCL
+
+Sessió de contes setmana lila
+
+2021
+
+3321
+
+47901
+
+F/2021/592
+
+26/03/2021
+
+21NA 033136
+
+22/03/2021
+
+547,86 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Eines per la brigada municipal
+
+2021
+
+1522
+
+21301
+
+F/2021/593
+
+26/03/2021
+
+05/2021
+
+26/03/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Servei de coordinador de turisme d'Hostalric mes de març de 2021
+
+2021
+
+334
+
+22799
+
+F/2021/594
+
+28/03/2021
+
+082035898314 0406 PMR108N0006714
+
+25/03/2021
+
+81,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Fortalesa, periode 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/595
+
+28/03/2021
+
+082035898616 0410 PMR101N0124331
+
+25/03/2021
+
+304,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. pou nou periode 10/03/2021 al 18/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/596
+
+28/03/2021
+
+082035897990 0398 PLR101N0137651
+
+25/03/2021
+
+42,58 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. plaça de la vila, periode 25/02/2021 al 09/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/597
+
+28/03/2021
+
+082035898542 0391 PMR108N0006715
+
+25/03/2021
+
+78,20 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/Poeta Ruyra periode 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/598
+
+28/03/2021
+
+082035898810 0406 PMR108N0006717
+
+25/03/2021
+
+51,93 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/Girona, periode 10/03/2021 al 14/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/599
+
+28/03/2021
+
+T21C01425
+
+28/03/2021
+
+301,96 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Cirugia esterilització 4 gats i 1 gata, Projecte Gat
+
+2021
+
+311
+
+22700
+
+F/2021/6
+
+20/02/2021
+
+2021001197
+
+02/02/2021
+
+7.662,81 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa tract. fracció resta desembre
+
+2021
+
+1623
+
+46501
+
+F/2021/60
+
+20/02/2021
+
+082035898255 0406 PMR101N0006943
+
+07/01/2021
+
+756,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum poliesportiu del 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/600
+
+29/03/2021
+
+2021004391
+
+24/03/2021
+
+109,87 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tractament voluminosos mes de gener
+
+2021
+
+1623
+
+46503
+
+F/2021/601
+
+29/03/2021
+
+83
+
+29/03/2021
+
+924,11 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió Punt d'informació de la gent gran i els seus cuidadors mes de març
+
+2021
+
+231
+
+2279901
+
+F/2021/602
+
+29/03/2021
+
+a 452
+
+29/03/2021
+
+262,76 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle ford tourneo 1008FGF
+
+2021
+
+920
+
+214
+
+F/2021/603
+
+30/03/2021
+
+082035898314 0410 PMR108N0006816
+
+26/03/2021
+
+81,48 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Fortalesa, periode 10/03/2021 al 18/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/604
+
+30/03/2021
+
+082035898542 0406 PMR108N0006814
+
+26/03/2021
+
+48,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. c/Poeta Ruyra periode 10/03/2021 al 15/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/605
+
+30/03/2021
+
+2104
+
+30/03/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Honoraris enginyer tècnic mes de març de 2021
+
+2021
+
+151
+
+2270602
+
+F/2021/606
+
+30/03/2021
+
+2105
+
+30/03/2021
+
+1.028,50 €
+
+JUAN BASTIDA LAPLAZA
+
+Coordinació de la seguretat i salut de les obres de consolidació del talús i reconstrucció del carrer Turó de l'Home
+
+2021
+
+1522
+
+61912
+
+F/2021/608
+
+30/03/2021
+
+A 2021/A/103
+
+09/02/2021
+
+1.798,16 €
+
+B59830042
+
+HNOS. MORATONAS, SL
+
+Subministrament de lloses per les voresres del nucli antic
+
+2021
+
+1532
+
+210
+
+F/2021/609
+
+30/03/2021
+
+A 450270
+
+30/03/2021
+
+763,75 €
+
+B09534405
+
+INDUSTRIAS QUIMICAS KIMINOR SL
+
+producte antimiccions per gossos i gats
+
+2021
+
+1532
+
+210
+
+F/2021/61
+
+20/02/2021
+
+082035898314 0366 PMR101N0006944
+
+07/01/2021
+
+514,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb. Av. Fortalesa, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/610
+
+31/03/2021
+
+FAV-21300-000896
+
+31/03/2021
+
+230,41 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment comptabilitat, gestió tributària i subscripció a firm@ any 2021
+
+2021
+
+920
+
+2279902
+
+F/2021/611
+
+31/03/2021
+
+CBK21 005085410
+
+30/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/612
+
+31/03/2021
+
+CBK21 005085411
+
+30/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/613
+
+31/03/2021
+
+CBK21 005085347
+
+29/03/2021
+
+261,12 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries serveis de tributs
+
+2021
+
+920
+
+2269903
+
+F/2021/614
+
+31/03/2021
+
+CBK21 005085409
+
+30/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/616
+
+31/03/2021
+
+2021004813
+
+31/03/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes de febrer
+
+2021
+
+231
+
+46502
+
+F/2021/618
+
+31/03/2021
+
+029-2021
+
+31/03/2021
+
+100,01 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i coordinació Projecte Gat mes de març
+
+2021
+
+311
+
+22700
+
+F/2021/619
+
+31/03/2021
+
+1 1210300233
+
+31/03/2021
+
+54,79 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/62
+
+20/02/2021
+
+082036104439 0293 PMR101N0009067
+
+07/01/2021
+
+467,71 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric punts de càrrega de vehicles elèctrics, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/620
+
+31/03/2021
+
+A21000047
+
+18/01/2021
+
+58,03 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua despatx regidors
+
+2021
+
+920
+
+22101
+
+F/2021/621
+
+31/03/2021
+
+A21000312
+
+22/03/2021
+
+24,29 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua castell
+
+2021
+
+920
+
+2269904
+
+F/2021/622
+
+31/03/2021
+
+411140
+
+29/03/2021
+
+135,52 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Fulletons de la deixalleria municipal
+
+2021
+
+920
+
+2229902
+
+F/2021/624
+
+31/03/2021
+
+9210146461
+
+26/02/2021
+
+16,94 €
+
+Q2826004J
+
+REAL CASA DE LA MONEDA
+
+Certificat Anna López Sanuy de la FNMT
+
+2021
+
+920
+
+2269905
+
+F/2021/625
+
+31/03/2021
+
+A 210048
+
+30/03/2021
+
+143,75 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Higienitzant amb aerosol COVID-19
+
+2021
+
+920
+
+22110
+
+F/2021/626
+
+31/03/2021
+
+12/21
+
+31/03/2021
+
+1.935,31 €
+
+MIREIA GURDO CALLIS
+
+Mobiliari despatx secretaria i tècnic de cultura
+
+2021
+
+1522
+
+61901
+
+F/2021/628
+
+31/03/2021
+
+279
+
+31/03/2021
+
+11,85 €
+
+JOAN BIGAS VIDAL
+
+Copies de claus
+
+2021
+
+1522
+
+212
+
+F/2021/629
+
+31/03/2021
+
+280
+
+31/03/2021
+
+34,42 €
+
+JOAN BIGAS VIDAL
+
+Material per la setmana lila
+
+2021
+
+334
+
+47906
+
+F/2021/63
+
+20/02/2021
+
+082035898859 0340 PMR101N0006954
+
+07/01/2021
+
+171,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb. plaça Catalunya, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/630
+
+31/03/2021
+
+281
+
+31/03/2021
+
+114,48 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina
+
+2021
+
+920
+
+22000
+
+F/2021/631
+
+31/03/2021
+
+282
+
+31/03/2021
+
+1.739,18 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina
+
+2021
+
+920
+
+22000
+
+F/2021/632
+
+31/03/2021
+
+283
+
+31/03/2021
+
+130,95 €
+
+JOAN BIGAS VIDAL
+
+Material d'oficina biblioteca
+
+2021
+
+920
+
+22000
+
+F/2021/633
+
+01/04/2021
+
+A720
+
+31/03/2021
+
+21,04 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/634
+
+01/04/2021
+
+A721
+
+31/03/2021
+
+6,82 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions servei d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/635
+
+01/04/2021
+
+A711
+
+31/03/2021
+
+212,06 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja
+
+2021
+
+920
+
+22110
+
+F/2021/636
+
+01/04/2021
+
+7210026032
+
+14/03/2021
+
+123,42 €
+
+P1708900D
+
+AJUNTAMENT D'HOSTALRIC
+
+Web turisme, antivirus, dominis, prog. e.música, Natura Local, app municipal, prog.control fitxar, app camares i Wifi4eu
+
+2021
+
+920
+
+2279902
+
+F/2021/637
+
+01/04/2021
+
+A708
+
+31/03/2021
+
+425,76 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/638
+
+01/04/2021
+
+A701
+
+31/03/2021
+
+61,21 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/639
+
+01/04/2021
+
+Factura 506
+
+01/04/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial DRAG mes d'abril
+
+2021
+
+920
+
+2279902
+
+F/2021/64
+
+20/02/2021
+
+082035898810 0351 PMR101N0006953
+
+07/01/2021
+
+701,58 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb. C/Girona, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/640
+
+01/04/2021
+
+2021-0183
+
+01/04/2021
+
+110,11 €
+
+B55365167
+
+AREA LOCAL EXTERIOR SL
+
+Vinil horari deixalleria
+
+2021
+
+1522
+
+212
+
+F/2021/641
+
+01/04/2021
+
+Emit- 830
+
+02/01/2021
+
+1.000,00 €
+
+B64374820
+
+ASESORAMIENTO DE CONTRATACIÓN Y URBANISMO, SL
+
+Servei ESasesor any 2021
+
+2021
+
+920
+
+22001
+
+F/2021/642
+
+01/04/2021
+
+38
+
+01/04/2021
+
+778,27 €
+
+B17424599
+
+TEIXITS HOSTALRIC, SL
+
+Lloguer mes d'abril de 2021. Nau situada al Polígon Industrial Les Pinedes. C/ Pompeu Fabra s/n. Hostalric
+
+2021
+
+150
+
+202
+
+F/2021/643
+
+01/04/2021
+
+2021/001
+
+01/04/2021
+
+1.452,00 €
+
+RAMON ROSSELL TARRE
+
+Lloguer del terreny situat a la avinguda Coronel Estrada 90 any 2021
+
+2021
+
+150
+
+200
+
+F/2021/644
+
+01/04/2021
+
+113
+
+30/03/2021
+
+30.137,83 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Serveis gestió de residus mes de febrer
+
+F/2021/645
+
+01/04/2021
+
+21/03-018
+
+31/03/2021
+
+600,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Servei transport urbà mes de març
+
+2021
+
+4412
+
+22799
+
+F/2021/646
+
+01/04/2021
+
+08/21
+
+01/04/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes d'abril
+
+2021
+
+150
+
+202
+
+F/2021/647
+
+01/04/2021
+
+09/21
+
+01/04/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de maig
+
+2021
+
+150
+
+202
+
+F/2021/648
+
+04/04/2021
+
+F1- 202100251
+
+31/03/2021
+
+159,10 €
+
+B62053806
+
+CULTIUS PONÇ,SL
+
+Plantes per la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/65
+
+20/02/2021
+
+082035898407 0347 PMR101N0006947
+
+07/01/2021
+
+235,36 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb. Av.Coronel Estrada, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/650
+
+04/04/2021
+
+A A000361465
+
+31/03/2021
+
+287,24 €
+
+A79707345
+
+SOLRED S.A.
+
+Combustible policia local mes de març
+
+2021
+
+920
+
+22103
+
+F/2021/651
+
+04/04/2021
+
+CBK21 005982389
+
+31/03/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/652
+
+04/04/2021
+
+CBK21 006111378
+
+01/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/653
+
+04/04/2021
+
+77
+
+01/04/2021
+
+836,65 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica Serafí Pitarra mes de març
+
+2021
+
+338
+
+22799
+
+F/2021/654
+
+04/04/2021
+
+78
+
+01/04/2021
+
+1.452,00 €
+
+ERIC CORBELLA VIZCARRA
+
+Concert Mabel Flores
+
+2021
+
+334
+
+47901
+
+F/2021/655
+
+04/04/2021
+
+VEN21 0000028
+
+31/03/2021
+
+27,75 €
+
+B17455015
+
+AGROBOTIGA EL MAGATZEM SL .
+
+Adobs i tractaments fertilitzants
+
+2021
+
+1532
+
+210
+
+F/2021/656
+
+04/04/2021
+
+Reb- 1001233227
+
+01/04/2021
+
+320,25 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança d'accidents dels membres de protecció civil, pòlissa núm. 20130420327153 del 30/4/21 al 29/4/22
+
+2021
+
+920
+
+224
+
+F/2021/657
+
+04/04/2021
+
+FFIS21-00144
+
+31/03/2021
+
+121,00 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Presentació del model 347
+
+2021
+
+920
+
+2279901
+
+F/2021/658
+
+06/04/2021
+
+VED-1953566
+
+31/01/2021
+
+936,90 €
+
+A08665838
+
+BON PREU, SAU
+
+Combustible i carburants mes de gener
+
+2021
+
+920
+
+22103
+
+F/2021/659
+
+06/04/2021
+
+VED-1991737
+
+28/02/2021
+
+140,84 €
+
+A08665838
+
+BON PREU, SAU
+
+Cafès pel personal i magdalenes per l'activitat de l'AFA càncer infantil
+
+F/2021/66
+
+20/02/2021
+
+082035898217 0366 PMR101N0006942
+
+07/01/2021
+
+1.070,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric camp de futbol, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/660
+
+06/04/2021
+
+VED-1929137
+
+31/01/2021
+
+53,66 €
+
+A08665838
+
+BON PREU, SAU
+
+Material per la cavalcada de Reis i cafès pel personal
+
+F/2021/661
+
+06/04/2021
+
+VED-2026090
+
+28/02/2021
+
+988,03 €
+
+A08665838
+
+BON PREU, SAU
+
+Combustible i carburants mes de febrer
+
+2021
+
+920
+
+22103
+
+F/2021/662
+
+06/04/2021
+
+VED-2082388
+
+31/03/2021
+
+1.528,39 €
+
+A08665838
+
+BON PREU, SAU
+
+Combustible i carburants mes de març
+
+2021
+
+920
+
+22103
+
+F/2021/663
+
+06/04/2021
+
+VED-2055922
+
+31/03/2021
+
+118,49 €
+
+A08665838
+
+BON PREU, SAU
+
+Cafès pel personal, material activitat ""cercle de dones"" i concert Mabel Flores setmana lila i per la fira medieval
+
+F/2021/664
+
+06/04/2021
+
+4 006
+
+06/04/2021
+
+5.808,00 €
+
+B62477831
+
+ARTISTIC EVENTS S.L.
+
+Lloger de decoració, espectacles de titelles i espectacle de recreació històric durant la fira medieval
+
+2021
+
+338
+
+22609
+
+F/2021/665
+
+06/04/2021
+
+A21162
+
+31/03/2021
+
+1.036,16 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Energia tèrmica mes de març
+
+2021
+
+920
+
+22102
+
+F/2021/666
+
+06/04/2021
+
+4003085292
+
+31/03/2021
+
+1.305,27 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei correu postal mes de març
+
+2021
+
+920
+
+2229901
+
+F/2021/667
+
+07/04/2021
+
+20/01/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió Ple extraordinari dia 20/01/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/668
+
+07/04/2021
+
+082035370049 0294 PLR101N0144206
+
+05/04/2021
+
+70,40 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.públic Ignasi Sagnier s/n del 31/12/2020 al 26/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/669
+
+07/04/2021
+
+5
+
+06/04/2021
+
+1.115,00 €
+
+G17201377
+
+Cercle de cultura tradicional i popular Marboleny
+
+Actuació de l'Esbart Marboleny fira medieval
+
+2021
+
+338
+
+22609
+
+F/2021/67
+
+20/02/2021
+
+082035898352 0366 PMR101N0006946
+
+07/01/2021
+
+824,29 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb. Av.Coronel Estrada, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/670
+
+07/04/2021
+
+202100139
+
+31/03/2021
+
+233,15 €
+
+B55134969
+
+SELVAMETALL, SL
+
+Reparacions via pública.
+
+2021
+
+1532
+
+210
+
+F/2021/671
+
+07/04/2021
+
+2021 210551
+
+31/03/2021
+
+365,26 €
+
+B63078992
+
+DOMINI AMBIENTAL, SL
+
+Comptadors pel servei d'abastament d'aigua potable
+
+2021
+
+161
+
+213
+
+F/2021/672
+
+07/04/2021
+
+21004
+
+31/03/2021
+
+100,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Programa PaP Hostalric, taller de memòria, gestionat pel PIGGiC, mes de març
+
+2021
+
+231
+
+2279902
+
+F/2021/674
+
+07/04/2021
+
+FACTURA 188
+
+07/04/2021
+
+523,93 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Reparació vehicle amb matrícula 2406KCK
+
+2021
+
+920
+
+214
+
+F/2021/675
+
+07/04/2021
+
+1/22
+
+31/03/2021
+
+2.994,94 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+material reparació espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/676
+
+07/04/2021
+
+A 34211
+
+06/04/2021
+
+203,91 €
+
+Q0801175A
+
+CONSORCI ADMINISTRACIÓ OBERTA CATALUNYA
+
+Certificats digitals Cristina Jimenez i Marta Garcia
+
+2021
+
+920
+
+2269905
+
+F/2021/677
+
+07/04/2021
+
+E2021- 479
+
+07/04/2021
+
+844,58 €
+
+B64837719
+
+OH DESAIGÜES 2003, SL
+
+lloguer wc portàtil per la fira medieval.
+
+2021
+
+338
+
+22609
+
+F/2021/678
+
+07/04/2021
+
+A 530
+
+31/03/2021
+
+3.011,86 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+vestuari per a la brigada municipal
+
+2021
+
+920
+
+22104
+
+F/2021/679
+
+07/04/2021
+
+FN21-00371
+
+31/03/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei gestoria i assessoria laboral i fiscal mes de març
+
+2021
+
+920
+
+2279901
+
+F/2021/68
+
+20/02/2021
+
+082035898669 0347 PMR101N0006951
+
+07/01/2021
+
+2.322,46 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric Ajuntament, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/680
+
+08/04/2021
+
+1 1021229
+
+31/03/2021
+
+124,28 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Reparacions maquinària de la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/681
+
+08/04/2021
+
+2021004934
+
+08/04/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratius Benestar Social mes de febrer
+
+2021
+
+231
+
+46510
+
+F/2021/682
+
+08/04/2021
+
+6
+
+08/04/2021
+
+330,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+taller batucada mes de març i actuació 8M
+
+2021
+
+334
+
+47902
+
+F/2021/683
+
+08/04/2021
+
+2 210068
+
+08/04/2021
+
+580,80 €
+
+B01808682
+
+FESTACATALUNYA EVENTS, S
+
+Publicitat del municipi al portal www.festacatalunya.cat
+
+2021
+
+334
+
+2210502
+
+F/2021/684
+
+08/04/2021
+
+29/03
+
+29/03/2021
+
+300,00 €
+
+P6708901A
+
+RÀDIO D.O.S 84
+
+Retransmissió ple ordinari de 29/03/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/685
+
+08/04/2021
+
+001/2021
+
+17/03/2021
+
+31,50 €
+
+G17968082
+
+ASSOCIACIÓ PEL PATRIMONI HISTÒRIC D' HOSTALRIC
+
+Adquisició d'un original d'un diari francès de l'any 1809
+
+2021
+
+3321
+
+47901
+
+F/2021/686
+
+08/04/2021
+
+GZAB85PWJ2
+
+04/04/2021
+
+21,31 €
+
+IE9692928F
+
+FACEBOOK
+
+Promoció turística del 29 de març al 2 d'abril de facebook
+
+2021
+
+334
+
+2210502
+
+F/2021/687
+
+11/04/2021
+
+1422
+
+31/03/2021
+
+151,25 €
+
+B17123498
+
+TALLERS RIDAURA
+
+Material reparacions maquinària brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/688
+
+11/04/2021
+
+2021- 14
+
+31/03/2021
+
+1.633,50 €
+
+B55028393
+
+CORSUNSKY
+
+Assessorament jurídic en la delegació de competències dels òrgans col·legiats.
+
+2021
+
+920
+
+2279904
+
+F/2021/689
+
+11/04/2021
+
+S 2021/0001879
+
+01/04/2021
+
+123,65 €
+
+A61135521
+
+DIARI DE GIRONA
+
+subscripció diari de girona periode 01/04/2021 al 30/06/2021
+
+2021
+
+920
+
+22001
+
+F/2021/69
+
+20/02/2021
+
+082035898747 0361 PMR101N0006952
+
+07/01/2021
+
+1.784,06 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum elèctric pou vell, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/690
+
+11/04/2021
+
+F21 28
+
+08/04/2021
+
+2.480,98 €
+
+B60183878
+
+EQUIPDRAULIC, SL
+
+reparació grua del camió Nissan Cabstar de la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/691
+
+11/04/2021
+
+RI 21025197
+
+29/03/2021
+
+49,18 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Aigua
+
+2021
+
+920
+
+22101
+
+F/2021/692
+
+11/04/2021
+
+082035898595 0522 PMR108N0007145
+
+07/04/2021
+
+54,61 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum casal dels avis del 03/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/693
+
+11/04/2021
+
+082035806004 0391 PPR108N0003001
+
+07/04/2021
+
+5,69 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum Enll.Púb.Av. Fortalesa del 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/694
+
+11/04/2021
+
+082035370184 0524 PLR108N0013280
+
+08/04/2021
+
+24,99 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum Enll.púb. C/Ravalet del 28/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/695
+
+11/04/2021
+
+082035898031 0419 PLR108N0013248
+
+08/04/2021
+
+9,63 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum Enll.Púb. C/Josep Forner del 28/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/696
+
+11/04/2021
+
+082035898050 0404 PLR108N0013283
+
+08/04/2021
+
+77,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum Enll.Púb. P.I. Les Pinedes del 01/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/697
+
+11/04/2021
+
+082035370448 0505 PLR108N0013281
+
+08/04/2021
+
+5,37 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Via Romana del 01/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/698
+
+11/04/2021
+
+082035898595 0537 PMR101N0138899
+
+08/04/2021
+
+172,04 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum casal dels avis del 10/03/2021 al 03/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/699
+
+11/04/2021
+
+082035898099 0398 PLR108N0013284
+
+08/04/2021
+
+101,10 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. P.I. Les Pinedes del 01/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/7
+
+20/02/2021
+
+A A210026
+
+31/01/2021
+
+217,80 €
+
+LUIS FERNANDEZ PIÑEIRO
+
+Servei de retirada de vehicles mes de gener
+
+2021
+
+133
+
+22799
+
+F/2021/70
+
+20/02/2021
+
+082035898542 0351 PMR101N0006949
+
+07/01/2021
+
+617,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb. C/Poeta Ruyra, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/700
+
+11/04/2021
+
+082035898177 0406 PMR108N0007212
+
+08/04/2021
+
+284,30 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Via Romana del 01/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/701
+
+11/04/2021
+
+082035898542 0410 PMR101N0139363
+
+08/04/2021
+
+164,48 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. C/Poeta Ruyra del 15/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/702
+
+11/04/2021
+
+082035898217 0391 PMR108N0007201
+
+08/04/2021
+
+68,32 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Camp de futbol del 28/02/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/703
+
+11/04/2021
+
+082035898139 0391 PMR108N0007199
+
+08/04/2021
+
+8,09 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. C/Montnegre del 28/02/2021 al 01/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/704
+
+11/04/2021
+
+082036104439 0329 PMR108N0007203
+
+08/04/2021
+
+14,35 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt càrrega vehicles elèctrics del 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/705
+
+11/04/2021
+
+082035898504 0370 PMR108N0007202
+
+08/04/2021
+
+3,17 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Tanatori del 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/706
+
+11/04/2021
+
+082035371188 0498 PNR108N0006898
+
+08/04/2021
+
+90,33 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Carretera C-35 del 28/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/707
+
+11/04/2021
+
+082035806004 0406 PPR108N0003079
+
+08/04/2021
+
+46,54 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb.Av. Fortalesa del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/708
+
+11/04/2021
+
+082035898669 0370 PMR108N0007273
+
+09/04/2021
+
+108,03 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum ajuntament del 28/02/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/709
+
+11/04/2021
+
+082035898177 0410 PMR101N0142665
+
+09/04/2021
+
+835,63 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Via Romana del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/71
+
+20/02/2021
+
+082035898576 0351 PMR101N0011927
+
+08/01/2021
+
+609,63 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb.Av.Fortalesa, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/710
+
+11/04/2021
+
+082035898504 0385 PMR108N0007284
+
+09/04/2021
+
+25,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Tanatori del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/711
+
+11/04/2021
+
+082035898139 0406 PMR108N0007282
+
+09/04/2021
+
+93,55 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. C/Montnegre del 01/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/712
+
+11/04/2021
+
+082035898217 0406 PMR108N0007283
+
+09/04/2021
+
+275,40 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum cap de futbol del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/713
+
+11/04/2021
+
+082036104439 0333 PMR108N0007287
+
+09/04/2021
+
+114,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt càrrega vehicles elèctrics del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/714
+
+11/04/2021
+
+082035898255 0431 PMR108N0007272
+
+09/04/2021
+
+20,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Poliesportiu del 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/715
+
+11/04/2021
+
+082035898747 0401 PMR108N0007285
+
+09/04/2021
+
+375,83 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Polisportiu del 03/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/716
+
+11/04/2021
+
+082035898859 0374 PMR108N0007274
+
+09/04/2021
+
+5,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Plaça Catalunya del 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/717
+
+11/04/2021
+
+082035371188 0504 PNR101N0109519
+
+09/04/2021
+
+194,89 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Carretera C-35 del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/718
+
+11/04/2021
+
+082035806004 0410 PPR101N0047543
+
+09/04/2021
+
+122,43 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb.Av. Fortalesa del 10/03/2021 al 31/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/719
+
+11/04/2021
+
+082035370184 0539 PLR101N0159448
+
+09/04/2021
+
+59,01 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. C/Ravalet del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/72
+
+20/02/2021
+
+082035806004 0366 PPR101N0004116
+
+08/01/2021
+
+227,01 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum enll.púb.Av Fortalesa, període: 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/720
+
+11/04/2021
+
+082035370448 0511 PLR101N0159449
+
+09/04/2021
+
+16,73 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Via Romana del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/721
+
+11/04/2021
+
+082035898099 0404 PLR101N0159679
+
+09/04/2021
+
+254,26 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. P.I. Les Pinedes del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/722
+
+11/04/2021
+
+082035898031 0423 PLR108N0013465
+
+09/04/2021
+
+70,59 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. C/Josep Forner del 01/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/723
+
+11/04/2021
+
+082035898050 0419 PLR101N0159678
+
+09/04/2021
+
+211,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. P.I. Les Pinedes del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/724
+
+11/04/2021
+
+CBK21 006264872
+
+06/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/725
+
+11/04/2021
+
+CBK21 006264871
+
+06/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/726
+
+11/04/2021
+
+CBK21 006264870
+
+06/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/727
+
+11/04/2021
+
+CBK21 006343860
+
+07/04/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/728
+
+11/04/2021
+
+CBK21 006418343
+
+09/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/729
+
+11/04/2021
+
+66
+
+31/03/2021
+
+108,90 €
+
+SALVADOR SALA TORRENT
+
+servei camió grua recollida runa fuita d'aigua avinguda Coronel Estrada
+
+2021
+
+161
+
+213
+
+F/2021/73
+
+20/02/2021
+
+086161882681 0819 PMR101N0026941
+
+18/01/2021
+
+640,11 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Consum gas can Llensa període 11/12/2020 al 14/01/2021
+
+2021
+
+920
+
+22102
+
+F/2021/730
+
+11/04/2021
+
+67
+
+31/03/2021
+
+223,27 €
+
+SALVADOR SALA TORRENT
+
+servei camió grua
+
+2021
+
+1532
+
+210
+
+F/2021/731
+
+11/04/2021
+
+1 2100618
+
+31/03/2021
+
+109,66 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+gavineta rider per a la brigada de serveis.
+
+2021
+
+1522
+
+21302
+
+F/2021/732
+
+12/04/2021
+
+104102907
+
+09/04/2021
+
+60,06 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/733
+
+12/04/2021
+
+210144
+
+31/03/2021
+
+1.068,30 €
+
+G17053588
+
+CET MONTSENY-GUILLERIES
+
+Servei de control de plagues 1r trimestre 2021
+
+2021
+
+311
+
+22700
+
+F/2021/734
+
+12/04/2021
+
+1 1210300210
+
+30/03/2021
+
+62,76 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+material per a reparacions d'edificis
+
+2021
+
+1522
+
+212
+
+F/2021/735
+
+12/04/2021
+
+1 1210300292
+
+31/03/2021
+
+148,32 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+contador de padel i il·luminació d'edificis
+
+2021
+
+1522
+
+212
+
+F/2021/736
+
+12/04/2021
+
+1 1210300447
+
+31/03/2021
+
+454,11 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+material per a la reparació d'edificis
+
+2021
+
+1522
+
+212
+
+F/2021/737
+
+12/04/2021
+
+53140102246114
+
+12/04/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+lloguer copiadores periode 17/04/2021 al 16/05/2021
+
+2021
+
+920
+
+206
+
+F/2021/739
+
+12/04/2021
+
+39817
+
+10/04/2021
+
+42,88 €
+
+B63377238
+
+SALTOKI GRANOLLERS, S.L.
+
+Material reparacions edificis
+
+2021
+
+1522
+
+212
+
+F/2021/74
+
+20/02/2021
+
+082035370389 0294 PLR108N0001029
+
+20/01/2021
+
+58,84 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pistes petanca del 14/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/740
+
+12/04/2021
+
+021 022740
+
+12/04/2021
+
+71,70 €
+
+F08668824
+
+CORMA, S.C.C.L.
+
+subministrament plantes per la via pública
+
+2021
+
+1532
+
+210
+
+F/2021/741
+
+12/04/2021
+
+V-FAC+ 21/02245
+
+12/04/2021
+
+5.808,00 €
+
+B60985421
+
+ROCA JUNYENT, S.L.P.
+
+Honoraris jurídics recurs garatges adossats a la muralla nord
+
+2021
+
+920
+
+2279904
+
+F/2021/742
+
+12/04/2021
+
+T21C01658
+
+12/04/2021
+
+171,99 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+cirugia gata fundació fauna
+
+2021
+
+311
+
+22700
+
+F/2021/744
+
+13/04/2021
+
+CBK21 006517980
+
+12/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/745
+
+13/04/2021
+
+CBK21 006517750
+
+12/04/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/746
+
+13/04/2021
+
+CBK21 006517751
+
+12/04/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/747
+
+13/04/2021
+
+CBK21 006517752
+
+12/04/2021
+
+4,84 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries devolució rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/748
+
+13/04/2021
+
+9
+
+13/04/2021
+
+1.187,59 €
+
+G17649245
+
+ASSOC.DE TURISME LA SELVA (COM.AIGUA)
+
+Quota soci 2021
+
+2021
+
+334
+
+2210502
+
+F/2021/749
+
+14/04/2021
+
+A 618
+
+13/04/2021
+
+104,06 €
+
+B55257687
+
+TOTTEX UNIFORMES, SL
+
+vestuari per a la brigada d'Hostalric
+
+2021
+
+920
+
+22104
+
+F/2021/75
+
+20/02/2021
+
+082035818396 0221 PLR108N0001021
+
+20/01/2021
+
+15,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum escola de musica del 15/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/752
+
+14/04/2021
+
+082035898031 0438 PLR101N0162726
+
+12/04/2021
+
+187,68 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. C/Josep Forner del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/753
+
+14/04/2021
+
+082035370108 0539 PLR108N0013698
+
+12/04/2021
+
+21,82 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb.Av. Coronel Estrada del 01/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/754
+
+14/04/2021
+
+082035898255 0444 PMR108N0007429
+
+12/04/2021
+
+166,81 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Polisportiu del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/755
+
+14/04/2021
+
+082035898217 0410 PMR101N0146471
+
+12/04/2021
+
+895,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Camp de futbol del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/756
+
+14/04/2021
+
+082035898747 0414 PMR101N0146473
+
+12/04/2021
+
+1.220,50 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Pou Vell del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/757
+
+14/04/2021
+
+082035898504 0391 PMR101N0146472
+
+12/04/2021
+
+84,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum Tanatori del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/758
+
+14/04/2021
+
+082036104439 0348 PMR101N0146532
+
+12/04/2021
+
+372,63 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Punt càrrega vehicles elèctrics del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/759
+
+14/04/2021
+
+082035898669 0385 PMR108N0007430
+
+12/04/2021
+
+436,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Facturació consum llum ajuntament del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/76
+
+20/02/2021
+
+086161882603 0707 PMR101N0029220
+
+20/01/2021
+
+122,21 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+gas pavelló periode 11/12/2020 al 14/01/2021
+
+2021
+
+920
+
+22102
+
+F/2021/760
+
+14/04/2021
+
+082035898139 0410 PMR101N0146470
+
+12/04/2021
+
+185,98 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb. C/Montnegre del 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/761
+
+14/04/2021
+
+082035898859 0389 PMR108N0007431
+
+12/04/2021
+
+39,66 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.púb. Plaça Catalunya del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/762
+
+14/04/2021
+
+CBK21 006564373
+
+13/04/2021
+
+3,99 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/763
+
+14/04/2021
+
+CBK21 006564372
+
+13/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/764
+
+14/04/2021
+
+2021-0224
+
+14/04/2021
+
+417,45 €
+
+B55365167
+
+AREA LOCAL EXTERIOR SL
+
+cartells de la campanya de recollida de residus porta a porta
+
+2021
+
+920
+
+2229902
+
+F/2021/765
+
+14/04/2021
+
+2021005222
+
+08/04/2021
+
+6.839,24 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+liquidació taxa tractament fracció resta mes de febrer
+
+2021
+
+1623
+
+46501
+
+F/2021/766
+
+14/04/2021
+
+1100721794
+
+03/01/2021
+
+125,00 €
+
+B61475257
+
+LA VANGUARDIA
+
+subscripció numero 0000617471 la vanguardia 1r trimestre
+
+2021
+
+920
+
+22001
+
+F/2021/767
+
+14/04/2021
+
+1100779266
+
+04/04/2021
+
+125,00 €
+
+B61475257
+
+LA VANGUARDIA
+
+subscripció de la vanguardia 2n trimestre
+
+2021
+
+920
+
+22001
+
+F/2021/768
+
+14/04/2021
+
+104102916
+
+13/04/2021
+
+542,20 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/769
+
+14/04/2021
+
+104102917
+
+13/04/2021
+
+172,58 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/77
+
+20/02/2021
+
+082035898595 0482 PMR108N0001403
+
+28/01/2021
+
+82,70 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum casal dels avis del 22/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/770
+
+14/04/2021
+
+104102918
+
+13/04/2021
+
+171,08 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparació fuita d'aigua av. Coronel Estrada, 121
+
+2021
+
+161
+
+213
+
+F/2021/771
+
+14/04/2021
+
+104102919
+
+13/04/2021
+
+9,92 €
+
+A17040361
+
+GERSAL, SA
+
+Manòmetre per comprovar la pressió
+
+2021
+
+161
+
+213
+
+F/2021/772
+
+14/04/2021
+
+104102920
+
+13/04/2021
+
+217,17 €
+
+A17040361
+
+GERSAL, SA
+
+Reparació fuites d'aigua c/Montnegre i c/Paisos Catalans
+
+2021
+
+161
+
+213
+
+F/2021/773
+
+14/04/2021
+
+104102921
+
+13/04/2021
+
+324,75 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/774
+
+14/04/2021
+
+104102922
+
+13/04/2021
+
+1.003,78 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/775
+
+14/04/2021
+
+104102923
+
+13/04/2021
+
+107,80 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/776
+
+14/04/2021
+
+FA2102356 250
+
+07/04/2021
+
+5.862,45 €
+
+B96330725
+
+ENTIDAD MAYA SL
+
+Subministrament de contenidors per la fracció vegetal
+
+2021
+
+1621
+
+623
+
+F/2021/777
+
+14/04/2021
+
+286
+
+09/04/2021
+
+235,95 €
+
+B17385501
+
+CONST.METAL.MASSACHS
+
+soldar valles a la zona del camp de futbol
+
+2021
+
+1522
+
+212
+
+F/2021/778
+
+14/04/2021
+
+210992A00158498
+
+09/04/2021
+
+2.129,27 €
+
+A48265169
+
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+
+Quota del rènting de la màquina escombradora del 09/03/2021 al 09/04/2021
+
+2021
+
+163
+
+203
+
+F/2021/779
+
+14/04/2021
+
+210086
+
+23/03/2021
+
+208,12 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+díptics fira medieval
+
+2021
+
+338
+
+22609
+
+F/2021/78
+
+20/02/2021
+
+082035898616 0347 P6Z101Y0001025
+
+01/02/2021
+
+2.869,71 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pou nou del 28/10/2020 al 23/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/780
+
+14/04/2021
+
+210085
+
+23/03/2021
+
+54,45 €
+
+B17027160
+
+INDUSTRIA GRAFICA MONTSERRAT SL
+
+Passamans difusió plataforma comerç local pels comerços del municipi.
+
+2021
+
+334
+
+2210503
+
+F/2021/781
+
+14/04/2021
+
+2021-2842
+
+13/01/2021
+
+104,17 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Guants tèrmics
+
+2021
+
+920
+
+22104
+
+F/2021/783
+
+14/04/2021
+
+2021-42799
+
+19/03/2021
+
+87,04 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Guants i netejador hidroalcòholic
+
+2021
+
+920
+
+22110
+
+F/2021/784
+
+14/04/2021
+
+2021-42798
+
+19/03/2021
+
+50,32 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/787
+
+14/04/2021
+
+SUB 112157
+
+12/04/2021
+
+517,60 €
+
+A17374547
+
+HERMES COMUNICACIONS, SA
+
+el punt avui edició C. Gironines subscripció del 10/04/2021 al 09/04/2022
+
+2021
+
+920
+
+22001
+
+F/2021/788
+
+14/04/2021
+
+121046133
+
+01/02/2021
+
+1.552,93 €
+
+B64076482
+
+Quirón Prevención, S.L.U
+
+Prevenció i vigilància de la salut del personal, del 01/02/2021 al 30/04/2021
+
+2021
+
+920
+
+16009
+
+F/2021/789
+
+14/04/2021
+
+2021/02.2
+
+08/04/2021
+
+660,00 €
+
+Joan Furió Navarro
+
+Concert de guitarra per la fira medieval
+
+2021
+
+338
+
+22609
+
+F/2021/79
+
+20/02/2021
+
+082035898616 0366 PMR108N0001590
+
+02/02/2021
+
+260,38 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pou nou del 23/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/790
+
+15/04/2021
+
+086161882603 0730 PMR101N0151447
+
+13/04/2021
+
+126,09 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. via romana periode 05/03/2021 al 09/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/791
+
+15/04/2021
+
+CBK21 006592923
+
+14/04/2021
+
+3,27 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancàries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/792
+
+15/04/2021
+
+CBK21 006592922
+
+14/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/793
+
+15/04/2021
+
+2021004735
+
+29/03/2021
+
+110,65 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota teleassistència mes de gener
+
+2021
+
+231
+
+46503
+
+F/2021/794
+
+15/04/2021
+
+5
+
+15/04/2021
+
+1.847,63 €
+
+B17591975
+
+GESTIÓ CONTEMPORÀNIA, SL
+
+Lloguer local casal dels avis mes de maig
+
+2021
+
+150
+
+202
+
+F/2021/795
+
+16/04/2021
+
+082035898669 0391 PMR101N0149376
+
+13/04/2021
+
+1.418,33 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. Ajuntament periode 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/796
+
+16/04/2021
+
+082035898255 0459 PMR101N0149374
+
+13/04/2021
+
+542,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. Pou Vell periode 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/797
+
+16/04/2021
+
+082035898859 0393 PMR101N0149377
+
+13/04/2021
+
+128,56 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. Plaça Catalunya periode 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/798
+
+16/04/2021
+
+082035898314 0425 PMR101N0149375
+
+13/04/2021
+
+12,20 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Fortalesa periode 18/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/799
+
+16/04/2021
+
+082035898352 0406 PMR108N0007645
+
+14/04/2021
+
+86,74 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Coronel Estrada periode 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/8
+
+20/02/2021
+
+02/21
+
+01/01/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de gener
+
+2021
+
+150
+
+202
+
+F/2021/80
+
+20/02/2021
+
+082035898050 0364 PLR108N0003019
+
+03/02/2021
+
+335,00 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum pol. indus. les pinedes del 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/800
+
+16/04/2021
+
+082035898352 0391 PMR108N0007574
+
+13/04/2021
+
+10,72 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Coronel Estrada periode 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/801
+
+16/04/2021
+
+082035370108 0543 PLR101N0165824
+
+13/04/2021
+
+59,23 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Coronel Estrada 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/802
+
+16/04/2021
+
+2021005289
+
+09/04/2021
+
+1.164,42 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+liquidació taxa tractament FORM mes de febrer
+
+2021
+
+1623
+
+46502
+
+F/2021/803
+
+16/04/2021
+
+A117
+
+15/04/2021
+
+2.092,34 €
+
+B17492265
+
+ABASTAMENTS D'AIGUA DEL TORDERA, SL
+
+lectura dels comptadors del servei d'aigua del 1er trimestre de 2021
+
+2021
+
+161
+
+22799
+
+F/2021/804
+
+16/04/2021
+
+A 7361962
+
+01/03/2021
+
+29,22 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mòbil mes de febrer
+
+2021
+
+920
+
+2229901
+
+F/2021/805
+
+16/04/2021
+
+A 7362062
+
+29/03/2021
+
+672,91 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia fixa, període: 18/02/2021 al 17/03/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/807
+
+16/04/2021
+
+A 7360181
+
+01/01/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mòbil mes de desembre 2020
+
+2021
+
+920
+
+2229901
+
+F/2021/809
+
+16/04/2021
+
+A 7361107
+
+01/02/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mòbil mes de gener
+
+2021
+
+920
+
+2229901
+
+F/2021/81
+
+20/02/2021
+
+082035898177 0366 PMR108N0001694
+
+03/02/2021
+
+1.020,77 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum via romana del 01/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/810
+
+16/04/2021
+
+A 7362820
+
+01/04/2021
+
+29,04 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mòbil mes de març
+
+2021
+
+920
+
+2229901
+
+F/2021/814
+
+16/04/2021
+
+D21182
+
+16/04/2021
+
+788,30 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Telèfon Iphone SE i Samsung A50 per la policia local
+
+2021
+
+920
+
+2229901
+
+F/2021/815
+
+16/04/2021
+
+A600570
+
+16/04/2021
+
+363,00 €
+
+F17678640
+
+MÚSICS DE CATALUNYA SCCL
+
+Actuació realitzada per ""La Minúscula"" el dia 17 de març a l'escola. Contes molt animals
+
+2021
+
+3321
+
+47901
+
+F/2021/816
+
+16/04/2021
+
+D21166
+
+16/04/2021
+
+9,90 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Protector pel telèfon del cap de la brigada, Xiamoni Redmi 9 AT
+
+2021
+
+920
+
+2229901
+
+F/2021/817
+
+16/04/2021
+
+D21088
+
+16/04/2021
+
+114,20 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Reparació mòbil Alcalde
+
+2021
+
+920
+
+2229901
+
+F/2021/818
+
+16/04/2021
+
+T/166
+
+16/04/2021
+
+72,02 €
+
+JORDI APARICIO FOTÒGRAF
+
+Reportatge fotogràfic fira medieval
+
+2021
+
+338
+
+22609
+
+F/2021/819
+
+17/04/2021
+
+082035898352 0410 PMR101N0154838
+
+15/04/2021
+
+282,16 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. av. Coronel Estrada periode 10/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/82
+
+20/02/2021
+
+082035898031 0379 PLR108N0003018
+
+03/02/2021
+
+634,84 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Josep Forner del 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/820
+
+17/04/2021
+
+082035897990 0404 PLR108N0014231
+
+15/04/2021
+
+5,40 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. plaça de la Vila periode 09/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/821
+
+17/04/2021
+
+CBK21 006692557
+
+16/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancaries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/822
+
+19/04/2021
+
+082035897990 0419 PLR101N0173190
+
+16/04/2021
+
+117,90 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. plaça de la Vila periode 10/03/2021 al 13/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/823
+
+19/04/2021
+
+082035371116 0390 PNR108N0007472
+
+16/04/2021
+
+3,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. Can Sua periode 09/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/824
+
+19/04/2021
+
+2021005738
+
+19/04/2021
+
+256,80 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+liquidació taxa tractament voluminosos mes de febrer
+
+2021
+
+1623
+
+46503
+
+F/2021/825
+
+19/04/2021
+
+84
+
+19/04/2021
+
+976,42 €
+
+MARIA DOLORES FURQUET TUDELA
+
+Gestió Punt informació de la gent gran i els seus cuidadors mes d'abril
+
+2021
+
+231
+
+2279901
+
+F/2021/826
+
+19/04/2021
+
+7
+
+19/04/2021
+
+198,70 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+master class de creació d'instruments per la batucada d'Hostalric.
+
+2021
+
+334
+
+47902
+
+F/2021/827
+
+19/04/2021
+
+08/2021
+
+19/04/2021
+
+2.016,67 €
+
+JORDI CASASSAYAS CABANAS
+
+Honoraris coordinador de turisme mes d'abril
+
+2021
+
+334
+
+22799
+
+F/2021/828
+
+19/04/2021
+
+2021-46179
+
+25/03/2021
+
+18,00 €
+
+B18504431
+
+FÖRCH COMPONENTES PARA TALLER, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/829
+
+19/04/2021
+
+A 2296
+
+16/04/2021
+
+507,96 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/83
+
+20/02/2021
+
+082035898139 0347 PMR101N0042088
+
+03/02/2021
+
+458,18 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Montnegre del 30/11/2020 al 28/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/830
+
+19/04/2021
+
+A 2305
+
+16/04/2021
+
+396,94 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/831
+
+19/04/2021
+
+2107
+
+19/04/2021
+
+1.936,00 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris arquitecte municipal mes d'abril
+
+2021
+
+151
+
+2270601
+
+F/2021/832
+
+20/04/2021
+
+290
+
+20/04/2021
+
+60,50 €
+
+B17385501
+
+CONST.METAL.MASSACHS
+
+material per a la contrucció de la deixalleria
+
+2021
+
+1522
+
+212
+
+F/2021/833
+
+20/04/2021
+
+2108
+
+20/04/2021
+
+1.428,85 €
+
+JUAN BASTIDA LAPLAZA
+
+Honoraris enginyer municipal mes d'abril
+
+2021
+
+151
+
+2270602
+
+F/2021/834
+
+20/04/2021
+
+1 1210400073
+
+15/04/2021
+
+85,45 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+material de construcció i equipaments
+
+2021
+
+1522
+
+212
+
+F/2021/835
+
+20/04/2021
+
+104103096
+
+15/04/2021
+
+132,68 €
+
+A17040361
+
+GERSAL, SA
+
+servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/836
+
+20/04/2021
+
+104103331
+
+15/04/2021
+
+49,01 €
+
+A17040361
+
+GERSAL, SA
+
+placa senyalització hidrant
+
+2021
+
+161
+
+213
+
+F/2021/837
+
+20/04/2021
+
+104103332
+
+15/04/2021
+
+89,27 €
+
+A17040361
+
+GERSAL, SA
+
+material per a la brigada
+
+2021
+
+1522
+
+212
+
+F/2021/838
+
+21/04/2021
+
+082035371116 0407 PNR101N0121289
+
+19/04/2021
+
+109,69 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. Can Sua periode 10/03/2021 al 13/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/839
+
+21/04/2021
+
+1592
+
+21/04/2021
+
+2.369,58 €
+
+B64309313
+
+MIRADA LOCAL, SL
+
+servei de comunicació i gestió de xarxes socials mes d'abril
+
+2021
+
+920
+
+2279903
+
+F/2021/84
+
+20/02/2021
+
+082035370448 0450 PLR108N0002939
+
+03/02/2021
+
+16,08 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum via romana del 01/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/840
+
+21/04/2021
+
+2021023
+
+21/04/2021
+
+420,00 €
+
+LEONARDO ALBERTO KALNAY CASAS
+
+Dos tallers escenificats de formació en lectoescriptura per a infants a la biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/841
+
+22/04/2021
+
+1 210197
+
+20/04/2021
+
+47,80 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització via pública
+
+2021
+
+1532
+
+210
+
+F/2021/842
+
+22/04/2021
+
+2021000309
+
+19/04/2021
+
+40,62 €
+
+BASAR HOSTALRIC AIMIN LIN
+
+material esplai infància
+
+2021
+
+334
+
+47905
+
+F/2021/843
+
+22/04/2021
+
+RI 21030106
+
+15/04/2021
+
+355,17 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+Lloguer manantial d'aigua de la policia local anual i 12 garrafes d'aigua pels manantials de l'Ajuntament
+
+2021
+
+920
+
+22101
+
+F/2021/844
+
+22/04/2021
+
+RI 21034279
+
+19/04/2021
+
+87,59 €
+
+B61473120
+
+MANANTIAL DE SALUD, SLU
+
+6 garrafes pel manantial d'aigua de la policia local
+
+2021
+
+920
+
+22101
+
+F/2021/845
+
+23/04/2021
+
+082035370429 0300 PLR108N0014444
+
+21/04/2021
+
+71,35 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. semàfor. Periode 31/12/2020 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/846
+
+23/04/2021
+
+082035370545 0281 PLR108N0014446
+
+21/04/2021
+
+512,98 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. depuradora. Periode 31/12/2020 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/847
+
+23/04/2021
+
+082035429229 0262 PMR108N0007923
+
+21/04/2021
+
+99,30 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. Av. Coronel Estrada periode 31/12/2020 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/848
+
+23/04/2021
+
+082035370049 0300 PLR108N0014447
+
+21/04/2021
+
+5,22 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. C/Ignasi Sagnier periode 26/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/849
+
+23/04/2021
+
+082035371057 0278 PNR108N0007636
+
+21/04/2021
+
+27,54 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. Plaça Bous periode 31/12/2020 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/85
+
+20/02/2021
+
+082035370184 0471 PLR108N0002938
+
+03/02/2021
+
+127,22 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Ravalet del 30/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/850
+
+23/04/2021
+
+082035371095 0274 PNR108N0007637
+
+21/04/2021
+
+190,84 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll dependències policia local. Periode 31/12/2020 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/851
+
+23/04/2021
+
+082035370526 0281 PLR108N0014445
+
+21/04/2021
+
+150,45 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. C/Religuer periode 31/12/2020 al 25/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/852
+
+23/04/2021
+
+534
+
+23/04/2021
+
+278,30 €
+
+B17483447
+
+RIFER ROCAFER, SL
+
+Manteniment anual del sistema de rellotge i campanes de l'esglèsia
+
+2021
+
+1522
+
+21301
+
+F/2021/853
+
+23/04/2021
+
+2086
+
+20/04/2021
+
+200,00 €
+
+JOSE GALINDO
+
+Repartir fulletons del servei porta a porta (150 euros i 50 euros a compte de la liquidació RE núm E2021002192)
+
+2021
+
+920
+
+2229902
+
+F/2021/854
+
+23/04/2021
+
+2083
+
+20/04/2021
+
+75,00 €
+
+JOSE GALINDO
+
+Reparti fulletons curs de català i promoció econòmica
+
+2021
+
+920
+
+2229902
+
+F/2021/855
+
+23/04/2021
+
+2096
+
+21/04/2021
+
+50,00 €
+
+ROSA ARTIGAS VIARNÉS
+
+Sessió club de lectura d'adults del dia 12 d'abril de 2021
+
+2021
+
+3321
+
+47901
+
+F/2021/856
+
+23/04/2021
+
+2115
+
+22/04/2021
+
+200,00 €
+
+ABDELFATTAH EL MADDAH
+
+Repartir butlletí d'informació municipal casa per casa
+
+2021
+
+920
+
+2229902
+
+F/2021/857
+
+24/04/2021
+
+082035370429 0315 PLR108N0014461
+
+22/04/2021
+
+2,67 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. semàfor. Periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/858
+
+25/04/2021
+
+22
+
+25/04/2021
+
+148,50 €
+
+EULÀLIA PARERA
+
+Ram flors pel casament del dia 01/04/2021, planta Auturium per un veí centenari i roses per Sant Jordi
+
+2021
+
+912
+
+2269901
+
+F/2021/859
+
+25/04/2021
+
+71
+
+25/04/2021
+
+1.200,00 €
+
+G17716101
+
+FUNDACIÓ ORQUESTRA JOVE DE LA SELVA
+
+Quota any 2021 fundació Orquestra Jove de la Selva
+
+2021
+
+920
+
+2270601
+
+F/2021/86
+
+20/02/2021
+
+082035370165 0281 PLR108N0004089
+
+03/02/2021
+
+864,29 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Germans Valls del 31/10/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/860
+
+26/04/2021
+
+082035370526 0294 PLR108N0014487
+
+23/04/2021
+
+31,13 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. C/Religuer periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/861
+
+26/04/2021
+
+082035429229 0277 PMR108N0007959
+
+23/04/2021
+
+18,96 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. Av.Coronel Estrada periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/862
+
+26/04/2021
+
+082035371095 0289 PNR108N0007674
+
+23/04/2021
+
+41,07 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. Dependències policia local Periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/863
+
+26/04/2021
+
+082035371057 0282 PNR108N0007673
+
+23/04/2021
+
+4,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+enll. púb. Plaça Bous periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/864
+
+26/04/2021
+
+21NA 044488
+
+16/04/2021
+
+264,41 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Material per al manteniment de l'espai públic.
+
+2021
+
+1532
+
+210
+
+F/2021/865
+
+26/04/2021
+
+21NA 044489
+
+16/04/2021
+
+196,00 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Material per a la conservació i explotació de la piscina
+
+2021
+
+1522
+
+219
+
+F/2021/866
+
+26/04/2021
+
+2108
+
+26/04/2021
+
+4.186,60 €
+
+XAVIER ROMAN VIÑAS
+
+Honoraris per la direcció de les obres de consolidació del talús i reconstrucció del carrer Turó de l'Home,
+
+2021
+
+1522
+
+61903
+
+F/2021/867
+
+26/04/2021
+
+T21C01883
+
+26/04/2021
+
+279,97 €
+
+MARIA CARMEN GÓMEZ PÉREZ
+
+Fundació fauna cirugia castració gat
+
+2021
+
+311
+
+22700
+
+F/2021/868
+
+26/04/2021
+
+130
+
+26/04/2021
+
+399,30 €
+
+MARC FUNOLLET LLOVERAS
+
+Manteniment web turisme
+
+2021
+
+920
+
+2279902
+
+F/2021/87
+
+20/02/2021
+
+082035371188 0430 PNR101N0031820
+
+03/02/2021
+
+284,85 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum carretera C-35 del 30/11/2020 al 28/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/870
+
+28/04/2021
+
+2088599
+
+22/04/2021
+
+840,95 €
+
+A65232357
+
+ADAMO TELECOM IBERIA S.A.U.
+
+Fibra òptica mes de maig
+
+2021
+
+920
+
+2229901
+
+F/2021/871
+
+28/04/2021
+
+8
+
+27/04/2021
+
+315,00 €
+
+JORDI MANEL MACAYA VALDIVIA
+
+Taller de batucada mes d'abril (3 sessions) i actuació batucada dia 02/04/2021
+
+2021
+
+334
+
+47902
+
+F/2021/872
+
+28/04/2021
+
+A/20210004719
+
+27/04/2021
+
+218,40 €
+
+S5800004C
+
+GENERALITAT CATALUNYA-DIARI OFICIAL
+
+Anunci sobre l'aprovació inicial de diverses bases específiques reguladores d'atorgament de subvencions
+
+2021
+
+920
+
+22001
+
+F/2021/873
+
+28/04/2021
+
+2021/0001/004422
+
+20/04/2021
+
+295,41 €
+
+A17735135
+
+CITYLIFT, S.A.
+
+Manteniment ascensor parking can Llensa segon trimestre de 2021
+
+2021
+
+1522
+
+21301
+
+F/2021/874
+
+28/04/2021
+
+S21 2673
+
+28/04/2021
+
+205,76 €
+
+B17140906
+
+AGROSALVI, SL
+
+líquid concentrat per atreure avespes i adob
+
+2021
+
+1532
+
+210
+
+F/2021/875
+
+28/04/2021
+
+411578
+
+26/04/2021
+
+1.072,24 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+llibres ""La Creu"" Stefan Zweig
+
+2021
+
+920
+
+22001
+
+F/2021/876
+
+28/04/2021
+
+411579
+
+26/04/2021
+
+644,80 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Servei de millora de la qualitat del llibre la Creu
+
+2021
+
+920
+
+22001
+
+F/2021/877
+
+28/04/2021
+
+411580
+
+26/04/2021
+
+89,54 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Punts de llibre per la biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/878
+
+28/04/2021
+
+2021006334
+
+22/04/2021
+
+1.577,40 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota treballador social mes de març
+
+2021
+
+231
+
+46501
+
+F/2021/879
+
+28/04/2021
+
+2021006309
+
+22/04/2021
+
+1.052,33 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota educador social mes de març
+
+2021
+
+231
+
+46502
+
+F/2021/88
+
+20/02/2021
+
+082035370049 0281 PLR108N0004088
+
+03/02/2021
+
+29,80 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Ignasi Sagnier del 02/11/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/880
+
+28/04/2021
+
+4G 20225
+
+31/12/2020
+
+303,18 €
+
+B17444746
+
+SERVICOM GIRONA 95 INSTAL.I MAQ.SLU
+
+Lloguer grups electrògens cavalcada de reis 2021
+
+2021
+
+334
+
+47901
+
+F/2021/881
+
+28/04/2021
+
+2021010
+
+12/04/2021
+
+5.098,90 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Increment cost obres deixalleria municipal
+
+2021
+
+1621
+
+60901
+
+F/2021/882
+
+28/04/2021
+
+2021009
+
+12/04/2021
+
+975,22 €
+
+B55038525
+
+EXCAVACIONS TRANSPORTS I OBRA PÚBLICA TARRES
+
+Sisena certificació de la construcció de la deixalleria municipal
+
+2021
+
+1621
+
+60901
+
+F/2021/884
+
+29/04/2021
+
+2021006397
+
+23/04/2021
+
+352,34 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació conveni administratiu benestar social mes de març
+
+2021
+
+231
+
+46510
+
+F/2021/885
+
+29/04/2021
+
+2021-03
+
+06/04/2021
+
+12,00 €
+
+ALBERT AUMATELL TUBERT
+
+Joc de memòria de personatges femenins literaris per la biblioteca
+
+2021
+
+3321
+
+47901
+
+F/2021/886
+
+29/04/2021
+
+371
+
+29/04/2021
+
+270,68 €
+
+B17877887
+
+VENDA I REPARACIÓ MOTONOU, SL
+
+Reparacions maquinària de la brigada municipal i canviar bateria al quad de la policia local matrícula E3028BBR
+
+F/2021/887
+
+29/04/2021
+
+28414
+
+26/04/2021
+
+484,00 €
+
+B64102429
+
+Creacions a la Carta S.L
+
+Campanya de publicitat del municipi al portal Socpetit.cat
+
+2021
+
+334
+
+2210502
+
+F/2021/888
+
+29/04/2021
+
+72
+
+24/04/2021
+
+726,00 €
+
+B66351073
+
+INICIATIVES ARTISTIQUES I CULTURALS BAMBALINA, SL
+
+Espectacle infantil per la diada de Sant Jordi
+
+2021
+
+334
+
+47901
+
+F/2021/889
+
+29/04/2021
+
+74
+
+28/04/2021
+
+1.966,25 €
+
+B67464909
+
+MIRALDA ESPAIS I SERVEIS, SL
+
+Inventari de les àrees de joc del municipi
+
+2021
+
+920
+
+2279904
+
+F/2021/89
+
+20/02/2021
+
+082035898099 0345 PLR101N0043471
+
+03/02/2021
+
+352,09 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum les pinedes del 30/11/2020 al 28/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/890
+
+29/04/2021
+
+08/21
+
+24/04/2021
+
+995,00 €
+
+G55333173
+
+ASSOCIACIÓ MUSICAL LA FLAMA DE FARNERS
+
+Actuació musical el dia 24d'abril per la diada de Sant Jordi
+
+2021
+
+334
+
+47901
+
+F/2021/891
+
+29/04/2021
+
+31734
+
+29/04/2021
+
+987,78 €
+
+A17061557
+
+CANON SISTEMES D'OFICINES DE GIRONA SA.
+
+Factuació còpies copiadores oficines, 1r pis i 2n pis
+
+2021
+
+920
+
+22000
+
+F/2021/892
+
+30/04/2021
+
+086161882681 0838 PMR101N0169293
+
+28/04/2021
+
+822,88 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+gas can llensa periode 05/02/2021 al 26/04/2021
+
+2021
+
+920
+
+22102
+
+F/2021/893
+
+30/04/2021
+
+082035898810 0410 PMR101N0168550
+
+28/04/2021
+
+50,05 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. púb. C/Girona periode 14/03/2021 al 05/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/894
+
+30/04/2021
+
+082035370545 0294 PLR108N0014533
+
+28/04/2021
+
+117,72 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Depuradora periode 25/02/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/895
+
+30/04/2021
+
+80
+
+30/04/2021
+
+2.788,69 €
+
+ERIC CORBELLA VIZCARRA
+
+Actuació musical ""Julivert"" fira medieval
+
+2021
+
+338
+
+22609
+
+F/2021/896
+
+30/04/2021
+
+79
+
+26/04/2021
+
+915,97 €
+
+ERIC CORBELLA VIZCARRA
+
+Assistència tècnica al Serafí Pitarra mes d'abril
+
+2021
+
+338
+
+22799
+
+F/2021/897
+
+30/04/2021
+
+A-148
+
+30/04/2021
+
+343,54 €
+
+A17063421
+
+RADIO MARINA,SA
+
+Publicitat del municipi a Ràdio Marina
+
+2021
+
+334
+
+2210502
+
+F/2021/898
+
+30/04/2021
+
+1 210218
+
+30/04/2021
+
+106,24 €
+
+B60782356
+
+BOR SEÑALIZACIONES Y COMPLEMENTOS, SL
+
+Senyalització via pública
+
+2021
+
+1532
+
+210
+
+F/2021/899
+
+30/04/2021
+
+625
+
+30/04/2021
+
+482,79 €
+
+JOSE FERNANDEZ FERNANDEZ
+
+Reparació dels audiovisuals de l'Oficina de Turisme
+
+2021
+
+1522
+
+21301
+
+F/2021/9
+
+20/02/2021
+
+04/21
+
+01/02/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de febrer
+
+2021
+
+150
+
+202
+
+F/2021/90
+
+20/02/2021
+
+082035370108 0471 PLR101N0043436
+
+03/02/2021
+
+90,77 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Av. Coronel Estrada del 30/11/2020 al 28/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/900
+
+30/04/2021
+
+040-2021
+
+30/04/2021
+
+99,99 €
+
+G17824517
+
+FUNDACIÓ FAUNA
+
+Gestió i coordinació projecte gat mes d'abril
+
+2021
+
+311
+
+22700
+
+F/2021/901
+
+01/05/2021
+
+082035898616 0425 PMR101N0169570
+
+29/04/2021
+
+252,33 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enl.. Pou Nou periode 18/03/2021 al 22/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/902
+
+01/05/2021
+
+Factura 622
+
+01/05/2021
+
+194,31 €
+
+B65001893
+
+DRAGCLIC, SL
+
+Programa informàtic de gestió policial mes de maig
+
+2021
+
+920
+
+2279902
+
+F/2021/903
+
+01/05/2021
+
+F21 210427
+
+28/04/2021
+
+1.237,63 €
+
+B61515474
+
+USIS GIRAO, SL
+
+Vestuari per la policia local
+
+2021
+
+920
+
+22104
+
+F/2021/904
+
+02/05/2021
+
+082035898831 0370 PMR108N0008035
+
+30/04/2021
+
+67,29 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Can Llensa periode 28/02/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/905
+
+03/05/2021
+
+CBK21 008130299
+
+30/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/906
+
+03/05/2021
+
+CBK21 008130298
+
+30/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancàries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/907
+
+03/05/2021
+
+CBK21 008130297
+
+30/04/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+despeses bancàries facturació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/908
+
+03/05/2021
+
+F00241/21
+
+22/04/2021
+
+694,41 €
+
+ESTHER SIRVENT CARBONELL
+
+Honoraris jurídics recurs número 401/19
+
+2021
+
+920
+
+2279904
+
+F/2021/909
+
+03/05/2021
+
+11/21
+
+03/05/2021
+
+242,00 €
+
+NARCÍS CAT MASSAGUER
+
+Lloguer escola de música mes de juny
+
+2021
+
+150
+
+202
+
+F/2021/91
+
+20/02/2021
+
+086161882603 0711 PMR101N0063278
+
+10/02/2021
+
+79,53 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+gas pavelló periode 14/01/2021 al 05/02/2021
+
+2021
+
+920
+
+22102
+
+F/2021/910
+
+03/05/2021
+
+T/193
+
+03/05/2021
+
+30,01 €
+
+JORDI APARICIO FOTÒGRAF
+
+Reportatge fotogràgic de Sant Jordi, presentació del llibre i del grup de saltaires Hostalric
+
+2021
+
+334
+
+47901
+
+F/2021/911
+
+03/05/2021
+
+374
+
+28/04/2021
+
+4,69 €
+
+JOAN BIGAS VIDAL
+
+Còpies de claus
+
+2021
+
+1522
+
+212
+
+F/2021/912
+
+03/05/2021
+
+375
+
+28/04/2021
+
+391,76 €
+
+JOAN BIGAS VIDAL
+
+Placa centenari i material oficina
+
+F/2021/913
+
+03/05/2021
+
+376
+
+28/04/2021
+
+2,50 €
+
+JOAN BIGAS VIDAL
+
+Enquadernació per la policia local
+
+2021
+
+920
+
+22000
+
+F/2021/914
+
+03/05/2021
+
+377
+
+28/04/2021
+
+18,72 €
+
+JOAN BIGAS VIDAL
+
+etiquetes per al consell d'infància
+
+2021
+
+920
+
+22000
+
+F/2021/915
+
+03/05/2021
+
+378
+
+28/04/2021
+
+271,81 €
+
+JOAN BIGAS VIDAL
+
+Llibres pel CEIP Mare de Déu dels Socors (20 euros per cicle i classe)
+
+2021
+
+334
+
+47905
+
+F/2021/916
+
+03/05/2021
+
+379
+
+28/04/2021
+
+50,00 €
+
+JOAN BIGAS VIDAL
+
+Xec premis literaris, Andrea ComaJuncosa Silva
+
+2021
+
+3321
+
+47901
+
+F/2021/917
+
+03/05/2021
+
+2
+
+03/05/2021
+
+123,53 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Canviar la bateria al Dacia Duster de la policia local
+
+2021
+
+920
+
+214
+
+F/2021/918
+
+03/05/2021
+
+A 210054
+
+30/04/2021
+
+300,00 €
+
+B87241832
+
+GRUPO EQS SOLUTIONS, S.L
+
+Mascaretes FFP2
+
+2021
+
+920
+
+22104
+
+F/2021/919
+
+03/05/2021
+
+FAV-21300-001143
+
+30/04/2021
+
+230,41 €
+
+B59383596
+
+ABSIS INFORMÀTICA, SL
+
+Manteniment i suport aplicació ABSIS firm@, comptabilitat i gestió tributària mes d'abril
+
+2021
+
+920
+
+2279902
+
+F/2021/92
+
+20/02/2021
+
+086161882681 0823 PMR101N0063279
+
+10/02/2021
+
+310,39 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+gas can llensa periode 14/01/2021 al 05/02/2021
+
+2021
+
+920
+
+22102
+
+F/2021/920
+
+03/05/2021
+
+A946
+
+30/04/2021
+
+490,64 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions edificis i altres construccions
+
+2021
+
+1522
+
+212
+
+F/2021/921
+
+03/05/2021
+
+A957
+
+30/04/2021
+
+28,92 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/922
+
+03/05/2021
+
+A958
+
+30/04/2021
+
+935,86 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Productes de neteja i higiene
+
+2021
+
+920
+
+22110
+
+F/2021/923
+
+03/05/2021
+
+A963
+
+30/04/2021
+
+155,44 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/924
+
+03/05/2021
+
+A968
+
+30/04/2021
+
+23,23 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Senyalització hidrants
+
+2021
+
+1532
+
+210
+
+F/2021/925
+
+03/05/2021
+
+A972
+
+30/04/2021
+
+17,00 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material maquinària de la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/926
+
+03/05/2021
+
+A974
+
+30/04/2021
+
+25,29 €
+
+B55027775
+
+FLC SUMINISTRES CAPELLADES, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/927
+
+04/05/2021
+
+A21228
+
+30/04/2021
+
+931,36 €
+
+B59950964
+
+COMET MARTINEZ BOIX, SL
+
+Consum energia tèrmica mes d'abril
+
+2021
+
+920
+
+22102
+
+F/2021/928
+
+04/05/2021
+
+VED-2162808
+
+30/04/2021
+
+1.275,67 €
+
+A08665838
+
+BON PREU, SAU
+
+Consum carburant mes d'abril
+
+2021
+
+920
+
+22103
+
+F/2021/929
+
+04/05/2021
+
+FFIS21-00206
+
+30/04/2021
+
+66,55 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Presentació model 115 retencions lloguers
+
+2021
+
+920
+
+2279901
+
+F/2021/93
+
+20/02/2021
+
+082035898099 0351 PLR108N0006101
+
+16/02/2021
+
+38,71 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum les pinedes del 28/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/930
+
+04/05/2021
+
+FN21-00493
+
+30/04/2021
+
+607,70 €
+
+B59031815
+
+MEDITERRANEUMXX, SL
+
+Servei gestoria laboral i fiscal mes d'abril
+
+2021
+
+920
+
+2279901
+
+F/2021/931
+
+04/05/2021
+
+21007
+
+30/04/2021
+
+220,00 €
+
+G55147201
+
+EL TALLER DE BREDA
+
+Taller de memòria mes d'abril
+
+2021
+
+231
+
+2279902
+
+F/2021/932
+
+05/05/2021
+
+082035370296 0294 PLR101N0188791
+
+03/05/2021
+
+153,14 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Nau C/ Pompeu Fabra del 31/12/2020 al 16/02/2021
+
+2021
+
+165
+
+22100
+
+F/2021/933
+
+05/05/2021
+
+082035898831 0385 PMR108N0008105
+
+03/05/2021
+
+271,87 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Can Llensa del 02/03/2021 al 10/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/935
+
+05/05/2021
+
+A21000543
+
+05/05/2021
+
+25,36 €
+
+B17948548
+
+COMAS CALLS VINATERIA SL
+
+Aigua sala de regidors
+
+2021
+
+920
+
+22101
+
+F/2021/936
+
+05/05/2021
+
+2021007255
+
+05/05/2021
+
+1.318,22 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD dependència mes de gener
+
+2021
+
+231
+
+46505
+
+F/2021/937
+
+05/05/2021
+
+104103865
+
+30/04/2021
+
+83,93 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/938
+
+05/05/2021
+
+104103864
+
+30/04/2021
+
+51,73 €
+
+A17040361
+
+GERSAL, SA
+
+Material reparacions servei d'aigua
+
+2021
+
+161
+
+213
+
+F/2021/939
+
+05/05/2021
+
+261
+
+05/05/2021
+
+91,58 €
+
+B17637927
+
+AUTOREPARACIONS LA SELVA, SL
+
+Reparació vehicle Mercedes matrícula 6121BDP
+
+2021
+
+920
+
+214
+
+F/2021/94
+
+20/02/2021
+
+082035370108 0484 PLR108N0006032
+
+16/02/2021
+
+9,76 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Coronel Estrada del 28/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/940
+
+05/05/2021
+
+1 1210400284
+
+30/04/2021
+
+708,66 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/941
+
+05/05/2021
+
+1 1210400412
+
+30/04/2021
+
+58,99 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/942
+
+05/05/2021
+
+1 1210400413
+
+30/04/2021
+
+328,68 €
+
+B55151062
+
+NOVELEC COSTA BRAVA, SL
+
+Material reparacions enllumenat públic
+
+2021
+
+165
+
+22199
+
+F/2021/943
+
+05/05/2021
+
+A A000482551
+
+30/04/2021
+
+324,54 €
+
+A79707345
+
+SOLRED S.A.
+
+Consum carburants policia local mes d'abril
+
+2021
+
+920
+
+22103
+
+F/2021/944
+
+06/05/2021
+
+4003120835
+
+30/04/2021
+
+346,95 €
+
+A83052407
+
+SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS,SA
+
+Servei correu postal mes d'abril
+
+2021
+
+920
+
+2229901
+
+F/2021/945
+
+06/05/2021
+
+082035898831 0391 PMR101N0172414
+
+04/05/2021
+
+713,67 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Can Llensa del 10/03/2021 al 31/03/2021
+
+2021
+
+165
+
+22100
+
+F/2021/946
+
+06/05/2021
+
+A 7362921
+
+27/04/2021
+
+688,17 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia del 18/03/2021 al 17/04/2021
+
+2021
+
+920
+
+2229901
+
+F/2021/947
+
+06/05/2021
+
+B 2416979
+
+01/05/2021
+
+843,60 €
+
+B20927323
+
+ICATEL NETWORK, SL
+
+Consum telefonia mes d'abril
+
+2021
+
+920
+
+2229901
+
+F/2021/948
+
+06/05/2021
+
+21E0128
+
+06/05/2021
+
+302,50 €
+
+G61443156
+
+CONFEDERACIO D HORTICULTURA ORNAMENTAL CATALUNYA
+
+Quota servei viles florides any 2021
+
+2021
+
+1532
+
+210
+
+F/2021/949
+
+06/05/2021
+
+1 1021327
+
+30/04/2021
+
+27,90 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Reparació maquinària brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/95
+
+20/02/2021
+
+082035897990 0345 PLR108N0006100
+
+16/02/2021
+
+74,42 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament plaça de la vila del 10/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/950
+
+06/05/2021
+
+A 669/670
+
+06/05/2021
+
+617,44 €
+
+J17961228
+
+PNEUMATICS BLAI, SC
+
+Reparació vehicle Renault Kangoo matrícula 4754FLH i Nissan Cabstar
+
+2021
+
+920
+
+214
+
+F/2021/951
+
+07/05/2021
+
+CBK21 008588995
+
+06/05/2021
+
+3,99 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/952
+
+07/05/2021
+
+CBK21 008588994
+
+06/05/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancaries presentació de rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/953
+
+07/05/2021
+
+411646
+
+03/05/2021
+
+500,94 €
+
+B17207945
+
+IMPREMTA PAGÈS
+
+Cartell wifi i plaques justificació subv. 1% cultural
+
+2021
+
+920
+
+2229902
+
+F/2021/954
+
+07/05/2021
+
+53140102307577
+
+07/05/2021
+
+171,60 €
+
+A81440786
+
+SIEMENS RENTING, SA
+
+Lloguer copiadores del 17/05/2021 al 16/06/2021
+
+2021
+
+920
+
+206
+
+F/2021/955
+
+07/05/2021
+
+21/04-012
+
+30/04/2021
+
+480,00 €
+
+B60416302
+
+Autocars Barrera S.L.
+
+Servei transport urbà de passatgers mes d'abril
+
+2021
+
+4412
+
+22799
+
+F/2021/956
+
+08/05/2021
+
+082035370108 0558 PLR101N0202325
+
+06/05/2021
+
+41,99 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll.Púb.Av. Coronel Estrada Enll. Púb. Av. Coronel Estrada del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/957
+
+08/05/2021
+
+082035370448 0524 PLR101N0202327
+
+06/05/2021
+
+12,27 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Via Romana del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/958
+
+08/05/2021
+
+082035898099 0419 PLR101N0203432
+
+06/05/2021
+
+216,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. P.I. Les Pinedes del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/959
+
+08/05/2021
+
+082035370184 0543 PLR101N0202326
+
+06/05/2021
+
+52,67 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Ravalet del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/96
+
+20/02/2021
+
+082035370429 0294 PLR108N0008352
+
+16/02/2021
+
+29,05 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Semafor del 15/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/960
+
+08/05/2021
+
+082035898031 0442 PLR101N0203430
+
+06/05/2021
+
+163,86 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Josep Forner del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/961
+
+08/05/2021
+
+082035898050 0423 PLR101N0203431
+
+06/05/2021
+
+178,28 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. P.I. Les Pinedes del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/962
+
+08/05/2021
+
+082035370049 0315 PLR101N0204931
+
+06/05/2021
+
+21,79 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Ignasi Sagnier del 10/03/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/963
+
+08/05/2021
+
+082035806004 0425 PPR101N0059805
+
+06/05/2021
+
+174,07 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 31/03/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/964
+
+08/05/2021
+
+CBK21 008635808
+
+07/05/2021
+
+3,27 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/965
+
+08/05/2021
+
+CBK21 008635807
+
+07/05/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/966
+
+09/05/2021
+
+082035898595 0541 PMR101N0181668
+
+06/05/2021
+
+442,98 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Casal dels Avis del 03/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/967
+
+09/05/2021
+
+082035371188 0519 PNR101N0139488
+
+06/05/2021
+
+185,49 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Carretera C-35 del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/968
+
+09/05/2021
+
+082035898177 0425 PMR101N0181667
+
+06/05/2021
+
+787,41 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Via Romana del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/969
+
+09/05/2021
+
+082035898139 0425 PMR101N0181666
+
+06/05/2021
+
+167,61 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Montnegre del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/97
+
+20/02/2021
+
+082035370526 0275 PLR108N0008354
+
+16/02/2021
+
+81,23 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Relliguer del 10/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/970
+
+09/05/2021
+
+082035898542 0425 PMR101N0185356
+
+06/05/2021
+
+195,10 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. C/ Poeta Ruyra del 05/04/2021 al 03/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/971
+
+10/05/2021
+
+082035898352 0425 PMR101N0187428
+
+07/05/2021
+
+242,15 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/972
+
+10/05/2021
+
+082035898831 0406 PMR101N0187433
+
+07/05/2021
+
+742,72 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Can Llensa del 31/03/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/973
+
+10/05/2021
+
+082035898747 0429 PMR101N0187432
+
+07/05/2021
+
+1.476,53 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Pou Vell del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/974
+
+10/05/2021
+
+082035898255 0463 PMR101N0187427
+
+07/05/2021
+
+299,11 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Poliesportiu del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/975
+
+10/05/2021
+
+082035898217 0425 PMR101N0187426
+
+07/05/2021
+
+512,92 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Camp de Futbol del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/976
+
+10/05/2021
+
+082035898504 0406 PMR101N0187429
+
+07/05/2021
+
+73,02 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Tanatori del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/977
+
+10/05/2021
+
+082036104439 0352 PMR101N0188849
+
+07/05/2021
+
+312,62 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum punt càrrega vehicles elèctrics del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/978
+
+10/05/2021
+
+082035898859 0401 PMR101N0187434
+
+07/05/2021
+
+141,29 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Plaça Catalunya del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/979
+
+10/05/2021
+
+082035898669 0406 PMR101N0187431
+
+07/05/2021
+
+798,66 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum Ajuntament del 05/04/2021 al 30/04/2021
+
+2021
+
+165
+
+22100
+
+F/2021/98
+
+20/02/2021
+
+082035370296 0281 PLR108N0008351
+
+16/02/2021
+
+45,90 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Pompeu Fabra del 17/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/980
+
+10/05/2021
+
+082035898314 0431 PMR101N0189973
+
+07/05/2021
+
+17,05 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Fortalesa del 05/04/2021 al 03/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/981
+
+10/05/2021
+
+21NA 050315
+
+30/04/2021
+
+111,93 €
+
+A03813474
+
+BLINKER ESPAÑA, SAU
+
+Material pel manteniment de l'espai públic
+
+2021
+
+1532
+
+210
+
+F/2021/983
+
+10/05/2021
+
+2021- 18
+
+30/04/2021
+
+1.676,82 €
+
+B55028393
+
+CORSUNSKY
+
+Assessorament jurídic en la delagació de competències dels òrgans col·legiats
+
+2021
+
+920
+
+2279904
+
+F/2021/984
+
+10/05/2021
+
+A 21001567
+
+10/05/2021
+
+126,89 €
+
+B61293841
+
+NIDEC, S.L.U.
+
+Bateria pistola elèctrica Taser Policia Local
+
+2021
+
+920
+
+2269905
+
+F/2021/985
+
+10/05/2021
+
+1 2100866
+
+30/04/2021
+
+284,66 €
+
+B61607842
+
+TALLERS AGRÍCOLA TORDERA, SL
+
+Reparació maquinària de la brigada municipal
+
+2021
+
+1522
+
+21302
+
+F/2021/986
+
+10/05/2021
+
+A 2834
+
+10/05/2021
+
+422,29 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Material reparacions i altres instal·lacions
+
+2021
+
+1522
+
+21301
+
+F/2021/987
+
+10/05/2021
+
+A 2835
+
+10/05/2021
+
+210,72 €
+
+B55162168
+
+EUROPE PROFESSIONAL TOOLS, SL
+
+Reparació i manteniment piscina
+
+2021
+
+1522
+
+219
+
+F/2021/988
+
+10/05/2021
+
+1/24
+
+30/04/2021
+
+892,38 €
+
+B17144932
+
+EXCAVACIONS HOSTALRIC SL.
+
+Reparacions via pública
+
+2021
+
+1532
+
+210
+
+F/2021/989
+
+11/05/2021
+
+CBK21 008720215
+
+10/05/2021
+
+0,36 €
+
+A08663619
+
+CAIXABANK
+
+Despeses bancàries presentació rebuts
+
+2021
+
+920
+
+2269903
+
+F/2021/99
+
+20/02/2021
+
+082035429229 0258 PMR108N0003995
+
+16/02/2021
+
+39,54 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament llum C/ Coronel Estrada del 10/12/2020 al 31/12/2020
+
+2021
+
+165
+
+22100
+
+F/2021/990
+
+11/05/2021
+
+NA 7
+
+10/05/2021
+
+550,55 €
+
+B55299994
+
+ALCA SERVIAUDIT
+
+Informes per la sol·licitud de prèstec
+
+2021
+
+920
+
+2279905
+
+F/2021/991
+
+11/05/2021
+
+2021007074
+
+04/05/2021
+
+282,02 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació quota SAD social mes de gener
+
+2021
+
+231
+
+46504
+
+F/2021/992
+
+11/05/2021
+
+Reb- 1001254515
+
+11/05/2021
+
+800,00 €
+
+B58265240
+
+FERRER & OJEDA ASS.CORR.DE SEGUROS, SL
+
+Assegurança accidents visites guiades a l'esglèsia, pòlissa número 30-1056115
+
+2021
+
+920
+
+224
+
+F/2021/993
+
+12/05/2021
+
+2021007449
+
+07/05/2021
+
+9.330,57 €
+
+P6700002F
+
+CONSELL COMARCAL DE LA SELVA
+
+Liquidació taxa T07 tract. fracció resta març
+
+2021
+
+1623
+
+46501
+
+F/2021/994
+
+12/05/2021
+
+91792021 90000000049
+
+11/05/2021
+
+372,00 €
+
+Q0801494F
+
+GENERALITAT DE CATALUNYA-INST.DE SEG.PÚB
+
+Curs monitor tir Ivan Arco
+
+2021
+
+920
+
+23120
+
+F/2021/995
+
+12/05/2021
+
+PUB 101786
+
+11/05/2021
+
+235,95 €
+
+A17374547
+
+HERMES COMUNICACIONS, SA
+
+Edicte conveni expropiatori familia Moysset
+
+2021
+
+920
+
+22001
+
+F/2021/996
+
+12/05/2021
+
+210039
+
+12/05/2021
+
+121,00 €
+
+B61466561
+
+CONSTRUCCIONS RAMON RABIONET, SL
+
+Servei camió grúa zona esportiva
+
+2021
+
+1522
+
+212
+
+F/2021/997
+
+13/05/2021
+
+082035898810 0425 PMR101N0193228
+
+10/05/2021
+
+250,97 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb C/ Girona del 05/04/2021al 03/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/998
+
+13/05/2021
+
+086161882603 0745 PMR101N0194963
+
+10/05/2021
+
+97,53 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Subministrament gas pavelló del 09/04/2021 al 06/05/2021
+
+2021
+
+165
+
+22100
+
+F/2021/999
+
+13/05/2021
+
+082035898407 0370 PMR108N0008437
+
+10/05/2021
+
+5,36 €
+
+A81948077
+
+ENDESA ENERGIA, SAU
+
+Enll. Púb. Av. Coronel Estrada del 01/03/2021 al 02/03/2021
+
+2021
+
+165
+
+22100
