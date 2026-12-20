@@ -1,0 +1,83 @@
+---
+id: "doc--gestio-economica--pressupost--liquidacio-del-pressupost--e4870a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
+municipi: "08069"
+titol: "LIQUIDACIÓ PER BORSA VINCULACIÓ"
+url: "https://seu-e.cat/documents/2011258/12136084/LIQUIDACI%C3%93+PER+BORSA+VINCULACI%C3%93/571814f5-e45d-46f0-b0f0-0832d50203bf"
+pdf: "https://seu-e.cat/documents/2011258/12136084/LIQUIDACI%C3%93+PER+BORSA+VINCULACI%C3%93/571814f5-e45d-46f0-b0f0-0832d50203bf"
+pagines: 3
+paraules: 3089
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**DOCUMENT** IDENTIFICADORS ADJUNT (TD99): **ADJUNT_LIQUIDACIO PER BORSA VINCULACIO_10052021** 
+
+ESTAT 
+
+ALTRES DADES 
+
+**NO REQUEREIX SIGNATURES** 
+
+SIGNATURES 
+
+Codi per a validació: **EY4B6-2UB13-77NLS** Data d'emissió: **30 de Juliol de 2021 a les 12:38:03 Pàgina 1 de 3** 
+
+||100|100<br>100<br>100<br>100<br>100<br>100<br>100|100<br>100<br>|100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100<br>100|BORS|I.LIQU|**Ajun**|
+|---|---|---|---|---|---|---|---|
+|**Suma**|9<br>63206|4<br>4<br>9<br>1<br>9<br>2<br>9220<br>63500<br>9220<br>63601<br>9<br>4<br>9<br>5|3<br>63210<br>4<br>2<br><br>|0<br>3<br>1<br>4<br>1<br>61930<br>2<br>1<br>2<br>2<br>2<br>227<br>231<br>6<br>2<br>4<br>2<br>48015<br>2<br>48017<br>2<br>48021<br>2<br>48025<br>2<br>48026<br>2<br>48052<br>2<br>48055<br>2<br>62905<br>3<br>1<br>3<br>2<br>3230<br>63203<br>3<br>4<br>3<br>480|A DE VINCULACIÓ|IDACIÓ DEL PRES|**tament de Collbat**|
+|1.722.203,42|40.000,00|3.300,00<br>601.241,88<br>259.863,61<br>3.000,00<br>7.600,00<br>10.318,70<br>|42.000,00<br>|10.000,00<br>600,00<br>109.166,72<br>58.000,00<br>4.000,00<br>200,00<br>2.700,00<br>8.000,00<br>2.000,00<br>3.000,00<br>1.000,00<br>1.500,00<br>500,00<br>285.512,51<br>253.500,00<br>5.000,00<br>9.200,00<br>1.000,00|INICIALS<br>MO<br>CRÈDIT|SUPOST DE DESP|**ó**|
+|344.346,31|-40.000,00<br>133.617,09|-2.152,54<br>18.472,83<br>|8.490,57<br>1.592,06|2.400,00<br>34.690,77<br>324,58<br>7.109,43<br>6.899,15<br>661,52<br>4.530,88<br>2.400,00<br>-1.500,00<br>5.900,00<br>35.141,10<br>125.768,87|DE<br>DIFICACIONS<br>S PRESSUPOSTARIS|ESES PER BORSES|**ESTAT DE LIQUID**|
+|2.066.549,73<br>1.870.184,51|133.617,09<br>126.682,91|3.300,00<br>599.089,34<br>492.948,13<br>278.336,44<br>269.255,88<br>3.000,00<br>7.600,00<br>7.324,13<br>10.318,70<br>1.862,90|8.490,57<br>8.490,57<br>43.592,06<br>37.626,97<br>|10.000,00<br>3.803,79<br>600,00<br>521,59<br>111.566,72<br>111.151,59<br>92.690,77<br>83.549,16<br>4.324,58<br>4.323,80<br>7.109,43<br>5.500,66<br>7.099,15<br>2.675,57<br>3.361,52<br>3.361,52<br>12.530,88<br>8.832,75<br>2.000,00<br>2.000,00<br>5.400,00<br>5.151,00<br>1.000,00<br>500,00<br>5.900,00<br>5.873,48<br>285.512,51<br>274.893,20<br>288.641,10<br>281.002,34<br>5.000,00<br>2.383,70<br>134.968,87<br>130.968,87<br>1.000,00|DESPESES<br>COMPROMÈS.<br>FINITIVES|DE VINCULACIÓ|**(2020)**<br>**ACIÓ DEL PRESSUPOST PER BO**|
+|1.777.143,81|126.682,91|488.742,27<br>237.707,63<br>1.862,90|8.490,57<br>22.249,61|3.803,79<br>521,59<br>111.151,59<br>71.906,92<br>3.975,32<br>2.675,57<br>3.361,52<br>8.832,75<br>2.000,00<br>5.151,00<br>5.873,48<br>274.379,33<br>264.422,49<br>2.383,70<br>130.968,87|OBLIGACIONS<br>RECONEGUDES<br>NETES||**RSA DE VINCULACIÓ**|
+|1.745.185,79<br>31.958,02|126.682,91|478.483,38<br>10.258,89<br>236.378,53<br>1.329,10<br>1.862,90|8.490,57<br>22.249,61|3.803,79<br>521,59<br>108.886,49<br>2.265,10<br>69.118,72<br>2.788,20<br>3.975,32<br>2.675,57<br>3.361,52<br>8.832,75<br>2.000,00<br>5.151,00<br>5.873,48<br>268.971,89<br>5.407,44<br>261.713,20<br>2.709,29<br>2.383,70<br>125.768,87<br>5.200,00|PAGAMENTS<br>OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31 DE<br>~~DESEMBRE~~<br>ROMA<br>C||_08/05/2021_<br>_Data obtenció_<br>_Pàg._|
+|289.405,92|6.934,18|3.300,00<br>110.347,07<br>40.628,81<br>3.000,00<br>7.600,00<br>8.455,80|21.342,45<br>|6.196,21<br>78,41<br>415,13<br>20.783,85<br>349,26<br>7.109,43<br>4.423,58<br>3.698,13<br>249,00<br>1.000,00<br>500,00<br>26,52<br>11.133,18<br>24.218,61<br>2.616,30<br>4.000,00<br>1.000,00|NENTS DE<br>RÈDIT||_7:25:24PM_<br>_1_|
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LIQUIDACIO PER BORSA VINCULACIO_10052021** 
+
+ESTAT 
+
+ALTRES DADES 
+
+**NO REQUEREIX SIGNATURES** 
+
+IDENTIFICADORS 
+
+SIGNATURES 
+
+Codi per a validació: **EY4B6-2UB13-77NLS** Data d'emissió: **30 de Juliol de 2021 a les 12:38:03 Pàgina 2 de 3** 
+
+|13.000,00<br>300<br>2<br>2<br>1.000,00<br>300<br>2<br>4<br>163.409,91<br>300<br>3<br>1<br>152.500,00<br>300<br>3<br>2<br>4.000,00<br>300<br>3321<br>62900<br>15.000,00<br>300<br>3360<br>62218<br>50.000,00<br>300<br>3360<br>62910<br>17.802,50<br>300<br>3<br>4<br>300<br>3<br>62220<br>348.462,96<br>400<br>1<br>1<br>998.147,81<br>400<br>1<br>2<br>89.153,00<br>400<br>13<br>2<br>3.000,00<br>400<br>1322<br>62909<br>2.850,00<br>400<br>1<br>4<br>20.000,00<br>400<br>1532<br>61901<br>5.000,00<br>400<br>1532<br>61916<br>2.500,00<br>400<br>1532<br>62502<br>400<br>1<br>6<br>400<br>1<br>61929<br>400<br>1<br>61930<br>400<br>1<br>61931<br>400<br>1<br>7<br>3.907.243,06<br>**Suma**|100<br>9<br>63208<br>140.913,46<br>200<br>1<br>1<br>122.500,00<br>200<br>1<br>2<br>7.800,00<br>200<br>1<br>4<br>200<br>1<br>6<br>200<br>1<br>62607<br>28.000,00<br>200<br>9<br>2<br>2<br>1<br>6<br>300<br>1<br>6|INICIALS<br>M<br>CRÈDIT<br>BORSA DE VINCULACIÓ|**Ajuntament de Collbató**<br>I.LIQUIDACIÓ DEL PRESSUPOST DE DESP|
+|---|---|---|---|
+|10.412,22<br>13.267,54<br>2.000,00<br>107.337,94<br>9.300,00<br>65.366,20<br>3.790,22<br>-9.441,96<br>9.441,96<br>2.000,00<br>42.103,60<br>47.512,04<br>68.970,00<br>166.748,50<br>1.006.025,63|2.204,62<br>10.285,00<br>32.140,50<br>60.796,95<br>17.443,99|DE<br>ODIFICACIONS<br>S PRESSUPOSTARIS|**ESTAT DE LIQUID**<br>ESES PER BORSES|
+|13.000,00<br>9.935,06<br>9.935,06<br>1.000,00<br>690,00<br>690,00<br>173.822,13<br>173.488,99<br>173.488,99<br>165.767,54<br>153.531,43<br>147.740,03<br>6.000,00<br>5.995,08<br>5.995,08<br>15.000,00<br>14.748,86<br>14.748,86<br>50.000,00<br>35.665,46<br>17.802,50<br>11.100,00<br>11.100,00<br>107.337,94<br>27.635,04<br>27.635,04<br>357.762,96<br>331.602,65<br>331.602,65<br>1.063.514,01<br>984.625,08<br>951.221,33<br>92.943,22<br>86.853,82<br>80.214,72<br>3.000,00<br>2.761,85<br>2.761,85<br>2.850,00<br>2.736,88<br>2.736,88<br>10.558,04<br>4.650,94<br>4.650,94<br>14.441,96<br>14.441,96<br>36,30<br>2.500,00<br>2.490,83<br>2.171,95<br>2.000,00<br>2.000,00<br>42.103,60<br>18.629,40<br>18.629,40<br>47.512,04<br>68.970,00<br>65.963,15<br>65.963,15<br>166.748,50<br>71.871,37<br>71.871,37<br>4.913.268,69<br>3.876.113,21<br>4.181.476,78|2.204,62<br>2.204,62<br>2.204,62<br>140.913,46<br>132.458,02<br>132.458,02<br>132.785,00<br>48.582,57<br>16.274,50<br>7.800,00<br>1.300,00<br>1.300,00<br>32.140,50<br>60.796,95<br>60.796,95<br>2.397,42<br>28.000,00<br>27.088,27<br>21.141,24<br>17.443,99<br>17.443,99|DESPESES<br>COMPROMÈS.<br>OBLIGACIONS<br>RECONEGUDES<br>NETES<br>FINITIVES|**(2020)**<br>**ACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ**<br>DE VINCULACIÓ|
+|9.935,06<br>3.064,94<br>690,00<br>310,00<br>170.260,72<br>3.228,27<br>333,14<br>147.552,88<br>187,15<br>18.027,51<br>5.995,08<br>4,92<br>14.748,86<br>251,14<br>50.000,00<br>11.100,00<br>6.702,50<br>27.635,04<br>79.702,90<br>325.135,72<br>6.466,93<br>26.160,31<br>947.451,37<br>3.769,96<br>112.292,68<br>78.161,74<br>2.052,98<br>12.728,50<br>2.761,85<br>238,15<br>1.736,88<br>1.000,00<br>113,12<br>4.650,94<br>5.907,10<br>36,30<br>14.405,66<br>2.171,95<br>328,05<br>2.000,00<br>18.629,40<br>23.474,20<br>47.512,04<br>65.963,15<br>3.006,85<br>71.871,37<br>94.877,13<br>3.824.213,73<br>51.899,48<br>1.037.155,48|2.204,62<br>129.822,68<br>2.635,34<br>8.455,44<br>15.911,50<br>363,00<br>116.510,50<br>1.300,00<br>6.500,00<br>32.140,50<br>2.397,42<br>58.399,53<br>20.903,41<br>237,83<br>6.858,76<br>17.443,99|PAGAMENTS<br>OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31 DE<br>~~DESEMBRE~~<br>ROMANENTS DE<br>CRÈDIT|_7:25:24PM_<br>_08/05/2021_<br>_Data obtenció_<br>_Pàg._<br>_2_|
+
+<!-- pàgina 3 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ADJUNT (TD99): **ADJUNT_LIQUIDACIO PER BORSA VINCULACIO_10052021** 
+
+SIGNATURES 
+
+ESTAT 
+
+ALTRES DADES 
+
+**NO REQUEREIX SIGNATURES** 
+
+Codi per a validació: **EY4B6-2UB13-77NLS** Data d'emissió: **30 de Juliol de 2021 a les 12:38:03 Pàgina 3 de 3** 
+
+|4.916.276,51<br>**Suma**|2.000,00<br>400<br>3<br>2<br>5.000,00<br>400<br>3<br>227<br>1.000,00<br>400<br>3<br>4<br>400<br>3<br>63205<br>266.970,63<br>400<br>9<br>1<br>146.150,00<br>400<br>9<br>2<br>2.000,00<br>500<br>2<br>2<br>4.000,00<br>500<br>2<br>227<br>3.500,00<br>500<br>2<br>4<br>39.372,13<br>500<br>3<br>1<br>205.750,00<br>500<br>3<br>2<br>26.800,00<br>500<br>3<br>4<br>500<br>3420<br>62300<br>20.000,00<br>500<br>3420<br>63211<br>14.000,00<br>500<br>3420<br>63212<br>6.000,00<br>500<br>3<br>480<br>2.300,00<br>500<br>3<br>48034<br>500<br>3<br>6<br>500<br>3<br>61912<br>36.609,99<br>600<br>2<br>1<br>10.000,00<br>600<br>2<br>2<br>3.500,00<br>600<br>2<br>4<br>64.393,10<br>600<br>4<br>1<br>94.200,00<br>600<br>4<br>2<br>31.700,00<br>600<br>4<br>227<br>4.050,00<br>600<br>4<br>4<br>19.737,60<br>6<br>2<br>1<br>6<br>4<br>2<br>6<br>4<br>4<br>6<br>4<br>6|INICIALS<br>M<br>CRÈDIT<br>BORSA DE VINCULACIÓ|**Ajuntament de Collbató**<br>I.LIQUIDACIÓ DEL PRESSUPOST DE DESP|
+|---|---|---|---|
+|1.317.784,26|10.000,00<br>167.737,33<br>560,00<br>200,00<br>-992,50<br>6.367,35<br>-2.053,58<br>-4.697,75<br>2.000,00<br>54.366,12<br>7.641,17<br>1.800,00<br>600,00<br>13.000,00<br>55.230,49|DE<br>ODIFICACIONS<br>S PRESSUPOSTARIS|**ESTAT DE LIQUID**<br>ESES PER BORSES|
+|6.234.060,77<br>5.119.441,24|12.000,00<br>11.372,24<br>5.000,00<br>3.811,50<br>1.000,00<br>1.000,00<br>167.737,33<br>149.926,15<br>266.970,63<br>254.762,19<br>146.710,00<br>122.713,16<br>2.000,00<br>1.625,44<br>4.000,00<br>2.699,07<br>3.500,00<br>39.572,13<br>39.372,28<br>204.757,50<br>137.435,07<br>26.800,00<br>16.160,00<br>6.367,35<br>6.367,35<br>17.946,42<br>17.243,01<br>9.302,25<br>8.368,55<br>8.000,00<br>2.010,53<br>2.300,00<br>2.300,00<br>54.366,12<br>7.641,17<br>7.641,17<br>36.609,99<br>12.620,92<br>10.000,00<br>9.623,14<br>3.500,00<br>66.193,10<br>66.036,16<br>94.200,00<br>33.482,39<br>31.700,00<br>23.139,85<br>4.050,00<br>1.500,00<br>19.737,60<br>5.699,58<br>600,00<br>504,71<br>13.000,00<br>550,00<br>55.230,49|DESPESES<br>COMPROMÈS.<br>FINITIVES|**(2020)**<br>**ACIÓ DEL PRESSUPOST PER BO**<br>DE VINCULACIÓ|
+|4.742.292,85|9.891,74<br>1.000,00<br>149.926,15<br>254.762,19<br>113.387,16<br>1.625,44<br>2.699,07<br>39.372,28<br>113.749,21<br>16.160,00<br>5.349,72<br>17.243,01<br>8.368,55<br>2.010,53<br>2.300,00<br>4.301,57<br>12.620,92<br>9.331,14<br>66.036,16<br>16.063,48<br>12.094,22<br>1.500,00<br>5.699,58<br>137,52<br>550,00|OBLIGACIONS<br>RECONEGUDES<br>NETES|**RSA DE VINCULACIÓ**|
+|4.678.734,77<br>63.558,08<br>1.491.767,92|~~DESEMBRE~~<br>9.891,74<br>2.108,26<br>5.000,00<br>1.000,00<br>149.926,15<br>17.811,18<br>248.830,41<br>5.931,78<br>12.208,44<br>113.369,74<br>17,42<br>33.322,84<br>1.625,44<br>374,56<br>2.699,07<br>1.300,93<br>3.500,00<br>38.585,39<br>786,89<br>199,85<br>112.795,10<br>954,11<br>91.008,29<br>16.160,00<br>10.640,00<br>5.349,72<br>1.017,63<br>17.243,01<br>703,41<br>8.368,55<br>933,70<br>2.010,53<br>5.989,47<br>2.300,00<br>54.366,12<br>4.301,57<br>3.339,60<br>12.510,98<br>109,94<br>23.989,07<br>9.331,14<br>668,86<br>3.500,00<br>65.227,70<br>808,46<br>156,94<br>16.063,48<br>78.136,52<br>12.094,22<br>19.605,78<br>1.500,00<br>2.550,00<br>5.699,58<br>14.038,02<br>137,52<br>462,48<br>550,00<br>12.450,00<br>55.230,49|PAGAMENTS<br>OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31 DE<br>ROMANENTS DE<br>CRÈDIT|_7:25:24PM_<br>_08/05/2021_<br>_Data obtenció_<br>_Pàg._<br>_3_|
+
