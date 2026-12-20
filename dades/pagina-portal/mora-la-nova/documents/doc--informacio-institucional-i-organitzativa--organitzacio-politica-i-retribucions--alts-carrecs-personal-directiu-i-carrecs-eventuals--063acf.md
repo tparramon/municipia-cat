@@ -1,0 +1,190 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--063acf"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "43094"
+titol: "Dietes i Desplaçament."
+url: "https://seu-e.cat/documents/414049/6660404/Recull+dietes+i+despeses+2020.pdf/efefda29-ea3b-44cf-b350-caf4ecef97fc"
+data: "2020"
+pdf: "https://seu-e.cat/documents/414049/6660404/Recull+dietes+i+despeses+2020.pdf/efefda29-ea3b-44cf-b350-caf4ecef97fc"
+pagines: 12
+paraules: 628
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DESPESES Íl DIETES l DESPLAÇAMENT GENER 2020
+
+h..
+( TE
+ds El
+es)
+AJUNTAMENT DE LA REIAL VILA
+DE
+MORA LA NOVA
+
+DESPESES DIETES Il DESPLAÇAMENTS GENER 2020
+
+NOM BENEFICIARIS DATA 0IMPORT CONCEPTE
+
+FRANCESC X. MOLINE ROVIRA 31/01/2020 43,00 € Desplaçament a Tortosa, entrevista Canal Terres de l'Ebre (10/01/2020).
+FRANCESC X. MOLINE ROVIRA —31/01/2020 57,10 € Desplaçament a Tarragona, al curs d'autoconsum d'edificis municipals (22/11/2019).
+
+<!-- pàgina 2 -->
+
+DESPESES I DIETES l DESPLAÇAMENT FEBRER 2020
+
+s.:
+í ah,
+
+Los
+AJUNTAMENT DE LA REIAL VILA
+i
+MORA LA NOVA
+
+DESPESES DIETES Il DESPLAÇAMENTS FEBRER 2020
+
+NOM BENEFICIARIS DATA IMPORT CONCEPTE
+
+EN EL MES DE FEBRER NO S'HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES Il DESPLAÇAMENTS
+
+<!-- pàgina 3 -->
+
+8
+
+Es
+
+AJUNTAMENT DE LE REIAL VILA
+DE
+
+MORA LA NOVA
+
+DESPESES DIETES I DESPLAÇAMENTS MARÇ 2020
+
+NOM BENEFICIARIS DATA IMPORT CONCEPTE
+
+EN EL MES DE MARÇ NO S'HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES I DESPLAÇAMENTS
+
+<!-- pàgina 4 -->
+
+9
+
+a
+AJUNTAMENT DE LA REIAL VILA
+DE
+
+MÓRA LA NOVA
+
+DESPESES DIETES I DESPLAÇAMENTS ABRIL 2020
+
+NOM BENEFICIARIS DATA 0 IMPORT CONCEPTE
+
+EN EL MES D'ABRIL NO S'HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES I DESPLAÇAMENTS
+
+<!-- pàgina 5 -->
+
+Fo
+
+AJUNTAMENT DE LA REIAL VILA
+DE
+
+MÓRA LA NOVA
+
+DESPESES DIETES Il DESPLAÇAMENTS MAIG 2020
+
+NOM BENEFICIARIS DATA —7IMPORT CONCEPTE
+FRANCESC X. MOLINE ROVIRA 31/05/2020 219,7/0€ — Desplaçament i dieta complerta viatge AMAC, visita dipòsit residus El Cabril (29 i 30/1/2020).
+FRANCESC X. MOLINÉ ROVIRA 31/05/2020 47,95 € Desplaçament a Tortosa, reunió Conseller Sr. Calvet al Dep. de Territori i Sostenibilitat (6/2/2020).
+FRANCESC X. MOLINÉ ROVIRA — 31/05/2020 72,22 € Desplaçament a Hospitalet de l'Infant, reunió Ensenyament (Serveis Territorials) (21/2/2020).
+FRANCESC X. MOLINÉ ROVIRA 31/05/2020 43,00 € Desplaçament a Tortosa, entrevista Canal 21 (11/3/2020).
+FRANCESC X. MOLINÉ ROVIRA — 31/05/2020 55,60 € Desplaçament a Tarragona, reunió XATIC (Diputació de Tarragona), Patronat de Turisme (25/2/2020).
+JESÚS ALVAREZ VILAS 31/05/2020 224,00€ — Desplaçament i dieta complerta Madrid, Directiva i Assemblea AMAC (11 i 12/3/2020).
+
+<!-- pàgina 6 -->
+
+4.
+
+AIUNTAMENT DE LA REIAL VILA
+DE
+MÓRA La NOTA
+
+DESPESES DIETES Il DESPLAÇAMENTS JUNY 2020
+
+NOM BENEFICIARIS DATA 0IMPORT CONCEPTE
+
+FRANCESC X. MOLINE ROVIRA 30/06/2020 43,00 € Desplaçament a Toriosa, entrevista Canal 21 (19/06/2020).
+
+<!-- pàgina 7 -->
+
+AJUNTAMENT DE LA REIAL VILA
+DE
+MORA LA NOVA
+
+NOM BENEFICIARIS
+
+DATA
+
+DESPESES DIETES Il DESPLAÇAMENTS JULIOL 2020
+
+IMPORT CONCEPTE
+
+S
+
+<!-- pàgina 8 -->
+
+AJUNTAMENT DE LA REIAL VILA 
+
+DE MÓRA LA NOVA 
+
+# **DESPESES DIETES I DESPLAÇAMENTS AGOST 2020** 
+
+NOM BENEFICIARI DATA IMPORT CONCEPTE **<mark>EN EL MES D’AGOST NO S’HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES I DESPLAÇAMENTS</mark>**
+
+<!-- pàgina 9 -->
+
+AJUNTAMENT DE LA REIAL VILA 
+
+DE MÓRA LA NOVA 
+
+# **DESPESES DIETES I DESPLAÇAMENTS SETEMBRE 2020** 
+
+NOM BENEFICIARI DATA IMPORT CONCEPTE **<mark>EN EL MES DE SETEMBRE NO S’HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES I DESPLAÇAMENTS</mark>**
+
+<!-- pàgina 10 -->
+
+AJUNTAMENT DE LA REIAL VILA 
+
+DE MÓRA LA NOVA 
+
+# **DESPESES DIETES I DESPLAÇAMENTS OCTUBRE 2020** 
+
+NOM BENEFICIARI DATA 
+
+### IMPORT 
+
+CONCEPTE 
+
+**<mark>EN EL MES D’OCTUBRE NO S’HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES I DESPLAÇAMENTS</mark>**
+
+<!-- pàgina 11 -->
+
+## **DESPESES DIETES I DESPLAÇAMENTS NOVEMBRE 2020** 
+
+**NOM BENEFICIARIS** 
+
+**DATA IMPORT CONCEPTE** 
+
+<mark>EN EL MES DE NOVEMBRE NO S'HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES I DESPLAÇAMENTS</mark>
+
+<!-- pàgina 12 -->
+
+## **DESPESES DIETES I DESPLAÇAMENTS DESEMBRE 2020** 
+
+**NOM BENEFICIARIS** 
+
+**DATA IMPORT CONCEPTE** 
+
+<mark>EN EL MES DE DESEMBRE NO S'HAN PORTAT A TERME PAGAMENTS PER DESPESES DE DIETES I DESPLAÇAMENTS</mark>
+

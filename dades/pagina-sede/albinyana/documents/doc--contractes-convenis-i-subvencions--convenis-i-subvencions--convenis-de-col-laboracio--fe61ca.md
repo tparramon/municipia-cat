@@ -1,0 +1,349 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--fe61ca"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "43002"
+titol: "Annex econòmic de Serveis Socials pel 2026 anonimitzat"
+url: "https://albinyana.eadministracio.cat/preview-document/03abebd6-d96b-4d44-8f8d-3d6e3ced8638"
+pdf: "https://albinyana.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgyv2y53SHrlKXy8yciMOLkqBs2nDxSxPxhndkJwY3yLSz7C9KtVaC_3BbTkjWPZ2WxBcahb6P1Bdm4H3A-xDMzuV54jMSiFL_yyDoFhnRO6BP6rfv973b1KrrTb_xGrKUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 8
+paraules: 1777
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ANNEX 1
+
+Quota participació dels ajuntaments 531.975,00 €
+MUNICIPI 94 POBL. S/ Aportació
+COMARCA
+
+ALBINYANA 5,110 2.118 30.701,29 €
+L'ARBOÇ 12,116 5.701 64.395,90 €
+BANYERES PDÈS. 7,204 3.392 38.314,49 €
+BELLVEI 5,2394 2.464 27.832,22 €
+LA BISBAL PDÈS. 9,0799 4.270 48.231,98 €
+BONASTRE 1,656 778 8.787,93 €
+CUNIT 346296 16.304 184.162,57 €
+LLORENÇ 5,1594 2.426 27.402,99 €
+MASLLORENÇ 1,216 568 6.415,87 €
+EL MONTMELL 4,1394 1.945 21.969,84 €
+ST. JAUME DOMENYS 59994 2.819 31.842,14 €
+SANTA. OLIVA 7 8890 3.711 41.917,77 €
+Total comarca I 47.096 531975,00
+
+Aportacions ajuntaments
+
+La Bisbal 8.410,00 €
+Cunit 20.590,00 €
+29.000,00 €
+
+ALBINYANA 6.500,00 €
+L'ARBOÇ 14.500,00 €
+BANYERES PDÈS. 15.500,00 €
+BELLVEI 11.000,00 €
+LA BISBAL PDÈS. 10.000,00 €
+BONASTRE 3.000,00 €
+CUNIT 50.000,00 €
+LLORENÇ 13.500,00 €
+MASLLORENÇ 2.000,00 €
+EL MONTMELL 8.500,00 €
+ST. JAUME DOMENYS 6.000,00 €
+SANTA. OLIVA 14.500,00 €
+
+<!-- pàgina 2 -->
+
+TOTAL Í 155.000,00 € /
+
+El Consell Comarcal té signat conveni amb Creu Roja amb la finalitat d'evitar el cost de les instal-lacions
+dels aparells. L'Ajuntament assumirà el cost dels aparells efectivament activats en el seu municipi. Preu
+mensual aparell: Preu mensual aparell: 24,50 €/mes/usuari (tarifa bàsica i tarifa localització mòbil)
+
+El Consell Comarcal abonarà a la Federació Catalana de Voluntariat la quota anual per cada voluntari
+assegurat, que ascendeix a 5,20€/any. Els ajuntaments assumiran el cost d'aquestes quotes de les
+persones voluntàries del seu municipi. Previsió del cost 2023:
+
+MUNICIPI
+
+ALBINYANA 25,00
+L'ARBOÇ 40,00
+BANYERES PDÈS. 15,00
+BELLVEI 15,00
+LA BISBAL PDÈS. 45,00
+BONASTRE 30,00
+CUNIT 30,00
+LLORENÇ 30,00
+MASLLORENÇ 30,00
+EL MONTMELL 30,00
+ST. JAUME DOMENYS 20,00
+SANTA. OLIVA 30,00
+TOTAL 340,00 €
+
+Despeses subministraments, assegurança, manteniment, etc. 11.500,00 €
+
+MUNICIPI 4 POBL. S/ 01:15 XeiTe) Aportació
+COMARCA HABITANTS
+
+ALBINYANA 6,0990 2.118 700,33 €
+L'ARBOÇ 12,779 5.701 1.468,93 €
+BANYERES PDÈS. 7,6090 3.392 873,99 €
+LA BISBAL PDÈS. 9,5790 4.270 1.100,22 €
+BONASTRE 1,7490 778 200,46 €
+CUNIT 36,5390 16.304 4.200,93 €
+LLORENÇ 5,4490 2.426 625,09 €
+
+<!-- pàgina 3 -->
+
+MASLLORENÇ 1,270 568 146,35 €
+EL MONTMELL 4,3690 1.945 501,15 €
+ST. JAUME DOMENYS 6,3290 2.819 726,35 €
+SANTA. OLIVA 8,3190 3.711 956,19 €
+Total comarca 100,090 44.632 11.500,00 €
+
+Aportació ajuntaments Transport Adaptat 72.000,00 €
+MUNICIPI 4, POBL. S/ POBLACIÓ Aportació
+COMARCA HABITANTS
+
+ALBINYANA 3,424 2.718 2.460,81 €
+L'ARBOÇ 717 5.701 5.161,55€
+BANYERES PDÈS. 4,274 3.392 3.071,03 €
+BELLVEI 3,1096 2.464 2.230,85 €
+LA BISBAL PDÈS. 5,374 4.270 3.865,95 €
+BONASTRE 0,9894 778 704,38 €
+CALAFELL 40,7894 32.429 29.360,43 €
+CUNIT 20,5096 16.304 14.761,24 €
+LLORENÇ 3,0596 2.426 2.196,44 €
+MASLLORENÇ 0,7196 568 514,25 €
+EL MONTMELL 24594 1.945 1.760,96 €
+ST. JAUME DOMENYS 3,544 2.819 2.552,25€
+SANTA. OLIVA 4674 3.711 3.359,85 €
+Total comarca 100,0026 79.525 72.000,00 €
+
+Aportació dels ajuntaments 28.100,00 €
+MUNICIPI 94 POBL. S/ POBLACIÓ Aportació
+COMARCA HABITANTS
+
+ALBINYANA 5,774 2.718 1.621,70 €
+L'ARBOÇ 12,119 5.701 3.401,52 €
+BANYERES PDÈS. 72094 3.392 2.023,85 €
+BELLVEI 5,230 2.464 1.470,15 €
+LA BISBAL PDÈS. 9,0790 4.270 2.547,71 €
+BONASTRE 1,6594 778 464,20 €
+CUNIT 34,620 16.304 9.727,84 €
+LLORENÇ 5,1594 2.426 1.447,48 €
+MASLLORENÇ 1,2196 568 338,90 €
+
+<!-- pàgina 4 -->
+
+EL MONTMELL 4,139 1.945 1.160,49 €
+ST. JAUME DOMENYS 59994 2.819 1.681,97 €
+SANTA. OLIVA 7 8894 3.711 2.214,18 €
+Total comarca 47.096 28.100,00 €
+Concepte 8 SIS Adolescents/joves ——/
+8.1. Educadors medi obert. —
+Aportació dels ajuntaments 50.040,36 €
+MUNICIPI 94 POBL. S/ POBLACIÓ Aportació
+COMARCA HABITANTS
+ALBINYANA 5,17 P 2.118 2.887,92 €
+L'ARBOÇ 12,1196 5.701 6.057,42 €
+BANYERES PDÈS. 7,2094 3.392 3.604,06 €
+BELLVEI 5,234 2.464 2.618,04 €
+LA BISBAL PDÈS. 9,0794 4.270 4.536,95 €
+BONASTRE 1,6596 778 826,64 €
+CUNIT 34,626 16.304 17.323,30 €
+LLORENÇ 5,1599 2.426 2.5771,67 €
+MASLLORENÇ 1,216 568 603,51 €
+EL MONTMELL 4,1394 1.945 2.066,60 €
+ST. JAUME DOMENYS 59994 2.819 2.995,24 €
+SANTA. OLIVA 7 8894 3.711 3.943,01 €
+Total comarca 47.096 50.040,36 €
+
+Aportació dels ajuntaments 39.620,26
+MUNICIPI Nombre de tardes Aportació
+
+ALBINYANA 2,00 9.905,07 €
+LA BISBAL 2,00 9.905,07 €
+MASLLORENÇ 1,00 4.952,53 €
+EL MONTMELL 2,00 9.907,07 €
+ST. JAUME DOMENYS 1,00 4.952,53 €
+
+8,00
+
+Total comarca
+
+39.622,25 €
+
+<!-- pàgina 5 -->
+
+Centre obert escolar
+
+Municipi Tardes/setm. Cost
+Albinyana 2.500,00 €
+l'Arboç 4.400,00 €
+Banyeres del Penedès 2.500,00 €
+Bellvei 2.500,00 €
+La Bisbal del Penedès 2.500,00 €
+Cunit 10.809,94 €
+El Montmell 2.500,00 €
+Santa Oliva 2.500,00 €
+30.209,94 €
+Centre obert estiu
+Municipi dies/setm Cost
+Albinyana 4.102,71 €
+Cunit 8.180,85 €
+12.283,56 €
+
+Quota participació dels ajuntaments 17.161,87 €
+MUNICIPI 4, POBL. S/ POBLACIÓ Aportació
+COMARCA HABITANTS
+
+ALBINYANA 5,774 2.718 990,44 €
+L'ARBOÇ 12,1196 5.701 2.077,46 €
+BANYERES PDÈS. 72099 3.392 1.236,05 €
+BELLVEI 5,234 2.464 897,89 €
+LA BISBAL PDÈS. 9,0790 4.270 1.556,00 €
+BONASTRE 1,6594 778 283,50 €
+CUNIT 34,6290 16.304 5.941,21 €
+LLORENÇ 5,1596 2.426 884,04 €
+MASLLORENÇ 1,2194 568 206,98 €
+EL MONTMELL 4,1394 1.945 708,76 €
+ST. JAUME DOMENYS 5,9994 2.819 1.027,25 €
+SANTA. OLIVA 7,880 3.711 1.352,30 €
+Total comarca I 47.096) 17161,87
+
+<!-- pàgina 6 -->
+
+MUNICIPI APORTACIÓ
+
+PACTO ESTADO
+
+ALBINYANA 3.466,53 €
+L'ARBOÇ 3.295,41 €
+BANYERES PDÈS. 3.580,68 €
+BELLVEI 3.400,18 €
+LA BISBAL PDÈS. 4.066,05 €
+BONASTRE 827,12 €
+CUNIT 10.422,57 €
+LLORENÇ 3.532,38 €
+MASLLORENÇ 1.120,62 €
+EL MONTMELL 3.335,12 €
+ST. JAUME DOMENYS 3.788,60 €
+SANTA. OLIVA 3.039,14 €
+Total comarca 43.874,40 €
+
+Quota participació dels ajuntaments 22.804,63 €
+MUNICIPI 4, POBL. S/ POBLACIÓ Aportació
+COMARCA HABITANTS
+
+ALBINYANA 5,774 2.718 1.316,10 €
+L'ARBOÇ 12,1196 5.701 2.760,51 €
+BANYERES PDÈS. 7,204 3.392 1.642,46 €
+BELLVEI 5,2306 2.464 1.193,11 €
+LA BISBAL PDÈS. 9,0794 4.270 2.067,60 €
+BONASTRE 16599 778 376,72 €
+CUNIT 34,6204 16.304 7.894,66 €
+LLORENÇ 5,156 2.426 1.174,71 €
+MASLLORENÇ 1,2194 568 275,03 €
+EL MONTMELL 4,1306 1.945 941,80 €
+ST. JAUME DOMENYS 5,9996 2.819 1.365,00 €
+SANTA. OLIVA 7,8804 3.711 1.796,93 €
+Total comarca 100,0090 47.096 22.804,63 €
+
+Quota participació dels ajuntaments Ú 9.409,571
+
+MUNICIPI 94 POBL. S/ POBLACIÓ Aportació
+
+<!-- pàgina 7 -->
+
+COMARCA HABITANTS
+
+ALBINYANA 5774 2.718 543,04 €
+L'ARBOÇ 12,119 5.701 1.139,03 €
+BANYERES PDÈS. 7.2096 3.392 677,71 €
+BELLVEI 5.239 2.464 492,30 €
+LA BISBAL PDÈS. 9.079 4.270 853,13 €
+BONASTRE 16594 778 155,44 €
+CUNIT 34 6204 16.304 3.257,47 €
+LLORENÇ 51596 2.426 484,70 €
+MASLLORENÇ 12194 568 113,48 €
+EL MONTMELL 41304 1.945 388,60 €
+ST. JAUME DOMENYS 59994 2.819 563,22 €
+SANTA. OLIVA 7.880 3.711 741,44 €
+lEL VENDRELL I I I 9.409,57 El
+iTotal comarca I I 47.098) 18819,14)
+
+Quota participació dels ajuntaments Ú 2.985,90
+MUNICIPI 94 POBL. S/ POBLACIÓ Aportació
+COMARCA HABITANTS
+
+ALBINYANA 5,774 2.718 172,32 €
+L'ARBOÇ 12,1196 5.701 361,45 €
+BANYERES PDÈS. 7,2094 3.392 215,05 €
+BELLVEI 5,234 2.464 156,22 €
+LA BISBAL PDÈS. 9,0794 4.270 270,72 €
+BONASTRE 1,656 778 49,33 €
+CUNIT 34,620 16.304 1.033,68 €
+LLORENÇ 5,1599 2.426 153,81 €
+MASLLORENÇ 1,216 568 36,01 €
+EL MONTMELL 4,1396 1.945 123,31 €
+ST. JAUME DOMENYS 59994 2.819 178,73 €
+SANTA. OLIVA 7 8894 3.711 235,28 €
+Total comarca I 47.096) 2985,90
+
+Quota participació dels ajuntaments 6.413,97
+
+MUNICIPI 94 POBL. S/ POBLACIÓ Aportació
+
+COMARCA HABITANTS
+
+<!-- pàgina 8 -->
+
+ALBINYANA 5,774 2.718 370,16 €
+L'ARBOÇ 12,119 5.701 776,42 €
+BANYERES PDÈS. 7,2096 3.392 461,95 €
+BELLVEI 5,239 2.464 335,57 €
+LA BISBAL PDÈS. 9,076 4.270 581,53 €
+BONASTRE 1,659 778 105,96 €
+CUNIT 34,629 16.304 2.220,43 €
+LLORENÇ 5,1596 2.426 330,40 €
+MASLLORENÇ 1,2196 568 71,36 €
+EL MONTMELL 4,1306 1.945 264,89 €
+ST. JAUME DOMENYS 5,9996 2.819 383,92 €
+SANTA. OLIVA 7,8806 3.711 505,40 €
+Total comarca I 47.098) 6413,97
+
+Quota participació dels ajuntaments 392,00
+MUNICIPI 4 POBL. S/ POBLACIÓ Aportació
+COMARCA HABITANTS
+ALBINYANA 5,774 2.718 22,62 €
+L'ARBOÇ 12,1196 5.701 47,45 €
+BANYERES PDÈS. 72096 3.392 28,23 €
+BELLVEI 5,234 2.464 20,51 €
+LA BISBAL PDÈS. 9,0796 4.270 35,54 €
+BONASTRE 1,656 778 6,48 €
+CUNIT 34,624 16.304 135,71 €
+LLORENÇ 5,1594 2.426 20,19 €
+MASLLORENÇ 1,216 568 4,73 €
+EL MONTMELL 4,1394 1.945 16,19 €
+ST. JAUME DOMENYS 59994 2.819 23,46 €
+SANTA. OLIVA 7 8894 3.711 30,89 €
+Total comarca I 47098) 392,00
+TOTAL I 68.286,06 €)
+Consell Comarcal del Baix Penedès Ajuntament d'Albinyana
+
+Firmado digitalmente
+
+por Ramon Ferré Solé Joaquim Nin Firmado
+
+digitalmente por
+
+Ramon Ferré
+
+Solé - DNI i . Borredà - Joaquim Nin
+. Fecha: 2026.09.30 DNI Borredà - DNI
+14:55:56 F02'00' cs Fecha: 2026.09.17
+
+(TCAT) 14:53:27 102'00'
+
