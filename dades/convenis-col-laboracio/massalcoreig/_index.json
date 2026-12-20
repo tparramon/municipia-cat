@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 87,
+  "pagines": 90,
   "ocr": 8,
-  "pendents": 5
+  "pendents": 4
  },
- "pendents": 5,
+ "pendents": 4,
  "documents": [
   {
    "id": "CVL-2025-787d53",
@@ -380,6 +380,25 @@
    "pagines": 3,
    "paraules": 1384,
    "sha256": "42b442ee919b70e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-3331ca",
+   "titol": "Tercera addenda al Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya mitjançant el Departament d'Ensenyament i els Ajuntaments d'Aitona, la Granja d'Escarp, Maials, Massalcoreig, Seròs i Soses per al Pla Educatiu d'Entorn del curs 2018-2019",
+   "data": "2018-09-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0148/2018_5_0148_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0148/2018_5_0148_0.pdf",
+   "fitxer": "documents/CVL-2018-3331ca.md",
+   "pagines": 3,
+   "paraules": 1510,
+   "sha256": "0d4ad5273f77b5b4",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

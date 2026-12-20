@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 12,
-  "amb_text": 3,
+  "total": 13,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 88,
+  "pagines": 93,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 1
  },
- "pendents": 2,
+ "pendents": 1,
  "documents": [
   {
    "id": "CVL-2025-2fcd7c",
@@ -253,6 +253,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-8aa244",
+   "titol": "Conveni entre BASE-Gestió d'Ingressos i l'Ajuntament de Garcia per a la implantació de caixers automàtics",
+   "data": "2018-02-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2867/2018_11_2867_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2867/2018_11_2867_0.pdf",
+   "fitxer": "documents/CVL-2018-8aa244.md",
+   "pagines": 5,
+   "paraules": 1506,
+   "sha256": "77e221c62a475e17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }

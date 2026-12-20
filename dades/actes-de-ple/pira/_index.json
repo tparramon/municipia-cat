@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 18,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 893,
+  "pagines": 897,
   "ocr": 0,
-  "pendents": 121
+  "pendents": 120
  },
- "pendents": 121,
+ "pendents": 120,
  "documents": [
   {
    "id": "AP-2025-4d3d28",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 166,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-e7d1eb",
+   "titol": "Acta del Ple extraordinària del 28 de juny de 2023",
+   "data": "2023-06-28",
+   "url": "https://media.seu-e.cat/acteca/4310740003/2023/cbaa0367-ad2c-4666-9530-5963a1041155/PE%2028062023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4310740003/2023/cbaa0367-ad2c-4666-9530-5963a1041155/PE%2028062023.pdf",
+   "fitxer": "documents/AP-2023-e7d1eb.md",
+   "pagines": 4,
+   "paraules": 1176,
+   "sha256": "5e5878d4cb3b40df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 202,
+  "pagines": 221,
   "ocr": 0,
-  "pendents": 67
+  "pendents": 66
  },
- "pendents": 67,
+ "pendents": 66,
  "documents": [
   {
    "id": "AP-2026-f3201e",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-67da7e",
+   "titol": "Acta del Ple ordinària del 2 de juny de 2022",
+   "data": "2022-06-02",
+   "url": "https://media.seu-e.cat/acteca/2513990004/2022/56ca3c62-c9c3-4a1c-b779-204b998e9ec1/01%2002-06-2022%20Esborrany%20acta%20Ple%20-sense%20dades%20personals-.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2513990004/2022/56ca3c62-c9c3-4a1c-b779-204b998e9ec1/01%2002-06-2022%20Esborrany%20acta%20Ple%20-sense%20dades%20personals-.pdf",
+   "fitxer": "documents/AP-2022-67da7e.md",
+   "pagines": 19,
+   "paraules": 9835,
+   "sha256": "a61cf5be729b4c51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
    "motor": "3",
    "fitxa": null
   }

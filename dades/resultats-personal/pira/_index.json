@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 5,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 64,
   "ocr": 0,
-  "pendents": 31
+  "pendents": 30
  },
- "pendents": 31,
+ "pendents": 30,
  "documents": [
   {
    "id": "RP-2026-407858",
@@ -293,6 +293,25 @@
    "pagines_text": 20,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17197888"
+  },
+  {
+   "id": "RP-2024-036d4f",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació Pira - Vilaverd — Bases específiques. Convocatòria. Temari (TA 0)",
+   "data": "2024-04-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=489945&idens=4310740003",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

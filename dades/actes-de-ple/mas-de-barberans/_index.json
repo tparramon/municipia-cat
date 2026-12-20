@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 15,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 625,
+  "pagines": 859,
   "ocr": 0,
-  "pendents": 100
+  "pendents": 98
  },
- "pendents": 100,
+ "pendents": 98,
  "documents": [
   {
    "id": "AP-2026-ed3903",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 120,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-575fb1",
+   "titol": "Acta del Ple ordinària del 12 de març de 2025",
+   "data": "2025-03-12",
+   "url": "https://media.seu-e.cat/acteca/4307700000/2025/4138866f-6e29-4776-be08-2a9f4281e41b/ACTA%20PLE%20%20ORDINARI%201-2025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4307700000/2025/4138866f-6e29-4776-be08-2a9f4281e41b/ACTA%20PLE%20%20ORDINARI%201-2025.pdf",
+   "fitxer": "documents/AP-2025-575fb1.md",
+   "pagines": 95,
+   "paraules": 23699,
+   "sha256": "9307820297ba916d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 95,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-1ea010",
+   "titol": "Acta del Ple ordinària del 11 de desembre de 2024",
+   "data": "2024-12-11",
+   "url": "https://media.seu-e.cat/acteca/4307700000/2024/5eef2c1f-f640-4b17-8066-86a857ce7a08/Ple%20ordinari%207-24.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4307700000/2024/5eef2c1f-f640-4b17-8066-86a857ce7a08/Ple%20ordinari%207-24.pdf",
+   "fitxer": "documents/AP-2024-1ea010.md",
+   "pagines": 139,
+   "paraules": 24925,
+   "sha256": "f5ddea4b8853435a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 139,
    "motor": "3",
    "fitxa": null
   }

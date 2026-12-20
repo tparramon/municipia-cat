@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
+  "total": 18,
   "amb_text": 8,
-  "sense_document": 8,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 82,
   "ocr": 0,
-  "pendents": 30
+  "pendents": 28
  },
- "pendents": 30,
+ "pendents": 28,
  "documents": [
   {
    "id": "CP-2026-81daea",
@@ -331,6 +331,44 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16641873"
+  },
+  {
+   "id": "CP-2024-5ac030",
+   "titol": "1 plaça de Secretari interventor — Modificació — Llista d'admesos provisional (TA 0)",
+   "data": "2024-02-15",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=480219&idens=4309760009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-208e2e",
+   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2024-02-12",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=479339&idens=4309760009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

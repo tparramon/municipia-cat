@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 90,
+  "pagines": 94,
   "ocr": 3,
-  "pendents": 5
+  "pendents": 4
  },
- "pendents": 5,
+ "pendents": 4,
  "documents": [
   {
    "id": "CVL-2025-658c23",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-c6b283",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Gironès i l'Ajuntament de Campllong per al desenvolupament econòmic local, d'ocupació i de planificació estratègica",
+   "data": "2019-02-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1451/2019_11_1451_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1451/2019_11_1451_0.pdf",
+   "fitxer": "documents/CVL-2019-c6b283.md",
+   "pagines": 4,
+   "paraules": 1665,
+   "sha256": "f7163d295b24856b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

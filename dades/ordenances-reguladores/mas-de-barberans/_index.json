@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 20,
+  "total": 23,
+  "amb_text": 23,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 60,
+  "pagines": 63,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-6f0cd6",
@@ -407,6 +407,63 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/119888"
+  },
+  {
+   "id": "OR-2004-3afef3",
+   "titol": "Reglament regulador del funcionament del Registre municipal voluntari d'unions estables de parelles de fet — Aprovació inicial (BOPT 221)",
+   "data": "2004-09-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/09/20040924/BOPT_20040924_021_021.pdf&3de4d5cb950afb911567973fe61e7ca0d7e3f5b37129efa4cb2e8e0dae4c8198",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_09_20040924_BOPT_20040924_021_021.pdf",
+   "fitxer": "documents/OR-2004-3afef3.md",
+   "pagines": 1,
+   "paraules": 931,
+   "sha256": "f5e8b43a6a07f13b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/119888"
+  },
+  {
+   "id": "OR-2001-6177d4",
+   "titol": "Reglament del servei municipal de subministrament d'aigua potable",
+   "data": "2001-09-25",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/09/20010925/BOPT_20010925_006_006.pdf&b383c8a609fdcc6c77018f344aaf54534efc79b4175a8faae591fef24002dca8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2001_09_20010925_BOPT_20010925_006_006.pdf",
+   "fitxer": "documents/OR-2001-6177d4.md",
+   "pagines": 1,
+   "paraules": 962,
+   "sha256": "81c123306a5ea4c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/2807"
+  },
+  {
+   "id": "OR-2000-080399",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions",
+   "data": "2000-11-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2000/11/20001128/BOPT_20001128_019_019.pdf&d66c132782b903613c7d5cbc2339370b81092b851ebd9a8316702d1f3832f6a7",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2000_11_20001128_BOPT_20001128_019_019.pdf",
+   "fitxer": "documents/OR-2000-080399.md",
+   "pagines": 1,
+   "paraules": 1059,
+   "sha256": "93c6590d2326599e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1659"
   }
  ]
 }

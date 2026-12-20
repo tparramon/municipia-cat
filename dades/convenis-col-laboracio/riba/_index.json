@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 14,
-  "amb_text": 7,
+  "total": 15,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 121,
+  "pagines": 125,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-d34871",
@@ -291,6 +291,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-2b0e8e",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de la Riba i l'Agència Catalana de l'Aigua (ACA) sobre actuacions de manteniment i conservació de lleres públiques en trams urbans (Riu Brugent).",
+   "data": "2017-07-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0437/2017_5_0437_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0437/2017_5_0437_0.pdf",
+   "fitxer": "documents/CVL-2017-2b0e8e.md",
+   "pagines": 4,
+   "paraules": 1904,
+   "sha256": "f1087345c89a1601",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

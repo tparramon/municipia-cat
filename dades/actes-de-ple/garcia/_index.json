@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 12,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 429,
+  "pagines": 452,
   "ocr": 0,
-  "pendents": 106
+  "pendents": 104
  },
- "pendents": 106,
+ "pendents": 104,
  "documents": [
   {
    "id": "AP-2026-0af55e",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-4034b8",
+   "titol": "Acta del Ple extraordinària del 10 de juliol de 2023",
+   "data": "2023-07-10",
+   "url": "https://media.seu-e.cat/acteca/4306530008/2023/64706586-f7cf-49b9-8d44-84262fae68d2/Acta%20Ple6_s%20(organitzaci%f3).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4306530008/2023/64706586-f7cf-49b9-8d44-84262fae68d2/Acta%20Ple6_s%20(organitzaci%f3).pdf",
+   "fitxer": null,
+   "pagines": 20,
+   "paraules": 0,
+   "sha256": "ae3bbc4c9b46ed5f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 20 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-31d69e",
+   "titol": "Acta del Ple extraordinària del 26 de juny de 2023",
+   "data": "2023-06-26",
+   "url": "https://media.seu-e.cat/acteca/4306530008/2023/a441c6bd-8610-4436-99de-f447b1ece20a/Acta%20Ple5_s%20(sorteig%20membres%20mesa%20eleccions%20geenrals).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4306530008/2023/a441c6bd-8610-4436-99de-f447b1ece20a/Acta%20Ple5_s%20(sorteig%20membres%20mesa%20eleccions%20geenrals).pdf",
+   "fitxer": "documents/AP-2023-31d69e.md",
+   "pagines": 3,
+   "paraules": 1198,
+   "sha256": "d7274e5e5d8a890f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": null
   }
