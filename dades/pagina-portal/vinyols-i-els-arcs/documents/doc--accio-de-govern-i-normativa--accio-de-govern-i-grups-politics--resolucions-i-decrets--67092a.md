@@ -1,0 +1,57 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--67092a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "43178"
+titol: "DECRET 2026-505"
+url: "https://seu-e.cat/documents/2353464/20458312/DECRET+2026-505/62a97aca-7d49-4915-9cc3-ed6b738722ad"
+data: "2026"
+pdf: "https://seu-e.cat/documents/2353464/20458312/DECRET+2026-505/62a97aca-7d49-4915-9cc3-ed6b738722ad"
+pagines: 2
+paraules: 284
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Expedient: 4317850006-2026-0002637 Òrgan competent: Alcaldia 
+
+# **DECRET** 
+
+## **Concessió llicències personal** 
+
+## **Fets** 
+
+ha sol·licitat mitjançant petició de data 5 de novembre de 2026, amb registre d'entrada núm. 4072, petició d’assumptes personals per al pròxim dia 20 de novembre de 2026. 
+
+## **Fonaments de dret** 
+
+- Estatut bàsic de l'empleat públic. 
+
+- Conveni de regulació de les condicions de treball dels empleats públics de l’ Ajuntament de Vinyols i els Arcs. 
+
+- Altra normativa aplicable. 
+
+## **En conseqüència, RESOLC:** 
+
+**Primer.** Concedir el dia d'assumptes propis sol·licitat per 
+
+per al pròxim dia 20 de novembre de 2026, atès que el servei estarà cobert. 
+
+**Segon.** Cal comunicar aquest decret a la peticionària i al cap. 
+
+Transcripció del decret número 2026-0000505 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 06/11/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 06/11/2026 a les 11:13:38`
+
+<!-- pàgina 2 -->
+
+## **Règim de recursos:** 
+
+Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu, en el termini de 2 mesos des de la notificació, davant el Tribunal d'Instància de Tarragona, Secció contenciosa administrativa. 
+
+Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l'ha dictat, en el termini d'un mes a comptar de l'endemà de la seva notificació. 
+
+## **L'alcalde, Arnau Guasch Girona** 
+
+Transcripció del decret número 2026-0000505 de l'ens Ajuntament de Vinyols i els Arcs signat per: Arnau Guasch Girona - DNI *** (TCAT) en data: 06/11/2026 `SIGNAT ELECTRÒNICAMENT PER: Actuacio Automatitzada Secretaria el dia 06/11/2026 a les 11:13:38`
+

@@ -50,7 +50,7 @@
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-20",
  "motor": "6",
  "resum": {
   "total": 15,
@@ -371,5 +371,16 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--10d732.md"
   }
  ],
- "pendents": 0
+ "pendents": 0,
+ "avisos": [
+  "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/tributs-municipals: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/tributs-municipals: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/perfil-de-contractant: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/perfil-de-contractant: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/plans-campanyes-i-programes: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/plans-campanyes-i-programes: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/urbanisme: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/urbanisme: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.olesadebonesvalls.cat/ajuntament/pressupostos-i-plantilles: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/pressupostos-i-plantilles: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/juntes-de-govern: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/juntes-de-govern: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/consistori/regidors: RuntimeError: No s'ha pogut llegir https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/consistori/regidors: olesadebonesvalls.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+ ]
 }
