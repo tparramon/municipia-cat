@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 1,
+  "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 80,
+  "pagines": 86,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2023-b87968",
@@ -215,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2014-50f605",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Cabanes i l'Agència Catalana de l'Aigua (ACA) sobre actuacions de manteniment i conservació de lleres públiques en trams urbans (Rec de la Calçada).",
+   "data": "2014-08-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2014/2014_5_0141/2014_5_0141_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2014/2014_5_0141/2014_5_0141_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "9b5b8c4a4f649a40",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

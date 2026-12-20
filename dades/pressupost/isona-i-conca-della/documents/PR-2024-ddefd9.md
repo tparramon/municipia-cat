@@ -1,0 +1,37 @@
+---
+id: "PR-2024-ddefd9"
+tipus: "pressupost"
+municipi: "25115"
+titol: "Pressupost i plantilla per a l'any 2023"
+data: "2024-06-12"
+font:
+  url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/114/202411404868.pdf"
+  pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/114/202411404868.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "d4b351564e420bf4"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/14100162"
+---
+
+<!-- pàgina 1 -->
+
+Ajuntament d' Isona i Conca Dellà 
+
+
+# ANUNCI 
+
+# SUMARI 
+
+Informe de la Comissió Especial de Comptes de l’Ajuntament d' Isona i Conca Dellà sobre la deguda justificació del Compte General de l'exercici 2023 . 
+
+# TEXT 
+
+En compliment de quant disposa l'article 212 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i una vegada que ha estat degudament informada per la Comissió Especial de Comptes, s'exposa al públic el Compte General corresponent a l'exercici 2023, per un termini de quinze dies, durant els quals els qui s'estimin persones interessades podran presentar reclamacions, objeccions o observacions que tinguin per convenients. Al seu torn, estarà a la disposició de les persones interessades a la seu electrònica d'aquesta Entitat [http://isona.eadministracio.cat]. 
+
+
+Ajuntament d' Isona i Conca Dellà Plaça del Bisbe Badia, 1, Isona. 25650 (Lleida). Tel. 973664008. Fax: 973664228 Signat per: Diputació de Lleida 
+
+Document signat per JEANNINE ABELLA CHICA -  (FIRMA) en data 06/06/2024
