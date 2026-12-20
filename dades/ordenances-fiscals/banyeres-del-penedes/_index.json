@@ -1,0 +1,294 @@
+{
+ "municipi": {
+  "ine": "43020",
+  "nom": "Banyeres del Penedès",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "https://www.banyeresdelpenedes.cat",
+  "slug_portal": "banyeresdelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/banyeresdelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-19",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 15,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-523e59",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic de venda del llibre \"Mèxic, els meus anys amb els indígenes\" (BOPT 0)",
+   "data": "2025-03-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250319&anyp=2025&num=02155&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250319&anyp=2025&num=02155&v=i",
+   "fitxer": "documents/OF-2025-523e59.md",
+   "pagines": 1,
+   "paraules": 196,
+   "sha256": "a4028ca49ed27414",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19123924",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic de venda del llibre \"Mèxic, els meus anys amb els indígenes\"",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7677fc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa per la prestació del servei de recollida i tractament de residus al municipi (BOPT 0)",
+   "data": "2025-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352635",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352635",
+   "fitxer": "documents/OF-2025-7677fc.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "c121354fc32d417c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592332",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la prestació del servei de recollida i tractament de residus al municipi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ff24f4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 13, taxa per la prestació del servei de recollida i tractament de residus al municipi (BOPT 0)",
+   "data": "2025-12-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354746",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354746",
+   "fitxer": "documents/OF-2025-ff24f4.md",
+   "pagines": 5,
+   "paraules": 2403,
+   "sha256": "bcdce4c711c38112",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592332",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la prestació del servei de recollida i tractament de residus al municipi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3a06f7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics per la realització d'activitats formatives en l'àmbit social, cultural, esportiu i de lleure (BOPT 0)",
+   "data": "2026-01-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354949",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354949",
+   "fitxer": "documents/OF-2026-3a06f7.md",
+   "pagines": 3,
+   "paraules": 860,
+   "sha256": "529a75e5845f9055",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592332",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per la realització d'activitats formatives en l'àmbit social, cultural, esportiu i de lleure",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5f5aae",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la venda de ganxos pels cubells de recollida de residus en el sistema porta a porta (BOPT 0)",
+   "data": "2026-02-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356561",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356561",
+   "fitxer": "documents/OF-2026-5f5aae.md",
+   "pagines": 2,
+   "paraules": 700,
+   "sha256": "b6532550c88e1455",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592332",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la venda de ganxos pels cubells de recollida de residus en el sistema porta a porta",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6b5575",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la venda dels llibres Privilegi del rei Martí l'Humà a la vila de Banyeres del Penedès, 1401 i Breu història del castell de Banyeres del Penedès i els seus castlans, 936-1376 (BOPT 0)",
+   "data": "2026-04-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358304",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358304",
+   "fitxer": "documents/OF-2026-6b5575.md",
+   "pagines": 2,
+   "paraules": 758,
+   "sha256": "184af559b56737ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592332",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la venda dels llibres Privilegi del rei Martí l'Humà a la vila de Banyeres del Penedès, 1401 i Breu història del castell de Banyeres del Penedès i els seus castlans, 936-1376",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d5a30c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic pel servei municipal de podologia / Article 6è (BOPT 0)",
+   "data": "2026-06-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360435",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360435",
+   "fitxer": "documents/OF-2026-d5a30c.md",
+   "pagines": 1,
+   "paraules": 350,
+   "sha256": "b8c080804ee3b6cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592332",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic pel servei municipal de podologia / Article 6è",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
