@@ -1,0 +1,257 @@
+{
+ "municipi": {
+  "ine": "08151",
+  "nom": "Oristà",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "https://www.orista.cat",
+  "slug_portal": "orista"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/orista/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2026,
+   2027
+  ],
+  "pagines": 147,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-972a83",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació. Inclou derogació de la OF núm. 15, taxa per l'ús dels equipaments municipals per a la celebració de matrimonis civils i OF núm. 17, taxa per escola bressol / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-10-14",
+   "url": "http://bop.diba.cat/anunci/3832532",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3832532",
+   "fitxer": "documents/OF-2025-972a83.md",
+   "pagines": 2,
+   "paraules": 611,
+   "sha256": "f47419772f1f17d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425061",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació. Inclou derogació de la OF núm. 15, taxa per l'ús dels equipaments municipals per a la celebració de matrimonis civils i OF núm. 17, taxa per escola bressol / Anunci emès per l'Organisme de Gestió Tributària de ",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a9eaac",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació. Inclou derogació de la OF núm. 15, taxa per l'ús dels equipaments municipals per a la celebració de matrimonis civils i OF núm. 17, taxa per escola bressol (BOPB 0)",
+   "data": "2025-12-04",
+   "url": "http://bop.diba.cat/anunci/3868333",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3868333",
+   "fitxer": "documents/OF-2025-a9eaac.md",
+   "pagines": 71,
+   "paraules": 29877,
+   "sha256": "cb87d02958eedf5d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (71 pàgines). S'ha transcrit el que fa referència a Oristà (pàg. 1–71); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–71",
+   "pagines_text": 71,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425061",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-PARADES": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "18"
+     ],
+     "TX-CASAMENTS": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació. Inclou derogació de la OF núm. 15, taxa per l'ús dels equipaments municipals per a la celebració de matrimonis civils i OF núm. 17, taxa per escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-79e1eb",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos (1 i 3) i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-10-16",
+   "url": "http://bop.diba.cat/anunci/4002611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4002611",
+   "fitxer": "documents/OF-2026-79e1eb.md",
+   "pagines": 2,
+   "paraules": 563,
+   "sha256": "2193dd8eb1301722",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22334833",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos (1 i 3) i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ab605d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos (1 i 3) i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-14",
+   "url": "http://bop.diba.cat/anunci/4025138",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025138",
+   "fitxer": "documents/OF-2026-ab605d.md",
+   "pagines": 72,
+   "paraules": 27813,
+   "sha256": "b9e76889d825f0b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (72 pàgines). S'ha transcrit el que fa referència a Oristà (pàg. 1–72); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–72",
+   "pagines_text": 72,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22334833",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos (1 i 3) i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
