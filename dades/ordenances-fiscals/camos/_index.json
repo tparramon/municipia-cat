@@ -1,0 +1,332 @@
+{
+ "municipi": {
+  "ine": "17035",
+  "nom": "Camós",
+  "comarca": "Pla de l'Estany",
+  "provincia": "Girona",
+  "web": "http://www.camos.cat",
+  "slug_portal": "camos"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/camos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 7,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e0fedb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa per la recollida d'escombraries (BOPG 201)",
+   "data": "2024-10-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/201/202420108867.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/201/202420108867.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/201/202420108867.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 201
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a10cab",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa per la recollida d'escombraries (BOPG 239)",
+   "data": "2024-12-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010838.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010838.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010838.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 239
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f0c8f6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 9 taxa pel servei de recollida, transport i tractament de residus domèstics i assimilables (BOPG 210)",
+   "data": "2025-11-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009956.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009956.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009956.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 9 taxa pel servei de recollida, transport i tractament de residus domèstics i assimilables",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4acbcb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 9 taxa pel servei de recollida, transport i tractament de residus domèstics i assimilables (BOPG 247)",
+   "data": "2025-12-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011936.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011936.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011936.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 9 taxa pel servei de recollida, transport i tractament de residus domèstics i assimilables",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2026-513909",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 72)",
+   "data": "2026-04-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/72/20267202875.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/72/20267202875.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/72/20267202875.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 72
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e8235d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 121)",
+   "data": "2026-06-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/121/202612105550.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/121/202612105550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/121/202612105550.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 121
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d8f3a6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 9, taxa pel servei de recollida, transport i tractament de residus domèstics i assimilables (BOPG 214)",
+   "data": "2026-11-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409540.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409540.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa pel servei de recollida, transport i tractament de residus domèstics i assimilables",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  }
+ ]
+}

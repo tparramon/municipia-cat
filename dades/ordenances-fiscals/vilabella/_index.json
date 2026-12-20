@@ -1,0 +1,505 @@
+{
+ "municipi": {
+  "ine": "43165",
+  "nom": "Vilabella",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.vilabella.cat",
+  "slug_portal": "vilabella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vilabella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 18,
+  "publicacions": 13,
+  "publicacions_text": 13,
+  "amb_text": 13
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-7f8c72",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa del servei de recollida d'escombraries (BOPT 0)",
+   "data": "2024-10-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09579&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09579&v=i",
+   "fitxer": "documents/OF-2024-7f8c72.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "6048bb146d53e73e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304863",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-7ef0d5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa del servei de recollida d'escombraries (BOPT 0)",
+   "data": "2024-12-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11616&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11616&v=i",
+   "fitxer": "documents/OF-2024-7ef0d5.md",
+   "pagines": 1,
+   "paraules": 373,
+   "sha256": "0689801d4a528a34",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304863",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-809423",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per a la prestació del servei de recàrrega de vehicles elèctrics en els punts de recàrrega de titularitat municipal (BOPT 0)",
+   "data": "2025-04-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/285606/ordenanca-fiscal-reguladora-de-la-taxa-per-a-la-prestacio-del-servei-de-recarrega-de-vehicles-electrics-en-els-punts-de-recarrega-de-titularitat-municipal-aprovacio-provisional-ajuntament-vilabella",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/285606",
+   "fitxer": "documents/OF-2025-809423.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "3d73fa83dfd8f835",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304863",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per a la prestació del servei de recàrrega de vehicles elèctrics en els punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3567fc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per a la prestació del servei de recàrrega de vehicles elèctrics en els punts de recàrrega de titularitat municipal (BOPT 0)",
+   "data": "2025-05-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346429",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346429",
+   "fitxer": "documents/OF-2025-3567fc.md",
+   "pagines": 3,
+   "paraules": 1185,
+   "sha256": "01f16b78f616f05d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304863",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per a la prestació del servei de recàrrega de vehicles elèctrics en els punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2c486a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost sobre construccions, instal·lacions i obres (ICIO) (BOPT 0)",
+   "data": "2025-06-02",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346579",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346579",
+   "fitxer": "documents/OF-2025-2c486a.md",
+   "pagines": 1,
+   "paraules": 208,
+   "sha256": "9cb2f66953210b6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304863",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dcce55",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Impost sobre construccions, instal·lacions i obres (ICIO) (BOPT 0)",
+   "data": "2025-07-25",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348448",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348448",
+   "fitxer": "documents/OF-2025-dcce55.md",
+   "pagines": 1,
+   "paraules": 303,
+   "sha256": "88e27046947edeee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304863",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1cd1d0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 33, utilització de locals públics, Pistes de pàdel (BOPB 0)",
+   "data": "2025-08-08",
+   "url": "http://bop.diba.cat/anunci/3803711",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3803711",
+   "fitxer": "documents/OF-2025-1cd1d0.md",
+   "pagines": 2,
+   "paraules": 757,
+   "sha256": "1a2b2eb9e71576e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304863",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "33"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 33, utilització de locals públics, Pistes de pàdel",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-944c2e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa d'utilització del complex esportiu a fi de realitzar una modificació en el cost de la taxa relativa a les tarifes de la piscina (BOPT 0)",
+   "data": "2025-10-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351068",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351068",
+   "fitxer": "documents/OF-2025-944c2e.md",
+   "pagines": 1,
+   "paraules": 221,
+   "sha256": "722dbe3ca7675c2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368145",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'utilització del complex esportiu a fi de realitzar una modificació en el cost de la taxa relativa a les tarifes de la piscina",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-62bcb6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa d'utilització del complex esportiu a fi de realitzar una modificació en el cost de la taxa relativa a les tarifes de la piscina (BOPT 0)",
+   "data": "2025-12-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353192",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353192",
+   "fitxer": "documents/OF-2025-62bcb6.md",
+   "pagines": 1,
+   "paraules": 242,
+   "sha256": "abc2557ffcbb62f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368145",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'utilització del complex esportiu a fi de realitzar una modificació en el cost de la taxa relativa a les tarifes de la piscina",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-227f42",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per la llicència d'autotaxis i/o altres vehicles de lloguer al municipi (BOPT 0)",
+   "data": "2025-12-19",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354342",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354342",
+   "fitxer": "documents/OF-2025-227f42.md",
+   "pagines": 1,
+   "paraules": 231,
+   "sha256": "455e863c50b5ed82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368145",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per la llicència d'autotaxis i/o altres vehicles de lloguer al municipi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ca0196",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa d'utilització del complex esportiu a fi d'incloure el cost de la taxa relativa a les tarifes del rocòdrom (BOPT 0)",
+   "data": "2026-02-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356160",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356160",
+   "fitxer": "documents/OF-2026-ca0196.md",
+   "pagines": 1,
+   "paraules": 228,
+   "sha256": "5e046269eb0c38b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368145",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'utilització del complex esportiu a fi d'incloure el cost de la taxa relativa a les tarifes del rocòdrom",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-23b5b3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la llicència d'autotaxis i/o altres vehicles de lloguer al municipi (BOPT 0)",
+   "data": "2026-02-20",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356504",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356504",
+   "fitxer": "documents/OF-2026-23b5b3.md",
+   "pagines": 3,
+   "paraules": 1028,
+   "sha256": "96176a9b62d366c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368145",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la llicència d'autotaxis i/o altres vehicles de lloguer al municipi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-be3ab2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa d'utilització del complex esportiu a fi d'incloure el cost de la taxa relativa a les tarifes del rocòdrom (BOPT 0)",
+   "data": "2026-04-02",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358314",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358314",
+   "fitxer": "documents/OF-2026-be3ab2.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "7ab9174e5a56bdde",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368145",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'utilització del complex esportiu a fi d'incloure el cost de la taxa relativa a les tarifes del rocòdrom",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43063",
+  "nom": "Galera",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "http://www.galera.cat",
+  "slug_portal": "lagalera"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/lagalera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 27,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-744bd7",
+   "titol": "Conveni de Concertació entre la Diputació de Tarragona i l'Ajuntament de la Galera per a l'execució del Pla ImpulsDipta 2024-2027 al municipi.",
+   "data": "2024-10-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2481/2024_11_2481_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2481/2024_11_2481_0.pdf",
+   "fitxer": "documents/CVL-2024-744bd7.md",
+   "pagines": 10,
+   "paraules": 2465,
+   "sha256": "c3340bce9196a3ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-a255c8",
+   "titol": "Conveni per a la gestió informatitzada del padró habitants entre la Diputació de Tarragona i l'Ajuntament de La Galera.",
+   "data": "2021-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4402/2021_11_4402_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4402/2021_11_4402_0.pdf",
+   "fitxer": "documents/CVL-2021-a255c8.md",
+   "pagines": 11,
+   "paraules": 5141,
+   "sha256": "1ee541849b80ac1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-7c3fbe",
+   "titol": "Conveni de col·laboració entre el Consorci de Comerç, Artesania i Moda de Catalunya, organisme adscrit al Departament d'Empresa i Coneixement de la Generalitat de Catalunya, i l'Ajuntament de La Galera per a la realització de la XXIII Fira de la Terrissa.",
+   "data": "2016-11-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0294/2016_5_0294_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0294/2016_5_0294_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "c2cd5c926c1a0214",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
