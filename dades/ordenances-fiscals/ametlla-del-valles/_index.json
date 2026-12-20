@@ -1,0 +1,990 @@
+{
+ "municipi": {
+  "ine": "08005",
+  "nom": "Ametlla del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.ametlla.cat",
+  "slug_portal": "ametlladelvalles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/ametlladelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 141,
+  "publicacions": 23,
+  "publicacions_text": 10,
+  "amb_text": 10
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-3af1fc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2024-10-30",
+   "url": "http://bop.diba.cat/anunci/3691029",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691029",
+   "fitxer": "documents/OF-2024-3af1fc.md",
+   "pagines": 1,
+   "paraules": 525,
+   "sha256": "6605687fc8e8efe7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c8d61d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic del Servei d'Atenció Domiciliària (tarifa 30) (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3691582",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691582",
+   "fitxer": "documents/OF-2024-c8d61d.md",
+   "pagines": 3,
+   "paraules": 1827,
+   "sha256": "dd94eb62a20bda06",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic del Servei d'Atenció Domiciliària (tarifa 30)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4a94c8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 4 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3711320",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711320",
+   "fitxer": "documents/OF-2024-4a94c8.md",
+   "pagines": 55,
+   "paraules": 4403,
+   "sha256": "f55bf797a49c42db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (55 pàgines). S'ha transcrit el que fa referència a Ametlla del Vallès (pàg. 1, 23–24, 48–51, 54–55); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 23–24, 48–51, 54–55",
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e83857",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 23, taxa per la connexió i manteniment a la xarxa general de clavegueram (BOPB 0)",
+   "data": "2025-04-03",
+   "url": "http://bop.diba.cat/anunci/3752479",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3752479",
+   "fitxer": "documents/OF-2025-e83857.md",
+   "pagines": 10,
+   "paraules": 4004,
+   "sha256": "d654ea1675a65c3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa per la connexió i manteniment a la xarxa general de clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7941ea",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 23, taxa per la connexió i manteniment a la xarxa general de clavegueram (BOPB 0)",
+   "data": "2025-05-23",
+   "url": "http://bop.diba.cat/anunci/3773483",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3773483",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 3654,
+   "sha256": "d393101071f3400f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa per la connexió i manteniment a la xarxa general de clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8bb775",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, preus públics, tarifa 17 de la utilització de les piscines municipals (BOPB 0)",
+   "data": "2025-05-28",
+   "url": "http://bop.diba.cat/anunci/3775244",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778761",
+   "fitxer": "documents/OF-2025-8bb775.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "b10876f1a3264ae3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics, tarifa 17 de la utilització de les piscines municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bcb169",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic per la prestació del servei de transport escolar no obligatori de l'alumnat de les escoles de primària: l'Escola Bertí i l'Escola Els Cingles, i de secundària obligatòria de l'Institut Eugeni Xammar de l'Ametlla del Vallès / Anunci emès pel Consell Comarcal del Vallès Oriental (DOGC 9423)",
+   "data": "2025-05-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1015244&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1015244&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-bcb169.md",
+   "pagines": 1,
+   "paraules": 377,
+   "sha256": "547518c2c397f4bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preu públic per la prestació del servei de transport escolar no obligatori de l'alumnat de les escoles de primària: l'Escola Bertí i l'Escola Els Cingles, i de secundària obligatòria de l'Institut Eugeni Xammar de l'Ametlla del Vallès / Anunci emès pel Consell Comarcal del Vallès Oriental",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9423
+    }
+   }
+  },
+  {
+   "id": "OF-2025-49e91e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic per la prestació del servei de transport escolar no obligatori de l'alumnat de les escoles de primària: l'Escola Bertí i l'Escola Els Cingles, i de secundària obligatòria de l'Institut Eugeni Xammar de l'Ametlla del Vallès / Anunci emès pel Consell Comarcal del Vallès Oriental (BOPB 0)",
+   "data": "2025-05-29",
+   "url": "http://bop.diba.cat/anunci/3773693",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3773693",
+   "fitxer": "documents/OF-2025-49e91e.md",
+   "pagines": 1,
+   "paraules": 285,
+   "sha256": "bcfb7198c8f5b019",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preu públic per la prestació del servei de transport escolar no obligatori de l'alumnat de les escoles de primària: l'Escola Bertí i l'Escola Els Cingles, i de secundària obligatòria de l'Institut Eugeni Xammar de l'Ametlla del Vallès / Anunci emès pel Consell Comarcal del Vallès Oriental",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-869e4f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 28/05/2025 (BOPB 0)",
+   "data": "2025-06-04",
+   "url": "http://bop.diba.cat/anunci/3778761",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778761",
+   "fitxer": "documents/OF-2025-869e4f.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "b10876f1a3264ae3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 28/05/2025",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-62a18d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, preus públics, tarifa 29, marxandatge Festa Major (BOPB 0)",
+   "data": "2025-07-02",
+   "url": "http://bop.diba.cat/anunci/3789483",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3789483",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "8ebcfa4577869895",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics, tarifa 29, marxandatge Festa Major",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-df95f2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics, tarifa 15 servei escola bressol (BOPB 0)",
+   "data": "2025-07-03",
+   "url": "http://bop.diba.cat/anunci/3789609",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3789609",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "0c55bae746a4610f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics, tarifa 15 servei escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2cded2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per la prestació del servei de transport escolar no obligatori de l'alumnat de les escoles de primària: l'Escola Bertí i l'Escola Els Cingles, i de secundària obligatòria de l'Institut Eugeni Xammar de l'Ametlla del Vallès / Anunci emès pel Consell Comarcal del Vallès Oriental (BOPB 0)",
+   "data": "2025-07-21",
+   "url": "http://bop.diba.cat/anunci/3797282",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3797282",
+   "fitxer": "documents/OF-2025-2cded2.md",
+   "pagines": 2,
+   "paraules": 1001,
+   "sha256": "c29b230b68a2f1c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació del servei de transport escolar no obligatori de l'alumnat de les escoles de primària: l'Escola Bertí i l'Escola Els Cingles, i de secundària obligatòria de l'Institut Eugeni Xammar de l'Ametlla del Vallès / Anunci emès pel Consell Comarcal del Vallès Oriental",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-672184",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12 preus públics, tarifa 15 del servei escola bressol (BOPB 0)",
+   "data": "2025-07-30",
+   "url": "http://bop.diba.cat/anunci/3801440",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3801440",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "d4ca736b6604eb04",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333074",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12 preus públics, tarifa 15 del servei escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5b5385",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 8 sobre taxes (BOPB 0)",
+   "data": "2025-10-31",
+   "url": "http://bop.diba.cat/anunci/3848352",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3848352",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "6ee6f337eecd610f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 8 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c236ad",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, preus públics, tarifa 24, saques de recollida de verd i tarifa 31, ús de carregadors elèctrics (BOPB 0)",
+   "data": "2025-10-31",
+   "url": "http://bop.diba.cat/anunci/3848402",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3848402",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "637d0d50f0e99863",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics, tarifa 24, saques de recollida de verd i tarifa 31, ús de carregadors elèctrics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9d8ed3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 8 sobre taxes (BOPB 0)",
+   "data": "2025-12-17",
+   "url": "http://bop.diba.cat/anunci/3874998",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874998",
+   "fitxer": null,
+   "pagines": 60,
+   "paraules": 21110,
+   "sha256": "c69b998a51dfb2e0",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (60 pàgines). S'ha transcrit el que fa referència a Ametlla del Vallès (pàg. 1–60); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–60",
+   "pagines_text": 60,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 8 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e91035",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxes per la realització d'activitats de competència local (taxa per la utilització de la Sala Espai Cultural) (BOPB 0)",
+   "data": "2026-02-26",
+   "url": "http://bop.diba.cat/anunci/3903463",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3903463",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 3304,
+   "sha256": "f02f32e185b4e728",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxes per la realització d'activitats de competència local (taxa per la utilització de la Sala Espai Cultural)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d49ec5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxes per la realització d'activitats de competència local (taxa per la utilització de la Sala Espai Cultural) (BOPB 0)",
+   "data": "2026-04-20",
+   "url": "http://bop.diba.cat/anunci/3929643",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3929643",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 2604,
+   "sha256": "1b55145a800124bc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxes per la realització d'activitats de competència local (taxa per la utilització de la Sala Espai Cultural)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-40a818",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, preus públics, tarifa 32, marxandatge Festival de Jazz (BOPB 0)",
+   "data": "2026-05-28",
+   "url": "http://bop.diba.cat/anunci/3949002",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3949002",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "709337fc4c4878d1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics, tarifa 32, marxandatge Festival de Jazz",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-963efd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, preus públics, tarifa 29, marxandatge per a la Festa Major (BOPB 0)",
+   "data": "2026-07-02",
+   "url": "http://bop.diba.cat/anunci/3964654",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3964654",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "f89f8b8656b76ec2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics, tarifa 29, marxandatge per a la Festa Major",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-85f0f1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, preus públics, tarifa 25, assistència a actes culturals (BOPB 0)",
+   "data": "2026-08-31",
+   "url": "http://bop.diba.cat/anunci/3985957",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3985957",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "b96fb4c10dfa8743",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20549141",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics, tarifa 25, assistència a actes culturals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8bb078",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 9, taxes per la prestació del servei de gestió dels residus municipals i OF núm. 21, taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (BOPB 0)",
+   "data": "2026-10-28",
+   "url": "http://bop.diba.cat/anunci/4007709",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007709",
+   "fitxer": "documents/OF-2026-8bb078.md",
+   "pagines": 1,
+   "paraules": 463,
+   "sha256": "a0c7bd3f1b64843a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398593",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxes per la prestació del servei de gestió dels residus municipals i OF núm. 21, taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4a264d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 9, taxes per la prestació del servei de gestió dels residus municipals i OF núm. 21, taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (BOPB 0)",
+   "data": "2026-12-14",
+   "url": "http://bop.diba.cat/anunci/4027290",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4027290",
+   "fitxer": null,
+   "pagines": 15,
+   "paraules": 5099,
+   "sha256": "f1021283266caceb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398593",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxes per la prestació del servei de gestió dels residus municipals i OF núm. 21, taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
