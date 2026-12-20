@@ -1,0 +1,750 @@
+{
+ "municipi": {
+  "ine": "43092",
+  "nom": "Mont-roig del Camp",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://mont-roig.cat",
+  "slug_portal": "mont-roigdelcamp"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/mont-roigdelcamp/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 181,
+  "publicacions": 17,
+  "publicacions_text": 17,
+  "amb_text": 17
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e9f54e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 2 sobre taxes (BOPT 0)",
+   "data": "2024-10-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09299&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09299&v=i",
+   "fitxer": "documents/OF-2024-e9f54e.md",
+   "pagines": 1,
+   "paraules": 331,
+   "sha256": "860e419c8bfbe107",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ],
+     "TX-GUALS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-04af39",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per l'activitat de participació a les activitats incloses al Programa Pànic 2024 (BOPT 0)",
+   "data": "2024-11-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241126&anyp=2024&num=10573&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241126&anyp=2024&num=10573&v=i",
+   "fitxer": "documents/OF-2024-04af39.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "41643e323dabfe14",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'activitat de participació a les activitats incloses al Programa Pànic 2024",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-11a150",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per la formació de premonitori/a de lleure K·Dat (BOPT 0)",
+   "data": "2024-11-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241126&anyp=2024&num=10572&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241126&anyp=2024&num=10572&v=i",
+   "fitxer": "documents/OF-2024-11a150.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "e949f0c43451d7cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per la formació de premonitori/a de lleure K·Dat",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3bb10c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 2 sobre taxes (BOPT 0)",
+   "data": "2024-12-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11685&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11685&v=i",
+   "fitxer": "documents/OF-2024-3bb10c.md",
+   "pagines": 34,
+   "paraules": 17594,
+   "sha256": "fe01d823bd8e9d42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ],
+     "TX-GUALS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e09573",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua (DOGC 9323)",
+   "data": "2025-01-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003470&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003470&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-e09573.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "b1e6c570ad86bfd9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9323
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4b7910",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua (BOPT 0)",
+   "data": "2025-01-08",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2024&num=12338&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2024&num=12338&v=i",
+   "fitxer": "documents/OF-2025-4b7910.md",
+   "pagines": 1,
+   "paraules": 215,
+   "sha256": "b4f555de262f4906",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3332fb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus privats sobre el servei de menjador de les llars d'infants municipals (BOPT 0)",
+   "data": "2025-01-08",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2024&num=12304&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2024&num=12304&v=i",
+   "fitxer": "documents/OF-2025-3332fb.md",
+   "pagines": 1,
+   "paraules": 121,
+   "sha256": "7003f6a885de6d4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus privats sobre el servei de menjador de les llars d'infants municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-87ac0c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per a les activitats TOK'L2 (BOPT 0)",
+   "data": "2025-02-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00739&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00739&v=i",
+   "fitxer": "documents/OF-2025-87ac0c.md",
+   "pagines": 1,
+   "paraules": 287,
+   "sha256": "d8206ef7d84bd5bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per a les activitats TOK'L2",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-80a3dc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus privats del casal d'estiu de l'Escola de Música (BOPT 0)",
+   "data": "2025-05-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345376",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345376",
+   "fitxer": "documents/OF-2025-80a3dc.md",
+   "pagines": 1,
+   "paraules": 176,
+   "sha256": "8004bf40733fe91b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus privats del casal d'estiu de l'Escola de Música",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d1b1f5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, ús de les instal·lacions de l'Ecoespai (BOPT 0)",
+   "data": "2025-05-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345987",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345987",
+   "fitxer": "documents/OF-2025-d1b1f5.md",
+   "pagines": 2,
+   "paraules": 319,
+   "sha256": "88baa4c53997839a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic, ús de les instal·lacions de l'Ecoespai",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-18ff63",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua (DOGC 9454)",
+   "data": "2025-07-15",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1019636&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1019636&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-18ff63.md",
+   "pagines": 21,
+   "paraules": 9279,
+   "sha256": "00d827d299e926e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9454
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0e9a5b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua (BOPT 0)",
+   "data": "2025-07-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348124",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348124",
+   "fitxer": "documents/OF-2025-0e9a5b.md",
+   "pagines": 15,
+   "paraules": 9077,
+   "sha256": "c4f3ac855386d077",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Tarifes del servei de subministrament d'aigua, del servei de clavegueram i d'altres serveis del cicle integral de l'aigua",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-18c656",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, entrada Concert Jove de les Festes de Sant Miquel (BOPT 0)",
+   "data": "2025-09-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350482",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350482",
+   "fitxer": "documents/OF-2025-18c656.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "f08fe2c35fe0c70e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304830",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic, entrada Concert Jove de les Festes de Sant Miquel",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bba3ea",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2025-10-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352184",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352184",
+   "fitxer": "documents/OF-2025-bba3ea.md",
+   "pagines": 1,
+   "paraules": 384,
+   "sha256": "2a18842f4ba2db98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20520841",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-037319",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2025-12-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354575",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354575",
+   "fitxer": "documents/OF-2025-037319.md",
+   "pagines": 97,
+   "paraules": 48772,
+   "sha256": "f00b53965fc5ca05",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 97,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20520841",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f453a4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per les entrades al concert Festiquel de Sant Miquel 2026 (BOPT 0)",
+   "data": "2026-09-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/364159",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/364159",
+   "fitxer": "documents/OF-2026-f453a4.md",
+   "pagines": 1,
+   "paraules": 245,
+   "sha256": "842f8834614e1384",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20520841",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per les entrades al concert Festiquel de Sant Miquel 2026",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e5666e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 5 sobre taxes (BOPT 0)",
+   "data": "2026-11-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366066",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366066",
+   "fitxer": "documents/OF-2026-e5666e.md",
+   "pagines": 1,
+   "paraules": 378,
+   "sha256": "5a11c754fb0bd437",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428322",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
