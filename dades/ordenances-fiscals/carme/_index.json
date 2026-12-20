@@ -1,0 +1,289 @@
+{
+ "municipi": {
+  "ine": "08048",
+  "nom": "Carme",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.carme.cat",
+  "slug_portal": "carme"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/carme/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 173,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-99bc61",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-07",
+   "url": "http://bop.diba.cat/anunci/3694684",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694684",
+   "fitxer": "documents/OF-2024-99bc61.md",
+   "pagines": 2,
+   "paraules": 633,
+   "sha256": "992bb3638e248268",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18371854",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d7bdd7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3716420",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716420",
+   "fitxer": "documents/OF-2024-d7bdd7.md",
+   "pagines": 85,
+   "paraules": 47958,
+   "sha256": "354a569bdc4e04cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (85 pàgines). S'ha transcrit el que fa referència a Carme (pàg. 1–85); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–85",
+   "pagines_text": 85,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18371854",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8894bd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 6, taxa per ocupacions del sòl, subsol i volada de la via pública (BOPB 0)",
+   "data": "2025-04-04",
+   "url": "http://bop.diba.cat/anunci/3752966",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3752966",
+   "fitxer": "documents/OF-2025-8894bd.md",
+   "pagines": 7,
+   "paraules": 3468,
+   "sha256": "8294874d505d7ce7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18371854",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 6, taxa per ocupacions del sòl, subsol i volada de la via pública",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bcc589",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-06",
+   "url": "http://bop.diba.cat/anunci/3853762",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3853762",
+   "fitxer": "documents/OF-2025-bcc589.md",
+   "pagines": 6,
+   "paraules": 2229,
+   "sha256": "278f2538949541d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583997",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d832a2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-24",
+   "url": "http://bop.diba.cat/anunci/3878889",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878889",
+   "fitxer": "documents/OF-2025-d832a2.md",
+   "pagines": 70,
+   "paraules": 34788,
+   "sha256": "44bdd1da11922019",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (70 pàgines). S'ha transcrit el que fa referència a Carme (pàg. 1–70); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–70",
+   "pagines_text": 70,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583997",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-03f8f3",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 10, taxes per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-06",
+   "url": "http://bop.diba.cat/anunci/4012076",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4012076",
+   "fitxer": "documents/OF-2026-03f8f3.md",
+   "pagines": 3,
+   "paraules": 1250,
+   "sha256": "1b565116997331de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22452776",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxes per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

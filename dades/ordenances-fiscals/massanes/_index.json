@@ -1,0 +1,344 @@
+{
+ "municipi": {
+  "ine": "17101",
+  "nom": "Massanes",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "http://www.massanes.cat",
+  "slug_portal": "massanes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2027
+  ],
+  "pagines": 13,
+  "publicacions": 8,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2025,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-72a59c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes (6 i 7.2) (BOPG 209)",
+   "data": "2024-10-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/209/202420909437.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/209/202420909437.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/209/202420909437.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes (6 i 7.2)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2024-11237f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa per la prestació del servei de gestió de residus municipals (DOGC 9314)",
+   "data": "2024-12-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002334&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002334&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-11237f.md",
+   "pagines": 8,
+   "paraules": 3994,
+   "sha256": "a0d69b7d0b0d4695",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332817",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9314
+    }
+   }
+  },
+  {
+   "id": "OF-2024-7c2174",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic (DOGC 9314)",
+   "data": "2024-12-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002345&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002345&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-7c2174.md",
+   "pagines": 5,
+   "paraules": 2034,
+   "sha256": "f010cf4f4cca4efc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332817",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "7.2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9314
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6a990a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic (BOPG 243)",
+   "data": "2024-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011135.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011135.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011135.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "7.2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ac4edd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa per la prestació del servei de gestió de residus municipals (BOPG 243)",
+   "data": "2024-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011134.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011134.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011134.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9b3cd6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics per l'ús dels punts de recàrrega al municipi (BOPG 77)",
+   "data": "2025-04-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703402.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703402.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703402.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preus públics per l'ús dels punts de recàrrega al municipi",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 77
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f35dfd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per l'ús dels punts de recàrrega al municipi (BOPG 120)",
+   "data": "2025-06-25",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/120/202512005587.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/120/202512005587.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/120/202512005587.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'ús dels punts de recàrrega al municipi",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 120
+    }
+   }
+  },
+  {
+   "id": "OF-2026-55b533",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de preus públics (BOPG 214)",
+   "data": "2026-11-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409575.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409575.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409575.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  }
+ ]
+}

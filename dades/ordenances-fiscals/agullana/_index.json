@@ -1,0 +1,454 @@
+{
+ "municipi": {
+  "ine": "17001",
+  "nom": "Agullana",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.agullana.cat/ca",
+  "slug_portal": "agullana"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/agullana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2024,
+   2025,
+   2026
+  ],
+  "pagines": 5,
+  "publicacions": 11,
+  "publicacions_text": 2,
+  "amb_text": 2
+ },
+ "exercicis": [
+  2024,
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-3b2926",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF nùm. 12, preus públics per la prestació dels serveis del Centre de Serveis d¿àmbit Rural per a la gent gran (BOPG 229)",
+   "data": "2023-11-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/229/202322909963.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/229/202322909963.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/229/202322909963.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF nùm. 12, preus públics per la prestació dels serveis del Centre de Serveis d¿àmbit Rural per a la gent gran",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 229
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a3ca53",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF nùm. 12, preus públics per la prestació dels serveis del Centre de Serveis d¿àmbit Rural per a la gent gran (BOPG 23)",
+   "data": "2024-02-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/23/2024230613.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/23/2024230613.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/23/2024230613.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF nùm. 12, preus públics per la prestació dels serveis del Centre de Serveis d¿àmbit Rural per a la gent gran",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 23
+    }
+   }
+  },
+  {
+   "id": "OF-2024-1fe8c5",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació dels serveis municipals de la Llar d'Infants Ballmanetes i del servei d'acollida a les tardes (BOPG 23)",
+   "data": "2024-02-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/23/2024230612.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/23/2024230612.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/23/2024230612.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la prestació dels serveis municipals de la Llar d'Infants Ballmanetes i del servei d'acollida a les tardes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 23
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f5c933",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 112)",
+   "data": "2024-06-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/112/202411205036.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/112/202411205036.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/112/202411205036.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 112
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f28538",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Taxa per a la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (DOGC 9182)",
+   "data": "2024-06-12",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=987746&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=987746&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-f28538.md",
+   "pagines": 1,
+   "paraules": 447,
+   "sha256": "5625e132d3586afc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16461660",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Taxa per a la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9182
+    }
+   }
+  },
+  {
+   "id": "OF-2024-73228c",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — OF núm. 29, taxa per a la cessió temporal de les quotes de participació de les instal·lacions solars fotovoltaiques municipals (DOGC 9220)",
+   "data": "2024-08-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=992033&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=992033&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-73228c.md",
+   "pagines": 4,
+   "paraules": 1785,
+   "sha256": "0cb5e1e067e77438",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16461660",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "29"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "OF núm. 29, taxa per a la cessió temporal de les quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9220
+    }
+   }
+  },
+  {
+   "id": "OF-2024-146ab5",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — OF núm. 29, taxa per a la cessió temporal de les quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 152)",
+   "data": "2024-08-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206859.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206859.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206859.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "29"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "OF núm. 29, taxa per a la cessió temporal de les quotes de participació de les instal·lacions solars fotovoltaiques municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 152
+    }
+   }
+  },
+  {
+   "id": "OF-2024-069eb4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles rústica i urbana (BOPG 211)",
+   "data": "2024-11-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109584.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109584.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109584.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles rústica i urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2024-dfb1b0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles rústica i urbana (BOPG 243)",
+   "data": "2024-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011258.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011258.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011258.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles rústica i urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0cb719",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 12, preus públics per la prestació dels serveis dels centres de serveis d'àmbit rural per a la gent gran (SAIAR) (BOPG 242)",
+   "data": "2025-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/242/2025242011684.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/242/2025242011684.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/242/2025242011684.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics per la prestació dels serveis dels centres de serveis d'àmbit rural per a la gent gran (SAIAR)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 242
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5eaa2b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, preus públics per la prestació dels serveis dels centres de serveis d'àmbit rural per a la gent gran (SAIAR) (BOPG 34)",
+   "data": "2026-02-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/34/20263401128.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/34/20263401128.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/34/20263401128.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics per la prestació dels serveis dels centres de serveis d'àmbit rural per a la gent gran (SAIAR)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 34
+    }
+   }
+  }
+ ]
+}
