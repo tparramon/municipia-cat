@@ -1,0 +1,36 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9988c4"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43140"
+titol: "EXTRACTE ACTA JG DE DATA 2.05.2025 - SESSIÓ 17"
+url: "https://santaoliva.eadministracio.cat/preview-document/eb14cda8-8db9-415f-bd50-b225158adb6c"
+pdf: "https://santaoliva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj2qteFMKqiB8TEQv00PTNZ6h1hFBQ9aopMEpxTaFoXFgPM0UR6hD5lOWRxEapeMsGxBcahb6P1Bdm4H3A-xDMxee5R_4eOJ7SxlMSTvcA6kFPFVlFxEbsI997NGWfAKYS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 1
+paraules: 289
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Santa Oliva** 
+
+## **CERTIFICAT** 
+
+|Expedient núm.|Òrgan col·legiat|
+|---|---|
+|1018/2025 - JGL/2025/17|La junta de govern local|
+
+
+MONTSERRAT COSIALLS SOTOS, en qualitat de Secretaria accidental d’aquest òrgan, per delegació del Decret d’Alcaldia número 2025-0339, CERTIFICO: Que en la sessió celebrada 2 de maig de 2025 s’adoptaren els acords següents: APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR, DE DATA 24/04/2025 EXP. NÚM.: 395/25 LLICÈNCIA OBRES MAJORS - CONSTRUCCIÓ PISCINA AL C/SANT DOMÈNEC, 11. EXP. NÚM.: 1060/2025 CESSIÓ D’ÚS PRIVATIU DEL CENTRE CÍVIC LES PEDRERES – LLOGUER EL 18.05.2025. EXP. 2301/23 CONCESSIÓ RESERVA D’ESTACIONAMENT C/ AV. NTRA. SRA. DEL PILAR, 52C. EXP. NÚM.: 1076/2025 CONCESSIÓ TARGETA DISCAPACITAT MARIA DEL CARMEN TORE CANOVAS, TITULAR NO CONDUCTOR. EXP. NÚM.: 1016/2025 SOL·LICITUD AUTORITZACIÓ RESERVA DOMINI PÚBLIC RODATGE CARRER PLANETA 7 EL 8 DE MAIG DE 2025. 
+
+EXP. NÚM.: 926/2025 CONVOCATÒRIA D'AJUTS A L'ESCOLARITZACIÓ PER A FAMÍLIES DE SANTA OLIVA  DE TRANSPORT ESCOLAR CURS 2024/25. EXP. NÚM.: 1069/2025 CONVOCATÒRIA AJUTS A L'ESCOLARITZACIÓ DE 0 A 3 ANYS ESCOLA BRESSOL MUNICIPAL LES ORENETES CURS 2024/2025. EXP. NÚM.: 2199/2024 ADJUDICACIÓ DEFINITIVA DEL CONTRACTE DE SUBMINISTRAMENT, INSTAL·LACIÓ I MANTENIMENT DEL SISTEMA D’INTRUSIÓ DELS EQUIPAMENTS I EDIFICIS MUNICIPALS. EXP. NÚM.: 2569/2024 ADJUDICACIÓ DEL CONTRACTE ADMINISTRATIU DE SUBMINISTRAMENT, INSTAL·LACIÓ I MANTENIMENT D’UN SISTEMA DE LECTURA DE MATRÍCULES DE VEHICLES. 
+
+EXP. NÚM.: 870/2025 APROVACIÓ DE L’EXPEDIENT PER A LA LICITACIÓ DEL CONTRACTE D’OBRES DE REHABILITACIÓ, CONTROL I MILLORA DEL POU 1 D’IDIADA. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de Santa Oliva** C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+

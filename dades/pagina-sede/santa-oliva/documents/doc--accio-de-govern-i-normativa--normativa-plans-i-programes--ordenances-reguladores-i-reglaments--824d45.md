@@ -1,0 +1,69 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--824d45"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43140"
+titol: "EXTRACTE ACTA JUNTA DE GOVERN DE DATA 16.05.2024 - SESSIÓ 20"
+url: "https://santaoliva.eadministracio.cat/preview-document/59d3ba60-9f96-4e6b-b404-219948fb87e7"
+pdf: "https://santaoliva.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvndW2fyNz612ht3iR0A8Bo9K6HyQS9HytBtRAohfM50DydliRWyTWSt5JYeE3Bnm2xBcahb6P1Bdm4H3A-xDMyzUp0eyNgxl5RubF1XlR7zE8Rhi68oI2i7xpOdXSrDy0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 2
+paraules: 376
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Santa Oliva** 
+
+## **CERTIFICAT** 
+
+|Expedient núm.|Òrgan col·legiat|
+|---|---|
+|1115/2024 - JGL/2024/20|La junta de govern local|
+
+
+ALBA ESTÉVEZ LÓPEZ, en qualitat de Secretaria d’aquest òrgan, CERTIFICO: 
+
+Que en la sessió celebrada el 16 de maig de 2024 s’adoptaren els acords següents: 
+
+APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR, DE DATA 9/05/2024 EXP. NÚM.: 263/2024 COMUNICACIÓ OBRES PER A FER UN ARMARI PER A COMPTADORS RONDA DE L'ALBORNAR, 5-5B. NAU 18. 
+
+EXP. NÚM.: 812/2024 COMUNICACIÓ OBRES REFORMA BANY C/NTRA SRA DEL REMEI. 
+
+EXP. NÚM.:  2234/22 COMUNICACIÓ OBRES INSTAL·LACIÓ NOVA CAIXA LLUM A LA FAÇANA C/TARRAGONÈS, 36. EXP. NÚM.: 476/23 LLICÈNCIA D’OBRES PER MANTENIMENT I LOCALITZACIÓ DE VÀLVULA DE GAS AL CARRER RAMON TORRES, S/N. 
+
+EXP. NÚM.: 386/2024 COMUNICACIÓ OBRES REFORMA HABITATGE AVDA. NTRA SRA DEL REMEI NÚM. 1A DE LES PEDRERES. 
+
+EXP. NÚM.: 764/2024 COMUNICACIÓ OBRES INSTAL·LACIÓ FOTOVOLTAICA C/SANT NICOLAU, 10. EXP. NÚM.: 742/2024 COMUNICACIÓ OBRES INSTAL·LACIÓ FOTOVOLTAICA C/NTRA. SRA. MONTSERRAT, 41B. 
+
+EXP. NÚM.: 1082/2024 COMUNICACIÓ OBRES INSTAL·LACIÓ FOTOVOLTAICA NTRA. SRA. DEL PILAR, 72. 
+
+EXP. NÚM.: 254/2024 COMUNICACIÓ OBRES INSTAL·LACIÓ FOTOVOLTAICA C/NTRA. SRA. MONTSERRAT, 49B. 
+
+EXP. NÚM.:  637/24 LLICÈNCIA D’OBRES PER INSTAL·LACIÓ DE PRESA DE TERRA EN DIPÒSIT DE GAS AL CARRER RAMON TORRES, S/N. 
+
+
+**Ajuntament de Santa Oliva** C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Santa Oliva** 
+
+EXP. NÚM.:  1019/2024 LLICÈNCIA D’OBRES PER ARRANJAMENT INTERIOR DE NAU INDUSTRIAL, SITUADA A LA RONDA DE L’ALBORNAR NÚM. 5, NAUS 21 I 22. 
+
+EXP. NÚM.: 846/23  SUBVENCIÓ NOMINAL DIRECTA CONCEDIDA A L’ASSOCIACIÓ FELÍ FELIÇ, ANUALITAT 2023. APROVACIÓ DE LA JUSTIFICACIÓ. 
+
+EXP. NÚM.: 63/2017 EXPEDICIÓ CARNET MAJOR DE 65 ANYS NÚMERO 431. 
+
+EXP. NÚM.: 2371/2023 RESCISSIÓ CONTRACTE I NOVA CONTRACTACIÓ MENOR DELS SERVEIS D’ELABORACIÓ DE LA RELACIÓ DE LLOCS DE TREBALL I DETERMINACIÓ RETRIBUCIONS COMPLEMENTÀRIES. 
+
+EXP. NÚM.: 1197/2024 APROVACIÓ DE LA RELACIÓ DE FACTURES (O) NÚMERO 1 DEL MES DE MAIG. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+**Ajuntament de Santa Oliva** 
+
+C/ Josep Mª Jané, 19-21, Santa Oliva. 43710 (Tarragona). Tel. 977679663. Fax: 977679507
+
