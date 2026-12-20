@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "08203",
+  "nom": "Sant Cebrià de Vallalta",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.stcebria.cat",
+  "slug_portal": "stcebria"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/stcebria/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-1d99d5",
+   "titol": "Ajuntament de Sant Cebrià de Vallalta, empleats públics",
+   "data": "2025-03-31",
+   "url": "https://cido.diba.cat/convenis_collectius/15583",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2015-2c9dda",
+   "titol": "Ajuntament de Sant Cebrià de Vallalta, personal laboral",
+   "data": "2015-02-11",
+   "url": "https://cido.diba.cat/convenis_collectius/1722737",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/1722737 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/062015000107.pdf&1&1b7fe5c8c850a303afed9885a43b71e1e5fa27a976a3a1176b2a1109bd2d717a: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2015-448b20",
+   "titol": "Ajuntament de Sant Cebrià de Vallalta, personal funcionari",
+   "data": "2015-02-11",
+   "url": "https://cido.diba.cat/convenis_collectius/1722734",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/1722734 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/062015000106.pdf&1&1b7fe5c8c850a303afed9885a43b71e1e5fa27a976a3a1176b2a1109bd2d717a: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
