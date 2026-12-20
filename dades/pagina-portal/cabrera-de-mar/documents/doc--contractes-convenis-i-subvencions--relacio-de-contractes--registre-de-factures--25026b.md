@@ -1,0 +1,1190 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--25026b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08029"
+titol: "Relació factures gener_juny_2017"
+url: "https://seu-e.cat/documents/3343497/0/Relaci%C3%B3+factures+gener_juny_2017/bac8328e-aea8-41bd-bff9-9ccaa9b5da27"
+pdf: "https://seu-e.cat/documents/3343497/0/Relaci%C3%B3+factures+gener_juny_2017/bac8328e-aea8-41bd-bff9-9ccaa9b5da27"
+pagines: 118
+paraules: 2828
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 10 -->
+
+1
+Full:
+P/2017/50
+Número relació:
+18/05/2017
+RELACIÓ DE FACTURES DEL 19 AL 22 DE MAIG
+RELACIÓ COMPTABLE D´ORDRES DE PAGAMENT
+Núm. operac.
+Data comptab
+Cognoms i nom o raó social
+Concepte de l´operació
+Núm. doc.
+Data doc.
+Forma de pag.
+Tipus de pag.
+C/B pagador
+Núm. compte
+Any
+Org.
+Prog.
+Econ.
+Imports
+- APLICACIÓ -
+IVA deduïble
+Conceptes 
+descompte
+Imports
+Import líquid
+- DESCOMPTES -
+Projecte
+Àrea
+Nat.
+Concepte
+SINTELEC INFORMATICA, S.L.
+B61161022
+BSABESBBXXX
+66382
+220170006603
+2.057,00
+Transferencia 
+Bancaria
+2017
+920
+22799
+2.057,00
+18/05/2017
+Coubicació i Allotjament Antena Video IP -  Quota anual 
+allotjament d'equips (IDU, interior i ODU Exterior    COMPARTIT
+04/05/2017
+ES65 0081 0020 
+1200 0134 3645
+PAGO 
+DIRECTO
+SOLRED, S.A.
+A79707345
+BSABESBBXXX
+A/2017/0000583630
+220170006605
+703,61
+Transferencia 
+Bancaria
+2017
+920
+22103
+703,61
+18/05/2017
+AUTOPISTAS / Diesel e+ N / Diesel e+10N / EFITEC 95 N / 
+COMISION AUTOPISTAS
+30/04/2017
+1200 0134 3645
+CABRERA SOLIDARIA
+G62116330
+BSABESBBXXX
+CRIS MUJAL 2017
+220170006607
+200,00
+Transferencia 
+Bancaria
+2017
+334
+22699
+200,00
+18/05/2017
+XOCOLATADA CRIST MUJAL
+15/05/2017
+1200 0134 3645
+FUSTES PRAM S.L.
+B59094383
+BSABESBBXXX
+F17084000
+220170006609
+510,43
+Transferencia 
+Bancaria
+2017
+171
+210
+510,43
+18/05/2017
+SORRAL PLAÇA NOVA
+28/02/2017
+1200 0134 3645
+LIVIMAS TOLDOS, S.L.
+B63719207
+BSABESBBXXX
+17-000290
+220170006611
+205,70
+Transferencia 
+Bancaria
+2017
+920
+212
+205,70
+18/05/2017
+LIVIMAS-REPARACIÓ TOLDO PETANCA PLA DE L'AVELLÀ.3
+21/04/2017
+1200 0134 3645
+GESTIO INICIATIVES CABRERA, S.A.
+A60517018
+BSABESBBXXX
+14/17
+220170006613
+333,36
+Transferencia 
+Bancaria
+2017
+1530
+22699
+333,36
+18/05/2017
+Sinistre 03/17 Lluminària trencada Av. Zona Esportiva
+10/05/2017
+1200 0134 3645
+MONTSERRAT QUADRADA EULALIA
+38793961E
+BSABESBBXXX
+198-1
+220170006615
+46,00
+Transferencia 
+Bancaria
+2017
+3321
+22699
+46,00
+18/05/2017
+CENTRE DE ROSES BIBLIOTECA
+24/04/2017
+1200 0134 3645
+MONTSERRAT QUADRADA EULALIA
+38793961E
+BSABESBBXXX
+198-2
+220170006617
+432,00
+Transferencia 
+Bancaria
+2017
+334
+22699
+432,00
+18/05/2017
+ROSES DE SANT JORDI
+24/04/2017
+1200 0134 3645
+CLASS WAGEN,SL.
+B63974703
+BSABESBBXXX
+170049
+220170006619
+22,00
+Transferencia 
+Bancaria
+2017
+132
+214
+22,00
+18/05/2017
+NETEJA VEHICLES POLICIALS ABRIL2017
+30/04/2017
+1200 0134 3645
+RECICLATGES ESCOLANO, S.L.
+B61455614
+BSABESBBXXX
+FCU-00728-17
+220170006621
+36,30
+Transferencia 
+Bancaria
+2017
+132
+22701
+36,30
+18/05/2017
+PUPILATGE VEHICLE VOLVO ABRIL
+28/04/2017
+1200 0134 3645
+
+<!-- pàgina 11 -->
+
+2
+Número relació:
+18/05/2017
+RELACIÓ DE FACTURES DEL 19 AL 22 DE MAIG
+RELACIÓ COMPTABLE D´ORDRES DE PAGAMENT
+Núm. operac.
+Data comptab
+Cognoms i nom o raó social
+Concepte de l´operació
+Núm. doc.
+Data doc.
+Forma de pag.
+Tipus de pag.
+C/B pagador
+Núm. compte
+Any
+Org.
+Prog.
+Econ.
+Imports
+- APLICACIÓ -
+IVA deduïble
+Conceptes 
+descompte
+Imports
+Import líquid
+- DESCOMPTES -
+Projecte
+Àrea
+Nat.
+Concepte
+MILIWATTS ELECTRONICA
+B66420324
+BSABESBBXXX
+2017004981
+220170006643
+20,58
+Transferencia 
+Bancaria
+2017
+338
+22699
+20,58
+19/05/2017
+REPARACIÓ MICROS FRA 2016
+26/04/2017
+1200 0134 3645
+SINTELEC INFORMATICA, S.L.
+B61161022
+BSABESBBXXX
+66403
+220170006644
+95,59
+Transferencia 
+Bancaria
+2017
+920
+22799
+95,59
+19/05/2017
+BUSTIA CORREU GOOGLE APPS BUSSINES ANUAL 
+(tickets@cabrerademar.cat) / INTEGRACIO GOOGLE APPS 
+BUSSINES
+15/05/2017
+1200 0134 3645
+EMPRESA CASAS, S.A.
+A08339673
+BSABESBBXXX
+220170006696
+14.013,37
+Transferencia 
+Bancaria
+2017
+4410
+223
+12.739,43
+1.273,94
+05/05/2017
+EMPRESA CASAS MARÇ
+1200 0134 3645
+EMPRESA CASAS, S.A.
+A08339673
+220170006697
+3.359,14
+Formalización
+2017
+4410
+223
+3.053,76
+305,38
+05/05/2017
+EMPRESA CASAS MARÇ FORMALITZACIÓ
+EMPRESA CASAS, S.A.
+A08339673
+BSABESBBXXX
+220170006698
+14.013,37
+Transferencia 
+Bancaria
+2017
+4410
+223
+12.739,43
+1.273,94
+22/05/2017
+EMPRESA CASAS FEBRER 17
+1200 0134 3645
+EMPRESA CASAS, S.A.
+A08339673
+220170006699
+3.358,93
+Formalización
+2017
+4410
+223
+3.053,57
+305,36
+22/05/2017
+EMPRESA CASAS FEBRER 17 FORMALITZACIÓ
+OBRAS Y PAVIMENTOS BROSSA, S.A.
+A59740217
+BSABESBBXXX
+E17/000061
+220170006702
+28.505,46
+Transferencia 
+Bancaria
+2017
+2016 / 2 / SP / 2 / 2
+1530
+61900
+28.505,46
+22/05/2017
+CERTIFICACIÓ NÚM. 2 PROJECTE DE MILLORA DE 
+L'ACCESSIBILITAT AL PLA DE L'AVELLÀ. FASE 1.
+25/04/2017
+1200 0134 3645
+SINTELEC INFORMATICA, S.L.
+B61161022
+BSABESBBXXX
+66405
+220170006704
+17,64
+Transferencia 
+Bancaria
+2017
+920
+216
+17,64
+22/05/2017
+CINTA EPSON ERC-27B M-290/TM-290/290II/295 
+(SN/1006915/1007038)
+15/05/2017
+1200 0134 3645
+OFFICE MATARO, S.L.
+B63596100
+BSABESBBXXX
+705988/B
+220170006706
+18,15
+Transferencia 
+Bancaria
+2017
+920
+22000
+18,15
+22/05/2017
+ADHESIU VINIL ADVOCAT
+12/05/2017
+1200 0134 3645
+OFFICE MATARO, S.L.
+B63596100
+BSABESBBXXX
+705987/B
+220170006708
+36,42
+Transferencia 
+Bancaria
+2017
+3321
+22699
+36,42
+22/05/2017
+COPES DE CAVA
+12/05/2017
+1200 0134 3645
+
+<!-- pàgina 12 -->
+
+3
+Número relació:
+18/05/2017
+RELACIÓ DE FACTURES DEL 19 AL 22 DE MAIG
+RELACIÓ COMPTABLE D´ORDRES DE PAGAMENT
+Núm. operac.
+Data comptab
+Cognoms i nom o raó social
+Concepte de l´operació
+Núm. doc.
+Data doc.
+Forma de pag.
+Tipus de pag.
+C/B pagador
+Núm. compte
+Any
+Org.
+Prog.
+Econ.
+Imports
+- APLICACIÓ -
+IVA deduïble
+Conceptes 
+descompte
+Imports
+Import líquid
+- DESCOMPTES -
+Projecte
+Àrea
+Nat.
+Concepte
+OFFICE MATARO, S.L.
+B63596100
+BSABESBBXXX
+705989/B
+220170006710
+45,29
+Transferencia 
+Bancaria
+2017
+920
+22000
+45,29
+22/05/2017
+SEGELL TRODAT 4928
+12/05/2017
+1200 0134 3645
+OFFICE MATARO, S.L.
+B63596100
+BSABESBBXXX
+705980/B
+220170006712
+5,59
+Transferencia 
+Bancaria
+2017
+231
+22699
+5,59
+22/05/2017
+BARRA SILICONA
+10/05/2017
+1200 0134 3645
+CONSELL COMARCAL DEL MARESME
+P5800008D
+BSABESBBXXX
+701/2015
+220170006714
+539,91
+Transferencia 
+Bancaria
+2017
+920
+22604
+539,91
+22/05/2017
+CODI PAC 13/15 EXP: 701/2015 CRISTINA VIVÉ
+26/04/2016
+1200 0134 3645
+CONSELL COMARCAL DEL MARESME
+P5800008D
+BSABESBBXXX
+24/15
+220170006716
+720,37
+Transferencia 
+Bancaria
+2017
+920
+22604
+720,37
+22/05/2017
+CODI PAC 01/16 EXP 24/15 JORGE JIMÉNEZ
+26/04/2016
+1200 0134 3645
+NOVELEC MARESME, S.L.
+B65894842
+BSABESBBXXX
+1170400032
+220170006718
+4.371,25
+Transferencia 
+Bancaria
+2017
+165
+63312
+4.371,25
+22/05/2017
+NOVELEC-FANALS PARC NOVA CANÇÓ CATALANA.
+15/04/2017
+1200 0134 3645
+GARRIDO RAMOS DANIEL (Creaciones 
+Tallaferro)
+47812032T
+BSABESBBXXX
+2017008
+220170006720
+550,00
+Transferencia 
+Bancaria
+2017
+334
+62315
+550,00
+22/05/2017
+DANIEL GARRIDO-REPARACIÓ ROSEGAESCROTS I ISOLDA.
+03/05/2017
+1200 0134 3645
+GARRIDO RAMOS DANIEL (Creaciones 
+Tallaferro)
+47812032T
+BSABESBBXXX
+2017010
+220170006722
+605,00
+Transferencia 
+Bancaria
+2017
+334
+62315
+605,00
+22/05/2017
+DANIEL GARRIDO-ESCOMBRA ISOLDA.
+03/05/2017
+1200 0134 3645
+PENYA GUILLEM
+47883973C
+BSABESBBXXX
+1601
+220170006724
+629,00
+2017
+334
+62315
+740,00
+111,00
+20003
+3
+Base Imponible:
+15,00
+% Descuento:
+740,00
+22/05/2017
+GUILLEM PENYA-IL.LUSTRACIONS.
+09/05/2017
+1200 0134 3645
+GARRIDO RAMOS DANIEL (Creaciones 
+Tallaferro)
+47812032T
+BSABESBBXXX
+22017009
+220170006726
+770,00
+Transferencia 
+Bancaria
+2017
+334
+62315
+770,00
+22/05/2017
+DANIEL GARRIDO-CEPTROT MACABRES.
+03/05/2017
+1200 0134 3645
+ARTIGAS CALPENA ALBERT
+43436854C
+BSABESBBXXX
+17/67
+220170006728
+840,95
+Transferencia 
+Bancaria
+2017
+933
+63319
+840,95
+22/05/2017
+ALBERT ARTIGAS-EQUIP CLIMATITZADOR OFFICE.
+09/05/2017
+1200 0134 3645
+
+<!-- pàgina 13 -->
+
+4
+Número relació:
+18/05/2017
+RELACIÓ DE FACTURES DEL 19 AL 22 DE MAIG
+RELACIÓ COMPTABLE D´ORDRES DE PAGAMENT
+Núm. operac.
+Data comptab
+Cognoms i nom o raó social
+Concepte de l´operació
+Núm. doc.
+Data doc.
+Forma de pag.
+Tipus de pag.
+C/B pagador
+Núm. compte
+Any
+Org.
+Prog.
+Econ.
+Imports
+- APLICACIÓ -
+IVA deduïble
+Conceptes 
+descompte
+Imports
+Import líquid
+- DESCOMPTES -
+Projecte
+Àrea
+Nat.
+Concepte
+YELO ALVAREZ JESUS
+77605585C
+BSABESBBXXX
+553
+220170006730
+1.303,17
+Transferencia 
+Bancaria
+2017
+2016 / 2 / SMA / 30 / 30
+151
+63500
+1.303,17
+22/05/2017
+JESUS YELO-PINTAR SERVEIS TÈCNICS.
+10/05/2017
+1200 0134 3645
+INSTITUT DE TECNOLOGIA DE LA 
+CONSTRUCCIà
+G08546665
+BSABESBBXXX
+20172672
+220170006732
+526,35
+Transferencia 
+Bancaria
+2017
+920
+22799
+526,35
+22/05/2017
+PAQUET TCQ2000 1+6 / 10124 - PRESSUPOSTOS 
+PROFESSIONAL 5.1 / 10129 - ESTUDIS DE SEGURETAT I 
+SALUT 5.1 / Manteniment any
+28/04/2017
+1200 0134 3645
+ICESE PREVENCIÓ, S.L.
+B61271672
+BSABESBBXXX
+2017 2017_401185
+220170006734
+105,29
+Transferencia 
+Bancaria
+2017
+920
+22702
+105,29
+22/05/2017
+(Per la realització de analitiques especifiques.)
+30/04/2017
+1200 0134 3645
+FEDERACIO DE MUNICIPIS DE CATALUNYA
+G08797771
+BSABESBBXXX
+F/17/E/036
+220170006736
+755,34
+Transferencia 
+Bancaria
+2017
+920
+48004
+755,34
+22/05/2017
+Quota associat a la Federació de Municipis de Catalunya any 
+2017, aprovada pel Comitè Executiu de data 24 de abril del 2
+05/05/2017
+1200 0134 3645
+CONSTRUCCIONES FERTRES, SL.
+B64410327
+BSABESBBXXX
+170136
+220170006738
+13.420,28
+Transferencia 
+Bancaria
+2017
+2017 / 2 / PROMO / 1 / 1
+432
+62213
+13.420,28
+22/05/2017
+CONSTRUCCIONS FERTRES-OBRES PUNT INFORMACIÓ 
+TURÍSTICA CAN BENET.
+30/04/2017
+1200 0134 3645
+SERVEIS VIALS DEL VALLÈS, S.L.
+B62175575
+BSABESBBXXX
+2017//171196
+220170006741
+130,56
+Transferencia 
+Bancaria
+2017
+1530
+210
+130,56
+22/05/2017
+SEF900X600N0 - Senyal d'acer galvanitzat, rectangular 900x600 
+mm., normal ( ESCUT AJUNTAMENT SERVEIS, VIA PÚBLICA I 
+SOST
+12/05/2017
+1200 0134 3645
+
+<!-- pàgina 14 -->
+
+5
+Número relació:
+18/05/2017
+RELACIÓ DE FACTURES DEL 19 AL 22 DE MAIG
+RELACIÓ COMPTABLE D´ORDRES DE PAGAMENT
+Núm. operac.
+Data comptab
+Cognoms i nom o raó social
+Concepte de l´operació
+Núm. doc.
+Data doc.
+Forma de pag.
+Tipus de pag.
+C/B pagador
+Núm. compte
+Any
+Org.
+Prog.
+Econ.
+Imports
+- APLICACIÓ -
+IVA deduïble
+Conceptes 
+descompte
+Imports
+Import líquid
+- DESCOMPTES -
+Projecte
+Àrea
+Nat.
+Concepte
+Totals . . . . . . . .
+90.255,78
+3.158,62
+93.303,40
+111,00
+Import aquesta relació d´ordres de pagament la quantitat bruta de  90.255,78 EUROS (Import líquid: 93.303,40 EUROS)
+Import Brut:  NORANTA MIL DOS-CENTS CINQUANTA-CINC EUROS AMB SETANTA-VUIT CÈNTIMS .
+(Import líquid: NORANTA-TRES MIL TRES-CENTS TRES EUROS AMB QUARANTA CÈNTIMS .)
+2017
+de
+de  Maig
+ 18
+,
+Cabrera de Mar
+Assentat al llibre de diari de 
+comptabilitat pressupostària amb 
+__/__/____
+EL SECRETARI-INTERVENTOR                L´ ALCALDE                LA TRESORERA
+
+<!-- pàgina 110 -->
+
+FASE APLICACIÓ
+PROVEÏDOR
+TEXT EXPLICATIU
+IMPORT TOTAL
+ADO
+2017       1721 22700
+SERVEIS VIALS DEL VALLÈS, S.L.
+Senyal d'orientació urbana
+819,01
+ADO
+2017       171 210
+SUBIROS SUMINISTRES I PEDRES, S.L.
+pipi can canigó i bonamar
+1.295,16
+ADO
+2017       1530 22699
+GESTIO INICIATIVES CABRERA, S.A.
+reposició fanal trencat ctra b-502
+1.224,57
+ADO
+2017       433 22699
+FEDREACIÓ CATALANA DEL VOLUNTARIAT SOCIAL
+assegurança voluntaris fira 4 de juny.
+15,00
+ADO
+2017       231 22699
+ROIG ROCA GERMANS, S.C.P.
+fruita 10 kg
+23,00
+ADO
+2017       433 22699
+OFFICE MATARO, S.L.
+vaso 220 cc transparent 100 unitats
+4,84
+ADO
+2017       433 22699
+COPISTERIA PRIMS QUER, S.L.
+impressio fira
+1.235,28
+ADO
+2017       231 22699
+ECHANIZ DE FAYS ALICIA
+taller costura i reciclatge maig
+907,50
+ADO
+2017       231 22699
+EVA LOPEZ RUBIO
+classes de ioga maig
+185,50
+ADO
+2017       231 22699
+CHIRICO PAOLA
+obra de teatre per la setmana hàbits saludables dones
+400,00
+ADO
+2017       231 22699
+VEGA BATISTE XAVIER MANUEL
+catering  26/05/2017
+4.999,50
+ADO
+2017       231 22699
+VEGA BATISTE XAVIER MANUEL
+catering el castellet 30/05/2017
+110,00
+ADO
+2017       231 48001
+TORRIJOS CASTILLEJOS VANESSA
+casal cami del cros
+108,00
+ADO
+2017       231 48001
+TORRIJOS CASTILLEJOS VANESSA
+casal camí del cros s salvans
+108,00
+ADO
+2017       231 48001
+TORRIJOS CASTILLEJOS VANESSA
+quota juliol eb garrofers
+156,60
+ADO
+2017       231 48001
+EL BAHRI TAKOUK RAHMA
+ajut llibres de text
+151,00
+ADO
+2017       231 48001
+SOLÀ MARTÍNEZ MARINA
+ajut llibres de text
+43,00
+ADO
+2017       231 48001
+MGHAIT HANAN
+ajut llibres de text
+140,85
+ADO
+2017       231 48001
+RUBIO MENDEZ ESPERANZA
+ajut llibres de text
+156,21
+ADO
+2017       231 48001
+SIÑANI MANTIÑA CINTHIA
+ajut llibres
+49,65
+ADO
+2017       231 48001
+TORRIJOS CASTILLEJOS VANESSA
+ajut llibres
+203,25
+ADO
+2017       231 48001
+CAMPAMA LUCAS EVA
+1341 beca a lloret
+32,24
+ADO
+2017       231 48001
+RUIZ CARBONELL MONTSERRAT
+fra 1385 beca b rovira
+54,56
+ADO
+2017       231 48001
+RUIZ CARBONELL MONTSERRAT
+beca 1384 beca p rovira
+54,56
+ADO
+2017       231 48001
+RUIZ CARBONELL MONTSERRAT
+beca l rovira maig
+54,56
+ADO
+2017       231 48001
+ROSELL ROLDOS MERITXELL
+fra 1378 beca o touray
+54,56
+ADO
+2017       231 48001
+CAMPAMA LUCAS EVA
+fra 1343 beca m lloret
+32,24
+ADO
+2017       231 48001
+CAMPAMA LUCAS EVA
+fra 1380 beca d lloret
+29,76
+ADO
+2017       231 48001
+ROSELL ROLDOS MERITXELL
+fra 1339 beca l touray
+57,04
+ADO
+2017       231 48001
+FUENTES SANMARTIN JUAN CARLOS
+fra 1337 beca j fuentes maig
+85,56
+ADO
+2017       231 48001
+SIERRA PEREZ LANDIS ROBELIS
+fra 1375 beca maig a conde
+81,84
+ADO
+2017       231 48001
+ECIJA CACERES JOSEP
+fra 2080
+81,84
+ADO
+2017       231 48001
+BELHAOU LATIFA
+fra 1370 beca maig
+109,12
+ADO
+2017       231 48001
+CHERGUI HSAN
+fra 1371 beca maig
+109,12
+ADO
+2017       231 48001
+PISTOLESI SHEILA
+fra 1372 beca maig m amatho
+81,84
+ADO
+2017       231 48001
+FUENTES SANMARTIN JUAN CARLOS
+fra 1374 beca maig d fuentes
+81,84
+ADO
+2017       231 48001
+VIÑARILLO MURCIANO SOFIA MERCEDES
+fra 1373 beca maig s soarez
+81,84
+ADO
+2017       433 22699
+CALZADO DE CASTRO JUAN ANGEL
+vino tinto
+105,88
+ADO
+2017       231 22699
+VEGA BATISTE XAVIER MANUEL
+catering 02/06/2017
+50,00
+ADO
+2017       231 22699
+SANCHEZ TORELLÓ ANA
+classe kundalini abril maig 2017
+540,00
+ADO
+2017       231 22699
+MIRABETE BISPE CARMEN
+hores classe puntes de coixí
+400,00
+ADO
+2017       338 22699
+MASMEDIA 21, S.L.
+disseny maquetació i impressió de l'agenda cultural 
+1.772,01
+ADO
+2017       1720 22699
+ELS AVIS DE LA FUSTA, S.L.
+desbrossada de l'antic camí del mig
+605,00
+ADO
+2017       135 261
+PROTECCIÓ CIVIL MONTCABRER
+aportació 2017
+4.000,00
+ADO
+2017       1530 22100
+ETECNIC SCP
+legalització de la instal·lació de bt
+1.210,00
+ADO
+2017       920 22103
+SOLRED, S.A.
+autopistas / comision autopistas
+2,16
+ADO
+2017       231 22699
+EVA LOPEZ RUBIO
+ioga a la cadira abril
+169,40
+ADO
+2017       231 22699
+EVA LOPEZ RUBIO
+ioga març
+169,40
+ADO
+2017       1621 22700
+UTE CABRERA DE MAR
+recollida de fracció orgànica maig del 2017
+6.570,93
+ADO
+2017       1621 22700
+UTE CABRERA DE MAR
+recollida d'envasos maig
+3.798,40
+ADO
+2017       1621 22700
+UTE CABRERA DE MAR
+recollida de paper i cartró maig del 2017
+3.575,60
+ADO
+2017       1621 22700
+UTE CABRERA DE MAR
+recollida de fracció verda maig
+929,08
+ADO
+2017       1621 22700
+UTE CABRERA DE MAR
+recollida de vidre maig del 2017
+1.240,02
+ADO
+2017       1621 22700
+UTE CABRERA DE MAR
+recollida de fracció maig del 2017
+8.198,55
+ADO
+2017       920 22000
+OFFICE MATARO, S.L.
+gots 220 cc blanc
+1,19
+ADO
+2017       920 22000
+OFFICE MATARO, S.L.
+rotlle senyera
+317,12
+ADO
+2017       326 22699
+MOUTTE SIBILLE NOËLLE
+classes frances maig
+435,60
+ADO
+2017       231 48001
+VENTURA VINYALS JULIA
+subvenció escola de música
+520,00
+ADO
+2017       231 22699
+VEGA BATISTE XAVIER MANUEL
+catering 9/06
+50,00
+ADO
+2017       231 48001
+TORRIJOS CASTILLEJOS VANESSA
+beca menjador llibres i excursions
+379,08
+ADO
+2017       4410 223
+EMPRESA CASAS, S.A.
+empresa casas desembre 16
+15.505,02
+ADO
+2017       3321 22699
+OFFICE MATARO, S.L.
+segell trodat biblioteca
+8,86
+63.971,74
+FASE APLICACIÓ
+PROVEÏDOR
+TEXT EXPLICATIU
+IMPORT TOTAL
+O
+2017       920 203
+ALKIRENT SERVI, S.L.
+poly john - wc apte per a minusvalids maig
+181,50
+O
+2017       920 203
+ALKIRENT SERVI, S.L.
+poly john - wc amb rentamans maig
+130,68
+O
+2017       920 22799
+QUID COMUNICACIÓ, S.L.
+actualització web municipal i coordinació general maig
+496,10
+O
+2017       924 22699
+HERMES COMUNICACIONS S.A.
+el punt avui conjunta  maig
+247,51
+O
+2017       171 210
+HERNANDEZ LLINES ENRIC
+manteniment i neteja jardineria maig
+1.179,20
+O
+2017       338 22699
+WATICKET ENTRADAS SL
+venda d'entrades on line
+3.980,90
+O
+2017       171 210
+LLADO BONFILL JOAN
+manteniment mes maig jardins
+1.085,70
+O
+2017       231 204
+ARVAL SERVICE LEASE, S.A.
+lloguer vehicle ss juny
+335,93
+O
+2017       231 22799
+TELEVIDA SERVICIO SOCIOSANITARIOS, S.L.
+servei de teleassistencia domiciliaria 
+670,18
+O
+2017       1721 22700
+URBASER, S.A.
+neteja platja juny
+3.900,39
+O
+2017       920 22700
+SELMAR, S.A.
+servei neteja juny
+5.260,79
+O
+2017       920 203
+GERMANS HOMS LLOGUER DE MAQUINARIA 1852, S.L.
+lloguer cal conde juny
+266,81
+O
+2017       920 212
+ASZENDE, S.L.U.
+manteniment ascensor ccivic juny
+297,64
+O
+2017       920 22604
+PEREZ LOPEZ ABOGADOS ASOCIADOS SLP
+honoraris assessorament  juny
+1.411,67
+REGISTRE DE FACTURES DEL 7 AL 12 DE JUNY DE 2017
+

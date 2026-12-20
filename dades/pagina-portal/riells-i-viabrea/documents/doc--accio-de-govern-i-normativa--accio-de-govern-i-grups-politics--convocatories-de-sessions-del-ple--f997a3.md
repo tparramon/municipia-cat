@@ -1,0 +1,83 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f997a3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "17146"
+titol: "Convocatòria ple ordinari 03/05"
+url: "https://www.seu-e.cat/documents/663872/19242603/Convocat%C3%B2ria+ple+ordinari+03052024/635879e6-7702-49d1-91da-46737faf9a15"
+pdf: "https://www.seu-e.cat/documents/663872/19242603/Convocat%C3%B2ria+ple+ordinari+03052024/635879e6-7702-49d1-91da-46737faf9a15"
+pagines: 2
+paraules: 736
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ÒRGAN EXPEDIENT DEC SECRETARIA GENERAL I INTERVENCIÓ X2024000559 Codi Segur de Verificació: 3931d139-2815-4a60-9376-a3ed0448943a SIGNATURES Origen: Administració 1.- JOSEP MARIA BAGOT BELFORT (TCAT) (Alcalde), 26/04/2024 12:52 Identificador document original: ES_L01171463_2024_26090737 2.- Ajuntament de Riells i Viabrea. 2024DECR000369 26/04/2024 Data d'impressió: 30/07/2024 12:50:46 Pàgina 1 de 2 
+
+EXPEDIENT X2024000559 
+
+**Núm. de Decret i Data: 2024DECR000369 26/04/2024** 
+
+# **DECRET D’ALCALDIA** 
+
+De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre, RESOLC: 
+
+**Primer.- CONVOCAR** sessió ordinària del Ple de l’ajuntament, el **3 de maig de 2024** , a les **18:00 hores** , a la Sala de Plens  per tractar els assumptes que s'indiquen a continuació, i si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta alcaldia amb l'antelació necessària. 
+
+# **ORDRE DEL DIA:** 
+
+**1.-** LECTURA I APROVACIÓ, SI S'ESCAU,  DE L'ESBORRANY DE LES ACTES  DE LES SESSIONS ANTERIORS DE DATA 01/03/2024 (ORDINÀRIA) I 17/04/2024 (EXTRAORDINÀRIA). 
+
+**2.-** DONAR COMPTE RESOLUCIONS ALCALDIA DES DEL 26/02/2024 FINS EL 25/04/2024 I JUNTES DE GOVERN LOCAL NÚM. 004/2024 (19/02/2024), 005/2024 (11/03/2024), 006/2024 (25/03/2024) I 007/2024 (08/04/2024). 
+
+**3.-** DONAR COMPTE DE L’INFORME DEL COMPLIMENT DE L’ESTABILITAT PRESSUPOSTÀRIA, REGLA DE LA DESPESA I LÍMIT DEL DEUTE DE LA LIQUIDACIÓ DEL PRESSUPOST 2024. 
+
+**4.-** DONAR COMPTE DEL PLA ANUAL DE CONTROL FINANCER DE L'AJUNTAMENT DE RIELLS I VIABREA, DE RÈGIM DE CONTROL GENERAL, PER A L'EXERCICI 2024. 
+
+**5.-** DONAR COMPTE INFORME ANUAL RESOLUCIONS CONTRÀRIES A LES OBJECCIONS, INFORMES OMISSIÓ DE LA FUNCIÓ INTERVENTORA I RESULTATS CONTROL DELS COMPTES A JUSTIFICAR I DE LES BESTRETES DE CAIXA FIXA EXERCICI 2023. 
+
+**6.-** DONAR COMPTE DE L'ACORD DE LIQUIDACIÓ DEFINITIVA DEL PROJECTE DE CAN SALVA II - ORDENACIÓ. 
+
+**7.-** DONAR COMPTE DE LA LIQUIDACIÓ DEL PRESSUPOST DE L'EXERCICI 2023. 
+
+**8.-** PROPOSTA D’ACORD PER L’APROVACIÓ DEL CONTRACTE DEL SUBMINISTRAMENT I INSTAL·LACIÓ DE LES ÀREES APORTACIÓ DE RESIDUS DEL MUNICIPI DE RIELLS I VIABREA. 
+
+**9.-** APROVACIÓ DEL TEXT REFOS DEL PLA ESPECIAL URBANÍSTIC D'ASSIGNACIÓ D'USOS A L'ENTORN DEL MOLÍ D'EN JOIA. 
+
+**10.-** APROVACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT D’HOSTALRIC, L’AJUNTAMENT DE RIELLS i VIABREA, L’AJUNTAMENT DE BREDA, L’AJUNTAMENT DE FOGARS DE LA SELVA, L’AJUNTAMENT DE MASSANES, L’AJUNTAMENT DE SANT FELIU DE BUIXALLEU, L’INSTITUT VESCOMTAT DE CABRERA I
+
+<!-- pàgina 2 -->
+
+DOCUMENT DEC 
+
+EXPEDIENT X2024000559 
+
+Codi Segur de Verificació: 3931d139-2815-4a60-9376-a3ed0448943a Origen: Administració Identificador document original: ES_L01171463_2024_26090737 Data d'impressió: 30/07/2024 12:50:46 Pàgina 2 de 2 
+
+ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2024000559 SIGNATURES 1.- JOSEP MARIA BAGOT BELFORT (TCAT) (Alcalde), 26/04/2024 12:52 2.- Ajuntament de Riells i Viabrea. 2024DECR000369 26/04/2024 
+
+
+EL CENTRE DE RECURSOS PEDAGÒGICS SELVA 1. 
+
+**11.-** APROVACIÓ DE L’ADDENDA AL CONVENI DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DE LA SELVA I L’AJUNTAMENT DE RIELLS I VIABREA PER A REALITZAR LES ACCIONS DEL PROGRAMA “TEMPS PER CURES” VINCULADES AL SEGON I TERCER BLOC D’ACTUACIONS, EXERCICI 2024. 
+
+**12.-** APROVACIÓ INICIAL DE LA MODIFICACIÓ DE LA PLANTILLA DE PERSONAL DE L'AJUNTAMENT PER L'ANY 2024. 
+
+**13.-** MODIFICACIÓ DE LA RELACIÓ DE LLOCS DE TREBALL DE L'AJUNTAMENT DE RIELLS I VIABREA. 
+
+**14.-** PROPOSTA D’ACORD PER LA MODIFICACIÓ DE L’ENTRADA EN VIGOR DE L’ORDENANÇA DE LA TAXA PER APROFITAMENT ESPECIAL DE DOMINI PÚBLIC LOCAL PROPORCIONADA PER XALOC. 
+
+**15.-** PROPOSTA D'ACORD PER L'AVOCACIÓ DE L'EXPEDIENT NÚMERO 2022/0036499 DEL CONSELL COMARCAL DE LA SELVA A FAVOR DE L'AJUNTAMENT DE RIELLS I VIABREA. 
+
+**16.-** APROVACIÓ INICIAL PLA LOCAL DE JOVENTUT 2024-2027. 
+
+**17.-** INFORMES REGIDORIES. 
+
+**18.-** PRECS I PREGUNTES. 
+
+**SEGON.- NOTIFICAR** la present resolució als membres regidors del Ple de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. 
+
+Signat electrònicament,
+
