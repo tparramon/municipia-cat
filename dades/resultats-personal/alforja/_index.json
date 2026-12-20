@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 39,
+  "pagines": 46,
   "ocr": 0,
-  "pendents": 47
+  "pendents": 46
  },
- "pendents": 47,
+ "pendents": 46,
  "documents": [
   {
    "id": "RP-2026-1129ef",
@@ -274,6 +274,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2025-111987",
+   "titol": "Borsa de treball de places de Peó de brigada municipal — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2025-04-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/285725/borsa-de-treball-de-peo-de-brigada-municipal-bases-i-convocatoria-ajuntament-alforja",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/285725",
+   "fitxer": "documents/RP-2025-111987.md",
+   "pagines": 7,
+   "paraules": 3342,
+   "sha256": "50d4e3ec868503c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19245262"
   }
  ]
 }

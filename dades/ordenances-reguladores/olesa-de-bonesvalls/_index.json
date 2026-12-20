@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 558,
-  "ocr": 21
+  "ocr": 21,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-d6c98b",
@@ -57,7 +59,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://olesadebonesvalls.eadministracio.cat/preview-document/413a20c2-a1ad-474a-8278-215e4705974b/ (https://olesadebonesvalls.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl_PPmEEDvlcE4ZDKkZO2ba9oObZXCbZ09mMesTHFErSeBGjDdtQBsfCJwEdNiKmKGxBcahb6P1Bdm4H3A-xDMxHTVmVP1tpqQhIm",
+   "error": "No s'ha pogut llegir https://olesadebonesvalls.eadministracio.cat/preview-document/413a20c2-a1ad-474a-8278-215e4705974b/ (https://olesadebonesvalls.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrt2ClKm0gClMpLdGmRANgqfhExjKedxxjjxSuKoL2CG05QqkX_oJt-12qTQrFrQDGxBcahb6P1Bdm4H3A-xDMxOTj-HMWEiLMC4N",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

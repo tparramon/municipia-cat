@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 275,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-f3d666",
@@ -1007,7 +1009,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf (https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf: <urlopen error [SSL: TLSV",
+   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf (https://www.olesadebonesvalls.net/download/edicte-llistat-definitiu-i-convocatoria-proves-auxiliar-administratiu-vacant-2.pdf: olesadebonesvalls.net: 6 ",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1026,7 +1028,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte1.pdf (https://www.olesadebonesvalls.net/download/edicte1.pdf: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1035)>)",
+   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte1.pdf (https://www.olesadebonesvalls.net/download/edicte1.pdf: olesadebonesvalls.net: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1045,7 +1047,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte2.pdf (https://www.olesadebonesvalls.net/download/edicte2.pdf: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1035)>)",
+   "error": "No s'ha pogut llegir https://www.olesadebonesvalls.net/download/edicte2.pdf (https://www.olesadebonesvalls.net/download/edicte2.pdf: olesadebonesvalls.net: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 11,
   "amb_text": 1,
-  "sense_document": 8,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
   "pagines": 2,
   "ocr": 0,
-  "pendents": 24
+  "pendents": 23
  },
- "pendents": 24,
+ "pendents": 23,
  "documents": [
   {
    "id": "RP-2025-eff420",
@@ -204,6 +204,25 @@
    "titol": "1 plaça de Tècnic auxiliar de comunicació, cultura, festes i turisme — Llista d'admesos i exclosos (TA 0)",
    "data": "2023-11-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=462015&idens=809450006",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2023-d6e039",
+   "titol": "1 plaça d'Arquitecte — Resultats (TA 0)",
+   "data": "2023-11-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=462029&idens=809450006",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

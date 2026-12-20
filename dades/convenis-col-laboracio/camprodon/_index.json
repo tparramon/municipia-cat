@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 89,
+  "pagines": 104,
   "ocr": 0,
-  "pendents": 42
+  "pendents": 41
  },
- "pendents": 42,
+ "pendents": 41,
  "documents": [
   {
    "id": "CVL-2024-ec70ca",
@@ -291,6 +291,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-2c8970",
+   "titol": "Conveni entre el Consell Comarcal del Ripollès i l'Ajuntament de Camprodon per al cofinançament dels serveis en matèria de joventut per a l'any 2022.",
+   "data": "2022-02-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1233/2022_11_1233_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1233/2022_11_1233_0.pdf",
+   "fitxer": "documents/CVL-2022-2c8970.md",
+   "pagines": 15,
+   "paraules": 4993,
+   "sha256": "85b5d058406677f3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
    "motor": "3",
    "fitxa": null
   },

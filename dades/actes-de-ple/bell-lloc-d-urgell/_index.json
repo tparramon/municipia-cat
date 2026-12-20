@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 16,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 639,
+  "pagines": 653,
   "ocr": 0,
-  "pendents": 156
+  "pendents": 154
  },
- "pendents": 156,
+ "pendents": 154,
  "documents": [
   {
    "id": "AP-2026-c56303",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-582f52",
+   "titol": "Acta del Ple extraordinària del 13 de maig de 2024",
+   "data": "2024-05-13",
+   "url": "https://media.seu-e.cat/acteca/2504850006/2024/f45b7d2b-7090-4519-ade6-c57e7c5b2fc2/20240610_Uns%20altres_ACTES%20DE%20PLENS%202024%202024-0003%20[ACTA%2013-5-2024%20PLN_5_2024].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504850006/2024/f45b7d2b-7090-4519-ade6-c57e7c5b2fc2/20240610_Uns%20altres_ACTES%20DE%20PLENS%202024%202024-0003%20[ACTA%2013-5-2024%20PLN_5_2024].pdf",
+   "fitxer": "documents/AP-2024-582f52.md",
+   "pagines": 7,
+   "paraules": 1422,
+   "sha256": "f76e078a337761a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-57f8a0",
+   "titol": "Acta del Ple extraordinària del 15 de abril de 2024",
+   "data": "2024-04-15",
+   "url": "https://media.seu-e.cat/acteca/2504850006/2024/381a46f9-a4da-4119-a4ff-85350f9f22b7/20240610_Uns%20altres_ACTES%20DE%20PLENS%202024%202024-0004%20[ACTA%2015-4-2024%20PLN_4_2024]%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504850006/2024/381a46f9-a4da-4119-a4ff-85350f9f22b7/20240610_Uns%20altres_ACTES%20DE%20PLENS%202024%202024-0004%20[ACTA%2015-4-2024%20PLN_4_2024]%20(1).pdf",
+   "fitxer": "documents/AP-2024-57f8a0.md",
+   "pagines": 7,
+   "paraules": 1329,
+   "sha256": "ee06b1ca20249104",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": null
   }
