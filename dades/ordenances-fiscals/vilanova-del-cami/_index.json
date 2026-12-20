@@ -1,0 +1,826 @@
+{
+ "municipi": {
+  "ine": "08302",
+  "nom": "Vilanova del Camí",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.vilanovadelcami.cat",
+  "slug_portal": "vilanovadelcami"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/vilanovadelcami/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 257,
+  "publicacions": 18,
+  "publicacions_text": 18,
+  "amb_text": 18
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e925da",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-24",
+   "url": "http://bop.diba.cat/anunci/3688697",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3688697",
+   "fitxer": "documents/OF-2024-e925da.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "e3e7bbe7e0d190dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a2aee1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3710161",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3710161",
+   "fitxer": "documents/OF-2024-a2aee1.md",
+   "pagines": 103,
+   "paraules": 63271,
+   "sha256": "51ebe023ac512cb2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (103 pàgines). S'ha transcrit el que fa referència a Vilanova del Camí (pàg. 1–103); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–103",
+   "pagines_text": 103,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "14"
+     ],
+     "TX-URBANISME": [
+      "23"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ffc893",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 14, taxa per l'expedició de documents administratius (BOPB 0)",
+   "data": "2024-12-20",
+   "url": "http://bop.diba.cat/anunci/3710150",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3710150",
+   "fitxer": "documents/OF-2024-ffc893.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "13f2a9848d42bf93",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d37465",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 14, taxa per l'expedició de documents administratius (BOPB 0)",
+   "data": "2025-02-19",
+   "url": "http://bop.diba.cat/anunci/3732626",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3732626",
+   "fitxer": "documents/OF-2025-d37465.md",
+   "pagines": 6,
+   "paraules": 2101,
+   "sha256": "15878bd81371c069",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa per l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-af9628",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 31, taxa per la prestació del servei d'escola bressol (BOPB 0)",
+   "data": "2025-05-20",
+   "url": "http://bop.diba.cat/anunci/3769623",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3769623",
+   "fitxer": "documents/OF-2025-af9628.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "42185766d5890e52",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dd493e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 20, taxa per aprofitaments i serveis del mercat municipal (BOPB 0)",
+   "data": "2025-05-20",
+   "url": "http://bop.diba.cat/anunci/3769644",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3769644",
+   "fitxer": "documents/OF-2025-dd493e.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "168df2fb017abbac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per aprofitaments i serveis del mercat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-563b90",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 31, taxa per la prestació del servei d'escola bressol (BOPB 0)",
+   "data": "2025-07-16",
+   "url": "http://bop.diba.cat/anunci/3793105",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3793105",
+   "fitxer": "documents/OF-2025-563b90.md",
+   "pagines": 4,
+   "paraules": 2117,
+   "sha256": "2b1dcf9515470213",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per la prestació del servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fb240f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 21, taxa del cementiri municipal (BOPB 0)",
+   "data": "2025-09-26",
+   "url": "http://bop.diba.cat/anunci/3817470",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3817470",
+   "fitxer": "documents/OF-2025-fb240f.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "bfcfb2930f99ca81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c7a7bd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 20, taxa per aprofitaments i serveis del mercat municipal (BOPB 0)",
+   "data": "2026-02-20",
+   "url": "http://bop.diba.cat/anunci/3900150",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3900150",
+   "fitxer": "documents/OF-2026-c7a7bd.md",
+   "pagines": 2,
+   "paraules": 923,
+   "sha256": "eb8054624b014a9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295544",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per aprofitaments i serveis del mercat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-416f23",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenances fiscals (BOPB 0)",
+   "data": "2025-10-24",
+   "url": "http://bop.diba.cat/anunci/3838827",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3838827",
+   "fitxer": "documents/OF-2025-416f23.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "d4590c221dd6b171",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenances fiscals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f462aa",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 21, taxa de cementiri municipal (BOPB 0)",
+   "data": "2025-11-17",
+   "url": "http://bop.diba.cat/anunci/3856839",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3856839",
+   "fitxer": "documents/OF-2025-f462aa.md",
+   "pagines": 3,
+   "paraules": 1254,
+   "sha256": "ccabef8ba8efb9b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa de cementiri municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-20594f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenances fiscals (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3874308",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874308",
+   "fitxer": "documents/OF-2025-20594f.md",
+   "pagines": 118,
+   "paraules": 71676,
+   "sha256": "16e68566d97f6cee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (118 pàgines). S'ha transcrit el que fa referència a Vilanova del Camí (pàg. 1–118); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–118",
+   "pagines_text": 118,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-DOCUMENTS": [
+      "14"
+     ],
+     "TX-URBANISME": [
+      "23"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-GRUA": [
+      "18"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenances fiscals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f31138",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 22/12/2025 - OF núm. 15 (BOPB 0)",
+   "data": "2026-03-17",
+   "url": "http://bop.diba.cat/anunci/3909333",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3909333",
+   "fitxer": "documents/OF-2026-f31138.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "7954f3c028d4e34d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 22/12/2025 — OF núm. 15",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0cc8e4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 33, preu públic, utilització i serveis del Centre d'Innovació Anoia (BOPB 0)",
+   "data": "2026-03-18",
+   "url": "http://bop.diba.cat/anunci/3909902",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3909902",
+   "fitxer": "documents/OF-2026-0cc8e4.md",
+   "pagines": 1,
+   "paraules": 208,
+   "sha256": "29443d7cf8bf3840",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 33, preu públic, utilització i serveis del Centre d'Innovació Anoia",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9bccd1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 33, preu públic, utilització i serveis del Centre d'Innovació Anoia (BOPB 0)",
+   "data": "2026-05-13",
+   "url": "http://bop.diba.cat/anunci/3937897",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3937897",
+   "fitxer": "documents/OF-2026-9bccd1.md",
+   "pagines": 7,
+   "paraules": 2920,
+   "sha256": "2a75b624abf6ea53",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 33, preu públic, utilització i serveis del Centre d'Innovació Anoia",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a16355",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 27, taxa pel servei de tallers i cursets (BOPB 0)",
+   "data": "2026-07-22",
+   "url": "http://bop.diba.cat/anunci/3971234",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3971234",
+   "fitxer": "documents/OF-2026-a16355.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "f193725247537f0c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 27, taxa pel servei de tallers i cursets",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d3969d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 27, taxa pel servei de tallers i cursets (BOPB 0)",
+   "data": "2026-09-21",
+   "url": "http://bop.diba.cat/anunci/3989932",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3989932",
+   "fitxer": "documents/OF-2026-d3969d.md",
+   "pagines": 4,
+   "paraules": 2126,
+   "sha256": "39ac4f0b2145a686",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490185",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 27, taxa pel servei de tallers i cursets",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8056e6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2026-11-03",
+   "url": "http://bop.diba.cat/anunci/4009064",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4009064",
+   "fitxer": "documents/OF-2026-8056e6.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "819dda5f79b254fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428345",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
