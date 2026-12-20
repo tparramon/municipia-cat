@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 15,
-  "amb_text": 9,
+  "total": 17,
+  "amb_text": 11,
   "sense_document": 6,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 123,
+  "pagines": 126,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-bc3ec6",
@@ -310,6 +310,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13487759"
+  },
+  {
+   "id": "RP-2022-438bd7",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (DOGC 8677)",
+   "data": "2022-05-27",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929397&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929397&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-438bd7.md",
+   "pagines": 2,
+   "paraules": 489,
+   "sha256": "1e64f932f0be15cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13487759"
+  },
+  {
+   "id": "RP-2022-d74d56",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPL 102)",
+   "data": "2022-05-27",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_102_4162",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_102_4162",
+   "fitxer": "documents/RP-2022-d74d56.md",
+   "pagines": 1,
+   "paraules": 456,
+   "sha256": "47f0d78f13cef841",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13487759"
   }

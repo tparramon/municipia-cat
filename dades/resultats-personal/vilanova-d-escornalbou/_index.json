@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 6,
+  "total": 15,
+  "amb_text": 8,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 50,
+  "pagines": 54,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-59fa90",
@@ -272,6 +272,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 39,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13382517"
+  },
+  {
+   "id": "RP-2022-ac7d05",
+   "titol": "1 plaça de Peó especialista — Oferta pública (BOPT 0)",
+   "data": "2022-05-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220520&anyp=2022&num=04000&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220520&anyp=2022&num=04000&v=i",
+   "fitxer": "documents/RP-2022-ac7d05.md",
+   "pagines": 2,
+   "paraules": 393,
+   "sha256": "7463813d90bb2009",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13382517"
+  },
+  {
+   "id": "RP-2022-f3bbae",
+   "titol": "1 plaça de Peó especialista — Oferta pública (DOGC 8671)",
+   "data": "2022-05-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928354&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928354&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-f3bbae.md",
+   "pagines": 2,
+   "paraules": 401,
+   "sha256": "d54ff3d9e63f9647",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13382517"
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
-  "amb_text": 6,
+  "total": 15,
+  "amb_text": 8,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 26,
+  "pagines": 28,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2024-79f6ca",
@@ -272,6 +272,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13436631"
+  },
+  {
+   "id": "CP-2022-414a9d",
+   "titol": "1 plaça de Peó — Oferta pública (DOGC 8674)",
+   "data": "2022-05-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928800&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928800&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-414a9d.md",
+   "pagines": 1,
+   "paraules": 358,
+   "sha256": "f162ac254aaa6e01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13436631"
+  },
+  {
+   "id": "CP-2022-221a54",
+   "titol": "1 plaça de Peó — Oferta pública (BOPL 99)",
+   "data": "2022-05-24",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_99_4005",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_99_4005",
+   "fitxer": "documents/CP-2022-221a54.md",
+   "pagines": 1,
+   "paraules": 349,
+   "sha256": "8ede4be243869ef4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13436631"
   }

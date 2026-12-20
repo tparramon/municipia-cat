@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 13,
+  "total": 14,
   "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 79,
+  "pagines": 84,
   "ocr": 0,
-  "pendents": 5
+  "pendents": 4
  },
- "pendents": 5,
+ "pendents": 4,
  "documents": [
   {
    "id": "CVL-2024-aa7316",
@@ -266,6 +266,25 @@
    "pagines": 5,
    "paraules": 0,
    "sha256": "bf771975cde64ba4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-557dbb",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de la Torre de Capdella i el Consell Comarcal del Pallars Jussà, per a la cessió d'ús dels espais o instal·lacions del municipi per a realitzar l'acció de recuperació, millora i senyalització d'infraestructures públiques dins el Programa Treball i Formació sobre les bases de l'Ordre TSF/156/2018 i la Resolució TSF/2265/2018.",
+   "data": "2019-02-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_0957/2019_11_0957_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_0957/2019_11_0957_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "06e590842b1c11f8",
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
