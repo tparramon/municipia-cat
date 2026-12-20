@@ -1141,24 +1141,24 @@
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-20",
  "motor": "6",
  "resum": {
-  "total": 120,
+  "total": 180,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 120,
-  "documents_text": 120,
+  "documents": 180,
+  "documents_text": 174,
   "sense_text": 0,
-  "errors": 0,
-  "paraules": 300528,
+  "errors": 1,
+  "paraules": 550776,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 782
+  "pagines_pdf": 1492
  },
  "documents": [
   {
@@ -1395,26 +1395,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e67229.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b92ebb",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43020",
-   "titol": "Pla Econòmic Financer 2025-2026",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/4938c852-77a5-4598-af23-36026b4de007",
-   "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/99b563ba-4d53-4c98-82ca-1bea25535552/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 9486,
-   "pagines": 23,
-   "extraccio": "mixt",
-   "sha256": "8a3503a6f8e1f25f1858af04ff31414c885ef0601bc87ad890845083c1c5caae",
-   "format": "pdf",
-   "avisos": "3 de 23 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b92ebb.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--845182",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1451,6 +1431,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--06be49.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--b92ebb",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43020",
+   "titol": "Pla Econòmic Financer 2025-2026",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/4938c852-77a5-4598-af23-36026b4de007",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/99b563ba-4d53-4c98-82ca-1bea25535552/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9486,
+   "pagines": 23,
+   "extraccio": "mixt",
+   "sha256": "8a3503a6f8e1f25f1858af04ff31414c885ef0601bc87ad890845083c1c5caae",
+   "format": "pdf",
+   "avisos": "3 de 23 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b92ebb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--aba086",
@@ -1814,25 +1814,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f05f66.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--20efe5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43020",
-   "titol": "DECRET 2020-0287 [Decret d&#039;alcaldia ajut urgència social MEB]",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/51589af3-b772-4616-a01a-7fafa3810f31",
-   "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/d8256f9f-605a-426b-bba4-ca9142b0a39d/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1126,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "1555d95a2aca1cc2c019f19af26218d765cddf2bc2ba72d40c433eceab1f9fed",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--20efe5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--06fa46",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1850,6 +1831,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--06fa46.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--20efe5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43020",
+   "titol": "DECRET 2020-0287 [Decret d&#039;alcaldia ajut urgència social MEB]",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/51589af3-b772-4616-a01a-7fafa3810f31",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/d8256f9f-605a-426b-bba4-ca9142b0a39d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1126,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1555d95a2aca1cc2c019f19af26218d765cddf2bc2ba72d40c433eceab1f9fed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--20efe5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3734f3",
@@ -2310,25 +2310,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5aeba2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5a6fdd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43020",
-   "titol": "Certificat acord JGL",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/643d67ec-9574-49db-b04f-bd947299626a",
-   "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/59ee3173-b8f5-4092-9040-addcb311249a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 957,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "2105141a95bb6e67b3fb3f4a5a9ba5d6ca797acec8c518d298f1eeb08542be26",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5a6fdd.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--1d77e1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2348,6 +2329,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--1d77e1.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5a6fdd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43020",
+   "titol": "Certificat acord JGL",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/643d67ec-9574-49db-b04f-bd947299626a",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/59ee3173-b8f5-4092-9040-addcb311249a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 957,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2105141a95bb6e67b3fb3f4a5a9ba5d6ca797acec8c518d298f1eeb08542be26",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5a6fdd.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a66621",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -2365,6 +2365,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a66621.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a0c80f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43020",
+   "titol": "Certificat acord JGL concessió subvencions a entitats locals 2n termini",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/7a83b931-9369-446e-bbf3-bcc0f6dab29f",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/4adf37e0-8bee-4bd9-91bc-bd61a9f4d6b6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 15540,
+   "pagines": 37,
+   "extraccio": "text-natiu",
+   "sha256": "3ab0100e2385a65366b16be62ac29c47b6af75e88c1f01a2af6ff6d3f50220b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a0c80f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e88742",
@@ -2405,25 +2424,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--365b7b.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a0c80f",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43020",
-   "titol": "Certificat acord JGL concessió subvencions a entitats locals 2n termini",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/7a83b931-9369-446e-bbf3-bcc0f6dab29f",
-   "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/4adf37e0-8bee-4bd9-91bc-bd61a9f4d6b6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 15540,
-   "pagines": 37,
-   "extraccio": "text-natiu",
-   "sha256": "3ab0100e2385a65366b16be62ac29c47b6af75e88c1f01a2af6ff6d3f50220b1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a0c80f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e08723",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2443,25 +2443,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e08723.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6bbf9f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43020",
-   "titol": "Certificat acord JGL ajut urgència social MEB",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/e616b8e7-e512-411e-a111-53a2426cad94",
-   "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/83918919-c931-4c44-8ae9-eec55496da8c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1583,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "1e30e86ff3a635966e59b1c1d7c9460f3d18b098c29821d39d1451d78af4a490",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6bbf9f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7f2315",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2479,6 +2460,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7f2315.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6bbf9f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43020",
+   "titol": "Certificat acord JGL ajut urgència social MEB",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/e616b8e7-e512-411e-a111-53a2426cad94",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/83918919-c931-4c44-8ae9-eec55496da8c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1583,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1e30e86ff3a635966e59b1c1d7c9460f3d18b098c29821d39d1451d78af4a490",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6bbf9f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8fa534",
@@ -2786,6 +2786,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--914c51.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a58332",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43020",
+   "titol": "DECRET 2022-0098 [Decret d&#039;alcaldia concessió subvencions a entitats locals 2022]",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/e499a85d-acfe-49aa-afce-464b3a5d97d5",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/eb92bbfd-4333-44d5-8429-8dce7a1a1f61/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 22554,
+   "pagines": 57,
+   "extraccio": "text-natiu",
+   "sha256": "8823f943679932ca0ae11071507ac8f493c2106012d8891eae115079b174b337",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a58332.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d7e27d",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -2939,23 +2958,24 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--d2f6ce.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a58332",
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--5f15a6",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
    "ine": "43020",
-   "titol": "DECRET 2022-0098 [Decret d&#039;alcaldia concessió subvencions a entitats locals 2022]",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/e499a85d-acfe-49aa-afce-464b3a5d97d5",
+   "titol": "Plecs de condicions",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/d764ba33-698e-48ff-8ba1-32e93b804b52",
    "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/eb92bbfd-4333-44d5-8429-8dce7a1a1f61/",
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9be03c68-511e-41ce-bc54-fe7d7bc4a7da/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 22554,
-   "pagines": 57,
-   "extraccio": "text-natiu",
-   "sha256": "8823f943679932ca0ae11071507ac8f493c2106012d8891eae115079b174b337",
+   "paraules": 4321,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "130e057123229a4be6babd9e78f1c5240e16d04893115c364f546914b8c0f59a",
    "format": "pdf",
+   "avisos": "4 de 16 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a58332.md"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--5f15a6.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--327dc9",
@@ -2996,26 +3016,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--8cad15.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--5f15a6",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-   "ine": "43020",
-   "titol": "Plecs de condicions",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/d764ba33-698e-48ff-8ba1-32e93b804b52",
-   "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9be03c68-511e-41ce-bc54-fe7d7bc4a7da/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4321,
-   "pagines": 16,
-   "extraccio": "mixt",
-   "sha256": "130e057123229a4be6babd9e78f1c5240e16d04893115c364f546914b8c0f59a",
-   "format": "pdf",
-   "avisos": "4 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--5f15a6.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--be9eb6",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -3034,6 +3034,26 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--be9eb6.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2b4d23",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43020",
+   "titol": "CONVENIS 2020-0005 [conveni reciclatge calçat i roba Fundació Humana]",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/6e25add4-49eb-400f-af23-5c4d909f85b6",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/72c42fb8-02f9-4264-a302-9b20c9821bd2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3900,
+   "pagines": 10,
+   "extraccio": "ocr",
+   "sha256": "a521a5aefc5dd91fd4464db46e20e2a4cb89c0d112d2afbdf363c94785d4599b",
+   "format": "pdf",
+   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2b4d23.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0afffd",
@@ -3361,26 +3381,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9e61a0.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2b4d23",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43020",
-   "titol": "CONVENIS 2020-0005 [conveni reciclatge calçat i roba Fundació Humana]",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/6e25add4-49eb-400f-af23-5c4d909f85b6",
-   "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/72c42fb8-02f9-4264-a302-9b20c9821bd2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3900,
-   "pagines": 10,
-   "extraccio": "ocr",
-   "sha256": "a521a5aefc5dd91fd4464db46e20e2a4cb89c0d112d2afbdf363c94785d4599b",
-   "format": "pdf",
-   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2b4d23.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b92dc9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3398,6 +3398,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b92dc9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7afbe0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43020",
+   "titol": "Publicació BOP Instrument de Planificació Plurianual",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/308bd9bb-c5c8-4cf9-b11b-5ebd4c52b923",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/884f4185-472f-494a-8819-83cee6d285a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4307,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "1c802b0923cae559f977b0d579efa086721192cfd7da0ef6d58f14fe3dbf4cbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7afbe0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f3d97c",
@@ -3438,27 +3457,1586 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2bc5d6.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7afbe0",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57380e",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43020",
-   "titol": "Publicació BOP Instrument de Planificació Plurianual",
-   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/308bd9bb-c5c8-4cf9-b11b-5ebd4c52b923",
+   "titol": "2. Ordenança fiscal reguladora de l&#039;Impost sobre Activitats Econòmiques",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/90a50cf8-7228-4d57-aae8-a8c10d78baef",
    "data": null,
-   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/884f4185-472f-494a-8819-83cee6d285a6/",
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4307,
-   "pagines": 11,
+   "paraules": 4376,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "1c802b0923cae559f977b0d579efa086721192cfd7da0ef6d58f14fe3dbf4cbf",
+   "sha256": "008acd8d6301958dc5ac53ecefd5f544c34ce470150e49526905b39b94135460",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7afbe0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57380e.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "2. Ordenança fiscal reguladora de l'Impost sobre Activitats Econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--551c63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "1. Ordenança fiscal reguladora de l&#039;Impost sobre Béns Immobles",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/97bfd142-dab6-4e1b-b779-24f2da70b8c9",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5385,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "8bf7959bbfa81709a928fe73f287ea6b7dcf32a61f986b9d1bbeba82810eeea3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--551c63.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "1. Ordenança fiscal reguladora de l'Impost sobre Béns Immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc392a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "3. Ordenança fiscal reguladora de l&#039;Impost sobre Vehicles de Tracció Mecànica",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/bfee7bf0-f9e4-4667-ab37-bde78358c2de",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3327,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "cf1774f90d5fc530ee8e0215e65939539b6f1889df006c747397a89bc4531b2b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc392a.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "3. Ordenança fiscal reguladora de l'Impost sobre Vehicles de Tracció Mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52fd2e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "4. Ordenança fiscal reguladora de l&#039;Impost sobre l&#039;Increment de Valor dels Terrenys de Naturalesa Urbana",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/51c63019-472c-4023-ab60-0a997ecc4f61",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5831,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "924b72af73bc8f4b9a97f20ec13f7f8c379e9d79e3383a2e92aaacaa65c37ffa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52fd2e.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "4. Ordenança fiscal reguladora de l'Impost sobre l'Increment de Valor dels Terrenys de Naturalesa Urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--840bc2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "5. Ordenança fiscal reguladora de l&#039;Impost sobre Construccions, Instal·lacions i Obres",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/1c99a67c-2d3d-4d1b-9383-19c146195103",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4015,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "5fe525e6062eaf08cad04eab69477b70bce76de6f16b77732e39ea70431fc79d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--840bc2.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "5. Ordenança fiscal reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4987c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "5. Modificació de l&#039;Ordenança fiscal reguladora de l&#039;Impost sobre Construccions, Instal·lacions i Obres",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/49377757-79c4-44e5-827c-1954996685b2",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 578,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "15151b38dbe7c75fe1fae4a0b4a090af37bcd6fea9aa74d6c56d34491d0b82cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4987c.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "5. Modificació de l'Ordenança fiscal reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f0779",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "5. Modificació Annex Ordenança Fiscal número 5 reguladora de l&#039;Impost sobre Construccions, Instal·lacions i Obres",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/3d6762fb-80b4-4ad8-8cf2-910d4e4a529a",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 900,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "46888784b6cb16f262c6dbc00a6e6ef9703227919a706b6323426d96f47dcdc7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f0779.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "5. Modificació Annex Ordenança Fiscal número 5 reguladora de l'Impost sobre Construccions, Instal·lacions i Obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6caa07",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "6. Ordenança fiscal reguladora de la Taxa per ús privatiu o aprofitament especial de sòl, subsól de les vies públiques",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/4a1e2e88-6a5d-48dc-b0ab-9308a8303309",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1565,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6083d5b4f9cd9cbab695afd552ed7e62ccd762ea8d1ab6efbb404294eec72991",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6caa07.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
+    "detall": "6. Ordenança fiscal reguladora de la Taxa per ús privatiu o aprofitament especial de sòl, subsól de les vies públiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99b861",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "7. Ordenança Fiscal Núm 7 reguladora de LA TAXA PER LA UTILITZACIÓ PRIVATIVA O L’APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL AMB TAULES I CADIRES",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/974e275d-55c9-4081-8cb4-957167939cc3",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1277,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6626e0faed2a19ad1d86e1674255c2df8bd1553343cc8a620f9a2c7b66633c13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99b861.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "detall": "7. Ordenança Fiscal Núm 7 reguladora de LA TAXA PER LA UTILITZACIÓ PRIVATIVA O L’APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL AMB TAULES I CADIRES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7ca44f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "8. Ordenança fiscal reguladora de la Taxa per a la instal·lació de parades, barraques i casetes de venda",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/92c2a32e-e1d0-4b2f-b806-7a364f7b9a00",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1566,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "52d8a8a98882fc55506ca41609b3dcb703a78506939b1965e1f51db969bbd4e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7ca44f.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "8"
+     ]
+    },
+    "detall": "8. Ordenança fiscal reguladora de la Taxa per a la instal·lació de parades, barraques i casetes de venda"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--789dbd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "9. Ordenança fiscal reguladora taxa per a la prestació de serveis en cementiris locals",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/dce44d98-b5fc-47d9-8788-ef2761f7c037",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1452,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4db92cecd2a00c13a32e88d78108a3d329f58d92dce88c769fbc09cdef29ea0b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--789dbd.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
+    "detall": "9. Ordenança fiscal reguladora taxa per a la prestació de serveis en cementiris locals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c53aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "10. Ordenança fiscal reguladora de la Taxa pel subministrament d&#039;aigua",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/7e57a6e5-9f18-46b0-9c9d-13b552f3054f",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2390,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3eb7fb0255ad215ee731e86f0102f5a334e24a77ac07999be692e6ece6290de3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c53aa.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "10"
+     ]
+    },
+    "detall": "10. Ordenança fiscal reguladora de la Taxa pel subministrament d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8ebd8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "11. Ordenança Fiscal reguladora de la Taxa per la prestació de serveis urbanístics",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/7c111781-c316-438f-999b-00792a10eb2f",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2225,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "346df54f5481172aa4ea19d405888ca766953ca135c1ca4f3f50cc072acab2f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8ebd8.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
+    "detall": "11. Ordenança Fiscal reguladora de la Taxa per la prestació de serveis urbanístics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1f19c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "12. Ordenança Fiscal Núm 12 reguladora Taxes per Llicències de Clavegueram",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/9e1bfb7c-96d3-4431-9c13-e3f7cd22b3b9",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1221,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b1640e43435fcfff4937de7e91b6a20a10111db591b54f84962dc09a4052ea01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1f19c.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "12"
+     ]
+    },
+    "detall": "12. Ordenança Fiscal Núm 12 reguladora Taxes per Llicències de Clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8efb69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "13. Ordenança fiscal reguladora de la taxa per la prestació del servei de recollida i tractament de residus",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/a210479e-869e-4279-9faa-11c97d320b77",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2015,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e7cdbe95820783360875490614282bdb06573937cdd35b77dca4113ff4ec45d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8efb69.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "detall": "13. Ordenança fiscal reguladora de la taxa per la prestació del servei de recollida i tractament de residus"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad70f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "14. Ordenança Fiscal Núm 14 reguladora Taxa per la Llicència d&#039;autotaxi i altres vehicles de lloguer",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/eadc6a1f-7a68-41a0-905a-bc132c742a76",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 937,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "914bbf9ab12590ac2f04b4df0188a6071c8ac114b4a0e8f99a175b29f884cec0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad70f3.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "14"
+     ]
+    },
+    "detall": "14. Ordenança Fiscal Núm 14 reguladora Taxa per la Llicència d'autotaxi i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d45caf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "15. Ordenança Fiscal Núm 15 reguladora Taxa per les entrades de vehicles a través de les voreres",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/de754905-a762-4894-a77e-64c0cd686121",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2206,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "262fbdd500547fd18a6995f400e99b3502a495bcee88e82638c4a9e1062c6da1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d45caf.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "15"
+     ]
+    },
+    "detall": "15. Ordenança Fiscal Núm 15 reguladora Taxa per les entrades de vehicles a través de les voreres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b101db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "17. Ordenança Fiscal Núm 17 reguladora de les taxes per la tramitació i l&#039;atorgament de la llicència de les activitats ambiental",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/827da4d3-b299-4bcd-abde-c1c8dc9cec69",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1053,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f87811bb495fbbc417b82ebccf47f70bf516abd9bc7051d5226ea9b028c979fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b101db.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "17"
+     ]
+    },
+    "detall": "17. Ordenança Fiscal Núm 17 reguladora de les taxes per la tramitació i l'atorgament de la llicència de les activitats ambiental"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--581500",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "16. Ordenança Fiscal Núm 16 reguladora Contribucions Especials",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/ac5a9be9-06bd-4cba-9617-b08a8a2a965b",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3708,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "fd5093c1e4483fc2fda378cd9790a09b084b2df808c64d1edaeb7eea8f03f49b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--581500.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "16"
+     ]
+    },
+    "detall": "16. Ordenança Fiscal Núm 16 reguladora Contribucions Especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a8e66",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "18. Ordenança Fiscal Núm 19 reguladora de la taxa per la prestació dels servei de ràdio municipal",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/a194952d-c9ea-4431-887c-aed90c974a42",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/79170715-5761-4814-a5db-4827693adb94/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 684,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e079f2fa9c6ebc84e784c32c91c85196d40caede4f280f94d32c32cc0fa37f07",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a8e66.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "detall": "18. Ordenança Fiscal Núm 19 reguladora de la taxa per la prestació dels servei de ràdio municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba1cd0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "2. Ordenança Municipal reguladora de les bases que han de regir la concessió d&#039;ajuts econòmics per a la rehabilitació de façanes",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/447c4eb5-0980-4651-848d-9d87ba1df4d3",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2361,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "3399a4666e755f06129bca4d7aa5550dc266dc7ec8a1d9491755f3994072ce4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba1cd0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--14e7e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "3. Ordenança municipal reguladora de les bases que han de regir la concessió d&#039;ajuts d&#039;urgència social",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/ffa6911d-93e7-48a9-b8f7-ba25d2231423",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f83524",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3466,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "014ecdb23ca4d64331c8bf98185f7e6c8f8fcd3f231753957294cdd3801fa22e",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f83524)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--423b4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "1. Ordenança Municpal del Civisme i la convivència de Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/4abc9c70-78ef-48fd-91ea-43631acbc9b7",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 13021,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "e2543997d1a06380c2bfb02b25c32a2ba124430e1893ff252235d91dc08cd09e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--423b4c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4fcf4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "5. Ordenança Municipal d&#039;obertura d&#039;establiments i control d&#039;activitats classificades",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/f2f57ac4-c3cd-47dc-bf49-d621b4899dae",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7713,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "0b06fda87da24ed320655b391b8994ecaf903bc06fc3f35fa219fbb24bb1df42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4fcf4c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2b5bb2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "6. Ordenança Municipal per a la prevenció i control dels mosquits i mosquit tigre",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/6acc12c5-565c-4216-b619-338b6e0d5d89",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3399,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "c00fbb1697039cfcb385ee8b56714bc2841a94abd7e37af4eb2778141ddad720",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2b5bb2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a85ece",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "7. Ordenança Municipal en front a la plaga del Morrut Roig de les palmeres",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/4b96cd80-34df-4bc9-975e-4a30dbe94526",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1961,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3bba528a33a5ad210e686c1fb83ed80040e1bd2faef998f292fe30bd0a2bf553",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a85ece.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a014f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "8. Ordenança Municipal per a la instal·lació i funcionament d&#039;instal·lacions de radiocomunicació",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/1c567402-4d3f-47b0-be06-6328f0452221",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3193,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "344bdb5fa85e557a103be734f95118c964e61a6b1fb0b669584762efe9eb4980",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a014f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dd586d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "9. Ordenança Municipal reguladora de les obres i actuacions urbanístiques subjectes al règim de comunicació prèvia al municipi de Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/78278c07-ecf6-43e4-bbd9-9d3980419f31",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--515dc2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6304,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "7430eeedd9af67d62d01cd27869d7d76f8cae0dd0d8e6c1611155e37de7e82e1",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--515dc2)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf4fb1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "Ordenança municipal reguladora de les tanques en sòl urbà consolidat",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/ee0d75a2-4a1e-4d40-a70c-b5bd1952e0ae",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2721,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "720b33d3a44897ebea504e2c4e575cad4155103ae14d33d84f3572eda7d191e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf4fb1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c06072",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "4. Ordenança Municipal núm 4 reguladora de la venda no sedentària en mercats de marxants del municipi de Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/5db3fe2a-d520-44c7-929d-5bde6950598a",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cc9092ef-85a6-4028-b86e-4ec2584729f8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 13627,
+   "pagines": 33,
+   "extraccio": "mixt",
+   "sha256": "4b3ce08af92b049170ddc3e0f40a29b2f47ab9a04e9fe4e1cb53bfa739a78f8c",
+   "format": "pdf",
+   "avisos": "6 de 33 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c06072.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f9c007",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "1. Reglament núm 1 regulador del servei municipal d&#039;abastament d&#039;aigua potable",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/ccaf191b-79b3-4dfd-911f-60adde0324f8",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9c782735-f34c-42e5-b689-6d84c79129a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7059,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "d0691b33ddeb28f30512ae34ba2edf2f54faf96e5ceda297ac92c1dbc1ed6b33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f9c007.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--580a0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "2. Reglament núm 2 regulador de l&#039;Administració electrònica",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/b6abdfee-81ca-4468-98be-36cff3d46dee",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9c782735-f34c-42e5-b689-6d84c79129a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2663,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1839a250bfc18f33551b46fa27efc202c7766bee4e856393772c5ad585d4c731",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--580a0b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8dcbb5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "4. Reglament núm 4 regulador de funcionament del registre municipal d&#039;associacions veïnals de Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/354da4e1-a4b8-400f-b904-46989e89c622",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9c782735-f34c-42e5-b689-6d84c79129a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2652,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ea9d601e1c0ffb4446263f2f98d49ae6fc0c32517755e50c4fcaebce6bdcedc0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8dcbb5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45feac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "3. Reglament núm 3 regulador de la Biblioteca Municipal Ernest Lluch",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/f275c87c-1fcb-4ea2-bb66-208d4a7c1d77",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9c782735-f34c-42e5-b689-6d84c79129a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7874,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "4627f22b90a0b46622a2870043992edab8398d46b2f39483c151eaa2f5d51101",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45feac.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9bad97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "5. Reglament núm 5 regulador de règim d&#039;ús i autoritzacions dels horts municipals i socials a Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/11bdbde6-9f7a-4a1e-a8d4-be1c04870467",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9c782735-f34c-42e5-b689-6d84c79129a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3561,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "b397a39741a911d0ae5bee25e77854aee4de285472d110dd0ff592e570d7fcae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9bad97.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c0ff2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "6. Reglament núm 6 regulador de l&#039;ús de les xarxes socials de l&#039;Ajuntament de Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/a94f8c42-42eb-4814-96d3-f1cff5dafc54",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/9c782735-f34c-42e5-b689-6d84c79129a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 941,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5973d62c29fe1b170f336b8bd04265a02c34c25aaf0d706fa3d60f0ec1b610e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c0ff2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a20cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "2. Realització d&#039;activitats formatives en l&#039;àmbit social, cultural, esportiu i de lleure",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/29f6b58f-9a07-4e89-a4be-a062d7bed6df",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9eab72",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 860,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "529a75e5845f905555b720e2f4d1a455825081daa30caee390027d2b1d6a7eb8",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9eab72).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "2. Realització d'activitats formatives en l'àmbit social, cultural, esportiu i de lleure"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--497a54",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "1. Prestació del servei municipal de podologia",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/bfc57bd5-0471-48bf-a0ef-bc1c600fbcd9",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 894,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "df91c4c0d127e0a9a83883e7680d05dec791f739de17953430d07b568603c3f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--497a54.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "1. Prestació del servei municipal de podologia"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9549ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "3. Realització per la prestació del servei de sardinada popular amb motiu de la Festa Major",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/a2dcea64-3563-4a56-873a-58dc21d9e906",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 604,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a5263d16a133cdfac80616bb685c3b6c8b96f345c01d9375f7a510ade183d5d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9549ca.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "3. Realització per la prestació del servei de sardinada popular amb motiu de la Festa Major"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fea93",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "4. La Banyerenca Run",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/e4b01795-02b6-4265-843b-78419c16c68f",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 366,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ff2c03c9715cbd3d3386c71d5d00181ca62afbb0fd5b9e931fcc32bc0a0afecf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fea93.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "4. La Banyerenca Run"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b72634",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "5. Venda de llibres i altres publicacions municipals",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/a5f3a7bb-03d1-4ad2-92b9-280f963b5805",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 708,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b6639ff4e371c16204992b057930562e79b612c71f444f082fe890aa593a6d13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b72634.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "5. Venda de llibres i altres publicacions municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7623a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "6. Serveis de bar i piscina municipal 2021",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/3f25a12d-a645-4a6e-8dbe-11645222e1b4",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1022,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e841b499102cb57b7a81123180ed08a18776e6166b407294612704573377fe54",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7623a6.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "6"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "6. Serveis de bar i piscina municipal 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25b04f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "Anunci derogació normes regaluadores dels preus públics pels serveis de bar i piscina municipal_BOPT",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/09cf459c-29b5-46dd-bee0-7bede8c5a2dc",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 157,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1f3607c0384f864414b4c471c27ad0f7fa84a2e9ba88e02a7b17d3e45f0bc432",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25b04f.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "fase": "derogacio",
+    "detall": "Anunci derogació normes regaluadores dels preus públics pels serveis de bar i piscina municipal_BOPT"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--014d2d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "Anunci BOPT 10.4.2026 Aprovació Preu Públic llibres privilegi i castell",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/bbfcbe87-e967-4b41-9b4d-40117094821c",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fa299",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 758,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "184af559b56737ec4102329714b5272cc92a71f6446756c5bc25ce446251541b",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fa299).",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "detall": "Anunci BOPT 10.4.2026 Aprovació Preu Públic llibres privilegi i castell"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e171d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "Anunci BOPT 4.6.2026 Preu Públic",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/5c3de019-989d-4038-b5f3-d5d3ed48e444",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 350,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ad6ac171873ed957c9c3922d58109069eb2ed4511df66d7d7e1e742b6d380b74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e171d.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "detall": "Anunci BOPT 4.6.2026 Preu Públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e601a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43020",
+   "titol": "Publicació anunci BOPT 3-7-2024 modificació preu públic sardinada Festa major",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/7184161f-eacb-4259-b2d2-92197994f5c5",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/cb131ff8-18c2-4fcd-b080-366d9b83e714/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 666,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "880db2b6e0f5f56d10f11959567c2f945235fb8e0ffe0f1cca587b0018a6ded6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e601a7.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2024,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Publicació anunci BOPT 3-7-2024 modificació preu públic sardinada Festa major"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee8bad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "Anunci normativa interna d&#039;ús dels sistemes de la informació",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/ff910447-c064-4ed1-839a-eb02a8c73bf8",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/3e9b3a43-4442-4b1c-8c76-8ac8c1610e6d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3116,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ac85e10423f0fdbce515db42f2136438acc21e16542b780c2ccb1194dade98be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee8bad.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--46016f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "Anunci BOPT 31.7.2026 Aprovació nova política seguretat i informació",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/93f9e020-45da-4f8d-bd6a-bd7fd1147973",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/48426000-b779-46a9-a80f-b3fddf51df01/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6028,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "0994a35ccd276a621205381bd46e01d1cff690e0144971f0ae132b498ae02589",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--46016f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21f811",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "Plànols DUPROCIM Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/5750dbf0-036c-49c8-b20a-ec95ab4dd812",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/60c901e5-116d-4c08-8c1f-5d6918b0d296/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 49,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "a75f1ed65223f161def3b684e503c1368db9df16c4a5b85af735e147f10bb221",
+   "format": "pdf",
+   "avisos": "Document gran (39 pàgines, plànols o imatges): 38 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21f811.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--762361",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "PLA_DIRECTOR_AIGUA-20240712T100053Z-001",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/84afc0e4-2a68-471a-b954-0ff6f2cafedf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/fb543ff4-f83d-45ee-9ba0-4e7877087efa/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c841ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "Certificat acord Ple-190924 Aprovació inicial pla director de l&#039;aigua",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/7c41e1f4-dfa2-416f-96df-77ddcf8529d7",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/fb543ff4-f83d-45ee-9ba0-4e7877087efa/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1376,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a047648b8b9f9d693ae2a666e162b0e2bf199dc45a7711b5296a60887a2fe9bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c841ba.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8d6846",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "DUPROCIM Banyeres del Penedès",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/835f407c-7e05-41b2-a24e-4dfd0f3e89f2",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/60c901e5-116d-4c08-8c1f-5d6918b0d296/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 44019,
+   "pagines": 175,
+   "extraccio": "text-natiu",
+   "sha256": "b80ed889f8fcd610b34cd447872fe094d0cf6b3f5eccfcf7f48a8c361b60831c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8d6846.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21fc97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "Anunci BOPT_111224 Aprovació definitiva PDA",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/698d416a-2c56-4463-abe1-8991ce9c002e",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c8095a",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 248,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "63d80bb82aa23b7d090ce4c4d5e8ec8a3b74cb255cdeba72a0c192c241230772",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c8095a)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--773c95",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "Normes internes d&#039;ús Espai Jove i calendari",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/023cf774-6b91-4b45-9216-08d706cd2cf3",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/0cf12f04-70c6-4aa6-ba50-8f1d2e5050a4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1277,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f169faeae1f510e19f49d11cf6c6d44be903fe7ae6aa990c365393a185bc828b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--773c95.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--30c8a1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43020",
+   "titol": "2019",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/fded53ff-48a7-4ca6-96bf-12b704db8674",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/d6e4c665-0881-40b2-8cd9-516a2c9a6bf4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 252,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "917261b2db95a6dd015d48349d0334b668e4f79030a274da9745cc7505f904df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--30c8a1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b87bfa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43020",
+   "titol": "PlaDirectorAbastament_Banyeres",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/f0044645-bc96-4ea0-b70f-09fd7a5e53ce",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/fb543ff4-f83d-45ee-9ba0-4e7877087efa/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 49600,
+   "pagines": 166,
+   "extraccio": "mixt",
+   "sha256": "c067a9e996fd083327e43ddb9696c3dd0a711ac9aacfb2cb9fdc152a3124fd0b",
+   "format": "pdf",
+   "avisos": "1 de 166 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b87bfa.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a9aa07",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43020",
+   "titol": "2015",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/e89bec5e-d33f-40a4-9d52-47740dad7290",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/d6e4c665-0881-40b2-8cd9-516a2c9a6bf4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 300,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6aef1a14e948f367c4e14567550478567a284bb06b9a3c0429338767892ed01d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a9aa07.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--7f7413",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43020",
+   "titol": "2016",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/050d8654-0bb1-49cc-b22c-86e567e19961",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/d6e4c665-0881-40b2-8cd9-516a2c9a6bf4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2779,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "01bbbb49ad31fc8ae12a58b14a87dd866f59adab2cbbf30f69fd88b77587e237",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7f7413.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--087a1c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43020",
+   "titol": "2014",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/b075a825-7462-43b5-b897-8fcb12799cdd",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/d6e4c665-0881-40b2-8cd9-516a2c9a6bf4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2720,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bf01ce953960d7f98e41b4661b550b5b5aa007a73dc051d42831668d49c3df65",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--087a1c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--dc3fc2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43020",
+   "titol": "2012",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/1fed66b8-d8a0-425f-b57a-8f32528bd270",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/d6e4c665-0881-40b2-8cd9-516a2c9a6bf4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2872,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c3eeceb0e46b0d092edf8e43e38d97ff47a7f3a3d36048ba181a4691bcaf2d9c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dc3fc2.md"
   }
  ],
- "pendents": 1427,
+ "pendents": 1368,
  "avisos": [
-  "banyeres-del-penedes: 1427 dels 1487 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "banyeres-del-penedes: 1367 dels 1427 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
