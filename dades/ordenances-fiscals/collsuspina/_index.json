@@ -1,0 +1,544 @@
+{
+ "municipi": {
+  "ine": "08070",
+  "nom": "Collsuspina",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "https://www.collsuspina.cat",
+  "slug_portal": "collsuspina"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/collsuspina/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 245,
+  "publicacions": 8,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-27155f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per drets d'examen processos selectius (BOPB 0)",
+   "data": "2024-10-15",
+   "url": "http://bop.diba.cat/anunci/3682911",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3682911",
+   "fitxer": "documents/OF-2024-27155f.md",
+   "pagines": 1,
+   "paraules": 307,
+   "sha256": "1e70cef08084c3e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18232275",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa per drets d'examen processos selectius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-afc647",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 6 sobre taxes, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 8, taxa per la prestació del servei pel subministrament d¿aigua (BOPB 0)",
+   "data": "2024-10-29",
+   "url": "http://bop.diba.cat/anunci/3690492",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3690492",
+   "fitxer": "documents/OF-2024-afc647.md",
+   "pagines": 2,
+   "paraules": 733,
+   "sha256": "f7ccd08467b177c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18232275",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-AUTOTAXI": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17",
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 6 sobre taxes, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 8, taxa per la prestació del servei pel subministrament d¿aigua",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-81e2ea",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, taxa per drets d'examen per a les proves d'accés a les places convocades per l'Ajuntament (BOPB 0)",
+   "data": "2024-12-12",
+   "url": "http://bop.diba.cat/anunci/3706225",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3706225",
+   "fitxer": "documents/OF-2024-81e2ea.md",
+   "pagines": 2,
+   "paraules": 772,
+   "sha256": "f4f212bc19de86a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18232275",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per drets d'examen per a les proves d'accés a les places convocades per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-40a884",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 6 sobre taxes / Inclou derogació de 3 ordenances fiscals (BOPB 0)",
+   "data": "2024-12-17",
+   "url": "http://bop.diba.cat/anunci/3710562",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3710562",
+   "fitxer": "documents/OF-2024-40a884.md",
+   "pagines": 98,
+   "paraules": 61799,
+   "sha256": "fe067dedc9a5eccd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (98 pàgines). S'ha transcrit el que fa referència a Collsuspina (pàg. 1–98); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–98",
+   "pagines_text": 98,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18232275",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "21"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-AUTOTAXI": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17",
+      "18",
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 6 sobre taxes / Inclou derogació de 3 ordenances fiscals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c82fec",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-27",
+   "url": "http://bop.diba.cat/anunci/3839860",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3839860",
+   "fitxer": "documents/OF-2025-c82fec.md",
+   "pagines": 1,
+   "paraules": 505,
+   "sha256": "26960491e259b4b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498775",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-65a0d1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 3 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-15",
+   "url": "http://bop.diba.cat/anunci/3872060",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872060",
+   "fitxer": null,
+   "pagines": 79,
+   "paraules": 43176,
+   "sha256": "cfe6a9ffa9ad7744",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (79 pàgines). S'ha transcrit el que fa referència a Collsuspina (pàg. 1–79); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–79",
+   "pagines_text": 79,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498775",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "3 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0a0428",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-10-19",
+   "url": "http://bop.diba.cat/anunci/4001749",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4001749",
+   "fitxer": "documents/OF-2026-0a0428.md",
+   "pagines": 2,
+   "paraules": 465,
+   "sha256": "e0d131017d2d64c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22345964",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "12t"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-610743",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-12-07",
+   "url": "http://bop.diba.cat/anunci/4024137",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4024137",
+   "fitxer": "documents/OF-2026-610743.md",
+   "pagines": 60,
+   "paraules": 29685,
+   "sha256": "d2f5e5b31cd69342",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (60 pàgines). S'ha transcrit el que fa referència a Collsuspina (pàg. 1–60); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–60",
+   "pagines_text": 60,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22345964",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "12",
+      "12t"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
