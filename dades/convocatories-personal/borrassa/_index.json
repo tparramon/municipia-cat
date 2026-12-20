@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "17026",
+  "nom": "Borrassà",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.borrassa.cat",
+  "slug_portal": "borrassa"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convocatories-personal"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+  "portal": "https://seu-e.cat/ca/web/borrassa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CP-2025-2b260e",
+   "titol": "1 plaça de Secretari classe tercera",
+   "data": "2025-10-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2022-c072e9",
+   "titol": "Places de Personal de la brigada municipal",
+   "data": "2022-08-24",
+   "url": "https://www.borrassa.cat/ca/noticies/1597-termini-per-presentar-curriculums-per-cobrir-.html",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2021-4cce95",
+   "titol": "1 plaça de Peó Brigada",
+   "data": "2021-04-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102955.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102955.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102955.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

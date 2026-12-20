@@ -1,0 +1,348 @@
+{
+ "municipi": {
+  "ine": "17198",
+  "nom": "Torroella de Fluvià",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.torroelladefluvia.cat",
+  "slug_portal": "torroelladefluvia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/torroelladefluvia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 8,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-aa9974",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per recollida, tractament i eliminació d'escombraries (BOPG 217)",
+   "data": "2024-11-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709824.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709824.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709824.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per recollida, tractament i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 217
+    }
+   }
+  },
+  {
+   "id": "OF-2024-edcab4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa per recollida, tractament i eliminació d'escombraries (BOPG 249)",
+   "data": "2024-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011718.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011718.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011718.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per recollida, tractament i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dc214d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 4, Impost sobre l'Increment del Valor dels Terrenys de Naturalesa Urbana (BOPG 13)",
+   "data": "2025-01-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/13/2025130229.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/13/2025130229.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/13/2025130229.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 4, Impost sobre l'Increment del Valor dels Terrenys de Naturalesa Urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 13
+    }
+   }
+  },
+  {
+   "id": "OF-2025-36bdce",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 4, Impost sobre l'Increment del Valor dels Terrenys de Naturalesa Urbana (BOPG 32)",
+   "data": "2025-02-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201147.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201147.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201147.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, Impost sobre l'Increment del Valor dels Terrenys de Naturalesa Urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 32
+    }
+   }
+  },
+  {
+   "id": "OF-2025-eba96e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 4, Impost sobre l'Increment del Valor dels Terrenys de Naturalesa Urbana (BOPG 72)",
+   "data": "2025-04-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/72/20257203129.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/72/20257203129.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/72/20257203129.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, Impost sobre l'Increment del Valor dels Terrenys de Naturalesa Urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 72
+    }
+   }
+  },
+  {
+   "id": "OF-2025-16fd79",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 1 ordenança fiscal sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 7, preu públic per ocupació del subsol, sòl i volada de la via pública (BOPG 185)",
+   "data": "2025-09-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508569.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508569.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/185/202518508569.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 7, preu públic per ocupació del subsol, sòl i volada de la via pública",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 185
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8d8b97",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 1 ordenança fiscal sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 7, preu públic per ocupació del subsol, sòl i volada de la via pública (BOPG 225)",
+   "data": "2025-11-25",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/225/2025225010529.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/225/2025225010529.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/225/2025225010529.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 7, preu públic per ocupació del subsol, sòl i volada de la via pública",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 225
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8c60f4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 7, taxa per ocupació especial del domini públic local a favor d'empreses explotadores de serveis de subministrament d'interès general (BOPG 202)",
+   "data": "2026-10-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208797.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208797.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208797.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per ocupació especial del domini públic local a favor d'empreses explotadores de serveis de subministrament d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 202
+    }
+   }
+  }
+ ]
+}

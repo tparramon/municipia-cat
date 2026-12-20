@@ -1,0 +1,386 @@
+{
+ "municipi": {
+  "ine": "25009",
+  "nom": "Albi",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.albi.cat",
+  "slug_portal": "albi"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/albi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 52,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-c8cdb0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 5 sobre taxes (BOPL 210)",
+   "data": "2024-10-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/210/202421008796.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/210/202421008796.pdf",
+   "fitxer": "documents/OF-2024-c8cdb0.md",
+   "pagines": 1,
+   "paraules": 236,
+   "sha256": "58961804679352a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18339461",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2024-14e856",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 5 sobre taxes (BOPL 242)",
+   "data": "2024-12-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/242/2024242010444.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/242/2024242010444.pdf",
+   "fitxer": "documents/OF-2024-14e856.md",
+   "pagines": 40,
+   "paraules": 18124,
+   "sha256": "690cc657675f3ad2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 40,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18339461",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
+  },
+  {
+   "id": "OF-2025-72d4d5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 30, taxa del servei de celebració de matrimoni civil (BOPL 189)",
+   "data": "2025-10-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/189/202518907967.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/189/202518907967.pdf",
+   "fitxer": "documents/OF-2025-72d4d5.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "d06a6b805e4394b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20375271",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "30"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 30, taxa del servei de celebració de matrimoni civil",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 189
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a83998",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPL 190)",
+   "data": "2025-10-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/190/202519007979.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/190/202519007979.pdf",
+   "fitxer": "documents/OF-2025-a83998.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "1836486a371843ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20375271",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 190
+    }
+   }
+  },
+  {
+   "id": "OF-2025-df58e7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 30, taxa del servei de celebració de matrimoni civil (BOPL 228)",
+   "data": "2025-11-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/228/202522809804.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/228/202522809804.pdf",
+   "fitxer": "documents/OF-2025-df58e7.md",
+   "pagines": 3,
+   "paraules": 1063,
+   "sha256": "0bf0767787f317d7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20375271",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "30"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 30, taxa del servei de celebració de matrimoni civil",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 228
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bf041f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPL 228)",
+   "data": "2025-11-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/228/202522809809.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/228/202522809809.pdf",
+   "fitxer": "documents/OF-2025-bf041f.md",
+   "pagines": 5,
+   "paraules": 1419,
+   "sha256": "86beed1dc1268b68",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20375271",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 228
+    }
+   }
+  },
+  {
+   "id": "OF-2026-32c2c4",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 7, taxa per la recollida d'escombraries (BOPL 213)",
+   "data": "2026-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/213/202621309190.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/213/202621309190.pdf",
+   "fitxer": "documents/OF-2026-32c2c4.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "cff130900b54041a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453094",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
+  }
+ ]
+}

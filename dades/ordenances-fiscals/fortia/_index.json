@@ -1,0 +1,176 @@
+{
+ "municipi": {
+  "ine": "17074",
+  "nom": "Fortià",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.fortia.cat",
+  "slug_portal": "fortia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/fortia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 0,
+  "publicacions": 4,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e76131",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes (BOPG 217)",
+   "data": "2024-11-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709897.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709897.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/217/202421709897.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 217
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ac9140",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Impost sobre construccions, instal·lacions i obres i taxa per la recollida domiciliària d'escombraries (BOPG 249)",
+   "data": "2024-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011750.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011750.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011750.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres i taxa per la recollida domiciliària d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-33740e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa d'usos d'edificis i instal·lacions municipals (BOPG 204)",
+   "data": "2025-10-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/204/202520409539.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/204/202520409539.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/204/202520409539.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa d'usos d'edificis i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 204
+    }
+   }
+  },
+  {
+   "id": "OF-2025-50a398",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa d'usos d'edificis i instal·lacions municipals (BOPG 238)",
+   "data": "2025-12-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/238/2025238011384.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/238/2025238011384.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/238/2025238011384.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa d'usos d'edificis i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 238
+    }
+   }
+  }
+ ]
+}

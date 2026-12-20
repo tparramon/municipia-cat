@@ -1,0 +1,371 @@
+{
+ "municipi": {
+  "ine": "43025",
+  "nom": "Benifallet",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.benifallet.altanet.org",
+  "slug_portal": "benifallet"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/benifallet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 26,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-8b0c7e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12183&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12183&v=i",
+   "fitxer": "documents/OF-2024-8b0c7e.md",
+   "pagines": 6,
+   "paraules": 2129,
+   "sha256": "cc61b5fd4a8e4326",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18684601",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-59f136",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2025-02-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250213&anyp=2025&num=01096&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250213&anyp=2025&num=01096&v=i",
+   "fitxer": "documents/OF-2025-59f136.md",
+   "pagines": 2,
+   "paraules": 543,
+   "sha256": "8276404503f6e801",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18684601",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a18586",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 37, preu públic per la prestació dels serveis i utilització de la pista de pàdel (BOPT 0)",
+   "data": "2025-03-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250331&anyp=2025&num=02683&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250331&anyp=2025&num=02683&v=i",
+   "fitxer": "documents/OF-2025-a18586.md",
+   "pagines": 2,
+   "paraules": 587,
+   "sha256": "689ba06b2fe4cd37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18684601",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 37, preu públic per la prestació dels serveis i utilització de la pista de pàdel",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ce8980",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 12, preu públic pel subministrament d'aigua potable (BOPT 0)",
+   "data": "2025-08-13",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349272",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349272",
+   "fitxer": "documents/OF-2025-ce8980.md",
+   "pagines": 2,
+   "paraules": 769,
+   "sha256": "3e665d631facc402",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18684601",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preu públic pel subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0fdcac",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Preu públic, venda de tiquets per a dinars i/o sopars, dins dels actes de les Festes Majors o altres actes organitzats per l'Ajuntament (BOPT 0)",
+   "data": "2025-08-13",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349275",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349275",
+   "fitxer": "documents/OF-2025-0fdcac.md",
+   "pagines": 3,
+   "paraules": 1084,
+   "sha256": "53330474c1f00d9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18684601",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preu públic, venda de tiquets per a dinars i/o sopars, dins dels actes de les Festes Majors o altres actes organitzats per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4726f4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 37, preu públic per la prestació dels serveis i utilització de la pista de pàdel (BOPT 0)",
+   "data": "2025-08-25",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349586",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349586",
+   "fitxer": "documents/OF-2025-4726f4.md",
+   "pagines": 2,
+   "paraules": 621,
+   "sha256": "4b3c14392301ecd0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18684601",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 37, preu públic per la prestació dels serveis i utilització de la pista de pàdel",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d53816",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 15, preu públic, visites a les Coves de Benifallet (BOPT 0)",
+   "data": "2026-04-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358774",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358774",
+   "fitxer": "documents/OF-2026-d53816.md",
+   "pagines": 3,
+   "paraules": 1015,
+   "sha256": "f7c3e71ba831ef4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21472578",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, preu públic, visites a les Coves de Benifallet",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-140bca",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 32, preu públic, centre de dia (BOPT 0)",
+   "data": "2026-08-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/363108",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/363108",
+   "fitxer": "documents/OF-2026-140bca.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "8b49fe55d462c4c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21472578",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 32, preu públic, centre de dia",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-572607",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 38, preus públics, servei de recàrrega de vehicles elèctrics als punts de recàrrega titularitat de l'ajuntament (BOPT 0)",
+   "data": "2026-09-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/363964",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/363964",
+   "fitxer": "documents/OF-2026-572607.md",
+   "pagines": 5,
+   "paraules": 1625,
+   "sha256": "544a92c8255a983c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21472578",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "38"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 38, preus públics, servei de recàrrega de vehicles elèctrics als punts de recàrrega titularitat de l'ajuntament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

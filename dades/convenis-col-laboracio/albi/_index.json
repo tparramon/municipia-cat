@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25009",
+  "nom": "Albi",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.albi.cat",
+  "slug_portal": "albi"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/albi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 14,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2022-632010",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de l'Albí i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) per a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions. (CE Paratge Albí).",
+   "data": "2022-03-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0917/2022_5_0917_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0917/2022_5_0917_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "3d67c05270ad34ea",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-58aca2",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de l'Albi i l'Institut Català de la Salut (ICS) (Direcció Atenció Primària Lleida).",
+   "data": "2020-02-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1252/2020_5_1252_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1252/2020_5_1252_0.pdf",
+   "fitxer": "documents/CVL-2020-58aca2.md",
+   "pagines": 7,
+   "paraules": 2841,
+   "sha256": "68670a9de95c8c77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
