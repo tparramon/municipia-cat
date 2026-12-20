@@ -1,0 +1,38 @@
+---
+id: "PR-2026-aec6bf"
+tipus: "pressupost"
+municipi: "43142"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 7/25 (BOPT 0)"
+data: "2026-01-19"
+font:
+  url: "https://www.dipta.cat/bopt/web/anunci/355293"
+  pdf: "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/355293"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "230c30391cd698d7"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/19251768"
+---
+
+<!-- pàgina 1 -->
+
+**ANUNCI** 
+
+Expedient: 4314230008-2025-0001235 
+
+El Ple de l’Ajuntament de data 23 de desembre de 2025 ha aprovat inicialment l'expedient de modificació del pressupost 07/2025 de suplement de crèdit. 
+
+L’expedient de referència, s'exposa al públic a la Secretaria de l'Ajuntament, durant el termini de quinze dies hàbils des de la publicació al BOP de Tarragona, durant els quals s'admetran reclamacions davant d'aquesta corporació. 
+
+En el supòsit que no es presentin reclamacions, l'acord inicial esdevindrà definitiu. 
+
+Sarral, a la data de la signatura electrònica 
+
+L’alcalde, 
+
+Jaume Fornés Tardiu 
+
+
+SIGNAT ELECTRÒNICAMENT PER: Jaume Fornés Tardiu - DNI ** (TCAT) el dia 13/01/2026 a les 12:14:20

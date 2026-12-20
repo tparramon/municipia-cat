@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 12,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 76,
+  "pagines": 87,
   "ocr": 1,
-  "pendents": 32
+  "pendents": 30
  },
- "pendents": 32,
+ "pendents": 30,
  "documents": [
   {
    "id": "CVL-2026-a5469e",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-7aaf6d",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament de Palau-saverdera en matèria de videovigilància per part de la policia de la Generalitat-Mossos d'Esquadra.",
+   "data": "2023-02-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0951/2023_5_0951_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0951/2023_5_0951_0.pdf",
+   "fitxer": "documents/CVL-2023-7aaf6d.md",
+   "pagines": 6,
+   "paraules": 2514,
+   "sha256": "8a98c066d571ae88",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-5fdf23",
+   "titol": "Conveni de cooperació educativa per a la realització de pràctiques acadèmiques externes curriculars en entitats col·laboradores entre la Universitat de Girona i l'Ajuntament de Palau-saverdera.",
+   "data": "2022-11-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3413/2022_11_3413_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3413/2022_11_3413_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "f7bd20447310b60a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
