@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 145,
   "pagines": 562,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-9b5094",
@@ -855,7 +857,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://pals.eadministracio.cat/preview-document/ea543a04-ac32-43e5-853e-994a5052810b/ (https://pals.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu1SZGuFIslSYFShxJvd-ufkgSXoaEQbpu9ARyeI8jbp1zg1GJ63WGeBiRe6WEDYD2xBcahb6P1Bdm4H3A-xDMyHdtBIIzh-ErRdZbtLTHYxAKj-OI1KGuwyMJsToL4",
+   "error": "No s'ha pogut llegir https://pals.eadministracio.cat/preview-document/ea543a04-ac32-43e5-853e-994a5052810b/ (https://pals.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnGDC4_67UY6yf_A6YfdS9mA2K3KGd-tfXUAoGUuO-_ucyyNrV7rM0xU6fnd4_mcx2xBcahb6P1Bdm4H3A-xDMznACBkvdInC_52I6tbndmx85AGN2DTpQmBuCXn6iv",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
