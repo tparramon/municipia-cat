@@ -1,0 +1,472 @@
+{
+ "municipi": {
+  "ine": "25227",
+  "nom": "Torre de Cabdella",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://www.torredecapdella.org",
+  "slug_portal": "latorredecabdella"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/latorredecabdella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 49,
+  "publicacions": 11,
+  "publicacions_text": 11,
+  "amb_text": 11
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e8674f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa per aprofitament especial del domini públic local (BOPL 220)",
+   "data": "2024-11-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/220/202422009374.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/220/202422009374.pdf",
+   "fitxer": "documents/OF-2024-e8674f.md",
+   "pagines": 1,
+   "paraules": 176,
+   "sha256": "da5a1d73593d6d32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 220
+    }
+   }
+  },
+  {
+   "id": "OF-2025-30ef52",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa per aprofitament especial del domini públic local (BOPL 26)",
+   "data": "2025-02-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/26/2025260937.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/26/2025260937.pdf",
+   "fitxer": "documents/OF-2025-30ef52.md",
+   "pagines": 15,
+   "paraules": 5866,
+   "sha256": "ce2f1e610427df13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 26
+    }
+   }
+  },
+  {
+   "id": "OF-2025-be7ed5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 25, taxa per la prestació dels serveis funeraris dels cementiris municipals (BOPL 67)",
+   "data": "2025-04-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/67/20256702714.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/67/20256702714.pdf",
+   "fitxer": "documents/OF-2025-be7ed5.md",
+   "pagines": 1,
+   "paraules": 337,
+   "sha256": "429711865ada6349",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 25, taxa per la prestació dels serveis funeraris dels cementiris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 67
+    }
+   }
+  },
+  {
+   "id": "OF-2025-842323",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues (BOPL 67)",
+   "data": "2025-04-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/67/20256702713.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/67/20256702713.pdf",
+   "fitxer": "documents/OF-2025-842323.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "9b2c886196ba6b35",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 67
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7e4290",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 25, taxa per la prestació dels serveis funeraris dels cementiris municipals (BOPL 103)",
+   "data": "2025-06-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/103/202510304409.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/103/202510304409.pdf",
+   "fitxer": "documents/OF-2025-7e4290.md",
+   "pagines": 5,
+   "paraules": 1858,
+   "sha256": "f8dd8f73f799e980",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 25, taxa per la prestació dels serveis funeraris dels cementiris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 103
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d139b1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues (BOPL 103)",
+   "data": "2025-06-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/103/202510304408.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/103/202510304408.pdf",
+   "fitxer": "documents/OF-2025-d139b1.md",
+   "pagines": 6,
+   "paraules": 1812,
+   "sha256": "9d6a3cfda1c707af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 103
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5f46e0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 22, taxa de l'ús de la carpa municipal (BOPL 110)",
+   "data": "2025-06-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/110/202511004762.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/110/202511004762.pdf",
+   "fitxer": "documents/OF-2025-5f46e0.md",
+   "pagines": 1,
+   "paraules": 338,
+   "sha256": "20f60f62fd8bf9fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 22, taxa de l'ús de la carpa municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 110
+    }
+   }
+  },
+  {
+   "id": "OF-2025-af6f7d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per l'aprofitament especial del domini públic local per instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs (BOPL 136)",
+   "data": "2025-07-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/136/202513606113.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/136/202513606113.pdf",
+   "fitxer": "documents/OF-2025-af6f7d.md",
+   "pagines": 12,
+   "paraules": 5317,
+   "sha256": "25b3c3fea4e85380",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'aprofitament especial del domini públic local per instal·lacions de transport d'energia elèctrica, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 136
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8993a4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 22, taxa de l'ús de la carpa municipal (BOPL 149)",
+   "data": "2025-08-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/149/202514906545.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/149/202514906545.pdf",
+   "fitxer": "documents/OF-2025-8993a4.md",
+   "pagines": 5,
+   "paraules": 1305,
+   "sha256": "bc2f0604bc7b68aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407451",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 22, taxa de l'ús de la carpa municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 149
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2b9345",
+   "titol": "Ordenança reguladora de la taxa i condicions d'ús per la utilització de l'espai coworking — Aprovació inicial de modificació (BOPL 161)",
+   "data": "2026-08-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/161/202616107124.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/161/202616107124.pdf",
+   "fitxer": "documents/OF-2026-2b9345.md",
+   "pagines": 1,
+   "paraules": 365,
+   "sha256": "7ec27630890d1296",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22127116",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 161
+    }
+   }
+  },
+  {
+   "id": "OF-2026-39f076",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 22, taxa per l'ús de la carpa de l'Ajuntament (BOPL 198)",
+   "data": "2026-10-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/198/202619808480.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/198/202619808480.pdf",
+   "fitxer": "documents/OF-2026-39f076.md",
+   "pagines": 1,
+   "paraules": 351,
+   "sha256": "0b3e51df6651bab4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22337921",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per l'ús de la carpa de l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 198
+    }
+   }
+  }
+ ]
+}
