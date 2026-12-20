@@ -1,0 +1,49 @@
+{
+ "municipi": {
+  "ine": "08047",
+  "nom": "Cardona",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.cardona.cat",
+  "slug_portal": "cardona"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/cardona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "ET-1999-aae947",
+   "titol": "Estatuts de l'Institut Municipal de Promoció Econòmica de Cardona",
+   "data": "1999-04-02",
+   "url": "https://cido.diba.cat/normativa_local/4826",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
