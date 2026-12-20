@@ -1,0 +1,371 @@
+{
+ "municipi": {
+  "ine": "08905",
+  "nom": "Palma de Cervelló",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://www.lapalmadecervello.cat",
+  "slug_portal": "lapalmadecervello"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lapalmadecervello/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 173,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-2c5feb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3689263",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689263",
+   "fitxer": "documents/OF-2024-2c5feb.md",
+   "pagines": 112,
+   "paraules": 2646,
+   "sha256": "7eb5ea4127432007",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (112 pàgines). S'ha transcrit el que fa referència a Palma de Cervelló (pàg. 1–2, 101–104); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 101–104",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350085",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-GRUA",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "8"
+     ],
+     "TX-OVP-MATERIALS": [
+      "7"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ],
+     "TX-ANIMALS": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2ad70b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715639",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715639",
+   "fitxer": "documents/OF-2024-2ad70b.md",
+   "pagines": 109,
+   "paraules": 47147,
+   "sha256": "b0f7bd66b07357ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (109 pàgines). S'ha transcrit el que fa referència a Palma de Cervelló (pàg. 1–109); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–109",
+   "pagines_text": 109,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18350085",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-OVP-MATERIALS",
+     "TX-GRUA",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "9"
+     ],
+     "TX-OVP-MATERIALS": [
+      "7"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ],
+     "TX-ANIMALS": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-018159",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2025-10-17",
+   "url": "http://bop.diba.cat/anunci/3832870",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3832870",
+   "fitxer": "documents/OF-2025-018159.md",
+   "pagines": 38,
+   "paraules": 2710,
+   "sha256": "7b9f96368ff4d32e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (38 pàgines). S'ha transcrit el que fa referència a Palma de Cervelló (pàg. 1–2, 33–34, 36–37); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 33–34, 36–37",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20447457",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "9"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d763b0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 2 sobre taxes (BOPB 0)",
+   "data": "2025-12-09",
+   "url": "http://bop.diba.cat/anunci/3868284",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3868284",
+   "fitxer": "documents/OF-2025-d763b0.md",
+   "pagines": 36,
+   "paraules": 2887,
+   "sha256": "3dcbab57ef68a528",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (36 pàgines). S'ha transcrit el que fa referència a Palma de Cervelló (pàg. 1, 31–35); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 31–35",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20447457",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-de5387",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, impost sobre els béns immobles i OF núm. 13, taxa per la prestació de serveis esportius i lloguer d'espais (BOPB 0)",
+   "data": "2026-01-28",
+   "url": "http://bop.diba.cat/anunci/3889021",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3889021",
+   "fitxer": "documents/OF-2026-de5387.md",
+   "pagines": 23,
+   "paraules": 8835,
+   "sha256": "b52c9a7aa20d28aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20447457",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre els béns immobles i OF núm. 13, taxa per la prestació de serveis esportius i lloguer d'espais",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3c2a72",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, impost sobre els béns immobles i OF núm. 13, taxa per la prestació de serveis esportius i lloguer d'espais (BOPB 0)",
+   "data": "2026-03-27",
+   "url": "http://bop.diba.cat/anunci/3913141",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3913141",
+   "fitxer": "documents/OF-2026-3c2a72.md",
+   "pagines": 23,
+   "paraules": 9041,
+   "sha256": "e401486620ed84ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20447457",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre els béns immobles i OF núm. 13, taxa per la prestació de serveis esportius i lloguer d'espais",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
