@@ -12,7 +12,13 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/aguilardesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/aguilardesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "002",
+   "nom": "AGUILAR DE SEGARRA",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2022
+  }
  },
  "revisat": "2026-12-20",
  "resum": {
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 37,
-  "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "pagines": 63,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
@@ -270,6 +276,80 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-5887e4",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-5887e4.md",
+   "pagines": 15,
+   "paraules": 6605,
+   "sha256": "5887e42cafe3fa5a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "002",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2022
+   }
+  },
+  {
+   "id": "OF-ORGT-2022-75b4f5",
+   "titol": "Taxa per aprofitaments especials — Ordenances fiscals 2022",
+   "data": "2022-01-01",
+   "any": 2022,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2022-75b4f5.md",
+   "pagines": 11,
+   "paraules": 3698,
+   "sha256": "75b4f56665527924",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "002",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2022
    }
   }
  ]

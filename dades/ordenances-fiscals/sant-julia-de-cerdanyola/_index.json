@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "311",
+   "nom": "SANT JULIÀ DE CERDANYOLA",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2025,
    2027
   ],
-  "pagines": 65,
-  "publicacions": 6,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "pagines": 75,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2024,
@@ -55,9 +61,9 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "TX-AIGUA": [
@@ -271,9 +277,9 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
      "TX-EQUIPAMENTS": [
@@ -288,6 +294,43 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-c35983",
+   "titol": "Impost sobre béns immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-c35983.md",
+   "pagines": 10,
+   "paraules": 3797,
+   "sha256": "c3598313ec8ed0e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "311",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026
    }
   }
  ]

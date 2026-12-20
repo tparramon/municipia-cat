@@ -1,0 +1,534 @@
+{
+ "municipi": {
+  "ine": "43123",
+  "nom": "Reus",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://www.reus.cat",
+  "slug_portal": "reus"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/reus/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 183,
+  "publicacions": 11,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-4d6630",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2024-10-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241021&anyp=2024&num=09402&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241021&anyp=2024&num=09402&v=i",
+   "fitxer": "documents/OF-2024-4d6630.md",
+   "pagines": 2,
+   "paraules": 535,
+   "sha256": "d2d2d9e2e0d7f55e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18278581",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c068ca",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2024-12-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=12052&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=12052&v=i",
+   "fitxer": null,
+   "pagines": 66,
+   "paraules": 8307,
+   "sha256": "e0f285aa4e2d9acb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 66 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 66,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18278581",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5c4204",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de les entrades als espectacles de la Fira del Circ Trapezi (BOPT 0)",
+   "data": "2025-04-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345130",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345130",
+   "fitxer": "documents/OF-2025-5c4204.md",
+   "pagines": 4,
+   "paraules": 1042,
+   "sha256": "1539043d06c982c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18278581",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de les entrades als espectacles de la Fira del Circ Trapezi",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fc580f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics del CFA Marta Mata, curs escolar 2025-2026 (BOPT 0)",
+   "data": "2025-06-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347346",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347346",
+   "fitxer": "documents/OF-2025-fc580f.md",
+   "pagines": 7,
+   "paraules": 2602,
+   "sha256": "517da19b7a815452",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18278581",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics del CFA Marta Mata, curs escolar 2025-2026",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-536138",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 13 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2025-10-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352078",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352078",
+   "fitxer": "documents/OF-2025-536138.md",
+   "pagines": 2,
+   "paraules": 818,
+   "sha256": "d9a5fd6b5360d8bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507760",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "27"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "17"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "21"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 13 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1d9236",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354352",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354352",
+   "fitxer": "documents/OF-2025-1d9236.md",
+   "pagines": 3,
+   "paraules": 1209,
+   "sha256": "15ba70cb96007dfc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507760",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4010f6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2025-12-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354834",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354834",
+   "fitxer": null,
+   "pagines": 92,
+   "paraules": 35978,
+   "sha256": "599485c90905bf0e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 92,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507760",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7ccdb1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (3, 8 i 27) (BOPT 0)",
+   "data": "2026-05-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359933",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359933",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 118,
+   "sha256": "6e3b45913f127d22",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507760",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "TX-CEMENTIRI": [
+      "27"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (3, 8 i 27)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7c7ffe",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (3, 8 i 27) (BOPT 0)",
+   "data": "2026-07-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362058",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362058",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 306,
+   "sha256": "cd12b31a1cc4a821",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507760",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "TX-CEMENTIRI": [
+      "27"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (3, 8 i 27)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-194c88",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic de venda de pots de melmelada de taronja amarga de l'arbrat municipal (BOPT 0)",
+   "data": "2026-08-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/363247",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/363247",
+   "fitxer": "documents/OF-2026-194c88.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "03d2920aefb7ff29",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20507760",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic de venda de pots de melmelada de taronja amarga de l'arbrat municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f3d242",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2026-10-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365742",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365742",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 195,
+   "sha256": "2778be3c6f19f947",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22389979",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

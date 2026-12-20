@@ -12,7 +12,13 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/saldes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/saldes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "189",
+   "nom": "SALDES",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2023
+  }
  },
  "revisat": "2026-12-20",
  "resum": {
@@ -21,10 +27,10 @@
    2024,
    2025
   ],
-  "pagines": 6,
-  "publicacions": 4,
-  "publicacions_text": 4,
-  "amb_text": 4
+  "pagines": 43,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2024,
@@ -192,6 +198,191 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2023-1f21c5",
+   "titol": "Impost sobre béns immobles urbans — Ordenances fiscals 2023",
+   "data": "2023-01-01",
+   "any": 2023,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2023-1f21c5.md",
+   "pagines": 10,
+   "paraules": 6258,
+   "sha256": "1f21c53ad783b36b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "189",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2023
+   }
+  },
+  {
+   "id": "OF-ORGT-2023-783a0b",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2023",
+   "data": "2023-01-01",
+   "any": 2023,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2023-783a0b.md",
+   "pagines": 6,
+   "paraules": 3728,
+   "sha256": "783a0b9871b31bc7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "189",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2023
+   }
+  },
+  {
+   "id": "OF-ORGT-2023-19daad",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2023",
+   "data": "2023-01-01",
+   "any": 2023,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2023-19daad.md",
+   "pagines": 10,
+   "paraules": 6893,
+   "sha256": "19daad81c8cf1d7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "189",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2023
+   }
+  },
+  {
+   "id": "OF-ORGT-2023-2e964c",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2023",
+   "data": "2023-01-01",
+   "any": 2023,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2023-2e964c.md",
+   "pagines": 7,
+   "paraules": 4141,
+   "sha256": "2e964cba46c0658b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "189",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2023
+   }
+  },
+  {
+   "id": "OF-ORGT-2023-34e73c",
+   "titol": "Taxa per aprofitaments especials: telecomunicacions — Ordenances fiscals 2023",
+   "data": "2023-01-01",
+   "any": 2023,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2023-34e73c.md",
+   "pagines": 4,
+   "paraules": 2336,
+   "sha256": "34e73c39cd86385f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "189",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2023
    }
   }
  ]
