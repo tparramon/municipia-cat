@@ -1,0 +1,288 @@
+{
+ "municipi": {
+  "ine": "25023",
+  "nom": "Alpicat",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.alpicat.cat",
+  "slug_portal": "alpicat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/alpicat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2024
+  ],
+  "pagines": 10,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2024
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-f50753",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPL 197)",
+   "data": "2023-10-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/197/202319708404.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/197/202319708404.pdf",
+   "fitxer": "documents/OF-2023-f50753.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "8b953531ed5aba91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16171436",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 197
+    }
+   }
+  },
+  {
+   "id": "OF-2023-466832",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 4, taxa per d'escombraries i de l'OF núm. 8, taxa de cementiri (BOPL 197)",
+   "data": "2023-10-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/197/202319708403.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/197/202319708403.pdf",
+   "fitxer": "documents/OF-2023-466832.md",
+   "pagines": 1,
+   "paraules": 225,
+   "sha256": "8ccd5da188f8932b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16171436",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa per d'escombraries i de l'OF núm. 8, taxa de cementiri",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 197
+    }
+   }
+  },
+  {
+   "id": "OF-2023-95b7e1",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 4, taxa per d'escombraries i de l'OF núm. 8, taxa de cementiri (BOPL 239)",
+   "data": "2023-12-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010333.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010333.pdf",
+   "fitxer": "documents/OF-2023-95b7e1.md",
+   "pagines": 3,
+   "paraules": 1158,
+   "sha256": "07af4dabdc751320",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16171436",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4",
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, taxa per d'escombraries i de l'OF núm. 8, taxa de cementiri",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 239
+    }
+   }
+  },
+  {
+   "id": "OF-2023-180a32",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPL 239)",
+   "data": "2023-12-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010302.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010302.pdf",
+   "fitxer": "documents/OF-2023-180a32.md",
+   "pagines": 1,
+   "paraules": 488,
+   "sha256": "8cc29501c8e035fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16171436",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 239
+    }
+   }
+  },
+  {
+   "id": "OF-2024-81730a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 24, taxa pels serveis d'ensenyaments especials en establiments municipals, articles 3 i 5 (BOPL 89)",
+   "data": "2024-05-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/89/20248903729.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/89/20248903729.pdf",
+   "fitxer": "documents/OF-2024-81730a.md",
+   "pagines": 1,
+   "paraules": 229,
+   "sha256": "9cd6c8a720334170",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16171436",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa pels serveis d'ensenyaments especials en establiments municipals, articles 3 i 5",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 89
+    }
+   }
+  },
+  {
+   "id": "OF-2024-bf0e57",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 24, taxa pels serveis d'ensenyaments especials en establiments municipals, articles 3 i 5 (BOPL 125)",
+   "data": "2024-06-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/125/202412505344.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/125/202412505344.pdf",
+   "fitxer": "documents/OF-2024-bf0e57.md",
+   "pagines": 3,
+   "paraules": 909,
+   "sha256": "890d381477ad59e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16171436",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 24, taxa pels serveis d'ensenyaments especials en establiments municipals, articles 3 i 5",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 125
+    }
+   }
+  }
+ ]
+}
