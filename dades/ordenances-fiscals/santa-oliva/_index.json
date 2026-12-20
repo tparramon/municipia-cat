@@ -1,0 +1,571 @@
+{
+ "municipi": {
+  "ine": "43140",
+  "nom": "Santa Oliva",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "https://www.santaoliva.cat/ca",
+  "slug_portal": "santaoliva"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santaoliva/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 307,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-d98bb8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2024-10-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09893&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09893&v=i",
+   "fitxer": "documents/OF-2024-d98bb8.md",
+   "pagines": 2,
+   "paraules": 698,
+   "sha256": "5526dddad85e9318",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "19"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-OVP-MATERIALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-GRUA": [
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "9"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "6",
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-86bf61",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2024-12-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11852&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11852&v=i",
+   "fitxer": "documents/OF-2024-86bf61.md",
+   "pagines": 144,
+   "paraules": 55742,
+   "sha256": "4423f57343e76104",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 144,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18347858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "19"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-OVP-MATERIALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-GRUA": [
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "9"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "6",
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cb6896",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2025-11-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352047",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352047",
+   "fitxer": "documents/OF-2025-cb6896.md",
+   "pagines": 2,
+   "paraules": 408,
+   "sha256": "1cc309aadabc791d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567218",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-32aa3a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2025-12-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354467",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354467",
+   "fitxer": "documents/OF-2025-32aa3a.md",
+   "pagines": 144,
+   "paraules": 55805,
+   "sha256": "bce9ba2685a0f402",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 144,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567218",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "19"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-OVP-MATERIALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-GRUA": [
+      "11"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "9"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 3 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d69c8e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 4, impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2026-06-26",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361325",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361325",
+   "fitxer": "documents/OF-2026-d69c8e.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "9d3a0388107d49d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567218",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-32cb47",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 4, impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2026-08-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362951",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362951",
+   "fitxer": "documents/OF-2026-32cb47.md",
+   "pagines": 12,
+   "paraules": 5318,
+   "sha256": "abb576c36a830549",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20567218",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-72a9cf",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre taxes (6, 7, 12, 16 i 19) (BOPT 0)",
+   "data": "2026-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366231",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366231",
+   "fitxer": "documents/OF-2026-72a9cf.md",
+   "pagines": 2,
+   "paraules": 473,
+   "sha256": "2fa3f800ac1d9778",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22469807",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "19"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-EQUIPAMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre taxes (6, 7, 12, 16 i 19)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
