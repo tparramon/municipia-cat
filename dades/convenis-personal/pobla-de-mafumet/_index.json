@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "43109",
+  "nom": "Pobla de Mafumet",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://www.poblamafumet.cat",
+  "slug_portal": "lapoblademafumet"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lapoblademafumet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0
+ },
+ "documents": [
+  {
+   "id": "CV-2025-1227dc",
+   "titol": "Ajuntament de la Pobla de Mafumet, personal laboral",
+   "data": "2025-06-17",
+   "url": "https://cido.diba.cat/convenis_collectius/18852",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2025-670cc7",
+   "titol": "Ajuntament de la Pobla de Mafumet, personal funcionari",
+   "data": "2025-05-19",
+   "url": "https://cido.diba.cat/convenis_collectius/16825",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2019-f8583f",
+   "titol": "Organisme Autònom Llar d'infants l'Esquirol de la Pobla de Mafumet, personal laboral",
+   "data": "2019-05-30",
+   "url": "https://cido.diba.cat/convenis_collectius/18845",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
