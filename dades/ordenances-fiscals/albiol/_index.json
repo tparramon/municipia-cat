@@ -1,0 +1,217 @@
+{
+ "municipi": {
+  "ine": "43003",
+  "nom": "Albiol",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://albiol.cat",
+  "slug_portal": "albiol"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/albiol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 12,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b76d6e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 7 sobre taxes (BOPT 0)",
+   "data": "2024-11-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09630&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09630&v=i",
+   "fitxer": "documents/OF-2024-b76d6e.md",
+   "pagines": 1,
+   "paraules": 253,
+   "sha256": "cec93dd5181042da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348169",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c40049",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 7 sobre taxes (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11898&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11898&v=i",
+   "fitxer": "documents/OF-2024-c40049.md",
+   "pagines": 5,
+   "paraules": 944,
+   "sha256": "8e258496fdc973d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348169",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 7 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-79a53c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 6 sobre taxes (BOPT 0)",
+   "data": "2025-10-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350826",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350826",
+   "fitxer": "documents/OF-2025-79a53c.md",
+   "pagines": 1,
+   "paraules": 240,
+   "sha256": "24b645dcc5391d05",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20375355",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1d99e8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 6 sobre taxes (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354150",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354150",
+   "fitxer": "documents/OF-2025-1d99e8.md",
+   "pagines": 5,
+   "paraules": 893,
+   "sha256": "9a3045d80c2e5dde",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20375355",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

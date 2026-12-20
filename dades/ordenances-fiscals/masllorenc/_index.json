@@ -1,0 +1,269 @@
+{
+ "municipi": {
+  "ine": "43079",
+  "nom": "Masllorenç",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "http://www.masllorenc.cat",
+  "slug_portal": "masllorenc"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/masllorenc/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 13,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-6d00d3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa de subministrament, clavegueram i sanejament del servei municipal d'aigües (DOGC 9506)",
+   "data": "2025-09-25",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024962&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024962&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-6d00d3.md",
+   "pagines": 1,
+   "paraules": 353,
+   "sha256": "de8fb56b82c708bd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20321438",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa de subministrament, clavegueram i sanejament del servei municipal d'aigües",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9506
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b6c81b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa de subministrament, clavegueram i sanejament del servei municipal d'aigües (BOPT 0)",
+   "data": "2025-12-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353149",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353149",
+   "fitxer": "documents/OF-2025-b6c81b.md",
+   "pagines": 6,
+   "paraules": 2200,
+   "sha256": "232ed53abe8dae63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20321438",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa de subministrament, clavegueram i sanejament del servei municipal d'aigües",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-23877b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 8, taxa de l'expedició de documents administratius (BOPT 0)",
+   "data": "2025-10-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352284",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352284",
+   "fitxer": "documents/OF-2025-23877b.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "8c1d01ff3032e493",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20547493",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa de l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d86acd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 6, taxa per la recollida d'escombraries i eliminació de residus (BOPT 0)",
+   "data": "2025-10-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352285",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352285",
+   "fitxer": "documents/OF-2025-d86acd.md",
+   "pagines": 1,
+   "paraules": 264,
+   "sha256": "fd78196acd475ec6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20547493",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la recollida d'escombraries i eliminació de residus",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-93694f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 6, taxa per la recollida d'escombraries i eliminació de residus (BOPT 0)",
+   "data": "2025-12-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354224",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354224",
+   "fitxer": "documents/OF-2025-93694f.md",
+   "pagines": 2,
+   "paraules": 478,
+   "sha256": "cbf8f94d3641581a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20547493",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la recollida d'escombraries i eliminació de residus",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1d507f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, taxa de l'expedició de documents administratius (BOPT 0)",
+   "data": "2025-12-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354236",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354236",
+   "fitxer": "documents/OF-2025-1d507f.md",
+   "pagines": 2,
+   "paraules": 492,
+   "sha256": "ad774dadec2b427c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20547493",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa de l'expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

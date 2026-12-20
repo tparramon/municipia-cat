@@ -1,0 +1,353 @@
+{
+ "municipi": {
+  "ine": "43098",
+  "nom": "Nulles",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://nulles.altanet.org",
+  "slug_portal": "nulles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/nulles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 16,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-3c45ca",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 12, taxa per la prestació de serveis i la realització d'activitats en la piscina municipal (BOPT 0)",
+   "data": "2025-05-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346030",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346030",
+   "fitxer": "documents/OF-2025-3c45ca.md",
+   "pagines": 1,
+   "paraules": 300,
+   "sha256": "068de24fbd7b07e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19478792",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 12, taxa per la prestació de serveis i la realització d'activitats en la piscina municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b3da89",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 12, taxa per la prestació de serveis i la realització d'activitats en la piscina municipal (BOPT 0)",
+   "data": "2025-07-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347985",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347985",
+   "fitxer": "documents/OF-2025-b3da89.md",
+   "pagines": 3,
+   "paraules": 1099,
+   "sha256": "37cea9d1cbfe4a82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19478792",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 12, taxa per la prestació de serveis i la realització d'activitats en la piscina municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8ba41f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxa per la recollida d'escombraries (BOPT 0)",
+   "data": "2025-10-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350723",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350723",
+   "fitxer": "documents/OF-2025-8ba41f.md",
+   "pagines": 1,
+   "paraules": 256,
+   "sha256": "475152c4d98f1202",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368077",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ace062",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxa per la recollida d'escombraries (BOPT 0)",
+   "data": "2025-11-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353043",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353043",
+   "fitxer": "documents/OF-2025-ace062.md",
+   "pagines": 3,
+   "paraules": 1126,
+   "sha256": "3b19a7e5ec53c5db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20368077",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9fff32",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa pel cementiri municipal (BOPT 0)",
+   "data": "2026-10-19",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365377",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365377",
+   "fitxer": "documents/OF-2026-9fff32.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "84bb3a2063198dde",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346249",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa pel cementiri municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5e4ad2",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la recollida d'escombraries (BOPT 0)",
+   "data": "2026-10-19",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365376",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365376",
+   "fitxer": "documents/OF-2026-5e4ad2.md",
+   "pagines": 1,
+   "paraules": 348,
+   "sha256": "7e679b5a926a5728",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346249",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-76f2f0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la recollida d'escombraries (BOPT 0)",
+   "data": "2026-12-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367394",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367394",
+   "fitxer": "documents/OF-2026-76f2f0.md",
+   "pagines": 3,
+   "paraules": 1104,
+   "sha256": "7ef3ae97a8ac8c01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346249",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e643ac",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa pel cementiri municipal (BOPT 0)",
+   "data": "2026-12-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367393",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367393",
+   "fitxer": "documents/OF-2026-e643ac.md",
+   "pagines": 3,
+   "paraules": 939,
+   "sha256": "991f7c99c00d896e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346249",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "5"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa pel cementiri municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
