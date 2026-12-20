@@ -1,0 +1,285 @@
+{
+ "municipi": {
+  "ine": "25064",
+  "nom": "Castellar de la Ribera",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "https://castellarribera.ddl.net",
+  "slug_portal": "castellardelaribera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/castellardelaribera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2027
+  ],
+  "pagines": 23,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b266b2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 213)",
+   "data": "2024-11-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/213/202421308990.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/213/202421308990.pdf",
+   "fitxer": "documents/OF-2024-b266b2.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "567ca98607af7c91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356743",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2024-1ad4c4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 246)",
+   "data": "2024-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010642.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/246/2024246010642.pdf",
+   "fitxer": "documents/OF-2024-1ad4c4.md",
+   "pagines": 5,
+   "paraules": 1391,
+   "sha256": "61990f51e0a5c092",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356743",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d6b2fd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 36)",
+   "data": "2025-02-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/36/20253601500.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/36/20253601500.pdf",
+   "fitxer": "documents/OF-2025-d6b2fd.md",
+   "pagines": 1,
+   "paraules": 314,
+   "sha256": "1d5896e763df24f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356743",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa del servei de recollida domiciliària d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 36
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ecd9f7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 68)",
+   "data": "2025-04-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/68/20256802920.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/68/20256802920.pdf",
+   "fitxer": "documents/OF-2025-ecd9f7.md",
+   "pagines": 9,
+   "paraules": 3812,
+   "sha256": "1492f0098a15be1b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356743",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa del servei de recollida domiciliària d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 68
+    }
+   }
+  },
+  {
+   "id": "OF-2025-200849",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic per la prestació de serveis materials i béns de propietat municipal (BOPL 82)",
+   "data": "2025-04-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/82/20258203503.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/82/20258203503.pdf",
+   "fitxer": "documents/OF-2025-200849.md",
+   "pagines": 1,
+   "paraules": 311,
+   "sha256": "fb2f1a1dccc48b2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356743",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Preu públic per la prestació de serveis materials i béns de propietat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 82
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5ba3aa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per la prestació de serveis materials i béns de propietat municipal (BOPL 186)",
+   "data": "2025-10-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/186/202518607778.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/186/202518607778.pdf",
+   "fitxer": "documents/OF-2025-5ba3aa.md",
+   "pagines": 5,
+   "paraules": 1239,
+   "sha256": "1f10b651488c15c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356743",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per la prestació de serveis materials i béns de propietat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 186
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c0cee6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa de recollida d'escombraries (BOPL 212)",
+   "data": "2026-11-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/212/202621209254.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/212/202621209254.pdf",
+   "fitxer": "documents/OF-2026-c0cee6.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "db48ce8d21f72009",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22443904",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 212
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "municipi": {
+  "ine": "08231",
+  "nom": "Sant Pere de Ribes",
+  "comarca": "Garraf",
+  "provincia": "Barcelona",
+  "web": "https://www.santperederibes.cat",
+  "slug_portal": "santperederibes"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santperederibes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 631,
+  "publicacions": 11,
+  "publicacions_text": 11,
+  "amb_text": 11
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-25f242",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 9 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-18",
+   "url": "http://bop.diba.cat/anunci/3686395",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3686395",
+   "fitxer": "documents/OF-2024-25f242.md",
+   "pagines": 2,
+   "paraules": 809,
+   "sha256": "480747143d5f2f65",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255011",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL",
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 9 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-09e1b5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 9 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-09",
+   "url": "http://bop.diba.cat/anunci/3706962",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3706962",
+   "fitxer": "documents/OF-2024-09e1b5.md",
+   "pagines": 166,
+   "paraules": 91547,
+   "sha256": "303ba169ed19c145",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (166 pàgines). S'ha transcrit el que fa referència a Sant Pere de Ribes (pàg. 1–166); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–166",
+   "pagines_text": 166,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255011",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "14"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 9 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b9cbb6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 50, preus públics (BOPB 0)",
+   "data": "2025-04-30",
+   "url": "http://bop.diba.cat/anunci/3762440",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3762440",
+   "fitxer": "documents/OF-2025-b9cbb6.md",
+   "pagines": 3,
+   "paraules": 1242,
+   "sha256": "c994d21f1d64a334",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255011",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 50, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8ab3c4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 50, preus públics (BOPB 0)",
+   "data": "2025-06-23",
+   "url": "http://bop.diba.cat/anunci/3784841",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3784841",
+   "fitxer": "documents/OF-2025-8ab3c4.md",
+   "pagines": 50,
+   "paraules": 21761,
+   "sha256": "82435dd460f549b3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (50 pàgines). S'ha transcrit el que fa referència a Sant Pere de Ribes (pàg. 1–50); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–50",
+   "pagines_text": 50,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255011",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "50"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 50, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d8cf52",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 50, preus públics (BOPB 0)",
+   "data": "2025-07-30",
+   "url": "http://bop.diba.cat/anunci/3799742",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3799742",
+   "fitxer": "documents/OF-2025-d8cf52.md",
+   "pagines": 8,
+   "paraules": 3175,
+   "sha256": "cc7fb1a4de8bda49",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255011",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 50, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9e4bfb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 50, preus públics (BOPB 0)",
+   "data": "2025-09-25",
+   "url": "http://bop.diba.cat/anunci/3818329",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3818329",
+   "fitxer": "documents/OF-2025-9e4bfb.md",
+   "pagines": 56,
+   "paraules": 24327,
+   "sha256": "838dc73723b8a79f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Sant Pere de Ribes (pàg. 1–56); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–56",
+   "pagines_text": 56,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18255011",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "50"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 50, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8dc85b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 18 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-24",
+   "url": "http://bop.diba.cat/anunci/3840794",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3840794",
+   "fitxer": "documents/OF-2025-8dc85b.md",
+   "pagines": 2,
+   "paraules": 981,
+   "sha256": "396e84867853e8ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490039",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 18 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-11752a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 18 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-16",
+   "url": "http://bop.diba.cat/anunci/3872858",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872858",
+   "fitxer": "documents/OF-2025-11752a.md",
+   "pagines": 218,
+   "paraules": 122003,
+   "sha256": "b11bd0c0c9365a58",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (218 pàgines). S'ha transcrit el que fa referència a Sant Pere de Ribes (pàg. 1–218); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–218",
+   "pagines_text": 218,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490039",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-GRUA",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "14"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ENSENYAMENT": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 18 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5b03ab",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general núm. 50, preus públics (BOPB 0)",
+   "data": "2026-04-07",
+   "url": "http://bop.diba.cat/anunci/3918014",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3918014",
+   "fitxer": "documents/OF-2026-5b03ab.md",
+   "pagines": 5,
+   "paraules": 3011,
+   "sha256": "2d550b54e7961922",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20490039",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general núm. 50, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d05ca7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-27",
+   "url": "http://bop.diba.cat/anunci/4005562",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005562",
+   "fitxer": "documents/OF-2026-d05ca7.md",
+   "pagines": 2,
+   "paraules": 783,
+   "sha256": "a6678bc3950d8cc3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22389801",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-129744",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-18",
+   "url": "http://bop.diba.cat/anunci/4029827",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029827",
+   "fitxer": "documents/OF-2026-129744.md",
+   "pagines": 119,
+   "paraules": 69774,
+   "sha256": "da906b0d4c02e37e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (119 pàgines). S'ha transcrit el que fa referència a Sant Pere de Ribes (pàg. 1–119); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–119",
+   "pagines_text": 119,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22389801",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "16"
+     ],
+     "TX-GRUA": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

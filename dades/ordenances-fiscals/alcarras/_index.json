@@ -1,0 +1,518 @@
+{
+ "municipi": {
+  "ine": "25011",
+  "nom": "Alcarràs",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.alcarras.cat",
+  "slug_portal": "alcarras"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/alcarras/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 211,
+  "publicacions": 11,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-3a6675",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes / Inclou derogació dels annexos 1 i 15 de l'Ordenança general reguladora de preus públics (BOPL 216)",
+   "data": "2024-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609109.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609109.pdf",
+   "fitxer": "documents/OF-2024-3a6675.md",
+   "pagines": 1,
+   "paraules": 362,
+   "sha256": "2c092c648dc9b359",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374805",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes / Inclou derogació dels annexos 1 i 15 de l'Ordenança general reguladora de preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6957a1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre taxes (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010961.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010961.pdf",
+   "fitxer": "documents/OF-2024-6957a1.md",
+   "pagines": 10,
+   "paraules": 5694,
+   "sha256": "a11c2fe005305905",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374805",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-21a46a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic del llibre \"Ràs, la Puput\" (BOPL 77)",
+   "data": "2025-04-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/77/20257703380.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/77/20257703380.pdf",
+   "fitxer": "documents/OF-2025-21a46a.md",
+   "pagines": 1,
+   "paraules": 418,
+   "sha256": "8f3e16acd634db50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374805",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic del llibre \"Ràs, la Puput\"",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 77
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1affa4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics (BOPL 16)",
+   "data": "2026-01-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/16/2026160504.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/16/2026160504.pdf",
+   "fitxer": "documents/OF-2026-1affa4.md",
+   "pagines": 15,
+   "paraules": 3575,
+   "sha256": "fa9069e8da9d28d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20974047",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 16
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8b2d47",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 4 sobre taxes (BOPL 43)",
+   "data": "2026-03-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/43/20264301573.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/43/20264301573.pdf",
+   "fitxer": "documents/OF-2026-8b2d47.md",
+   "pagines": 1,
+   "paraules": 292,
+   "sha256": "0291b203ccaf7cc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20974047",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "21"
+     ],
+     "TX-GUALS": [
+      "28"
+     ],
+     "TX-TAULES": [
+      "30"
+     ],
+     "TX-PARADES": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 43
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b6c6d4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 4 sobre taxes (BOPL 75)",
+   "data": "2026-04-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/75/20267503001.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/75/20267503001.pdf",
+   "fitxer": null,
+   "pagines": 36,
+   "paraules": 13988,
+   "sha256": "0b0c9a5a5c7bf0bb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 36,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20974047",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 75
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7aaa97",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics (BOPL 85)",
+   "data": "2026-05-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/85/20268503514.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/85/20268503514.pdf",
+   "fitxer": "documents/OF-2026-7aaa97.md",
+   "pagines": 15,
+   "paraules": 3835,
+   "sha256": "970f50d0e82fefd2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20974047",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 85
+    }
+   }
+  },
+  {
+   "id": "OF-2026-59fac2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPL 177)",
+   "data": "2026-09-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/177/202617707707.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/177/202617707707.pdf",
+   "fitxer": "documents/OF-2026-59fac2.md",
+   "pagines": 15,
+   "paraules": 3868,
+   "sha256": "375c21c156a5845a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20974047",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "5",
+      "19"
+     ],
+     "PP-ESPORTS": [
+      "7",
+      "8",
+      "11"
+     ],
+     "PP-ACTIVITATS": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 177
+    }
+   }
+  },
+  {
+   "id": "OF-2026-445096",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — 5 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança general de contribucions especials / Inclou derogació de 7 ordenances fiscals (BOPL 195)",
+   "data": "2026-10-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/195/202619508453.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/195/202619508453.pdf",
+   "fitxer": "documents/OF-2026-445096.md",
+   "pagines": 2,
+   "paraules": 669,
+   "sha256": "54a18b4b9cdad2d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315456",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "5 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança general de contribucions especials / Inclou derogació de 7 ordenances fiscals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 195
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b3baa8",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — 16 preus públics (BOPL 235)",
+   "data": "2026-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010253.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010253.pdf",
+   "fitxer": "documents/OF-2026-b3baa8.md",
+   "pagines": 34,
+   "paraules": 8058,
+   "sha256": "6a0604e2fd61971b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315456",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS",
+     "PP-ESCOLA-BRESSOL",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "2",
+      "19"
+     ],
+     "PP-ESPORTS": [
+      "7",
+      "9",
+      "11"
+     ],
+     "PP-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "16 preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 235
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e91b2c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — 5 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança general de contribucions especials / Inclou derogació de 7 ordenances fiscals (BOPL 235)",
+   "data": "2026-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010270.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010270.pdf",
+   "fitxer": null,
+   "pagines": 81,
+   "paraules": 34747,
+   "sha256": "f44da1b0b66b7677",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 81,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315456",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "5 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança general de contribucions especials / Inclou derogació de 7 ordenances fiscals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 235
+    }
+   }
+  }
+ ]
+}

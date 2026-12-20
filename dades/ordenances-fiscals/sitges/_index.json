@@ -1,0 +1,272 @@
+{
+ "municipi": {
+  "ine": "08270",
+  "nom": "Sitges",
+  "comarca": "Garraf",
+  "provincia": "Barcelona",
+  "web": "https://www.sitges.cat",
+  "slug_portal": "sitges"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 34,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-3f5d7b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic pel la prestació del servei de recàrrega de vehicles elèctrics (BOPB 0)",
+   "data": "2024-10-10",
+   "url": "http://bop.diba.cat/anunci/3683053",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3683053",
+   "fitxer": "documents/OF-2024-3f5d7b.md",
+   "pagines": 1,
+   "paraules": 379,
+   "sha256": "6645dc6da5eba1fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18222027",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic pel la prestació del servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1fc505",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic per la prestació del servei d'atenció domiciliària (BOPB 0)",
+   "data": "2025-05-09",
+   "url": "http://bop.diba.cat/anunci/3767761",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3767761",
+   "fitxer": "documents/OF-2025-1fc505.md",
+   "pagines": 5,
+   "paraules": 2389,
+   "sha256": "6e37094e216ddc77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18222027",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per la prestació del servei d'atenció domiciliària",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0cd17c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic de venda de productes d'activitats culturals i de les festes populars (BOPB 0)",
+   "data": "2025-06-03",
+   "url": "http://bop.diba.cat/anunci/3777925",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3777925",
+   "fitxer": "documents/OF-2025-0cd17c.md",
+   "pagines": 1,
+   "paraules": 266,
+   "sha256": "83155f92b6788c7c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18222027",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic de venda de productes d'activitats culturals i de les festes populars",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-511d6d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic, Centre de formació d'adults (BOPB 0)",
+   "data": "2025-10-01",
+   "url": "http://bop.diba.cat/anunci/3821681",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3821681",
+   "fitxer": "documents/OF-2025-511d6d.md",
+   "pagines": 2,
+   "paraules": 489,
+   "sha256": "c20c4630bedcb3dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20350780",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic, Centre de formació d'adults",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0c695a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 28, taxes per la utilització d'instal·lacions municipals i serveis complementaris (BOPB 0)",
+   "data": "2026-05-12",
+   "url": "http://bop.diba.cat/anunci/3938249",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3938249",
+   "fitxer": "documents/OF-2026-0c695a.md",
+   "pagines": 14,
+   "paraules": 6438,
+   "sha256": "a7067b0151bec428",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20350780",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "28",
+      "0f"
+     ],
+     "TX-EQUIPAMENTS": [
+      "28",
+      "0f"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxes per la utilització d'instal·lacions municipals i serveis complementaris",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-218f82",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 28, taxes per la utilització d'instal·lacions municipals i serveis complementaris (BOPB 0)",
+   "data": "2026-07-20",
+   "url": "http://bop.diba.cat/anunci/3969886",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3969886",
+   "fitxer": "documents/OF-2026-218f82.md",
+   "pagines": 11,
+   "paraules": 4946,
+   "sha256": "6013fd93817eff1f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20350780",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "28",
+      "0f"
+     ],
+     "TX-EQUIPAMENTS": [
+      "28",
+      "0f"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxes per la utilització d'instal·lacions municipals i serveis complementaris",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

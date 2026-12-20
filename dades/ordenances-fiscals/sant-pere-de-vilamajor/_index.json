@@ -1,0 +1,470 @@
+{
+ "municipi": {
+  "ine": "08234",
+  "nom": "Sant Pere de Vilamajor",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.vilamajor.cat",
+  "slug_portal": "santperedevilamajor"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santperedevilamajor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 32,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-b1c290",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 ordenança fiscal sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-16",
+   "url": "http://bop.diba.cat/anunci/3685309",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685309",
+   "fitxer": "documents/OF-2024-b1c290.md",
+   "pagines": 102,
+   "paraules": 1734,
+   "sha256": "0a17c30d2f7ac26b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (102 pàgines). S'ha transcrit el que fa referència a Sant Pere de Vilamajor (pàg. 1, 66–67, 101–102); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 66–67, 101–102",
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240719",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 1 ordenança fiscal sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-def1d3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 1 ordenança fiscal sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-16",
+   "url": "http://bop.diba.cat/anunci/3707445",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707445",
+   "fitxer": "documents/OF-2024-def1d3.md",
+   "pagines": 88,
+   "paraules": 1389,
+   "sha256": "2584b9b72069b5e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (88 pàgines). S'ha transcrit el que fa referència a Sant Pere de Vilamajor (pàg. 1, 59–60); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 59–60",
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240719",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 1 ordenança fiscal sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9e60bd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 16/12/2024 / OF núm. 3, impost sobre vehicles de tracció mecànica, article 5 (BOPB 0)",
+   "data": "2025-02-13",
+   "url": "http://bop.diba.cat/anunci/3730369",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3730369",
+   "fitxer": "documents/OF-2025-9e60bd.md",
+   "pagines": 2,
+   "paraules": 458,
+   "sha256": "b73f32a4990e2545",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240719",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 16/12/2024 / OF núm. 3, impost sobre vehicles de tracció mecànica, article 5",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-857178",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per a l'activitat del Centre Cívic El Pi Novell (BOPB 0)",
+   "data": "2025-02-26",
+   "url": "http://bop.diba.cat/anunci/3735096",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3735096",
+   "fitxer": "documents/OF-2025-857178.md",
+   "pagines": 1,
+   "paraules": 102,
+   "sha256": "b0f594aff31da1c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240719",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per a l'activitat del Centre Cívic El Pi Novell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-66cfc3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 16/12/2024 / OF núm. 17, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2025-04-07",
+   "url": "http://bop.diba.cat/anunci/3751067",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3751067",
+   "fitxer": "documents/OF-2025-66cfc3.md",
+   "pagines": 1,
+   "paraules": 209,
+   "sha256": "d2402cc0ce23c1bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18240719",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 16/12/2024 / OF núm. 17, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-da1f66",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-20",
+   "url": "http://bop.diba.cat/anunci/3836545",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3836545",
+   "fitxer": "documents/OF-2025-da1f66.md",
+   "pagines": 71,
+   "paraules": 1500,
+   "sha256": "8e243c353e892ce3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (71 pàgines). S'ha transcrit el que fa referència a Sant Pere de Vilamajor (pàg. 1, 64–65); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 64–65",
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458278",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c68584",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, activitats per quadrimestre del Centre Cívic El Pi Novell (BOPB 0)",
+   "data": "2025-11-11",
+   "url": "http://bop.diba.cat/anunci/3851133",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3851133",
+   "fitxer": "documents/OF-2025-c68584.md",
+   "pagines": 1,
+   "paraules": 184,
+   "sha256": "16db0ff582940c4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458278",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitats per quadrimestre del Centre Cívic El Pi Novell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b9affd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, activitats per quadrimestre del Centre Cívic El Pi Novell (BOPB 0)",
+   "data": "2025-11-11",
+   "url": "http://bop.diba.cat/anunci/3851434",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3851434",
+   "fitxer": "documents/OF-2025-b9affd.md",
+   "pagines": 1,
+   "paraules": 85,
+   "sha256": "bc39e354738be6bd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458278",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, activitats per quadrimestre del Centre Cívic El Pi Novell",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-259adf",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-16",
+   "url": "http://bop.diba.cat/anunci/3871616",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3871616",
+   "fitxer": "documents/OF-2025-259adf.md",
+   "pagines": 72,
+   "paraules": 1516,
+   "sha256": "dfc25878f12b7b3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (72 pàgines). S'ha transcrit el que fa referència a Sant Pere de Vilamajor (pàg. 1, 65–66); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 65–66",
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458278",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cc4218",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic per la participació a la Fira Vila Claus 2026 (BOPB 0)",
+   "data": "2026-10-05",
+   "url": "http://bop.diba.cat/anunci/3994960",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3994960",
+   "fitxer": "documents/OF-2026-cc4218.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "40b471aa5266a246",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277629",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic per la participació a la Fira Vila Claus 2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4198f2",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics per les activitats del Centre cívic Pi Novell, tardor-hivern 2026-2027 (BOPB 0)",
+   "data": "2026-10-21",
+   "url": "http://bop.diba.cat/anunci/4001745",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4001745",
+   "fitxer": "documents/OF-2026-4198f2.md",
+   "pagines": 2,
+   "paraules": 411,
+   "sha256": "ff193f203ef488fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277629",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics per les activitats del Centre cívic Pi Novell, tardor-hivern 2026-2027",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8c0a85",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial (BOPB 0)",
+   "data": "2026-10-30",
+   "url": "http://bop.diba.cat/anunci/4007580",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007580",
+   "fitxer": "documents/OF-2026-8c0a85.md",
+   "pagines": 125,
+   "paraules": 3448,
+   "sha256": "fdd0bc17fe66b13b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (125 pàgines). S'ha transcrit el que fa referència a Sant Pere de Vilamajor (pàg. 1, 69–70, 107–108, 116–117, 124–125); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 69–70, 107–108, 116–117, 124–125",
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277629",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "inicial",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25023",
+  "nom": "Alpicat",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.alpicat.cat",
+  "slug_portal": "alpicat"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/alpicat/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2023-1d0a62",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, l'Institut d'Alpicat i l'Ajuntament d'Alpicat en relació amb el Projecte de Servei Comunitari.",
+   "data": "2023-01-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0027/2023_5_0027_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0027/2023_5_0027_0.pdf",
+   "fitxer": "documents/CVL-2023-1d0a62.md",
+   "pagines": 2,
+   "paraules": 1466,
+   "sha256": "8a5b646bb7430751",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

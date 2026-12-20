@@ -1,0 +1,194 @@
+{
+ "municipi": {
+  "ine": "43090",
+  "nom": "Montmell",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "https://elmontmell.cat",
+  "slug_portal": "elmontmell"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/elmontmell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 4,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-ba6b56",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per connexió a la xarxa de subministrament d'aigua municipal (BOPT 0)",
+   "data": "2025-01-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250123&anyp=2025&num=00325&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250123&anyp=2025&num=00325&v=i",
+   "fitxer": "documents/OF-2025-ba6b56.md",
+   "pagines": 1,
+   "paraules": 212,
+   "sha256": "2c843c6d58581f1c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18793248",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per connexió a la xarxa de subministrament d'aigua municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fa3678",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per l'assistència a la llar d'infants municipal El Cabirol (BOPT 0)",
+   "data": "2025-05-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346272",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346272",
+   "fitxer": "documents/OF-2025-fa3678.md",
+   "pagines": 1,
+   "paraules": 330,
+   "sha256": "140c0aa75b7619d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18793248",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'assistència a la llar d'infants municipal El Cabirol",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-851cb5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa de la recollida d'escombraries i preus públics per la prestació de serveis municipals (BOPT 0)",
+   "data": "2025-10-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352002",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352002",
+   "fitxer": "documents/OF-2025-851cb5.md",
+   "pagines": 1,
+   "paraules": 262,
+   "sha256": "9387d4e504dab3d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508391",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de la recollida d'escombraries i preus públics per la prestació de serveis municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-354b06",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa de la recollida d'escombraries i preus públics per la prestació de serveis municipals (BOPT 0)",
+   "data": "2025-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354141",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354141",
+   "fitxer": "documents/OF-2025-354b06.md",
+   "pagines": 1,
+   "paraules": 336,
+   "sha256": "0b95b424181418d7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508391",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de la recollida d'escombraries i preus públics per la prestació de serveis municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

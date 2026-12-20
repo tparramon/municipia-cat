@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25240",
+  "nom": "Vallfogona de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.vallfogona.net",
+  "slug_portal": "vallfogonadebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/vallfogonadebalaguer/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 13,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-6741a6",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Vallfogona de Balaguer per a la implantació del primer cicle de l'educació infantil a l'Escola Rural la Ràpita - ZER El Jonc, 25008935.",
+   "data": "2024-03-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0471/2024_5_0471_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0471/2024_5_0471_0.pdf",
+   "fitxer": "documents/CVL-2024-6741a6.md",
+   "pagines": 5,
+   "paraules": 315,
+   "sha256": "e15b4f6ff0497fb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-c78490",
+   "titol": "Conveni de cooperació interadministrativa entre el Departament de Salut de la Generalitat de Catalunya, que actua a través la seva Secretaria de Salut Pública i del Servei Català de la Salut (CatSalut), i l'Ajuntament de Vallfogona de Balaguer, per a la coordinació dels seus serveis públics en la gestió de la crisi sanitària i social provocada per la COVID-19 a Vallfogona de Balaguer en un context de control dels rebrots de la malaltia.",
+   "data": "2020-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1165/2020_5_1165_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_5_1165/2020_5_1165_0.pdf",
+   "fitxer": "documents/CVL-2020-c78490.md",
+   "pagines": 8,
+   "paraules": 4261,
+   "sha256": "ac3ef7ca386c2ed5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "municipi": {
+  "ine": "08155",
+  "nom": "Palafolls",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.palafolls.cat",
+  "slug_portal": "palafolls"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/palafolls/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 445,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-a2d0fc",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-21",
+   "url": "http://bop.diba.cat/anunci/3687039",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3687039",
+   "fitxer": "documents/OF-2024-a2d0fc.md",
+   "pagines": 2,
+   "paraules": 524,
+   "sha256": "aa9c755ddc6d7db4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18266477",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "32"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "30"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c00bc0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-04",
+   "url": "http://bop.diba.cat/anunci/3705574",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3705574",
+   "fitxer": "documents/OF-2024-c00bc0.md",
+   "pagines": 139,
+   "paraules": 50563,
+   "sha256": "40e6e7ec819df8eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (139 pàgines). S'ha transcrit el que fa referència a Palafolls (pàg. 1–139); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–139",
+   "pagines_text": 139,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18266477",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "32"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "30"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5b3c69",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 42, preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal (BOPB 0)",
+   "data": "2025-03-26",
+   "url": "http://bop.diba.cat/anunci/3748426",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3748426",
+   "fitxer": "documents/OF-2025-5b3c69.md",
+   "pagines": 2,
+   "paraules": 395,
+   "sha256": "2a16fc6a632f1d54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18266477",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "42"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 42, preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-078ea6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 42, preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal (BOPB 0)",
+   "data": "2025-05-14",
+   "url": "http://bop.diba.cat/anunci/3769763",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3769763",
+   "fitxer": "documents/OF-2025-078ea6.md",
+   "pagines": 4,
+   "paraules": 1183,
+   "sha256": "2355ccf29ed03fac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18266477",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "42"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 42, preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-289262",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-20",
+   "url": "http://bop.diba.cat/anunci/3836585",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3836585",
+   "fitxer": "documents/OF-2025-289262.md",
+   "pagines": 2,
+   "paraules": 513,
+   "sha256": "81e02c539a7bf9ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458375",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "30"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ],
+     "TX-EQUIPAMENTS": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e45699",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-03",
+   "url": "http://bop.diba.cat/anunci/3869288",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3869288",
+   "fitxer": "documents/OF-2025-e45699.md",
+   "pagines": 159,
+   "paraules": 55873,
+   "sha256": "c47c5cc4b2dc751b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (159 pàgines). S'ha transcrit el que fa referència a Palafolls (pàg. 1–159); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–159",
+   "pagines_text": 159,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20458375",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "30"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ],
+     "TX-EQUIPAMENTS": [
+      "20"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "4 ordenances fiscals sobre impostos, 8 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-866747",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-10-19",
+   "url": "http://bop.diba.cat/anunci/4003114",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4003114",
+   "fitxer": "documents/OF-2026-866747.md",
+   "pagines": 2,
+   "paraules": 442,
+   "sha256": "e1a5c7963226be5a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346289",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c31452",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-11",
+   "url": "http://bop.diba.cat/anunci/4026552",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4026552",
+   "fitxer": "documents/OF-2026-c31452.md",
+   "pagines": 135,
+   "paraules": 50019,
+   "sha256": "9e4d46e31727b4d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (135 pàgines). S'ha transcrit el que fa referència a Palafolls (pàg. 1–135); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–135",
+   "pagines_text": 135,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22346289",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

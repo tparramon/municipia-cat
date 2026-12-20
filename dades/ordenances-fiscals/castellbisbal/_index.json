@@ -1,0 +1,946 @@
+{
+ "municipi": {
+  "ine": "08054",
+  "nom": "Castellbisbal",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.castellbisbal.cat",
+  "slug_portal": "castellbisbal"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/castellbisbal/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 427,
+  "publicacions": 24,
+  "publicacions_text": 22,
+  "amb_text": 22
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-57a732",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de 5 ordenances fiscals sobre preus públics (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3691813",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691813",
+   "fitxer": "documents/OF-2024-57a732.md",
+   "pagines": 99,
+   "paraules": 55601,
+   "sha256": "935e6d3f48c8cc53",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (99 pàgines). S'ha transcrit el que fa referència a Castellbisbal (pàg. 1–99); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–99",
+   "pagines_text": 99,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-PUBLICITAT",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "13"
+     ],
+     "TX-RESIDUS": [
+      "36"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "6"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de 5 ordenances fiscals sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b34d70",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPB 0)",
+   "data": "2024-12-10",
+   "url": "http://bop.diba.cat/anunci/3705800",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3705800",
+   "fitxer": "documents/OF-2024-b34d70.md",
+   "pagines": 12,
+   "paraules": 4428,
+   "sha256": "cd23ef8d838e5a43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "PP-ESCOLA-BRESSOL",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-767129",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança general reguladora de preus públics (BOPB 0)",
+   "data": "2024-12-11",
+   "url": "http://bop.diba.cat/anunci/3706687",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3706687",
+   "fitxer": "documents/OF-2024-767129.md",
+   "pagines": 1,
+   "paraules": 327,
+   "sha256": "d143c73d912c998e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general reguladora de preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-9dba08",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança general reguladora de preus públics (DOGC 9312)",
+   "data": "2024-12-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002018&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002018&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-9dba08.md",
+   "pagines": 1,
+   "paraules": 353,
+   "sha256": "9dcafe9b8acdc699",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança general reguladora de preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9312
+    }
+   }
+  },
+  {
+   "id": "OF-2024-039a05",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 3 sobre taxes, preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de 5 ordenances fiscals sobre preus públics (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3716390",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716390",
+   "fitxer": null,
+   "pagines": 111,
+   "paraules": 55693,
+   "sha256": "8b33992453c5f60f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (111 pàgines). S'ha transcrit el que fa referència a Castellbisbal (pàg. 1–111); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–111",
+   "pagines_text": 111,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 3 sobre taxes, preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de 5 ordenances fiscals sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a247f0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la inscripció als cursos d'ofimàtica on line, adreçats als usuaris de la borsa de treball de l'Ajuntament (BOPB 0)",
+   "data": "2025-01-08",
+   "url": "https://bop.diba.cat/anunci/3717628/",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717628",
+   "fitxer": "documents/OF-2025-a247f0.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "5c04561a11214366",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la inscripció als cursos d'ofimàtica on line, adreçats als usuaris de la borsa de treball de l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5f3bbb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de la inscripció als cursos d'idiomes, adreçats als usuaris de la borsa de treball de l'Ajuntament (BOPB 0)",
+   "data": "2025-01-08",
+   "url": "https://bop.diba.cat/anunci/3717627/",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717627",
+   "fitxer": "documents/OF-2025-5f3bbb.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "6b119b208b1d32ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics de la inscripció als cursos d'idiomes, adreçats als usuaris de la borsa de treball de l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8b1da5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics (BOPB 0)",
+   "data": "2025-02-06",
+   "url": "http://bop.diba.cat/anunci/3728877",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3728877",
+   "fitxer": "documents/OF-2025-8b1da5.md",
+   "pagines": 5,
+   "paraules": 2208,
+   "sha256": "c29812069267f8e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3e0f86",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics (DOGC 9350)",
+   "data": "2025-02-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006302&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006302&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-3e0f86.md",
+   "pagines": 1,
+   "paraules": 150,
+   "sha256": "0847b5269efdb61c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9350
+    }
+   }
+  },
+  {
+   "id": "OF-2025-773366",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, inscripció als cursos de conducció de carretons elevadors (BOPB 0)",
+   "data": "2025-02-14",
+   "url": "http://bop.diba.cat/anunci/3732296",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3732296",
+   "fitxer": "documents/OF-2025-773366.md",
+   "pagines": 1,
+   "paraules": 173,
+   "sha256": "d8c1dd18e258ef71",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, inscripció als cursos de conducció de carretons elevadors",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-00150e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, Jornades per l'Equitat (BOPB 0)",
+   "data": "2025-03-19",
+   "url": "http://bop.diba.cat/anunci/3743499",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3743499",
+   "fitxer": "documents/OF-2025-00150e.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "65319cc3d84d2f9a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, Jornades per l'Equitat",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-80eda3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics, escola bressol La caseta i escola de música Miquel Blach (BOPB 0)",
+   "data": "2025-09-03",
+   "url": "http://bop.diba.cat/anunci/3810685",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3810685",
+   "fitxer": "documents/OF-2025-80eda3.md",
+   "pagines": 4,
+   "paraules": 1468,
+   "sha256": "d978c170a197c23f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics, escola bressol La caseta i escola de música Miquel Blach",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1584fb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, curs de Sage Contaplus (BOPB 0)",
+   "data": "2025-09-30",
+   "url": "http://bop.diba.cat/anunci/3817468",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3817468",
+   "fitxer": "documents/OF-2025-1584fb.md",
+   "pagines": 1,
+   "paraules": 163,
+   "sha256": "c0db3408c03d476d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, curs de Sage Contaplus",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1c7f06",
+   "titol": "Ordenances fiscals per a l'any 2025 — Anunci de referència — Preus públics, curs de Sage Contaplus (DOGC 9522)",
+   "data": "2025-10-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027045&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027045&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-1c7f06.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "cb323471c3ea779e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9522
+    }
+   }
+  },
+  {
+   "id": "OF-2025-afe141",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics, escola bressol La caseta i escola de música Miquel Blach (BOPB 0)",
+   "data": "2025-11-05",
+   "url": "http://bop.diba.cat/anunci/3840980",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3840980",
+   "fitxer": "documents/OF-2025-afe141.md",
+   "pagines": 4,
+   "paraules": 1496,
+   "sha256": "e389af8dfcec9a9f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360427",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics, escola bressol La caseta i escola de música Miquel Blach",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-35c62f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-03",
+   "url": "http://bop.diba.cat/anunci/3846782",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3846782",
+   "fitxer": null,
+   "pagines": 75,
+   "paraules": 420,
+   "sha256": "314529383c99855e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (75 pàgines). S'ha transcrit el que fa referència a Castellbisbal (pàg. 1–75); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–75",
+   "pagines_text": 74,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b040b1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-24",
+   "url": "http://bop.diba.cat/anunci/3877016",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877016",
+   "fitxer": "documents/OF-2025-b040b1.md",
+   "pagines": 71,
+   "paraules": 33940,
+   "sha256": "6e234735cdfed225",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (71 pàgines). S'ha transcrit el que fa referència a Castellbisbal (pàg. 1–71); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–71",
+   "pagines_text": 71,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "13"
+     ],
+     "TX-RESIDUS": [
+      "36"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-216a58",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics de l'Escola de Música i del Departament de Promoció Econòmica (BOPB 0)",
+   "data": "2026-02-03",
+   "url": "http://bop.diba.cat/anunci/3892000",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3892000",
+   "fitxer": "documents/OF-2026-216a58.md",
+   "pagines": 5,
+   "paraules": 1469,
+   "sha256": "ed8ca354b76ff7cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics de l'Escola de Música i del Departament de Promoció Econòmica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-497333",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics de l'Escola de Música i del Departament de Promoció Econòmica (DOGC 9602)",
+   "data": "2026-02-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036380&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036380&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-497333.md",
+   "pagines": 2,
+   "paraules": 547,
+   "sha256": "fd8f72c303c685a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics de l'Escola de Música i del Departament de Promoció Econòmica",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9602
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e74f48",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics de l'Escola de Música i del Departament de Promoció Econòmica (BOPB 0)",
+   "data": "2026-04-09",
+   "url": "http://bop.diba.cat/anunci/3915836",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3915836",
+   "fitxer": "documents/OF-2026-e74f48.md",
+   "pagines": 4,
+   "paraules": 1431,
+   "sha256": "5f978331ba64d739",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics de l'Escola de Música i del Departament de Promoció Econòmica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-97e4cc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per l'exposició de pancartes/cartells de publicitat d'empreses col·laboradores en campanyes de dinamització comercial (BOPB 0)",
+   "data": "2026-06-05",
+   "url": "http://bop.diba.cat/anunci/3951578",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3951578",
+   "fitxer": "documents/OF-2026-97e4cc.md",
+   "pagines": 2,
+   "paraules": 450,
+   "sha256": "019d5123e1f4f1e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "exposicio",
+    "modificacio": true,
+    "detall": "Preus públics per l'exposició de pancartes/cartells de publicitat d'empreses col·laboradores en campanyes de dinamització comercial",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e08437",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics per l'exposició de pancartes/cartells de publicitat d'empreses col·laboradores en campanyes de dinamització comercial (BOPB 0)",
+   "data": "2026-09-28",
+   "url": "http://bop.diba.cat/anunci/3993149",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3993149",
+   "fitxer": "documents/OF-2026-e08437.md",
+   "pagines": 23,
+   "paraules": 7675,
+   "sha256": "966d0f1b80075905",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-PUBLICITAT",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "exposicio",
+    "modificacio": true,
+    "detall": "Preus públics per l'exposició de pancartes/cartells de publicitat d'empreses col·laboradores en campanyes de dinamització comercial",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-37d7d5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (DOGC 9770)",
+   "data": "2026-10-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056589&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056589&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-37d7d5.md",
+   "pagines": 1,
+   "paraules": 388,
+   "sha256": "893d1aeba3d973db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20557196",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9770
+    }
+   }
+  },
+  {
+   "id": "OF-2026-08d655",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Preus públics (BOPB 0)",
+   "data": "2026-12-09",
+   "url": "http://bop.diba.cat/anunci/4024071",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4024071",
+   "fitxer": "documents/OF-2026-08d655.md",
+   "pagines": 1,
+   "paraules": 344,
+   "sha256": "a24de2e0e3ccfcf7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22629927",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

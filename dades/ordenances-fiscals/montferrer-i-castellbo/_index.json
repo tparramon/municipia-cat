@@ -1,0 +1,672 @@
+{
+ "municipi": {
+  "ine": "25140",
+  "nom": "Montferrer i Castellbò",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.montferrercastellbo.cat",
+  "slug_portal": "montferrericastellbo"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/montferrericastellbo/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 48,
+  "publicacions": 16,
+  "publicacions_text": 16,
+  "amb_text": 16
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-0db299",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPL 222)",
+   "data": "2024-11-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/222/202422209395.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/222/202422209395.pdf",
+   "fitxer": "documents/OF-2024-0db299.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "d61f66207fd8bd21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427215",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "TX-AIGUA",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "17"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 222
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ff8f2a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm.38, de l'ús per l'espai d'autocaravanes (BOPL 243)",
+   "data": "2024-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/243/2024243010458.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/243/2024243010458.pdf",
+   "fitxer": "documents/OF-2024-ff8f2a.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "08e6b9cbfc29909c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427215",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm.38, de l'ús per l'espai d'autocaravanes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bc9cf9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 17, taxa pel subministrament d'aigua, gas i electricitat (BOPL 9)",
+   "data": "2025-01-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/9/202590152.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/9/202590152.pdf",
+   "fitxer": "documents/OF-2025-bc9cf9.md",
+   "pagines": 2,
+   "paraules": 534,
+   "sha256": "539e2a4cd5bef542",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427215",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa pel subministrament d'aigua, gas i electricitat",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 9
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1ff3a7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, llicències d'autotaxi i altres vehicles de lloguer (BOPL 9)",
+   "data": "2025-01-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/9/202590153.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/9/202590153.pdf",
+   "fitxer": "documents/OF-2025-1ff3a7.md",
+   "pagines": 3,
+   "paraules": 962,
+   "sha256": "555fff827d60882a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427215",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, llicències d'autotaxi i altres vehicles de lloguer",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 9
+    }
+   }
+  },
+  {
+   "id": "OF-2025-13e13c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 4, impost sobre l'increment del valor dels terrenys de naturalesa urbana (BOPL 9)",
+   "data": "2025-01-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/9/202590154.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/9/202590154.pdf",
+   "fitxer": "documents/OF-2025-13e13c.md",
+   "pagines": 12,
+   "paraules": 6078,
+   "sha256": "e2b5d3b6902fd255",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427215",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 9
+    }
+   }
+  },
+  {
+   "id": "OF-2025-625d02",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm.38, de l'ús per l'espai d'autocaravanes (BOPL 27)",
+   "data": "2025-02-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/27/2025270955.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/27/2025270955.pdf",
+   "fitxer": "documents/OF-2025-625d02.md",
+   "pagines": 3,
+   "paraules": 1386,
+   "sha256": "c6cb1f8cd2063192",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18427215",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm.38, de l'ús per l'espai d'autocaravanes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 27
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6e212c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 39, preu públic pel servei de recàrrega de vehicles elèctrics (BOPL 234)",
+   "data": "2025-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010086.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010086.pdf",
+   "fitxer": "documents/OF-2025-6e212c.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "91040c5e6449ed4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 39, preu públic pel servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 234
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dd4d41",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 6, taxa per expedició de documents administratius (BOPL 234)",
+   "data": "2025-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010085.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010085.pdf",
+   "fitxer": "documents/OF-2025-dd4d41.md",
+   "pagines": 1,
+   "paraules": 193,
+   "sha256": "f7b4c79511290933",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 234
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8488f9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa de cementiri local (BOPL 234)",
+   "data": "2025-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010083.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/234/2025234010083.pdf",
+   "fitxer": "documents/OF-2025-8488f9.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "674d23efb6fe3ea7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa de cementiri local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 234
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d2ea48",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 6, taxa per expedició de documents administratius (BOPL 11)",
+   "data": "2026-01-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110297.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110297.pdf",
+   "fitxer": "documents/OF-2026-d2ea48.md",
+   "pagines": 6,
+   "paraules": 1877,
+   "sha256": "78048d5ac970b6c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 11
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3765fd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa de cementiri local (BOPL 11)",
+   "data": "2026-01-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110298.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110298.pdf",
+   "fitxer": "documents/OF-2026-3765fd.md",
+   "pagines": 3,
+   "paraules": 744,
+   "sha256": "1a50031b814d5308",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa de cementiri local",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 11
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cba3e7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 39, preu públic pel servei de recàrrega de vehicles elèctrics (BOPL 11)",
+   "data": "2026-01-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110299.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110299.pdf",
+   "fitxer": "documents/OF-2026-cba3e7.md",
+   "pagines": 3,
+   "paraules": 750,
+   "sha256": "c5bfad650bde4d89",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 39, preu públic pel servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 11
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ef1576",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 32, taxa per la prestació de serveis d'ensenyament en establiments municipals de la llar d'infants i casals de lleure (BOPL 64)",
+   "data": "2026-04-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/64/20266402468.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/64/20266402468.pdf",
+   "fitxer": "documents/OF-2026-ef1576.md",
+   "pagines": 1,
+   "paraules": 228,
+   "sha256": "6191178ae33381ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 32, taxa per la prestació de serveis d'ensenyament en establiments municipals de la llar d'infants i casals de lleure",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 64
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3e33d0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 40, taxa per la utilització del centre de serveis a les empreses Cowork (BOPL 103)",
+   "data": "2026-06-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304449.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/103/202610304449.pdf",
+   "fitxer": "documents/OF-2026-3e33d0.md",
+   "pagines": 1,
+   "paraules": 212,
+   "sha256": "e8d5c6b416cf648e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "40"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 40, taxa per la utilització del centre de serveis a les empreses Cowork",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 103
+    }
+   }
+  },
+  {
+   "id": "OF-2026-252eed",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 32, taxa per la prestació de serveis d'ensenyament en establiments municipals de la llar d'infants i casals de lleure (BOPL 106)",
+   "data": "2026-06-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/106/202610604616.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/106/202610604616.pdf",
+   "fitxer": "documents/OF-2026-252eed.md",
+   "pagines": 2,
+   "paraules": 656,
+   "sha256": "ff86218464cc6bca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 32, taxa per la prestació de serveis d'ensenyament en establiments municipals de la llar d'infants i casals de lleure",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 106
+    }
+   }
+  },
+  {
+   "id": "OF-2026-718279",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 40, taxa per la utilització del centre de serveis a les empreses Cowork (BOPL 127)",
+   "data": "2026-07-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/127/202612705734.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/127/202612705734.pdf",
+   "fitxer": "documents/OF-2026-718279.md",
+   "pagines": 7,
+   "paraules": 2439,
+   "sha256": "05972e10ec5afd1b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20748888",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "40"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 40, taxa per la utilització del centre de serveis a les empreses Cowork",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 127
+    }
+   }
+  }
+ ]
+}

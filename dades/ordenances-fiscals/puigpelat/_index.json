@@ -1,0 +1,497 @@
+{
+ "municipi": {
+  "ine": "43119",
+  "nom": "Puigpelat",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://puigpelat.altanet.org",
+  "slug_portal": "puigpelat"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/puigpelat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 121,
+  "publicacions": 11,
+  "publicacions_text": 11,
+  "amb_text": 11
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-cbd163",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — 5 ordenances fiscals sobre impostos i 2 sobre taxes (BOPT 0)",
+   "data": "2024-11-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10290&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10290&v=i",
+   "fitxer": "documents/OF-2024-cbd163.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "d150d8713518bcf2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "5 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8e0146",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 1, impost sobre béns immobles (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00165&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00165&v=i",
+   "fitxer": "documents/OF-2025-8e0146.md",
+   "pagines": 13,
+   "paraules": 6179,
+   "sha256": "c69c1394baac2100",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-225b8f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 2, impost sobre activitats econòmiques (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00158&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00158&v=i",
+   "fitxer": "documents/OF-2025-225b8f.md",
+   "pagines": 10,
+   "paraules": 4838,
+   "sha256": "a7ecd5c97924d7bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 2, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-01ffb7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00156&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00156&v=i",
+   "fitxer": "documents/OF-2025-01ffb7.md",
+   "pagines": 8,
+   "paraules": 3522,
+   "sha256": "1b5d21cb839b2597",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-562002",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 4, impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00155&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00155&v=i",
+   "fitxer": "documents/OF-2025-562002.md",
+   "pagines": 6,
+   "paraules": 2784,
+   "sha256": "9e68ba921f23244f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-976093",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per recollida d'escombraries o residus sòlids urbans (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00144&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00144&v=i",
+   "fitxer": "documents/OF-2025-976093.md",
+   "pagines": 4,
+   "paraules": 1335,
+   "sha256": "94965c5bcdca7188",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per recollida d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-db6567",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 5, impost sobre increment de valor dels terrenys de naturalesa urbana (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00140&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2025&num=00140&v=i",
+   "fitxer": "documents/OF-2025-db6567.md",
+   "pagines": 13,
+   "paraules": 6308,
+   "sha256": "94fed12d3d33d63b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 5, impost sobre increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f02a94",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la utilització de sales o dependències del Casal Municipal de Puigpelat (BOPT 0)",
+   "data": "2025-02-07",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250207&anyp=2025&num=01060&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250207&anyp=2025&num=01060&v=i",
+   "fitxer": "documents/OF-2025-f02a94.md",
+   "pagines": 4,
+   "paraules": 1303,
+   "sha256": "ef59ac0096f79c73",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18390921",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per la utilització de sales o dependències del Casal Municipal de Puigpelat",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-848d86",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos i 1 sobre taxes (BOPT 0)",
+   "data": "2025-11-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352773",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352773",
+   "fitxer": "documents/OF-2025-848d86.md",
+   "pagines": 1,
+   "paraules": 318,
+   "sha256": "66c1080facd515c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20616028",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4a"
+     ],
+     "IIVTNU": [
+      "5d"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e4e350",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos (BOPT 0)",
+   "data": "2026-11-25",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366938",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366938",
+   "fitxer": "documents/OF-2026-e4e350.md",
+   "pagines": 56,
+   "paraules": 22773,
+   "sha256": "76dbceae42b25c46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 56,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20616028",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4",
+      "4a"
+     ],
+     "IIVTNU": [
+      "5",
+      "5d"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e25871",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per recollida d'escombraries o residus sòlids urbans (BOPT 0)",
+   "data": "2026-11-25",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366937",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366937",
+   "fitxer": "documents/OF-2026-e25871.md",
+   "pagines": 5,
+   "paraules": 1363,
+   "sha256": "45e9681f29e3b91c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20616028",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per recollida d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

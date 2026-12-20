@@ -1,0 +1,428 @@
+{
+ "municipi": {
+  "ine": "43901",
+  "nom": "Deltebre",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "https://deltebre.cat",
+  "slug_portal": "deltebre"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/deltebre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 62,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-4a0a79",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPT 0)",
+   "data": "2024-11-15",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241115&anyp=2024&num=10433&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241115&anyp=2024&num=10433&v=i",
+   "fitxer": "documents/OF-2024-4a0a79.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "4a68292eb81d7474",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18414690",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-27d34f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 6 sobre taxes (BOPT 0)",
+   "data": "2024-12-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12342&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12342&v=i",
+   "fitxer": "documents/OF-2024-27d34f.md",
+   "pagines": 23,
+   "paraules": 7341,
+   "sha256": "403ec47b1a4131bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18414690",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15",
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-93cf7b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2024&num=12399&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2024&num=12399&v=i",
+   "fitxer": "documents/OF-2025-93cf7b.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "92388b9e1498fcfa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18414690",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c52557",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals / Articles 5 i 6 (BOPT 0)",
+   "data": "2025-03-03",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250303&anyp=2025&num=01611&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250303&anyp=2025&num=01611&v=i",
+   "fitxer": "documents/OF-2025-c52557.md",
+   "pagines": 6,
+   "paraules": 1827,
+   "sha256": "aa74dbe9f457bdb5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18414690",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals / Articles 5 i 6",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ba401d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals (BOPT 0)",
+   "data": "2025-06-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347451",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347451",
+   "fitxer": "documents/OF-2025-ba401d.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "aca39d3609831711",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18414690",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-77b619",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals / Article 6 (BOPT 0)",
+   "data": "2025-08-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349339",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349339",
+   "fitxer": "documents/OF-2025-77b619.md",
+   "pagines": 6,
+   "paraules": 1701,
+   "sha256": "b1cff4701559f59e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18414690",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, taxa per l'ús d'instal·lacions municipals i espais municipals / Article 6",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e75e04",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenances fiscals (BOPT 0)",
+   "data": "2025-11-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352733",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352733",
+   "fitxer": "documents/OF-2025-e75e04.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "7594eb429983b841",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20618508",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenances fiscals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bf3924",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenances fiscals (BOPT 0)",
+   "data": "2025-12-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354877",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354877",
+   "fitxer": "documents/OF-2025-bf3924.md",
+   "pagines": 22,
+   "paraules": 5966,
+   "sha256": "bfbd0f6106ced97a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20618508",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenances fiscals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e7d36b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPT 0)",
+   "data": "2026-11-13",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366558",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366558",
+   "fitxer": "documents/OF-2026-e7d36b.md",
+   "pagines": 1,
+   "paraules": 192,
+   "sha256": "ea58224d3927944a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22489545",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

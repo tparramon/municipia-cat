@@ -1,0 +1,496 @@
+{
+ "municipi": {
+  "ine": "43051",
+  "nom": "Cunit",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "http://www.cunit.cat",
+  "slug_portal": "cunit"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 28,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-0c005d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de derogació — 3 ordenances sobre preus públics (4.05, 4.08 i 4.13) (DOGC 9264)",
+   "data": "2024-10-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=996705&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=996705&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-0c005d.md",
+   "pagines": 2,
+   "paraules": 569,
+   "sha256": "98dd878601a945c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203813",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "3 ordenances sobre preus públics (4.05, 4.08 i 4.13)",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9264
+    }
+   }
+  },
+  {
+   "id": "OF-2024-88a4fa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de derogació — 3 ordenances sobre preus públics (4.05, 4.08 i 4.13) (BOPT 0)",
+   "data": "2024-10-09",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241009&anyp=2024&num=08725&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241009&anyp=2024&num=08725&v=i",
+   "fitxer": "documents/OF-2024-88a4fa.md",
+   "pagines": 2,
+   "paraules": 504,
+   "sha256": "c1a4b29c53e5d54b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203813",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "3 ordenances sobre preus públics (4.05, 4.08 i 4.13)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-10b7b6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3.13, taxa per la prestació del servei de recollida de residus municipals (BOPT 0)",
+   "data": "2024-10-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241023&anyp=2024&num=09490&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241023&anyp=2024&num=09490&v=i",
+   "fitxer": "documents/OF-2024-10b7b6.md",
+   "pagines": 2,
+   "paraules": 619,
+   "sha256": "0e3e1787252fdbc4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203813",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3.13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.13, taxa per la prestació del servei de recollida de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-869ec9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de derogació — 3 ordenances sobre preus públics (4.05, 4.08 i 4.13) (DOGC 9307)",
+   "data": "2024-12-10",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1001395&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1001395&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-869ec9.md",
+   "pagines": 2,
+   "paraules": 487,
+   "sha256": "aa6af092ab988d45",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203813",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "3 ordenances sobre preus públics (4.05, 4.08 i 4.13)",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9307
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c4b96c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de derogació — 3 ordenances sobre preus públics (4.05, 4.08 i 4.13) (BOPT 0)",
+   "data": "2024-12-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241211&anyp=2024&num=11126&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241211&anyp=2024&num=11126&v=i",
+   "fitxer": "documents/OF-2024-c4b96c.md",
+   "pagines": 2,
+   "paraules": 420,
+   "sha256": "65a83080920b6ad5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203813",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "derogacio",
+    "detall": "3 ordenances sobre preus públics (4.05, 4.08 i 4.13)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-89c211",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3.13, taxa per la prestació del servei de recollida de residus municipals (BOPT 0)",
+   "data": "2024-12-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=12022&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=12022&v=i",
+   "fitxer": "documents/OF-2024-89c211.md",
+   "pagines": 3,
+   "paraules": 1029,
+   "sha256": "0bdb079023fd8fb2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203813",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3.13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.13, taxa per la prestació del servei de recollida de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c3df12",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 2.4, impost d'obres construccions, instal·lacions i obres (ICIO) (BOPT 0)",
+   "data": "2025-11-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352536",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352536",
+   "fitxer": "documents/OF-2025-c3df12.md",
+   "pagines": 1,
+   "paraules": 192,
+   "sha256": "b192035655d003d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592371",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "2.4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.4, impost d'obres construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eb61d4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 2.4, impost d'obres construccions, instal·lacions i obres (ICIO) (BOPT 0)",
+   "data": "2026-01-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/355036",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/355036",
+   "fitxer": "documents/OF-2026-eb61d4.md",
+   "pagines": 8,
+   "paraules": 2749,
+   "sha256": "d53ec09d85a9c37a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592371",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "2.4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.4, impost d'obres construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d637cd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3.07, preus públics per la immobilització, retirada i permanència de vehicles al depòsit municipal (BOPT 0)",
+   "data": "2026-10-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365100",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365100",
+   "fitxer": "documents/OF-2026-d637cd.md",
+   "pagines": 1,
+   "paraules": 194,
+   "sha256": "3e7f96be711ca267",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22330002",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.07, preus públics per la immobilització, retirada i permanència de vehicles al depòsit municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3767d7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost sobre béns immobles (BOPT 0)",
+   "data": "2026-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366191",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366191",
+   "fitxer": "documents/OF-2026-3767d7.md",
+   "pagines": 1,
+   "paraules": 193,
+   "sha256": "6e75c4452abebb61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22330002",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d9218a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per prestació del servei de recollida de residus municipals (BOPT 0)",
+   "data": "2026-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366229",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366229",
+   "fitxer": "documents/OF-2026-d9218a.md",
+   "pagines": 1,
+   "paraules": 192,
+   "sha256": "ec5df820f1006215",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22330002",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3.13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per prestació del servei de recollida de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-790805",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 3.07, preus públics per la immobilització, retirada i permanència de vehicles al depòsit municipal (BOPT 0)",
+   "data": "2026-12-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367451",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367451",
+   "fitxer": "documents/OF-2026-790805.md",
+   "pagines": 3,
+   "paraules": 837,
+   "sha256": "d487047451cc9183",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22330002",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL",
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "3.07"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.07, preus públics per la immobilització, retirada i permanència de vehicles al depòsit municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

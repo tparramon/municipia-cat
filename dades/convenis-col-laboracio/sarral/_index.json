@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43142",
+  "nom": "Sarral",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://sarral.altanet.org",
+  "slug_portal": "sarral"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/sarral/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 4,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 4,
+  "errors": 0,
+  "pagines": 24,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2026-e1f8cb",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de la Conca de Barberà i l'Ajuntament de Sarral en relació al projecte Projecte Biblioteca Digital de la Conca de Barberà.",
+   "data": "2026-04-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_11_0367/2026_11_0367_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2026/2026_11_0367/2026_11_0367_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "15383e5ee3457264",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2025-3152af",
+   "titol": "Conveni entre l'Ajuntament de Sarral i el Consell Esportiu de les Garrigues per l'organització del Casal d'estiu 2025.",
+   "data": "2025-08-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1436/2025_11_1436_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1436/2025_11_1436_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "72068e5f07fc1908",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-c13d65",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament de Sarral per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (Rescat) per a la coordinació en matèria de protecció civil.",
+   "data": "2023-05-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0684/2023_5_0684_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0684/2023_5_0684_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "5728f7295b43234e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-37ad65",
+   "titol": "Conveni per a la  gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Sarral.",
+   "data": "2022-05-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3954/2022_11_3954_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3954/2022_11_3954_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 4439,
+   "sha256": "9377689a581cfb8d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

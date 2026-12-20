@@ -1,0 +1,563 @@
+{
+ "municipi": {
+  "ine": "08223",
+  "nom": "Sant Llorenç Savall",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.savall.cat",
+  "slug_portal": "santllorencsavall"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santllorencsavall/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 231,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-970742",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 6 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-11-06",
+   "url": "http://bop.diba.cat/anunci/3693621",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693621",
+   "fitxer": "documents/OF-2024-970742.md",
+   "pagines": 2,
+   "paraules": 633,
+   "sha256": "3eebc83a24714516",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360449",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "24"
+     ],
+     "TX-CLAVEGUERAM": [
+      "18"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 6 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f2128a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 6 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-23",
+   "url": "http://bop.diba.cat/anunci/3713905",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713905",
+   "fitxer": "documents/OF-2024-f2128a.md",
+   "pagines": 108,
+   "paraules": 57443,
+   "sha256": "4427d01b2dd865e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (108 pàgines). S'ha transcrit el que fa referència a Sant Llorenç Savall (pàg. 1–108); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–108",
+   "pagines_text": 108,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360449",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "24"
+     ],
+     "TX-CLAVEGUERAM": [
+      "18"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 6 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-94de2b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 29, taxa de subministrament d'aigua (BOPB 0)",
+   "data": "2025-03-10",
+   "url": "http://bop.diba.cat/anunci/3741638",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3741638",
+   "fitxer": "documents/OF-2025-94de2b.md",
+   "pagines": 2,
+   "paraules": 355,
+   "sha256": "6a19b485b5a0e388",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360449",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ba42d9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 29, taxa de subministrament d'aigua (BOPB 0)",
+   "data": "2025-05-06",
+   "url": "http://bop.diba.cat/anunci/3765589",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765589",
+   "fitxer": "documents/OF-2025-ba42d9.md",
+   "pagines": 5,
+   "paraules": 1673,
+   "sha256": "392470c2649d26bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360449",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f5159d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-11-06",
+   "url": "http://bop.diba.cat/anunci/3853335",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3853335",
+   "fitxer": "documents/OF-2025-f5159d.md",
+   "pagines": 3,
+   "paraules": 659,
+   "sha256": "c06595dbdabb2b9f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20573203",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "24"
+     ],
+     "TX-CLAVEGUERAM": [
+      "18"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-799b55",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3879817",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879817",
+   "fitxer": "documents/OF-2025-799b55.md",
+   "pagines": 108,
+   "paraules": 60888,
+   "sha256": "28cccc01259f179e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (108 pàgines). S'ha transcrit el que fa referència a Sant Llorenç Savall (pàg. 1–108); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–108",
+   "pagines_text": 108,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20573203",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "24"
+     ],
+     "TX-CLAVEGUERAM": [
+      "18"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9dee4d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 13 sobre taxes, 2 sobre preus públics i l'Ordenança de contribucions especials / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-11-04",
+   "url": "http://bop.diba.cat/anunci/4010710",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4010710",
+   "fitxer": "documents/OF-2026-9dee4d.md",
+   "pagines": 3,
+   "paraules": 921,
+   "sha256": "ca0d309c8c7915b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22433747",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "CE": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "24"
+     ],
+     "TX-CLAVEGUERAM": [
+      "18"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "23"
+     ],
+     "TX-TAULES": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "19"
+     ],
+     "TX-RASES": [
+      "27"
+     ],
+     "TX-GRUA": [
+      "20"
+     ],
+     "TX-PUBLICITAT": [
+      "25"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ],
+     "TX-AUTOTAXI": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 13 sobre taxes, 2 sobre preus públics i l'Ordenança de contribucions especials / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

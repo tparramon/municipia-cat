@@ -1,0 +1,625 @@
+{
+ "municipi": {
+  "ine": "25209",
+  "nom": "Sort",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "https://sort.cat",
+  "slug_portal": "sort"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/sort/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 106,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-14fe79",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 6 sobre taxes (BOPL 201)",
+   "data": "2024-10-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/201/202420108233.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/201/202420108233.pdf",
+   "fitxer": "documents/OF-2024-14fe79.md",
+   "pagines": 2,
+   "paraules": 470,
+   "sha256": "998833faae04da36",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250660",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 201
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4c1a35",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 6 sobre taxes (DOGC 9278)",
+   "data": "2024-10-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998107&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998107&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-4c1a35.md",
+   "pagines": 1,
+   "paraules": 520,
+   "sha256": "ccb6e5e3f0dae1bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250660",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9278
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5c3b4a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per l'ocupació privativa i aprofitament especial del domini públic (BOPL 219)",
+   "data": "2024-11-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/219/202421909184.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/219/202421909184.pdf",
+   "fitxer": "documents/OF-2024-5c3b4a.md",
+   "pagines": 1,
+   "paraules": 385,
+   "sha256": "52e39b6fd8ddf544",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250660",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'ocupació privativa i aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 219
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6eb0c2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per l'ocupació privativa i aprofitament especial del domini públic (DOGC 9295)",
+   "data": "2024-11-21",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1000188&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1000188&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-6eb0c2.md",
+   "pagines": 1,
+   "paraules": 470,
+   "sha256": "c246e041c5beed45",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250660",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per l'ocupació privativa i aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9295
+    }
+   }
+  },
+  {
+   "id": "OF-2024-49b0d9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 6 sobre taxes (BOPL 243)",
+   "data": "2024-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/243/2024243010401.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/243/2024243010401.pdf",
+   "fitxer": "documents/OF-2024-49b0d9.md",
+   "pagines": 38,
+   "paraules": 16316,
+   "sha256": "a5ad7fd46b2cc7db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 38,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250660",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-GRUA",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 6 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2024-28fbff",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 31, taxa per l'ocupació privativa i aprofitament especial del domini públic (BOPL 247)",
+   "data": "2024-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010682.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010682.pdf",
+   "fitxer": "documents/OF-2024-28fbff.md",
+   "pagines": 8,
+   "paraules": 3280,
+   "sha256": "0cec3691be505b33",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250660",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per l'ocupació privativa i aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-813e5b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 1, impost sobre béns immobles (BOPL 99)",
+   "data": "2025-05-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/99/20259904250.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/99/20259904250.pdf",
+   "fitxer": "documents/OF-2025-813e5b.md",
+   "pagines": 1,
+   "paraules": 377,
+   "sha256": "1698905399cfe84e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18250660",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 99
+    }
+   }
+  },
+  {
+   "id": "OF-2025-33dcb0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (IBI) (BOPL 186)",
+   "data": "2025-10-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/186/202518607743.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/186/202518607743.pdf",
+   "fitxer": "documents/OF-2025-33dcb0.md",
+   "pagines": 14,
+   "paraules": 6896,
+   "sha256": "9b6ccfe93b8855d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20351610",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 186
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ff0904",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 6 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 209)",
+   "data": "2025-11-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908940.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908940.pdf",
+   "fitxer": "documents/OF-2025-ff0904.md",
+   "pagines": 2,
+   "paraules": 326,
+   "sha256": "b4354a8a7cdb2da8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20351610",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-GUALS",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "6 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2025-09d8c1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 6 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPL 243)",
+   "data": "2025-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010591.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/243/2025243010591.pdf",
+   "fitxer": "documents/OF-2025-09d8c1.md",
+   "pagines": 34,
+   "paraules": 9950,
+   "sha256": "ab2722631eeffe29",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20351610",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-GUALS",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "6 ordenances fiscals sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2026-416cf5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 22/12/2025 / OF núm. 31, annex tarifes, secció 1bis (BOPL 21)",
+   "data": "2026-02-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/21/2026210613.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/21/2026210613.pdf",
+   "fitxer": "documents/OF-2026-416cf5.md",
+   "pagines": 2,
+   "paraules": 402,
+   "sha256": "e312a4d459ef64af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20351610",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "31"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 22/12/2025 / OF núm. 31, annex tarifes, secció 1bis",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 21
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b0d21e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes i 1 sobre preu públic / Inclou derogació de l'OF núm. 23 i l'OF núm. 29 (BOPL 211)",
+   "data": "2026-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109199.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109199.pdf",
+   "fitxer": "documents/OF-2026-b0d21e.md",
+   "pagines": 2,
+   "paraules": 507,
+   "sha256": "224a5b04ccd94dbe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes i 1 sobre preu públic / Inclou derogació de l'OF núm. 23 i l'OF núm. 29",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
+  }
+ ]
+}

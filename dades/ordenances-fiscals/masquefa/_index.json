@@ -1,0 +1,937 @@
+{
+ "municipi": {
+  "ine": "08119",
+  "nom": "Masquefa",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://masquefa.cat",
+  "slug_portal": "masquefa"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/masquefa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 233,
+  "publicacions": 20,
+  "publicacions_text": 19,
+  "amb_text": 19
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-5bd526",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-10-24",
+   "url": "http://bop.diba.cat/anunci/3687623",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3687623",
+   "fitxer": "documents/OF-2024-5bd526.md",
+   "pagines": 2,
+   "paraules": 486,
+   "sha256": "186e57c24f3b9566",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-3db4e6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança núm. 27 general dels preus públics - Annex VI (BOPB 0)",
+   "data": "2024-12-05",
+   "url": "http://bop.diba.cat/anunci/3704652",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3704652",
+   "fitxer": "documents/OF-2024-3db4e6.md",
+   "pagines": 3,
+   "paraules": 1850,
+   "sha256": "ae76cc73ccc4b12e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança núm. 27 general dels preus públics — Annex VI",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-0c11a0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Ordenança núm. 27 general dels preus públics - Annex VI (DOGC 9306)",
+   "data": "2024-12-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1001231&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1001231&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2024-0c11a0.md",
+   "pagines": 1,
+   "paraules": 396,
+   "sha256": "d9bd8fd181d976e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenança núm. 27 general dels preus públics — Annex VI",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9306
+    }
+   }
+  },
+  {
+   "id": "OF-2024-01d913",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3708835",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3708835",
+   "fitxer": "documents/OF-2024-01d913.md",
+   "pagines": 99,
+   "paraules": 4677,
+   "sha256": "39ce717a1cad0289",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (99 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 20–21, 24–28, 35–36, 51–52, 98–99); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "20–21, 24–28, 35–36, 51–52, 98–99",
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-92e31f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 27, annex III, preus del servei del Complex Esportiu Municipal (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3708837",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3708837",
+   "fitxer": "documents/OF-2024-92e31f.md",
+   "pagines": 4,
+   "paraules": 1280,
+   "sha256": "6af7e91b733db81a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-GENERAL": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 27, annex III, preus del servei del Complex Esportiu Municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-915105",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança núm. 27 general dels preus públics - Annex VI (BOPB 0)",
+   "data": "2025-02-11",
+   "url": "http://bop.diba.cat/anunci/3730607",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3730607",
+   "fitxer": null,
+   "pagines": 32,
+   "paraules": 10909,
+   "sha256": "1ef2e6b9c8b7071c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (32 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 1–14, 16–29, 31–32); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–14, 16–29, 31–32",
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança núm. 27 general dels preus públics — Annex VI",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-56c3b7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 27, annex III, preus del servei del Complex Esportiu Municipal (BOPB 0)",
+   "data": "2025-02-13",
+   "url": "http://bop.diba.cat/anunci/3731055",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3731055",
+   "fitxer": "documents/OF-2025-56c3b7.md",
+   "pagines": 34,
+   "paraules": 11412,
+   "sha256": "c80459874a23e183",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (34 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 1–18, 20–34); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–18, 20–34",
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ],
+     "PP-ACTIVITATS": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 27, annex III, preus del servei del Complex Esportiu Municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8ae119",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança núm. 27 general dels preus públics - Annex VI (DOGC 9353)",
+   "data": "2025-02-18",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006702&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006702&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-8ae119.md",
+   "pagines": 1,
+   "paraules": 329,
+   "sha256": "99abfeeed56ab6ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança núm. 27 general dels preus públics — Annex VI",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9353
+    }
+   }
+  },
+  {
+   "id": "OF-2025-428276",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 27, preus públics, annex III (BOPB 0)",
+   "data": "2025-07-11",
+   "url": "http://bop.diba.cat/anunci/3792308",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3792308",
+   "fitxer": "documents/OF-2025-428276.md",
+   "pagines": 4,
+   "paraules": 1693,
+   "sha256": "9aa3b3d6d509efcc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 27, preus públics, annex III",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2d9d75",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 27, preus públics, annex III (BOPB 0)",
+   "data": "2025-09-04",
+   "url": "http://bop.diba.cat/anunci/3811826",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3811826",
+   "fitxer": "documents/OF-2025-2d9d75.md",
+   "pagines": 34,
+   "paraules": 11950,
+   "sha256": "42b6ff0bba8d729a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (34 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 1–18, 20–34); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–18, 20–34",
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18295477",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ],
+     "PP-ACTIVITATS": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 27, preus públics, annex III",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b3970a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3843810",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3843810",
+   "fitxer": "documents/OF-2025-b3970a.md",
+   "pagines": 1,
+   "paraules": 470,
+   "sha256": "5bd7229154ca6b30",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525658",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-34fb6a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3875299",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875299",
+   "fitxer": "documents/OF-2025-34fb6a.md",
+   "pagines": 69,
+   "paraules": 4398,
+   "sha256": "88665f5b09114b23",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (69 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 5–6, 9–13, 23–24, 33–34, 68–69); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "5–6, 9–13, 23–24, 33–34, 68–69",
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525658",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5a12dc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 27, preus públics, Casal d'Estiu Municipal / Article 5 (BOPB 0)",
+   "data": "2026-04-13",
+   "url": "http://bop.diba.cat/anunci/3924828",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3924828",
+   "fitxer": "documents/OF-2026-5a12dc.md",
+   "pagines": 4,
+   "paraules": 1337,
+   "sha256": "c2fbb2628450bb62",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525658",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 27, preus públics, Casal d'Estiu Municipal / Article 5",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c46f61",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 27, preus públics, escola municipal de música / Annex VII (DOGC 9674)",
+   "data": "2026-05-28",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045381&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045381&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-c46f61.md",
+   "pagines": 6,
+   "paraules": 2753,
+   "sha256": "b69f1710aeb181a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525658",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ],
+     "PP-ACTIVITATS": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 27, preus públics, escola municipal de música / Annex VII",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9674
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8e2e9e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 27, preus públics, escola municipal de música / Annex VII (BOPB 0)",
+   "data": "2026-05-29",
+   "url": "http://bop.diba.cat/anunci/3945826",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3945826",
+   "fitxer": "documents/OF-2026-8e2e9e.md",
+   "pagines": 7,
+   "paraules": 2791,
+   "sha256": "b7861cc552c581d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525658",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ],
+     "PP-ACTIVITATS": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 27, preus públics, escola municipal de música / Annex VII",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7928bc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 27, preus públics, Casal d'Estiu Municipal / Article 5 (BOPB 0)",
+   "data": "2026-06-02",
+   "url": "http://bop.diba.cat/anunci/3949351",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3949351",
+   "fitxer": "documents/OF-2026-7928bc.md",
+   "pagines": 33,
+   "paraules": 11449,
+   "sha256": "083ea04b1f9d6ecd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (33 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 1–17, 19–33); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–17, 19–33",
+   "pagines_text": 32,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525658",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ],
+     "PP-ESPORTS": [
+      "27"
+     ],
+     "PP-ACTIVITATS": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 27, preus públics, Casal d'Estiu Municipal / Article 5",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0c8002",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 27, preus públics, escola municipal de música / Annex VII (BOPB 0)",
+   "data": "2026-07-23",
+   "url": "http://bop.diba.cat/anunci/3971260",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3971260",
+   "fitxer": "documents/OF-2026-0c8002.md",
+   "pagines": 37,
+   "paraules": 12206,
+   "sha256": "407a2706382e7a1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (37 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 1–16, 18–33, 35–37); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–16, 18–33, 35–37",
+   "pagines_text": 35,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525658",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "27"
+     ],
+     "PP-ESPORTS": [
+      "27"
+     ],
+     "PP-ACTIVITATS": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 27, preus públics, escola municipal de música / Annex VII",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-711e51",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de contribucions especials (BOPB 0)",
+   "data": "2026-10-29",
+   "url": "http://bop.diba.cat/anunci/4006957",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4006957",
+   "fitxer": "documents/OF-2026-711e51.md",
+   "pagines": 2,
+   "paraules": 808,
+   "sha256": "2dab9b2ca15230b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22404995",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-GRUA",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ],
+     "TX-ACTIVITATS": [
+      "8",
+      "22"
+     ],
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "26"
+     ],
+     "TX-PUBLICITAT": [
+      "22"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-54f1e6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 21, tarifes del CRARC, Centre de Recuperació d'amfibis i Rèptils de Catalunya / Annex I apartat a) (BOPB 0)",
+   "data": "2026-10-30",
+   "url": "http://bop.diba.cat/anunci/4007642",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007642",
+   "fitxer": "documents/OF-2026-54f1e6.md",
+   "pagines": 3,
+   "paraules": 1146,
+   "sha256": "ed5d57a4d131684e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22404995",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, tarifes del CRARC, Centre de Recuperació d'amfibis i Rèptils de Catalunya / Annex I apartat a)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6ad342",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de contribucions especials (BOPB 0)",
+   "data": "2026-12-18",
+   "url": "http://bop.diba.cat/anunci/4028814",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028814",
+   "fitxer": "documents/OF-2026-6ad342.md",
+   "pagines": 87,
+   "paraules": 2552,
+   "sha256": "aacbdfa50bae4d35",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (87 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 39–40, 54–55, 86–87); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "39–40, 54–55, 86–87",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22404995",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 7 sobre taxes i l'Ordenança general de contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

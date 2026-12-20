@@ -1,0 +1,416 @@
+{
+ "municipi": {
+  "ine": "08001",
+  "nom": "Abrera",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "http://www.ajuntamentabrera.cat",
+  "slug_portal": "abrera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 78,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-90d9d3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692447",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692447",
+   "fitxer": "documents/OF-2024-90d9d3.md",
+   "pagines": 2,
+   "paraules": 651,
+   "sha256": "f6da108be0bc241f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349754",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a8024a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3715712",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715712",
+   "fitxer": "documents/OF-2024-a8024a.md",
+   "pagines": 113,
+   "paraules": 10459,
+   "sha256": "4481132224f9daf2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (113 pàgines). S'ha transcrit el que fa referència a Abrera (pàg. 1, 5–6, 44–45, 64–65, 72–73, 80–81, 83–84, 86–87, 89–90, 95–96, 99–102, 112–113); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 5–6, 44–45, 64–65, 72–73, 80–81, 83–84, 86–87, 89–90, 95–96, 99–102, 112–113",
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18349754",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-07efee",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-29",
+   "url": "http://bop.diba.cat/anunci/3844724",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3844724",
+   "fitxer": "documents/OF-2025-07efee.md",
+   "pagines": 2,
+   "paraules": 623,
+   "sha256": "2f575f9674a120bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515446",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f869a0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa per la utilització especial i privativa, temporal o permanent, de béns de domini públic i la prestació de serveis municipals (BOPB 0)",
+   "data": "2025-12-05",
+   "url": "http://bop.diba.cat/anunci/3869003",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3869003",
+   "fitxer": "documents/OF-2025-f869a0.md",
+   "pagines": 2,
+   "paraules": 532,
+   "sha256": "cdfea7f9bfde3b5a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515446",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la utilització especial i privativa, temporal o permanent, de béns de domini públic i la prestació de serveis municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-25831c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-19",
+   "url": "http://bop.diba.cat/anunci/3875523",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875523",
+   "fitxer": "documents/OF-2025-25831c.md",
+   "pagines": 124,
+   "paraules": 11618,
+   "sha256": "628ee281224c9f13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (124 pàgines). S'ha transcrit el que fa referència a Abrera (pàg. 1, 5–6, 43–44, 64–65, 72–74, 86–89, 91–92, 94–95, 112–116, 118–120, 123–124); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 5–6, 43–44, 64–65, 72–74, 86–89, 91–92, 94–95, 112–116, 118–120, 123–124",
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515446",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "17"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-339e46",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 13, taxa per la utilització especial i privativa, temporal o permanent, de béns de domini públic i la prestació de serveis municipals (BOPB 0)",
+   "data": "2026-02-05",
+   "url": "http://bop.diba.cat/anunci/3893107",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3893107",
+   "fitxer": "documents/OF-2026-339e46.md",
+   "pagines": 17,
+   "paraules": 6923,
+   "sha256": "f3263d0d0d490997",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515446",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la utilització especial i privativa, temporal o permanent, de béns de domini públic i la prestació de serveis municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d7059e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos (2, 4, 5 i 6) (BOPB 0)",
+   "data": "2026-11-02",
+   "url": "http://bop.diba.cat/anunci/4009734",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4009734",
+   "fitxer": "documents/OF-2026-d7059e.md",
+   "pagines": 2,
+   "paraules": 556,
+   "sha256": "20e94f76b785e3c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420908",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos (2, 4, 5 i 6)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1505 @@
+{
+ "municipi": {
+  "ine": "43907",
+  "nom": "Canonja",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://www.lacanonja.cat",
+  "slug_portal": "lacanonja"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lacanonja/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 55,
+  "publicacions": 39,
+  "publicacions_text": 38,
+  "amb_text": 38
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-fb8b97",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, impost sobre béns immobles i OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries (BOPT 0)",
+   "data": "2024-10-15",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241015&anyp=2024&num=08977&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241015&anyp=2024&num=08977&v=i",
+   "fitxer": "documents/OF-2024-fb8b97.md",
+   "pagines": 1,
+   "paraules": 214,
+   "sha256": "994544bf0a888ee5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre béns immobles i OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b845de",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic del sopar cap d'any (BOPT 0)",
+   "data": "2024-11-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241126&anyp=2024&num=10769&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241126&anyp=2024&num=10769&v=i",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "f6cbccdff4b4dff6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic del sopar cap d'any",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-17507f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2, impost sobre béns immobles i OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries (BOPT 0)",
+   "data": "2024-12-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241212&anyp=2024&num=11202&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241212&anyp=2024&num=11202&v=i",
+   "fitxer": "documents/OF-2024-17507f.md",
+   "pagines": 4,
+   "paraules": 1240,
+   "sha256": "c1fb9f7f36e7ffec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre béns immobles i OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-dd0986",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, reguladora de les taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic (BOPT 0)",
+   "data": "2024-12-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241213&anyp=2024&num=11269&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241213&anyp=2024&num=11269&v=i",
+   "fitxer": "documents/OF-2024-dd0986.md",
+   "pagines": 1,
+   "paraules": 206,
+   "sha256": "2894c309898b3078",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, reguladora de les taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d1839e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic del llibre de màgia (BOPT 0)",
+   "data": "2025-01-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250121&anyp=2025&num=00260&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250121&anyp=2025&num=00260&v=i",
+   "fitxer": "documents/OF-2025-d1839e.md",
+   "pagines": 1,
+   "paraules": 71,
+   "sha256": "b7014bdbc2ac34c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic del llibre de màgia",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d0c0bd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 12, preus públics (BOPT 0)",
+   "data": "2025-02-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250213&anyp=2025&num=01166&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250213&anyp=2025&num=01166&v=i",
+   "fitxer": "documents/OF-2025-d0c0bd.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "fe7842cb65c5081f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-200b16",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 12, preus públics (DOGC 9352)",
+   "data": "2025-02-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006515&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006515&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-200b16.md",
+   "pagines": 1,
+   "paraules": 274,
+   "sha256": "51261b658eeaa4eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9352
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fb3054",
+   "titol": "Ordenances fiscals per a l'any 2025 — Exposició al públic — OF núm. 11, taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic (BOPT 0)",
+   "data": "2025-02-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250219&anyp=2025&num=01253&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250219&anyp=2025&num=01253&v=i",
+   "fitxer": "documents/OF-2025-fb3054.md",
+   "pagines": 1,
+   "paraules": 102,
+   "sha256": "457d6a3fd1e7d516",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "exposicio",
+    "detall": "OF núm. 11, taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6c851e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic ball i concurs de disfresses de Carnaval (BOPT 0)",
+   "data": "2025-02-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250226&anyp=2025&num=01656&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250226&anyp=2025&num=01656&v=i",
+   "fitxer": "documents/OF-2025-6c851e.md",
+   "pagines": 1,
+   "paraules": 75,
+   "sha256": "9c5dcf83f303fa52",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic ball i concurs de disfresses de Carnaval",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-664639",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic de l'espectacle \"Suspiros de España\" (BOPT 0)",
+   "data": "2025-03-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250313&anyp=2025&num=02110&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250313&anyp=2025&num=02110&v=i",
+   "fitxer": "documents/OF-2025-664639.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "f087ebc3fc1387c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic de l'espectacle \"Suspiros de España\"",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-519a20",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, preus públics (BOPT 0)",
+   "data": "2025-04-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/344529/modificacio-de-l-ordenanca-reguladora-de-preus-publics-aprovacio-definitiva-ajuntament-canonja",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/344529",
+   "fitxer": "documents/OF-2025-519a20.md",
+   "pagines": 3,
+   "paraules": 811,
+   "sha256": "98611701e894dbcc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "PP-ACTIVITATS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2fa58b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 12/12/2024 / OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries (BOPT 0)",
+   "data": "2025-04-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/344706",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/344706",
+   "fitxer": "documents/OF-2025-2fa58b.md",
+   "pagines": 1,
+   "paraules": 238,
+   "sha256": "214435551414cd0a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 12/12/2024 / OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-989bda",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per a l'activitat de la Festa de la Municipalitat: Nit de festa (BOPT 0)",
+   "data": "2025-04-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/344711",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/344711",
+   "fitxer": "documents/OF-2025-989bda.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "672a637a636d0368",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per a l'activitat de la Festa de la Municipalitat: Nit de festa",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-491c49",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 12, preus públics (DOGC 9398)",
+   "data": "2025-04-23",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1012374&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1012374&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-491c49.md",
+   "pagines": 1,
+   "paraules": 141,
+   "sha256": "60c58b3d1bcf5649",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9398
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5e28b9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per la venda d'entrades per visitar l'Espai Mammuthus (BOPT 0)",
+   "data": "2025-06-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347506",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347506",
+   "fitxer": "documents/OF-2025-5e28b9.md",
+   "pagines": 1,
+   "paraules": 402,
+   "sha256": "51e4273f92a8887e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics per la venda d'entrades per visitar l'Espai Mammuthus",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-82c97e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, servei de recàrrega de vehicles elèctrics en els punts de recàrrega ràpida de titularitat municipal (BOPT 0)",
+   "data": "2025-09-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350000",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350000",
+   "fitxer": "documents/OF-2025-82c97e.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "28d8b52358404aed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18231812",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic, servei de recàrrega de vehicles elèctrics en els punts de recàrrega ràpida de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-593ba3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 12, preus públics (BOPT 0)",
+   "data": "2025-10-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351166",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351166",
+   "fitxer": "documents/OF-2025-593ba3.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "12e6bd642b09ead2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-23b16a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic (BOPT 0)",
+   "data": "2025-10-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351186",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351186",
+   "fitxer": "documents/OF-2025-23b16a.md",
+   "pagines": 1,
+   "paraules": 206,
+   "sha256": "2cf2359f126eabec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ee8c64",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 12, preus públics (DOGC 9523)",
+   "data": "2025-10-20",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027201&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027201&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-ee8c64.md",
+   "pagines": 1,
+   "paraules": 274,
+   "sha256": "65dba8bacaaf928b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9523
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ba631a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries (BOPT 0)",
+   "data": "2025-10-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352024",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352024",
+   "fitxer": "documents/OF-2025-ba631a.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "a1bc282a44fd6fb8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f8ca1b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics (BOPT 0)",
+   "data": "2025-12-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353705",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353705",
+   "fitxer": "documents/OF-2025-f8ca1b.md",
+   "pagines": 3,
+   "paraules": 1094,
+   "sha256": "a193e6671204c8ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "12"
+     ],
+     "PP-EQUIPAMENTS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-31f472",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic (BOPT 0)",
+   "data": "2025-12-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353487",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353487",
+   "fitxer": "documents/OF-2025-31f472.md",
+   "pagines": 1,
+   "paraules": 302,
+   "sha256": "eded9700f2d39806",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxes per prestació de serveis i per utilització privativa o aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-da94b7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, abonament de temporada hivern-primavera 2026 d'actuacions a l'Orfeó Canongí (BOPT 0)",
+   "data": "2025-12-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353939",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353939",
+   "fitxer": "documents/OF-2025-da94b7.md",
+   "pagines": 1,
+   "paraules": 102,
+   "sha256": "f8836d7989d3533a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic, abonament de temporada hivern-primavera 2026 d'actuacions a l'Orfeó Canongí",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a2f8c7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 12, preus públics (DOGC 9564)",
+   "data": "2025-12-16",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1032144&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1032144&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-a2f8c7.md",
+   "pagines": 1,
+   "paraules": 141,
+   "sha256": "2ec0cf83ddd9e31a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9564
+    }
+   }
+  },
+  {
+   "id": "OF-2025-88602e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries (BOPT 0)",
+   "data": "2025-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354016",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354016",
+   "fitxer": "documents/OF-2025-88602e.md",
+   "pagines": 2,
+   "paraules": 532,
+   "sha256": "dee3b0fef83d41f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxa pel servei de recollida i eliminació d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b33088",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per l'Esquiada Jove 2026 (BOPT 0)",
+   "data": "2026-01-02",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354798",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354798",
+   "fitxer": "documents/OF-2026-b33088.md",
+   "pagines": 1,
+   "paraules": 88,
+   "sha256": "d34af426cf0dbdff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'Esquiada Jove 2026",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5d2b6a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per l'activitat de ball i concurs de disfresses de Carnaval (BOPT 0)",
+   "data": "2026-02-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356326",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356326",
+   "fitxer": "documents/OF-2026-5d2b6a.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "ad2859e37298b081",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per l'activitat de ball i concurs de disfresses de Carnaval",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a676ce",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la venda d'entrades per visitar l'Espai Mammuthus (BOPT 0)",
+   "data": "2026-04-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358442",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358442",
+   "fitxer": "documents/OF-2026-a676ce.md",
+   "pagines": 1,
+   "paraules": 302,
+   "sha256": "7bb95bda8915d6f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic per la venda d'entrades per visitar l'Espai Mammuthus",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-79b42d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 12, preus públics (BOPT 0)",
+   "data": "2026-06-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360662",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360662",
+   "fitxer": "documents/OF-2026-79b42d.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "e47f0d801ab1d447",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5cfc7e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 12, preus públics (DOGC 9679)",
+   "data": "2026-06-04",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046140&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046140&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-5cfc7e.md",
+   "pagines": 1,
+   "paraules": 275,
+   "sha256": "0efc7c73d4da8b0d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9679
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a6af3f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 12, preus públics (BOPT 0)",
+   "data": "2026-07-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362591",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362591",
+   "fitxer": "documents/OF-2026-a6af3f.md",
+   "pagines": 3,
+   "paraules": 1234,
+   "sha256": "a6a36a5adb676290",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5f5d0a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 12, preus públics (DOGC 9761)",
+   "data": "2026-09-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055464&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055464&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-5f5d0a.md",
+   "pagines": 1,
+   "paraules": 142,
+   "sha256": "a68a2e6764225bc5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9761
+    }
+   }
+  },
+  {
+   "id": "OF-2026-90d4e1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 12, preus públics (DOGC 9771)",
+   "data": "2026-10-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056648&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056648&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-90d4e1.md",
+   "pagines": 1,
+   "paraules": 274,
+   "sha256": "c89bed09c2ba3102",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315676",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9771
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ba307e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 12, preus públics (BOPT 0)",
+   "data": "2026-10-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365010",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365010",
+   "fitxer": "documents/OF-2026-ba307e.md",
+   "pagines": 1,
+   "paraules": 240,
+   "sha256": "35b997f896a85d57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315676",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e6b6a0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (7, 14 i 16) (BOPT 0)",
+   "data": "2026-10-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365009",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365009",
+   "fitxer": "documents/OF-2026-e6b6a0.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "bfaa74109676a213",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315676",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (7, 14 i 16)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b36321",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic esquiada jove (BOPT 0)",
+   "data": "2026-11-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366868",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366868",
+   "fitxer": "documents/OF-2026-b36321.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "20c71bc95bf17e4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315676",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic esquiada jove",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6c765b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic del conjunt d'espectacles familiars temporada hivern/primavera (BOPT 0)",
+   "data": "2026-11-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366838",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366838",
+   "fitxer": "documents/OF-2026-6c765b.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "fc9472ad7bc3da87",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315676",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic del conjunt d'espectacles familiars temporada hivern/primavera",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ff9a3c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (7, 14 i 16) (BOPT 0)",
+   "data": "2026-12-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367365",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367365",
+   "fitxer": "documents/OF-2026-ff9a3c.md",
+   "pagines": 7,
+   "paraules": 2620,
+   "sha256": "2669071fb1d83864",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315676",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (7, 14 i 16)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2c09b1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 12, preus públics (BOPT 0)",
+   "data": "2026-12-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367374",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367374",
+   "fitxer": "documents/OF-2026-2c09b1.md",
+   "pagines": 1,
+   "paraules": 338,
+   "sha256": "f28653b13c67ab68",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22315676",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43009",
+  "nom": "Alforja",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.alforja.cat",
+  "slug_portal": "alforja"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/alforja/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 32,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2022-943cc0",
+   "titol": "Conveni per a la gestió informatitzada del padró habitants de l'Ajuntament d'Alforja per la Diputació de Tarragona.",
+   "data": "2022-04-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2755/2022_11_2755_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2755/2022_11_2755_0.pdf",
+   "fitxer": "documents/CVL-2022-943cc0.md",
+   "pagines": 11,
+   "paraules": 4358,
+   "sha256": "529a17b674e548a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-c390a6",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament d'Alforja per regular la delegació a favor de la comarca de la gestió del servei d'abastament d'aigua potable i clavegueram.",
+   "data": "2020-11-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3457/2020_11_3457_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3457/2020_11_3457_0.pdf",
+   "fitxer": "documents/CVL-2020-c390a6.md",
+   "pagines": 9,
+   "paraules": 4301,
+   "sha256": "6e2af72f68fb3b37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-aa86d4",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament d'Alforja per promoure el Banc de Terres Comarcal.",
+   "data": "2020-05-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1319/2020_11_1319_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1319/2020_11_1319_0.pdf",
+   "fitxer": "documents/CVL-2020-aa86d4.md",
+   "pagines": 12,
+   "paraules": 4899,
+   "sha256": "72f23cd078176782",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

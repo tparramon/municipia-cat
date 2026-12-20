@@ -1,0 +1,913 @@
+{
+ "municipi": {
+  "ine": "08163",
+  "nom": "Pineda de Mar",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.pinedademar.cat",
+  "slug_portal": "pinedademar"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/pinedademar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 627,
+  "publicacions": 15,
+  "publicacions_text": 15,
+  "amb_text": 15
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-1deb72",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-10-30",
+   "url": "http://bop.diba.cat/anunci/3691048",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691048",
+   "fitxer": "documents/OF-2024-1deb72.md",
+   "pagines": 162,
+   "paraules": 72481,
+   "sha256": "ea7ac99bd966e3fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (162 pàgines). S'ha transcrit el que fa referència a Pineda de Mar (pàg. 1–162); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–162",
+   "pagines_text": 162,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333172",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "24"
+     ],
+     "TX-PARADES": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-CASAMENTS": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-338c36",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3714770",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714770",
+   "fitxer": "documents/OF-2024-338c36.md",
+   "pagines": 162,
+   "paraules": 72483,
+   "sha256": "ac0d8260705ddbcd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (162 pàgines). S'ha transcrit el que fa referència a Pineda de Mar (pàg. 1–162); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–162",
+   "pagines_text": 162,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333172",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "24"
+     ],
+     "TX-PARADES": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-CASAMENTS": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-aa2443",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Recurs contenciós administratiu interposat per l'Associació Pineda Turística contra l'OF núm. 12, sobre la taxa de gestió de residus municipals (BOPB 0)",
+   "data": "2025-04-10",
+   "url": "http://bop.diba.cat/anunci/3753062",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3753062",
+   "fitxer": "documents/OF-2025-aa2443.md",
+   "pagines": 3,
+   "paraules": 1426,
+   "sha256": "704d179ed92d10f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333172",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Recurs contenciós administratiu interposat per l'Associació Pineda Turística contra l'OF núm. 12, sobre la taxa de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fed377",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 18A, taxa per la utilització de béns, serveis i instal·lacions municipal i OF núm. 30, taxa per aprofitament especial del domini públic local amb caixers automàtics i màquines expenedores (vending), per part d'entitats financeres i d'estalvi, comerços i/o altres (BOPB 0)",
+   "data": "2025-05-12",
+   "url": "http://bop.diba.cat/anunci/3765199",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765199",
+   "fitxer": "documents/OF-2025-fed377.md",
+   "pagines": 3,
+   "paraules": 1248,
+   "sha256": "52f235146a2619e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333172",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "18a"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 18A, taxa per la utilització de béns, serveis i instal·lacions municipal i OF núm. 30, taxa per aprofitament especial del domini públic local amb caixers automàtics i màquines expenedores (vending), per part d'entitats financeres i d'estalvi, comerços i/o altres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3a0619",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 33, preus públics de l'escola municipal de música (BOPB 0)",
+   "data": "2025-05-12",
+   "url": "http://bop.diba.cat/anunci/3765192",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765192",
+   "fitxer": "documents/OF-2025-3a0619.md",
+   "pagines": 3,
+   "paraules": 1262,
+   "sha256": "627b0862789468c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333172",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 33, preus públics de l'escola municipal de música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-af34e0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 18A, Taxa per la utilització de béns, serveis i instal·lacions municipals i OF núm. 30, Taxa per aprofitament especial del domini públic local amb caixers automàtics i màquines expenedores (vending), per part d¿entitats financeres i d¿estalvi, comerços i/o altres (BOPB 0)",
+   "data": "2025-07-10",
+   "url": "http://bop.diba.cat/anunci/3791587",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3791587",
+   "fitxer": "documents/OF-2025-af34e0.md",
+   "pagines": 3,
+   "paraules": 1253,
+   "sha256": "bf3fb6c2f049eee0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333172",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "18a"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 18A, Taxa per la utilització de béns, serveis i instal·lacions municipals i OF núm. 30, Taxa per aprofitament especial del domini públic local amb caixers automàtics i màquines expenedores (vending), per part d¿entitats financeres i d¿estalvi, comerços i/o altres",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-977b5c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 33, preus públics de l'escola municipal de música (BOPB 0)",
+   "data": "2025-07-10",
+   "url": "http://bop.diba.cat/anunci/3793162",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3793162",
+   "fitxer": "documents/OF-2025-977b5c.md",
+   "pagines": 3,
+   "paraules": 1267,
+   "sha256": "8876ee9e417c78f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333172",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 33, preus públics de l'escola municipal de música",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8efe4a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de la taxa OF núm. 32, taxa per la utilització privativa o l'aprofitament especial i cessió d'ús de material i infraestructura de propietat municipal (BOPB 0)",
+   "data": "2025-10-07",
+   "url": "http://bop.diba.cat/anunci/3821966",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3821966",
+   "fitxer": "documents/OF-2025-8efe4a.md",
+   "pagines": 4,
+   "paraules": 1618,
+   "sha256": "8847fa629a32193c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381939",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "23"
+     ],
+     "TX-TAULES": [
+      "24"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de la taxa OF núm. 32, taxa per la utilització privativa o l'aprofitament especial i cessió d'ús de material i infraestructura de propietat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5ce64f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de la taxa OF núm. 32, taxa per la utilització privativa o l'aprofitament especial i cessió d'ús de material i infraestructura de propietat municipal (BOPB 0)",
+   "data": "2025-12-04",
+   "url": "http://bop.diba.cat/anunci/3866627",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3866627",
+   "fitxer": "documents/OF-2025-5ce64f.md",
+   "pagines": 111,
+   "paraules": 48663,
+   "sha256": "2f216a2f9a35a209",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (111 pàgines). S'ha transcrit el que fa referència a Pineda de Mar (pàg. 1–111); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–111",
+   "pagines_text": 111,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381939",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "23"
+     ],
+     "TX-TAULES": [
+      "24"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de la taxa OF núm. 32, taxa per la utilització privativa o l'aprofitament especial i cessió d'ús de material i infraestructura de propietat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d6db51",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 15, taxa per ensenyaments especials i OF núm. 33, preus públics, Servei d'Educació de Pineda de Mar (BOPB 0)",
+   "data": "2026-05-07",
+   "url": "http://bop.diba.cat/anunci/3934918",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3934918",
+   "fitxer": "documents/OF-2026-d6db51.md",
+   "pagines": 4,
+   "paraules": 1348,
+   "sha256": "b28a1af21f3877ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381939",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per ensenyaments especials i OF núm. 33, preus públics, Servei d'Educació de Pineda de Mar",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-75e9a5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, taxa pel servei de clavegueram (BOPB 0)",
+   "data": "2026-06-04",
+   "url": "http://bop.diba.cat/anunci/3949649",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3949649",
+   "fitxer": "documents/OF-2026-75e9a5.md",
+   "pagines": 3,
+   "paraules": 1307,
+   "sha256": "983c6dc4ace36971",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381939",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa pel servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e0f95e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 15, taxa per ensenyaments especials i OF núm. 33, preus públics, Servei d'Educació de Pineda de Mar (BOPB 0)",
+   "data": "2026-07-08",
+   "url": "http://bop.diba.cat/anunci/3964672",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3964672",
+   "fitxer": "documents/OF-2026-e0f95e.md",
+   "pagines": 4,
+   "paraules": 1353,
+   "sha256": "811397ecb183700c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381939",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per ensenyaments especials i OF núm. 33, preus públics, Servei d'Educació de Pineda de Mar",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ca1894",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, taxa pel servei de clavegueram (BOPB 0)",
+   "data": "2026-07-30",
+   "url": "http://bop.diba.cat/anunci/3974857",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3974857",
+   "fitxer": "documents/OF-2026-ca1894.md",
+   "pagines": 3,
+   "paraules": 1315,
+   "sha256": "a18f801bbd9f3d80",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20381939",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa pel servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e318cb",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-10-01",
+   "url": "http://bop.diba.cat/anunci/3995908",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3995908",
+   "fitxer": "documents/OF-2026-e318cb.md",
+   "pagines": 167,
+   "paraules": 47513,
+   "sha256": "79bd5944dd91dc14",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (167 pàgines). S'ha transcrit el que fa referència a Pineda de Mar (pàg. 1–93, 96–97, 101–102, 111–113, 122–124, 126–127, 129–130, 145–151, 154–156, 158–160, 164–165); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–93, 96–97, 101–102, 111–113, 122–124, 126–127, 129–130, 145–151, 154–156, 158–160, 164–165",
+   "pagines_text": 122,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22259620",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10",
+      "11"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "24"
+     ],
+     "TX-PARADES": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-ESTACIONAMENT": [
+      "27"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fa6357",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-12-10",
+   "url": "http://bop.diba.cat/anunci/4023863",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4023863",
+   "fitxer": "documents/OF-2026-fa6357.md",
+   "pagines": 142,
+   "paraules": 16890,
+   "sha256": "7d895b59cd3f90a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (142 pàgines). S'ha transcrit el que fa referència a Pineda de Mar (pàg. 2–3, 44–45, 73–74, 80–81, 84–85, 88–89, 96–98, 106–112, 124–130, 132–136, 139–141); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "2–3, 44–45, 73–74, 80–81, 84–85, 88–89, 96–98, 106–112, 124–130, 132–136, 139–141",
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22259620",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10",
+      "11"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-TAULES": [
+      "24"
+     ],
+     "TX-PARADES": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-ESTACIONAMENT": [
+      "27"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 13 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

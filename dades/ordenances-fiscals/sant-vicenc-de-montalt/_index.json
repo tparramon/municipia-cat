@@ -1,0 +1,828 @@
+{
+ "municipi": {
+  "ine": "08264",
+  "nom": "Sant Vicenç de Montalt",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.svmontalt.cat",
+  "slug_portal": "santvicencdemontalt"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/santvicencdemontalt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 112,
+  "publicacions": 20,
+  "publicacions_text": 20,
+  "amb_text": 20
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-1f650a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-10-31",
+   "url": "http://bop.diba.cat/anunci/3691518",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691518",
+   "fitxer": "documents/OF-2024-1f650a.md",
+   "pagines": 2,
+   "paraules": 531,
+   "sha256": "305b11fe0129da5d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-58aa89",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 91, preus públics, diverses accions formatives (BOPB 0)",
+   "data": "2024-11-04",
+   "url": "http://bop.diba.cat/anunci/3692298",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692298",
+   "fitxer": "documents/OF-2024-58aa89.md",
+   "pagines": 4,
+   "paraules": 1286,
+   "sha256": "eac33832e18285fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 91, preus públics, diverses accions formatives",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ea654d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3711619",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711619",
+   "fitxer": "documents/OF-2024-ea654d.md",
+   "pagines": 64,
+   "paraules": 2405,
+   "sha256": "bf5fdcf5b1fac73a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (64 pàgines). S'ha transcrit el que fa referència a Sant Vicenç de Montalt (pàg. 1–2, 31–32, 58–59); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 31–32, 58–59",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d5c61e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 91, preus públics, diverses accions formatives (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3714829",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714829",
+   "fitxer": "documents/OF-2024-d5c61e.md",
+   "pagines": 4,
+   "paraules": 920,
+   "sha256": "18d10cbb73514d7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "PP-GENERAL": [
+      "91"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 91, preus públics, diverses accions formatives",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1056e7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 18/12/24 / OF núm. 10, taxa d¿ocupació per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d¿ús públic i indústries del carrer i ambulants i rodatge cinematogràfic (BOPB 0)",
+   "data": "2025-01-17",
+   "url": "http://bop.diba.cat/anunci/3721738",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3721738",
+   "fitxer": "documents/OF-2025-1056e7.md",
+   "pagines": 8,
+   "paraules": 2748,
+   "sha256": "fea6d435f8d6f895",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 18/12/24 / OF núm. 10, taxa d¿ocupació per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d¿ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cf45e7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPB 0)",
+   "data": "2025-03-14",
+   "url": "http://bop.diba.cat/anunci/3741917",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3741917",
+   "fitxer": "documents/OF-2025-cf45e7.md",
+   "pagines": 5,
+   "paraules": 1752,
+   "sha256": "014c0f2745b22989",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1729cb",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 60, preu públic per la prestació dels serveis d'ensenyaments especials en establiments municipals, activitats esportives (BOPB 0)",
+   "data": "2025-05-05",
+   "url": "http://bop.diba.cat/anunci/3764851",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3764851",
+   "fitxer": "documents/OF-2025-1729cb.md",
+   "pagines": 5,
+   "paraules": 1022,
+   "sha256": "a72e41a8ec827b6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 60, preu públic per la prestació dels serveis d'ensenyaments especials en establiments municipals, activitats esportives",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-42fb73",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 8, preu públic per la prestació de serveis a la piscina municipal, el pavelló poliesportiu Toni Sors i a la zona esportiva (BOPB 0)",
+   "data": "2025-05-05",
+   "url": "http://bop.diba.cat/anunci/3764838",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3764838",
+   "fitxer": "documents/OF-2025-42fb73.md",
+   "pagines": 7,
+   "paraules": 2141,
+   "sha256": "daacfb9e86ef2ecb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESPORTS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, preu públic per la prestació de serveis a la piscina municipal, el pavelló poliesportiu Toni Sors i a la zona esportiva",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8f93a4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals (BOPB 0)",
+   "data": "2025-05-14",
+   "url": "https://bop.diba.cat/anunci/3769567/aprovacio-definitiva-de-la-modificacio-de-l-ordenanca-num-19-reguladora-de-la-taxa-per-l-estacionament-de-vehicles-de-traccio-mecanica-en-les-vies-publiques-municipals-ajuntament-de-sant-vicenc-de-montalt",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3769567",
+   "fitxer": "documents/OF-2025-8f93a4.md",
+   "pagines": 6,
+   "paraules": 1874,
+   "sha256": "9900f941c20ccee7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per l'estacionament de vehicles de tracció mecànica en les vies públiques municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0cd260",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 60, preu públic per la prestació dels serveis d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2025-06-25",
+   "url": "http://bop.diba.cat/anunci/3786071",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3786071",
+   "fitxer": "documents/OF-2025-0cd260.md",
+   "pagines": 5,
+   "paraules": 1202,
+   "sha256": "b87fe259f03fc815",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 60, preu públic per la prestació dels serveis d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d7da3a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 8, preu públic per la prestació de serveis a la piscina municipal, el pavelló poliesportiu Toni Sors i a la zona esportiva (BOPB 0)",
+   "data": "2025-06-25",
+   "url": "http://bop.diba.cat/anunci/3786062",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3786062",
+   "fitxer": "documents/OF-2025-d7da3a.md",
+   "pagines": 8,
+   "paraules": 2328,
+   "sha256": "6887171a718a5af4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18328531",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESPORTS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, preu públic per la prestació de serveis a la piscina municipal, el pavelló poliesportiu Toni Sors i a la zona esportiva",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-711a3e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-11-04",
+   "url": "http://bop.diba.cat/anunci/3850980",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3850980",
+   "fitxer": "documents/OF-2025-711a3e.md",
+   "pagines": 2,
+   "paraules": 511,
+   "sha256": "dad9a0f999efc23b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-da0daa",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3878059",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878059",
+   "fitxer": "documents/OF-2025-da0daa.md",
+   "pagines": 55,
+   "paraules": 1716,
+   "sha256": "5d4a0404146a0870",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (55 pàgines). S'ha transcrit el que fa referència a Sant Vicenç de Montalt (pàg. 1–2, 31–32); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 31–32",
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-069823",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 8, preu públic, serveis a la piscina municipal, Pavelló Poliesportiu Toni Sors i zona esportiva (BOPB 0)",
+   "data": "2026-05-06",
+   "url": "http://bop.diba.cat/anunci/3937234",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3937234",
+   "fitxer": "documents/OF-2026-069823.md",
+   "pagines": 7,
+   "paraules": 2144,
+   "sha256": "69880a004c0d4c4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESPORTS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, preu públic, serveis a la piscina municipal, Pavelló Poliesportiu Toni Sors i zona esportiva",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-eb6073",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, preu públic, serveis a la piscina municipal, Pavelló Poliesportiu Toni Sors i zona esportiva (BOPB 0)",
+   "data": "2026-07-15",
+   "url": "http://bop.diba.cat/anunci/3967748",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3967748",
+   "fitxer": "documents/OF-2026-eb6073.md",
+   "pagines": 7,
+   "paraules": 2300,
+   "sha256": "7525393a7cfa4ed6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESPORTS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, preu públic, serveis a la piscina municipal, Pavelló Poliesportiu Toni Sors i zona esportiva",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d3b63f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 22, preu públic, servei d'escola bressol (BOPB 0)",
+   "data": "2026-08-10",
+   "url": "http://bop.diba.cat/anunci/3979864",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3979864",
+   "fitxer": "documents/OF-2026-d3b63f.md",
+   "pagines": 6,
+   "paraules": 1651,
+   "sha256": "c6a3cb401813662a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, preu públic, servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cc9a0c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 14, preu públic, serveis d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2026-08-10",
+   "url": "http://bop.diba.cat/anunci/3979884",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3979884",
+   "fitxer": "documents/OF-2026-cc9a0c.md",
+   "pagines": 8,
+   "paraules": 1987,
+   "sha256": "463057998369412e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, preu públic, serveis d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-32acf9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 14, preu públic, serveis d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "data": "2026-10-01",
+   "url": "http://bop.diba.cat/anunci/3993964",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3993964",
+   "fitxer": "documents/OF-2026-32acf9.md",
+   "pagines": 9,
+   "paraules": 2158,
+   "sha256": "6d7f20b6e0cc72a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 14, preu públic, serveis d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5e0e7c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 22, preu públic, servei d'escola bressol (BOPB 0)",
+   "data": "2026-10-01",
+   "url": "http://bop.diba.cat/anunci/3993966",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3993966",
+   "fitxer": "documents/OF-2026-5e0e7c.md",
+   "pagines": 7,
+   "paraules": 1810,
+   "sha256": "3466f2e5a66b01a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20565533",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 22, preu públic, servei d'escola bressol",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e5470e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 6, taxa per la prestació de servei de gestió de residus municipal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-11-04",
+   "url": "http://bop.diba.cat/anunci/4010893",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4010893",
+   "fitxer": "documents/OF-2026-e5470e.md",
+   "pagines": 2,
+   "paraules": 447,
+   "sha256": "71a20f23990cf926",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22433671",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la prestació de servei de gestió de residus municipal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
