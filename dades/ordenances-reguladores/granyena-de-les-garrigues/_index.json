@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 30,
-  "amb_text": 30,
+  "total": 31,
+  "amb_text": 31,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 69,
+  "pagines": 70,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2024-fa6ec9",
@@ -595,6 +595,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/162680"
+  },
+  {
+   "id": "OR-2005-b1231c",
+   "titol": "Reglament regulador del servei d'autotaxi — Aprovació inicial (BOPL 93)",
+   "data": "2005-07-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050709/BOPL_20050709_026_026.pdf&fee0aa0f4689833b0db08838511f5fe664718ad3930f28422f7405cfbac6f60e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_07_20050709_BOPL_20050709_026_026.pdf",
+   "fitxer": "documents/OR-2005-b1231c.md",
+   "pagines": 1,
+   "paraules": 1076,
+   "sha256": "0a72714af1cd3917",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/162680"
   }

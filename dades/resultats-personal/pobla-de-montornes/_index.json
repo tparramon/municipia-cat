@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 16,
+  "total": 21,
+  "amb_text": 19,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 91,
+  "pagines": 162,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-045a1c",
@@ -369,6 +369,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16629393"
+  },
+  {
+   "id": "RP-2022-7986d5",
+   "titol": "1 plaça d'Administratiu Governació /Serveis Tècnics — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2022-12-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221223&anyp=2022&num=12150&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221223&anyp=2022&num=12150&v=i",
+   "fitxer": "documents/RP-2022-7986d5.md",
+   "pagines": 67,
+   "paraules": 25780,
+   "sha256": "154f0a8c894ed8c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 67,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12671356"
+  },
+  {
+   "id": "RP-2021-dc9fe2",
+   "titol": "1 plaça d'Administratiu Governació /Serveis Tècnics — Oferta pública (DOGC 8569)",
+   "data": "2021-12-23",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916768&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916768&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-dc9fe2.md",
+   "pagines": 2,
+   "paraules": 416,
+   "sha256": "64c576c12bbb2f50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12671356"
+  },
+  {
+   "id": "RP-2021-c33deb",
+   "titol": "1 plaça d'Administratiu Governació /Serveis Tècnics — Oferta pública (BOPT 0)",
+   "data": "2021-12-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211222&anyp=2021&num=11128&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211222&anyp=2021&num=11128&v=i",
+   "fitxer": "documents/RP-2021-c33deb.md",
+   "pagines": 2,
+   "paraules": 396,
+   "sha256": "9e7a51baafe65471",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12671356"
   }
  ]
 }
