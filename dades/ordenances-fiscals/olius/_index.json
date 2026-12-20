@@ -1,0 +1,605 @@
+{
+ "municipi": {
+  "ine": "25151",
+  "nom": "Olius",
+  "comarca": "Solsonès",
+  "provincia": "Lleida",
+  "web": "https://www.olius.cat",
+  "slug_portal": "olius"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/olius/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 27,
+  "publicacions": 14,
+  "publicacions_text": 14,
+  "amb_text": 14
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-e57f52",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 5, taxa pel servei de gestió de residus (BOPL 220)",
+   "data": "2024-11-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/220/202422009406.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/220/202422009406.pdf",
+   "fitxer": "documents/OF-2024-e57f52.md",
+   "pagines": 2,
+   "paraules": 633,
+   "sha256": "7f3f4af9f28ee5bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407417",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa pel servei de gestió de residus",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 220
+    }
+   }
+  },
+  {
+   "id": "OF-2025-492f48",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, taxa pel servei de gestió de residus (BOPL 13)",
+   "data": "2025-01-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/13/2025130356.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/13/2025130356.pdf",
+   "fitxer": "documents/OF-2025-492f48.md",
+   "pagines": 2,
+   "paraules": 553,
+   "sha256": "71a0558a7634c13f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407417",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa pel servei de gestió de residus",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 13
+    }
+   }
+  },
+  {
+   "id": "OF-2025-10816b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics pel casal d¿estiu a les piscines del pi (BOPL 105)",
+   "data": "2025-06-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/105/202510504496.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/105/202510504496.pdf",
+   "fitxer": "documents/OF-2025-10816b.md",
+   "pagines": 1,
+   "paraules": 254,
+   "sha256": "3a5fa089cd83177e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18407417",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preus públics pel casal d¿estiu a les piscines del pi",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 105
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b93ed2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues (BOPL 209)",
+   "data": "2025-11-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908950.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908950.pdf",
+   "fitxer": "documents/OF-2025-b93ed2.md",
+   "pagines": 1,
+   "paraules": 298,
+   "sha256": "c740c9e27b228eb0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b42a3c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa per la prestació de serveis generals i realització d'activitats administratives (BOPL 209)",
+   "data": "2025-11-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908952.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908952.pdf",
+   "fitxer": "documents/OF-2025-b42a3c.md",
+   "pagines": 1,
+   "paraules": 305,
+   "sha256": "4c2ecfd811f25301",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la prestació de serveis generals i realització d'activitats administratives",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 209
+    }
+   }
+  },
+  {
+   "id": "OF-2025-218504",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues (BOPL 242)",
+   "data": "2025-12-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010526.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010526.pdf",
+   "fitxer": "documents/OF-2025-218504.md",
+   "pagines": 2,
+   "paraules": 589,
+   "sha256": "5d8da18a85fd5d3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d6531e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 13, taxa per la prestació de serveis generals i realització d'activitats administratives (BOPL 242)",
+   "data": "2025-12-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010527.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010527.pdf",
+   "fitxer": "documents/OF-2025-d6531e.md",
+   "pagines": 6,
+   "paraules": 1764,
+   "sha256": "6d641a15897531ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la prestació de serveis generals i realització d'activitats administratives",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
+  },
+  {
+   "id": "OF-2026-962cc6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 19/12/2025 (BOPL 48)",
+   "data": "2026-03-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/48/20264801832.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/48/20264801832.pdf",
+   "fitxer": "documents/OF-2026-962cc6.md",
+   "pagines": 1,
+   "paraules": 393,
+   "sha256": "f22e7b9f332c8f3c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 19/12/2025",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 48
+    }
+   }
+  },
+  {
+   "id": "OF-2026-554ce8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, taxa pel servei de piscines i instal·lacions anàlogues (BOPL 104)",
+   "data": "2026-06-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404357.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404357.pdf",
+   "fitxer": "documents/OF-2026-554ce8.md",
+   "pagines": 1,
+   "paraules": 302,
+   "sha256": "aeb89435474c3a85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa pel servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 104
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e2bfd8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, taxa pel servei de piscines i instal·lacions anàlogues (BOPL 139)",
+   "data": "2026-07-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/139/202613906221.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/139/202613906221.pdf",
+   "fitxer": "documents/OF-2026-e2bfd8.md",
+   "pagines": 3,
+   "paraules": 708,
+   "sha256": "a6a128a3da56d01b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa pel servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 139
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fa6483",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPL 206)",
+   "data": "2026-10-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/206/202620608966.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/206/202620608966.pdf",
+   "fitxer": "documents/OF-2026-fa6483.md",
+   "pagines": 1,
+   "paraules": 266,
+   "sha256": "51cd3adf9f812539",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398695",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 206
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ffe6d0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 11, taxa per la prestació del servei de piscines i instal·lacions anàlogues (BOPL 206)",
+   "data": "2026-10-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/206/202620608967.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/206/202620608967.pdf",
+   "fitxer": "documents/OF-2026-ffe6d0.md",
+   "pagines": 1,
+   "paraules": 303,
+   "sha256": "d4f040fbe9663d50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398695",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la prestació del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 206
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0cddb9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 11, taxa per la prestació del servei de piscines i instal·lacions anàlogues (BOPL 242)",
+   "data": "2026-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010635.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010635.pdf",
+   "fitxer": "documents/OF-2026-0cddb9.md",
+   "pagines": 2,
+   "paraules": 510,
+   "sha256": "099a13159f46d426",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398695",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per la prestació del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
+  },
+  {
+   "id": "OF-2026-45165a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPL 242)",
+   "data": "2026-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010636.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010636.pdf",
+   "fitxer": "documents/OF-2026-45165a.md",
+   "pagines": 3,
+   "paraules": 1127,
+   "sha256": "d45b8bfe0cf5deba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398695",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "municipi": {
+  "ine": "17050",
+  "nom": "Cervià de Ter",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.cerviadeter.cat",
+  "slug_portal": "cerviadeter"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/cerviadeter/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-4d0af4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques (BOPG 107)",
+   "data": "2025-06-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/107/202510704885.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/107/202510704885.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/107/202510704885.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 107
+    }
+   }
+  },
+  {
+   "id": "OF-2025-dd473e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques (BOPG 175)",
+   "data": "2025-09-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/175/202517508207.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/175/202517508207.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/175/202517508207.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 175
+    }
+   }
+  },
+  {
+   "id": "OF-2026-675ec5",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Tarifes del servei de subministrament d'aigua domiciliària (BOPG 104)",
+   "data": "2026-06-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/104/202610404518.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/104/202610404518.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/104/202610404518.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Tarifes del servei de subministrament d'aigua domiciliària",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 104
+    }
+   }
+  },
+  {
+   "id": "OF-2026-efee32",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Impost sobre bens immobles de característiques especials (BICES) i altres infraestructures relacionades amb l'energia (BOPG 114)",
+   "data": "2026-06-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/114/202611405174.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/114/202611405174.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/114/202611405174.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Impost sobre bens immobles de característiques especials (BICES) i altres infraestructures relacionades amb l'energia",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 114
+    }
+   }
+  },
+  {
+   "id": "OF-2026-83d221",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Tarifes del servei de subministrament d'aigua domiciliària (BOPG 146)",
+   "data": "2026-07-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606659.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606659.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606659.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes del servei de subministrament d'aigua domiciliària",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 146
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1370ab",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Impost sobre bens immobles de característiques especials (BICES) i altres infraestructures relacionades amb l'energia (BOPG 183)",
+   "data": "2026-09-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/183/202618308134.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/183/202618308134.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/183/202618308134.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Impost sobre bens immobles de característiques especials (BICES) i altres infraestructures relacionades amb l'energia",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 183
+    }
+   }
+  }
+ ]
+}
