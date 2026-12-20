@@ -1,0 +1,1194 @@
+{
+ "municipi": {
+  "ine": "43009",
+  "nom": "Alforja",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.alforja.cat",
+  "slug_portal": "alforja"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/alforja/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 126,
+  "publicacions": 30,
+  "publicacions_text": 30,
+  "amb_text": 30
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-250916",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2024-11-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09702&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09702&v=i",
+   "fitxer": "documents/OF-2024-250916.md",
+   "pagines": 1,
+   "paraules": 248,
+   "sha256": "1a0651e2a383d9a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-0a1b3f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2024-12-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11745&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11745&v=i",
+   "fitxer": "documents/OF-2024-0a1b3f.md",
+   "pagines": 4,
+   "paraules": 1242,
+   "sha256": "4dad1dd6fd48e0e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2.1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4bf04f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.12, taxa per l'ocupació de terrenys d'ús públic local amb mercaderies, material de construcció, runes, tanques, bastides i altres instal·lacions anàlogues (BOPT 0)",
+   "data": "2024-12-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12031&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12031&v=i",
+   "fitxer": "documents/OF-2024-4bf04f.md",
+   "pagines": 3,
+   "paraules": 1213,
+   "sha256": "dbb4f02a4997da04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "2.12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.12, taxa per l'ocupació de terrenys d'ús públic local amb mercaderies, material de construcció, runes, tanques, bastides i altres instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-e884e5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.15, taxa del cementiri municipal (BOPT 0)",
+   "data": "2024-12-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12030&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=12030&v=i",
+   "fitxer": "documents/OF-2024-e884e5.md",
+   "pagines": 3,
+   "paraules": 1158,
+   "sha256": "788e38765806e3ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "2.15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.15, taxa del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7cb02f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 3.3, preu públic de teleassistència domiciliaria (BOPT 0)",
+   "data": "2025-02-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250210&anyp=2025&num=00932&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250210&anyp=2025&num=00932&v=i",
+   "fitxer": "documents/OF-2025-7cb02f.md",
+   "pagines": 4,
+   "paraules": 1186,
+   "sha256": "f477db573c389022",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 3.3, preu públic de teleassistència domiciliaria",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e80401",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2.12, taxa per l'ocupació de terrenys d'ús públic local amb mercaderies, material de construcció, runes, tanques, bastides i altres instal·lacions anàlogues (BOPT 0)",
+   "data": "2025-02-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250228&anyp=2025&num=01544&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250228&anyp=2025&num=01544&v=i",
+   "fitxer": "documents/OF-2025-e80401.md",
+   "pagines": 3,
+   "paraules": 1117,
+   "sha256": "7bc6e50426876e20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "2.12"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.12, taxa per l'ocupació de terrenys d'ús públic local amb mercaderies, material de construcció, runes, tanques, bastides i altres instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e3a661",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2.15, taxa del cementiri municipal (BOPT 0)",
+   "data": "2025-02-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250228&anyp=2025&num=01542&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250228&anyp=2025&num=01542&v=i",
+   "fitxer": "documents/OF-2025-e3a661.md",
+   "pagines": 3,
+   "paraules": 1066,
+   "sha256": "34abad529a64fd16",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "2.15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.15, taxa del cementiri municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b2b24d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3.3, preu públic de teleassistència domiciliaria (BOPT 0)",
+   "data": "2025-04-01",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250401&anyp=2025&num=02669&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250401&anyp=2025&num=02669&v=i",
+   "fitxer": "documents/OF-2025-b2b24d.md",
+   "pagines": 3,
+   "paraules": 1092,
+   "sha256": "e8442bc3de249d84",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.3, preu públic de teleassistència domiciliaria",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fba40d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm 2.18, taxa per a la utilització de bústies de recollida de correspondència (BOPT 0)",
+   "data": "2025-05-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345428",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345428",
+   "fitxer": "documents/OF-2025-fba40d.md",
+   "pagines": 3,
+   "paraules": 1012,
+   "sha256": "6ef7a092828ba00a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "2.18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm 2.18, taxa per a la utilització de bústies de recollida de correspondència",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7bd694",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.4, taxa per la prestació del servei de llar d'infants municipal (BOPT 0)",
+   "data": "2025-05-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/345441",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345441",
+   "fitxer": "documents/OF-2025-7bd694.md",
+   "pagines": 3,
+   "paraules": 1036,
+   "sha256": "a8172800a2988aa4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "2.4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.4, taxa per la prestació del servei de llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-478d24",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 2.19, taxa per la celebració de casaments civils (BOPT 0)",
+   "data": "2025-06-11",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346712",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346712",
+   "fitxer": "documents/OF-2025-478d24.md",
+   "pagines": 3,
+   "paraules": 921,
+   "sha256": "73ffcdacf66f2e13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "2.19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 2.19, taxa per la celebració de casaments civils",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cf847a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 2.3, taxa per la utilització privativa o aprofitament especial per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena (BOPT 0)",
+   "data": "2025-06-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346773",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346773",
+   "fitxer": "documents/OF-2025-cf847a.md",
+   "pagines": 5,
+   "paraules": 2120,
+   "sha256": "d3c1c58d664e86b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "2.3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 2.3, taxa per la utilització privativa o aprofitament especial per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-91630a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.4, taxa per la prestació del servei de llar d'infants municipal (BOPT 0)",
+   "data": "2025-06-13",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346850",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346850",
+   "fitxer": "documents/OF-2025-91630a.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "92241deb0637d57d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "2.4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.4, taxa per la prestació del servei de llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-725c1e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2.19, taxa per la celebració de casaments civils (BOPT 0)",
+   "data": "2025-07-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348672",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348672",
+   "fitxer": "documents/OF-2025-725c1e.md",
+   "pagines": 3,
+   "paraules": 831,
+   "sha256": "89c392ca1b6d454b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "2.19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.19, taxa per la celebració de casaments civils",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3431ee",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 2.3, taxa per la utilització privativa o aprofitament especial per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena (BOPT 0)",
+   "data": "2025-08-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348733",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348733",
+   "fitxer": "documents/OF-2025-3431ee.md",
+   "pagines": 5,
+   "paraules": 2032,
+   "sha256": "eb5079754e9db892",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "2.3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 2.3, taxa per la utilització privativa o aprofitament especial per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7e3c8e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2.4, taxa per la prestació del servei de llar d'infants municipal (BOPT 0)",
+   "data": "2025-08-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348704",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348704",
+   "fitxer": "documents/OF-2025-7e3c8e.md",
+   "pagines": 3,
+   "paraules": 979,
+   "sha256": "366eeb074b603a2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18356323",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "2.4"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.4, taxa per la prestació del servei de llar d'infants municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1d9527",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 2.1, taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2025-11-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353113",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353113",
+   "fitxer": "documents/OF-2025-1d9527.md",
+   "pagines": 4,
+   "paraules": 1305,
+   "sha256": "709d0797ca029f83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20704292",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2.1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2.1, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ff74dd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Tarifes del subministrament d'aigua potable (BOPT 0)",
+   "data": "2025-11-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353446",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353446",
+   "fitxer": "documents/OF-2025-ff74dd.md",
+   "pagines": 3,
+   "paraules": 525,
+   "sha256": "becd7f72c3f33a44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20704292",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Tarifes del subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1fbdc0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 2.1, taxa de recollida d'escombraries (BOPT 0)",
+   "data": "2025-12-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353562",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353562",
+   "fitxer": "documents/OF-2025-1fbdc0.md",
+   "pagines": 4,
+   "paraules": 1295,
+   "sha256": "17a5e2a4c73ecbcf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20704292",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "2.1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2.1, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ac4c09",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Tarifes del subministrament d'aigua potable (BOPT 0)",
+   "data": "2025-12-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353558",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353558",
+   "fitxer": "documents/OF-2025-ac4c09.md",
+   "pagines": 3,
+   "paraules": 561,
+   "sha256": "604e824bf98f6fa0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20704292",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Tarifes del subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b00c06",
+   "titol": "Ordenances fiscals per a l'any 2026 — Derogació parcial — OF núm 2.8, taxa de la utilització del complex esportiu municipal. Annex 1. A) tarifes de la piscina (BOPT 0)",
+   "data": "2026-05-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359310",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359310",
+   "fitxer": "documents/OF-2026-b00c06.md",
+   "pagines": 11,
+   "paraules": 4477,
+   "sha256": "c000017796083feb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20704292",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm 2.8, taxa de la utilització del complex esportiu municipal. Annex 1. A) tarifes de la piscina",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ceaab1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per la utilització de la piscina municipal (BOPT 0)",
+   "data": "2026-05-11",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359315",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359315",
+   "fitxer": "documents/OF-2026-ceaab1.md",
+   "pagines": 4,
+   "paraules": 1357,
+   "sha256": "353ce48fe6a7915e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20704292",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per la utilització de la piscina municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b275d0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preus públics, piscina municipal (BOPT 0)",
+   "data": "2026-07-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361945",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361945",
+   "fitxer": "documents/OF-2026-b275d0.md",
+   "pagines": 5,
+   "paraules": 1410,
+   "sha256": "b896bc4a21ffe4e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20704292",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics, piscina municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e0354a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost de vehicles de tracció mecànica (BOPT 0)",
+   "data": "2026-10-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365677",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365677",
+   "fitxer": "documents/OF-2026-e0354a.md",
+   "pagines": 1,
+   "paraules": 211,
+   "sha256": "68d5c2da1244c66f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7e64d9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2026-10-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365676",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365676",
+   "fitxer": "documents/OF-2026-7e64d9.md",
+   "pagines": 1,
+   "paraules": 213,
+   "sha256": "b7c7db867370f76d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c789e6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost de béns immobles (BOPT 0)",
+   "data": "2026-10-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365645",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365645",
+   "fitxer": "documents/OF-2026-c789e6.md",
+   "pagines": 1,
+   "paraules": 210,
+   "sha256": "ff1b94d4f9f571ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de béns immobles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f43ed1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa d'escombraries (BOPT 0)",
+   "data": "2026-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366236",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366236",
+   "fitxer": "documents/OF-2026-f43ed1.md",
+   "pagines": 1,
+   "paraules": 206,
+   "sha256": "e7e633a76ae471d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-26ff4f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Impost de vehicles de tracció mecànica (BOPT 0)",
+   "data": "2026-12-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367733",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367733",
+   "fitxer": "documents/OF-2026-26ff4f.md",
+   "pagines": 8,
+   "paraules": 3371,
+   "sha256": "95f0aff4a1280ad8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost de vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5d9b28",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Impost de béns immobles (BOPT 0)",
+   "data": "2026-12-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367730",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367730",
+   "fitxer": "documents/OF-2026-5d9b28.md",
+   "pagines": 16,
+   "paraules": 6709,
+   "sha256": "e507c18799d31cb7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost de béns immobles",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3a5a41",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "data": "2026-12-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367732",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367732",
+   "fitxer": "documents/OF-2026-3a5a41.md",
+   "pagines": 14,
+   "paraules": 4732,
+   "sha256": "042186caed770326",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "1.3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

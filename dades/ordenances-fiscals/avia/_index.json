@@ -1,0 +1,453 @@
+{
+ "municipi": {
+  "ine": "08011",
+  "nom": "Avià",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.avia.cat",
+  "slug_portal": "avia"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/avia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2026
+  ],
+  "pagines": 121,
+  "publicacions": 10,
+  "publicacions_text": 8,
+  "amb_text": 8
+ },
+ "exercicis": [
+  2024,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-d1120a",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2023-10-20",
+   "url": "http://bop.diba.cat/anunci/3542653",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3542653",
+   "fitxer": "documents/OF-2023-d1120a.md",
+   "pagines": 2,
+   "paraules": 526,
+   "sha256": "1e5d6ae1e1a87602",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16226802",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-a806d3",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2023-12-07",
+   "url": "http://bop.diba.cat/anunci/3562056",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3562056",
+   "fitxer": "documents/OF-2023-a806d3.md",
+   "pagines": 49,
+   "paraules": 28991,
+   "sha256": "5c82d2c75bac30e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (49 pàgines). S'ha transcrit el que fa referència a Avià (pàg. 1–49); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–49",
+   "pagines_text": 49,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16226802",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-e2c5e6",
+   "titol": "Ordenances fiscals per a l'any 2024 — Correcció d'errades — Anunci 07/12/2023 (BOPB 0)",
+   "data": "2023-12-12",
+   "url": "http://bop.diba.cat/anunci/3562881",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3562881",
+   "fitxer": "documents/OF-2023-e2c5e6.md",
+   "pagines": 2,
+   "paraules": 414,
+   "sha256": "22f764d81c135e56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16226802",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "correccio",
+    "detall": "Anunci 07/12/2023",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-039c0d",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Tarifes del serveis de subministrament d'aigua (BOPB 0)",
+   "data": "2024-02-07",
+   "url": "http://bop.diba.cat/anunci/3585196",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3585196",
+   "fitxer": "documents/OF-2024-039c0d.md",
+   "pagines": 1,
+   "paraules": 273,
+   "sha256": "e3ad2002c48f133a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16226802",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Tarifes del serveis de subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7a48e7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-10-22",
+   "url": "http://bop.diba.cat/anunci/3838944",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3838944",
+   "fitxer": "documents/OF-2025-7a48e7.md",
+   "pagines": 3,
+   "paraules": 599,
+   "sha256": "2d3d3e88275cdda6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-DOCUMENTS",
+     "TX-TAULES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3252f9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-09",
+   "url": "http://bop.diba.cat/anunci/3871005",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3871005",
+   "fitxer": "documents/OF-2025-3252f9.md",
+   "pagines": 52,
+   "paraules": 32670,
+   "sha256": "aa0fc042ad199b3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (52 pàgines). S'ha transcrit el que fa referència a Avià (pàg. 1–52); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–52",
+   "pagines_text": 52,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 3 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fd1c36",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus pel servei d'abastament d'aigua potable (BOPB 0)",
+   "data": "2026-04-01",
+   "url": "http://bop.diba.cat/anunci/3921358",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921358",
+   "fitxer": "documents/OF-2026-fd1c36.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "a7233ce1739d85e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus pel servei d'abastament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a6b697",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, preus públics (BOPB 0)",
+   "data": "2026-04-01",
+   "url": "http://bop.diba.cat/anunci/3921355",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921355",
+   "fitxer": "documents/OF-2026-a6b697.md",
+   "pagines": 1,
+   "paraules": 360,
+   "sha256": "015e3a8e08f84036",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-240311",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, preus públics (BOPB 0)",
+   "data": "2026-05-20",
+   "url": "http://bop.diba.cat/anunci/3945498",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3945498",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 2113,
+   "sha256": "109aa42900cd20f5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-646b90",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, preus públics (BOPB 0)",
+   "data": "2026-06-30",
+   "url": "http://bop.diba.cat/anunci/3963420",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3963420",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 2113,
+   "sha256": "f4a6d8cf3f1c5303",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
