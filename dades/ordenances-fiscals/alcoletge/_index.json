@@ -1,0 +1,165 @@
+{
+ "municipi": {
+  "ine": "25012",
+  "nom": "Alcoletge",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.alcoletge.cat",
+  "slug_portal": "alcoletge"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/alcoletge/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 1,
+  "exercicis": [
+   2025
+  ],
+  "pagines": 19,
+  "publicacions": 3,
+  "publicacions_text": 3,
+  "amb_text": 3
+ },
+ "exercicis": [
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-9f0ffa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics (BOPL 216)",
+   "data": "2024-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609156.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609156.pdf",
+   "fitxer": "documents/OF-2024-9f0ffa.md",
+   "pagines": 1,
+   "paraules": 406,
+   "sha256": "df9d12c30fde9e4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374872",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "25"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2024-718309",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics (BOPL 247)",
+   "data": "2024-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010871.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010871.pdf",
+   "fitxer": "documents/OF-2024-718309.md",
+   "pagines": 17,
+   "paraules": 8171,
+   "sha256": "e811a029043232d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374872",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-78f290",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 24/12/2024 (BOPL 15)",
+   "data": "2025-01-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/15/2025150551.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/15/2025150551.pdf",
+   "fitxer": "documents/OF-2025-78f290.md",
+   "pagines": 1,
+   "paraules": 138,
+   "sha256": "056ab17043743930",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374872",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 24/12/2024",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 15
+    }
+   }
+  }
+ ]
+}
