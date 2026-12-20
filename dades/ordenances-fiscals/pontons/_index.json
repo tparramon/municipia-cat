@@ -1,0 +1,284 @@
+{
+ "municipi": {
+  "ine": "08168",
+  "nom": "Pontons",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://pontons.org",
+  "slug_portal": "pontons"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/pontons/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 71,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-39ff71",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-11-07",
+   "url": "http://bop.diba.cat/anunci/3694691",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694691",
+   "fitxer": "documents/OF-2024-39ff71.md",
+   "pagines": 2,
+   "paraules": 570,
+   "sha256": "62c4795190636f50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364205",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "21"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-185ca5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
+   "data": "2024-12-27",
+   "url": "http://bop.diba.cat/anunci/3714024",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714024",
+   "fitxer": "documents/OF-2024-185ca5.md",
+   "pagines": 48,
+   "paraules": 13787,
+   "sha256": "1cd22fefe13e0908",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (48 pàgines). S'ha transcrit el que fa referència a Pontons (pàg. 1–48); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–48",
+   "pagines_text": 48,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18364205",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "21"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9d067a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (BOPB 0)",
+   "data": "2025-10-28",
+   "url": "http://bop.diba.cat/anunci/3840979",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3840979",
+   "fitxer": "documents/OF-2025-9d067a.md",
+   "pagines": 1,
+   "paraules": 366,
+   "sha256": "331b664f2d8c8dc8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508147",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-198d78",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPB 0)",
+   "data": "2025-12-18",
+   "url": "http://bop.diba.cat/anunci/3873018",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3873018",
+   "fitxer": "documents/OF-2025-198d78.md",
+   "pagines": 19,
+   "paraules": 7167,
+   "sha256": "310773d58c6a999b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508147",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3944d3",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 14, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2026-11-13",
+   "url": "http://bop.diba.cat/anunci/4015658",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4015658",
+   "fitxer": "documents/OF-2026-3944d3.md",
+   "pagines": 1,
+   "paraules": 447,
+   "sha256": "7b551bc642e2586b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22489254",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 14, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "municipi": {
+  "ine": "17149",
+  "nom": "Riudaura",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "http://www.riudaura.cat",
+  "slug_portal": "riudaura"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/riudaura/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 0,
+  "publicacions": 7,
+  "publicacions_text": 0,
+  "amb_text": 0
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2025-5ef2fe",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 21, preus públics (BOPG 12)",
+   "data": "2025-01-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/12/2025120223.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/12/2025120223.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/12/2025120223.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 12
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4660a8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 21, preus públics (BOPG 48)",
+   "data": "2025-03-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/48/20254802019.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/48/20254802019.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/48/20254802019.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 21, preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 48
+    }
+   }
+  },
+  {
+   "id": "OF-2025-7f9398",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la tramitació de les activitats subjectes a autorització, llicència i comunicació prèvia ambiental, activitats innòcues i de baix risc, així com espectacles i activitats recreatives (BOPG 124)",
+   "data": "2025-07-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/124/202512405987.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/124/202512405987.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/124/202512405987.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-ESPECTACLES": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la tramitació de les activitats subjectes a autorització, llicència i comunicació prèvia ambiental, activitats innòcues i de baix risc, així com espectacles i activitats recreatives",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 124
+    }
+   }
+  },
+  {
+   "id": "OF-2025-ed8966",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 19, taxa per la tramitació de les activitats subjectes a autorització, llicència i comunicació prèvia ambiental, activitats innòcues i de baix risc, així com espectacles i activitats recreatives (BOPG 204)",
+   "data": "2025-10-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/204/202520409443.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/204/202520409443.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/204/202520409443.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-ESPECTACLES": [
+      "19"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 19, taxa per la tramitació de les activitats subjectes a autorització, llicència i comunicació prèvia ambiental, activitats innòcues i de baix risc, així com espectacles i activitats recreatives",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 204
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5ca796",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per la cessió temporal de quotes de participació de l'autoconsum compartit sobre coberta de l'edifici de l'escola de Riudaura (BOPG 55)",
+   "data": "2026-03-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265502147.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265502147.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265502147.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per la cessió temporal de quotes de participació de l'autoconsum compartit sobre coberta de l'edifici de l'escola de Riudaura",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 55
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7a2e39",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la cessió temporal de quotes de participació de l'autoconsum compartit sobre coberta de l'edifici de l'escola de Riudaura (BOPG 96)",
+   "data": "2026-05-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/96/20269604244.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/96/20269604244.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/96/20269604244.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la cessió temporal de quotes de participació de l'autoconsum compartit sobre coberta de l'edifici de l'escola de Riudaura",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 96
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6be7a1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPG 214)",
+   "data": "2026-11-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409566.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409566.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409566.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 214
+    }
+   }
+  }
+ ]
+}

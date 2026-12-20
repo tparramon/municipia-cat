@@ -1,0 +1,395 @@
+{
+ "municipi": {
+  "ine": "43010",
+  "nom": "Alió",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://www.alio.cat",
+  "slug_portal": "alio"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/alio/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2025,
+   2026
+  ],
+  "pagines": 70,
+  "publicacions": 10,
+  "publicacions_text": 10,
+  "amb_text": 10
+ },
+ "exercicis": [
+  2025,
+  2026
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-1d4d0d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2024-11-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09988&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09988&v=i",
+   "fitxer": "documents/OF-2024-1d4d0d.md",
+   "pagines": 2,
+   "paraules": 643,
+   "sha256": "a58d4c42c0fd9d9f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359958",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2f2044",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2024-12-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=12060&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=12060&v=i",
+   "fitxer": "documents/OF-2024-2f2044.md",
+   "pagines": 5,
+   "paraules": 2089,
+   "sha256": "68e42b1cca73182c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359958",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-846415",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT 0)",
+   "data": "2025-10-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351726",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351726",
+   "fitxer": "documents/OF-2025-846415.md",
+   "pagines": 1,
+   "paraules": 540,
+   "sha256": "b38253e70a85f667",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3cba71",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost sobre béns immobles (IBI) (BOPT 0)",
+   "data": "2025-11-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352340",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352340",
+   "fitxer": "documents/OF-2025-3cba71.md",
+   "pagines": 14,
+   "paraules": 5866,
+   "sha256": "600f2f843052c155",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre béns immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-71bcbc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost sobre construccions, instal·lacions i obres (ICIO) (BOPT 0)",
+   "data": "2025-11-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352339",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352339",
+   "fitxer": "documents/OF-2025-71bcbc.md",
+   "pagines": 6,
+   "paraules": 3111,
+   "sha256": "039c8471f3e7a3f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-863054",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2025-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352453",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352453",
+   "fitxer": "documents/OF-2025-863054.md",
+   "pagines": 1,
+   "paraules": 355,
+   "sha256": "7b6507ee10c8d94a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d8fadf",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT 0)",
+   "data": "2025-12-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353948",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353948",
+   "fitxer": "documents/OF-2025-d8fadf.md",
+   "pagines": 13,
+   "paraules": 5883,
+   "sha256": "91f5eb1d101568e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c5c78c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost sobre béns immobles (IBI) (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354376",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354376",
+   "fitxer": "documents/OF-2025-c5c78c.md",
+   "pagines": 13,
+   "paraules": 5700,
+   "sha256": "fecf6cb08ffa6a8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre béns immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4e80f9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost sobre construccions, instal·lacions i obres (ICIO) (BOPT 0)",
+   "data": "2025-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354371",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354371",
+   "fitxer": "documents/OF-2025-4e80f9.md",
+   "pagines": 10,
+   "paraules": 4521,
+   "sha256": "6bb0afaa66a8ee01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-650df2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "data": "2025-12-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354705",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354705",
+   "fitxer": "documents/OF-2025-650df2.md",
+   "pagines": 5,
+   "paraules": 2107,
+   "sha256": "de7d1791047e0151",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20498492",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
