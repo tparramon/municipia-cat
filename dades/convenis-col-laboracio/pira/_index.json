@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43107",
+  "nom": "Pira",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://pira.altanet.org",
+  "slug_portal": "pira"
+ },
+ "font": {
+  "datasets": [
+   "registre-de-convenis-de-col-laboracio-i-cooperacio"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+  "portal": "https://seu-e.cat/ca/web/pira/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 2,
+  "errors": 0,
+  "pagines": 25,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CVL-2024-5c0193",
+   "titol": "Conveni de concertació entre la Diputació de Tarragona  i l'Ajuntament de Pira per a l'execució del pla Impulsdipta 2024-2027 al municipi.",
+   "data": "2024-09-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2394/2024_11_2394_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2394/2024_11_2394_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "92fe6bce652204bd",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-c946ec",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Pira, per a la implantació del primer cicle de l'educació infantil a l'escola rural Escola Antoni Tous-ZER Conca de Barberà, amb codi 43001954.",
+   "data": "2023-03-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0776/2023_5_0776_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0776/2023_5_0776_0.pdf",
+   "fitxer": "documents/CVL-2023-c946ec.md",
+   "pagines": 5,
+   "paraules": 2252,
+   "sha256": "39cd4c96985d2a92",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-bd0e57",
+   "titol": "Conveni per a la gestió informatitzada del padró d'habitants entre la Diputació de Tarragona i l'Ajuntament de Pira.",
+   "data": "2022-03-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3926/2022_11_3926_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3926/2022_11_3926_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 4307,
+   "sha256": "2942c36786bd2c49",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

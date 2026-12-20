@@ -1,0 +1,269 @@
+{
+ "municipi": {
+  "ine": "25911",
+  "nom": "Plans de Sió",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://planssio.ddl.net",
+  "slug_portal": "elsplansdesio"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/elsplansdesio/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2025
+  ],
+  "pagines": 20,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
+ },
+ "exercicis": [
+  2024,
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-9333d7",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 5, impost sobre increment de valors de terrenys de naturalesa urbana (BOPL 203)",
+   "data": "2023-10-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/203/202320308681.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/203/202320308681.pdf",
+   "fitxer": "documents/OF-2023-9333d7.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "5d9ddf5b863a4f58",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16229794",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre increment de valors de terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 203
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b1c653",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 5, impost sobre increment de valors de terrenys de naturalesa urbana (BOPL 16)",
+   "data": "2024-01-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/16/2024160401.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/16/2024160401.pdf",
+   "fitxer": "documents/OF-2024-b1c653.md",
+   "pagines": 4,
+   "paraules": 1596,
+   "sha256": "3894f8526d23cd58",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16229794",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre increment de valors de terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 16
+    }
+   }
+  },
+  {
+   "id": "OF-2025-bc7239",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per la prestació del servei de visites turístiques guiades i altres serveis (BOPL 72)",
+   "data": "2025-04-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/72/20257202980.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/72/20257202980.pdf",
+   "fitxer": "documents/OF-2025-bc7239.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "d4b6ca1af3b9b890",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19280744",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "Taxa per la prestació del servei de visites turístiques guiades i altres serveis",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 72
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c427f6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 5, impost sobre l'increment del valor dels terrenys de naturalesa urbana (BOPL 114)",
+   "data": "2025-06-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/114/202511405072.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/114/202511405072.pdf",
+   "fitxer": "documents/OF-2025-c427f6.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "77192505d72c3360",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19280744",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 114
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2300ea",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la prestació del servei de visites turístiques guiades i altres serveis (BOPL 151)",
+   "data": "2025-08-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106654.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106654.pdf",
+   "fitxer": "documents/OF-2025-2300ea.md",
+   "pagines": 3,
+   "paraules": 1222,
+   "sha256": "4fc4142417f4f025",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19280744",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per la prestació del servei de visites turístiques guiades i altres serveis",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 151
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8cef39",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, impost sobre l'increment del valor dels terrenys de naturalesa urbana (BOPL 151)",
+   "data": "2025-08-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106653.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106653.pdf",
+   "fitxer": "documents/OF-2025-8cef39.md",
+   "pagines": 10,
+   "paraules": 6865,
+   "sha256": "db650e7828bf1911",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19280744",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 151
+    }
+   }
+  }
+ ]
+}
