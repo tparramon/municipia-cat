@@ -1,0 +1,173 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--391d6b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+municipi: "17233"
+titol: "Organigrama de l'Ajuntament (actualitzat 2026)"
+url: "https://seu-e.cat/documents/2782002/10096403/PROPOSTA+NOU+ORGANIGRAMA+2026.pdf/20086d20-728e-40e0-9d2c-e09d83e735f8"
+data: "2026"
+pdf: "https://seu-e.cat/documents/2782002/10096403/PROPOSTA+NOU+ORGANIGRAMA+2026.pdf/20086d20-728e-40e0-9d2c-e09d83e735f8"
+pagines: 7
+paraules: 260
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**ORGANIGRAMA GLOBAL DE L’AJUNTAMENT DE VILOBÍ D’ONYAR**
+
+<!-- pàgina 2 -->
+
+$
+
+Ajuntament de
+vilobi d'Onyar
+
+ÀREA —
+D'ADMINISTRACIÓ
+GENERAL
+
+SECRETÀRIA
+MUNICIPAL(A1)- 1
+
+TÈCNIC/A MIG DE
+GESTIÓ
+ADMINISTRATIVA
+(A2)-1
+
+ADMINISTRATIU/VA
+DE GESTIÓ (C1) - 2
+
+TRAMITADOR/A DE
+L'OAC(C1)- 1
+
+TRAMITADOR/A
+AUXILIAR DE L'OAC
+(C2)-1
+
+<!-- pàgina 3 -->
+
+ÀREA DE SERVEIS
+ECONÒMICS
+
+INTERVENTOR/A (A1)
+-1
+
+TRESORER/A (A1)- 1
+
+TÈCNIC/A ECONÒMIC
+(A2)-1
+
+ADMINISTRATIU/VA
+DE GESTIÓ (C1)- 1
+
+<!-- pàgina 4 -->
+
+ÀREA DE SERVEIS AL
+TERRITORI
+
+ARQUITECTE/A
+SUPERIOR (A1) - 1
+
+TÈCNIC/A MIG DE GESTIÓ D'OBRES
+lACTIVITATS (A2) - 1
+
+ADMINISTRATIU/VA
+DE GESTIÓ (C1)-1
+
+ARQUITECTE/A TÈCNIC/A (A2) -
+1
+
+<!-- pàgina 5 -->
+
+ÀREA DE SERVEIS A
+LES PERSONES
+I Í
+TÈCNIC/AMIG TÈCNIC/AMIG
+DINAMITZADOR/A DINAMITZADOR/A
+(a2)-1 (a2j-1
+
+ÀREA DE CULTURA,
+FIRES I FESTES I
+PROMOCIÓ
+ECONÒMICA
+
+ÀREA DE BENESTAR
+SOCIALI GENT GRAN
+
+ÀREA DE JOVENTUT
+lIGUALTAT
+
+ÀREA D'ESPORTS
+
+ÀREA D'EDUCACIÓ
+
+MESTRE/A(A2)- 1
+
+DIRECTOR/ALLAR
+D'INFANTS (A2J-1
+
+EDUCADOR/AÍC1)-
+5
+
+SERVEI DE
+BIBLIOTECA
+
+TÈCNIC/A AUXILIAR
+
+D'ACTES 1(C1)
+
+DIRECTOR/A
+TÈCNIC/A AUXILIAR
+BIBLIOTECARI/ÀRIA
+
+(c1j-1
+
+TÈCNIC/A AUXILIAR
+BIBLIOTECARI/ÀRIA
+(C1j-1
+
+TÈCNIC/A AUXILIAR
+DINAMITZADOR/A
+(C1j-1
+
+AUXILIAR DE
+SERVEIS (C2/APJ-1
+
+<!-- pàgina 6 -->
+
+Qt
+
+
+ÀREA DE
+SEGURETAT
+CIUTADANA
+
+COORDINADOR/A
+DE LA GUÀRDIA
+MUNICIPAL (C2) -
+1
+
+GUÀRDIA
+MUNICIPAL (C2) -
+4
+
+<!-- pàgina 7 -->
+
+Qt
+
+ÀREA DE
+MANTENIMENT
+
+COORDINADOR/A
+DE LA BRIGADA
+MUNICIPAL (C2) -
+1
+
+OFICIAL DE
+BRIGADA (C2) - 4
+
+PEÓ DE BRIGADA NETEJADOR/A
+(AP) - 1 (AP) - 3
+

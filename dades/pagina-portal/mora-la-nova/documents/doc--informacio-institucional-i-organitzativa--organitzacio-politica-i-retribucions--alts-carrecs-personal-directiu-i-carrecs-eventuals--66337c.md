@@ -1,0 +1,330 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--66337c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "43094"
+titol: "Nòmina Laura Griño."
+url: "https://seu-e.cat/documents/414049/6660404/N%C3%92MINA+LAURA+DESEMBRE_12_+2017.pdf/e0ac18c6-01a1-4f6e-bd10-987be209e35a"
+data: "2017"
+pdf: "https://seu-e.cat/documents/414049/6660404/N%C3%92MINA+LAURA+DESEMBRE_12_+2017.pdf/e0ac18c6-01a1-4f6e-bd10-987be209e35a"
+pagines: 12
+paraules: 402
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE LA REIAL VILA
+DE
+MÓRA LA NOVA
+
+HOM BEHEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA DESEMBRE 2017
+
+NÒMINA DESEMBRE 2017
+
+DESCOMPTE
+IMPORT BRUT SEG. SOCIAL IRPF IMPORT HET
+
+390, 15€ 2f,08€ (ODE 316,0/€
+
+<!-- pàgina 2 -->
+
+Li
+LI
+DE
+MÓRA LA NOVA
+
+HOM BEHEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA NOVEMBRE 2017
+
+NÒMINA NOVEMBRE 2017
+
+DESCOMPTE
+IMPORT BRUT SEG. SOCIAL IRPF IMPORT NET
+
+390, 15€ 2T,08€ 1. O0€E 316,07€
+
+<!-- pàgina 3 -->
+
+DE
+
+MORA LA NOVA
+
+NOM BENEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA OCTUBRE 2017
+
+NÒMINA OCTUBRE 2017
+
+IMPORT BRUT
+
+390,15€
+
+DESCOMPTE
+SEG. SOCIAL
+
+2(,08€
+
+IRPF
+
+(,00€
+
+IMPORT NET
+
+316,0/€
+
+<!-- pàgina 4 -->
+
+LS
+Es de
+
+La
+AJUNTAMENT DE LA FEIAL VILA
+DE
+MORA LA NOVA
+
+NOM BEHEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA SETEMBRE 2017
+
+HÒMINA SETEMBRE 2017
+
+DESCOMPTE
+IMPORT BRUT SEG. SOCIAL IRPF IMPORT HET
+
+390, 15€ 2f,08€ TODE 316,0/€
+
+<!-- pàgina 5 -->
+
+es
+DE
+MÓRA LA NOVA
+
+NOM BENEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA AGOST 2017
+
+NÒMINA AGOST 2017
+
+IMPORT BRUT
+
+350,15€
+
+DESCOMPTE
+SEG. SOCIAL
+
+21,60€
+
+
+T.00€
+
+
+315,595€
+
+<!-- pàgina 6 -->
+
+DE
+
+MÓRA LA NOVA
+
+NOM BENEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA JULIOL 2017
+
+NÒMINA JULIOL 2017
+
+IMPORT BRUT
+
+390,15€
+
+DESCOMPTE
+SEG. SOCIAL
+
+2/,08€
+
+
+1,00€
+
+
+316,0/€
+
+<!-- pàgina 7 -->
+
+DE
+MORA LA NOVA
+
+NOM BENEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA JUNY 2017
+
+NÒMINA JUNY 2017
+
+IMPORT BRUT
+
+390, 15€
+
+DESCOMPTE
+SEG. SOCIAL
+
+21,08€
+
+
+(00€
+
+
+316,0/€
+
+<!-- pàgina 8 -->
+
+DE
+MORA LA NOVA
+
+MHOM BEHEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA MAIG 2017
+
+NÒMINA MAIG 2017
+
+DESCOMPTE
+IMPORT BRUT SEG. SOCIAL
+390, 15€ 26, 14€
+
+
+00€
+
+IMPORT HET
+
+31/,01€
+
+<!-- pàgina 9 -->
+
+IE ms I
+es
+DE
+MÒRA LA NOVA
+
+HOM BEHEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA ABRIL 2017
+
+NÒMINA ABRIL 2017
+
+IMPORT BRUT
+
+390, 15€
+
+DESCOMFTE
+SEG. SOCIAL
+
+2f,05€
+
+
+Tl ODE
+
+
+316,0/€
+
+<!-- pàgina 10 -->
+
+—
+ES
+
+s
+
+- DE LA REIAL VILA
+AMET DE
+MÓRA LA NOVA
+
+NOM BENEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA MARÇ 2017
+
+NÒMINA MARÇ 2017
+
+IMPORT BRUT
+
+350, 15€
+
+DESCOMPTE
+SEG. SOCIAL
+
+27,60€
+
+
+7.00€
+
+
+SE 556
+
+<!-- pàgina 11 -->
+
+DE
+
+MÓRA LA NOVA
+
+NOM BENEFICARIS
+
+LAURA GRINÓ SERRET
+
+NÒMINA FEBRER 2017
+
+NÒMINA FEBRER 2017
+
+IMPORT BRUT
+
+390,15€
+
+DESCOMPTE
+SEG. SOCIAL
+
+2(,08€
+
+
+1,00€
+
+
+316,0/€
+
+<!-- pàgina 12 -->
+
+NÒMINA GENER 2017
+
+Es
+ss
+
+
+OO DE
+MORA LA NOVA
+NÒMINA GENER 2017
+DESCOMPTE
+NOM BENEFICARIS IMPORT BRUT SEG. SOCIAL IRPF
+
+LAURA GRINÓ SERRET 350,15€ 28,16€ T.00€
+
+
+314,99€
+
