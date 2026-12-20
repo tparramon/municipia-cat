@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 5,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 2,
   "errors": 4,
-  "pagines": 44,
+  "pagines": 63,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-ba413c",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-da7142",
+   "titol": "Conveni regulador de la subvenció directa per a l'Ajuntament del Rourell per a les inversions en millora de camins, del Pla d'assistència i cooperació municipal amb la Diputació de Tarragona, 2018",
+   "data": "2020-02-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0936/2020_11_0936_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0936/2020_11_0936_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "dd1deb96be09ef85",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-b6e9e0",
+   "titol": "Conveni marc de col·laboració interadministrativa amb l'Ajuntament del Rourell per a la prestació del servei d'assistència i assessorament tècnic en matèria de turisme",
+   "data": "2019-11-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2395/2019_11_2395_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2395/2019_11_2395_0.pdf",
+   "fitxer": null,
+   "pagines": 13,
+   "paraules": 0,
+   "sha256": "7fd167648f0cf8dc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 13 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

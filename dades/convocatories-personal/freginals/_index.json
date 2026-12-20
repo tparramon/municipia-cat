@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
-  "sense_document": 8,
+  "total": 12,
+  "amb_text": 3,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 47,
+  "pagines": 51,
   "ocr": 0,
-  "pendents": 42
+  "pendents": 40
  },
- "pendents": 42,
+ "pendents": 40,
  "documents": [
   {
    "id": "CP-2026-d13947",
@@ -217,6 +217,44 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19612000"
+  },
+  {
+   "id": "CP-2024-3bf0fa",
+   "titol": "1 plaça d'Oficial 2a",
+   "data": "2024-11-27",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=534960&idens=4306290004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-3dacb9",
+   "titol": "1 plaça d'Oficial 2a — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2024-11-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=10098&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=10098&v=i",
+   "fitxer": "documents/CP-2024-3dacb9.md",
+   "pagines": 4,
+   "paraules": 1624,
+   "sha256": "065ff0052a714730",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13583604"
   }
  ]
 }
