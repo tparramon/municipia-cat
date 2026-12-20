@@ -1,0 +1,282 @@
+{
+ "municipi": {
+  "ine": "43084",
+  "nom": "Miravet",
+  "comarca": "Ribera d'Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www.miravet.cat",
+  "slug_portal": "miravet"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/miravet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "exercicis": [
+   2024,
+   2025
+  ],
+  "pagines": 16,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
+ },
+ "exercicis": [
+  2024,
+  2025
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-721c6d",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 4 sobre taxes (BOPT 0)",
+   "data": "2023-11-08",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231108&anyp=2023&num=09897&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231108&anyp=2023&num=09897&v=i",
+   "fitxer": "documents/OF-2023-721c6d.md",
+   "pagines": 1,
+   "paraules": 334,
+   "sha256": "36ab91418f65c6f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16332399",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.01",
+      "4.11"
+     ],
+     "IVTM": [
+      "1.02"
+     ],
+     "TX-RESIDUS": [
+      "4.03"
+     ],
+     "TX-DOCUMENTS": [
+      "4.06"
+     ],
+     "TX-ESPORTS": [
+      "4.09"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2023-f9b453",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 4 sobre taxes (BOPT 0)",
+   "data": "2023-12-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231229&anyp=2023&num=11883&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231229&anyp=2023&num=11883&v=i",
+   "fitxer": "documents/OF-2023-f9b453.md",
+   "pagines": 10,
+   "paraules": 2782,
+   "sha256": "628ccd618eb0a401",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16332399",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "4.11"
+     ],
+     "IVTM": [
+      "1.3"
+     ],
+     "TX-RESIDUS": [
+      "4",
+      "4.03"
+     ],
+     "TX-DOCUMENTS": [
+      "4.06"
+     ],
+     "TX-ESPORTS": [
+      "4.09"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 4 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ff7b0b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per la prestació del servei de menjador escolar (BOPT 0)",
+   "data": "2024-08-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240829&anyp=2024&num=07521&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240829&anyp=2024&num=07521&v=i",
+   "fitxer": "documents/OF-2024-ff7b0b.md",
+   "pagines": 1,
+   "paraules": 253,
+   "sha256": "b9f8ec67e030b1aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16332399",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "4.12"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de menjador escolar",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ed9626",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2024-11-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09940&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09940&v=i",
+   "fitxer": "documents/OF-2024-ed9626.md",
+   "pagines": 1,
+   "paraules": 302,
+   "sha256": "935a18e838c33657",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348288",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4.03"
+     ],
+     "TX-ESPORTS": [
+      "4.09"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-89226b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2024-12-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12242&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12242&v=i",
+   "fitxer": "documents/OF-2024-89226b.md",
+   "pagines": 3,
+   "paraules": 805,
+   "sha256": "71aa78c8061a4a16",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18348288",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4.03"
+     ],
+     "TX-ESPORTS": [
+      "4.09"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

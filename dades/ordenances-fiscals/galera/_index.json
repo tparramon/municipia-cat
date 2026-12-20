@@ -1,0 +1,629 @@
+{
+ "municipi": {
+  "ine": "43063",
+  "nom": "Galera",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "http://www.galera.cat",
+  "slug_portal": "lagalera"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/lagalera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 22,
+  "publicacions": 16,
+  "publicacions_text": 16,
+  "amb_text": 16
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-2c84a5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPT 0)",
+   "data": "2024-10-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09719&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09719&v=i",
+   "fitxer": "documents/OF-2024-2c84a5.md",
+   "pagines": 1,
+   "paraules": 177,
+   "sha256": "8b0556f752d9b4ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c0bb00",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 23, taxa per la utilització de la sala de vetlla municipal (BOPT 0)",
+   "data": "2024-10-31",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09712&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09712&v=i",
+   "fitxer": "documents/OF-2024-c0bb00.md",
+   "pagines": 1,
+   "paraules": 187,
+   "sha256": "d1bd3de2b79824a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 23, taxa per la utilització de la sala de vetlla municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-963f9b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (BOPT 0)",
+   "data": "2024-12-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11776&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11776&v=i",
+   "fitxer": "documents/OF-2024-963f9b.md",
+   "pagines": 3,
+   "paraules": 941,
+   "sha256": "13dfd0e6d613fa51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-be8e62",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 23, taxa per la utilització de la sala de vetlla municipal (BOPT 0)",
+   "data": "2025-01-09",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250109&anyp=2024&num=12369&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250109&anyp=2024&num=12369&v=i",
+   "fitxer": "documents/OF-2025-be8e62.md",
+   "pagines": 2,
+   "paraules": 710,
+   "sha256": "b394a57670a1f087",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 23, taxa per la utilització de la sala de vetlla municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0f7eda",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 24, taxa per la utilització d'equipaments i edificis municipals (BOPT 0)",
+   "data": "2025-01-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2024&num=12395&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2024&num=12395&v=i",
+   "fitxer": "documents/OF-2025-0f7eda.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "4d09e056e6be295c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 24, taxa per la utilització d'equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4cd5fa",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 24, taxa per la utilització d'equipaments i edificis municipals (BOPT 0)",
+   "data": "2025-03-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250312&anyp=2025&num=02030&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250312&anyp=2025&num=02030&v=i",
+   "fitxer": "documents/OF-2025-4cd5fa.md",
+   "pagines": 2,
+   "paraules": 710,
+   "sha256": "e29e92c480dfb6ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 24, taxa per la utilització d'equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3ff047",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la prestació de serveis a la piscina municipal (BOPT 0)",
+   "data": "2025-04-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/285537/modificacio-de-l-ordenanca-fiscal-reguladora-de-la-taxa-per-la-prestacio-de-serveis-a-la-piscina-municipal-aprovacio-inicial-ajuntament-galera-la",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/285537",
+   "fitxer": "documents/OF-2025-3ff047.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "49ebf25fcdb8b52e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la prestació de serveis a la piscina municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a7a219",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per a la prestació del servei de venda d'objectes de terrissa i ceràmica per part del Museu Terracota (BOPT 0)",
+   "data": "2025-04-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/285580/preu-public-per-a-la-prestacio-del-servei-de-venda-d-objectes-de-terrissa-i-ceramica-per-part-del-museu-terracota-aprovacio-ajuntament-galera-la",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/285580",
+   "fitxer": "documents/OF-2025-a7a219.md",
+   "pagines": 2,
+   "paraules": 487,
+   "sha256": "81395b33ab4b6874",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Preu públic per a la prestació del servei de venda d'objectes de terrissa i ceràmica per part del Museu Terracota",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3602d0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la prestació de serveis a la piscina municipal (BOPT 0)",
+   "data": "2025-06-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/346757",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346757",
+   "fitxer": "documents/OF-2025-3602d0.md",
+   "pagines": 1,
+   "paraules": 319,
+   "sha256": "2a87229d82e128a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació de serveis a la piscina municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0af778",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la utilització d'equipaments i edificis municipals (BOPT 0)",
+   "data": "2025-07-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348879",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348879",
+   "fitxer": "documents/OF-2025-0af778.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "8d84af4324db6e63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la utilització d'equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-07fee8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la utilització d'equipaments i edificis municipals (BOPT 0)",
+   "data": "2025-09-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350572",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350572",
+   "fitxer": "documents/OF-2025-07fee8.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "4e735b19e132126e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la utilització d'equipaments i edificis municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-15833e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la utilització de la sala de vetlla municipal (BOPT 0)",
+   "data": "2025-09-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350876",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350876",
+   "fitxer": "documents/OF-2025-15833e.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "a5da55f2f8c4f6ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332742",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per la utilització de la sala de vetlla municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0c9390",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenances fiscals de taxes (BOPT 0)",
+   "data": "2025-11-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352376",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352376",
+   "fitxer": "documents/OF-2025-0c9390.md",
+   "pagines": 1,
+   "paraules": 177,
+   "sha256": "dd87938db6b0ca6f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559478",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Ordenances fiscals de taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-17c46c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per la utilització de la sala de vetlla municipal (BOPT 0)",
+   "data": "2025-11-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352943",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352943",
+   "fitxer": "documents/OF-2025-17c46c.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "9aca6e1f7a7cc593",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559478",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la utilització de la sala de vetlla municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d3ba6a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenances fiscals de taxes (BOPT 0)",
+   "data": "2025-12-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354649",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354649",
+   "fitxer": "documents/OF-2025-d3ba6a.md",
+   "pagines": 2,
+   "paraules": 459,
+   "sha256": "3dcb219f743c8bb2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559478",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenances fiscals de taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b21b38",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPT 0)",
+   "data": "2026-11-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366205",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366205",
+   "fitxer": "documents/OF-2026-b21b38.md",
+   "pagines": 1,
+   "paraules": 177,
+   "sha256": "1b9f2af2998600a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22445066",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  }
+ ]
+}
