@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 10,
+  "total": 12,
   "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 60,
+  "pagines": 76,
   "ocr": 0,
-  "pendents": 69
+  "pendents": 67
  },
- "pendents": 69,
+ "pendents": 67,
  "documents": [
   {
    "id": "CVL-2025-1ae1ef",
@@ -215,6 +215,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-0e6807",
+   "titol": "Addenda de pròrroga i modificació del Conveni de col·laboració interadministrativa entre el Departament de Drets Socials de la Generalitat de Catalunya i l'Ajuntament de Vilanova de Bellpuig, per a la prestació del servei de residència assistida per a gent gran dependent 'Residència Municipal de Vilanova de Bellpuig' a Vilanova de Bellpuig.",
+   "data": "2024-06-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0655/2024_5_0655_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0655/2024_5_0655_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 28,
+   "sha256": "50939c09435f19f9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2024-dd81a9",
+   "titol": "Conveni marc de col·laboració entre el Centre Integral de FP Ilerna i l'Ajuntament de Vilanova de Bellpuig per a desenvolupar, en règim d'alternança i amb formació dual, el cicle formatiu de grau superior formació professional dual d'educació infantil, al centre educatiu Ilerna, de Lleida.",
+   "data": "2024-06-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1038/2024_11_1038_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1038/2024_11_1038_0.pdf",
+   "fitxer": null,
+   "pagines": 13,
+   "paraules": 0,
+   "sha256": "9c7f1d5202530cbc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 13 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
