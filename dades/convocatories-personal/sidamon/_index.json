@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 27,
-  "amb_text": 13,
+  "total": 28,
+  "amb_text": 14,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 4,
-  "pagines": 89,
+  "pagines": 95,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-d394a1",
@@ -538,6 +538,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6451512"
+  },
+  {
+   "id": "CP-2016-e42c5b",
+   "titol": "1 plaça de Secretari interventor — Bases específiques. Convocatòria (BOPL 120)",
+   "data": "2016-06-23",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_120_4406",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_120_4406",
+   "fitxer": "documents/CP-2016-e42c5b.md",
+   "pagines": 6,
+   "paraules": 2985,
+   "sha256": "f530c47f205b28f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6451512"
   }
