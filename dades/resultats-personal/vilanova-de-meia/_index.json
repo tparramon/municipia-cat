@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 27,
+  "total": 28,
   "amb_text": 18,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 64,
   "ocr": 0,
-  "pendents": 11
+  "pendents": 10
  },
- "pendents": 11,
+ "pendents": 10,
  "documents": [
   {
    "id": "RP-2023-831e32",
@@ -527,6 +527,25 @@
    "titol": "1 plaça d'Agutzil",
    "data": "2021-05-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=20210514131839513&idens=2525090004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2021-08042c",
+   "titol": "1 plaça d'Agutzil — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2021-05-07",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=20210507150119870&idens=2525090004",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
