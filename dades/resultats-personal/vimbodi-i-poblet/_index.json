@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 11,
-  "sense_document": 8,
+  "total": 21,
+  "amb_text": 12,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 84,
+  "pagines": 87,
   "ocr": 0,
-  "pendents": 39
+  "pendents": 37
  },
- "pendents": 39,
+ "pendents": 37,
  "documents": [
   {
    "id": "RP-2026-f41b7c",
@@ -388,6 +388,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19146399"
+  },
+  {
+   "id": "RP-2025-e94657",
+   "titol": "1 plaça de Tècnic d'administració general — Oferta pública (BOPT 0)",
+   "data": "2025-03-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250324&anyp=2025&num=02527&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250324&anyp=2025&num=02527&v=i",
+   "fitxer": "documents/RP-2025-e94657.md",
+   "pagines": 3,
+   "paraules": 969,
+   "sha256": "4861dc8e192956ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19146399"
+  },
+  {
+   "id": "RP-2024-ba52a3",
+   "titol": "1 plaça de Conserge del Museu del Vidre",
+   "data": "2024-01-25",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=476306&idens=4317630008",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
