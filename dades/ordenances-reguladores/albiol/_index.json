@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 59,
-  "amb_text": 54,
+  "total": 63,
+  "amb_text": 57,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 3,
-  "pagines": 190,
+  "errors": 4,
+  "pagines": 219,
   "ocr": 0,
-  "pendents": 4
+  "pendents": 0
  },
- "pendents": 4,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-a159b3",
@@ -1131,6 +1131,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/228398"
   },
   {
+   "id": "OR-2007-547a46",
+   "titol": "Ordenança municipal per a la gestió de runes i terres",
+   "data": "2007-03-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070328/BOPT_20070328_005_027.pdf&3acaad275f6f780fd44a4b5528b230f015c9bcffd2a948a9a7eccc88948a193e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_03_20070328_BOPT_20070328_005_027.pdf",
+   "fitxer": "documents/OR-2007-547a46.md",
+   "pagines": 23,
+   "paraules": 27299,
+   "sha256": "604c5ebc52a1715a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/228398"
+  },
+  {
    "id": "OR-2007-9821ec",
    "titol": "Ordenança de convivència ciutadana i via pública — Aprovació definitiva (BOPT 72)",
    "data": "2007-03-28",
@@ -1148,6 +1167,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2006-5c8953",
+   "titol": "Ordenança municipal per a la instal·lació i funcionament d'instal·lacions de radiocomunicació — Aprovació inicial (BOPT 265)",
+   "data": "2006-11-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061118/BOPT_20061118_053_053.pdf&44dbd3e9136b70db171ebb5539309c612bbd3d54cba6e1f4b4b9f28b0dbd9bfd",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2006_11_20061118_BOPT_20061118_053_053.pdf",
+   "fitxer": "documents/OR-2006-5c8953.md",
+   "pagines": 1,
+   "paraules": 969,
+   "sha256": "99f3ae549a027c1a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/228398"
+  },
+  {
+   "id": "OR-2006-fe177b",
+   "titol": "Ordenança de convivència ciutadana i via pública — Aprovació inicial (BOPT 265)",
+   "data": "2006-11-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061118/BOPT_20061118_053_053.pdf&827da8e6ac6a4e56f35dd3b87ae12332f95916da954037ad4f86e59ef7f7a40e",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061118/BOPT_20061118_053_053.pdf&827da8e6ac6a4e56f35dd3b87ae12332f95916da954037ad4f86e59ef7f7a40e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2004-07406a",
+   "titol": "Ordenança núm. 16 reguladora de la tinença d'animals de companyia",
+   "data": "2004-12-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041227/T901_20041227_026_030.pdf&a82a289d5bc3de71aa99d56144b6e140e89d2b79e8490bb5a1b8896c2e577922",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_12_20041227_T901_20041227_026_030.pdf",
+   "fitxer": "documents/OR-2004-07406a.md",
+   "pagines": 5,
+   "paraules": 5376,
+   "sha256": "934edc3f4addf559",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/138168"
   }
  ]
 }

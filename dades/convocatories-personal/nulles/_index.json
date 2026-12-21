@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 27,
-  "amb_text": 18,
+  "total": 28,
+  "amb_text": 19,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 192,
+  "pagines": 195,
   "ocr": 0,
-  "pendents": 37
+  "pendents": 36
  },
- "pendents": 37,
+ "pendents": 36,
  "documents": [
   {
    "id": "CP-2026-b46f99",
@@ -521,6 +521,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12664451"
+  },
+  {
+   "id": "CP-2023-5bca71",
+   "titol": "1 plaça de Peó de serveis — Convocatòria (DOGC 8833)",
+   "data": "2023-01-16",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=948982&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=948982&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2023-5bca71.md",
+   "pagines": 3,
+   "paraules": 817,
+   "sha256": "8e22279411de35fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12664464"
   },
   {
    "id": "CP-2023-8faf7b",

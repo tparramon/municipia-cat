@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/fonollosa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 15,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 7,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 30,
+  "pagines": 31,
   "ocr": 0,
-  "pendents": 126
+  "pendents": 125
  },
- "pendents": 126,
+ "pendents": 125,
  "documents": [
   {
    "id": "CP-2026-d0e201",
@@ -304,6 +304,25 @@
    "pagines": 1,
    "paraules": 347,
    "sha256": "a449710edc1c3311",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20381832"
+  },
+  {
+   "id": "CP-2025-62194b",
+   "titol": "2 places d'Administratiu — Oferta pública (DOGC 9514)",
+   "data": "2025-10-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025801&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025801&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2025-62194b.md",
+   "pagines": 1,
+   "paraules": 275,
+   "sha256": "f314a5e78b70242a",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

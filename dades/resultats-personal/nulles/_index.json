@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 28,
-  "amb_text": 19,
+  "total": 30,
+  "amb_text": 21,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 170,
+  "pagines": 175,
   "ocr": 0,
-  "pendents": 20
+  "pendents": 18
  },
- "pendents": 20,
+ "pendents": 18,
  "documents": [
   {
    "id": "RP-2026-b46f99",
@@ -557,6 +557,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13186658"
+  },
+  {
+   "id": "RP-2022-23ed73",
+   "titol": "Borsa de treball de places d'Administratiu — Correcció d'errades — Anunci 13/04/2022 (BOPT 0)",
+   "data": "2022-06-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220617&anyp=2022&num=05349&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220617&anyp=2022&num=05349&v=i",
+   "fitxer": "documents/RP-2022-23ed73.md",
+   "pagines": 2,
+   "paraules": 387,
+   "sha256": "448891cfb5fae688",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13186658"
+  },
+  {
+   "id": "RP-2022-d2665b",
+   "titol": "Borsa de treball de places d'Administratiu — Correcció d'errades — Anunci 13/04/2022 (TA 0)",
+   "data": "2022-06-03",
+   "url": "http://www.nulles.altanet.org/noticies/resolucio-error-material-de-la-base-vuitena-de-les-bases-del-proces-selectiu-la-constitucio",
+   "pdf": "http://www.nulles.altanet.org/sites/nulles/files/recursos/administracio_e/Transparencia/decret_rectificacio_bases.pdf",
+   "fitxer": "documents/RP-2022-d2665b.md",
+   "pagines": 3,
+   "paraules": 780,
+   "sha256": "f9c3469a49bc3459",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13186658"
   }
