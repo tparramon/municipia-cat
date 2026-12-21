@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 107,
-  "amb_text": 33,
+  "total": 110,
+  "amb_text": 36,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 72,
-  "pagines": 1080,
+  "pagines": 1092,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-1f3ecf",
@@ -2060,6 +2060,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2004-878e32",
+   "titol": "Ordenança municipal de gestió de runes i residus de la construcció",
+   "data": "2004-11-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041118/BOPG_20041118_086_089.pdf&cdd5eed971a92a5f1a3c8e9887ab8d4b5926d081090d8b175ba7a797218a695e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_11_20041118_BOPG_20041118_086_089.pdf",
+   "fitxer": "documents/OR-2004-878e32.md",
+   "pagines": 4,
+   "paraules": 4168,
+   "sha256": "abafac6e48e60a91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/117195"
+  },
+  {
+   "id": "OR-2004-a01478",
+   "titol": "Reglament orgànic municipal",
+   "data": "2004-10-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041028/BOPG_20041028_025_031.pdf&935f727b0b88022580605591fee8fc89818a3dcda888e0f7ca13e66fb0981ddd",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_10_20041028_BOPG_20041028_025_031.pdf",
+   "fitxer": "documents/OR-2004-a01478.md",
+   "pagines": 7,
+   "paraules": 7076,
+   "sha256": "f79392f2acbcefc4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/117194"
+  },
+  {
+   "id": "OR-2004-080a08",
+   "titol": "Ordenança municipal de gestió de runes i residus de la construcció — Aprovació inicial (BOPG 149)",
+   "data": "2004-08-04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040804/BOPG_20040804_063_063.pdf&6f0cb2e1a8b8e1bb555bbea6cb29aadec4e947326a7786e3e6b56833f440ab26",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_08_20040804_BOPG_20040804_063_063.pdf",
+   "fitxer": "documents/OR-2004-080a08.md",
+   "pagines": 1,
+   "paraules": 986,
+   "sha256": "ceae5df687126999",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/117195"
   }
  ]
 }
