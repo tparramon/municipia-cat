@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/casserres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 13,
+  "total": 15,
   "amb_text": 5,
-  "sense_document": 8,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 46,
   "ocr": 0,
-  "pendents": 49
+  "pendents": 40
  },
- "pendents": 49,
+ "pendents": 40,
  "documents": [
   {
    "id": "RP-2026-7f87bf",
@@ -274,6 +274,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13373857"
+  },
+  {
+   "id": "RP-2023-120b4d",
+   "titol": "1 plaça d'Operari de manteniment — Resultats (TA 0)",
+   "data": "2023-12-01",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=467020&idens=804970005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2023-74b243",
+   "titol": "1 plaça d'Operari de neteja",
+   "data": "2023-11-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=461857&idens=804970005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

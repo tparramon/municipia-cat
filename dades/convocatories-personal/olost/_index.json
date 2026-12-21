@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
+  "total": 20,
   "amb_text": 9,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 87,
   "ocr": 0,
-  "pendents": 56
+  "pendents": 55
  },
- "pendents": 56,
+ "pendents": 55,
  "documents": [
   {
    "id": "CP-2026-30bbf6",
@@ -383,6 +383,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2025-e53e42",
+   "titol": "1 plaça d'Oficial de brigada - Cap de colla — Modificació — Data de la prova (TA 0)",
+   "data": "2025-09-29",
+   "url": "https://tauler.seu-e.cat/detall?idEns=814960009&idEdicte=588129",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
