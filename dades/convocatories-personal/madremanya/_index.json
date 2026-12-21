@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/madremanya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 11,
   "amb_text": 3,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 4,
   "pagines": 4,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2023-b859cf",
@@ -95,7 +97,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/238/2022238011018.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/238/2022238011018.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/238/2022238011018.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/238/2022238011018.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -171,7 +173,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708526.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708526.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708526.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708526.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -190,7 +192,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -228,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

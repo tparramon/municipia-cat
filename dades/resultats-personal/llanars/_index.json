@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 20,
-  "amb_text": 8,
-  "sense_document": 8,
+  "total": 23,
+  "amb_text": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 4,
-  "pagines": 12,
+  "pagines": 14,
   "ocr": 0,
-  "pendents": 17
+  "pendents": 14
  },
- "pendents": 17,
+ "pendents": 14,
  "documents": [
   {
    "id": "RP-2026-b89825",
@@ -407,6 +407,63 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12678541"
+  },
+  {
+   "id": "RP-2023-8b3efe",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2023-03-28",
+   "url": "https://www.llanars.cat/exp-x2022000869-concurs-placa-peo-ap-estabilitzacio-previa-01-01-2016/",
+   "pdf": "https://www.llanars.cat/wp-content/uploads/2023/03/tmp8635514839279033413ACTA_TRIB_VALORACIO_MERITS_PLA_A_PEO_BRIGADA_LLANARS_ESTABILITZACIO_2016_2.pdf",
+   "fitxer": "documents/RP-2023-8b3efe.md",
+   "pagines": 2,
+   "paraules": 619,
+   "sha256": "0c940bd3b58bd999",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/14685546"
+  },
+  {
+   "id": "RP-2023-7a1784",
+   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos (TA 0)",
+   "data": "2023-03-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1709110007_312510&idens=1709110007",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2023-f29b87",
+   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2023-03-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1709110007_312515&idens=1709110007",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

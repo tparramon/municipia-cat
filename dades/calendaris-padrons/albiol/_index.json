@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 30,
-  "amb_text": 30,
+  "total": 31,
+  "amb_text": 31,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 781,
+  "pagines": 803,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -595,6 +595,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/202990"
+  },
+  {
+   "id": "CF-2006-9f5d52",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 65)",
+   "data": "2006-03-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf&28f19662d6c4c979778c0a51d5e7e2cbcaac17444dd3c9466755972da2a2414c",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2006_03_20060318_BOPT_20060318_033_054.pdf",
+   "fitxer": "documents/CF-2006-9f5d52.md",
+   "pagines": 22,
+   "paraules": 28530,
+   "sha256": "41a58fb7d324a5f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/202990"
   }

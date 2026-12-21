@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 18,
-  "amb_text": 11,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 77,
-  "ocr": 0,
-  "pendents": 46
+  "pagines": 96,
+  "ocr": 1,
+  "pendents": 44
  },
- "pendents": 46,
+ "pendents": 44,
  "documents": [
   {
    "id": "CVL-2025-8902fe",
@@ -367,6 +367,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-794a41",
+   "titol": "Conveni de col·laboració entre l'Associació per al Desenvolupament Rural Integral de la Zona Nord-Oriental de Catalunya (ADRINOC), el Consell Comarcal de la Garrotxa i els 21 municipis rurals inclosos en l'àmbit d'actuació Leader, per al finançament d'ADRINOC per a la gestió del Programa Leader en el període PEPAC 2023-2027.",
+   "data": "2023-05-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2895/2023_11_2895_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2895/2023_11_2895_0.pdf",
+   "fitxer": "documents/CVL-2023-794a41.md",
+   "pagines": 16,
+   "paraules": 10765,
+   "sha256": "3953c01cc445a9e6",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "5 de 16 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-5a8b4c",
+   "titol": "Addenda econòmica al Conveni de col·laboració entre el Consell Comarcal de la Garrotxa i l'Ajuntament de Sant Joan les Fonts per a la implantació d'un sistema de lectors de matrícules als seus termes municipals.",
+   "data": "2023-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2856/2023_11_2856_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2856/2023_11_2856_0.pdf",
+   "fitxer": "documents/CVL-2023-5a8b4c.md",
+   "pagines": 3,
+   "paraules": 1251,
+   "sha256": "45eb4ced250a4e9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": null
   }

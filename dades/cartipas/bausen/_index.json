@@ -4,7 +4,8 @@
   "nom": "Bausen",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://bausen.ddl.net"
+  "web": "https://bausen.ddl.net",
+  "slug_portal": "bausen"
  },
  "font": {
   "datasets": [
@@ -13,24 +14,65 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-20",
  "resum": {
-  "total": 2,
-  "amb_text": 1,
-  "sense_document": 1,
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 2,
-  "ocr": 0
+  "pagines": 6,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CT-2024-0fef35",
+   "id": "CT-2024-1d5574",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
    "data": "2024-10-14",
-   "url": "https://cido.diba.cat/normativa_local/15911305",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/198/202419808108.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/198/202419808108.pdf",
+   "fitxer": "documents/CT-2024-1d5574.md",
+   "pagines": 1,
+   "paraules": 275,
+   "sha256": "d9c49d5ab8f3cd8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15911305"
+  },
+  {
+   "id": "CT-2023-ac11d7",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic (BOPL 162)",
+   "data": "2023-08-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/162/202316207209.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/162/202316207209.pdf",
+   "fitxer": "documents/CT-2023-ac11d7.md",
+   "pagines": 2,
+   "paraules": 710,
+   "sha256": "2f545c5e513e8d51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15911305"
+  },
+  {
+   "id": "CT-2023-e197c6",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPL 155)",
+   "data": "2023-08-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/155/202315506912.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/155/202315506912.pdf",
-   "fitxer": "documents/CT-2024-0fef35.md",
+   "fitxer": "documents/CT-2023-e197c6.md",
    "pagines": 2,
    "paraules": 538,
    "sha256": "a7eeda72784b3759",
@@ -40,25 +82,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15911305"
   },
   {
-   "id": "CT-2015-7a21c5",
+   "id": "CT-2015-a547e6",
    "titol": "Cartipàs municipal per al mandat 2015-2019",
    "data": "2015-07-14",
-   "url": "https://cido.diba.cat/normativa_local/6125859",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_133_6410",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_133_6410",
+   "fitxer": "documents/CT-2015-a547e6.md",
+   "pagines": 1,
+   "paraules": 493,
+   "sha256": "0b26917bdf587b0e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
-   "motor": "3"
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6125859"
   }
  ]
 }

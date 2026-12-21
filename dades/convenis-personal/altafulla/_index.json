@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "43012",
+  "nom": "Altafulla",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://altafulla.cat",
+  "slug_portal": "altafulla"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/altafulla/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 16,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2002-e0b528",
+   "titol": "Ajuntament de Altafulla, personal laboral",
+   "data": "2002-10-09",
+   "url": "https://cido.diba.cat/convenis_collectius/8543",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_06_19990604_DOGC_19990604_011_018.pdf",
+   "fitxer": "documents/CV-2002-e0b528.md",
+   "pagines": 8,
+   "paraules": 11294,
+   "sha256": "22730bce50e3bfe4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2002-da45e1",
+   "titol": "Ajuntament de Altafulla, personal funcionari",
+   "data": "2002-08-28",
+   "url": "https://cido.diba.cat/convenis_collectius/8409",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1999_05_19990531_DOGC_19990531_011_018.pdf",
+   "fitxer": "documents/CV-2002-da45e1.md",
+   "pagines": 8,
+   "paraules": 11245,
+   "sha256": "86d9d6e4330258cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

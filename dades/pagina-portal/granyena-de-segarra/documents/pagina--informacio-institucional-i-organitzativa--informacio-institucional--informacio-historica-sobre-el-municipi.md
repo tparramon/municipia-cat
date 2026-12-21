@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/granyenadesegarra/govern-obert-i-transparencia/in
 data: "2017-02-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 239
+paraules: 236
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ## [El municipi de Granyena de Segarra](http://www.lasegarra.org/El-municipi-de-Granyena-de-Segarra-460.html)
 
@@ -35,8 +35,6 @@ Tel. 973 530 899
 
 Fas. 973 530 264
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ddbcb7a8b3a9bcb0b8b3a99dbaafbcb3a4b8b3bcaeb8babcafafbcf3b9b9b1f3b3b8a9)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#badbd0cfd4cedbd7dfd4cefaddc8dbd4c3dfd4dbc9dfdddbc8c8db94deded694d4dfce)
 
 [http://franyenasegarra.ddl.net](http://franyenasegarra.ddl.net)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/granyenadesegarra/indicadors-de-transparencia)

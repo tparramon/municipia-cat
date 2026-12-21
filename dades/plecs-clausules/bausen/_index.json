@@ -4,7 +4,8 @@
   "nom": "Bausen",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://bausen.ddl.net"
+  "web": "https://bausen.ddl.net",
+  "slug_portal": "bausen"
  },
  "font": {
   "datasets": [
@@ -13,15 +14,18 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
   "portal": "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-20",
  "resum": {
   "total": 0,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": []
 }
