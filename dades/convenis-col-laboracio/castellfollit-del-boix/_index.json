@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 32,
+  "total": 33,
   "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 18,
+  "pendent_ocr": 19,
   "errors": 0,
-  "pagines": 341,
+  "pagines": 355,
   "ocr": 2,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-eb7ade",
@@ -633,6 +633,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 28,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-3ecc83",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Bages i l'Ajuntament de Castellfollit del Boix per a l'organització i el finançament dels Serveis Socials Bàsics i Polítiques d'Igualtat, 2016-2019.",
+   "data": "2016-12-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0421/2016_11_0421_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0421/2016_11_0421_0.pdf",
+   "fitxer": null,
+   "pagines": 14,
+   "paraules": 0,
+   "sha256": "9098d9969ed9daaa",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
    "motor": "3",
    "fitxa": null
   }
