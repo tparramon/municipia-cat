@@ -67,7 +67,8 @@
      "TX-AIGUA",
      "TX-CEMENTIRI",
      "TX-URBANISME",
-     "TX-ACTIVITATS"
+     "TX-ACTIVITATS",
+     "TX-TAULES"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -100,6 +101,9 @@
      ],
      "TX-ACTIVITATS": [
       "8"
+     ],
+     "TX-TAULES": [
+      "23"
      ]
     },
     "exercici": 2025,
@@ -141,7 +145,8 @@
      "TX-AIGUA",
      "TX-CEMENTIRI",
      "TX-URBANISME",
-     "TX-ACTIVITATS"
+     "TX-ACTIVITATS",
+     "TX-TAULES"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -174,6 +179,9 @@
      ],
      "TX-ACTIVITATS": [
       "8"
+     ],
+     "TX-TAULES": [
+      "23"
      ]
     },
     "exercici": 2025,

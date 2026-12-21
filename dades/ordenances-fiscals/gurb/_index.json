@@ -64,6 +64,7 @@
      "ICIO",
      "IIVTNU",
      "TX-RESIDUS",
+     "TX-DOCUMENTS",
      "TX-EQUIPAMENTS",
      "TX-SERVEIS-SOCIALS",
      "PP-EQUIPAMENTS"
@@ -84,6 +85,12 @@
      ],
      "IIVTNU": [
       "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "14"
      ],
      "TX-EQUIPAMENTS": [
       "16"
@@ -403,6 +410,9 @@
      "ICIO": [
       "5"
      ],
+     "TX-RESIDUS": [
+      "8"
+     ],
      "TX-EQUIPAMENTS": [
       "16"
      ],
@@ -464,6 +474,9 @@
      ],
      "ICIO": [
       "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
      ],
      "TX-ACTIVITATS": [
       "15"
@@ -744,14 +757,23 @@
      "IIVTNU": [
       "4"
      ],
+     "TX-RESIDUS": [
+      "8"
+     ],
      "TX-CEMENTIRI": [
       "18"
+     ],
+     "TX-DOCUMENTS": [
+      "14"
      ],
      "TX-ACTIVITATS": [
       "15"
      ],
      "TX-ESCOLA-BRESSOL": [
       "9"
+     ],
+     "TX-AUTOTAXI": [
+      "12"
      ],
      "PP-EQUIPAMENTS": [
       "13"
@@ -820,11 +842,17 @@
      "TX-CEMENTIRI": [
       "18"
      ],
+     "TX-DOCUMENTS": [
+      "14"
+     ],
      "TX-ACTIVITATS": [
       "15"
      ],
      "TX-ESPORTS": [
       "16"
+     ],
+     "TX-AUTOTAXI": [
+      "12"
      ],
      "TX-EQUIPAMENTS": [
       "16"

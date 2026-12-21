@@ -4025,6 +4025,7 @@
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
      "TX-GUALS",
      "TX-ESTACIONAMENT"
     ],
@@ -4035,6 +4036,9 @@
     "numeros": {
      "TX-DOCUMENTS": [
       "18"
+     ],
+     "TX-ACTIVITATS": [
+      "16"
      ],
      "TX-GUALS": [
       "10"
@@ -4228,6 +4232,9 @@
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
+     "IBI": [
+      "1"
+     ],
      "IVTM": [
       "3"
      ],
