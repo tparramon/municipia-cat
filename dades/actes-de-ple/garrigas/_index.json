@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/garrigas/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 12,
+  "total": 22,
+  "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 401,
+  "pagines": 404,
   "ocr": 0,
-  "pendents": 143
+  "pendents": 141
  },
- "pendents": 143,
+ "pendents": 141,
  "documents": [
   {
    "id": "AP-2026-2b4f3a",
@@ -405,6 +405,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-4dfc76",
+   "titol": "Acta del Ple extraordinària del 13 de juny de 2023",
+   "data": "2023-06-13",
+   "url": "https://media.seu-e.cat/acteca/1707540003/2023/83347c58-8b74-45c2-9abe-b3ba25e53a3c/Acta%20ple%205%202023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1707540003/2023/83347c58-8b74-45c2-9abe-b3ba25e53a3c/Acta%20ple%205%202023.pdf",
+   "fitxer": "documents/AP-2023-4dfc76.md",
+   "pagines": 1,
+   "paraules": 177,
+   "sha256": "1d9308d1a84241e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-30700c",
+   "titol": "Acta del Ple extraordinària del 2 de maig de 2023",
+   "data": "2023-05-02",
+   "url": "https://media.seu-e.cat/acteca/1707540003/2023/fd077ee4-5ae1-467a-8404-3ab9bf345b5b/Acta%20ple%204%202023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1707540003/2023/fd077ee4-5ae1-467a-8404-3ab9bf345b5b/Acta%20ple%204%202023.pdf",
+   "fitxer": "documents/AP-2023-30700c.md",
+   "pagines": 2,
+   "paraules": 273,
+   "sha256": "b9a48d9a2f6b4881",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   }
