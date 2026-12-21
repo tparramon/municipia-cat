@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 15,
+  "total": 16,
   "amb_text": 6,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 67,
   "ocr": 0,
-  "pendents": 34
+  "pendents": 33
  },
- "pendents": 34,
+ "pendents": 33,
  "documents": [
   {
    "id": "CP-2026-9f51ff",
@@ -312,6 +312,25 @@
    "pagines_text": 19,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20073477"
+  },
+  {
+   "id": "CP-2025-cea79b",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples",
+   "data": "2025-02-28",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4308100000&idEdicte=551935",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

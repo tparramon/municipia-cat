@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 4,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 35,
   "ocr": 0,
-  "pendents": 62
+  "pendents": 61
  },
- "pendents": 62,
+ "pendents": 61,
  "documents": [
   {
    "id": "CP-2025-b6d305",
@@ -288,6 +288,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-d9578e",
+   "titol": "1 plaça d'Operari manteniment",
+   "data": "2023-08-01",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=445764&idens=817990004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
