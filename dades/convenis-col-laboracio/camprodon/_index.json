@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 16,
-  "amb_text": 7,
+  "total": 18,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 104,
+  "pagines": 119,
   "ocr": 0,
-  "pendents": 41
+  "pendents": 39
  },
- "pendents": 41,
+ "pendents": 39,
  "documents": [
   {
    "id": "CVL-2024-ec70ca",
@@ -329,6 +329,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-bfc9be",
+   "titol": "Conveni entre l'Ajuntament de Camprodon i el Consell Comarcal del Ripollès per a la prestació del servei d'assistència tècnica d'arquitecte i enginyer municipal.",
+   "data": "2021-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3588/2021_11_3588_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3588/2021_11_3588_0.pdf",
+   "fitxer": "documents/CVL-2021-bfc9be.md",
+   "pagines": 6,
+   "paraules": 2324,
+   "sha256": "599f48ccc2f23d7d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-e287c6",
+   "titol": "Conveni de col·laboració entre l'Agència de Desenvolupament del Ripollès i l'Ajuntament de Camprodon en el marc del programa de Treball i Formació 2020, línea DONA I ACCIÓ COOR, Anualitat 2020-2021.",
+   "data": "2021-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3866/2021_11_3866_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3866/2021_11_3866_0.pdf",
+   "fitxer": "documents/CVL-2021-e287c6.md",
+   "pagines": 9,
+   "paraules": 3466,
+   "sha256": "e7c476442d33870e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }

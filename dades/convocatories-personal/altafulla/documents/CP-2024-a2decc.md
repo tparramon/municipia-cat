@@ -1,0 +1,75 @@
+---
+id: "CP-2024-a2decc"
+tipus: "convocatories-personal"
+municipi: "43012"
+titol: "1 plaça d'Enginyer — Convocatòria (DOGC 9136)"
+data: "2024-04-05"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=982547&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=982547&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "5294547da64b0304"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/13137551"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9136 - 5.4.2024 
+
+CVE-DOGC-A-24087066-2024 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT D'ALTAFULLA** 
+
+### **EDICTE relatiu a l'aprovació de les bases específiques que han de regir la convocatòria 2022/TLL/F/07 - enginyer municipal.** 
+
+La Junta de Govern Local de l'Ajuntament d'Altafulla, mitjançant Proposta 2024/44 de data 18 de març de 2024, ha aprovat les bases específiques que han de regir la convocatòria 2022/TLL/F/07 – Enginyer municipal; el text íntegre de les bases específiques està publicat al BOPT, de data 27 de març de 2024, CVE 2024-02550 
+
+Identificació de la plaça convocada: 
+
+#### PLAÇA 01.01.031 
+
+1. Convocatòria: 2022/TLL/F/07 – Enginyer municipal 
+
+2. Denominicació de la plaça: Enginyer Municipal 
+
+3. Codificació de la plaça: 01.01.031 
+
+4. Règim Jurídic: funcionari de carrera 
+
+5. Modalitat: temps complet 
+
+6. Categoria i assimilació a el grup de classificació: A2 
+
+7. Retribució: segons el grup de classificació 
+
+8. Sistema selectiu: concurs-oposició 
+
+El termini per a la presentació de sol·licituds finalitza als 20 dies hàbils comptats a partir de l'endemà de la publicació en el BOE 
+
+Els anuncis i notificacions successius relatius a aquestes convocatòries es faran públics únicament en el tauler d'anuncis de la corporació situat a la Plaça del Pou, núm. 1 de Altafulla i al portal electrònic. 
+
+Altafulla, 27 de març de 2024 
+
+Bernat Moreno Torroglosa 
+
+Secretari 
+
+(24.087.066) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
