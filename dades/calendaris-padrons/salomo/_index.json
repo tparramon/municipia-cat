@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 50,
-  "amb_text": 47,
+  "total": 51,
+  "amb_text": 48,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 3,
-  "pagines": 847,
+  "pagines": 850,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -977,6 +977,25 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/31452"
+  },
+  {
+   "id": "CF-2002-65f9ec",
+   "titol": "Calendari i padrons fiscals per a l'any 2001",
+   "data": "2002-01-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/01/20020107/BOPT_20020107_005_007.pdf&af3e164cc17fdbe7a1d00a8abf7031f5631cc1bf1aeb512ca8fef5bb3e13007d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_01_20020107_BOPT_20020107_005_007.pdf",
+   "fitxer": "documents/CF-2002-65f9ec.md",
+   "pagines": 3,
+   "paraules": 3216,
+   "sha256": "8a2139b18d0ed6fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22828"
   }
  ]
 }

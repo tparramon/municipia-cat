@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 17,
+  "total": 18,
   "amb_text": 8,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 84,
   "ocr": 0,
-  "pendents": 38
+  "pendents": 37
  },
- "pendents": 38,
+ "pendents": 37,
  "documents": [
   {
    "id": "CP-2025-c9e845",
@@ -350,6 +350,25 @@
    "pagines_text": 28,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16550143"
+  },
+  {
+   "id": "CP-2024-105726",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2024-05-09",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=497005&idens=4313250006",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

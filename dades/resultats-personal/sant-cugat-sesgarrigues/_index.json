@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santcugatsesgarrigues/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
+  "total": 17,
   "amb_text": 5,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 2,
   "pagines": 29,
   "ocr": 0,
-  "pendents": 100
+  "pendents": 49
  },
- "pendents": 100,
+ "pendents": 49,
  "documents": [
   {
    "id": "RP-2026-2cb8a8",
@@ -276,6 +276,44 @@
    "fitxa": null
   },
   {
+   "id": "RP-2025-91a7d4",
+   "titol": "2 places d'Operari de neteja d'instal·lacions — Resolució de la convocatòria — Contractació (BOPB 0)",
+   "data": "2025-03-03",
+   "url": "http://bop.diba.cat/anunci/3736819",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2025-9b3d1f",
+   "titol": "2 places d'Operari de neteja d'instal·lacions",
+   "data": "2025-03-03",
+   "url": "http://bop.diba.cat/anunci/3736817",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "RP-2025-55b895",
    "titol": "1 plaça d'Operari de manteniment",
    "data": "2025-03-03",
@@ -293,6 +331,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13558318"
+  },
+  {
+   "id": "RP-2025-d9b596",
+   "titol": "1 plaça d'Operari de manteniment — Resolució de la convocatòria (TA 0)",
+   "data": "2025-01-29",
+   "url": "http://tauler.seu-e.cat/detall?idEns=820680001&idEdicte=545814",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santfeliudepallerols/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 16,
+  "total": 17,
   "amb_text": 2,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 5,
+  "errors": 6,
   "pagines": 21,
   "ocr": 0,
-  "pendents": 53
+  "pendents": 33
  },
- "pendents": 53,
+ "pendents": 33,
  "documents": [
   {
    "id": "RP-2026-9ed66e",
@@ -331,6 +331,25 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/18543735"
+  },
+  {
+   "id": "RP-2024-eb9ec4",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 235)",
+   "data": "2024-12-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010828.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010828.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010828.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

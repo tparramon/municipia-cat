@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/botarell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 12,
-  "sense_document": 8,
+  "total": 23,
+  "amb_text": 13,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 172,
+  "pagines": 201,
   "ocr": 0,
-  "pendents": 62
+  "pendents": 43
  },
- "pendents": 62,
+ "pendents": 43,
  "documents": [
   {
    "id": "CP-2026-0a37a4",
@@ -407,6 +407,63 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16616890"
+  },
+  {
+   "id": "CP-2025-ba78bb",
+   "titol": "1 plaça de Cobrador de piscina — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2025-06-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347411",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347411",
+   "fitxer": "documents/CP-2025-ba78bb.md",
+   "pagines": 29,
+   "paraules": 12963,
+   "sha256": "cedc40133374dac3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16616890"
+  },
+  {
+   "id": "CP-2024-96e03a",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-05-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=499131&idens=4303320002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-c03840",
+   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
+   "data": "2024-05-06",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=495842&idens=4303320002",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

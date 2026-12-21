@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/corca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 13,
-  "sense_document": 0,
+  "total": 22,
+  "amb_text": 14,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 99,
+  "pagines": 102,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-0d48fe",
@@ -405,6 +405,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-0b71a4",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Corçà per al desenvolupament del Programa treball i formació Baix Empordà Transforma 2017-2018.",
+   "data": "2018-07-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0739/2018_11_0739_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0739/2018_11_0739_0.pdf",
+   "fitxer": "documents/CVL-2018-0b71a4.md",
+   "pagines": 3,
+   "paraules": 1402,
+   "sha256": "24420d8211e0ed7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-b1a95d",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Corçà per a la prestació de serveis d'assistència i assessorament tècnic en matèria de protecció civil",
+   "data": "2018-06-19",
+   "url": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fila no porta cap enllas.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": null
   }

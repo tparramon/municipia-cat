@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/puigverddelleida/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 13,
-  "amb_text": 4,
+  "total": 14,
+  "amb_text": 5,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 37,
+  "pagines": 39,
   "ocr": 0,
-  "pendents": 52
+  "pendents": 37
  },
- "pendents": 52,
+ "pendents": 37,
  "documents": [
   {
    "id": "CP-2025-4b0c0e",
@@ -274,6 +274,25 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17369927"
+  },
+  {
+   "id": "CP-2024-f77601",
+   "titol": "1 plaça de Secretari interventor",
+   "data": "2024-02-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
+   "fitxer": "documents/CP-2024-f77601.md",
+   "pagines": 2,
+   "paraules": 535,
+   "sha256": "b959224451f9fa01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16163840"
   }
  ]
 }

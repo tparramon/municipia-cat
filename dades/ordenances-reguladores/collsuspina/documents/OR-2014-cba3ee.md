@@ -1,0 +1,55 @@
+---
+id: "OR-2014-cba3ee"
+tipus: "ordenances-reguladores"
+municipi: "08070"
+titol: "Plec de clàusules administratives generals de contractació aplicables als contractes de serveis, de subministraments, d'obres i instal·lacions, de concessió d'obra publica, a altres contractes administratius i als privats — Aprovació definitiva (DOGC 6660)"
+data: "2014-07-09"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=666368&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=666368&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "ca4a0830c346d122"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/1501647"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 6660 - 9.7.2014 
+
+CVE-DOGC-A-14183001-2014 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE COLLSUSPINA** 
+
+**ANUNCI sobre aprovació definitiva del plec de clàusules administratives generals aplicables als contractes de serveis, de subministrament, d'obres i instal·lacions, de concessió d'obra pública, a altres contractes administratius i als privats, de l'Ajuntament de Collsuspina.** 
+
+Atès que en el termini d’informació pública del Plec de clàusules administratives generals de contractació, aprovat inicialment pel Ple l’Ajuntament de Collsuspina de data 29 d’abril de 2014, aplicables als contractes de serveis, de subministraments, d’obres i instal·lacions, de concessió d’obra pública, a altres contractes administratius i als privats, mitjançant anuncis al BOPB (12/05/2014), DOGC (8/05/2014), diari “Ara” (02/05/2014), tauler d’anuncis i pàgina web municipal, no s’ha presentat cap al·legació ni reclamació, s’entén aprovat definitivament amb el mateix contingut que el publicat amb caràcter estàndard per la Diputació de Barcelona en el BOP de data 4 de febrer de 2014. 
+
+Transcorreguts quinze dies a partir de la darrera publicació d’aquest anunci al BOPB i al DOGC, el plec entrarà en vigor d’acord amb el que estableix l’article 66.1 del Reglament d’obres, activitats i serveis. 
+
+Contra l’acord, que és definitiu en via administrativa, es podrà interposar en el termini de dos mesos a comptar des del dia següent al d’aquesta publicació, recurs contenciós-administratiu davant la Sala ContenciosaAdministrativa del Tribunal Superior de Justícia de Catalunya. 
+
+Collsuspina, 1 de juliol de 2014 
+
+Oriol Batlló Farriol 
+
+Alcalde 
+
+(14.183.001) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+http://www.gencat.cat/dogc

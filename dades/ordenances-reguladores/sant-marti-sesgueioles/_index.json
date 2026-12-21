@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 31,
-  "amb_text": 21,
+  "total": 32,
+  "amb_text": 22,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 245,
+  "pagines": 246,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-fea640",
@@ -616,6 +616,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/205497"
+  },
+  {
+   "id": "OR-1998-4fe6c3",
+   "titol": "Plecs de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions",
+   "data": "1998-04-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/04/19980430/BOPB_19980430_030_030.pdf&c7e11221db0e8603b6d1be2ac509c6195ffafd3f9edc2a3aa7d8a096c60e0262",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_04_19980430_BOPB_19980430_030_030.pdf",
+   "fitxer": "documents/OR-1998-4fe6c3.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "52e2d8643974f17c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Sant Martí Sesgueioles.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/73422"
   }
  ]
 }

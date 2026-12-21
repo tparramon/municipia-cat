@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/olius/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
-  "amb_text": 5,
+  "total": 16,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 72,
-  "ocr": 5,
-  "pendents": 2
+  "pagines": 80,
+  "ocr": 6,
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-38dcc9",
@@ -291,6 +291,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-a98d8e",
+   "titol": "Conveni per a la prestació d'assistència tècnica per part del Consell Comarcal del Solsonès als ajuntaments d'Olius i de Sant Llorenç de Morunys en matèria d'arquitectura.",
+   "data": "2021-03-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1954/2021_11_1954_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1954/2021_11_1954_0.pdf",
+   "fitxer": "documents/CVL-2021-a98d8e.md",
+   "pagines": 4,
+   "paraules": 1612,
+   "sha256": "7ec22fc2b47b4f25",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-9a2335",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Solsonès i l'Ajuntament d'Olius per a la redacció del Pla d'usos recreatius de l'Embassament de Sant Ponç.",
+   "data": "2021-02-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2070/2021_11_2070_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2070/2021_11_2070_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "26f8109f8f72eef5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/torredelespanyol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 12,
-  "amb_text": 3,
+  "total": 15,
+  "amb_text": 6,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 17,
+  "pagines": 65,
   "ocr": 0,
-  "pendents": 32
+  "pendents": 24
  },
- "pendents": 32,
+ "pendents": 24,
  "documents": [
   {
    "id": "RP-2026-bc3c99",
@@ -255,6 +255,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/21228454"
+  },
+  {
+   "id": "RP-2026-69f054",
+   "titol": "Borsa de treball de places d'Administratiu de gestió — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-03-11",
+   "url": "https://www.dipta.cat/bopt/web/anunci/357345",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357345",
+   "fitxer": "documents/RP-2026-69f054.md",
+   "pagines": 27,
+   "paraules": 13199,
+   "sha256": "919df8879a24979a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21228454"
+  },
+  {
+   "id": "RP-2026-b31d3b",
+   "titol": "1 plaça de Secretari-interventor — Convocatòria (DOGC 9613)",
+   "data": "2026-02-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037899&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037899&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-b31d3b.md",
+   "pagines": 1,
+   "paraules": 355,
+   "sha256": "294ca51b1e2ab9ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21137032"
+  },
+  {
+   "id": "RP-2026-ad1305",
+   "titol": "1 plaça de Secretari-interventor — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-02-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356821",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356821",
+   "fitxer": "documents/RP-2026-ad1305.md",
+   "pagines": 20,
+   "paraules": 8999,
+   "sha256": "8f7d0c24a6a54b98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21137032"
   }
  ]
 }
