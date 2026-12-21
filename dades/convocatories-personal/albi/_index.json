@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 24,
-  "amb_text": 16,
+  "total": 26,
+  "amb_text": 18,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 174,
+  "pagines": 250,
   "ocr": 0,
-  "pendents": 14
+  "pendents": 12
  },
- "pendents": 14,
+ "pendents": 12,
  "documents": [
   {
    "id": "CP-2026-928314",
@@ -445,6 +445,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/14685164"
+  },
+  {
+   "id": "CP-2022-b7b4e9",
+   "titol": "1 plaça de Peó de manteniment — Bases específiques. Convocatòria (DOGC 8823)",
+   "data": "2022-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947889&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947889&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-b7b4e9.md",
+   "pagines": 61,
+   "paraules": 35170,
+   "sha256": "bb12787845477c7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 61,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13487776"
+  },
+  {
+   "id": "CP-2022-76b2e8",
+   "titol": "1 plaça de Peó de manteniment — Bases específiques. Convocatòria (BOPL 248)",
+   "data": "2022-12-30",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11257",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11257",
+   "fitxer": "documents/CP-2022-76b2e8.md",
+   "pagines": 15,
+   "paraules": 7298,
+   "sha256": "0c658c1e0e39a79e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13487776"
   },
   {
    "id": "CP-2022-9f4894",
