@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/sanauja/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 13,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 108,
+  "pagines": 110,
   "ocr": 0,
-  "pendents": 5
+  "pendents": 3
  },
- "pendents": 5,
+ "pendents": 3,
  "documents": [
   {
    "id": "RP-2026-ff471d",
@@ -386,6 +386,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/14145299"
+  },
+  {
+   "id": "RP-2022-ff7556",
+   "titol": "1 plaça d'Encarregat de brigada — Correcció d'errades (BOPL 240)",
+   "data": "2022-12-16",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_240_10148",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_240_10148",
+   "fitxer": "documents/RP-2022-ff7556.md",
+   "pagines": 1,
+   "paraules": 449,
+   "sha256": "187665c7466a4878",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/14145299"
+  },
+  {
+   "id": "RP-2022-30d592",
+   "titol": "1 plaça d'Encarregat de brigada — Oferta pública (BOPL 98)",
+   "data": "2022-05-23",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_98_3924",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_98_3924",
+   "fitxer": "documents/RP-2022-30d592.md",
+   "pagines": 1,
+   "paraules": 463,
+   "sha256": "18276c3e1053dac5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/14145299"
   }

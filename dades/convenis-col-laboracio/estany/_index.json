@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/estany/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 78,
+  "pagines": 88,
   "ocr": 0,
-  "pendents": 17
+  "pendents": 16
  },
- "pendents": 17,
+ "pendents": 16,
  "documents": [
   {
    "id": "CVL-2026-0f56db",
@@ -291,6 +291,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-122f53",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Moianès i l'Ajuntament de l'Estany per a la coordinació, la cooperació i la col·laboració en matèria de serveis socials i altres programes relatius al benestar social (2022-2025).",
+   "data": "2022-11-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3294/2022_11_3294_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3294/2022_11_3294_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 22,
+   "sha256": "91cd542059817aeb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
    "motor": "3",
    "fitxa": null
   }

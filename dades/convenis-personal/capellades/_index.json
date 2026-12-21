@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "08044",
+  "nom": "Capellades",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.capellades.cat",
+  "slug_portal": "capellades"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/capellades/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-20",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 31,
+  "ocr": 1,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2019-5ac46c",
+   "titol": "Ajuntament de Capellades, empleats públics",
+   "data": "2019-09-03",
+   "url": "https://cido.diba.cat/convenis_collectius/15560",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2010_03_20100331_BOPB_20100331_009_024.pdf",
+   "fitxer": "documents/CV-2019-5ac46c.md",
+   "pagines": 16,
+   "paraules": 22162,
+   "sha256": "5769b4ba8d065086",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "16 de 16 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2002-b2731c",
+   "titol": "Ajuntament de Capellades, personal funcionari",
+   "data": "2002-06-19",
+   "url": "https://cido.diba.cat/convenis_collectius/8234",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_06_20020619_DOGC_20020619_036_044.pdf",
+   "fitxer": "documents/CV-2002-b2731c.md",
+   "pagines": 9,
+   "paraules": 11945,
+   "sha256": "e0f9be48c589690a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2002-9ce8d2",
+   "titol": "Ajuntament de Capellades, personal laboral",
+   "data": "2002-06-12",
+   "url": "https://cido.diba.cat/convenis_collectius/8206",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_06_20020612_DOGC_20020612_025_030.pdf",
+   "fitxer": "documents/CV-2002-9ce8d2.md",
+   "pagines": 6,
+   "paraules": 8047,
+   "sha256": "6430dca03031c306",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 76,
-  "amb_text": 16,
+  "total": 79,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 60,
-  "pagines": 121,
+  "pagines": 128,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-ddc3cc",
@@ -1471,6 +1471,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2005-144248",
+   "titol": "Ordenança municipal d'aplicació agrícola de dejeccions ramaderes",
+   "data": "2005-10-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051018/BOPG_20051018_031_032.pdf&aa96f0f3445536dc4f4ac668f437b66f8ca0d67d8d0273d60d0a2683cad9623f",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_10_20051018_BOPG_20051018_031_032.pdf",
+   "fitxer": "documents/OR-2005-144248.md",
+   "pagines": 2,
+   "paraules": 1796,
+   "sha256": "412c329c08ee2830",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/169641"
+  },
+  {
+   "id": "OR-2005-ea8ca6",
+   "titol": "Ordenança reguladora de l'atorgament de llicències de primera utilització o ocupació dels edificis",
+   "data": "2005-01-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/01/20050111/BOPG_20050111_045_046.pdf&b13dbbeb8dbec0e4fb20022d0d77da79fa8150a161b98970f2ce6d6469f40def",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_01_20050111_BOPG_20050111_045_046.pdf",
+   "fitxer": "documents/OR-2005-ea8ca6.md",
+   "pagines": 2,
+   "paraules": 1786,
+   "sha256": "92171285e33ad87f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/148397"
+  },
+  {
+   "id": "OR-2004-3f086a",
+   "titol": "Ordenança municipal per a la gestió dels residus de la construcció",
+   "data": "2004-01-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/01/20040105/BOPG_20040105_020_022.pdf&d59b665284c32d4df941a77b82d853cc200036a6c8f2592bc60b670dff17e50d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_01_20040105_BOPG_20040105_020_022.pdf",
+   "fitxer": "documents/OR-2004-3f086a.md",
+   "pagines": 3,
+   "paraules": 3224,
+   "sha256": "51c5c463e2582de7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/98685"
   }
  ]
 }

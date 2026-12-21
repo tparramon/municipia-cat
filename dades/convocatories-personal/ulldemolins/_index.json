@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/ulldemolins/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 16,
-  "amb_text": 8,
-  "sense_document": 8,
+  "total": 18,
+  "amb_text": 9,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 120,
+  "pagines": 124,
   "ocr": 0,
-  "pendents": 21
+  "pendents": 18
  },
- "pendents": 21,
+ "pendents": 18,
  "documents": [
   {
    "id": "CP-2026-14daa1",
@@ -314,6 +314,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/13425425"
   },
   {
+   "id": "CP-2024-1fd22a",
+   "titol": "1 plaça d'Operari de neteja — Convocatòria (TA 0)",
+   "data": "2024-08-14",
+   "url": "https://www.ulldemolins.cat/municipi/noticies",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2024-796348",
    "titol": "1 plaça d'Operari de neteja",
    "data": "2024-08-14",
@@ -331,6 +350,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17949415"
+  },
+  {
+   "id": "CP-2024-3918ab",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-07-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240722&anyp=2024&num=06312&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240722&anyp=2024&num=06312&v=i",
+   "fitxer": "documents/CP-2024-3918ab.md",
+   "pagines": 4,
+   "paraules": 1339,
+   "sha256": "87d6cf90603a179f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425467"
   }
  ]
 }

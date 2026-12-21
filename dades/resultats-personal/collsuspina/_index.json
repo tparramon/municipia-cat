@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/collsuspina/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 16,
+  "total": 17,
   "amb_text": 7,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 22,
   "ocr": 0,
-  "pendents": 10
+  "pendents": 9
  },
- "pendents": 10,
+ "pendents": 9,
  "documents": [
   {
    "id": "RP-2025-ccf432",
@@ -331,6 +331,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/11816754"
+  },
+  {
+   "id": "RP-2021-653e77",
+   "titol": "Borsa de treball de places d'Operari de la brigada municipal — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-06-02",
+   "url": "http://bop.diba.cat/anunci/3077978",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

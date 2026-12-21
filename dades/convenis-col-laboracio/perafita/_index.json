@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/perafita/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
+  "total": 22,
   "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 136,
+  "pagines": 143,
   "ocr": 5,
-  "pendents": 15
+  "pendents": 13
  },
- "pendents": 15,
+ "pendents": 13,
  "documents": [
   {
    "id": "CVL-2025-d3f49a",
@@ -405,6 +405,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-e071b1",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal d'Osona i l'Ajuntament de Perafita per a donar suport tècnic per a la redacció de la documentació tècnica i per a l'execució de dos passos de riera situats al Camí de Mascarella.",
+   "data": "2021-04-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1128/2021_11_1128_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1128/2021_11_1128_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "aa916225d916449c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-da0a59",
+   "titol": "Renovació transitòria del Conveni de col·laboració  entre el Consell Comarcal d'Osona, l'Ajuntament de Perafita i l'Associació per a la Defensa dels animals per a la recollida d'animals de companyia abandonats o perduts.",
+   "data": "2021-04-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4519/2021_11_4519_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4519/2021_11_4519_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 245,
+   "sha256": "2f08e654aee9934e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 74,
-  "amb_text": 0,
+  "total": 75,
+  "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 74,
-  "pagines": 0,
+  "pagines": 2,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-973229",
@@ -1433,6 +1433,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CF-2002-ca300d",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2002-01-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/01/20020114/BOPG_20020114_026_027.pdf&06b5a4ea1fb472b6289a47ee5d4dacd1b806825112b728b8e55d0128bae308ce",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_01_20020114_BOPG_20020114_026_027.pdf",
+   "fitxer": "documents/CF-2002-ca300d.md",
+   "pagines": 2,
+   "paraules": 1893,
+   "sha256": "4fccd96694893f96",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/29368"
   }
  ]
 }

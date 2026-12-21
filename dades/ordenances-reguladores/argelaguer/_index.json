@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 50,
-  "amb_text": 8,
+  "total": 52,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 42,
-  "pagines": 769,
+  "pagines": 771,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-decdd8",
@@ -977,6 +977,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2005-0833c1",
+   "titol": "Ordenança reguladora de la gestió agrícola de fertilitzants",
+   "data": "2005-02-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/02/20050215/BOPG_20050215_017_017.pdf&26639fd8721c410267f223a7a407cca352b7b1f30a0a7854da69c08ec948c8b8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_02_20050215_BOPG_20050215_017_017.pdf",
+   "fitxer": "documents/OR-2005-0833c1.md",
+   "pagines": 1,
+   "paraules": 1067,
+   "sha256": "4a84293beb80815f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/150849"
+  },
+  {
+   "id": "OR-2004-d193d4",
+   "titol": "Ordenança reguladora del control i tinença d'animals domèstics",
+   "data": "2004-12-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/12/20041215/BOPG_20041215_016_016.pdf&c2cd9f53e1ac2049b4469fd1ac6fcdc1eecc6a6256cff16e8b1767908cd1d058",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_12_20041215_BOPG_20041215_016_016.pdf",
+   "fitxer": "documents/OR-2004-d193d4.md",
+   "pagines": 1,
+   "paraules": 445,
+   "sha256": "f283d7c2b06594ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/133633"
   }
  ]
 }

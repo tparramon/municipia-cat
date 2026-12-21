@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
+  "total": 21,
   "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 5,
+  "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 122,
+  "pagines": 126,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-e91707",
@@ -399,6 +399,25 @@
    "pagines": 4,
    "paraules": 0,
    "sha256": "5585f26e1fa497b6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2015-05b1e9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Portbou i el Memorial Democràtic.",
+   "data": "2015-10-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_0152/2015_5_0152_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_0152/2015_5_0152_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "2d9baa97d60b437c",
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",

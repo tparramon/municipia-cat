@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 52,
-  "amb_text": 12,
+  "total": 55,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 40,
-  "pagines": 18,
+  "pagines": 26,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-3ac49c",
@@ -998,6 +998,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2008-913293",
+   "titol": "Reglament regulador del servei municipal d'abastament d'aigua potable",
+   "data": "2008-06-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_053_057.pdf&7228055a9a0d4a1c1638d63d20704aeb961a1e76151a0882c740a867216dcf92",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2008_06_20080618_BOPG_20080618_053_057.pdf",
+   "fitxer": "documents/OR-2008-913293.md",
+   "pagines": 5,
+   "paraules": 5637,
+   "sha256": "7224cba9e60087d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/298327"
+  },
+  {
    "id": "OR-2008-751370",
    "titol": "Pla de protecció civil — Aprovació inicial (BOPG 118)",
    "data": "2008-06-18",
@@ -1015,6 +1034,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2008-fdb94e",
+   "titol": "Reglament regulador del servei municipal d'abastament d'aigua potable — Aprovació inicial (DOGC 5085)",
+   "data": "2008-03-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080306/08059035.pdf&b045800f59954e3e87d03ccd080674d861cec2ea46e7f1d05510c5a2b13bde69",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_03_20080306_08059035.pdf",
+   "fitxer": "documents/OR-2008-fdb94e.md",
+   "pagines": 2,
+   "paraules": 604,
+   "sha256": "c295423efd109bcb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/298327"
+  },
+  {
+   "id": "OR-2008-e876b8",
+   "titol": "Reglament regulador del servei municipal d'abastament d'aigua potable — Aprovació inicial (BOPG 43)",
+   "data": "2008-02-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/02/20080229/BOPG_20080229_035_035.pdf&965a4038982d7f62383ec6d3c423ed14a0ba8ff453d3cfb6ae0e676080994223",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2008_02_20080229_BOPG_20080229_035_035.pdf",
+   "fitxer": "documents/OR-2008-e876b8.md",
+   "pagines": 1,
+   "paraules": 1056,
+   "sha256": "2caa947658cdeba6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/298327"
   }
  ]
 }
