@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/portbou/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 110,
+  "total": 111,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 110,
+  "errors": 111,
   "pagines": 0,
   "ocr": 0,
-  "pendents": 5
+  "pendents": 4
  },
- "pendents": 5,
+ "pendents": 4,
  "documents": [
   {
    "id": "CF-2026-973229",
@@ -2112,6 +2112,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/01/20070124/BOPG_20070124_025_025.pdf&7f6493cb3c3a10ecb992136ac8824147203fa63391d42d2c9ca4dbc8746764d1 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CF-2007-4c8871",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPG 16)",
+   "data": "2007-01-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/01/20070123/BOPG_20070123_023_023.pdf&31c1231e53a2e766249da185f8e56a50650d371ab9af05508a7b3d14035745dc",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/01/20070123/BOPG_20070123_023_023.pdf&31c1231e53a2e766249da185f8e56a50650d371ab9af05508a7b3d14035745dc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
