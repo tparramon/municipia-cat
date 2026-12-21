@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 29,
+  "total": 30,
   "amb_text": 20,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 233,
   "ocr": 0,
-  "pendents": 44
+  "pendents": 43
  },
- "pendents": 44,
+ "pendents": 43,
  "documents": [
   {
    "id": "CP-2026-d35837",
@@ -578,6 +578,25 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17509632"
+  },
+  {
+   "id": "CP-2023-1141c7",
+   "titol": "Borsa de treball de places d'Auxiliar de geriatria al Centre de Dia",
+   "data": "2023-12-05",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=467866&idens=4303260009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
