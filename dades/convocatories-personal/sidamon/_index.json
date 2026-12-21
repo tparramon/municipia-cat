@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 26,
-  "amb_text": 12,
+  "total": 27,
+  "amb_text": 13,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 4,
-  "pagines": 88,
+  "pagines": 89,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 1
  },
- "pendents": 2,
+ "pendents": 1,
  "documents": [
   {
    "id": "CP-2025-d394a1",
@@ -521,6 +521,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2016-47dfeb",
+   "titol": "1 plaça de Secretari interventor — Convocatòria (DOGC 7154)",
+   "data": "2016-07-04",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=745930&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=745930&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2016-47dfeb.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "92b880505fd237ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6451512"
   }
  ]
 }
