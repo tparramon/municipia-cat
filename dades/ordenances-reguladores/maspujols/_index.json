@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 48,
+  "total": 50,
   "amb_text": 47,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 2,
   "pagines": 225,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-d88354",
@@ -939,6 +939,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/432199"
+  },
+  {
+   "id": "OR-2008-533151",
+   "titol": "Reglament municipal regulador del funcionament del Registre municipal d'unions de fet",
+   "data": "2008-08-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080818/BOPT_20080818_007_008.pdf&9f150eb6a5ae2ebfe8809f3729e7b5c267539cdbb7771df5d76af471051212f9",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080818/BOPT_20080818_007_008.pdf&9f150eb6a5ae2ebfe8809f3729e7b5c267539cdbb7771df5d76af471051212f9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2008-7f1e0d",
+   "titol": "Reglament municipal regulador del funcionament del Registre municipal d'unions de fet — Aprovació inicial (BOPT 87)",
+   "data": "2008-04-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080414/BOPT_20080414_021_021.pdf&eb721f2686c7d3fe32a1a069f98446b33244569c7c86be89a969a32a423f8554",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080414/BOPT_20080414_021_021.pdf&eb721f2686c7d3fe32a1a069f98446b33244569c7c86be89a969a32a423f8554 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
