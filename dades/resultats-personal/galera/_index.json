@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 25,
-  "amb_text": 20,
+  "total": 30,
+  "amb_text": 25,
   "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 163,
+  "pagines": 181,
   "ocr": 0,
-  "pendents": 14
+  "pendents": 27
  },
- "pendents": 14,
+ "pendents": 27,
  "documents": [
   {
    "id": "RP-2026-d1cafb",
@@ -466,6 +466,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/13436229"
   },
   {
+   "id": "RP-2023-33c535",
+   "titol": "2 places de Socorrista",
+   "data": "2023-04-19",
+   "url": "https://www.seu-e.cat/documents/1337833/2476268/Anunci+resultats+de+baremaci%C3%B3+i+proposta+de+contractaci%C3%B3+-+Socorristes/93093df5-e71b-424c-b291-82dc6be19477",
+   "pdf": "https://www.seu-e.cat/documents/1337833/2476268/Anunci+resultats+de+baremaci%C3%B3+i+proposta+de+contractaci%C3%B3+-+Socorristes/93093df5-e71b-424c-b291-82dc6be19477",
+   "fitxer": "documents/RP-2023-33c535.md",
+   "pagines": 2,
+   "paraules": 622,
+   "sha256": "3283c4ce526d920b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13436256"
+  },
+  {
    "id": "RP-2023-76afb9",
    "titol": "1 plaça d'Agent d'ocupació i desenvolupament local",
    "data": "2023-04-19",
@@ -485,6 +504,63 @@
    "fitxa": "https://cido.diba.cat/oposicions/13436239"
   },
   {
+   "id": "RP-2023-8f073d",
+   "titol": "2 places de Socorrista — Llista d'admesos i exclosos. Tribunal (BOPT 0)",
+   "data": "2023-03-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02305&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02305&v=i",
+   "fitxer": "documents/RP-2023-8f073d.md",
+   "pagines": 4,
+   "paraules": 1542,
+   "sha256": "f02bdf87acea784d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13436256"
+  },
+  {
+   "id": "RP-2023-f77c28",
+   "titol": "1 plaça de Peó brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2023-03-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02307&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02307&v=i",
+   "fitxer": "documents/RP-2023-f77c28.md",
+   "pagines": 4,
+   "paraules": 1566,
+   "sha256": "6b73735a42cffb3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13436223"
+  },
+  {
+   "id": "RP-2023-351eb4",
+   "titol": "1 plaça de Dinamitzador turístic i cultural — Llista d'admesos i exclosos. Tribunal. Data de la prova — Data de la prova de llengües (BOPT 0)",
+   "data": "2023-03-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02304&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02304&v=i",
+   "fitxer": "documents/RP-2023-351eb4.md",
+   "pagines": 4,
+   "paraules": 1645,
+   "sha256": "59dda9f1a4191961",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13436229"
+  },
+  {
    "id": "RP-2023-cf35be",
    "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPT 0)",
    "data": "2023-03-22",
@@ -502,6 +578,25 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13436251"
+  },
+  {
+   "id": "RP-2023-0916a7",
+   "titol": "1 plaça d'Agent d'ocupació i desenvolupament local — Llista d'admesos i exclosos. Tribunal (BOPT 0)",
+   "data": "2023-03-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02301&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230322&anyp=2023&num=02301&v=i",
+   "fitxer": "documents/RP-2023-0916a7.md",
+   "pagines": 4,
+   "paraules": 1572,
+   "sha256": "fd9c709ca94ddd58",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13436239"
   }
  ]
 }
