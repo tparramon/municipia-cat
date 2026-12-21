@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 48,
+  "total": 49,
   "amb_text": 38,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 9,
+  "errors": 10,
   "pagines": 340,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-0c48a8",
@@ -934,6 +934,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990622/BOPB_19990622_060_060.pdf&1f0c9981f5bde26fe00028b0dba0423f07adf73b672097f0927b133c241a650e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-1999-75bcf4",
+   "titol": "Ordenança reguladora de la tinença d'animals — Aprovació inicial (BOPB 66)",
+   "data": "1999-03-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/03/19990318/BOPB_19990318_040_040.pdf&9d0f4d053a24378966ec45e27a526486cabe267b17dad6c5d19de838eebd57c9",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/03/19990318/BOPB_19990318_040_040.pdf&9d0f4d053a24378966ec45e27a526486cabe267b17dad6c5d19de838eebd57c9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
