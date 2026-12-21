@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 35,
-  "amb_text": 28,
+  "total": 38,
+  "amb_text": 31,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 174,
+  "pagines": 194,
   "ocr": 0,
-  "pendents": 16
+  "pendents": 13
  },
- "pendents": 16,
+ "pendents": 13,
  "documents": [
   {
    "id": "RP-2025-672dc8",
@@ -692,6 +692,63 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/11223650"
+  },
+  {
+   "id": "RP-2021-14e7c6",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2021-01-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210129&anyp=2021&num=00579&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210129&anyp=2021&num=00579&v=i",
+   "fitxer": "documents/RP-2021-14e7c6.md",
+   "pagines": 17,
+   "paraules": 5930,
+   "sha256": "aa0edb7743808de4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11223650"
+  },
+  {
+   "id": "RP-2021-01a3f8",
+   "titol": "1 plaça de Secretari d'Intervenció de l'Agrupació Marçà-Porrera",
+   "data": "2021-01-25",
+   "url": "https://www.seu-e.cat/documents/1475051/9360398/Anunci/9a76d46a-378e-4533-afcd-c4830fff5045",
+   "pdf": "https://www.seu-e.cat/documents/1475051/9360398/Anunci/9a76d46a-378e-4533-afcd-c4830fff5045",
+   "fitxer": "documents/RP-2021-01a3f8.md",
+   "pagines": 1,
+   "paraules": 108,
+   "sha256": "b5a9b3ea378e8011",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10874672"
+  },
+  {
+   "id": "RP-2021-2611c6",
+   "titol": "1 plaça de Secretari d'Intervenció de l'Agrupació Marçà-Porrera — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2021-01-11",
+   "url": "https://www.seu-e.cat/documents/1475051/9360398/2-2020_Llista_definitiva_admesos_exclosos/63ba0ce5-d2af-49be-9aaa-4becd2fa4084",
+   "pdf": "https://www.seu-e.cat/documents/1475051/9360398/2-2020_Llista_definitiva_admesos_exclosos/63ba0ce5-d2af-49be-9aaa-4becd2fa4084",
+   "fitxer": "documents/RP-2021-2611c6.md",
+   "pagines": 2,
+   "paraules": 702,
+   "sha256": "70ca2711f1b20b7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10874672"
   }
  ]
 }
