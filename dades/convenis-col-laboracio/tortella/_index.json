@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 52,
+  "total": 53,
   "amb_text": 43,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 291,
+  "pagines": 295,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2024-b62202",
@@ -1010,6 +1010,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-9d2f45",
+   "titol": "Conveni de col·laboració entre el Departament de Treball, Afers Socials i Famílies i l'Ajuntament de Tortellà per a la prestació del Servei d'Atenció Integral a la gent gran en l'Àmbit Rural (SAIAR).",
+   "data": "2016-12-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0341/2016_5_0341_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0341/2016_5_0341_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "3ea1d41d4d73a302",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

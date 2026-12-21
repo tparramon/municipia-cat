@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/mont-ras/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
+  "total": 21,
   "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 5,
+  "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 93,
+  "pagines": 97,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-36757c",
@@ -405,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-64bd5e",
+   "titol": "Conveni de col.laboració entre el Consell Comarcal del Baix Empordà i els Ajuntaments de  Mont-ras, Vall-llobrega i Forallac, de continuïtat del projecte tècnic compartit de joventut per a l'any 2017",
+   "data": "2016-11-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0433/2016_11_0433_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0433/2016_11_0433_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "43553f75e9571075",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
