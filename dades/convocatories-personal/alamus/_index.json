@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 23,
-  "amb_text": 15,
+  "total": 25,
+  "amb_text": 17,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 66,
+  "pagines": 93,
   "ocr": 0,
-  "pendents": 13
+  "pendents": 11
  },
- "pendents": 13,
+ "pendents": 11,
  "documents": [
   {
    "id": "CP-2026-a1ca24",
@@ -464,6 +464,44 @@
    "pagines_text": 20,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/15460069"
+  },
+  {
+   "id": "CP-2024-cda629",
+   "titol": "1 plaça de Director EBP — Bases específiques. Convocatòria (BOPL 143)",
+   "data": "2024-07-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/143/202414306169.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/143/202414306169.pdf",
+   "fitxer": "documents/CP-2024-cda629.md",
+   "pagines": 26,
+   "paraules": 10449,
+   "sha256": "340258249721c58b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/15459982"
+  },
+  {
+   "id": "CP-2024-020ef4",
+   "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Convocatòria (DOGC 9206)",
+   "data": "2024-07-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=990483&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=990483&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2024-020ef4.md",
+   "pagines": 1,
+   "paraules": 299,
+   "sha256": "afb98f1d49412edf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17731282"
   }
  ]
 }

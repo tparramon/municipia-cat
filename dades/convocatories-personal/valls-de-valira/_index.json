@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 25,
-  "amb_text": 16,
+  "total": 26,
+  "amb_text": 17,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 53,
+  "pagines": 62,
   "ocr": 0,
-  "pendents": 14
+  "pendents": 13
  },
- "pendents": 14,
+ "pendents": 13,
  "documents": [
   {
    "id": "CP-2026-ced378",
@@ -500,6 +500,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8012084"
+  },
+  {
+   "id": "CP-2018-c5c731",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPL 195)",
+   "data": "2018-10-08",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_195_6844",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_195_6844",
+   "fitxer": "documents/CP-2018-c5c731.md",
+   "pagines": 9,
+   "paraules": 4001,
+   "sha256": "e37b7a4b76201731",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8012084"
   }
