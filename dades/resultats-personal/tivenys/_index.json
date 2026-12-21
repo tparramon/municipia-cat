@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/tivenys/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 15,
-  "amb_text": 6,
+  "total": 16,
+  "amb_text": 7,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 80,
+  "pagines": 81,
   "ocr": 0,
-  "pendents": 91
+  "pendents": 62
  },
- "pendents": 91,
+ "pendents": 62,
  "documents": [
   {
    "id": "RP-2026-a69f75",
@@ -304,6 +304,25 @@
    "pagines": 1,
    "paraules": 179,
    "sha256": "8ed6d9dbf8542ab9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13443114"
+  },
+  {
+   "id": "RP-2024-a03511",
+   "titol": "2 places d'Auxiliar administratiu — Resolució de la convocatòria — Nomenament (BOPT 0)",
+   "data": "2024-11-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241127&anyp=2024&num=10595&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241127&anyp=2024&num=10595&v=i",
+   "fitxer": "documents/RP-2024-a03511.md",
+   "pagines": 1,
+   "paraules": 352,
+   "sha256": "a291685f22e997a4",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
