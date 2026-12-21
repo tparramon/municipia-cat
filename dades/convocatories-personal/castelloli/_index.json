@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castelloli/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 15,
-  "amb_text": 8,
+  "total": 18,
+  "amb_text": 9,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 29,
+  "errors": 2,
+  "pagines": 31,
   "ocr": 0,
-  "pendents": 5
+  "pendents": 2
  },
- "pendents": 5,
+ "pendents": 2,
  "documents": [
   {
    "id": "CP-2025-c50168",
@@ -312,6 +312,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13597239"
+  },
+  {
+   "id": "CP-2022-6468f1",
+   "titol": "1 plaça de Subaltern — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2022-11-21",
+   "url": "http://bop.diba.cat/anunci/3337745",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2022-0f3345",
+   "titol": "1 plaça de Subaltern — Oferta pública (DOGC 8679)",
+   "data": "2022-05-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930018&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930018&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-0f3345.md",
+   "pagines": 2,
+   "paraules": 576,
+   "sha256": "c4434210d6ecd894",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13597239"
+  },
+  {
+   "id": "CP-2022-4d40d2",
+   "titol": "1 plaça de Subaltern — Oferta pública (BOPB 0)",
+   "data": "2022-05-31",
+   "url": "http://bop.diba.cat/anunci/3246574",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
