@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 46,
+  "total": 47,
   "amb_text": 37,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 8,
+  "errors": 9,
   "pagines": 221,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-fb658e",
@@ -896,6 +896,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/11/20011120/BOPT_20011120_019_019.pdf&61f5e96cd3fa7c0f66fb6eb12adf7c1fc2768725be2b96edcb03ece7e7bfeac4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2001-a4c2f8",
+   "titol": "Reglament per a l'ús lingüístic del català — Aprovació inicial (DOGC 3516)",
+   "data": "2001-11-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/11/20011119/DOGC_20011119_087_087.pdf&0bf45acae5f6ffe9072dca1575dc0cb6b702ce76a61a15b234fe0f5a99764720",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/11/20011119/DOGC_20011119_087_087.pdf&0bf45acae5f6ffe9072dca1575dc0cb6b702ce76a61a15b234fe0f5a99764720 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

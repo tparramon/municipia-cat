@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/avinyonetdepuigventos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
+  "total": 21,
   "amb_text": 5,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 6,
+  "errors": 7,
   "pagines": 5,
   "ocr": 0,
-  "pendents": 36
+  "pendents": 21
  },
- "pendents": 36,
+ "pendents": 21,
  "documents": [
   {
    "id": "CP-2026-2f7e43",
@@ -402,6 +402,25 @@
    "extraccio": null,
    "estat": "sense-document",
    "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2021-623a97",
+   "titol": "1 plaça d'Agent d'ocupació i desenvolupament local (AODL), medi ambient — Bases específiques. Convocatòria. Temari (BOPG 201)",
+   "data": "2021-10-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/201/202120108651.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/201/202120108651.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/201/202120108651.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

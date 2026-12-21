@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 21,
-  "amb_text": 12,
+  "total": 22,
+  "amb_text": 13,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 83,
+  "pagines": 96,
   "ocr": 0,
-  "pendents": 51
+  "pendents": 50
  },
- "pendents": 51,
+ "pendents": 50,
  "documents": [
   {
    "id": "CP-2026-80a63a",
@@ -407,6 +407,25 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20936562"
+  },
+  {
+   "id": "CP-2025-596b48",
+   "titol": "Borsa de treball de places de Peó de brigada — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2025-12-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353401",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353401",
+   "fitxer": "documents/CP-2025-596b48.md",
+   "pagines": 13,
+   "paraules": 5306,
+   "sha256": "abb4b179bf67be42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20704716"
   },
   {
    "id": "CP-2025-e5515f",
