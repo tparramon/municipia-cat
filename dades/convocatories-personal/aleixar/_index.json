@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 24,
+  "total": 25,
   "amb_text": 15,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 110,
   "ocr": 0,
-  "pendents": 31
+  "pendents": 30
  },
- "pendents": 31,
+ "pendents": 30,
  "documents": [
   {
    "id": "CP-2026-4c3feb",
@@ -470,6 +470,25 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu",
    "data": "2024-03-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=485997&idens=4300750006",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-281d0c",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2024-03-06",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=484246&idens=4300750006",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

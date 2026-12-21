@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 21,
-  "amb_text": 12,
+  "total": 22,
+  "amb_text": 13,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 119,
+  "pagines": 120,
   "ocr": 0,
-  "pendents": 58
+  "pendents": 57
  },
- "pendents": 58,
+ "pendents": 57,
  "documents": [
   {
    "id": "CP-2026-11e7fe",
@@ -418,6 +418,25 @@
    "pagines": 1,
    "paraules": 179,
    "sha256": "8ed6d9dbf8542ab9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13443114"
+  },
+  {
+   "id": "CP-2024-a03511",
+   "titol": "2 places d'Auxiliar administratiu — Resolució de la convocatòria — Nomenament (BOPT 0)",
+   "data": "2024-11-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241127&anyp=2024&num=10595&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241127&anyp=2024&num=10595&v=i",
+   "fitxer": "documents/CP-2024-a03511.md",
+   "pagines": 1,
+   "paraules": 352,
+   "sha256": "a291685f22e997a4",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

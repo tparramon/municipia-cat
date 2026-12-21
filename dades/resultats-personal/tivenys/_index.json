@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 16,
+  "total": 17,
   "amb_text": 7,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 81,
   "ocr": 0,
-  "pendents": 62
+  "pendents": 61
  },
- "pendents": 62,
+ "pendents": 61,
  "documents": [
   {
    "id": "RP-2026-a69f75",
@@ -331,6 +331,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13443114"
+  },
+  {
+   "id": "RP-2024-9f2feb",
+   "titol": "2 places d'Auxiliar administratiu — Resolució de la convocatòria — Nomenament Plaça: 01.01.04 (TA 0)",
+   "data": "2024-11-19",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=533238&idens=4314950006",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

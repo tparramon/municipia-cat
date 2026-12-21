@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 26,
-  "amb_text": 17,
+  "total": 27,
+  "amb_text": 18,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 138,
+  "pagines": 151,
   "ocr": 0,
-  "pendents": 8
+  "pendents": 7
  },
- "pendents": 8,
+ "pendents": 7,
  "documents": [
   {
    "id": "CP-2026-b7bb5d",
@@ -519,6 +519,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11319309"
+  },
+  {
+   "id": "CP-2021-2163b8",
+   "titol": "1 plaça de Peó de brigada — Bases específiques. Convocatòria. Temari (BOPL 81)",
+   "data": "2021-04-29",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_81_3344",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_81_3344",
+   "fitxer": "documents/CP-2021-2163b8.md",
+   "pagines": 13,
+   "paraules": 6074,
+   "sha256": "6922460f9dbd0e46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/11319309"
   }
