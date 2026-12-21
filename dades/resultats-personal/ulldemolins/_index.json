@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 11,
+  "total": 22,
+  "amb_text": 13,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 98,
+  "pagines": 127,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 1
  },
- "pendents": 3,
+ "pendents": 1,
  "documents": [
   {
    "id": "RP-2026-14daa1",
@@ -390,6 +390,25 @@
    "fitxa": null
   },
   {
+   "id": "RP-2022-7c1c24",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2022-12-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221220&anyp=2022&num=11431&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221220&anyp=2022&num=11431&v=i",
+   "fitxer": "documents/RP-2022-7c1c24.md",
+   "pagines": 27,
+   "paraules": 12308,
+   "sha256": "237e5728a9d2e678",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425467"
+  },
+  {
    "id": "RP-2022-ec05cd",
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPT 0)",
    "data": "2022-12-20",
@@ -405,6 +424,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 27,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425425"
+  },
+  {
+   "id": "RP-2022-f930df",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPT 0)",
+   "data": "2022-05-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220525&anyp=2022&num=04147&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220525&anyp=2022&num=04147&v=i",
+   "fitxer": "documents/RP-2022-f930df.md",
+   "pagines": 2,
+   "paraules": 433,
+   "sha256": "f06900893f407387",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13425425"
   }

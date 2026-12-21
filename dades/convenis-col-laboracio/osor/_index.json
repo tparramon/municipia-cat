@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 5,
+  "total": 22,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 15,
   "errors": 0,
-  "pagines": 168,
+  "pagines": 185,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-80e263",
@@ -405,6 +405,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-2067b4",
+   "titol": "Conveni de cessió gratuïta d'ús de desfibril·ladors i gestió de la seva xarxa a favor de l'Ajuntament d'Osor.",
+   "data": "2021-04-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3353/2021_11_3353_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3353/2021_11_3353_0.pdf",
+   "fitxer": "documents/CVL-2021-2067b4.md",
+   "pagines": 9,
+   "paraules": 3729,
+   "sha256": "5601fcbea36104f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-881945",
+   "titol": "Conveni entre el Consell Comarcal de la Selva i l'Ajuntament d'Osor per a la delegació de la responsabilitat de la recollida i control dels animals de companyia abandonats, perduts i/o ensalvatgits.",
+   "data": "2021-04-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4161/2021_11_4161_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4161/2021_11_4161_0.pdf",
+   "fitxer": "documents/CVL-2021-881945.md",
+   "pagines": 8,
+   "paraules": 3603,
+   "sha256": "fd72110e96357dc8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }
