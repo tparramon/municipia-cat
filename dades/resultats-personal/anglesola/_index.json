@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 29,
+  "total": 30,
   "amb_text": 19,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
   "pagines": 94,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-d90516",
@@ -546,6 +546,25 @@
    "titol": "1 plaça de Monitor de menjador de la llar d'infants — Llista d'admesos i exclosos (TA 0)",
    "data": "2018-08-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=168623&idens=2502730008",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2018-c653f2",
+   "titol": "1 plaça de Monitor de menjador de la llar d'infants — Bases específiques. Convocatòria (TA 0)",
+   "data": "2018-07-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=165181&idens=2502730008",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
