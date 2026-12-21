@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 28,
+  "total": 29,
   "amb_text": 19,
   "sense_document": 9,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 195,
+  "pagines": 259,
   "ocr": 0,
-  "pendents": 36
+  "pendents": 35
  },
- "pendents": 36,
+ "pendents": 35,
  "documents": [
   {
    "id": "CP-2026-b46f99",
@@ -557,6 +557,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12664451"
+  },
+  {
+   "id": "CP-2022-d55a5f",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2022-12-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221228&anyp=2022&num=12557&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221228&anyp=2022&num=12557&v=i",
+   "fitxer": null,
+   "pagines": 64,
+   "paraules": 4085,
+   "sha256": "70f45a73bc18fa75",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 64 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 64,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12664451"
   }
