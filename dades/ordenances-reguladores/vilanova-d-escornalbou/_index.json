@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 38,
+  "total": 39,
   "amb_text": 29,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 6,
+  "errors": 7,
   "pagines": 393,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-5b6d65",
@@ -744,6 +744,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/07/20050719/BOPT_20050719_025_026.pdf&f5e632e9b1c0a7e480f3f3d7608d648e0036927662f8804253c58da8c412484f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2004-1c8501",
+   "titol": "Reglament regulador del Registre municipal de parelles de fet — Aprovació inicial (BOPT 251)",
+   "data": "2004-10-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/10/20041030/BOPT_20041030_023_023.pdf&2579cbce0954116f71d55c317f2838a9e687535d8eb15097fd7248a940adb3f5",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/10/20041030/BOPT_20041030_023_023.pdf&2579cbce0954116f71d55c317f2838a9e687535d8eb15097fd7248a940adb3f5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

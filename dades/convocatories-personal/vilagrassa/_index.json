@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 26,
-  "amb_text": 18,
-  "sense_document": 8,
+  "total": 28,
+  "amb_text": 19,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 100,
+  "pagines": 101,
   "ocr": 0,
-  "pendents": 27
+  "pendents": 25
  },
- "pendents": 27,
+ "pendents": 25,
  "documents": [
   {
    "id": "CP-2026-246d4a",
@@ -521,6 +521,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2025-bb6954",
+   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2025-07-23",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2524450006&idEdicte=579271",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2025-efd58a",
+   "titol": "1 plaça de Tècnic d'educació infantil — Oferta pública (BOPL 128)",
+   "data": "2025-07-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/128/202512805660.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/128/202512805660.pdf",
+   "fitxer": "documents/CP-2025-efd58a.md",
+   "pagines": 1,
+   "paraules": 350,
+   "sha256": "ad51d91835880feb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19764363"
   }
  ]
 }

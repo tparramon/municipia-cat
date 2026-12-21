@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 40,
-  "amb_text": 40,
+  "total": 42,
+  "amb_text": 42,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 873,
+  "pagines": 891,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-207fdc",
@@ -787,6 +787,44 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/72518"
+  },
+  {
+   "id": "CF-2003-237f3b",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2003-03-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_021_022.pdf&17ed9834266a6de207706d797207a3da8ec43062fdf416ed49f0e26489e43368",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_03_20030324_BOPT_20030324_021_022.pdf",
+   "fitxer": "documents/CF-2003-237f3b.md",
+   "pagines": 2,
+   "paraules": 2315,
+   "sha256": "00be40d27d65330f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/65682"
+  },
+  {
+   "id": "CF-2002-79f25c",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 62)",
+   "data": "2002-03-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf&5cd3b191e99367847d48c3cd67dc4ed6049daff1dd737ccc20e7e8e4eef01bba",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_03_20020314_BOPT_20020314_002_017.pdf",
+   "fitxer": "documents/CF-2002-79f25c.md",
+   "pagines": 16,
+   "paraules": 17159,
+   "sha256": "00c01ee5b1ae6399",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/65682"
   }
  ]
 }

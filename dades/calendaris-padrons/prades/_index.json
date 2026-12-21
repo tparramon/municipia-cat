@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 40,
-  "amb_text": 39,
+  "total": 43,
+  "amb_text": 42,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 834,
+  "pagines": 889,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -787,6 +787,63 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/108338"
+  },
+  {
+   "id": "CF-2004-fb9d9e",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 67)",
+   "data": "2004-03-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf&0e53da4d1311cf45116916c9159563c039ee4c9634b296ebf1776abd00204359",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_03_20040320_BOPT_20040320_009_029.pdf",
+   "fitxer": "documents/CF-2004-fb9d9e.md",
+   "pagines": 21,
+   "paraules": 22758,
+   "sha256": "7f90929be66e64e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/108338"
+  },
+  {
+   "id": "CF-2003-21a460",
+   "titol": "Calendari i padrons fiscals per a l'any 2003",
+   "data": "2003-03-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf&cedc211ce234d1b26a3ed1ba8af997c9912b66d01ae7868a8f4864c2bb334ed9",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_03_20030324_BOPT_20030324_003_020.pdf",
+   "fitxer": "documents/CF-2003-21a460.md",
+   "pagines": 18,
+   "paraules": 19218,
+   "sha256": "95f6ea3a3ea6cbe2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/65618"
+  },
+  {
+   "id": "CF-2002-c2bb56",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2002-03-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf&5cd3b191e99367847d48c3cd67dc4ed6049daff1dd737ccc20e7e8e4eef01bba",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_03_20020314_BOPT_20020314_002_017.pdf",
+   "fitxer": "documents/CF-2002-c2bb56.md",
+   "pagines": 16,
+   "paraules": 17159,
+   "sha256": "00c01ee5b1ae6399",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/31434"
   }
  ]
 }
