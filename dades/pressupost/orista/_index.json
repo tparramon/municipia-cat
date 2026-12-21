@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 60,
+  "total": 62,
   "amb_text": 31,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 9,
   "errors": 22,
-  "pagines": 46,
+  "pagines": 48,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-307509",
@@ -1167,6 +1167,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/64584"
+  },
+  {
+   "id": "PR-2002-e44720",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 1/02 (BOPB 244)",
+   "data": "2002-10-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021011/BOPB_20021011_040_040.pdf&b3d88ff1c6cefec5131a575fa49b55e87b58f134a3c69a5f1fd03aeb06548e0f",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_10_20021011_BOPB_20021011_040_040.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1430,
+   "sha256": "2f174104ecbdaaba",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/45647"
+  },
+  {
+   "id": "PR-2002-539b56",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 2/02 (BOPB 221)",
+   "data": "2002-09-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/09/20020914/BOPB_20020914_029_029.pdf&24129c35ee557292ac198b6ec300892f88ffe96e2e920ce3b115ad4af4ea85cd",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_09_20020914_BOPB_20020914_029_029.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1152,
+   "sha256": "5428e2dc3d42288c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/45647"
   }
  ]
 }

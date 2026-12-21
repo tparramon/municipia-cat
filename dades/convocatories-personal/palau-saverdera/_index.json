@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 39,
-  "amb_text": 17,
+  "total": 41,
+  "amb_text": 19,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 14,
-  "pagines": 41,
+  "pagines": 49,
   "ocr": 0,
-  "pendents": 21
+  "pendents": 19
  },
- "pendents": 21,
+ "pendents": 19,
  "documents": [
   {
    "id": "CP-2026-b02e0f",
@@ -766,6 +766,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "CP-2023-0cc833",
+   "titol": "4 places de Netejador — Resolució de la convocatòria — Plaça 2/2022 (TA 0)",
+   "data": "2023-04-25",
+   "url": "https://www.palau-saverdera.cat/wp-content/uploads/2023/04/ACTA-TRIBUNAL-CONVO-2_2022.pdf",
+   "pdf": "https://www.palau-saverdera.cat/wp-content/uploads/2023/04/ACTA-TRIBUNAL-CONVO-2_2022.pdf",
+   "fitxer": "documents/CP-2023-0cc833.md",
+   "pagines": 4,
+   "paraules": 1522,
+   "sha256": "fd8c040d02bd3ad8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "CP-2023-66b0a9",
+   "titol": "4 places de Netejador — Resolució de la convocatòria — Plaça 1/2022 (TA 0)",
+   "data": "2023-04-25",
+   "url": "https://www.palau-saverdera.cat/wp-content/uploads/2023/04/ACTA-TRIBUNAL-CONVO-1_2022.pdf",
+   "pdf": "https://www.palau-saverdera.cat/wp-content/uploads/2023/04/ACTA-TRIBUNAL-CONVO-1_2022.pdf",
+   "fitxer": "documents/CP-2023-66b0a9.md",
+   "pagines": 4,
+   "paraules": 1506,
+   "sha256": "fad67e3d4c8fc2ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13339160"
   }

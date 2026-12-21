@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 62,
-  "amb_text": 58,
+  "total": 65,
+  "amb_text": 59,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 3,
-  "errors": 0,
-  "pagines": 208,
+  "errors": 2,
+  "pagines": 209,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-e07d67",
@@ -1205,6 +1205,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/267319"
+  },
+  {
+   "id": "OR-2004-311e57",
+   "titol": "Ordenança reguladora d'obres subjectes a comunicació — Aprovació definitiva (BOPT 159)",
+   "data": "2004-07-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/07/20040710/BOPT_20040710_009_010.pdf&330fcb22ea46502d0813ba28f558350f575a59eb3f5aa13db53dc54927680258",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/07/20040710/BOPT_20040710_009_010.pdf&330fcb22ea46502d0813ba28f558350f575a59eb3f5aa13db53dc54927680258 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2004-a2f87b",
+   "titol": "Ordenança reguladora d'obres subjectes a comunicació — Aprovació inicial (BOPT 119)",
+   "data": "2004-05-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040524/BOPT_20040524_010_010.pdf&6f73618fc3f1db9d5997008d0a19f90b4b55140c78f79ce9cf11b071ffb571c6",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040524/BOPT_20040524_010_010.pdf&6f73618fc3f1db9d5997008d0a19f90b4b55140c78f79ce9cf11b071ffb571c6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2003-387751",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers",
+   "data": "2003-12-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/12/20031210/BOPT_20031210_012_012.pdf&a5c66f465cdd24618dbeb52cfab7de3acfe409a7ae6d6a17528c99be973b15a7",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_12_20031210_BOPT_20031210_012_012.pdf",
+   "fitxer": "documents/OR-2003-387751.md",
+   "pagines": 1,
+   "paraules": 993,
+   "sha256": "f4ee97cc2e36e02e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/88278"
   }
  ]
 }
