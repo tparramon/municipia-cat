@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 33,
+  "total": 34,
   "amb_text": 14,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 18,
+  "pendent_ocr": 19,
   "errors": 0,
-  "pagines": 240,
+  "pagines": 252,
   "ocr": 6,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-71b0e2",
@@ -652,6 +652,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 18,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2012-04b976",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Oristà, el Consell Comarcal d'Osona i l'Associació per a la Defensa dels Animals d'Osona, per a la recollida i acollida d'animals de companyia abandonats o perduts.",
+   "data": "2012-11-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2012/2012_11_0020/2012_11_0020_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2012/2012_11_0020/2012_11_0020_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "23256857e491fbf6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

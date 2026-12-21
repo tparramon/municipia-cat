@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 60,
-  "amb_text": 54,
+  "total": 62,
+  "amb_text": 56,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 4,
-  "pagines": 266,
+  "pagines": 275,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-a86953",
@@ -1091,6 +1091,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/6444019"
+  },
+  {
+   "id": "OR-2014-b58707",
+   "titol": "Ordenança núm. 19 reguladora de l'ús de les instal·lacions del tanatori municipal",
+   "data": "2014-01-27",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_17_789",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_17_789",
+   "fitxer": "documents/OR-2014-b58707.md",
+   "pagines": 8,
+   "paraules": 3413,
+   "sha256": "ebec88995f58abda",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/444728"
+  },
+  {
+   "id": "OR-2013-63c914",
+   "titol": "Ordenança núm. 19 reguladora de l'ús de les instal·lacions del tanatori municipal — Aprovació inicial (BOPL 224)",
+   "data": "2013-12-04",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2013_224_9157",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2013_224_9157",
+   "fitxer": "documents/OR-2013-63c914.md",
+   "pagines": 1,
+   "paraules": 187,
+   "sha256": "68b7d34715e86a96",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/444728"
   },
   {
    "id": "OR-2005-caae63",
