@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/pinelldebrai/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 13,
-  "sense_document": 6,
+  "total": 23,
+  "amb_text": 16,
+  "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 157,
+  "pagines": 167,
   "ocr": 0,
-  "pendents": 25
+  "pendents": 32
  },
- "pendents": 25,
+ "pendents": 32,
  "documents": [
   {
    "id": "CP-2026-640df6",
@@ -257,6 +257,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/12715576"
   },
   {
+   "id": "CP-2023-c74259",
+   "titol": "1 plaça d'Educador de la Llar d'Infants — Llista d'admesos i exclosos. Data de la prova — Data de la prova de català (BOPT 0)",
+   "data": "2023-07-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230721&anyp=2023&num=06251&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230721&anyp=2023&num=06251&v=i",
+   "fitxer": "documents/CP-2023-c74259.md",
+   "pagines": 6,
+   "paraules": 1816,
+   "sha256": "83d4f2065e618dcc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12715576"
+  },
+  {
    "id": "CP-2023-c6276c",
    "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (BOPT 0)",
    "data": "2023-07-21",
@@ -276,6 +295,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/12715543"
   },
   {
+   "id": "CP-2023-137e30",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos (BOPT 0)",
+   "data": "2023-07-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230721&anyp=2023&num=06255&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230721&anyp=2023&num=06255&v=i",
+   "fitxer": "documents/CP-2023-137e30.md",
+   "pagines": 3,
+   "paraules": 1128,
+   "sha256": "d78459cc201f8a7d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/14841746"
+  },
+  {
    "id": "CP-2023-beb60e",
    "titol": "1 plaça d'Arquitecte",
    "data": "2023-07-21",
@@ -293,6 +331,25 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/14841746"
+  },
+  {
+   "id": "CP-2023-94db2f",
+   "titol": "1 plaça de Mestre de la Llar d'infants — Llista d'admesos i exclosos (TA 0)",
+   "data": "2023-04-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=422953&idens=4310680001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CP-2023-cba3d2",
@@ -331,6 +388,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12715576"
+  },
+  {
+   "id": "CP-2023-1fa28f",
+   "titol": "1 plaça d'Arquitecte — Convocatòria (BOE 55)",
+   "data": "2023-03-06",
+   "url": "https://www.boe.es/boe/dias/2023/03/06/pdfs/BOE-A-2023-5821.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2023/03/06/pdfs/BOE-A-2023-5821.pdf",
+   "fitxer": "documents/CP-2023-1fa28f.md",
+   "pagines": 1,
+   "paraules": 302,
+   "sha256": "65961afd73ebb8bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12715551"
   },
   {
    "id": "CP-2023-cc2c85",
