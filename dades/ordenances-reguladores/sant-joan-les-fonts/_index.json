@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 67,
+  "total": 68,
   "amb_text": 26,
   "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 36,
+  "errors": 37,
   "pagines": 813,
   "ocr": 1,
-  "pendents": 38
+  "pendents": 37
  },
- "pendents": 38,
+ "pendents": 37,
  "documents": [
   {
    "id": "OR-2026-560c46",
@@ -1295,6 +1295,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/45/20174501654.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/45/20174501654.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2011-6a679a",
+   "titol": "Pla de protecció civil — Aprovació inicial — Emergències sísmiques (BOPG 99)",
+   "data": "2011-05-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110524/BOPG_20110524_102_102.pdf&36719b3cb98ec230dda8744c5757b0084cdb1ca1e74dc412e875904eac2e0640",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110524/BOPG_20110524_102_102.pdf&36719b3cb98ec230dda8744c5757b0084cdb1ca1e74dc412e875904eac2e0640 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
