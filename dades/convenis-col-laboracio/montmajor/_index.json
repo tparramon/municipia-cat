@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/montmajor/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
+  "total": 15,
   "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 275,
+  "pagines": 281,
   "ocr": 0,
-  "pendents": 17
+  "pendents": 16
  },
- "pendents": 17,
+ "pendents": 16,
  "documents": [
   {
    "id": "CVL-2024-b14056",
@@ -291,6 +291,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-e3cf2b",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Berguedà i l'Ajuntament de Montmajor per a l'execució i finançament del projecte 'Impuls de la Gestió Digital i el Govern Obert Municipal', en el marc de la Xarxa de Suport al Govern Digital de la Diputació de Barcelona.",
+   "data": "2022-05-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0427/2022_11_0427_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0427/2022_11_0427_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 467,
+   "sha256": "ecdfacb7ccfae23e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }

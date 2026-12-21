@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/barberadelaconca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 24,
+  "total": 25,
   "amb_text": 15,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 106,
   "ocr": 0,
-  "pendents": 4
+  "pendents": 3
  },
- "pendents": 4,
+ "pendents": 3,
  "documents": [
   {
    "id": "RP-2026-8f13f3",
@@ -483,6 +483,25 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/10471176"
+  },
+  {
+   "id": "RP-2020-cc0839",
+   "titol": "Borsa de treball de places de Director de llar d'infants — Bases específiques. Convocatòria (TA 0)",
+   "data": "2020-07-24",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=257690&idens=4302130008",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
