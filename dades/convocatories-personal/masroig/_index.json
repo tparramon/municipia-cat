@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 54,
-  "amb_text": 45,
+  "total": 55,
+  "amb_text": 46,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 337,
+  "pagines": 338,
   "ocr": 0,
-  "pendents": 8
+  "pendents": 7
  },
- "pendents": 8,
+ "pendents": 7,
  "documents": [
   {
    "id": "CP-2026-186d67",
@@ -1053,6 +1053,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2018-8520bc",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació del Masroig - Bellmunt del Priorat — Convocatòria (DOGC 7557)",
+   "data": "2018-02-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=809202&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=809202&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2018-8520bc.md",
+   "pagines": 1,
+   "paraules": 245,
+   "sha256": "b44afd06061174e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7544557"
   }
  ]
 }
