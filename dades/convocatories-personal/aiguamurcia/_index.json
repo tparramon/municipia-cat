@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 29,
-  "amb_text": 20,
+  "total": 30,
+  "amb_text": 21,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 185,
+  "pagines": 189,
   "ocr": 0,
-  "pendents": 8
+  "pendents": 7
  },
- "pendents": 8,
+ "pendents": 7,
  "documents": [
   {
    "id": "CP-2026-2feac9",
@@ -559,6 +559,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2023-8debb5",
+   "titol": "1 plaça de Peó manteniment — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2023-05-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230517&anyp=2023&num=04187&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230517&anyp=2023&num=04187&v=i",
+   "fitxer": "documents/CP-2023-8debb5.md",
+   "pagines": 4,
+   "paraules": 1597,
+   "sha256": "6cf8cec9581f7656",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13366304"
   },
   {
    "id": "CP-2023-d1caa1",
