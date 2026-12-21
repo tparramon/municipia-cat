@@ -501,12 +501,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20584314",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IBI",
+     "IAE",
+     "IVTM"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -798,12 +811,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20584314",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "IVTM"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

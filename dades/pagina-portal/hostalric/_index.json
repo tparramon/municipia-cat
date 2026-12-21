@@ -14154,9 +14154,9 @@
      "TX-PARADES",
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
      "TX-RESIDUS": [
@@ -15584,9 +15584,9 @@
      "TX-SUBMINISTRAMENTS",
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
      "IBI": [

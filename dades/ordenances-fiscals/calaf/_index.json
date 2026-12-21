@@ -173,6 +173,9 @@
      "IIVTNU": [
       "4"
      ],
+     "CE": [
+      "29"
+     ],
      "TX-RESIDUS": [
       "21",
       "25"
@@ -193,7 +196,8 @@
       "19"
      ],
      "TX-TAULES": [
-      "12"
+      "12",
+      "28"
      ],
      "TX-SUBMINISTRAMENTS": [
       "6"
@@ -257,7 +261,8 @@
      "TX-URBANISME",
      "TX-PARADES",
      "TX-ESPORTS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -293,6 +298,9 @@
      ],
      "TX-SERVEIS-SOCIALS": [
       "31"
+     ],
+     "PP-EQUIPAMENTS": [
+      "39"
      ]
     },
     "exercici": 2026,
@@ -366,6 +374,9 @@
      "IIVTNU": [
       "4"
      ],
+     "CE": [
+      "29"
+     ],
      "TX-RESIDUS": [
       "21",
       "25"
@@ -383,7 +394,8 @@
       "18"
      ],
      "TX-TAULES": [
-      "12"
+      "12",
+      "28"
      ],
      "TX-PARADES": [
       "13"
@@ -647,6 +659,11 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "37"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -719,7 +736,8 @@
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL",
-     "TX-ENSENYAMENT"
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -731,6 +749,9 @@
      ],
      "TX-ENSENYAMENT": [
       "22"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "37"
      ]
     },
     "exercici": 2026,
@@ -913,6 +934,9 @@
      ],
      "IIVTNU": [
       "4"
+     ],
+     "CE": [
+      "29"
      ],
      "TX-CLAVEGUERAM": [
       "36"

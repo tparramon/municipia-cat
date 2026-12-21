@@ -7678,6 +7678,7 @@
      "ICIO",
      "IIVTNU",
      "TX-RESIDUS",
+     "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
      "TX-ESCOLA-BRESSOL",
@@ -7706,6 +7707,9 @@
      ],
      "TX-RESIDUS": [
       "8"
+     ],
+     "TX-CEMENTIRI": [
+      "18"
      ],
      "TX-DOCUMENTS": [
       "14"
@@ -7758,6 +7762,7 @@
      "IVTM",
      "ICIO",
      "IIVTNU",
+     "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
      "TX-ESPORTS",
@@ -7782,6 +7787,9 @@
      ],
      "IIVTNU": [
       "4"
+     ],
+     "TX-CEMENTIRI": [
+      "18"
      ],
      "TX-DOCUMENTS": [
       "14"
@@ -8245,6 +8253,7 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c523be.md",
    "classificacio": {
     "codis": [
+     "TX-CEMENTIRI",
      "TX-ESPORTS",
      "TX-ESPECTACLES",
      "PP-EQUIPAMENTS"
@@ -8254,6 +8263,9 @@
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
+     "TX-CEMENTIRI": [
+      "18"
+     ],
      "TX-ESPORTS": [
       "16"
      ],

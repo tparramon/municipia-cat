@@ -568,12 +568,17 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "CE"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
+    "numeros": {
+     "CE": [
+      "2"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,

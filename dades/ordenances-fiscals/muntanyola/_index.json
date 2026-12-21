@@ -69,9 +69,9 @@
      "TX-ESCOLA-BRESSOL",
      "TX-ANIMALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -479,9 +479,9 @@
      "TX-ESPORTS",
      "TX-ANIMALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -491,6 +491,7 @@
       "3"
      ],
      "TX-RESIDUS": [
+      "12",
       "19"
      ],
      "TX-URBANISME": [
@@ -543,9 +544,9 @@
      "TX-ESCOLA-BRESSOL",
      "TX-ANIMALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
      "IBI": [
