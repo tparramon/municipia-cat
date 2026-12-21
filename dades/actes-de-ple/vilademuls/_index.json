@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 12,
+  "total": 22,
+  "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 268,
+  "pagines": 284,
   "ocr": 0,
-  "pendents": 161
+  "pendents": 159
  },
- "pendents": 161,
+ "pendents": 159,
  "documents": [
   {
    "id": "AP-2026-017ea3",
@@ -405,6 +405,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-8a38c3",
+   "titol": "Acta del Ple ordinària del 4 de març de 2024",
+   "data": "2024-03-04",
+   "url": "https://media.seu-e.cat/acteca/1721800000/2024/618aee04-1390-4720-8cb5-05d544a9a9e3/AC040324.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721800000/2024/618aee04-1390-4720-8cb5-05d544a9a9e3/AC040324.pdf",
+   "fitxer": "documents/AP-2024-8a38c3.md",
+   "pagines": 13,
+   "paraules": 3211,
+   "sha256": "e407e29363eb32bd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-62a89e",
+   "titol": "Acta del Ple extraordinària del 22 de desembre de 2023",
+   "data": "2023-12-22",
+   "url": "https://media.seu-e.cat/acteca/1721800000/2023/d295006c-11c2-43e8-aead-0ebe062c7ac1/AC221223.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721800000/2023/d295006c-11c2-43e8-aead-0ebe062c7ac1/AC221223.pdf",
+   "fitxer": "documents/AP-2023-62a89e.md",
+   "pagines": 3,
+   "paraules": 1252,
+   "sha256": "9d06f4ae6c13719b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": null
   }

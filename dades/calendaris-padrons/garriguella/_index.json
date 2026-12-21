@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 86,
-  "amb_text": 0,
+  "total": 88,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 86,
-  "pagines": 0,
+  "pagines": 2,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-973229",
@@ -1661,6 +1661,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CF-2002-b19265",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2002-12-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/12/20021209/BOPG_20021209_147_147.pdf&6d027126a4fce0ceb9084a020c728c2083b50ba1bc9ed60e43a38e290304cddc",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_12_20021209_BOPG_20021209_147_147.pdf",
+   "fitxer": "documents/CF-2002-b19265.md",
+   "pagines": 1,
+   "paraules": 864,
+   "sha256": "3506ef17b04fd115",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/49648"
+  },
+  {
+   "id": "CF-2001-c48edd",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Exposició al públic (BOPG 234)",
+   "data": "2001-12-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/12/20011207/BOPG_20011207_037_037.pdf&af07271c9986cd32fd571a667da861c97e7be09b3a0520a076f1cbce0d0efdfa",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2001_12_20011207_BOPG_20011207_037_037.pdf",
+   "fitxer": "documents/CF-2001-c48edd.md",
+   "pagines": 1,
+   "paraules": 641,
+   "sha256": "e2cd7f0451f5f8c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/49648"
   }
  ]
 }

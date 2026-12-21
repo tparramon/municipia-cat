@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 98,
-  "amb_text": 2,
+  "total": 99,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 96,
-  "pagines": 3,
+  "pagines": 4,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-f57196",
@@ -1851,6 +1851,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2005-0e4d07",
+   "titol": "Pressupost i plantilla per a l'any 2005",
+   "data": "2005-12-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/12/20051216/BOPG_20051216_038_038.pdf&3bda6620444de019022e7ff81531cd012bd4ba15fefcd274b7ee57f77fa05db1",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_12_20051216_BOPG_20051216_038_038.pdf",
+   "fitxer": "documents/PR-2005-0e4d07.md",
+   "pagines": 1,
+   "paraules": 643,
+   "sha256": "6b4864687d21ed74",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/187054"
   },
   {
    "id": "PR-2003-d655f2",
