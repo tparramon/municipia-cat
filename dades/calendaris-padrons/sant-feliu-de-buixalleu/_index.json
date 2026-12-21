@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 169,
-  "amb_text": 20,
+  "total": 170,
+  "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 149,
-  "pagines": 24,
+  "pagines": 25,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-0abee1",
@@ -3230,6 +3230,25 @@
    "pagines": 1,
    "paraules": 774,
    "sha256": "bf509fd6839a1336",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/109153"
+  },
+  {
+   "id": "CF-2004-672466",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de la Selva (BOPG 67)",
+   "data": "2004-04-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_026_026.pdf&8863970631b0b009e49c781c284c80429769a263b4c9afb3279cfd57a1b5f7cd",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_04_20040406_BOPG_20040406_026_026.pdf",
+   "fitxer": "documents/CF-2004-672466.md",
+   "pagines": 1,
+   "paraules": 676,
+   "sha256": "99aaedd86377edd5",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

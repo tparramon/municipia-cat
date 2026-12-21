@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/serinya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 15,
-  "amb_text": 1,
+  "total": 16,
+  "amb_text": 2,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 5,
-  "pagines": 1,
+  "pagines": 2,
   "ocr": 0,
-  "pendents": 22
+  "pendents": 21
  },
- "pendents": 22,
+ "pendents": 21,
  "documents": [
   {
    "id": "RP-2026-c5c11c",
@@ -312,6 +312,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2022-c3a6ea",
+   "titol": "1 plaça d'Operari de serveis múltiples — Convocatòria (DOGC 8678)",
+   "data": "2022-05-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929760&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929760&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-c3a6ea.md",
+   "pagines": 1,
+   "paraules": 158,
+   "sha256": "f771968d70aeb4dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13381188"
   }
  ]
 }
