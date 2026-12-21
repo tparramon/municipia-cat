@@ -241,6 +241,7 @@
      "IBI",
      "ICIO",
      "TX-RESIDUS",
+     "TX-ACTIVITATS",
      "TX-ESPORTS"
     ],
     "metode": "regla-numero",
@@ -256,6 +257,9 @@
      ],
      "TX-RESIDUS": [
       "10"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
      ],
      "TX-ESPORTS": [
       "14"
@@ -295,6 +299,7 @@
      "ICIO",
      "OGGIR",
      "TX-RESIDUS",
+     "TX-ACTIVITATS",
      "TX-ESPORTS"
     ],
     "metode": "regla-cos",
@@ -310,6 +315,9 @@
      ],
      "TX-RESIDUS": [
       "10"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
      ],
      "TX-ESPORTS": [
       "14"

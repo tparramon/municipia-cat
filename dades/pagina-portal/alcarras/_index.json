@@ -2229,13 +2229,27 @@
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
-     "TX-EQUIPAMENTS"
+     "TX-EQUIPAMENTS",
+     "PP-ESCOLA-BRESSOL",
+     "PP-ESPORTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
+     "ICIO": [
+      "21"
+     ],
+     "TX-AIGUA": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-GUALS": [
+      "28"
+     ],
      "TX-TAULES": [
       "30"
      ],
@@ -2250,6 +2264,14 @@
      ],
      "TX-EQUIPAMENTS": [
       "27"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "2",
+      "19"
+     ],
+     "PP-ESPORTS": [
+      "7",
+      "9"
      ]
     },
     "exercici": 2026,

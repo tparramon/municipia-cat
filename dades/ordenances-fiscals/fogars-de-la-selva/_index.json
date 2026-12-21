@@ -61,7 +61,8 @@
     "codis": [
      "IBI",
      "TX-RESIDUS",
-     "TX-DOCUMENTS"
+     "TX-DOCUMENTS",
+     "TX-GRUA"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -76,6 +77,9 @@
      ],
      "TX-DOCUMENTS": [
       "6"
+     ],
+     "TX-GRUA": [
+      "11"
      ]
     },
     "exercici": 2025,
@@ -110,7 +114,8 @@
     "codis": [
      "IBI",
      "TX-RESIDUS",
-     "TX-DOCUMENTS"
+     "TX-DOCUMENTS",
+     "TX-GRUA"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -125,6 +130,9 @@
      ],
      "TX-DOCUMENTS": [
       "6"
+     ],
+     "TX-GRUA": [
+      "11"
      ]
     },
     "exercici": 2025,

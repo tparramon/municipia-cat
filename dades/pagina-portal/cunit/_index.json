@@ -2494,11 +2494,18 @@
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.4%20ICIO%202015.pdf (http://www.cunit.cat/resources/aymto/online/ordenanzas/impuestos/cat/2.4%20ICIO%202015.pdf: HTTP Error 404: Not Found)",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
+    "confianca": 0.8,
     "contingut": "resum",
+    "numeros": {
+     "ICIO": [
+      "2.4"
+     ]
+    },
     "detall": "Ordenança fiscal núm. 2.4 Impost sobre construccions, instal•lacions i obres"
    }
   },

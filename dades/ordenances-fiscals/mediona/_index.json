@@ -318,7 +318,10 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -327,6 +330,15 @@
     "numeros": {
      "TX-RESIDUS": [
       "18"
+     ],
+     "TX-DOCUMENTS": [
+      "15"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
      ]
     },
     "exercici": 2027,

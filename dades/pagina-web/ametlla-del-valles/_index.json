@@ -502,6 +502,7 @@
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
+     "TX-ESPORTS",
      "TX-ANIMALS",
      "TX-CASAMENTS",
      "TX-EQUIPAMENTS"
@@ -567,6 +568,9 @@
      "TX-GRUA": [
       "10"
      ],
+     "TX-ESPORTS": [
+      "12"
+     ],
      "TX-ANIMALS": [
       "13"
      ],
@@ -574,7 +578,8 @@
       "8"
      ],
      "TX-EQUIPAMENTS": [
-      "3"
+      "3",
+      "7"
      ]
     },
     "exercici": 2026,
@@ -622,549 +627,9 @@
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IAE": [
-      "11"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "6"
-     ],
-     "OGGIR": [
-      "1"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-CLAVEGUERAM": [
-      "23"
-     ],
-     "TX-CEMENTIRI": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "18"
-     ],
-     "TX-URBANISME": [
-      "17"
-     ],
-     "TX-ACTIVITATS": [
-      "19"
-     ],
-     "TX-GUALS": [
-      "21"
-     ],
-     "TX-TAULES": [
-      "16"
-     ],
-     "TX-OVP-MATERIALS": [
-      "22"
-     ],
-     "TX-PARADES": [
-      "14",
-      "20"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "15"
-     ],
-     "TX-GRUA": [
-      "10"
-     ],
-     "TX-ANIMALS": [
-      "13"
-     ],
-     "TX-EQUIPAMENTS": [
-      "3"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "Ordenances fiscals 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce7a6c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08005",
-   "titol": "Ordenances fiscals 2024",
-   "url": "https://www.ametlla.cat/media/repository/documents/2024/HISENDA/Ordenances_fiscals_2024_amb_mod_tarifes_escola_de_musica__29-07-24.pdf",
-   "data": "2024",
-   "pdf": "https://www.ametlla.cat/media/repository/documents/2024/HISENDA/Ordenances_fiscals_2024_amb_mod_tarifes_escola_de_musica__29-07-24.pdf",
-   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 85667,
-   "pagines": 170,
-   "extraccio": "mixt",
-   "sha256": "6d184b87990eafe621ac2d9af8e14c5a9b23696158d96a2229b52074290cfe81",
-   "format": "pdf",
-   "avisos": "1 de 170 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce7a6c.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-GRUA",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IAE": [
-      "11"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "6"
-     ],
-     "OGGIR": [
-      "1"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-CEMENTIRI": [
-      "8"
-     ],
-     "TX-GRUA": [
-      "10"
-     ],
-     "TX-ANIMALS": [
-      "13"
-     ],
-     "TX-EQUIPAMENTS": [
-      "3"
-     ]
-    },
-    "exercici": 2024,
-    "detall": "Ordenances fiscals 2024"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e54b3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08005",
-   "titol": "Ordenances fiscals 2022",
-   "url": "https://www.ametlla.cat/media/repository/documents/2022/ORDENANCES_2022def.pdf",
-   "data": "2022",
-   "pdf": "https://www.ametlla.cat/media/repository/documents/2022/ORDENANCES_2022def.pdf",
-   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 82865,
-   "pagines": 204,
-   "extraccio": "mixt",
-   "sha256": "0b43f397c4d43ecba640621e65d8d4d5165582e9acd6cce55c7d14dffb5ffce0",
-   "format": "pdf",
-   "avisos": "4 de 204 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e54b3.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-GRUA",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IAE": [
-      "11"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "6"
-     ],
-     "OGGIR": [
-      "1"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-CLAVEGUERAM": [
-      "23"
-     ],
-     "TX-CEMENTIRI": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "18"
-     ],
-     "TX-URBANISME": [
-      "17"
-     ],
-     "TX-ACTIVITATS": [
-      "19"
-     ],
-     "TX-GUALS": [
-      "21"
-     ],
-     "TX-TAULES": [
-      "16"
-     ],
-     "TX-OVP-MATERIALS": [
-      "22"
-     ],
-     "TX-PARADES": [
-      "14",
-      "20"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "15"
-     ],
-     "TX-GRUA": [
-      "10"
-     ],
-     "TX-ANIMALS": [
-      "13"
-     ]
-    },
-    "exercici": 2022,
-    "detall": "Ordenances fiscals 2022"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2bb66",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08005",
-   "titol": "Ordenances fiscals 2021",
-   "url": "https://www.ametlla.cat/media/repository/documents/2021/HISENDA/ORDENANCES_2021.pdf",
-   "data": "2021",
-   "pdf": "https://www.ametlla.cat/media/repository/documents/2021/HISENDA/ORDENANCES_2021.pdf",
-   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 82620,
-   "pagines": 203,
-   "extraccio": "mixt",
-   "sha256": "e968c9272c0b33f1a98783259c9ceaeda64acf47467b79198ea6138532e5076c",
-   "format": "pdf",
-   "avisos": "2 de 203 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2bb66.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-GRUA",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IAE": [
-      "11"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "6"
-     ],
-     "OGGIR": [
-      "1"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-CLAVEGUERAM": [
-      "23"
-     ],
-     "TX-CEMENTIRI": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "18"
-     ],
-     "TX-URBANISME": [
-      "17"
-     ],
-     "TX-ACTIVITATS": [
-      "19"
-     ],
-     "TX-GUALS": [
-      "21"
-     ],
-     "TX-TAULES": [
-      "16"
-     ],
-     "TX-OVP-MATERIALS": [
-      "22"
-     ],
-     "TX-PARADES": [
-      "14",
-      "20"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "15"
-     ],
-     "TX-GRUA": [
-      "10"
-     ],
-     "TX-ANIMALS": [
-      "13"
-     ]
-    },
-    "exercici": 2021,
-    "detall": "Ordenances fiscals 2021"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adfcbd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08005",
-   "titol": "Ordenances fiscals 2020",
-   "url": "https://www.ametlla.cat/media/repository/documents/2020/hisenda/ordenances_2020.pdf",
-   "data": "2020",
-   "pdf": "https://www.ametlla.cat/media/repository/documents/2020/hisenda/ordenances_2020.pdf",
-   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 83080,
-   "pagines": 209,
-   "extraccio": "mixt",
-   "sha256": "e0bbf9991cd4213aff8d43668ac7b32e45a4d9efc134577f315f4d6d74bb1fa8",
-   "format": "pdf",
-   "avisos": "4 de 209 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adfcbd.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-GRUA",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IAE": [
-      "11"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "6"
-     ],
-     "OGGIR": [
-      "1"
-     ],
-     "TX-RESIDUS": [
-      "9"
-     ],
-     "TX-CLAVEGUERAM": [
-      "23"
-     ],
-     "TX-CEMENTIRI": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "18"
-     ],
-     "TX-URBANISME": [
-      "17"
-     ],
-     "TX-ACTIVITATS": [
-      "19"
-     ],
-     "TX-GUALS": [
-      "21"
-     ],
-     "TX-TAULES": [
-      "16"
-     ],
-     "TX-OVP-MATERIALS": [
-      "22"
-     ],
-     "TX-PARADES": [
-      "14",
-      "20"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "15"
-     ],
-     "TX-GRUA": [
-      "10"
-     ],
-     "TX-ANIMALS": [
-      "13"
-     ]
-    },
-    "exercici": 2020,
-    "detall": "Ordenances fiscals 2020"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b09c6e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08005",
-   "titol": "Ordenances fiscals 2019",
-   "url": "https://www.ametlla.cat/media/repository/ordenances-fiscals/ordenances_fiscals_2019.pdf",
-   "data": "2019",
-   "pdf": "https://www.ametlla.cat/media/repository/ordenances-fiscals/ordenances_fiscals_2019.pdf",
-   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 82953,
-   "pagines": 206,
-   "extraccio": "mixt",
-   "sha256": "59f8eea825183d6f30689ca9630e8243b0e497b5bdf80a094cb9b8f37323c832",
-   "format": "pdf",
-   "avisos": "3 de 206 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b09c6e.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-GRUA",
      "TX-ESPORTS",
-     "TX-ANIMALS"
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -1230,10 +695,589 @@
       "10"
      ],
      "TX-ESPORTS": [
-      "3"
+      "12"
      ],
      "TX-ANIMALS": [
       "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3",
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "Ordenances fiscals 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce7a6c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08005",
+   "titol": "Ordenances fiscals 2024",
+   "url": "https://www.ametlla.cat/media/repository/documents/2024/HISENDA/Ordenances_fiscals_2024_amb_mod_tarifes_escola_de_musica__29-07-24.pdf",
+   "data": "2024",
+   "pdf": "https://www.ametlla.cat/media/repository/documents/2024/HISENDA/Ordenances_fiscals_2024_amb_mod_tarifes_escola_de_musica__29-07-24.pdf",
+   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 85667,
+   "pagines": 170,
+   "extraccio": "mixt",
+   "sha256": "6d184b87990eafe621ac2d9af8e14c5a9b23696158d96a2229b52074290cfe81",
+   "format": "pdf",
+   "avisos": "1 de 170 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce7a6c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3",
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "Ordenances fiscals 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e54b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08005",
+   "titol": "Ordenances fiscals 2022",
+   "url": "https://www.ametlla.cat/media/repository/documents/2022/ORDENANCES_2022def.pdf",
+   "data": "2022",
+   "pdf": "https://www.ametlla.cat/media/repository/documents/2022/ORDENANCES_2022def.pdf",
+   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 82865,
+   "pagines": 204,
+   "extraccio": "mixt",
+   "sha256": "0b43f397c4d43ecba640621e65d8d4d5165582e9acd6cce55c7d14dffb5ffce0",
+   "format": "pdf",
+   "avisos": "4 de 204 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e54b3.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "Ordenances fiscals 2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2bb66",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08005",
+   "titol": "Ordenances fiscals 2021",
+   "url": "https://www.ametlla.cat/media/repository/documents/2021/HISENDA/ORDENANCES_2021.pdf",
+   "data": "2021",
+   "pdf": "https://www.ametlla.cat/media/repository/documents/2021/HISENDA/ORDENANCES_2021.pdf",
+   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 82620,
+   "pagines": 203,
+   "extraccio": "mixt",
+   "sha256": "e968c9272c0b33f1a98783259c9ceaeda64acf47467b79198ea6138532e5076c",
+   "format": "pdf",
+   "avisos": "2 de 203 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2bb66.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "Ordenances fiscals 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adfcbd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08005",
+   "titol": "Ordenances fiscals 2020",
+   "url": "https://www.ametlla.cat/media/repository/documents/2020/hisenda/ordenances_2020.pdf",
+   "data": "2020",
+   "pdf": "https://www.ametlla.cat/media/repository/documents/2020/hisenda/ordenances_2020.pdf",
+   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 83080,
+   "pagines": 209,
+   "extraccio": "mixt",
+   "sha256": "e0bbf9991cd4213aff8d43668ac7b32e45a4d9efc134577f315f4d6d74bb1fa8",
+   "format": "pdf",
+   "avisos": "4 de 209 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adfcbd.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "Ordenances fiscals 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b09c6e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08005",
+   "titol": "Ordenances fiscals 2019",
+   "url": "https://www.ametlla.cat/media/repository/ordenances-fiscals/ordenances_fiscals_2019.pdf",
+   "data": "2019",
+   "pdf": "https://www.ametlla.cat/media/repository/ordenances-fiscals/ordenances_fiscals_2019.pdf",
+   "dins_de": "https://www.ametlla.cat/ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 82953,
+   "pagines": 206,
+   "extraccio": "mixt",
+   "sha256": "59f8eea825183d6f30689ca9630e8243b0e497b5bdf80a094cb9b8f37323c832",
+   "format": "pdf",
+   "avisos": "3 de 206 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b09c6e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "11"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "23"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "14",
+      "20"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "10"
+     ],
+     "TX-ESPORTS": [
+      "3",
+      "12"
+     ],
+     "TX-ANIMALS": [
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
      ]
     },
     "exercici": 2019,
@@ -1281,7 +1325,9 @@
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
-     "TX-ANIMALS"
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -1346,8 +1392,14 @@
      "TX-GRUA": [
       "10"
      ],
+     "TX-ESPORTS": [
+      "12"
+     ],
      "TX-ANIMALS": [
       "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
      ]
     },
     "exercici": 2018,
@@ -1395,7 +1447,9 @@
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
-     "TX-ANIMALS"
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -1460,8 +1514,14 @@
      "TX-GRUA": [
       "10"
      ],
+     "TX-ESPORTS": [
+      "12"
+     ],
      "TX-ANIMALS": [
       "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
      ]
     },
     "exercici": 2017,
@@ -1509,7 +1569,9 @@
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
-     "TX-ANIMALS"
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -1574,8 +1636,14 @@
      "TX-GRUA": [
       "10"
      ],
+     "TX-ESPORTS": [
+      "12"
+     ],
      "TX-ANIMALS": [
       "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
      ]
     },
     "exercici": 2016,
@@ -1623,7 +1691,9 @@
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
-     "TX-ANIMALS"
+     "TX-ESPORTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -1688,8 +1758,14 @@
      "TX-GRUA": [
       "10"
      ],
+     "TX-ESPORTS": [
+      "12"
+     ],
      "TX-ANIMALS": [
       "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7"
      ]
     },
     "exercici": 2015,
