@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 17,
+  "total": 22,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 149,
+  "pagines": 157,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-e91707",
@@ -405,6 +405,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-81cd86",
+   "titol": "Pròrroga del conveni entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament d'Agullana per al desenvolupament del Projecte Tècnic de Joventut Compartit 2018",
+   "data": "2018-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1634/2018_11_1634_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1634/2018_11_1634_0.pdf",
+   "fitxer": "documents/CVL-2018-81cd86.md",
+   "pagines": 2,
+   "paraules": 734,
+   "sha256": "c4bd0f49d2559d2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-a9ac44",
+   "titol": "Conveni entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament d'Agullana per al desenvolupament del Projecte Tècnic de Joventut Compartit 2017.",
+   "data": "2017-09-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0203/2017_11_0203_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0203/2017_11_0203_0.pdf",
+   "fitxer": "documents/CVL-2017-a9ac44.md",
+   "pagines": 6,
+   "paraules": 2359,
+   "sha256": "beb95fc5f75c99e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }

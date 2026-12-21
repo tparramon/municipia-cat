@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 105,
+  "pagines": 114,
   "ocr": 1,
-  "pendents": 49
+  "pendents": 48
  },
- "pendents": 49,
+ "pendents": 48,
  "documents": [
   {
    "id": "CVL-2024-2d642a",
@@ -405,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-d42c9c",
+   "titol": "Conveni de delegació de competències municipials de l'Ajuntament de la Vall d'en Bas en matèria de sanejament d'aigües residuals a favor del Consell Comarcal de la Garrotxa.",
+   "data": "2023-02-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1636/2023_11_1636_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1636/2023_11_1636_0.pdf",
+   "fitxer": "documents/CVL-2023-d42c9c.md",
+   "pagines": 9,
+   "paraules": 4492,
+   "sha256": "fbed5b8bebf7c82b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }

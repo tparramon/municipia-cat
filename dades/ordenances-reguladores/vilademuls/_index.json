@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 68,
-  "amb_text": 15,
+  "total": 70,
+  "amb_text": 17,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 52,
-  "pagines": 283,
+  "pagines": 285,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-c67b4d",
@@ -1319,6 +1319,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2002-a96d01",
+   "titol": "Ordenança sobre instal·lacions de xarxes elèctriques, conduccions de telefonia i comunicacions al municipi",
+   "data": "2002-05-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/05/20020531/BOPG_20020531_064_064.pdf&512f66f068f361157a36b667ba01b61b78e4f43b9636f9ce301bbdbde3dc80be",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_05_20020531_BOPG_20020531_064_064.pdf",
+   "fitxer": "documents/OR-2002-a96d01.md",
+   "pagines": 1,
+   "paraules": 887,
+   "sha256": "0897542cf72eb57f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/31138"
+  },
+  {
+   "id": "OR-2002-5a6643",
+   "titol": "Ordenança sobre instal·lacions de xarxes elèctriques, conduccions de telefonia i comunicacions al municipi — Aprovació inicial (BOPG 70)",
+   "data": "2002-04-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/04/20020411/BOPG_20020411_125_125.pdf&544e39ea0d57cf934da0d4b584e1bf36af700840fcd81cb17ddf5ba540967899",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_04_20020411_BOPG_20020411_125_125.pdf",
+   "fitxer": "documents/OR-2002-5a6643.md",
+   "pagines": 1,
+   "paraules": 692,
+   "sha256": "fe90218587149bf6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/31138"
   }
  ]
 }

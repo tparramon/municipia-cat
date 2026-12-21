@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 18,
+  "total": 23,
+  "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 111,
+  "pagines": 131,
   "ocr": 1,
-  "pendents": 41
+  "pendents": 38
  },
- "pendents": 41,
+ "pendents": 38,
  "documents": [
   {
    "id": "CVL-2024-8e80bc",
@@ -390,6 +390,44 @@
    "fitxa": null
   },
   {
+   "id": "CVL-2022-39dbb6",
+   "titol": "Conveni d'encàrrec de gestió entre el Consell Comarcal de la Garrotxa i l'Ajuntament de Santa Pau per a l'assistència tècnica en sistemes d'informació.",
+   "data": "2022-09-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3491/2022_11_3491_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3491/2022_11_3491_0.pdf",
+   "fitxer": "documents/CVL-2022-39dbb6.md",
+   "pagines": 7,
+   "paraules": 2695,
+   "sha256": "84fe3f813f2d2797",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-9c127b",
+   "titol": "Conveni d'encàrrec de gestió entre el Consell Comarcal de la Garrotxa i l'Ajuntament de Santa Pau per a l'assistència tècnica en relació amb les competències municipals de les activitats, establiments, infraestructures i edificis.",
+   "data": "2022-09-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3470/2022_11_3470_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3470/2022_11_3470_1.pdf",
+   "fitxer": "documents/CVL-2022-9c127b.md",
+   "pagines": 12,
+   "paraules": 4556,
+   "sha256": "f986a441ecad9b0e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CVL-2022-56f5bc",
    "titol": "Conveni d'encàrrec de gestió entre el Consell Comarcal de la Garrotxa i l'Ajuntament de Santa Pau per a l'assistència tècnica en matèria de salut pública.",
    "data": "2022-09-01",
@@ -405,6 +443,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2022-75408a",
+   "titol": "Addenda de pròrroga del Conveni entre la Diputació de Girona i l'Ajuntament de Santa Pau com a pla pilot, per a la cessió de cementiris parroquials.",
+   "data": "2022-06-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3733/2022_11_3733_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3733/2022_11_3733_0.pdf",
+   "fitxer": "documents/CVL-2022-75408a.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "40e7264aa39aab99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": null
   }
