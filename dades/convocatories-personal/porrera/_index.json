@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 32,
-  "amb_text": 25,
+  "total": 35,
+  "amb_text": 28,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 159,
+  "pagines": 174,
   "ocr": 0,
-  "pendents": 18
+  "pendents": 15
  },
- "pendents": 18,
+ "pendents": 15,
  "documents": [
   {
    "id": "CP-2025-672dc8",
@@ -635,6 +635,63 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13383930"
+  },
+  {
+   "id": "CP-2021-c7aa79",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2021-03-17",
+   "url": "https://www.seu-e.cat/documents/1475051/9360398/1-2021_Acta_Tribunal/743d33b0-05ee-4ee9-9e8d-ce9e4457c4f8",
+   "pdf": "https://www.seu-e.cat/documents/1475051/9360398/1-2021_Acta_Tribunal/743d33b0-05ee-4ee9-9e8d-ce9e4457c4f8",
+   "fitxer": "documents/CP-2021-c7aa79.md",
+   "pagines": 8,
+   "paraules": 1625,
+   "sha256": "63f5b9631971a6c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11223650"
+  },
+  {
+   "id": "CP-2021-3f7f24",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-03-08",
+   "url": "https://www.seu-e.cat/documents/1475051/9360398/1-2021_Llista_definitiva_admesos_exclosos/fb5959bb-f683-4859-81f0-a5321e877866",
+   "pdf": "https://www.seu-e.cat/documents/1475051/9360398/1-2021_Llista_definitiva_admesos_exclosos/fb5959bb-f683-4859-81f0-a5321e877866",
+   "fitxer": "documents/CP-2021-3f7f24.md",
+   "pagines": 4,
+   "paraules": 1211,
+   "sha256": "54562eeaecb50823",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11223650"
+  },
+  {
+   "id": "CP-2021-66d45d",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-02-19",
+   "url": "https://www.seu-e.cat/documents/1475051/9360398/1-2021_Llista_provisional_admesos_exclosos/10b483b5-4288-424b-a858-017739825037",
+   "pdf": "https://www.seu-e.cat/documents/1475051/9360398/1-2021_Llista_provisional_admesos_exclosos/10b483b5-4288-424b-a858-017739825037",
+   "fitxer": "documents/CP-2021-66d45d.md",
+   "pagines": 3,
+   "paraules": 1048,
+   "sha256": "61eb373ec9b062be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11223650"
   }
  ]
 }
