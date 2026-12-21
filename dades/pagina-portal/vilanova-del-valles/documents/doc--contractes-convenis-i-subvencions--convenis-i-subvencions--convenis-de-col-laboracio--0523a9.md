@@ -1,0 +1,132 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0523a9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08902"
+titol: "Servei Català de Trànsit - Annex 5 al conveni marc referit a la col·laboració en matèria de controls d'estupefaents amb aportació de kits de detecció de substàncies estupefaents i material de suport amb l'Ajuntament de Vilanova del Vallès"
+url: "https://seu-e.cat/documents/1110898/9332555/20190415+conveni_annex_5_drogues_aj_vilanova_del_valles_signat_CA.pdf/e849a24d-bdc7-466a-95e9-eeaac02a308a"
+pdf: "https://seu-e.cat/documents/1110898/9332555/20190415+conveni_annex_5_drogues_aj_vilanova_del_valles_signat_CA.pdf/e849a24d-bdc7-466a-95e9-eeaac02a308a"
+pagines: 4
+paraules: 1112
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**ANNEX 5 AL CONVENI MARC REFERIT A LA COL·LABORACIÓ EN MATÈRIA DE CONTROLS D’ESTUPEFAENTS AMB APORTACIÓ DE KITS DE DETECCIÓ DE SUBSTÀNCIES ESTUPEFAENTS I MATERIAL DE SUPORT AMB L'AJUNTAMENT DE VILANOVA DEL VALLÈS REUNITS** D'una banda, el senyor Juli Gendrau i Farguell, director del Servei Català de Trànsit. De l’altra, la senyora Yolanda Lorenzo i García, alcaldessa de l'Ajuntament de Vilanova del Vallès. **ACTUEN** 
+
+El primer, en nom i representació del Servei Català de Trànsit, organisme autònom de caràcter administratiu, adscrit al Departament d’Interior de la Generalitat de Catalunya, per autorització de 9 d’octubre de 2018. La segona, en representació de l'Ajuntament de Vilanova del Vallès, de conformitat amb l'article 21.1 _b_ de la Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local, en relació amb l'article 53.1 _a_ del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya. Les dues parts acorden el conveni específic de col·laboració a l’empara del conveni marc de col·laboració. **MANIFESTEN** 
+
+
+**1.** Que el resultat dels estudis d'accidentalitat i comportament de la circulació en les vies urbanes demostra la significativa participació dels excessos de consum de drogues en conductors en la producció d'accidents i, en general, en la conflictivitat del trànsit. 
+
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia autèntica CODI SEGUR DE VERIFICACIÓ 
+
+Doc.original signat per: Yolanda Lorenzo Garcia 10/04/2019, Juli Gendrau i Farguell  15/04/2019 
+
+```
+*0OP90H8SR1LWACJYOKEDN7BMUAXH3NB1*
+```
+
+0OP90H8SR1LWACJYOKEDN7BMUAXH3NB1 
+
+
+Data creació còpia: 16/04/2019 08:23:33 Data caducitat còpia: 16/04/2023 00:00:00 Pàgina 1 de 4
+
+<!-- pàgina 2 -->
+
+**2.** Que tant el Servei Català de Trànsit com l'Ajuntament de Vilanova del Vallès consideren aconsellable vigilar i controlar el nivell de consum de drogues en l'àmbit local amb l'objectiu d'incrementar  els nivells de seguretat viària. 
+
+A la vista d'aquests antecedents, ambdues parts acorden subscriure aquest conveni de col·laboració mitjançant l’assignació, per part del Servei Català de Trànsit, de kits de detecció de substàncies estupefaents, el material de suport i la prova de contrast en el laboratori, si escau, a l'Ajuntament de Vilanova del Vallès. Aquesta col·laboració es subjecta als pactes següents. 
+
+# **PACTES** 
+
+# **1. Objecte** 
+
+L'objecte d'aquest conveni de col·laboració és la vigilància i control de drogues en conductors i conductores que circulen per les travesseres i vies públiques urbanes de Vilanova del Vallès. Per aquest motiu, el Servei Català de Trànsit assigna la quantitat d’1 kit anual de detecció de substàncies estupefaents, el material de suport corresponent i la confirmació de mostra amb saliva al laboratori, si escau, d'acord amb el que s'estableix en el pacte segon. 
+
+# **2. Compromisos del Servei Català de Trànsit** 
+
+Per a l'efectivitat d'aquest conveni de col·laboració, el Servei Català de Trànsit, a través del Servei Territorial de Trànsit de Barcelona, es compromet a: 
+
+- a) Assignar la quantitat d’1 kit anual de detecció de substàncies estupefaents per a la seva utilització per part de la Policia Local d'aquest municipi, d’acord amb les disponibilitats existents. 
+
+- b) Facilitar el material de suport necessari per fer els controls d’estupefaents: el tub per a la recollida de la mostra de saliva, els formularis i els sobres de custòdia. I, si escau, fer-se càrrec de la confirmació de droga d’abús en saliva al laboratori de referència establert pel Servei Català de Trànsit. 
+
+- c) No s’assignaran aquests kits quan no s’obtingui el rendiment adequat en la realització de controls d’estupefaents o es detecti un ús indegut o per a finalitats diferents de les establertes en aquest conveni. 
+
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia autèntica CODI SEGUR DE VERIFICACIÓ 
+
+Doc.original signat per: Yolanda Lorenzo Garcia 10/04/2019, Juli Gendrau i Farguell  15/04/2019 
+
+```
+*0OP90H8SR1LWACJYOKEDN7BMUAXH3NB1*
+```
+
+<!-- pàgina 3 -->
+
+# **3. Compromisos de l'Ajuntament de Vilanova del Vallès** 
+
+L'Ajuntament de Vilanova del Vallès es compromet a: 
+
+- a) Destinar els kits de detecció de substàncies estupefaents per a ús exclusiu de les finalitats que persegueix aquest conveni. 
+
+- b) Fer un ús correcte del material facilitat. 
+
+- c) Fer controls d'estupefaents utilitzant els kits de detecció de substàncies estupefaents. 
+
+- d) Col·laborar en els diversos aspectes de la seguretat viària per als quals sigui requerit pel Servei Català de Trànsit. 
+
+- e) En qualsevol cas, cal utilitzar butlletes de denúncia municipals i aplicar les sancions prefixades per l’Ajuntament. 
+
+# **4. Termini de vigència del conveni** 
+
+Aquest conveni entrarà en vigor el dia de la seva signatura i tindrà una durada de 4 anys. En qualsevol moment abans de la finalització d’aquest, les parts podran acordar unànimement la pròrroga per un període de fins a quatre anys addicionals. 
+
+A més, el present conveni es podrà extingir per alguna de les causes següents: 
+
+- a. Mutu acord de les parts, manifestat per escrit. 
+
+- b. Denúncia d'una de les parts, feta amb dos mesos d'antelació. 
+
+- c. Per decisió judicial declaratòria de la nul·litat del conveni. 
+
+- d. Per incompliment de qualsevol de les parts dels pactes del conveni. En aquest cas, s’estarà al que disposa l’article 51.2.c) de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
+
+- e. Per causes generals establertes en la legislació general. 
+
+# **5. Interpretació i jurisdicció** 
+
+Per a qualsevol qüestió litigiosa derivada de la interpretació o aplicació d’aquest conveni, les parts se sotmeten a la jurisdicció contenciosa administrativa. 
+
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat Original electrònic / Còpia autèntica CODI SEGUR DE VERIFICACIÓ 
+
+Doc.original signat per: Yolanda Lorenzo Garcia 10/04/2019, Juli Gendrau i Farguell  15/04/2019 
+
+```
+*0OP90H8SR1LWACJYOKEDN7BMUAXH3NB1*
+```
+
+<!-- pàgina 4 -->
+
+I, com a prova de conformitat amb el contingut d’aquest conveni, el signen a la data de la signatura electrònica. 
+
+Pel Servei Català de Trànsit Per l’Ajuntament 
+
+Juli Gendrau i Farguell Yolanda Lorenzo i García Director Alcaldessa 
+
+(Per autorització. Resolució de 9 d’octubre de 2018) 
+
+
+Doc.original signat per: Yolanda Lorenzo Garcia 10/04/2019, Juli Gendrau i Farguell  15/04/2019 
+
+Document electrònic garantit amb signatura electrònica. Podeu verificar la integritat d'aquest document a l'adreça web csv.gencat.cat 
+
+Original electrònic / Còpia autèntica CODI SEGUR DE VERIFICACIÓ 
+
+`*0OP90H8SR1LWACJYOKEDN7BMUAXH3NB1*` 0OP90H8SR1LWACJYOKEDN7BMUAXH3NB1
+

@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/alp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 22,
+  "total": 23,
   "amb_text": 5,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 8,
   "pagines": 29,
   "ocr": 0,
-  "pendents": 58
+  "pendents": 57
  },
- "pendents": 58,
+ "pendents": 57,
  "documents": [
   {
    "id": "CP-2026-eacb8b",
@@ -440,6 +440,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/147/202514707081.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/147/202514707081.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2025-11f624",
+   "titol": "1 plaça de Recpecionista - Socorrista per a la piscina municipal. Estiu 2025",
+   "data": "2025-06-26",
+   "url": "http://tauler.seu-e.cat/detall?idEns=1700620002&idEdicte=1700620002_587467",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
