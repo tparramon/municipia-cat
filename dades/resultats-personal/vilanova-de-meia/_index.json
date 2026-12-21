@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vilanovademeia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 23,
-  "amb_text": 15,
+  "total": 25,
+  "amb_text": 17,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 50,
+  "pagines": 52,
   "ocr": 0,
-  "pendents": 15
+  "pendents": 13
  },
- "pendents": 15,
+ "pendents": 13,
  "documents": [
   {
    "id": "RP-2023-831e32",
@@ -464,6 +464,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13316575"
+  },
+  {
+   "id": "RP-2022-37b04c",
+   "titol": "1 plaça d'Administratiu — Oferta pública (BOPL 91)",
+   "data": "2022-05-12",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_91_3623",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_91_3623",
+   "fitxer": "documents/RP-2022-37b04c.md",
+   "pagines": 1,
+   "paraules": 487,
+   "sha256": "abc2320669cc2618",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13316575"
+  },
+  {
+   "id": "RP-2022-8dd8e8",
+   "titol": "2 places de Controlador d'accessos de la piscina municipal — Convocatòria (DOGC 8651)",
+   "data": "2022-04-21",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=925866&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=925866&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-8dd8e8.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "6050ec9ab4acbfac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13205914"
   }
  ]
 }
