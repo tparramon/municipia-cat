@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 178,
-  "amb_text": 20,
+  "total": 180,
+  "amb_text": 22,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 158,
-  "pagines": 28,
+  "pagines": 34,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-2b3af4",
@@ -3409,6 +3409,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/112571"
+  },
+  {
+   "id": "CF-2004-bc1ee5",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 67)",
+   "data": "2004-04-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf&703aaa5be4854d7b67ab96464ab0c08739ceee3afc8eb608b2a9cfa1a0dc514d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_04_20040406_BOPG_20040406_011_013.pdf",
+   "fitxer": "documents/CF-2004-bc1ee5.md",
+   "pagines": 3,
+   "paraules": 1528,
+   "sha256": "49e6520aa8c8980b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/112571"
+  },
+  {
+   "id": "CF-2003-7c643f",
+   "titol": "Calendari i padrons fiscals per a l'any 2003",
+   "data": "2003-04-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf&e8b3b6a56bcfe6aab2a3642c9f5ba27485db0ade2b0e6034fd48cda131beca58",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_04_20030424_BOPG_20030424_056_058.pdf",
+   "fitxer": "documents/CF-2003-7c643f.md",
+   "pagines": 3,
+   "paraules": 1224,
+   "sha256": "7c2369846a476c7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/69389"
   }
  ]
 }
