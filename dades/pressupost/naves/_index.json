@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 60,
-  "amb_text": 52,
+  "total": 63,
+  "amb_text": 55,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 8,
-  "pagines": 66,
+  "pagines": 69,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-fed3d6",
@@ -1167,6 +1167,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2004-7251a1",
+   "titol": "Pressupost i plantilla per a l'any 2004",
+   "data": "2004-01-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/01/20040131/BOPL_20040131_039_039.pdf&2cdb66c911e4da416215d79ea4aaaea447b8fb3e2eb4856f12dd0de8258c2daf",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2004_01_20040131_BOPL_20040131_039_039.pdf",
+   "fitxer": "documents/PR-2004-7251a1.md",
+   "pagines": 1,
+   "paraules": 1173,
+   "sha256": "cfd394c49d4d45cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/103787"
+  },
+  {
+   "id": "PR-2003-603826",
+   "titol": "Pressupost i plantilla per a l'any 2003",
+   "data": "2003-05-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030529/BOPL_20030529_011_011.pdf&80b188c6056858e08e76dffc930681067cc456ec11851bb3c4d102e627db11dd",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_05_20030529_BOPL_20030529_011_011.pdf",
+   "fitxer": "documents/PR-2003-603826.md",
+   "pagines": 1,
+   "paraules": 995,
+   "sha256": "6ab7f20c8da3fa01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71399"
+  },
+  {
+   "id": "PR-2002-fb5f35",
+   "titol": "Pressupost i plantilla per a l'any 2002",
+   "data": "2002-01-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/01/20020117/BOPL_20020117_024_024.pdf&2b74c8c3ca582bb10fe343ddfef335d48a33373fe20f35ca66ddb3ca587b78b6",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2002_01_20020117_BOPL_20020117_024_024.pdf",
+   "fitxer": "documents/PR-2002-fb5f35.md",
+   "pagines": 1,
+   "paraules": 1010,
+   "sha256": "2f529a0915987f68",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/25897"
   }
  ]
 }
