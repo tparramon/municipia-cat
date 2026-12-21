@@ -302,7 +302,8 @@
      "IVTM",
      "ICIO",
      "TX-RESIDUS",
-     "TX-URBANISME"
+     "TX-URBANISME",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -320,6 +321,9 @@
      ],
      "TX-URBANISME": [
       "20"
+     ],
+     "TX-EQUIPAMENTS": [
+      "31"
      ]
     },
     "exercici": 2026,
@@ -356,7 +360,8 @@
      "IVTM",
      "ICIO",
      "TX-RESIDUS",
-     "TX-URBANISME"
+     "TX-URBANISME",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -377,6 +382,9 @@
      ],
      "TX-URBANISME": [
       "20"
+     ],
+     "TX-EQUIPAMENTS": [
+      "31"
      ]
     },
     "exercici": 2026,

@@ -519,6 +519,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20575227",
    "classificacio": {
     "codis": [
+     "TX-CLAVEGUERAM",
      "TX-SUBMINISTRAMENTS",
      "TX-EQUIPAMENTS"
     ],
@@ -527,10 +528,7 @@
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "8"
-     ],
-     "TX-EQUIPAMENTS": [
+     "TX-CLAVEGUERAM": [
       "8"
      ]
     },

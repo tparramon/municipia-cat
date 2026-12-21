@@ -129,6 +129,7 @@
    "classificacio": {
     "codis": [
      "IBI",
+     "ICIO",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-AIGUA",
@@ -141,6 +142,9 @@
     "numeros": {
      "IBI": [
       "1"
+     ],
+     "ICIO": [
+      "3"
      ],
      "TX-RESIDUS": [
       "11"
@@ -275,14 +279,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18332784",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-PARADES"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "TX-GENERAL": [
+     "TX-PARADES": [
       "13"
      ]
     },
@@ -316,14 +320,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18332784",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-PARADES"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
-     "TX-GENERAL": [
+     "TX-PARADES": [
       "13"
      ]
     },
@@ -392,6 +396,7 @@
     "codis": [
      "IBI",
      "IVTM",
+     "ICIO",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-AIGUA",
@@ -407,6 +412,9 @@
      ],
      "IVTM": [
       "2"
+     ],
+     "ICIO": [
+      "3"
      ],
      "TX-RESIDUS": [
       "11"
@@ -527,14 +535,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20488457",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-PARADES"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "TX-GENERAL": [
+     "TX-PARADES": [
       "13"
      ]
     },
@@ -603,14 +611,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20488457",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-PARADES"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
-     "TX-GENERAL": [
+     "TX-PARADES": [
       "13"
      ]
     },
@@ -680,6 +688,7 @@
     "codis": [
      "IBI",
      "IVTM",
+     "ICIO",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-AIGUA",
@@ -695,6 +704,9 @@
      ],
      "IVTM": [
       "2"
+     ],
+     "ICIO": [
+      "3"
      ],
      "TX-RESIDUS": [
       "11"
