@@ -128,6 +128,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20508391",
    "classificacio": {
     "codis": [
+     "IVTM",
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
@@ -135,6 +136,9 @@
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
+     "IVTM": [
+      "2"
+     ],
      "TX-RESIDUS": [
       "1"
      ]

@@ -14920,11 +14920,18 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c68555.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "base"
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "23"
+     ]
+    }
    }
   },
   {

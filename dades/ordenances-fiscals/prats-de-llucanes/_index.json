@@ -75,9 +75,9 @@
      "TX-EQUIPAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -769,9 +769,9 @@
      "TX-EQUIPAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [

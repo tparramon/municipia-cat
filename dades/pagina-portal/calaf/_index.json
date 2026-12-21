@@ -7657,6 +7657,11 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "37"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -7688,7 +7693,8 @@
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL",
-     "TX-ENSENYAMENT"
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -7700,6 +7706,9 @@
      ],
      "TX-ENSENYAMENT": [
       "22"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "37"
      ]
     },
     "exercici": 2026,

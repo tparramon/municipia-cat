@@ -3731,6 +3731,7 @@
      "TX-URBANISME",
      "TX-TAULES",
      "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS"
     ],
     "metode": "regla-cos",
@@ -3738,12 +3739,18 @@
     "confianca": 0.85,
     "contingut": "base",
     "numeros": {
+     "IVTM": [
+      "19"
+     ],
      "TX-RESIDUS": [
       "6",
       "36"
      ],
      "TX-CLAVEGUERAM": [
       "5"
+     ],
+     "TX-AIGUA": [
+      "11"
      ],
      "TX-CEMENTIRI": [
       "4"
@@ -3753,6 +3760,21 @@
      ],
      "TX-URBANISME": [
       "2"
+     ],
+     "TX-TAULES": [
+      "38"
+     ],
+     "TX-PUBLICITAT": [
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "10",
+      "23",
+      "34",
+      "41"
      ]
     },
     "detall": "Text integre ordenances"

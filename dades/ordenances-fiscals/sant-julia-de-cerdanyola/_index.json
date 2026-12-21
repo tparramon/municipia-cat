@@ -61,9 +61,9 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "TX-AIGUA": [
@@ -277,9 +277,9 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
      "TX-EQUIPAMENTS": [

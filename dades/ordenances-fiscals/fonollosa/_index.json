@@ -1078,15 +1078,14 @@
    "codi_oficina": "083",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "TX-OVP-GENERAL": [
+     "TX-SUBMINISTRAMENTS": [
       "7"
      ]
     },

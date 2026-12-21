@@ -119,6 +119,7 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
+     "OGGIR",
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
@@ -126,6 +127,9 @@
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
+     "OGGIR": [
+      "1"
+     ],
      "TX-RESIDUS": [
       "7"
      ]
@@ -160,6 +164,7 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
+     "OGGIR",
      "TX-RESIDUS"
     ],
     "metode": "regla-titol",
@@ -167,6 +172,9 @@
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
+     "OGGIR": [
+      "1"
+     ],
      "TX-RESIDUS": [
       "7"
      ]
