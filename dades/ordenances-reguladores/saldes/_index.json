@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 39,
+  "total": 40,
   "amb_text": 29,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 9,
+  "errors": 10,
   "pagines": 102,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-7fb944",
@@ -763,6 +763,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980910/BOPB_19980910_016_016.pdf&6d825354f382fd161c578e5198af2994dcc9d55b79ffd4cc2e258f02df39246f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-1998-3d8406",
+   "titol": "Plecs de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions — Aprovació inicial de modificació (BOPB 107)",
+   "data": "1998-05-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/05/19980505/BOPB_19980505_052_052.pdf&2ccd7b1adbcf783eea438a5f5fa95f05f3dd0da4b6dd8ff04ffbd31d74f5bd3a",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/05/19980505/BOPB_19980505_052_052.pdf&2ccd7b1adbcf783eea438a5f5fa95f05f3dd0da4b6dd8ff04ffbd31d74f5bd3a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
