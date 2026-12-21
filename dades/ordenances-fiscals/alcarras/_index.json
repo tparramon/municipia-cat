@@ -354,6 +354,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20974047",
    "classificacio": {
     "codis": [
+     "TX-SUBMINISTRAMENTS",
      "PP-ESCOLA-BRESSOL",
      "PP-ESPORTS",
      "PP-ACTIVITATS"
@@ -363,6 +364,9 @@
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "13"
+     ],
      "PP-ESCOLA-BRESSOL": [
       "5",
       "19"
@@ -442,6 +446,8 @@
      "TX-AIGUA",
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
      "TX-ENSENYAMENT",
      "TX-ANIMALS",
      "PP-ESCOLA-BRESSOL",
@@ -458,6 +464,12 @@
      ],
      "TX-CEMENTIRI": [
       "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "13"
+     ],
+     "TX-GRUA": [
+      "12"
      ],
      "PP-ESCOLA-BRESSOL": [
       "2",

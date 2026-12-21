@@ -120,11 +120,18 @@
    "motor": "3",
    "fitxa": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -601,6 +608,8 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
+     "TX-GRUA",
+     "TX-CASAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
@@ -608,6 +617,12 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-CASAMENTS": [
+      "20"
+     ],
      "TX-SERVEIS-SOCIALS": [
       "23"
      ]
@@ -712,6 +727,8 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
+     "TX-GRUA",
+     "TX-CASAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
@@ -719,6 +736,12 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-CASAMENTS": [
+      "20"
+     ],
      "TX-SERVEIS-SOCIALS": [
       "23"
      ]

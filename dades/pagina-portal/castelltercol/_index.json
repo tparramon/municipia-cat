@@ -6474,8 +6474,10 @@
      "TX-RESIDUS",
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
      "TX-GUALS",
      "TX-TAULES",
+     "TX-OVP-MATERIALS",
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
@@ -6514,11 +6516,17 @@
      "TX-DOCUMENTS": [
       "11"
      ],
+     "TX-ACTIVITATS": [
+      "7"
+     ],
      "TX-GUALS": [
       "14"
      ],
      "TX-TAULES": [
       "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "24"
      ],
      "TX-PARADES": [
       "16"

@@ -1523,6 +1523,7 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4317f.md",
    "classificacio": {
     "codis": [
+     "ICIO",
      "TX-ESTACIONAMENT"
     ],
     "metode": "regla-numero",
@@ -1530,6 +1531,9 @@
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
+     "ICIO": [
+      "3"
+     ],
      "TX-ESTACIONAMENT": [
       "34"
      ]

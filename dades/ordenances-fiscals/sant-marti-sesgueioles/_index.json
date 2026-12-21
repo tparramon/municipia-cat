@@ -66,9 +66,9 @@
      "TX-GUALS",
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -87,7 +87,6 @@
       "12"
      ],
      "TX-EQUIPAMENTS": [
-      "12",
       "23"
      ]
     },
@@ -142,7 +141,6 @@
       "12"
      ],
      "TX-EQUIPAMENTS": [
-      "12",
       "23"
      ]
     },
@@ -262,9 +260,9 @@
      "TX-RESIDUS",
      "TX-ESPORTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IIVTNU": [
@@ -358,9 +356,9 @@
     "codis": [
      "TX-ESPORTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
      "TX-ESPORTS": [
@@ -398,9 +396,9 @@
     "codis": [
      "TX-ESPORTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "TX-ESPORTS": [
@@ -442,9 +440,9 @@
      "TX-RESIDUS",
      "TX-ESPORTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -764,9 +762,6 @@
     "contingut": "base",
     "numeros": {
      "TX-GUALS": [
-      "12"
-     ],
-     "TX-EQUIPAMENTS": [
       "12"
      ]
     },
