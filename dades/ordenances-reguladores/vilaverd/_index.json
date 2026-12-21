@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 44,
+  "total": 45,
   "amb_text": 35,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 7,
+  "errors": 8,
   "pagines": 100,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-d92879",
@@ -858,6 +858,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/10/20061028/BOPT_20061028_064_064.pdf&8cdb622fa7655fb6218ad7b740679a72bd71d3c9724519e88eea138f365f12bd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2005-7859bc",
+   "titol": "Normes reguladores del funcionament del Registre municipal de parelles de fet",
+   "data": "2005-10-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051010/BOPT_20051010_031_032.pdf&02922dae7c9673e2708eba0316949214038de0159c060eba9dca4588d18a9c16",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051010/BOPT_20051010_031_032.pdf&02922dae7c9673e2708eba0316949214038de0159c060eba9dca4588d18a9c16 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

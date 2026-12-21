@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/puigpelat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 10,
+  "total": 22,
+  "amb_text": 13,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 54,
+  "pagines": 96,
   "ocr": 0,
-  "pendents": 92
+  "pendents": 50
  },
- "pendents": 92,
+ "pendents": 50,
  "documents": [
   {
    "id": "CP-2026-80a63a",
@@ -388,6 +388,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2026-bcea74",
+   "titol": "Borsa de treball de places de Dinamitzador social — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-01-19",
+   "url": "https://www.dipta.cat/bopt/web/anunci/355405",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/355405",
+   "fitxer": "documents/CP-2026-bcea74.md",
+   "pagines": 14,
+   "paraules": 5825,
+   "sha256": "a4336919a3114939",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20936562"
+  },
+  {
+   "id": "CP-2025-596b48",
+   "titol": "Borsa de treball de places de Peó de brigada — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2025-12-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353401",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353401",
+   "fitxer": "documents/CP-2025-596b48.md",
+   "pagines": 13,
+   "paraules": 5306,
+   "sha256": "abb4b179bf67be42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20704716"
+  },
+  {
+   "id": "CP-2025-e5515f",
+   "titol": "Borsa de treball de places d'Educador de la Llar d'infants — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2025-12-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353402",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353402",
+   "fitxer": "documents/CP-2025-e5515f.md",
+   "pagines": 15,
+   "paraules": 5931,
+   "sha256": "272648a4d74cd511",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20704696"
   }
  ]
 }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 63,
-  "amb_text": 33,
+  "total": 65,
+  "amb_text": 35,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 27,
-  "pagines": 417,
+  "pagines": 419,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-6b5cce",
@@ -1222,6 +1222,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/47580"
+  },
+  {
+   "id": "OR-2002-e97254",
+   "titol": "Ordenança municipal reguladora de camins i vies rurals — Aprovació inicial (DOGC 3761)",
+   "data": "2002-11-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021114/DOGC_20021114_085_085.pdf&e9ba5fa6224dec15e893bd7beb40d2214f86795993622136ef12cb062456ff6d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_11_20021114_DOGC_20021114_085_085.pdf",
+   "fitxer": "documents/OR-2002-e97254.md",
+   "pagines": 1,
+   "paraules": 1248,
+   "sha256": "aedd9e2cf04b71ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/47580"
+  },
+  {
+   "id": "OR-2002-b6ae6b",
+   "titol": "Ordenança municipal reguladora de camins i vies rurals — Aprovació inicial (BOPG 215)",
+   "data": "2002-11-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021111/BOPG_20021111_044_044.pdf&84f60c8d04a575780b8cbbc9aecd5cca690d8e10d808ce2c7fdf15171512faef",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_11_20021111_BOPG_20021111_044_044.pdf",
+   "fitxer": "documents/OR-2002-b6ae6b.md",
+   "pagines": 1,
+   "paraules": 1013,
+   "sha256": "98d18047cce4cd7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/47580"
   }

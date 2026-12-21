@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/aldover/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 30,
+  "total": 33,
   "amb_text": 30,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 3,
   "pagines": 107,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-5d678a",
@@ -597,6 +597,63 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/157600"
+  },
+  {
+   "id": "OR-2005-19c7ee",
+   "titol": "Ordenança de la gestió dels residus de la construcció",
+   "data": "2005-07-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/07/20050718/BOPT_20050718_004_006.pdf&56574b43604f9713666c8643201aad152939f407774559a79964ea8098862c15",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/07/20050718/BOPT_20050718_004_006.pdf&56574b43604f9713666c8643201aad152939f407774559a79964ea8098862c15 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2005-1e1553",
+   "titol": "Creació del Registre municipal d'entitats i associacions",
+   "data": "2005-07-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/07/20050718/BOPT_20050718_006_007.pdf&0189073b12ce61f908fb0fca7f4ce6fd0476647e1880ffbb173735cb3184bf96",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/07/20050718/BOPT_20050718_006_007.pdf&0189073b12ce61f908fb0fca7f4ce6fd0476647e1880ffbb173735cb3184bf96 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2005-da1483",
+   "titol": "Ordenança municipal reguladora de l'aplicació de fems, purins, fangs de depuració i oliasses — Aprovació inicial (BOPT 107)",
+   "data": "2005-05-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050510/BOPT_20050510_018_018.pdf&7998c8d8619f3847959bbb51255edc53b9fa92a96fdc4698ca1016618eba46b2",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050510/BOPT_20050510_018_018.pdf&7998c8d8619f3847959bbb51255edc53b9fa92a96fdc4698ca1016618eba46b2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/maspujols/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
-  "amb_text": 5,
-  "sense_document": 9,
+  "total": 16,
+  "amb_text": 6,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 48,
+  "pagines": 67,
   "ocr": 0,
-  "pendents": 38
+  "pendents": 33
  },
- "pendents": 38,
+ "pendents": 33,
  "documents": [
   {
    "id": "CP-2026-9f51ff",
@@ -293,6 +293,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20073477"
+  },
+  {
+   "id": "CP-2025-a13063",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2025-09-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350382",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350382",
+   "fitxer": "documents/CP-2025-a13063.md",
+   "pagines": 19,
+   "paraules": 8699,
+   "sha256": "75d04ce00c3b000d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20073477"
+  },
+  {
+   "id": "CP-2025-cea79b",
+   "titol": "Borsa de treball de places de Peó de serveis múltiples",
+   "data": "2025-02-28",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4308100000&idEdicte=551935",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

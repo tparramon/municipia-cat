@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/gimenellsielpladelafont/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 10,
+  "total": 22,
+  "amb_text": 13,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 49,
+  "pagines": 65,
   "ocr": 0,
-  "pendents": 11
+  "pendents": 8
  },
- "pendents": 11,
+ "pendents": 8,
  "documents": [
   {
    "id": "RP-2025-723853",
@@ -388,6 +388,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13914592"
+  },
+  {
+   "id": "RP-2022-c90d60",
+   "titol": "1 plaça de Secretari Interventor — Bases específiques. Convocatòria (BOPL 173)",
+   "data": "2022-09-08",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_173_7313",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_173_7313",
+   "fitxer": "documents/RP-2022-c90d60.md",
+   "pagines": 13,
+   "paraules": 6723,
+   "sha256": "0a7ca3f12a8176dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13914592"
+  },
+  {
+   "id": "RP-2022-a141b2",
+   "titol": "2 places d'Auxiliar administratiu — Oferta pública (DOGC 8679)",
+   "data": "2022-05-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929949&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929949&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-a141b2.md",
+   "pagines": 2,
+   "paraules": 538,
+   "sha256": "a7d7d2c4cfe4a826",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13628120"
+  },
+  {
+   "id": "RP-2022-582cef",
+   "titol": "2 places d'Auxiliar administratiu — Oferta pública (BOPL 103)",
+   "data": "2022-05-30",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4275",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_103_4275",
+   "fitxer": "documents/RP-2022-582cef.md",
+   "pagines": 1,
+   "paraules": 485,
+   "sha256": "482510c489e50fb7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13628120"
   }
  ]
 }

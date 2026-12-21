@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 159,
-  "amb_text": 20,
+  "total": 160,
+  "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 139,
-  "pagines": 21,
+  "pagines": 22,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-bd3c0d",
@@ -3040,6 +3040,25 @@
    "pagines": 1,
    "paraules": 636,
    "sha256": "1023b4382bff8a2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/69903"
+  },
+  {
+   "id": "PR-2003-37bf16",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPG 44)",
+   "data": "2003-03-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030305/BOPG_20030305_053_053.pdf&08a02f08db9585971d48563b6b5f659358c5b9f1e77f2a7eb96ef6a26ab3bfaa",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_03_20030305_BOPG_20030305_053_053.pdf",
+   "fitxer": "documents/PR-2003-37bf16.md",
+   "pagines": 1,
+   "paraules": 742,
+   "sha256": "0269490dc07882b7",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

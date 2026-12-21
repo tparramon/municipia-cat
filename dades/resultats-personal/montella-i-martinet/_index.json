@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/montellaimartinet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
-  "amb_text": 5,
+  "total": 16,
+  "amb_text": 7,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 66,
+  "pagines": 68,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-dc9bec",
@@ -291,6 +291,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13582998"
+  },
+  {
+   "id": "RP-2022-319a6f",
+   "titol": "1 plaça d'Auxiliar administratiu — Anunci de referència (DOGC 8679)",
+   "data": "2022-05-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930108&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930108&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-319a6f.md",
+   "pagines": 1,
+   "paraules": 115,
+   "sha256": "6b4684551b4fe58a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13582998"
+  },
+  {
+   "id": "RP-2022-28204d",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPL 102)",
+   "data": "2022-05-27",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_102_4319",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_102_4319",
+   "fitxer": "documents/RP-2022-28204d.md",
+   "pagines": 1,
+   "paraules": 535,
+   "sha256": "7cf530905d44ff1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13582998"
   }

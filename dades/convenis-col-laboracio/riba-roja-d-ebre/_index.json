@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/riba-rojadebre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 14,
+  "total": 16,
   "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 11,
   "errors": 0,
-  "pagines": 101,
+  "pagines": 115,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-c3ea64",
@@ -291,6 +291,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-ac5a4c",
+   "titol": "Conveni de col·laboració interadministrativa entre l'Ajuntament de Riba-roja d'Ebre i el Consell Comarcal de la Ribera d'Ebre, pel qual es regulen determinats aspectes del programa ENFEINA'T 2017.",
+   "data": "2018-11-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2184/2018_11_2184_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2184/2018_11_2184_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "f35818665ea363d9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-d2480d",
+   "titol": "Conveni de col·laboració interadministrativa entre l'Ajuntament de Riba-roja d'Ebre i el Consell Comarcal de la Ribera d'Ebre, pel qual es regulen determinats aspectes relatius al Programa Treball i Formació 2017.",
+   "data": "2018-05-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0714/2018_11_0714_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0714/2018_11_0714_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 3430,
+   "sha256": "54ff4365b989c0aa",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": null
   }
