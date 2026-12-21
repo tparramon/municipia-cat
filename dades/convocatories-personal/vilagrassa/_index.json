@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 29,
-  "amb_text": 20,
+  "total": 30,
+  "amb_text": 21,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 119,
+  "pagines": 120,
   "ocr": 0,
-  "pendents": 24
+  "pendents": 23
  },
- "pendents": 24,
+ "pendents": 23,
  "documents": [
   {
    "id": "CP-2026-246d4a",
@@ -578,6 +578,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19764363"
+  },
+  {
+   "id": "CP-2025-28881f",
+   "titol": "1 plaça d'Auxiliar Administratiu dels Serveis Centrals i Territorials SCT",
+   "data": "2025-02-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/31/20253101152.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/31/20253101152.pdf",
+   "fitxer": "documents/CP-2025-28881f.md",
+   "pagines": 1,
+   "paraules": 259,
+   "sha256": "0dc593192bddf748",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18562557"
   }
  ]
 }

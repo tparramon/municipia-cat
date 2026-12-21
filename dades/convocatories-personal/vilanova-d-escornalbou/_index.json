@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 30,
-  "amb_text": 21,
+  "total": 31,
+  "amb_text": 22,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 113,
+  "pagines": 118,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-ce4263",
@@ -595,6 +595,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6257816"
+  },
+  {
+   "id": "CP-2015-4288ce",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació d'Ajuntament de Vilanova d'Escornalbou i Colldejou — Bases específiques. Convocatòria (BOPT 299)",
+   "data": "2015-12-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151229&anyp=2015&num=11950&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151229&anyp=2015&num=11950&v=i",
+   "fitxer": "documents/CP-2015-4288ce.md",
+   "pagines": 5,
+   "paraules": 3419,
+   "sha256": "d0db0c9a277aa669",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6257816"
   }

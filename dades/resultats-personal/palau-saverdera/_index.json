@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 40,
-  "amb_text": 19,
+  "total": 42,
+  "amb_text": 20,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 13,
-  "pagines": 52,
+  "errors": 14,
+  "pagines": 56,
   "ocr": 0,
-  "pendents": 18
+  "pendents": 16
  },
- "pendents": 18,
+ "pendents": 16,
  "documents": [
   {
    "id": "RP-2026-29e649",
@@ -732,6 +732,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/13339160"
   },
   {
+   "id": "RP-2023-65773e",
+   "titol": "4 places de Netejador — Resolució de la convocatòria — Plaça 4/2022 (TA 0)",
+   "data": "2023-04-25",
+   "url": "https://www.palau-saverdera.cat/wp-content/uploads/2023/04/ACTA-TRIBUNAL-CONVO-4_2022.pdf",
+   "pdf": "https://www.palau-saverdera.cat/wp-content/uploads/2023/04/ACTA-TRIBUNAL-CONVO-4_2022.pdf",
+   "fitxer": "documents/RP-2023-65773e.md",
+   "pagines": 4,
+   "paraules": 1511,
+   "sha256": "006733c7780ce75a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
    "id": "RP-2023-3d52f0",
    "titol": "4 places de Netejador — Resolució de la convocatòria — Plaça 3/2022 (TA 0)",
    "data": "2023-04-25",
@@ -787,6 +806,25 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "RP-2023-c42f58",
+   "titol": "4 places de Netejador — Llista d'admesos i exclosos. Tribunal. Data de la prova — Data de la prova de català (BOPG 52)",
+   "data": "2023-03-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/52/20235202031.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/52/20235202031.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/52/20235202031.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 56,
-  "amb_text": 49,
+  "total": 58,
+  "amb_text": 51,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 4,
-  "pagines": 267,
+  "pagines": 272,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-575bb2",
@@ -1091,6 +1091,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/60708"
+  },
+  {
+   "id": "OR-2002-fac69a",
+   "titol": "Ordenança municipal de tinença d'animals — Aprovació inicial (BOPT 171)",
+   "data": "2002-07-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020724/BOPT_20020724_013_013.pdf&5e3827a4bbd57f56f1f37ea89cfa82063ef367481e14ea2eb3963e4513045ad2",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_07_20020724_BOPT_20020724_013_013.pdf",
+   "fitxer": "documents/OR-2002-fac69a.md",
+   "pagines": 1,
+   "paraules": 957,
+   "sha256": "6cafeb4b0a71762c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/53467"
+  },
+  {
+   "id": "OR-2002-8574ef",
+   "titol": "Ordenança municipal de camins i vies rurals",
+   "data": "2002-01-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/01/20020105/BOPT_20020105_007_010.pdf&ea1ec680a628f1536d5b4e647303ea879530edb21523daaf73150ae5d36589a1",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_01_20020105_BOPT_20020105_007_010.pdf",
+   "fitxer": "documents/OR-2002-8574ef.md",
+   "pagines": 4,
+   "paraules": 4114,
+   "sha256": "ea06235d3b46bc4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22791"
   }
  ]
 }
