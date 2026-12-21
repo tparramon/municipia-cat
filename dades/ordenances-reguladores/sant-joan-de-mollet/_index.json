@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-20",
  "resum": {
-  "total": 50,
+  "total": 52,
   "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 38,
+  "errors": 40,
   "pagines": 18,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 1
  },
- "pendents": 3,
+ "pendents": 1,
  "documents": [
   {
    "id": "OR-2026-3ac49c",
@@ -960,6 +960,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2009-da1079",
+   "titol": "Ordenança municipal reguladora de l'aplicacio de fems, purins i fangs de depuradora — Aprovació inicial (DOGC 5332)",
+   "data": "2009-03-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090305/09057069.pdf&e8015abd4357023235ef6ae84db7bfa1ffa08560a8ce01bbcc1e163cf41d5258",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090305/09057069.pdf&e8015abd4357023235ef6ae84db7bfa1ffa08560a8ce01bbcc1e163cf41d5258 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2009-5b6a97",
    "titol": "Ordenança municipal reguladora de l'aplicacio de fems, purins i fangs de depuradora — Aprovació inicial (BOPG 44)",
    "data": "2009-03-05",
@@ -972,6 +991,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090305/BOPG_20090305_158_158.pdf&33a67112a15d2cb6adeddc7f28e4f629b46969f8d4d46d840dc033e1e4123767 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2008-751370",
+   "titol": "Pla de protecció civil — Aprovació inicial (BOPG 118)",
+   "data": "2008-06-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf&eccc8ff9cdf3c5aac99b96a14b484689813a75ba5f8c542e574a2ca293099e9c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf&eccc8ff9cdf3c5aac99b96a14b484689813a75ba5f8c542e574a2ca293099e9c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
