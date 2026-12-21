@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/castellnoudeseana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 29,
+  "total": 32,
   "amb_text": 27,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 0,
+  "errors": 3,
   "pagines": 169,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-e99cdf",
@@ -578,6 +578,63 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/162190"
+  },
+  {
+   "id": "OR-2006-3609bb",
+   "titol": "Mapa de capacitat acústica — Aprovació inicial (BOPL 70)",
+   "data": "2006-05-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/05/20060523/BOPL_20060523_045_045.pdf&2a435b9c0e690b79064e19a94f8ac01af39968339a4b9abe0ec1de0d193a5805",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/05/20060523/BOPL_20060523_045_045.pdf&2a435b9c0e690b79064e19a94f8ac01af39968339a4b9abe0ec1de0d193a5805 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2005-0882db",
+   "titol": "Ordenança reguladora de les activitats ramaderes i de la gestió de fems i purins — Aprovació inicial (BOPL 90)",
+   "data": "2005-07-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050705/BOPL_20050705_035_035.pdf&b852b8c4a73b39ba3e88402d6aa8c26f9eb0e606ee3dfe9614b407cc140439b1",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050705/BOPL_20050705_035_035.pdf&b852b8c4a73b39ba3e88402d6aa8c26f9eb0e606ee3dfe9614b407cc140439b1 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2002-ce6358",
+   "titol": "Ordenança municipal reguladora de tinença d'animals",
+   "data": "2002-10-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_052_055.pdf&e4689f159ce2b3f495125375287d2a344be247531f9538efa20c0eeef5f02bd8",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_052_055.pdf&e4689f159ce2b3f495125375287d2a344be247531f9538efa20c0eeef5f02bd8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

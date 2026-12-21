@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/miravet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 13,
-  "sense_document": 7,
+  "total": 23,
+  "amb_text": 15,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 92,
+  "pagines": 99,
   "ocr": 0,
-  "pendents": 27
+  "pendents": 24
  },
- "pendents": 27,
+ "pendents": 24,
  "documents": [
   {
    "id": "CP-2026-fda156",
@@ -407,6 +407,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2024-5e5367",
+   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
+   "data": "2024-11-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=533403&idens=4308460009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-9cae34",
+   "titol": "1 plaça de Peó - Brigada d'obres i serveis",
+   "data": "2024-10-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241021&anyp=2024&num=09312&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241021&anyp=2024&num=09312&v=i",
+   "fitxer": "documents/CP-2024-9cae34.md",
+   "pagines": 3,
+   "paraules": 1432,
+   "sha256": "d29d67bc8087ce53",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12723863"
+  },
+  {
+   "id": "CP-2024-3c1fcd",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova — Prova de català (BOPT 0)",
+   "data": "2024-10-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241021&anyp=2024&num=09315&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241021&anyp=2024&num=09315&v=i",
+   "fitxer": "documents/CP-2024-3c1fcd.md",
+   "pagines": 4,
+   "paraules": 1522,
+   "sha256": "f009cdc4b6019975",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12723860"
   }
  ]
 }
