@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vilanovadescornalbou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 23,
-  "amb_text": 16,
-  "sense_document": 7,
+  "total": 26,
+  "amb_text": 18,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 106,
+  "pagines": 110,
   "ocr": 0,
-  "pendents": 6
+  "pendents": 5
  },
- "pendents": 6,
+ "pendents": 5,
  "documents": [
   {
    "id": "CP-2025-ce4263",
@@ -447,6 +447,44 @@
    "fitxa": "https://cido.diba.cat/oposicions/13382423"
   },
   {
+   "id": "CP-2022-a0f872",
+   "titol": "1 plaça de Director de llar d'infants — Oferta pública (BOPT 0)",
+   "data": "2022-05-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220520&anyp=2022&num=04000&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220520&anyp=2022&num=04000&v=i",
+   "fitxer": "documents/CP-2022-a0f872.md",
+   "pagines": 2,
+   "paraules": 393,
+   "sha256": "7463813d90bb2009",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13382423"
+  },
+  {
+   "id": "CP-2022-10ca71",
+   "titol": "1 plaça de Monitor extraescolar — Oferta pública (DOGC 8671)",
+   "data": "2022-05-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928354&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928354&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-10ca71.md",
+   "pagines": 2,
+   "paraules": 401,
+   "sha256": "d54ff3d9e63f9647",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13382550"
+  },
+  {
    "id": "CP-2022-c50318",
    "titol": "1 plaça de Director de llar d'infants — Oferta pública (DOGC 8671)",
    "data": "2022-05-19",
@@ -464,6 +502,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13382423"
+  },
+  {
+   "id": "CP-2021-7b764b",
+   "titol": "1 plaça de Monitor pel casal d'estiu 2021",
+   "data": "2021-05-26",
+   "url": "http://www.vescornalbou.altanet.org/pl49/id319/actualitat/noticies/oferta%2Dde%2Dfeina.htm",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
