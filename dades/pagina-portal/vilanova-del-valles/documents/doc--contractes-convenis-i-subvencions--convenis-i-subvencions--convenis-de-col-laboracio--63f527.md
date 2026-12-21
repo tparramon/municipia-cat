@@ -1,0 +1,240 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--63f527"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08902"
+titol: "Conveni de col.laboració entre l'Ajuntament de Vilanova del Vallès i Granollers escena, SL (Teatre Auditori de Granollers) per impulsar el projecte Cantània 2018."
+url: "https://seu-e.cat/documents/1110898/8085392/16Juny2018_Cant%C3%A0nia_TeatreAuditoriGranollers.pdf/5943e5ed-a21c-4b88-bd0b-2a278a803f58"
+data: "2018"
+pdf: "https://seu-e.cat/documents/1110898/8085392/16Juny2018_Cant%C3%A0nia_TeatreAuditoriGranollers.pdf/5943e5ed-a21c-4b88-bd0b-2a278a803f58"
+pagines: 3
+paraules: 1228
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+RMB - Tom 34541 - Foli 52 - Full B 250056
+
+TeatreAuditorideGranollers
+
+—
+
+em)
+
+A Vilanova del Vallès, dia 19 de juny de 2018
+
+REUNITS
+
+D'una part el senyor Carles Ribell i Toledano en qualitat de Gerent i representant legal de
+GRANOLLERS ESCENA, SL, empresa pública de l'Ajuntament de Granollers i gestora del
+TEATRE AUDITORI DE GRANOLLERS, amb CIF núm. B-62722442 i domicili social al carrer
+Torras i Bages núm. 50
+
+D'una altra part el Il.ima. senyora Yolanda Lorenzo i Garcia, en qualitat de Alcaldessa de
+l'Ajuntament de Vilanova del Vallès amb CIF núm. E0831000E i domicili social a Plaça de
+l'Ajuntament, 1
+
+MANIFESTEN
+
+I. Que des de l'any 2001 l'Ajuntament de Granollers i l'Associació Cultural de
+Granollers van decidir impulsar el projecte Cantània de l'Auditori de Barcelona a
+Granollers amb una clara voluntat d'obrir-lo al conjunt dels nens i nenes de totes
+les escoles de la comarca. i
+
+II. Que des de l'any 2002, coincidint amb la inauguració del Teatre Auditori de
+Granollers, el projecte Cantània té lloc a la Sala Gran del mateix Teatre Auditori
+en 16 funcions que apleguen la participació de més de 90 escoles i 4.000 nens i
+nenes dels 31 municipis participants de la comarca del Vallès Oriental.
+
+III. Que el projecte musical i educatiu Cantània implica a mestres i alumnes amb
+l'objectiu de contribuir en la formació permanent dels especialistes de música i
+millorar l'educació musical dels alumnes que hi participen, mitjançant una
+vivència en directe i compartida amb nois i noies de diverses escoles del Vallès
+Oriental.
+
+IV. Que des de l'any 2017 i conjuntament amb el Consell Comarcal del Vallès
+Oriental, s'ha decidit buscar la implicació dels diferents municipis de les escoles i
+alumnes participants per contribuir en el finançament i cost per alumne que té el
+projecte.
+
+V. Que amb aquesta nova etapa es pretén
+
+1. Buscar el cofinançament del projecte per poder seguir donant continuitat al projecte
+Cantània amb més de 15 anys de funcionament.
+
+2. Implicar el conjunt dels municipis de la comarca en el suport a la formació musical
+que duen a terme les escoles de la comarca.
+
+3. Promoure projectes de cooperació territorial d'àmbit comarcal en el sector cultural i
+educatiu.
+
+VI. Que Granollers Escena, S.L., empresa municipal, responsable de la gestió del
+Teatre Auditori, actua d'òrgan gestor del projecte, tant pel que fa a la
+contractació d'artistes i serveis necessaris per dur a terme el projecte, com de
+facilitar l'ús de les instal-lacions del Teatre Auditori de Granollers durant els
+primers 15 dies de juny.
+
+VII. Que l'Associació Cultural de Granollers actua de coordinadora i interlocutora amb
+les escoles per organitzar tant la formació com les corresponents actuacions.
+
+C/ Torras i Bages, 50 - 08401 Granollers - Tel. 93 840 51 20 - Fax 93 840 51 22 - bustiaEteatreauditori.granollers.org - veyvvv.teatreauditoridegranollers.org
+
+<!-- pàgina 2 -->
+
+/
+
+Granollers Escena, SL - CIF B-62722442 - IRMB - Tom 24541 - Foli 52 - Full B 250056
+
+TeatreAuditorideGranollers
+
+—
+
+a)
+
+VIII. Que el pressupost del projecte està estimat per a l'any 2018 en 100.868,48 €, el
+finançament del qual es farà a través de:
+
+a. La venda d'entrades en un 6590
+b. L'aportació extraordinària de l'Ajuntament de Granollers a través de
+Granollers Escena, S.L. amb un 596
+c. La cerca d'empreses patrocinadores en un 590
+d. Les quotes dels diferents municipis participants 2524
+IX. Que l'Ajuntament de Granollers a través de Granollers Escena, S.L. assumeix el
+
+risc de la producció davant de qualsevol dèficit que es pogués produir.
+
+X. Que per a l'any 2018 està prevista la participació de 100 escoles dels 32
+municipis de la comarca que es detallen a continuació:
+
+Aiguafreda
+
+Bigues i Riells
+
+Caldes de Montbui
+Canovelles
+
+Cànoves i Samalús
+Cardedeu
+
+Granollers
+
+Gualba
+
+L'Ametlla del Vallès
+
+La Garriga
+
+La Llagosta
+
+La Roca del Vallès
+
+Les Franqueses del Vallès
+Lliçà d'Amunt
+
+Lliçà de Vall
+
+Llinars del Vallès
+Martorelles
+
+Mollet del Vallès
+Montmeló
+
+Montornès de Vallès
+Parets del Vallès
+
+Sant Antoni de Vilamajor
+Sant Celoni
+
+Sant Feliu de Codines
+Sant Fost de Campsentelles
+Sant Pere de Vilamajor
+Santa Eulàlia de Ronçana
+Santa Maria de Palautordera
+Sant Esteve de Palautordera
+Vallgorguina
+
+Vallromanes
+
+Vilanova del Vallès
+
+XI. Que la relació de municipis citats anteriorment veuen l'oportunitat i manifesten la
+necessitat de col-laborar entre ells amb l'objectiu de poder seguir duent a terme
+el projecte Cantània i facilitar la participació dels nens i nenes de tota la comarca
+del Vallès Oriental.
+
+XII. Que ambdues parts es reconeixen amb capacitat per a fer-ho i
+
+C/ Torras i Bages, 50 - 08401 Granollers - Tel. 93 840 51 20 - Fax 93 840 51 22 - bustiaGteatreauditori.granollers.org - vrvvvv.teatreauditoridegranollers.org
+
+<!-- pàgina 3 -->
+
+Granollers Escena, SL - CIF B-62722442 - IRMB - Tom 34541 - Fol 52 - Full B 250056
+
+TeatreAuditoride Granollers
+
+—
+
+————
+
+i)
+
+ACORDEN
+
+PRIMER. L' Ajuntament de Vilanova del Vallès participa com a col-laborador en el
+projecte Cantània 2018 que porta per nom "Partícules" i que tindrà lloc en el Teatre
+Auditori de Granollers entre els dies 1 i 10 de juny del 2018
+
+SEGON. L'Ajuntament de Vilanova del Vallès reconeix la organització tècnica i
+
+administrativa de la Cantània 2018 a GRANOLLERS ESCENA,S.L. empresa pública
+municipal de Granollers.
+
+TERCER. L'Ajuntament de Vilanova del Vallès aportar una subvenció a Granollers
+Escena, S.L. per a la organització de la Cantània 2087 consistent en aproximadament
+5,28 € per alumne participant.
+
+Ajuntament de Vilanova del Vallès: 102 alumnes participants
+Import de la Subvenció: 538,66 €
+
+L'esmentada subvenció es farà efectiva a Granollers Escena, S.L,. al número de c/c
+en el termini màxim de 30 d'abril de 2018.
+
+QUART.- Seran obligacions de GRANOLLERS ESCENA, SL
+
+I. Assumir el total del pressupost de despeses del projecte Cantània 2018 i garantir-
+ne la corresponent liquiditat.
+
+II. Gestionar les diferents fonts de finançament com ara la venda d'entrades, els
+patrocinis i les Quotes de cada municipi participant.
+
+III. Administrar i gestionar la producció de la Cantània 2018, contractar a tots els
+artistes i professionals, així com desenvolupar administrativament les accions
+necessàries organitzativament.
+
+IV. Elaborar i presentar una memòria i una liquidació dels comptes de l'edició
+d'enguany abans de finals d'any a tots els Ajuntaments participants.
+
+V. Fer constar el suport de l'Ajuntament de Vilanova del Vallès en la difusió i
+presentació dels concerts.
+
+VI. Proporcionar dues invitacions a l'Ajuntament de Vilanova del Vallès de cadascun
+dels concerts en què hi participi alguna escola del seu municipi.
+
+CINQUÈ. La durada d'aquest conveni s'estableix des de la signatura del mateix i fins a la
+liquidació final de la Cantània 2018 i com a màxim el 31 de desembre de 2018.
+
+SISÈ. Seran competents per conèixer de les questions litigioses que puguin sorgir de la
+interpretació i compliment del present contracte els Jutjats i Tribunals de Granollers.
+
+I en prova de conformitat amb el contingut d'aquest document, les parts signen aquest
+acord per triplicat en la data i lloc esmentats a l' encapçalament.
+
+PER GRANOLLE ESCENA,SL PER L' AJUNTAMENT DE Vilan
+Vallès
+
+Signat: Carles Ribell Toledano Signat: Yolanda Lorenzo i Garcia
+
+C/ Torras i Bages, 50 - 08401 Granollers - Tel. 93 840 51 20 - Fax 93 840 51 22 - bustiaGteatreauditori.granollers.org - vvvvvv.teatreauditoridegranollers.org
+

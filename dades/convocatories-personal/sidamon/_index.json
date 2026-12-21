@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/sidamon/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 25,
+  "total": 26,
   "amb_text": 12,
-  "sense_document": 8,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 4,
   "pagines": 88,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 2
  },
- "pendents": 3,
+ "pendents": 2,
  "documents": [
   {
    "id": "CP-2025-d394a1",
@@ -489,6 +489,25 @@
    "titol": "1 plaça de Secretari interventor",
    "data": "2016-08-22",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=79635&idens=2520560009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2016-b18f97",
+   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos (TA 0)",
+   "data": "2016-08-16",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=79383&idens=2520560009",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

@@ -1,0 +1,77 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f72d70"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43012"
+titol: "Ordre del dia 30/07/2018"
+url: "https://seu-e.cat/documents/2264907/7843570/OD+PLE+20180730/60c7efbc-1e71-4018-9590-ceeeb3f55d30"
+data: "2018-07-30"
+pdf: "https://seu-e.cat/documents/2264907/7843570/OD+PLE+20180730/60c7efbc-1e71-4018-9590-ceeeb3f55d30"
+pagines: 1
+paraules: 286
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+(24/07/2018 lALCALDE
+
+PERE GOMES MIQUEL
+
+Signatura 1 de 1
+
+Ajuntament
+d'Altafulla
+
+ANUNCI
+
+SESSIÓ ORDINÀRIA A CELEBRAR PEL PLE DE L'AJUNTAMENT D'ALTAFULLA EL DIA 30
+DE JULIOL DE 2018, A LES 20,00 HORES DE LA TARDA, A LA SALA DE SESSIONS DE
+L'AJUNTAMENT.
+
+ORDRE DEL DIA
+PRIMER. - APROVACIÓ, SI S'ESCAU, DE L'ACTA CORRESPONENT A LA SESSIÓ
+EXTRAORDINARIA, DE DATA 25 DE JUNY DE 2018, CELEBRADA PEL PLE DE L'AJUNTAMENT
+D'ALTAFULLA.
+
+SEGON.- DONAR COMPTE DELS DECRETS DE L'ALCALDIA-PRESIDÈNCIA SOBRE DELEGACIÓ
+DE FUNCIONS.
+
+TERCER.- DONAR COMPTE DELS 0DECRETS DE L'ALCALDIA-PRESIDÈNCIA — SOBRE
+CONTRACTACIÓ DE PERSONAL.
+
+QUART.- APROVACIÓ, SI S'ESCAU, DE LA CREACIÓ DEL PREU PÚBLIC DEL CENTRE OBERT
+D'ESTIU.
+
+CINQUÈ.- APROVACIÓ, SI S'ESCAU, DE L'ESTABLIMENT I ORDENACIÓ DEL PREU PUBLIC DEL
+FESTIVAL INTERNACIONAL DE MUSICA D'ALTAFULLA.
+
+SISÈ.- RESOLUCIÓ DE LES AL-LEGACIONS PRESENTADES I APROVACIÓ, SI S'ESCAU, AMB
+CARACTER DEFINITIU DEL PROJECTE DEL GIMNAS DE LA PORTALADA.
+
+SETÈ.- APROVACIÓ, SI S'ESCAU, DE LA MOCIÓ EN SUPORT DE LES REIVINDICACIONS
+LABORALS DEL COMITE D'EMPRESA DE LA XARXA SANTA TECLA.
+
+VUITÈ.- APROVACIÓ, SI S'ESCAU, DE LA MOCIÓ RELATIVA A LA DEFENSA DEL SISTEMA
+PÚBLIC DE PENSIONS 1 EL REFÚS DEL PRODUCTE EUROPEU DE PENSIONS PÚBLIQUES.
+
+NOVÈ.- INFORMES DE PRESIDÈNCIA.
+DESÈ.- PRECS I PREGUNTES.
+
+L'ALCALDE
+
+Altafulla, a la data de la signatura electrònica
+
+Plaça del Pou, 1 - 483893 Altafulla J T. 977 65 00 08 j NIF P-4301200-D J vvevvv.altafulla.cat
+
+Para descargar una copia de este documento consulte la siguiente pàgina vveb
+
+Codi Segur de Validació
+
+af73dad5183d43Caa82a80298fC2e27df001
+
+Uri de validació
+
+https://registre.altafulla. caVABSIS/IDI/ARX/IDIARXABSAVVeb/A S P/verificadorfirma. asp
+

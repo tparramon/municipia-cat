@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/llanars/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 145,
+  "pagines": 156,
   "ocr": 0,
-  "pendents": 27
+  "pendents": 26
  },
- "pendents": 27,
+ "pendents": 26,
  "documents": [
   {
    "id": "CVL-2024-29fd8f",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-3d92a8",
+   "titol": "Conveni d'encàrrec de gestió entre el Consell Comarcal del Ripollès i l'Ajuntament de Llanars per a la licitació conjunta del servei d'assistència i manteniment informàtics, suport en el desplegament de l'administració electrònica i dels serveis del Consorci AOC",
+   "data": "2020-12-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2447/2020_11_2447_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2447/2020_11_2447_0.pdf",
+   "fitxer": "documents/CVL-2020-3d92a8.md",
+   "pagines": 11,
+   "paraules": 3974,
+   "sha256": "23b193ec5c88e89b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
    "motor": "3",
    "fitxa": null
   }
