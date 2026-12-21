@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 22,
+  "total": 24,
   "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 152,
+  "pagines": 163,
   "ocr": 2,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-105c59",
@@ -443,6 +443,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-e8ae24",
+   "titol": "Conveni entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament de Ventalló, per a l'elaboració del Document Únic de Protecció Civil Municipal (DUPROCIM).",
+   "data": "2016-11-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0124/2016_11_0124_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0124/2016_11_0124_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "3216a0c4969f0c16",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2010-9b8e68",
+   "titol": "Conveni entre l'Ajuntament de Ventalló i Sorea per portar a terme la inversió referent a la construcció d'un dipòsit de 600 m3 i instal·lació de la canonada d'impulsió i de distribució de Ventalló",
+   "data": "2010-01-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2010/2010_11_0004/2010_11_0004_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2010/2010_11_0004/2010_11_0004_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "56cf8f1a5424cbea",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

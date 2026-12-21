@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 603,
+  "pagines": 608,
   "ocr": 1,
-  "pendents": 93
+  "pendents": 92
  },
- "pendents": 93,
+ "pendents": 92,
  "documents": [
   {
    "id": "AP-2026-ee0c9c",
@@ -405,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2020-09159f",
+   "titol": "Acta del Ple ordinària del 19 de novembre de 2020",
+   "data": "2020-11-19",
+   "url": "https://media.seu-e.cat/acteca/1714980001/2020/0dba3b0f-4473-45e3-9be5-478d50d4957a/ACTA%2019%20NOVEMBRE%202020.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714980001/2020/0dba3b0f-4473-45e3-9be5-478d50d4957a/ACTA%2019%20NOVEMBRE%202020.pdf",
+   "fitxer": "documents/AP-2020-09159f.md",
+   "pagines": 5,
+   "paraules": 1791,
+   "sha256": "907ad6ddb422353b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }

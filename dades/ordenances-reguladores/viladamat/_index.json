@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 49,
-  "amb_text": 5,
+  "total": 52,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 44,
-  "pagines": 154,
+  "pagines": 159,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-026c9c",
@@ -958,6 +958,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2005-93739d",
+   "titol": "Catàleg de masies i cases rurals del municipi",
+   "data": "2005-03-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_095_095.pdf&fe851f60752532e9ced9c9269f17d704963fb240c14a5c0f4f2834154460f58e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050330_BOPG_20050330_095_095.pdf",
+   "fitxer": "documents/OR-2005-93739d.md",
+   "pagines": 1,
+   "paraules": 1115,
+   "sha256": "5fa0f5f144950856",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/153990"
+  },
+  {
+   "id": "OR-2004-6c948a",
+   "titol": "Ordenança municipal per a la gestió dels residus de la construcció",
+   "data": "2004-08-12",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040812/BOPG_20040812_043_045.pdf&60c747166a50c2a4640c13578db0e99c99f3f67dc50370244143a8741a7de464",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_08_20040812_BOPG_20040812_043_045.pdf",
+   "fitxer": "documents/OR-2004-6c948a.md",
+   "pagines": 3,
+   "paraules": 3235,
+   "sha256": "1a6aed4218717d6e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/113930"
+  },
+  {
+   "id": "OR-2004-a47478",
+   "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (BOPG 112)",
+   "data": "2004-06-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040610/BOPG_20040610_061_061.pdf&e8e8e726d2d245233ed4a2c17a9f9f3d93e2e29140b9760750a13ddb9f2e878f",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_06_20040610_BOPG_20040610_061_061.pdf",
+   "fitxer": "documents/OR-2004-a47478.md",
+   "pagines": 1,
+   "paraules": 1036,
+   "sha256": "dc0c80c8a0ede324",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/113930"
   }
  ]
 }

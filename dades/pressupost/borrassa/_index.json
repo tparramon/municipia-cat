@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 176,
-  "amb_text": 10,
+  "total": 179,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 166,
-  "pagines": 11,
+  "pagines": 14,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-32d634",
@@ -3371,6 +3371,63 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/48551"
+  },
+  {
+   "id": "PR-2002-fdc8ce",
+   "titol": "Pressupost i plantilla per a l'any 2002",
+   "data": "2002-10-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/10/20021023/BOPG_20021023_043_043.pdf&7203ffd350c813e7e0c1a611582b238f1538075fc49e261b7ed78eb9a114b480",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_10_20021023_BOPG_20021023_043_043.pdf",
+   "fitxer": "documents/PR-2002-fdc8ce.md",
+   "pagines": 1,
+   "paraules": 419,
+   "sha256": "c9c4f2b387a50f31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/46235"
+  },
+  {
+   "id": "PR-2002-a9c59b",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació pressupostària — 3/02 (BOPG 201)",
+   "data": "2002-10-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/10/20021018/BOPG_20021018_040_040.pdf&209f85f4bd5c0a01e50c0b539eaf3f3458a2f0d151eb69c33841d898a3b15e71",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_10_20021018_BOPG_20021018_040_040.pdf",
+   "fitxer": "documents/PR-2002-a9c59b.md",
+   "pagines": 1,
+   "paraules": 825,
+   "sha256": "8e866842b736dd87",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/46235"
+  },
+  {
+   "id": "PR-2002-2cc989",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPG 32)",
+   "data": "2002-02-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/02/20020214/BOPG_20020214_022_022.pdf&f64f4c36a035f6dde79298f3f86427c3487cbe5c5502a90011c9768f5211f538",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_02_20020214_BOPG_20020214_022_022.pdf",
+   "fitxer": "documents/PR-2002-2cc989.md",
+   "pagines": 1,
+   "paraules": 788,
+   "sha256": "32b6241a265265f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/46235"
   }
  ]
 }
