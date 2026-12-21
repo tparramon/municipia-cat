@@ -1,19 +1,27 @@
 name: Cua · migració de D1
 
-# Aplica a la base de dades de la cua (`municipia-cua`, D1) els fitxers
-# `cua/migracio-*.sql` del repositori d'eines `municipia-cat-ops`.
+# Aplica una sentència SQL a la base de dades de la cua (`municipia-cua`, D1).
 #
-# Per què viu aquí i no a `municipia-cat-ops`: el testimoni de Cloudflare
-# (`CLOUDFLARE_API_TOKEN`) només és en aquest repositori, i les migracions de la
-# cua s'han de poder aplicar des de qualsevol lloc sense tenir `wrangler`
-# instal·lat ni les credencials a la màquina.
+# Per què viu aquí i no a `municipia-cat-ops` (on viuen `cua/schema.sql` i
+# `cua/migracio-*.sql`): el testimoni de Cloudflare només és en aquest
+# repositori, i així una migració es pot aplicar des de qualsevol lloc sense
+# `wrangler` instal·lat ni credencials a la màquina.
 #
-# Quan cal: cada cop que `municipia-cat-ops` afegeix un `cua/migracio-*.sql`.
-# Els fitxers són idempotents (`create index if not exists`), així que tornar-lo
-# a llançar no fa res dolent. Es llança a mà des d'Actions → Run workflow.
+# El SQL canònic és el d'`municipia-cat-ops`. Aquí només s'hi enganxa el que cal
+# aplicar; les sentències han de ser idempotents (`if not exists`) perquè
+# tornar-les a llançar no faci res dolent.
+#
+# Ús: Actions → Run workflow, amb el SQL al camp `sql` (per defecte, l'índex
+# `tasca_clau_idx` del 20 de desembre, que va evitar que cada reclamació
+# escanegés la taula sencera i esgotés el límit gratuït de files llegides).
 
 on:
   workflow_dispatch:
+    inputs:
+      sql:
+        description: 'SQL a aplicar (idempotent)'
+        required: true
+        default: "create index if not exists tasca_clau_idx on tasca (clau, estat)"
 
 permissions:
   contents: read
@@ -21,38 +29,36 @@ permissions:
 jobs:
   migra:
     runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
-      - name: Repositori d'eines (privat)
-        uses: actions/checkout@v4
-        with:
-          repository: tparramon/municipia-cat-ops
-          token: ${{ secrets.MUNICIPIA_TOKEN }}
-          path: ops
-
       - uses: actions/setup-node@v4
         with:
           node-version: 22
 
-      - name: Aplica les migracions
-        working-directory: ops
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # La configuració és la de `cua/wrangler.toml` de `municipia-cat-ops`.
+      # Es copia aquí perquè el repositori d'eines és privat i no es pot
+      # clonar des d'aquest workflow.
+      - name: Configuració de wrangler
         run: |
-          set -euo pipefail
-          shopt -s nullglob
-          for fitxer in cua/migracio-*.sql; do
-            echo "== $fitxer"
-            npx --yes wrangler@4 d1 execute municipia-cua \
-              --remote --yes --config cua/wrangler.toml --file "$fitxer"
-          done
+          cat > wrangler.toml <<'EOF'
+          name = "municipia-cua"
+          compatibility_date = "2025-12-01"
+          account_id = "891f3bf75696c506924999c25d55650f"
 
-      - name: Comprova els índexs
-        working-directory: ops
+          [[d1_databases]]
+          binding = "DB"
+          database_name = "municipia-cua"
+          database_id = "7c4dab46-0cc9-4597-a776-001795a53c42"
+          EOF
+
+      - name: Aplica el SQL
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SQL: ${{ inputs.sql }}
+        run: npx --yes wrangler@4 d1 execute municipia-cua --remote --yes --command "$SQL"
+
+      - name: Índexs de la taula de la cua
         run: |
-          npx --yes wrangler@4 d1 execute municipia-cua --remote --yes \
-            --config cua/wrangler.toml \
+          npx --yes wrangler@4 d1 execute municipia-cua --remote --yes --json \
             --command "select name from sqlite_master where type = 'index' and tbl_name = 'tasca' order by name"
