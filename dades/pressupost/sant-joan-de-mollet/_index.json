@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 173,
-  "amb_text": 21,
+  "total": 174,
+  "amb_text": 22,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 152,
-  "pagines": 24,
+  "pagines": 25,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-2c0d86",
@@ -3312,6 +3312,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/49529"
+  },
+  {
+   "id": "PR-2002-bcbacf",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPG 69)",
+   "data": "2002-04-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/04/20020410/BOPG_20020410_070_070.pdf&ce9dd9d55bb2a5a0be857c6162d19e95f06b1eaeafa1337b7c460f62de48b7d2",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_04_20020410_BOPG_20020410_070_070.pdf",
+   "fitxer": "documents/PR-2002-bcbacf.md",
+   "pagines": 1,
+   "paraules": 829,
+   "sha256": "99a431af1e6e0232",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/49529"
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 12,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 68,
+  "pagines": 83,
   "ocr": 0,
-  "pendents": 52
+  "pendents": 51
  },
- "pendents": 52,
+ "pendents": 51,
  "documents": [
   {
    "id": "CP-2026-80a63a",
@@ -407,6 +407,25 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20936562"
+  },
+  {
+   "id": "CP-2025-e5515f",
+   "titol": "Borsa de treball de places d'Educador de la Llar d'infants — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2025-12-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353402",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353402",
+   "fitxer": "documents/CP-2025-e5515f.md",
+   "pagines": 15,
+   "paraules": 5931,
+   "sha256": "272648a4d74cd511",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20704696"
   }
  ]
 }

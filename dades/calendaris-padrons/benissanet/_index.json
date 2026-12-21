@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 40,
-  "amb_text": 40,
+  "total": 43,
+  "amb_text": 43,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 861,
+  "pagines": 897,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -787,6 +787,63 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/72515"
+  },
+  {
+   "id": "CF-2003-716c07",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 69)",
+   "data": "2003-03-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf&cedc211ce234d1b26a3ed1ba8af997c9912b66d01ae7868a8f4864c2bb334ed9",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_03_20030324_BOPT_20030324_003_020.pdf",
+   "fitxer": "documents/CF-2003-716c07.md",
+   "pagines": 18,
+   "paraules": 19218,
+   "sha256": "95f6ea3a3ea6cbe2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/72515"
+  },
+  {
+   "id": "CF-2002-1dce0f",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2002-10-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021031/BOPT_20021031_009_010.pdf&20f95135a18e6a44b754f4db66022a836c34051dd06fb0bd2885789bcec3a0e7",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_10_20021031_BOPT_20021031_009_010.pdf",
+   "fitxer": "documents/CF-2002-1dce0f.md",
+   "pagines": 2,
+   "paraules": 1797,
+   "sha256": "96ff717ee0ac4555",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/46676"
+  },
+  {
+   "id": "CF-2002-79f25c",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 62)",
+   "data": "2002-03-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf&5cd3b191e99367847d48c3cd67dc4ed6049daff1dd737ccc20e7e8e4eef01bba",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_03_20020314_BOPT_20020314_002_017.pdf",
+   "fitxer": "documents/CF-2002-79f25c.md",
+   "pagines": 16,
+   "paraules": 17159,
+   "sha256": "00c01ee5b1ae6399",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/46676"
   }
  ]
 }
