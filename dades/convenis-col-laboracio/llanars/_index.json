@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 156,
+  "pagines": 164,
   "ocr": 0,
-  "pendents": 26
+  "pendents": 25
  },
- "pendents": 26,
+ "pendents": 25,
  "documents": [
   {
    "id": "CVL-2024-29fd8f",
@@ -405,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2020-c01753",
+   "titol": "Addenda al Conveni de col·laboració entre el Consell Comarcal del Ripollès i l'Ajuntament de Llanars pel cofinançament i l'execució del Projecte Pla per a la promoció del turisme de natura al Ripollès, l'experiència dels Pirineus més autèntics (PO FEDER de Catalunya 2014-2020, eixos prioritaris 4 i 6), respecte a la part comuna (acció de desenvolupament de l'estratègia de gestió de la destinació turística).",
+   "data": "2020-10-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1086/2020_11_1086_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1086/2020_11_1086_0.pdf",
+   "fitxer": "documents/CVL-2020-c01753.md",
+   "pagines": 8,
+   "paraules": 3549,
+   "sha256": "efe1a863a4eb4ec6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }

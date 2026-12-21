@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/aguilardesegarra/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
+  "total": 21,
   "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 8,
-  "pagines": 101,
+  "pagines": 109,
   "ocr": 0,
-  "pendents": 19
+  "pendents": 18
  },
- "pendents": 19,
+ "pendents": 18,
  "documents": [
   {
    "id": "CVL-2025-c74eeb",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2021-613a8e",
+   "titol": "Conveni marc de cooperació i delegació entre el Consell Comarcal del Bages i l'Ajuntament d'Aguilar de Segarra per a la prestació d'un servei comarcal d'assistència i suport en matèria de protecció civil.",
+   "data": "2021-07-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1929/2021_11_1929_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1929/2021_11_1929_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "7916c31f40e80888",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   },

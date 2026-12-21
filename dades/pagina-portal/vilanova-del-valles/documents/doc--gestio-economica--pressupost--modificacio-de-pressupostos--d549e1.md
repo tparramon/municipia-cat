@@ -1,0 +1,36 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d549e1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08902"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 8/24 (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3664317"
+data: "2024-08-05"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3664317"
+fitxa: "https://cido.diba.cat/normativa_local/17160155"
+pagines: 1
+paraules: 238
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+## **ANUNCI D’APROVACIÓ INICIAL DE LA MODIFICACIÓ DE PRESSUPOST 08/2024, MODALITAT DE CRÈDIT EXTRAORDINARI** 
+
+El Ple d'aquesta entitat, en sessió ordinària celebrada el dia 31 de juliol de 2024, va acordar l'aprovació inicial de l'expedient de crèdit extraordinari número 08/2024 finançat amb anul·lacions o baixes de crèdits d'altres aplicacions. 
+
+Aprovat inicialment l'expedient de crèdit extraordinari finançat amb càrrec a anul·lacions de crèdits d'altres aplicacions, per Acord del Ple de data 31 de juliol de 2024, en compliment del que es disposa en l'article 169.1 per remissió del 177.2 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març, se sotmet a informació pública pel termini de quinze dies _,_ a comptar des de l'endemà al de publicació del present anuncio en aquest _Butlletí Oficial de la Província_ . 
+
+Durant aquest termini podrà ser examinat per qualsevol persona interessada en les dependències municipals perquè es formulin les al·legacions que s'estimin pertinents. Així mateix, estarà a la disposició de les persones interessades a la seu electrònica d'aquesta entitat _[http://vilanovadelvalles.eadministracio.cat]._ 
+
+Si transcorregut aquest termini no s'haguessin presentat al·legacions, es considerarà aprovat definitivament aquest Acord. 
+
+Xavier Fernández Rey 
+
+Alcalde en funcions 
+
+Vilanova del Vallès, 2 d’agost de 2024
+

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 52,
-  "amb_text": 13,
+  "total": 56,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 37,
-  "pagines": 175,
+  "pagines": 182,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-4fcefc",
@@ -998,6 +998,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2006-5112d3",
+   "titol": "Ordenança municipal reguladora del servei de taxi",
+   "data": "2006-02-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060223/BOPG_20060223_060_063.pdf&e4cd1ac2ac9a242355a7308ff5e045d7ace6d35cb1d311dee01dae230a67ba98",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2006_02_20060223_BOPG_20060223_060_063.pdf",
+   "fitxer": "documents/OR-2006-5112d3.md",
+   "pagines": 4,
+   "paraules": 4457,
+   "sha256": "cb1aa7a7fa44b106",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/163970"
+  },
+  {
    "id": "OR-2005-02e02b",
    "titol": "Pla de protecció civil — Aprovació inicial — Incendis forestals (BOPG 213)",
    "data": "2005-11-08",
@@ -1015,6 +1034,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2005-c2ec5f",
+   "titol": "Ordenança municipal reguladora del servei de taxi — Aprovació inicial (BOPG 142)",
+   "data": "2005-07-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050727/BOPG_20050727_046_046.pdf&0509c9a406a484cf6d8dd6760b5da26656b4db5278a6d18bbb56b60d60dd9eed",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_07_20050727_BOPG_20050727_046_046.pdf",
+   "fitxer": "documents/OR-2005-c2ec5f.md",
+   "pagines": 1,
+   "paraules": 1003,
+   "sha256": "76bd01b52de40113",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/163970"
+  },
+  {
+   "id": "OR-2005-9ca8c5",
+   "titol": "Pla especial urbanístic d'identificació i regulació de masies i cases rurals",
+   "data": "2005-03-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050311/BOPG_20050311_058_058.pdf&a41b0223fc395ae4b88dcfa55674ccfcc1ee4691b86f4cff887d93aac5ed6806",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050311_BOPG_20050311_058_058.pdf",
+   "fitxer": "documents/OR-2005-9ca8c5.md",
+   "pagines": 1,
+   "paraules": 750,
+   "sha256": "fd162a969eba29e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/152767"
+  },
+  {
+   "id": "OR-2004-7d15ee",
+   "titol": "Reglament per a la promoció de l'habitatge",
+   "data": "2004-09-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/09/20040913/BOPG_20040913_028_028.pdf&27dd06e6a14b5006b3802a90bd81af10c024670dd9128e06bf6be36023183d91",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_09_20040913_BOPG_20040913_028_028.pdf",
+   "fitxer": "documents/OR-2004-7d15ee.md",
+   "pagines": 1,
+   "paraules": 958,
+   "sha256": "68be148a05a44c20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/118819"
   }
  ]
 }

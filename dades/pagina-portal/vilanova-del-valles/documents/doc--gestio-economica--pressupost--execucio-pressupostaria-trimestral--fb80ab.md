@@ -1,0 +1,63 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--fb80ab"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08902"
+titol: "pdf"
+url: "https://seu-e.cat/documents/1110898/20105233/4t25.pdf/9777e0e5-2669-48f7-bb95-5898451914e2"
+pdf: "https://seu-e.cat/documents/1110898/20105233/4t25.pdf/9777e0e5-2669-48f7-bb95-5898451914e2"
+pagines: 1
+paraules: 630
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció06/08/2026 5:47:44PM_ 
+
+**Ajuntament de Vilanova del Vallès** 
+
+_1_ 
+
+2025 
+
+PRESSUPOST D´INGRESSOS 
+
+_Pàg._ 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS||Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES||3.228.000,00||3.228.000,00|3.092.908,48|2.937.586,75|26.744,14|2.910.842,61|182.065,87|-135.091,52|
+|2|IMPOSTOS INDIRECTES||700.000,00||700.000,00|173.939,06|133.324,09|9.331,10|123.992,99|49.946,07|-526.060,94|
+|3|TAXES, PREUS PÚBLICS I ALTRES|INGRESSOS|4.678.470,00||4.678.470,00|1.463.982,46|1.250.954,31|7.767,43|1.243.186,88|220.795,58|-3.214.487,54|
+|4|TRANSFERÈNCIES CORRENTS||3.234.971,04|250.018,34|3.484.989,38|3.054.692,23|3.036.452,49|33.063,36|3.003.389,13|51.303,10|-430.297,15|
+|5|INGRESSOS PATRIMONIALS||260.617,66||260.617,66|23.264,43|14.507,95||14.507,95|8.756,48|-237.353,23|
+|6|ALIENACIÓ D´INVERSIONS||145.000,00||145.000,00||||||-145.000,00|
+|7|TRANSFERÈNCIES DE CAPITAL||838.521,30|1.388.005,26|2.226.526,56|729.640,57|729.640,57||729.640,57||-1.496.885,99|
+|8|ACTIUS FINANCERS|||199.909,59|199.909,59||||||-199.909,59|
+|9|PASSIUS FINANCERS||382.000,00||382.000,00|382.000,00|382.000,00||382.000,00|||
+|||Suma total ingressos|13.467.580,00|1.837.933,19|15.305.513,19|8.920.427,23|8.484.466,16|76.906,03|8.407.560,13|512.867,10|-6.385.085,96|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2025 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL|3.880.681,15|271.125,82|4.151.806,97|4.151.125,21|4.154.703,28|3.943,07|4.150.760,21|365,00|681,76|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS|3.601.076,41|501.968,78|4.103.045,19|3.507.205,33|2.986.054,80|902,57|2.985.152,23|522.053,10|595.839,86|
+|3|DESPESES FINANCERES|151.870,83||151.870,83|127.153,63|127.255,65|180,00|127.075,65|77,98|24.717,20|
+|4|TRANSFERÈNCIES CORRENTS|829.998,93|-358.336,94|471.661,99|443.572,78|438.691,34|3,84|438.687,50|4.885,28|28.089,21|
+|5|FONDO DE CONTINGENCIA Y OTROS<br>IMPREVISTOS|97.017,03|-97.017,03||||||||
+|6|INVERSIONS REALS|4.381.300,00|1.511.330,83|5.892.630,83|1.574.196,84|269.379,51||269.379,51|1.304.817,33|4.318.433,99|
+|7|TRANSFERÈNCIES DE CAPITAL|2.767,12||2.767,12|2.767,12|2.767,12||2.767,12|||
+|9|PASSIUS FINANCERS|522.868,53|8.861,73|531.730,26|530.807,65|530.807,65||530.807,65||922,61|
+||**Suma total despeses**|13.467.580,00|1.837.933,19|15.305.513,19|10.336.828,56|8.509.659,35|5.029,48|8.504.629,87|1.832.198,69|4.968.684,63|
+||**Diferència. . .**||||-1.416.401,33|-25.193,19|71.876,55|-97.069,74|-1.319.331,59|-1.416.401,33|
+

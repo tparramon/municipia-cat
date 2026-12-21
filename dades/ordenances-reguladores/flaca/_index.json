@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 70,
+  "total": 71,
   "amb_text": 14,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 55,
+  "errors": 56,
   "pagines": 24,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-9f1a6e",
@@ -1352,6 +1352,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/12/20011219/BOPG_20011219_028_028.pdf&0528bf9910af38221b73beeb8fb0e1d24568ee0d4dabc4dc7463b47708a88dfc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2001-131145",
+   "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obres, de consultoria i assistència, de serveis i de subministraments",
+   "data": "2001-05-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/05/20010524/BOPG_20010524_019_019.pdf&9f07b550a161611a842c105c90cc8ae4ae8d5edda42e524b94efb1e796cc7568",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/05/20010524/BOPG_20010524_019_019.pdf&9f07b550a161611a842c105c90cc8ae4ae8d5edda42e524b94efb1e796cc7568 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

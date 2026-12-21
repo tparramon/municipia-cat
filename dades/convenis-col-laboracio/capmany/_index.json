@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
+  "total": 21,
   "amb_text": 14,
   "sense_document": 0,
   "sense_text": 1,
-  "pendent_ocr": 5,
+  "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 163,
+  "pagines": 167,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-e91707",
@@ -402,6 +402,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-a02a4b",
+   "titol": "Conveni entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament de Capmany, per a l'elaboració del Document Únic de Protecció Civil Municipal (DUPROCIM)",
+   "data": "2016-06-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0140/2016_11_0140_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0140/2016_11_0140_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "99690fb0435cb626",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
