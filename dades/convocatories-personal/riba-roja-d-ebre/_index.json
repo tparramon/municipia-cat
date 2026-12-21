@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/riba-rojadebre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 13,
-  "amb_text": 3,
+  "total": 16,
+  "amb_text": 6,
   "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 61,
+  "pagines": 129,
   "ocr": 0,
-  "pendents": 64
+  "pendents": 28
  },
- "pendents": 64,
+ "pendents": 28,
  "documents": [
   {
    "id": "CP-2026-e57ad4",
@@ -274,6 +274,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2024-0fb6f3",
+   "titol": "3 places d'Oficial de Brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova — Data prova català / Plaça 02.020.101 (BOPT 0)",
+   "data": "2024-11-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241119&anyp=2024&num=10570&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241119&anyp=2024&num=10570&v=i",
+   "fitxer": "documents/CP-2024-0fb6f3.md",
+   "pagines": 4,
+   "paraules": 1381,
+   "sha256": "dffce2eecc95ac99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13898393"
+  },
+  {
+   "id": "CP-2024-15d08c",
+   "titol": "2 places de Socorrista — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2024-11-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241119&anyp=2024&num=10571&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241119&anyp=2024&num=10571&v=i",
+   "fitxer": "documents/CP-2024-15d08c.md",
+   "pagines": 4,
+   "paraules": 1393,
+   "sha256": "d548e64a1d2d72e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13898400"
+  },
+  {
+   "id": "CP-2024-e2b297",
+   "titol": "2 places d'Encarregat Brigada d'Obres i Serveis — Modificació (BOPT 0)",
+   "data": "2024-11-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09949&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241105&anyp=2024&num=09949&v=i",
+   "fitxer": "documents/CP-2024-e2b297.md",
+   "pagines": 60,
+   "paraules": 24923,
+   "sha256": "44a0da99fbb794a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 60,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13898382"
   }
  ]
 }

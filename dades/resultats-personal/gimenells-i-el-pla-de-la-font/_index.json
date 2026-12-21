@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/gimenellsielpladelafont/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 11,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 49,
+  "pagines": 62,
   "ocr": 0,
-  "pendents": 11
+  "pendents": 10
  },
- "pendents": 11,
+ "pendents": 10,
  "documents": [
   {
    "id": "RP-2025-723853",
@@ -386,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13914592"
+  },
+  {
+   "id": "RP-2022-c90d60",
+   "titol": "1 plaça de Secretari Interventor — Bases específiques. Convocatòria (BOPL 173)",
+   "data": "2022-09-08",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_173_7313",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_173_7313",
+   "fitxer": "documents/RP-2022-c90d60.md",
+   "pagines": 13,
+   "paraules": 6723,
+   "sha256": "0a7ca3f12a8176dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13914592"
   }
