@@ -847,6 +847,8 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
+     "ICIO",
+     "TX-PUBLICITAT",
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-numero",
@@ -854,6 +856,12 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-PUBLICITAT": [
+      "24"
+     ],
      "TX-ESCOLA-BRESSOL": [
       "17"
      ]
@@ -923,6 +931,8 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
+     "ICIO",
+     "TX-PUBLICITAT",
      "TX-ESCOLA-BRESSOL"
     ],
     "metode": "regla-numero",
@@ -930,6 +940,12 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-PUBLICITAT": [
+      "24"
+     ],
      "TX-ESCOLA-BRESSOL": [
       "17"
      ]
@@ -1292,11 +1308,26 @@
    "motor": "3",
    "fitxa": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

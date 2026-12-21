@@ -60,12 +60,11 @@
      "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -88,12 +87,10 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "24"
+      "24",
+      "27"
      ],
      "TX-ESPORTS": [
-      "26"
-     ],
-     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
@@ -134,12 +131,11 @@
      "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
      "IBI": [
@@ -162,12 +158,10 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "24"
+      "24",
+      "27"
      ],
      "TX-ESPORTS": [
-      "26"
-     ],
-     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
@@ -208,12 +202,11 @@
      "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -236,12 +229,10 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "24"
+      "24",
+      "27"
      ],
      "TX-ESPORTS": [
-      "26"
-     ],
-     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
@@ -1056,17 +1047,20 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22330462",
    "classificacio": {
     "codis": [
+     "ICIO",
      "TX-GUALS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS"
+     "TX-ESPORTS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "ICIO": [
+      "5"
+     ],
      "TX-GUALS": [
       "18"
      ],
@@ -1074,13 +1068,10 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "18",
-      "24"
+      "24",
+      "27"
      ],
      "TX-ESPORTS": [
-      "26"
-     ],
-     "TX-EQUIPAMENTS": [
       "26"
      ]
     },

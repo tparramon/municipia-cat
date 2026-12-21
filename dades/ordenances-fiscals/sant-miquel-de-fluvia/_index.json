@@ -203,12 +203,17 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "IBI"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2027,
     "fase": "derogacio",
     "detall": "Taxa per a la realització de tasques administratives de competència local que obra a l'expedient / Inclou derogació de l'article 5.c). de l'ordenança fiscal número 1",

@@ -77,6 +77,7 @@
      "TX-GRUA",
      "TX-PUBLICITAT",
      "TX-ENSENYAMENT",
+     "TX-ANIMALS",
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-cos",
@@ -139,6 +140,9 @@
      "TX-ENSENYAMENT": [
       "25"
      ],
+     "TX-ANIMALS": [
+      "26"
+     ],
      "TX-SERVEIS-SOCIALS": [
       "20"
      ]
@@ -192,6 +196,7 @@
      "TX-GRUA",
      "TX-PUBLICITAT",
      "TX-ENSENYAMENT",
+     "TX-ANIMALS",
      "TX-EQUIPAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
@@ -254,6 +259,9 @@
      ],
      "TX-ENSENYAMENT": [
       "25"
+     ],
+     "TX-ANIMALS": [
+      "26"
      ],
      "TX-SERVEIS-SOCIALS": [
       "20"
