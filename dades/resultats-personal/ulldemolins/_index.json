@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 22,
-  "amb_text": 13,
+  "total": 23,
+  "amb_text": 14,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 127,
+  "pagines": 129,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-14daa1",
@@ -437,6 +437,25 @@
    "pagines": 2,
    "paraules": 433,
    "sha256": "f06900893f407387",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425425"
+  },
+  {
+   "id": "RP-2022-c5d5d8",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (DOGC 8673)",
+   "data": "2022-05-23",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928632&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928632&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-c5d5d8.md",
+   "pagines": 2,
+   "paraules": 449,
+   "sha256": "64e389624511e969",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
