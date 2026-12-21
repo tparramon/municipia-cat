@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 26,
-  "amb_text": 17,
+  "total": 28,
+  "amb_text": 19,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 166,
+  "pagines": 170,
   "ocr": 0,
-  "pendents": 22
+  "pendents": 20
  },
- "pendents": 22,
+ "pendents": 20,
  "documents": [
   {
    "id": "RP-2026-b46f99",
@@ -521,6 +521,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12664451"
+  },
+  {
+   "id": "RP-2022-e41089",
+   "titol": "1 plaça d'Administratiu — Correcció d'errades — Anunci 23/12/2021 (BOPT 0)",
+   "data": "2022-09-02",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220902&anyp=2022&num=07805&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220902&anyp=2022&num=07805&v=i",
+   "fitxer": "documents/RP-2022-e41089.md",
+   "pagines": 2,
+   "paraules": 659,
+   "sha256": "b69d509b96639187",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12664451"
+  },
+  {
+   "id": "RP-2022-e74594",
+   "titol": "Borsa de treball de places d'Administratiu",
+   "data": "2022-06-22",
+   "url": "https://nulles.altanet.org/sites/nulles/files/recursos/publicaci_1_4309820002_2022_0000164_2.pdf",
+   "pdf": "https://nulles.altanet.org/sites/nulles/files/recursos/publicaci_1_4309820002_2022_0000164_2.pdf",
+   "fitxer": "documents/RP-2022-e74594.md",
+   "pagines": 2,
+   "paraules": 402,
+   "sha256": "8c23191b469a83dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13186658"
   }
  ]
 }
