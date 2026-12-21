@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 23,
-  "amb_text": 9,
+  "total": 25,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 14,
+  "pendent_ocr": 15,
   "errors": 0,
-  "pagines": 125,
+  "pagines": 131,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-71643d",
@@ -462,6 +462,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-096fbb",
+   "titol": "Conveni entre l'Ajuntament d'Almoster, la Diputació de Tarragona i CaixaBank SA per a la implantació de caixers automàtics.",
+   "data": "2018-02-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0093/2018_11_0093_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0093/2018_11_0093_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 19,
+   "sha256": "824ef3d32f2fcce5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-8b6430",
+   "titol": "Conveni entre BASE-Gestió d'Ingressos i l'Ajuntament d'Almoster per a la implantació de caixers automàtics",
+   "data": "2018-02-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2865/2018_11_2865_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2865/2018_11_2865_0.pdf",
+   "fitxer": "documents/CVL-2018-8b6430.md",
+   "pagines": 5,
+   "paraules": 1502,
+   "sha256": "1a271355c99dcaf8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }
