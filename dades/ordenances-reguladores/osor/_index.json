@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/osor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 37,
-  "amb_text": 6,
+  "total": 38,
+  "amb_text": 7,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 30,
-  "pagines": 212,
+  "pagines": 213,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-e14c63",
@@ -730,6 +730,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2012-d4ad38",
+   "titol": "Reglament del Registre d'Associacions i Entitats Ciutadanes",
+   "data": "2012-05-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120507/BOPG_20120507_224_224.pdf&c293e764c95362da387799fc3511bb00277471f98a800d70150e8c45308b7b42",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2012_05_20120507_BOPG_20120507_224_224.pdf",
+   "fitxer": "documents/OR-2012-d4ad38.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "775bd42a0733df7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/406508"
   }
  ]
 }

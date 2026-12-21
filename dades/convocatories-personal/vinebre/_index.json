@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vinebre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 22,
+  "total": 23,
   "amb_text": 13,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 127,
   "ocr": 0,
-  "pendents": 51
+  "pendents": 50
  },
- "pendents": 51,
+ "pendents": 50,
  "documents": [
   {
    "id": "CP-2026-073aba",
@@ -445,6 +445,25 @@
    "pagines_text": 24,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19131719"
+  },
+  {
+   "id": "CP-2025-268466",
+   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria. Temari (TA 0)",
+   "data": "2025-03-19",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4317790004&idEdicte=554840",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/ulldemolins/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 16,
-  "amb_text": 8,
+  "total": 18,
+  "amb_text": 10,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 69,
+  "pagines": 71,
   "ocr": 0,
-  "pendents": 7
+  "pendents": 5
  },
- "pendents": 7,
+ "pendents": 5,
  "documents": [
   {
    "id": "RP-2026-14daa1",
@@ -329,6 +329,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425425"
+  },
+  {
+   "id": "RP-2022-d2eff0",
+   "titol": "1 plaça d'Auxiliar administratiu — Correcció d'errades — Anunci 28/12/2022 (DOGC 8823)",
+   "data": "2022-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=948088&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=948088&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-d2eff0.md",
+   "pagines": 1,
+   "paraules": 183,
+   "sha256": "780d1dae165023de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13425425"
+  },
+  {
+   "id": "RP-2022-060a32",
+   "titol": "1 plaça d'Auxiliar administratiu — Convocatòria (BOE 313)",
+   "data": "2022-12-30",
+   "url": "https://www.boe.es/boe/dias/2022/12/30/pdfs/BOE-A-2022-23996.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2022/12/30/pdfs/BOE-A-2022-23996.pdf",
+   "fitxer": "documents/RP-2022-060a32.md",
+   "pagines": 1,
+   "paraules": 212,
+   "sha256": "ad60a9cdf775eafe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13425425"
   }

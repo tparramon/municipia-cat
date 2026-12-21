@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/blancafort/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 18,
-  "amb_text": 9,
+  "total": 19,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 644,
+  "pagines": 667,
   "ocr": 0,
-  "pendents": 111
+  "pendents": 110
  },
- "pendents": 111,
+ "pendents": 110,
  "documents": [
   {
    "id": "AP-2026-fc3b5c",
@@ -367,6 +367,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 30,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-b70f1a",
+   "titol": "Acta del Ple ordinària del 4 de juliol de 2024",
+   "data": "2024-07-04",
+   "url": "https://media.seu-e.cat/acteca/4302900000/2024/77c272ae-6ca3-4bb2-bbeb-3d3d7147f127/7-2024%20Acta%20Ple%20ordinari%20de%204%20de%20juliol%20de%202024.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4302900000/2024/77c272ae-6ca3-4bb2-bbeb-3d3d7147f127/7-2024%20Acta%20Ple%20ordinari%20de%204%20de%20juliol%20de%202024.pdf",
+   "fitxer": "documents/AP-2024-b70f1a.md",
+   "pagines": 23,
+   "paraules": 8178,
+   "sha256": "2691a4e43397ff1f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
    "motor": "3",
    "fitxa": null
   }
