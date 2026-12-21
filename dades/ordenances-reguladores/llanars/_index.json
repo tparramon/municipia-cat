@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 80,
-  "amb_text": 28,
+  "total": 83,
+  "amb_text": 31,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 52,
-  "pagines": 109,
+  "pagines": 115,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-bf806e",
@@ -1416,6 +1416,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/169867"
   },
   {
+   "id": "OR-2005-56d026",
+   "titol": "Ordenança municipal d'aplicació agrícola de dejeccions ramaderes — Aprovació inicial (BOPG 200)",
+   "data": "2005-10-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051019/BOPG_20051019_054_054.pdf&6f2385bf7b38211f6a0bf5e3b914feb81843905a168c9168dc4bc8f3418b5d9c",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_10_20051019_BOPG_20051019_054_054.pdf",
+   "fitxer": "documents/OR-2005-56d026.md",
+   "pagines": 1,
+   "paraules": 1034,
+   "sha256": "5fbea08bf7e300f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/169867"
+  },
+  {
    "id": "OR-2005-51c85b",
    "titol": "Mapa de capacitat acústica — Aprovació inicial (BOPG 184)",
    "data": "2005-09-26",
@@ -1433,6 +1452,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2005-783e22",
+   "titol": "Ordenança reguladora de l'atorgament de llicències de primera ocupació o utilització d'edificis i instal·lacions",
+   "data": "2005-05-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_028_030.pdf&b0677931161e6639d95dcabb6cef79827ed48fa3c30260616136bca5d35792d9",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_05_20050518_BOPG_20050518_028_030.pdf",
+   "fitxer": "documents/OR-2005-783e22.md",
+   "pagines": 3,
+   "paraules": 3229,
+   "sha256": "744646ac7f7f2be8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/158220"
+  },
+  {
+   "id": "OR-2005-28d1dc",
+   "titol": "Ordenança reguladora de l'atorgament de llicències de primera ocupació o utilització d'edificis i instal·lacions — Aprovació inicial (BOPG 56)",
+   "data": "2005-03-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050322/BOPG_20050322_020_021.pdf&d77c5ddc93bbf2b1d49d3d2910a3bdaf5cedd66d78d1ee1cf9414d09d604e1fc",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050322_BOPG_20050322_020_021.pdf",
+   "fitxer": "documents/OR-2005-28d1dc.md",
+   "pagines": 2,
+   "paraules": 2105,
+   "sha256": "49c3eff6ce561fe1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/158220"
   },
   {
    "id": "OR-2004-859f03",
