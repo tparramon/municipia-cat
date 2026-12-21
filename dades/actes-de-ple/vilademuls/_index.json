@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 24,
-  "amb_text": 16,
+  "total": 26,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 294,
+  "pagines": 311,
   "ocr": 0,
-  "pendents": 157
+  "pendents": 155
  },
- "pendents": 157,
+ "pendents": 155,
  "documents": [
   {
    "id": "AP-2026-017ea3",
@@ -481,6 +481,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-aa226d",
+   "titol": "Acta del Ple extraordinària del 30 de octubre de 2023",
+   "data": "2023-10-30",
+   "url": "https://media.seu-e.cat/acteca/1721800000/2023/5094edfe-09b2-48f7-8af1-d205c8a1e858/AC301023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721800000/2023/5094edfe-09b2-48f7-8af1-d205c8a1e858/AC301023.pdf",
+   "fitxer": "documents/AP-2023-aa226d.md",
+   "pagines": 4,
+   "paraules": 1191,
+   "sha256": "4d4993c718ed6483",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-f97295",
+   "titol": "Acta del Ple ordinària del 4 de setembre de 2023",
+   "data": "2023-09-04",
+   "url": "https://media.seu-e.cat/acteca/1721800000/2023/373a09e5-b0ff-4a62-8629-8115c78441e4/AC040923.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1721800000/2023/373a09e5-b0ff-4a62-8629-8115c78441e4/AC040923.pdf",
+   "fitxer": "documents/AP-2023-f97295.md",
+   "pagines": 13,
+   "paraules": 5325,
+   "sha256": "50a005485cc0d09b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": null
   }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 21,
-  "amb_text": 12,
+  "total": 23,
+  "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 608,
+  "pagines": 626,
   "ocr": 1,
-  "pendents": 92
+  "pendents": 90
  },
- "pendents": 92,
+ "pendents": 90,
  "documents": [
   {
    "id": "AP-2026-ee0c9c",
@@ -424,6 +424,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2020-c18e7a",
+   "titol": "Acta del Ple ordinària del 1 de octubre de 2020",
+   "data": "2020-10-01",
+   "url": "https://media.seu-e.cat/acteca/1714980001/2020/a4a16ae6-7b9b-4c22-81fd-08bb261abc83/ACTA%201%20OCTUBRE%202020.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714980001/2020/a4a16ae6-7b9b-4c22-81fd-08bb261abc83/ACTA%201%20OCTUBRE%202020.pdf",
+   "fitxer": "documents/AP-2020-c18e7a.md",
+   "pagines": 6,
+   "paraules": 1661,
+   "sha256": "6ed1c012158a3e40",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2020-f8d4fa",
+   "titol": "Acta del Ple ordinària del 3 de setembre de 2020",
+   "data": "2020-09-03",
+   "url": "https://media.seu-e.cat/acteca/1714980001/2020/1bb63b0e-dc6a-49ba-8ae5-2b4d1c872a8a/ACTA%20SETEMBRE.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714980001/2020/1bb63b0e-dc6a-49ba-8ae5-2b4d1c872a8a/ACTA%20SETEMBRE.pdf",
+   "fitxer": "documents/AP-2020-f8d4fa.md",
+   "pagines": 12,
+   "paraules": 4131,
+   "sha256": "474cb73b0906a331",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
    "motor": "3",
    "fitxa": null
   }

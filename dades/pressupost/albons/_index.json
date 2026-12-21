@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 152,
-  "amb_text": 20,
+  "total": 153,
+  "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 132,
-  "pagines": 21,
+  "pagines": 22,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-ed995d",
@@ -2907,6 +2907,25 @@
    "pagines": 1,
    "paraules": 560,
    "sha256": "c54de28dd5287d8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/64576"
+  },
+  {
+   "id": "PR-2002-6a6b25",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPG 14)",
+   "data": "2002-01-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/01/20020121/BOPG_20020121_018_018.pdf&7b65ea1a34ac921e9c4352e7e0582b01d98c91e250cc8504ea6bc050975d2c0f",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_01_20020121_BOPG_20020121_018_018.pdf",
+   "fitxer": "documents/PR-2002-6a6b25.md",
+   "pagines": 1,
+   "paraules": 406,
+   "sha256": "06f38e8f9b92584c",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 80,
-  "amb_text": 24,
+  "total": 81,
+  "amb_text": 25,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 53,
-  "pagines": 55,
+  "pagines": 56,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-a74cd0",
@@ -1545,6 +1545,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/32877"
+  },
+  {
+   "id": "OR-2002-a84a7f",
+   "titol": "Reglament regulador del servei d'abastament d'aigua potable — Aprovació inicial (BOPG 88)",
+   "data": "2002-05-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/05/20020508/BOPG_20020508_043_043.pdf&ee3d2126b79dc31dd5d6d12210f08ddd01068d12d3de3d68dac6dd53102ee23d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_05_20020508_BOPG_20020508_043_043.pdf",
+   "fitxer": "documents/OR-2002-a84a7f.md",
+   "pagines": 1,
+   "paraules": 804,
+   "sha256": "62350a2a05880019",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/32877"
   }
