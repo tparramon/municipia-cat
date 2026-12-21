@@ -95,7 +95,8 @@
     "codis": [
      "IBI",
      "IVTM",
-     "TX-RESIDUS"
+     "TX-RESIDUS",
+     "TX-OVP-MATERIALS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -110,6 +111,9 @@
      ],
      "TX-RESIDUS": [
       "13"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
      ]
     },
     "exercici": 2025,
@@ -224,6 +228,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18374990",
    "classificacio": {
     "codis": [
+     "TX-DOCUMENTS",
      "TX-PARADES"
     ],
     "metode": "regla-titol",
@@ -231,6 +236,9 @@
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ],
      "TX-PARADES": [
       "16"
      ]
