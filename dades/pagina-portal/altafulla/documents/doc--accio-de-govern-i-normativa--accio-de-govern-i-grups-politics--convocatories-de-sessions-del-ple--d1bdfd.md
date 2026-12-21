@@ -1,0 +1,54 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d1bdfd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "43012"
+titol: "Ordre del dia 28/11/2016"
+url: "https://seu-e.cat/documents/2264907/5845323/OD+PLE+20161128/b288cf6e-b400-42a5-83f5-4b1a588dfa92"
+data: "2016-11-28"
+pdf: "https://seu-e.cat/documents/2264907/5845323/OD+PLE+20161128/b288cf6e-b400-42a5-83f5-4b1a588dfa92"
+pagines: 1
+paraules: 202
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament d'Altafulla
+S En
+TARRAGONÈS En
+
+Altafulla parimoni de la humanitat Conjunt històric artístic
+
+SESSIÓ ORDINÀRIA A 0 CELEBRAR PEL PLE DE L'AJUNTAMENT
+D'ALTAFULLA EL DIA 28 DE NOVEMBRE DE 2016, A LES 20 HORES DE LA NIT,
+A LA SALA DE SESSIONS DE L'AJUNTAMENT.
+
+ORDRE DEL DIA
+
+PRIMER.- APROVACIÓ, SI S'ESCAU, DE L'ACTA CORRESPONENT A LA
+SESSIÓ EXTRAORDINARIA CELEBRADA EL DIA 10 DE NOVEMBRE DE 2016.
+
+SEGON... DONAR COMPTE DELS DECRETS DE L'ALCALDIA-PRESIDÈNCIA
+SOBRE DELEGACIÓ DE FUNCIONS.
+
+TERCER.- DONAR COMPTE DEL DECRET DE LA REGIDORIA DELEGADA
+D'HISENDA PEL QUAL ES PROCEDEIX A L'APROVACIÓ DE L'EXPEDIENT DE
+MODIFICACIÓ DE CRÈDITS NÚM. 9/2016, DEL PRESSUPOST PROPI DE
+L'AJUNTAMENT D'ALTAFULLA.
+
+QUART.- APROVACIÓ, SI S'ESCAU, DE LA COMPATIBILITAT DEMANADA
+PER UN TREBALLADOR DE L'ESCOLA DE MUSICA.
+
+CINQUÈ.- APROVACIÓ, SI S'ESCAU, DE LA DECLARACIÓ DELS SERVEIS
+CONSIDERATS ESSENCIALS, ALS EFECTES DE PODER-LOS COBRIR PER
+NECESSITATS URGENTS I INAJORNABLES I ELS SECTORS, FUNCIONS I
+CATEGORIES CORRESPONENTS.
+
+SISÈ.- PRECS I PREGUNTES.
+
+pres Tafulla/ 21 de novembre de 2016.
+
+Plaça del Pou, 1 — 43893 Altafulla — Tel. 977 65 00 08 — Fax 977 65 08 42 — NIF P-4301200-D
+
