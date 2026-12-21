@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 68,
-  "amb_text": 15,
+  "total": 69,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 53,
-  "pagines": 31,
+  "pagines": 32,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-0bc24b",
@@ -1319,6 +1319,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/150783"
+  },
+  {
+   "id": "OR-2004-870f73",
+   "titol": "Ordenança de control i tinença d'animals domèstics",
+   "data": "2004-12-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/12/20041217/BOPG_20041217_031_031.pdf&1940218a1a455fe5f41862898448e8bd2a5f4be3e0b2271086dd7723b880042e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_12_20041217_BOPG_20041217_031_031.pdf",
+   "fitxer": "documents/OR-2004-870f73.md",
+   "pagines": 1,
+   "paraules": 902,
+   "sha256": "32a537a1519bca96",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/134171"
   }
  ]
 }

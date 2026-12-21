@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 25,
-  "amb_text": 16,
+  "total": 26,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 645,
+  "pagines": 676,
   "ocr": 0,
-  "pendents": 73
+  "pendents": 72
  },
- "pendents": 73,
+ "pendents": 72,
  "documents": [
   {
    "id": "AP-2026-ac394b",
@@ -500,6 +500,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 18,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-68e960",
+   "titol": "Acta del Ple extraordinària del 8 de juliol de 2024",
+   "data": "2024-07-08",
+   "url": "https://media.seu-e.cat/acteca/1701820002/2024/2d2767ce-1923-465a-88ab-217a0106d5be/JULACTA.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1701820002/2024/2d2767ce-1923-465a-88ab-217a0106d5be/JULACTA.pdf",
+   "fitxer": "documents/AP-2024-68e960.md",
+   "pagines": 31,
+   "paraules": 12614,
+   "sha256": "87c4138f343f0823",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 31,
    "motor": "3",
    "fitxa": null
   }

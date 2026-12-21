@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 32,
+  "total": 33,
   "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 25,
+  "errors": 26,
   "pagines": 7,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-495814",
@@ -611,6 +611,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/94/20179403936.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/94/20179403936.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2016-184873",
+   "titol": "2 places de Monitor del casal d'estiu 2016",
+   "data": "2016-05-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204345.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204345.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204345.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

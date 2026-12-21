@@ -1,0 +1,47 @@
+---
+id: "OR-2017-aeac4e"
+tipus: "ordenances-reguladores"
+municipi: "08044"
+titol: "Ordenança del procediment sobre verificació d'habitatges buits — Aprovació inicial (BOPB 0)"
+data: "2017-03-10"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017003697.pdf&1&1b7fe5c8c850a303afed9885a43b71e1e5fa27a976a3a1176b2a1109bd2d717a"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017003697.pdf&1&1b7fe5c8c850a303afed9885a43b71e1e5fa27a976a3a1176b2a1109bd2d717a"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "77031ac2d532154d"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6894818"
+---
+
+<!-- pàgina 1 -->
+
+Divendres, 10 de març de 2017 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Capellades** 
+
+_EDICTE de l'Ajuntament de Capellades sobre l'aprovació inicial de l'Ordenança municipal reguladora del procediment sobre verificació d'habitatges buits_ 
+
+(2017/12) 
+
+El Ple de l'Ajuntament de Capellades, reunit en sessió ordinària de data 22 de febrer de 2017, ha aprovat inicialment l'Ordenança municipal reguladora del procediment sobre verificació d'habitatges buits. 
+
+D'acord amb l'article 63.2 del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels ens locals, se sotmet aquest expedient a exposició pública pel termini de 30 dies hàbils mitjançant un anunci al _Butlletí Oficial de la Província de Barcelona_ , al Diari Oficial de la Generalitat de Catalunya, a un dels mitjans de difusió escrita diària i al taulell d'anuncis de la Corporació, per tal que les persones que ho considerin oportú puguin presentar les al·legacions o reclamacions que estimin adients. 
+
+Aquest acord i la resta de documentació de l'expedient quedaran exposats a la Secretaria de l'Ajuntament els dies laborables en horari d'oficina: de dilluns a divendres de 9 a 14 hores. 
+
+Si durant el termini d'exposició pública no es presenten al·legacions o reclamacions, aquest acord d'aprovació inicial esdevindrà definitiu sense necessitat d'adoptar-ne cap altre de manera expressa. 
+
+Contra aquest acord no escau la interposició de cap tipus de recurs per tractar-se d'un acte de tràmit. 
+
+Es fa públic per a informació general. 
+
+Capellades, 28 de febrer de 2017 L'alcalde president, Aleix Auber Álvarez 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002

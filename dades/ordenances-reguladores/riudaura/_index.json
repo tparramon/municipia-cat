@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 53,
-  "amb_text": 12,
+  "total": 57,
+  "amb_text": 16,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 38,
-  "pagines": 850,
+  "pagines": 858,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-d642d3",
@@ -979,6 +979,44 @@
    "fitxa": null
   },
   {
+   "id": "OR-2004-3dd63a",
+   "titol": "Ordenança municipal núm. 19 reguladora de les activitats sotmeses a llicència municipal",
+   "data": "2004-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/12/20041231/BOPG_20041231_023_025.pdf&417efc6819dd8d545eebf3a91892e2fba653637c908d36ab66b8ad9644c96b7f",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_12_20041231_BOPG_20041231_023_025.pdf",
+   "fitxer": "documents/OR-2004-3dd63a.md",
+   "pagines": 3,
+   "paraules": 2690,
+   "sha256": "4c0699cf58c0f9b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/146936"
+  },
+  {
+   "id": "OR-2004-920465",
+   "titol": "Ordenança municipal núm. 18 reguladora de les activitats sotmeses a llicència municipal d'obertura d'establiments règim de comunicació (annex III Llei 1/1998)",
+   "data": "2004-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/12/20041231/BOPG_20041231_022_023.pdf&dae8b70736f35cbbf7fade72f995266359af48823d7a30d592742c6091551f31",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_12_20041231_BOPG_20041231_022_023.pdf",
+   "fitxer": "documents/OR-2004-920465.md",
+   "pagines": 2,
+   "paraules": 1986,
+   "sha256": "b249ad9406fbf8c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/146935"
+  },
+  {
    "id": "OR-2004-14dc3b",
    "titol": "Ordenança municipal núm. 17 per al control i tinença d'animals domèstics — Aprovació definitiva d'adhesió (BOPG 251)",
    "data": "2004-12-31",
@@ -1017,6 +1055,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2004-db579c",
+   "titol": "Ordenança municipal núm. 18 reguladora de les activitats sotmeses a llicència municipal d'obertura d'establiments règim de comunicació (annex III Llei 1/1998) — Aprovació inicial (BOPG 222)",
+   "data": "2004-11-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041118/BOPG_20041118_081_081.pdf&23cf35f94c7b056dceec2269e04e301fbd61c765cf0d975f2e2cf57bbca7ff81",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_11_20041118_BOPG_20041118_081_081.pdf",
+   "fitxer": "documents/OR-2004-db579c.md",
+   "pagines": 1,
+   "paraules": 575,
+   "sha256": "ab7e01a5c4068298",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/146935"
+  },
+  {
    "id": "OR-2004-f33060",
    "titol": "Ordenança municipal núm. 17 per al control i tinença d'animals domèstics — Aprovació inicial d'adhesió (BOPG 222)",
    "data": "2004-11-18",
@@ -1034,6 +1091,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2002-1c1762",
+   "titol": "Reglament del registre municipal d'unions estables de parella",
+   "data": "2002-02-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/02/20020227/BOPG_20020227_042_043.pdf&7f9b4902907b6c5a5034fca170990f1467a9c75f602d1d484cbdefd59a1f6290",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_02_20020227_BOPG_20020227_042_043.pdf",
+   "fitxer": "documents/OR-2002-1c1762.md",
+   "pagines": 2,
+   "paraules": 1587,
+   "sha256": "947dd0f0f67d8fc1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/30057"
   }
  ]
 }

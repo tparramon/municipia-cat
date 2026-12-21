@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 24,
+  "total": 25,
   "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 196,
+  "pagines": 200,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-33f475",
@@ -481,6 +481,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-b77ed7",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament de Sant Miquel de Fluvià, per a la gestió i execució de les actuacions en l'àmbit de la candidatura FEDER Eix 6 Projecte conservació, foment i desenvolupament del patrimoni natural i cultural de l'Alt Empordà",
+   "data": "2016-05-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0330/2016_11_0330_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0330/2016_11_0330_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "12d091438b21e610",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

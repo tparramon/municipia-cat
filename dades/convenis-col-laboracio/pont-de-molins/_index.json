@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
+  "total": 21,
   "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 140,
+  "pagines": 145,
   "ocr": 0,
-  "pendents": 7
+  "pendents": 6
  },
- "pendents": 7,
+ "pendents": 6,
  "documents": [
   {
    "id": "CVL-2025-e91707",
@@ -405,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-3c7bad",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pont de Molins i l'Agència Catalana de l'Aigua  (ACA) per a la redacció del projecte constructiu de 'Sanejament i depuració de Pont de Molins' CV-Pont de Molins CV19000453.",
+   "data": "2019-09-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0464/2019_5_0464_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_5_0464/2019_5_0464_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "45002e17b42f80cb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
