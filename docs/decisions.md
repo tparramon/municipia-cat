@@ -1622,3 +1622,42 @@ fiscal» (ompliria la taula de normes que no són fiscals), desar el número loc
 com un camp del títol (es perdria en canviar la font), i fer que la vista
 decideixi la rellevància: això és feina del classificador i queda versionat a
 l'índex.
+
+## 61. L'OCR pendent és del portal, no del RPUC, i es fa a trossos
+
+**El problema.** `docs/ocr-pendents.md` deia 2.157 documents i 13.209 pàgines
+sense llegir (348 municipis). Semblava la mateixa feina que la cua de l'RPUC i
+no ho és. El 21 de desembre es va reiniciar la cua `ocr` sencera (814 tasques)
+per empaitar aquest passiu i el resultat va ser zero pàgines: cada tasca va dir
+«0 documents, 0 pàgines amb OCR». El motiu és que `cua.mjs` encua el
+planejament (`rpuc.mjs --ocr`), i tot el que surt a `ocr-pendents` és del
+portal: pàgines de transparència, ordenances reguladores, actes, seu
+electrònica. Són dues canonades diferents (`rpuc.mjs` i `municipia.cli`).
+
+**Decisió.**
+
+1. **El topall és per document i per passada**, no per corpus: `extraccio.py`
+   fa OCR com a molt de `MAX_OCR_PAGINES` (150) fulls i `MAX_OCR_SEGONS` (900 s)
+   per document. El que queda es marca `pendent_ocr` i el document torna a la
+   passada següent: `sincronitza <ine> --reintenta`, que és el que fa
+   `ingesta-loop.sh` a cada municipi. Per això el pendent baixa a poc a poc en
+   lloc de desaparèixer, i per això una passada nova mai no ha de tornar a
+   començar de zero.
+2. **La cua de l'RPUC no s'hi ha de tocar.** Reiniciar `ocr`/`ocr-llarg` només
+   val la pena quan hi ha documents del registre sense text; per al pendent del
+   portal no fa res i gasta hores de no-ops. El senyal bo és
+   `npm run informa:ocr` (que llegeix els `_index.json`), no la cua.
+3. **Qui vulgui accelerar-ho** ho ha de fer sobre `municipia.cli`, municipi a
+   municipi i amb un topall més alt (`MAX_OCR_PAGINES=600`), començant pels
+   municipis amb més pàgines pendents a `dades/ocr-pendents.json`. No cal cap
+   canvi al motor: el topall ja és una variable d'entorn.
+4. **El repartiment de la feina pesada** segueix sent el de sempre: l'RPUC per
+   la cua de D1 (una tasca per municipi), el portal pel recol·lector local
+   (`npm run recull`), que és l'únic que sap recórrer un portal sencer sense
+   trepitjar-se amb si mateix.
+
+**Què s'ha descartat.** Comptar les tasques de la cua com si fossin el pendent
+real (la columna `pàgines` d'una tasca és l'estimació del municipi sencer quan
+es va encuar, no el que queda), i apujar `MAX_OCR_PAGINES` de manera global:
+un sol PDF de 900 fulls escanejats bloquejaria un worker mitja tarda i la
+resta del municipi no avançaria.
