@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 21,
+  "total": 18,
   "amb_text": 13,
-  "sense_document": 8,
+  "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 43,
   "ocr": 0,
-  "pendents": 15
+  "pendents": 18
  },
- "pendents": 15,
+ "pendents": 18,
  "documents": [
   {
    "id": "CP-2026-a1ca24",
@@ -238,25 +238,6 @@
    "fitxa": null
   },
   {
-   "id": "CP-2024-30c19b",
-   "titol": "1 plaça de Director EBP — Llista d'admesos i exclosos — Provisional (TA 0)",
-   "data": "2024-11-07",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=530408&idens=2500450006",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "CP-2024-6e3738",
    "titol": "1 plaça de Director EBP — Llista d'admesos i exclosos — Provisional (BOPL 215)",
    "data": "2024-11-07",
@@ -312,44 +293,6 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17731282"
-  },
-  {
-   "id": "CP-2024-7fed6e",
-   "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "data": "2024-10-16",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=525672&idens=2500450006",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CP-2024-d89109",
-   "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Llista d'admesos i exclosos — Definitiva (TA 0)",
-   "data": "2024-10-16",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=525677&idens=2500450006",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
   },
   {
    "id": "CP-2024-90153a",

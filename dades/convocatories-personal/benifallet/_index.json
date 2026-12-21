@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 13,
-  "sense_document": 7,
+  "total": 23,
+  "amb_text": 14,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 82,
+  "pagines": 88,
   "ocr": 0,
-  "pendents": 49
+  "pendents": 46
  },
- "pendents": 49,
+ "pendents": 46,
  "documents": [
   {
    "id": "CP-2026-b57d14",
@@ -407,6 +407,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20325546"
+  },
+  {
+   "id": "CP-2025-abd604",
+   "titol": "Borsa de treball de places de Fisioterapeuta",
+   "data": "2025-07-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347976",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347976",
+   "fitxer": "documents/CP-2025-abd604.md",
+   "pagines": 6,
+   "paraules": 2213,
+   "sha256": "d99c15cae13a195c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19756688"
+  },
+  {
+   "id": "CP-2025-6cf684",
+   "titol": "Borsa de treball de places de Gerocultor — Modificació — Prova de català (TA 0)",
+   "data": "2025-03-24",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4302520002&idEdicte=555548",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2025-3c09ee",
+   "titol": "Borsa de treball de places de Gerocultor — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional. Prova de català (TA 0)",
+   "data": "2025-03-20",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4302520002&idEdicte=554986",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
