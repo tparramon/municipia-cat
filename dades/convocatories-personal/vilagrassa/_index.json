@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 28,
-  "amb_text": 19,
+  "total": 29,
+  "amb_text": 20,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 101,
+  "pagines": 119,
   "ocr": 0,
-  "pendents": 25
+  "pendents": 24
  },
- "pendents": 25,
+ "pendents": 24,
  "documents": [
   {
    "id": "CP-2026-246d4a",
@@ -540,6 +540,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2025-634d8e",
+   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Bases específiques. Convocatòria. Temari (BOPL 128)",
+   "data": "2025-07-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/128/202512805794.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/128/202512805794.pdf",
+   "fitxer": "documents/CP-2025-634d8e.md",
+   "pagines": 18,
+   "paraules": 11098,
+   "sha256": "cec9b33b230607ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19764547"
   },
   {
    "id": "CP-2025-efd58a",

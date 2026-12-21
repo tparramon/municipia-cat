@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 47,
-  "amb_text": 45,
+  "total": 50,
+  "amb_text": 48,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 123,
+  "pagines": 126,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-35086b",
@@ -920,6 +920,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/138928"
+  },
+  {
+   "id": "OR-2004-800e61",
+   "titol": "Reglament del servei municipal d'aigua potable — Aprovació inicial (BOPT 81)",
+   "data": "2004-04-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040406/BOPT_20040406_020_020.pdf&b0f466a81dfb1b9553eab60118f3774752f48a94e682e2186c67432eee734121",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_04_20040406_BOPT_20040406_020_020.pdf",
+   "fitxer": "documents/OR-2004-800e61.md",
+   "pagines": 1,
+   "paraules": 796,
+   "sha256": "4afdb7eaecf2b941",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/109085"
+  },
+  {
+   "id": "OR-2002-9746f8",
+   "titol": "Reglament d'ús lingüístic de català",
+   "data": "2002-04-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/04/20020423/BOPT_20020423_021_021.pdf&ce9a0f32a2b598798ffc226c2ab424447496e79687711a854ff61564750eceef",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_04_20020423_BOPT_20020423_021_021.pdf",
+   "fitxer": "documents/OR-2002-9746f8.md",
+   "pagines": 1,
+   "paraules": 1012,
+   "sha256": "c4391af2e08f765d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/25351"
+  },
+  {
+   "id": "OR-2002-5c01c5",
+   "titol": "Reglament d'ús lingüístic de català — Aprovació definitiva (BOPT 93)",
+   "data": "2002-04-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/04/20020422/BOPT_20020422_018_018.pdf&cba42206f44dd38167c3f8cbd891b7e22d2ffec9297ad02160be9eae4d246435",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_04_20020422_BOPT_20020422_018_018.pdf",
+   "fitxer": "documents/OR-2002-5c01c5.md",
+   "pagines": 1,
+   "paraules": 1005,
+   "sha256": "2bb3794596ddbf84",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/25351"
   }
  ]
 }

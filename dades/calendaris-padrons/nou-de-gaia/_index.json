@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 60,
+  "total": 61,
   "amb_text": 57,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
+  "errors": 4,
   "pagines": 923,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -1167,6 +1167,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/65695"
+  },
+  {
+   "id": "CF-2002-514559",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Aprovació definitiva — Anunci emès per la Diputació de Tarragona (BOPT 8)",
+   "data": "2002-01-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/01/20020107/BOPT_20020107_005_007.pdf&af3e164cc17fdbe7a1d00a8abf7031f5631cc1bf1aeb512ca8fef5bb3e13007d",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/01/20020107/BOPT_20020107_005_007.pdf&af3e164cc17fdbe7a1d00a8abf7031f5631cc1bf1aeb512ca8fef5bb3e13007d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
