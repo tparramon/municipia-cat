@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/cabradelcamp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 18,
-  "amb_text": 10,
-  "sense_document": 8,
+  "total": 20,
+  "amb_text": 11,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 44,
+  "pagines": 48,
   "ocr": 0,
-  "pendents": 73
+  "pendents": 50
  },
- "pendents": 73,
+ "pendents": 50,
  "documents": [
   {
    "id": "RP-2025-5612f1",
@@ -369,6 +369,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2023-216cbe",
+   "titol": "2 places de Peó — Resultats (TA 0)",
+   "data": "2023-10-27",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=459586&idens=4303630008",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2023-d4fbb6",
+   "titol": "2 places de Peó — Data de la prova (BOPT 0)",
+   "data": "2023-10-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231024&anyp=2023&num=09265&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231024&anyp=2023&num=09265&v=i",
+   "fitxer": "documents/RP-2023-d4fbb6.md",
+   "pagines": 4,
+   "paraules": 1001,
+   "sha256": "2f6a931c3db87623",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13321894"
   }
  ]
 }

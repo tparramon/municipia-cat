@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 24,
+  "total": 25,
   "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 14,
+  "pendent_ocr": 15,
   "errors": 0,
-  "pagines": 185,
+  "pagines": 197,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-273e46",
@@ -481,6 +481,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2013-589670",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Collsuspina, el Consell Comarcal d'Osona i l'Associació per a la Defensa dels Animals d'Osona, per a la recollida i acollida d'animals de companyia abandonats o perduts.",
+   "data": "2013-03-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2013/2013_11_0013/2013_11_0013_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2013/2013_11_0013/2013_11_0013_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "02c7f28595f57a34",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
