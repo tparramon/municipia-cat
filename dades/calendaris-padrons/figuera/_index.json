@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/lafiguera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 40,
-  "amb_text": 40,
+  "total": 42,
+  "amb_text": 42,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 879,
+  "pagines": 897,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -787,6 +787,44 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/65563"
+  },
+  {
+   "id": "CF-2002-b9e0d2",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2002-06-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020628/BOPT_20020628_012_013.pdf&fd1b1aac2c39d2c1f66f557dd6f77a95f8a29abb61cf79908b0812b74adeee77",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_06_20020628_BOPT_20020628_012_013.pdf",
+   "fitxer": "documents/CF-2002-b9e0d2.md",
+   "pagines": 2,
+   "paraules": 2041,
+   "sha256": "84abaea01f3d22ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/31553"
+  },
+  {
+   "id": "CF-2002-79f25c",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 62)",
+   "data": "2002-03-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf&5cd3b191e99367847d48c3cd67dc4ed6049daff1dd737ccc20e7e8e4eef01bba",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_03_20020314_BOPT_20020314_002_017.pdf",
+   "fitxer": "documents/CF-2002-79f25c.md",
+   "pagines": 16,
+   "paraules": 17159,
+   "sha256": "00c01ee5b1ae6399",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/31553"
   }
  ]
 }
