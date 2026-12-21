@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 20,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 12,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 48,
+  "pagines": 52,
   "ocr": 0,
-  "pendents": 50
+  "pendents": 49
  },
- "pendents": 50,
+ "pendents": 49,
  "documents": [
   {
    "id": "RP-2025-5612f1",
@@ -407,6 +407,25 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13321894"
+  },
+  {
+   "id": "RP-2023-85cbc2",
+   "titol": "2 places d'Operari de neteja — Llista d'admesos i exclosos (BOPT 0)",
+   "data": "2023-09-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230904&anyp=2023&num=07831&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230904&anyp=2023&num=07831&v=i",
+   "fitxer": "documents/RP-2023-85cbc2.md",
+   "pagines": 4,
+   "paraules": 1507,
+   "sha256": "bf551c383f03cf6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13321965"
   }
  ]
 }

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 24,
-  "amb_text": 13,
+  "total": 25,
+  "amb_text": 14,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 46,
+  "pagines": 48,
   "ocr": 0,
-  "pendents": 8
+  "pendents": 7
  },
- "pendents": 8,
+ "pendents": 7,
  "documents": [
   {
    "id": "RP-2026-917a51",
@@ -483,6 +483,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2023-2bd05a",
+   "titol": "1 plaça de Dinamitzador de gent gran — Convocatòria (DOGC 8860)",
+   "data": "2023-02-22",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=952853&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=952853&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2023-2bd05a.md",
+   "pagines": 2,
+   "paraules": 407,
+   "sha256": "dec2b4708a9a3ac0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13629918"
   }
  ]
 }
