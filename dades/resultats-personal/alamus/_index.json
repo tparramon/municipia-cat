@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/alamus/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 19,
-  "amb_text": 11,
+  "total": 21,
+  "amb_text": 13,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 39,
+  "pagines": 43,
   "ocr": 0,
-  "pendents": 16
+  "pendents": 14
  },
- "pendents": 16,
+ "pendents": 14,
  "documents": [
   {
    "id": "RP-2026-a1ca24",
@@ -388,6 +388,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17731282"
+  },
+  {
+   "id": "RP-2024-971fa0",
+   "titol": "1 plaça d'Auxiliar administratiu comptabilitat (2a convocatòria) — Llista d'admesos i exclosos (BOPL 169)",
+   "data": "2024-08-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/169/202416907149.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/169/202416907149.pdf",
+   "fitxer": "documents/RP-2024-971fa0.md",
+   "pagines": 3,
+   "paraules": 880,
+   "sha256": "09e6c2f067da32bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17731282"
+  },
+  {
+   "id": "RP-2024-06d685",
+   "titol": "1 plaça de Peó de brigada municipal — Convocatòria (DOGC 9234)",
+   "data": "2024-08-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=993309&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=993309&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2024-06d685.md",
+   "pagines": 1,
+   "paraules": 315,
+   "sha256": "2e169fd70dc88dfd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/15460069"
   }
  ]
 }

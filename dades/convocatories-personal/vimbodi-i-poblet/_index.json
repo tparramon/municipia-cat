@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vimbodiipoblet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 18,
-  "amb_text": 9,
+  "total": 19,
+  "amb_text": 10,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 99,
+  "pagines": 118,
   "ocr": 0,
-  "pendents": 81
+  "pendents": 46
  },
- "pendents": 81,
+ "pendents": 46,
  "documents": [
   {
    "id": "CP-2026-ce5eb7",
@@ -369,6 +369,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2026-4507af",
+   "titol": "Borsa de treball de places de Personal de servei de neteja de les dependències municipals — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2026-02-26",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356682",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356682",
+   "fitxer": "documents/CP-2026-4507af.md",
+   "pagines": 19,
+   "paraules": 7830,
+   "sha256": "1db7687d1641d820",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21159074"
   }
  ]
 }

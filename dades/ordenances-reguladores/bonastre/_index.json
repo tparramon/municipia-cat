@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/bonastre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-21",
  "resum": {
-  "total": 26,
-  "amb_text": 19,
+  "total": 29,
+  "amb_text": 22,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 97,
+  "pagines": 105,
   "ocr": 0,
-  "pendents": 29
+  "pendents": 26
  },
- "pendents": 29,
+ "pendents": 26,
  "documents": [
   {
    "id": "OR-2025-3524f9",
@@ -521,6 +521,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/1724822"
+  },
+  {
+   "id": "OR-2017-6343de",
+   "titol": "Ordenança de la utilització temporal o esporàdica d'edificis i locals, i instal·lacions municipals",
+   "data": "2017-11-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171130&anyp=2017&num=09824&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171130&anyp=2017&num=09824&v=i",
+   "fitxer": "documents/OR-2017-6343de.md",
+   "pagines": 3,
+   "paraules": 1819,
+   "sha256": "b0c3351a778ca077",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7228086"
+  },
+  {
+   "id": "OR-2017-594357",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers",
+   "data": "2017-10-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171011&anyp=2017&num=08245&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171011&anyp=2017&num=08245&v=i",
+   "fitxer": "documents/OR-2017-594357.md",
+   "pagines": 3,
+   "paraules": 1605,
+   "sha256": "47222221769ad6dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/219372"
+  },
+  {
+   "id": "OR-2017-a5b741",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva de modificació — 7 fitxers (BOPT 185)",
+   "data": "2017-09-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170925&anyp=2017&num=07692&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170925&anyp=2017&num=07692&v=i",
+   "fitxer": "documents/OR-2017-a5b741.md",
+   "pagines": 2,
+   "paraules": 787,
+   "sha256": "5ddbe9b572420035",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/219372"
   }
  ]
 }
