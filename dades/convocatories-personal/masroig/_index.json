@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-21",
  "resum": {
-  "total": 55,
-  "amb_text": 46,
+  "total": 56,
+  "amb_text": 47,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 338,
+  "pagines": 343,
   "ocr": 0,
-  "pendents": 7
+  "pendents": 6
  },
- "pendents": 7,
+ "pendents": 6,
  "documents": [
   {
    "id": "CP-2026-186d67",
@@ -1070,6 +1070,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7544557"
+  },
+  {
+   "id": "CP-2018-68d0fb",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació del Masroig - Bellmunt del Priorat — Bases específiques. Convocatòria. Temari (BOPT 21)",
+   "data": "2018-01-30",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180130&anyp=2018&num=00646&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180130&anyp=2018&num=00646&v=i",
+   "fitxer": "documents/CP-2018-68d0fb.md",
+   "pagines": 5,
+   "paraules": 3565,
+   "sha256": "a53013dc22b95852",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7544557"
   }
