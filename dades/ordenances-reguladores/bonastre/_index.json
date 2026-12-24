@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 38,
-  "amb_text": 31,
+  "total": 41,
+  "amb_text": 34,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 117,
+  "pagines": 123,
   "ocr": 0,
-  "pendents": 17
+  "pendents": 14
  },
- "pendents": 17,
+ "pendents": 14,
  "documents": [
   {
    "id": "OR-2025-3524f9",
@@ -749,6 +749,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/1724822"
+  },
+  {
+   "id": "OR-2015-cd95f3",
+   "titol": "Pla de protecció civil — Aprovació inicial (BOPT 35)",
+   "data": "2015-02-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150212&anyp=2015&num=01245&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150212&anyp=2015&num=01245&v=i",
+   "fitxer": "documents/OR-2015-cd95f3.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "77f016c110814bd4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1724822"
+  },
+  {
+   "id": "OR-2014-94317c",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial — Fitxer Videovigilància (BOPT 74)",
+   "data": "2014-03-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140329&anyp=2014&num=03182&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140329&anyp=2014&num=03182&v=i",
+   "fitxer": "documents/OR-2014-94317c.md",
+   "pagines": 2,
+   "paraules": 665,
+   "sha256": "25211b27b17d0a3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/219372"
+  },
+  {
+   "id": "OR-2013-b4e3bd",
+   "titol": "Ordenança municipal núm. 31 reguladora de les construccions en sòl no urbanitzable, destinades a activitats agrícoles",
+   "data": "2013-04-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=4103&ebop_any=2013",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/88166",
+   "fitxer": "documents/OR-2013-b4e3bd.md",
+   "pagines": 3,
+   "paraules": 1848,
+   "sha256": "086c14de1fa582a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/419305"
   }
  ]
 }
