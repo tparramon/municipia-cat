@@ -5,8 +5,8 @@ name: Mètriques
 # acaba, desplega el lloc sencer i deixa els índexs a la cau perquè el
 # desplegament de dades (`desplega.yml`) els pugui reutilitzar.
 #
-# Per què separat: `cerca` i `cerca:global` són 20 dels 27 minuts del
-# desplegament i 6 GB de memòria. Fer-los cada cop que l'ingesta afegeix un
+# Per què separat: `cerca` i `cerca:global` són gairebé tot el temps del
+# desplegament (una hora i mitja) i 6 GB de memòria. Fer-los cada cop que l'ingesta afegeix un
 # document —cada 20-30 minuts— no canviava res per a l'usuari i feia que el web
 # anés sempre mitja hora endarrerit. Ara l'arbre i les xifres surten a cada push
 # i la cerca es refresca cada 6 hores.
@@ -37,10 +37,10 @@ concurrency:
 jobs:
   metriques:
     runs-on: ubuntu-latest
-    # 75 minuts ja no hi cabien: `cerca:global` creix uns 8 minuts cada 12 hores
-    # mentre la ingesta no s'acabi. És un marge, no la solució (vegeu les issues
-    # d'optimització de la cerca).
-    timeout-minutes: 120
+    # 120 minuts ja no hi cabien: l'última passada n'ha fet 100 (89 dels quals
+    # `deriva`), i `cerca:global` creix cada hora mentre la ingesta no s'acabi.
+    # És un marge, no la solució (vegeu les issues d'optimització de la cerca).
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,8 +63,8 @@ jobs:
       # La cau és un sol tar perquè `actions/cache` no accepta patrons: es
       # desa l'arxiu tal qual i el desplegament de dades el desempaqueta damunt
       # del que ha deixat `publica`. Només hi entren els índexs de cerca: els
-      # catàlegs (`index.json`) es regeneren en 54 s a cada desplegament i no
-      # té cap sentit arrossegar-los.
+      # catàlegs (`index.json`) es regeneren a cada desplegament i no té cap
+      # sentit arrossegar-los.
       - name: Empaqueta els índexs de cerca
         run: |
           mkdir -p cau

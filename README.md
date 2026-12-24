@@ -121,8 +121,8 @@ Cloudflare Pages, per a un ordinador de casa.
 A la CI van separats (decisió 56 de `docs/decisions.md`):
 
 ```bash
-npm run deriva:rapid        # indexa | publica + estadistiques (uns 2-3 min)
-npm run deriva:metriques    # cerca + cerca:global (uns 45 min)
+npm run deriva:rapid        # indexa | publica + estadistiques (2-3 min en local, ~5 a la CI)
+npm run deriva:metriques    # cerca + cerca:global (45 min en local, ~90 a la CI)
 ```
 
 `desplega.yml` fa només el primer a cada push i reaprofita els índexs de cerca
