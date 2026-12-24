@@ -29,10 +29,14 @@ portal de transparència (seu-e / AOC)        RPUC (Generalitat)
  scripts/indexa-web  scripts/publica   scripts/indexa-cerca(-global)
         |                  |                  |
         v                  v                  v
-   web (Vue 3) en Cloudflare Pages + proxy /api/pdf + /text/
+   web (Vue 3) en Cloudflare Pages
         |
-        +--> robots.txt, llms.txt, /.well-known/municipia.json (per a cercadors
-             i models de llenguatge, decisió 75)
+        +--> Functions: proxy /api/pdf, /api/pagina, /text/, SEO de /municipi/:ine
+             (HTML amb JSON-LD i fitxa en markdown a /municipi/<ine>.md)
+        |
+        +--> robots.txt, llms.txt, /text/<ine>/llms.txt,
+             /.well-known/municipia.json (per a cercadors i models de llenguatge,
+             decisió 75)
 ```
 
 No hi ha base de dades en calent. El repositori és la font de veritat: cada
@@ -104,8 +108,8 @@ expedients per municipi, l'arbre de documents de cada expedient i el PDF de cada
 document.
 
 Això és el que fa possible que els 947 municipis tinguin el mateix bloc de
-planejament encara que només 263 hagin publicat al portal. `rpuc.mjs`, al
-repositori d'operació, en treu:
+planejament, tant si el portal municipal l'ha publicat com si no (avui el portal
+és ingerit a 944 dels 947). `rpuc.mjs`, al repositori d'operació, en treu:
 
 - `dades/planejament-rpuc/<municipi>/_index.json` — els expedients (codi, nom,
   instrument, tema, vigència, data, titular) i una entrada per document.
@@ -123,7 +127,7 @@ compta com a vigent a tots els municipis que cobreix. El detall de les decisions
 
 Les URL oficials del RPUC no es desen a l'índex derivat: es reconstrueixen de
 l'id del document i del codi de l'expedient (`pdfDe` i `fontDe` a
-`web/src/lib/dades.js`). Són 210.000 documents i serien uns 40 MB de JSON
+`web/src/lib/dades.js`). Són 210.832 documents i serien uns 40 MB de JSON
 repetit.
 
 ## Catàleg
@@ -179,12 +183,12 @@ Vegeu `docs/decisions.md` per a les decisions grans i el perquè.
 
 1. Directori dels 947 municipis (fet).
 2. Canonada genèrica per a qualsevol municipi de seu-e, amb text natiu i OCR
-   quan cal (fet; 263 municipis ingerits).
+   quan cal (fet; 944 municipis ingerits amb documents del portal).
 3. Planejament urbanístic de tots els municipis des del RPUC (fet: 947
-   municipis, 14.935 expedients).
+   municipis, 14.931 expedients, 210.832 documents, 76.144 amb text).
 4. Recórrer els portals propis que no són seu-e (Barcelona, Terrassa,
-   Puigcerdà) amb arengades `crawl-web`, i la resta de municipis de menys de
-   10.000 habitants.
+   Puigcerdà) amb arengades `crawl-web`; són els 3 municipis que falten per
+   ingerir.
 5. OCR de la cua: els documents que el text natiu no ha pogut llegir
    (`docs/ocr-pendents.md`). El planejament ja té la segona onada en marxa
    (`rpuc.mjs --ocr`, amb Tesseract en català); la resta de tipus es buida amb
