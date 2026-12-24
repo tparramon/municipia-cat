@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 43,
-  "amb_text": 21,
+  "total": 45,
+  "amb_text": 22,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 14,
-  "pagines": 57,
+  "errors": 15,
+  "pagines": 58,
   "ocr": 0,
-  "pendents": 17
+  "pendents": 15
  },
- "pendents": 17,
+ "pendents": 15,
  "documents": [
   {
    "id": "CP-2026-b02e0f",
@@ -842,6 +842,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "CP-2023-c42f58",
+   "titol": "4 places de Netejador — Llista d'admesos i exclosos. Tribunal. Data de la prova — Data de la prova de català (BOPG 52)",
+   "data": "2023-03-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/52/20235202031.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/52/20235202031.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/52/20235202031.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2023-aeb2e6",
+   "titol": "4 places de Netejador — Convocatòria (BOE 18)",
+   "data": "2023-01-21",
+   "url": "https://www.boe.es/boe/dias/2023/01/21/pdfs/BOE-A-2023-1839.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2023/01/21/pdfs/BOE-A-2023-1839.pdf",
+   "fitxer": "documents/CP-2023-aeb2e6.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "dce5a7231e7be171",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13339160"
   }

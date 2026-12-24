@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "17088",
+  "nom": "Lladó",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://ca.llado.cat",
+  "slug_portal": "llado"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/llado/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-24",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2021-84b1a3",
+   "titol": "Activitat de casals d'estiu de 2021 i 2022",
+   "data": "2021-02-26",
+   "url": "https://cido.diba.cat/subvencions/11354429",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

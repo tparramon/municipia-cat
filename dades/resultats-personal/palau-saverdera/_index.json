@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 44,
-  "amb_text": 22,
+  "total": 46,
+  "amb_text": 23,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 14,
-  "pagines": 77,
+  "errors": 15,
+  "pagines": 78,
   "ocr": 0,
-  "pendents": 14
+  "pendents": 12
  },
- "pendents": 14,
+ "pendents": 12,
  "documents": [
   {
    "id": "RP-2026-29e649",
@@ -861,6 +861,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "RP-2022-6b18da",
+   "titol": "4 places de Netejador — Bases específiques. Convocatòria (BOPG 246)",
+   "data": "2022-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011857.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011857.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011857.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2022-f91205",
+   "titol": "4 places de Netejador — Oferta pública (DOGC 8678)",
+   "data": "2022-05-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929737&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929737&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-f91205.md",
+   "pagines": 1,
+   "paraules": 345,
+   "sha256": "423f548cea739538",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13339160"
   }

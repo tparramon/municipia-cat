@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/ullastrell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 13,
+  "total": 14,
   "amb_text": 4,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 53,
   "ocr": 0,
-  "pendents": 83
+  "pendents": 51
  },
- "pendents": 83,
+ "pendents": 51,
  "documents": [
   {
    "id": "RP-2025-1ba458",
@@ -274,6 +274,25 @@
    "pagines_text": 22,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/18517257"
+  },
+  {
+   "id": "RP-2024-4aa9cb",
+   "titol": "Borsa de treball de places d'educador de llar d'infants — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2024-11-14",
+   "url": "http://bop.diba.cat/anunci/3695415",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

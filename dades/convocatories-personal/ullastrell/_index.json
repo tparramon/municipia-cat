@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/ullastrell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 15,
+  "total": 16,
   "amb_text": 6,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 62,
   "ocr": 0,
-  "pendents": 78
+  "pendents": 51
  },
- "pendents": 78,
+ "pendents": 51,
  "documents": [
   {
    "id": "CP-2026-9fc74c",
@@ -307,6 +307,25 @@
    "extraccio": null,
    "estat": "sense-document",
    "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-e10cc4",
+   "titol": "1 plaça d'Arquitecte municipal — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2024-12-03",
+   "url": "http://bop.diba.cat/anunci/3705015",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

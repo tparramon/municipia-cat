@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 27,
-  "amb_text": 0,
+  "total": 29,
+  "amb_text": 1,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 19,
-  "pagines": 0,
+  "errors": 20,
+  "pagines": 4,
   "ocr": 0,
-  "pendents": 57
+  "pendents": 55
  },
- "pendents": 57,
+ "pendents": 55,
  "documents": [
   {
    "id": "CP-2026-c2c38a",
@@ -540,6 +540,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2025-b4ba6e",
+   "titol": "1 plaça d'Auxiliar administratiu pel projecte \"Va de feina 2025\" — Convocatòria (BOPG 48)",
+   "data": "2025-03-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/48/20254801860.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/48/20254801860.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/48/20254801860.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2025-ab8a14",
+   "titol": "1 plaça d'Auxiliar administratiu pel projecte \"Va de feina 2025\" — Bases específiques. Convocatòria (TA 0)",
+   "data": "2025-03-11",
+   "url": "https://mont-ras.cat/media/sites/157/BASES-REGULADORES-VA-DE-FEINA-2025.pdf",
+   "pdf": "https://mont-ras.cat/media/sites/157/BASES-REGULADORES-VA-DE-FEINA-2025.pdf",
+   "fitxer": "documents/CP-2025-ab8a14.md",
+   "pagines": 4,
+   "paraules": 1243,
+   "sha256": "062ab54b9b696dab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19075324"
   }
  ]
 }

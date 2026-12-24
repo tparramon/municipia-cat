@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 23,
-  "amb_text": 0,
+  "total": 24,
+  "amb_text": 1,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 14,
-  "pagines": 0,
+  "pagines": 15,
   "ocr": 0,
-  "pendents": 41
+  "pendents": 40
  },
- "pendents": 41,
+ "pendents": 40,
  "documents": [
   {
    "id": "RP-2026-4c5c0a",
@@ -464,6 +464,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2024-958a2f",
+   "titol": "1 plaça de Borsa de treball de places d'Auxiliar administratiu — Resultats (TA 0)",
+   "data": "2024-10-16",
+   "url": "https://mont-ras.cat/media/sites/157/ACTA-BORSA-AUX-ADMINISTRATIU-VA-OCT24-MONT-RAS.pdf",
+   "pdf": "https://mont-ras.cat/media/sites/157/ACTA-BORSA-AUX-ADMINISTRATIU-VA-OCT24-MONT-RAS.pdf",
+   "fitxer": "documents/RP-2024-958a2f.md",
+   "pagines": 15,
+   "paraules": 5161,
+   "sha256": "ac6dbf614fb70152",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17859641"
   }
  ]
 }

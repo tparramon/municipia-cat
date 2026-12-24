@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/torrelavit/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 18,
+  "total": 20,
   "amb_text": 8,
-  "sense_document": 8,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 89,
   "ocr": 0,
-  "pendents": 44
+  "pendents": 42
  },
- "pendents": 44,
+ "pendents": 42,
  "documents": [
   {
    "id": "RP-2026-ee7529",
@@ -352,10 +352,48 @@
    "fitxa": null
   },
   {
+   "id": "RP-2024-66cf0b",
+   "titol": "2 places d'Educador llar d'infants",
+   "data": "2024-07-19",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=511376&idens=828770005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "RP-2024-b11038",
    "titol": "1 plaça de Mestre llar d'infants",
    "data": "2024-07-19",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=511380&idens=828770005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2024-d24bd8",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2024-07-19",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=511385&idens=828770005",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
