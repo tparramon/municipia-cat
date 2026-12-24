@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 60,
-  "amb_text": 20,
+  "total": 70,
+  "amb_text": 30,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 40,
-  "pagines": 110,
+  "pagines": 140,
   "ocr": 0,
-  "pendents": 26
+  "pendents": 36
  },
- "pendents": 26,
+ "pendents": 36,
  "documents": [
   {
    "id": "OR-2024-f558b8",
@@ -618,6 +618,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2016-4cf452",
+   "titol": "Ordenança municipal reguladora de la gestió de residus de la construcció",
+   "data": "2016-10-03",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016016487.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016016487.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2016-4cf452.md",
+   "pagines": 4,
+   "paraules": 2312,
+   "sha256": "520044e224b1ccc4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6483053"
+  },
+  {
    "id": "OR-2016-1d381c",
    "titol": "Ordenança municipal reguladora de la gestió de residus de la construcció",
    "data": "2016-10-03",
@@ -635,6 +654,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2016-b673df",
+   "titol": "Ordenança municipal reguladora de la gestió de residus de la construcció — Aprovació inicial (BOPB 0)",
+   "data": "2016-07-15",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012596.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012596.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2016-b673df.md",
+   "pagines": 1,
+   "paraules": 127,
+   "sha256": "549fd3206d7a9ee7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6483053"
   },
   {
    "id": "OR-2016-5036dc",
@@ -656,6 +694,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2016-d695ab",
+   "titol": "Ordenança municipal reguladora de les normes de protecció del paratge dels Pèlags",
+   "data": "2016-02-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&02/022016001979.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&02/022016001979.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2016-d695ab.md",
+   "pagines": 8,
+   "paraules": 3053,
+   "sha256": "466746538807de8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1561795"
+  },
+  {
    "id": "OR-2016-fd69a4",
    "titol": "Ordenança municipal reguladora de les normes de protecció del paratge dels Pèlags",
    "data": "2016-02-16",
@@ -675,6 +732,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2015-d4d623",
+   "titol": "Ordenança municipal reguladora de les normes de protecció del paratge dels Pèlags — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2015-11-23",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015025300.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015025300.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2015-d4d623.md",
+   "pagines": 1,
+   "paraules": 134,
+   "sha256": "17b8d4b0858f76e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1561795"
+  },
+  {
    "id": "OR-2015-7f8181",
    "titol": "Ordenança municipal reguladora de les normes de protecció del paratge dels Pèlags — Aprovació inicial de modificació (BOPB 0)",
    "data": "2015-11-23",
@@ -692,6 +768,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2014-1d0f96",
+   "titol": "Ordenança municipal reguladora de les normes de protecció del paratge dels Pèlags — Aprovació definitiva (BOPB 0)",
+   "data": "2014-12-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032018.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032018.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2014-1d0f96.md",
+   "pagines": 8,
+   "paraules": 2815,
+   "sha256": "47cbd345188ebb59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1561795"
   },
   {
    "id": "OR-2014-308666",
@@ -808,6 +903,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2014-b0d338",
+   "titol": "Ordenança municipal reguladora de les normes de protecció del paratge dels Pèlags — Aprovació inicial (BOPB 0)",
+   "data": "2014-07-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014018538.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014018538.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2014-b0d338.md",
+   "pagines": 1,
+   "paraules": 131,
+   "sha256": "79c6821e06599914",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1561795"
+  },
+  {
    "id": "OR-2013-8c6e28",
    "titol": "Reglament de l'escola bressol Els Ocellets — Aprovació definitiva de modificació (BOPB 0)",
    "data": "2013-07-17",
@@ -865,6 +979,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2013-7bd0fc",
+   "titol": "Reglament regulador de les condicions d'accés i ús al butlletí d'informació municipal de l'Ajuntament de Vilobí del Penedès",
+   "data": "2013-07-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017142.pdf&06d3bd234c9bc6ea3a10f44dfc22bd722668b10d69cf86a9379b3714c1e9cc22",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017142.pdf&06d3bd234c9bc6ea3a10f44dfc22bd722668b10d69cf86a9379b3714c1e9cc22",
+   "fitxer": "documents/OR-2013-7bd0fc.md",
+   "pagines": 2,
+   "paraules": 849,
+   "sha256": "4cabbef619671fe4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/432835"
+  },
+  {
    "id": "OR-2013-b1f9b9",
    "titol": "Reglament regulador de les condicions d'accés i ús al butlletí d'informació municipal de l'Ajuntament de Vilobí del Penedès — Aprovació inicial (BOPB 0)",
    "data": "2013-05-23",
@@ -882,6 +1015,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2013-1d94bb",
+   "titol": "Reglament regulador de les condicions d'accés i ús al butlletí d'informació municipal de l'Ajuntament de Vilobí del Penedès — Aprovació inicial (BOPB 0)",
+   "data": "2013-05-23",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011704.pdf&db09ca05016ff4836e3f27904ce79ce01d867a84a8195a6ec669c7f696d6cc32",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011704.pdf&db09ca05016ff4836e3f27904ce79ce01d867a84a8195a6ec669c7f696d6cc32",
+   "fitxer": "documents/OR-2013-1d94bb.md",
+   "pagines": 1,
+   "paraules": 140,
+   "sha256": "da918fe2cfa6bf85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/432835"
   },
   {
    "id": "OR-2013-7f4455",
@@ -903,6 +1055,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2013-203fde",
+   "titol": "Reglament de l'escola bressol Els Ocellets — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2013-05-23",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011705.pdf&2963e87efc6ac99eb0366e53fd6805862ead56b3a9963b3cc216c487ca67ba4d",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011705.pdf&2963e87efc6ac99eb0366e53fd6805862ead56b3a9963b3cc216c487ca67ba4d",
+   "fitxer": "documents/OR-2013-203fde.md",
+   "pagines": 1,
+   "paraules": 128,
+   "sha256": "b219bc937e127864",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/336490"
+  },
+  {
    "id": "OR-2013-a2cd1b",
    "titol": "Ordenança municipal reguladora del procediment per a l'ús dels equipaments municipals",
    "data": "2013-01-22",
@@ -920,6 +1091,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2013-9415f9",
+   "titol": "Ordenança municipal reguladora del procediment per a l'ús dels equipaments municipals",
+   "data": "2013-01-22",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013001132.pdf&98d0982a3bafb6bc076885fe0d6b9703533a3a7288b46d7e1f687d0e21fe1dfb",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013001132.pdf&98d0982a3bafb6bc076885fe0d6b9703533a3a7288b46d7e1f687d0e21fe1dfb",
+   "fitxer": "documents/OR-2013-9415f9.md",
+   "pagines": 3,
+   "paraules": 1326,
+   "sha256": "c0974cfe70614d49",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/420232"
   },
   {
    "id": "OR-2012-d106db",
