@@ -51,7 +51,7 @@ const ONADES = [
   [
     { nom: 'indexa', fitxer: 'scripts/indexa-web.mjs' },
     { nom: 'publica', fitxer: 'scripts/publica-text.mjs' },
-    // Les mètriques de cada municipi (camp `metriques` de `web/public/dades/<slug>/index.json`)
+    // Les mètriques de cada municipi (camp `metriques` de `web/public/dades/<slug>/arbre.json`)
     // no tenen pas propi: les llança `indexa` al final, com les estadístiques.
     // Quan anaven en paral·lel, el `rm` del començament d'`indexa` les esborrava.
   ],

@@ -1,5 +1,11 @@
 {
   "version": 1,
-  "include": ["/text/*", "/api/*"],
-  "exclude": ["/text/*.json", "/text/*.bin"]
+  "include": ["/text/*", "/api/*", "/municipi/*"],
+  "exclude": [
+    "/text/*.json",
+    "/text/*.bin",
+    "/municipi/*/seccio/*",
+    "/municipi/*/document/*",
+    "/municipi/*/plens"
+  ]
 }

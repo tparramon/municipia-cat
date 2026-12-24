@@ -2,11 +2,21 @@
 // consumeix la web:
 //
 //   web/public/dades/index.json            mapa ine -> slug dels municipis
-//   web/public/dades/<slug>/index.json     arbre del portal (families > blocs > seccions)
+//   web/public/dades/<slug>/arbre.json     arbre del portal (families > blocs > seccions),
+//                                         resum i metriques, sense documents
+//   web/public/dades/<slug>/families/<id>.json   documents de cada familia (6)
+//   web/public/dades/<slug>/estat.json     cobertura, frescor, lectura i fonts
+//   web/public/dades/<slug>/fonts.json     d'on surt cada document
+//   web/public/dades/<slug>/novetats.json  i novetats.xml (Atom)
 //   web/public/dades/<slug>/taules.json   totes les taules grans del municipi
 //                                         (pressupostos, plantilles...), un sol
 //                                         fitxer per no passar el topall de
 //                                         20.000 fitxers de Cloudflare Pages
+//   web/public/dades/resum.json, xifres.json, estadistiques.json, seo.json,
+//   novetats-catalunya.json i comarques/*.xml
+//
+// Agrupar els documents per familia (6 fitxers) i no per seccio (135) es el
+// que manté el desplegament per sota del topall de fitxers (decisio 68).
 //
 // El text dels documents NO es copia aqui: cada document porta la `ruta` del seu
 // `.md` a `dades/`, i la web el demana a `/text/<ine>/<id>.md`. Aixi el
@@ -25,13 +35,31 @@ import { existsSync, readFileSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { parse as parseYaml } from 'yaml'
 import {
   NOMS_TIPUS,
   classificaDocumentRpuc,
   esPlanejamentGeneral,
   tipusDominant,
 } from '../web/src/lib/tipus.js'
-import { puntuacioDe } from '../web/src/lib/puntuacio.js'
+import {
+  dataPlausible,
+  estatFrescor,
+  minimLegalPlens,
+  normalitzaOrgan,
+  resumDimensions,
+} from '../web/src/lib/estat.js'
+import {
+  SITE,
+  arbreDe,
+  atomFeed,
+  construeixEstat,
+  construeixFonts,
+  construeixLectura,
+  construeixNovetats,
+  documentsDeIndex,
+  keyDe,
+} from './lib/estat-municipi.mjs'
 import { carregaCataleg, classifica } from './lib/ooff-classifica.mjs'
 import {
   OOFF_SECCIO,
@@ -44,6 +72,38 @@ const DADES = resolve(ARREL, 'dades')
 const CATALEG = resolve(ARREL, 'cataleg/transparencia.json')
 const DESTI = resolve(ARREL, 'web/public/dades')
 const CATALEG_OOFF = carregaCataleg()
+const AVUI = new Date().toISOString().slice(0, 10)
+
+// Directori oficial: població, correu i comarca. És el que fa servir la fitxa
+// i el que necessita el mínim legal de plens i les franges de població.
+const DIRECTORI = new Map(
+  JSON.parse(readFileSync(resolve(DADES, 'municipis.json'), 'utf8')).municipis.map((m) => [
+    m.ine,
+    m,
+  ])
+)
+
+// Municipis aparcats a la ingesta: la fitxa ho ha de poder dir sense fer veure
+// que no hi ha res.
+let INGESTA_ERRORS = {}
+try {
+  INGESTA_ERRORS = JSON.parse(readFileSync(resolve(DADES, 'ingesta-errors.json'), 'utf8'))
+} catch {
+  INGESTA_ERRORS = {}
+}
+
+// El graf de fonts d'un municipi, si existeix (només 76 dels 947 el tenen).
+function llegeixGraf(slug) {
+  const cami = resolve(DADES, 'portals', `${slug}.yaml`)
+  if (!existsSync(cami)) return null
+  try {
+    return parseYaml(readFileSync(cami, 'utf8'))
+  } catch {
+    return null
+  }
+}
+
+const ES_PAGINA = new Set(['pagina-portal', 'pagina-web', 'pagina-sede'])
 
 
 // El nom visible d'un tipus surt de NOMS_TIPUS; si no hi es, del nom de la
@@ -309,7 +369,13 @@ try {
     if (!entrada.isDirectory()) continue
     const index = JSON.parse(await readFile(resolve(DADES, 'plens', entrada.name, '_index.json'), 'utf8'))
     const ine = index.municipi?.ine
-    if (ine) plens.set(ine, index.resum ?? {})
+    if (ine) {
+      index.sessions = (index.sessions ?? []).map((s) => ({
+        ...s,
+        organ_normalitzat: normalitzaOrgan(s.organ),
+      }))
+      plens.set(ine, index)
+    }
   }
 } catch {
   /* encara no hi ha cap municipi amb plens */
@@ -344,9 +410,11 @@ async function llegeixTipus(tipus, slug) {
       id: tipus,
       nom: NOMS_TIPUS[tipus] ?? nomDeSeccio(meta.seccio ?? index.font?.seccio) ?? tipus,
       seccio: meta.seccio ?? index.font?.seccio ?? null,
+      font: meta.font ?? index.font?.tipus ?? null,
       resum: index.resum ?? {},
       revisat: index.revisat ?? null,
       index,
+      docs: documentsDeIndex(index),
       grups: taula || tipus === 'pagina-portal' ? [] : await grupsDe(tipus, origen, index),
       origen,
       taula,
@@ -385,6 +453,17 @@ for (const fet of llegits) {
   municipis.get(fet.ine).tipus.push(fet.tipus)
 }
 
+// Els tipus de dataset van primer i les pàgines del portal/web/seu després:
+// quan el portal enllaça el mateix document que ja ens ha arribat pel dataset,
+// el document vàlid és el del dataset i el del portal es descarta (issue #79).
+for (const dadesMunicipi of municipis.values()) {
+  dadesMunicipi.tipus.sort(
+    (a, b) =>
+      Number(ES_PAGINA.has(a.id)) - Number(ES_PAGINA.has(b.id)) ||
+      String(a.id).localeCompare(String(b.id))
+  )
+}
+
 // 2. Escriure la sortida.
 await rm(DESTI, { recursive: true, force: true })
 await mkdir(DESTI, { recursive: true })
@@ -393,6 +472,9 @@ const cataleg = JSON.parse(await readFile(CATALEG, 'utf8'))
 const mapa = {}
 const resums = {}
 const vistesOoff = {}
+const seo = {}
+const novetatsCatalunya = []
+const novetatsComarques = new Map()
 let totalDocs = 0
 
 for (const [ine, dadesMunicipi] of municipis) {
@@ -455,6 +537,59 @@ for (const [ine, dadesMunicipi] of municipis) {
     }
   }
 
+  const revisatMuni =
+    dadesMunicipi.tipus.map((t) => t.revisat).filter(Boolean).sort().pop() ?? null
+  const municipiDirectori = DIRECTORI.get(ine) ?? {}
+
+  // Què hem llegit nosaltres (issue #66) i quins documents són a dades. Les
+  // claus (sha256 o URL) serveixen perquè el portal no torni a comptar un
+  // document que ja ens ha arribat pel dataset (issue #79).
+  const totsDocs = []
+  for (const tipus of dadesMunicipi.tipus) {
+    const docs = [...(tipus.docs ?? [])].sort((a, b) => String(a.id).localeCompare(String(b.id)))
+    for (const doc of docs) {
+      if (doc.classe === 'pagina') continue
+      totsDocs.push({ doc, tipus: tipus.id })
+    }
+  }
+  const { lectura, unics: unicsDocs } = construeixLectura(totsDocs)
+  const clausDades = new Set()
+  for (const tipus of dadesMunicipi.tipus) {
+    if (ES_PAGINA.has(tipus.id)) continue
+    for (const doc of tipus.docs ?? []) {
+      if (doc.classe === 'pagina' || doc.estat === 'duplicat') continue
+      const clau = keyDe(doc)
+      if (clau) clausDades.add(clau)
+    }
+  }
+  // Quin document mana quan el mateix contingut és en dos tipus: el mateix
+  // criteri que `publica-text` (dataset abans que pàgina, i després tipus i id
+  // per ordre alfabètic), perquè la fitxa no enllaci un id que el catèleg de
+  // text pla no té (issue #79).
+  const guanyadors = new Map()
+  const candidats = []
+  for (const tipus of dadesMunicipi.tipus) {
+    for (const doc of tipus.docs ?? []) {
+      if (doc.classe === 'pagina' || doc.estat === 'duplicat') continue
+      const clau = keyDe(doc)
+      if (clau) candidats.push({ clau, tipus: tipus.id, id: String(doc.id) })
+    }
+  }
+  candidats.sort(
+    (a, b) =>
+      Number(ES_PAGINA.has(a.tipus)) - Number(ES_PAGINA.has(b.tipus)) ||
+      a.tipus.localeCompare(b.tipus) ||
+      a.id.localeCompare(b.id)
+  )
+  for (const c of candidats) {
+    if (!guanyadors.has(c.clau)) guanyadors.set(c.clau, `${c.tipus}:${c.id}`)
+  }
+  const esGuanyador = (tipusId, doc) => {
+    const clau = keyDe(doc)
+    return !clau || guanyadors.get(clau) === `${tipusId}:${doc.id}`
+  }
+  const seccionsEstat = []
+
   // Un document el poden enllacar tres seccions: es llegeix des de les tres
   // i compta una vegada al municipi. Aixo es el que fa el set.
   const vistosText = new Set()
@@ -500,7 +635,16 @@ for (const [ine, dadesMunicipi] of municipis) {
     // aquest ajuntament», i el POUM l'aprova ell però el publica la Generalitat.
     // Barrejar-ho faria que els 947 municipis sortissin amb el mateix dominant.
     if (tipus.id === 'planejament-rpuc') continue
-    const n = tipus.resum?.amb_text ?? tipus.resum?.total ?? 0
+    // Es compten els documents que queden després de treure'n els duplicats
+    // (issue #79): el resum de l'índex encara porta les dues còpies.
+    const n = (tipus.grups ?? [])
+      .flatMap((g) => g.documents ?? [])
+      .filter(
+        (d) =>
+          (d.estat === 'extret' || d.estat === 'publicada') &&
+          d.classe !== 'pagina' &&
+          esGuanyador(tipus.id, d)
+      ).length
     if (n) perTipus[tipus.id] = n
   }
   const families = []
@@ -528,6 +672,7 @@ for (const [ine, dadesMunicipi] of municipis) {
         // publicat l'ajuntament, i si hi comptés, els 947 municipis sortirien
         // amb cobertura sense haver-los revisat.
         let nDocumentsRpuc = 0
+        const datesSeccio = []
 
         for (const tipus of entrades) {
           mode = tipus.taula ? 'taula' : 'documents'
@@ -539,6 +684,9 @@ for (const [ine, dadesMunicipi] of municipis) {
           for (const grup of tipus.grups) {
             const documents = []
             for (const doc of grup.documents) {
+              if (doc.estat === 'duplicat') continue
+              if (!esGuanyador(tipus.id, doc)) continue
+              if (doc.classe !== 'pagina') datesSeccio.push(doc.data)
               const net = normalitza(doc, tipus.id, tipus.origen)
               // Les dues URL del RPUC es dedueixen de l'id i de l'expedient a
               // `web/src/lib/dades.js`: desar-les a cada document serien 420.000
@@ -588,6 +736,10 @@ for (const [ine, dadesMunicipi] of municipis) {
           const jaHiEs = new Set(grups.flatMap((g) => g.documents.map((d) => d.url)).filter(Boolean))
           const docsPortal = []
           for (const doc of pagina.documents) {
+            if (doc.estat === 'duplicat' || !esGuanyador('pagina-portal', doc)) continue
+            const clauDoc = keyDe(doc)
+            if (clauDoc && clausDades.has(clauDoc)) continue
+            datesSeccio.push(doc.data)
             const net = normalitza(doc, 'pagina-portal', origenPagines)
             if (net.url && jaHiEs.has(net.url)) continue
             if (net.url) jaHiEs.add(net.url)
@@ -620,6 +772,10 @@ for (const [ine, dadesMunicipi] of municipis) {
           )
           const docsWeb = []
           for (const doc of pagina.web) {
+            if (doc.estat === 'duplicat' || !esGuanyador('pagina-web', doc)) continue
+            const clauDoc = keyDe(doc)
+            if (clauDoc && clausDades.has(clauDoc)) continue
+            datesSeccio.push(doc.data)
             const net = normalitza(doc, 'pagina-web', origenWeb)
             if (net.url && jaHiEs.has(net.url)) continue
             if (net.url) jaHiEs.add(net.url)
@@ -648,6 +804,10 @@ for (const [ine, dadesMunicipi] of municipis) {
           )
           const docsSede = []
           for (const doc of pagina.seu) {
+            if (doc.estat === 'duplicat' || !esGuanyador('pagina-sede', doc)) continue
+            const clauDoc = keyDe(doc)
+            if (clauDoc && clausDades.has(clauDoc)) continue
+            datesSeccio.push(doc.data)
             const net = normalitza(doc, 'pagina-sede', origenSede)
             if (net.url && jaHiEs.has(net.url)) continue
             if (net.url) jaHiEs.add(net.url)
@@ -715,6 +875,42 @@ for (const [ine, dadesMunicipi] of municipis) {
         if (teDades) seccionsAmbDades += 1
         else if (tePagina) seccionsAmbPagina += 1
         else if (paginaBuida) seccionsPaginaBuida += 1
+
+        // Estat de la secció per a les quatre dimensions (issue #66): separa
+        // el que no ha publicat l'ajuntament del que encara no hem llegit.
+        const docsSeccio = grups.flatMap((g) => g.documents ?? [])
+        const llegiblesSeccio = docsSeccio.filter(
+          (d) => d.estat === 'extret' || d.estat === 'publicada'
+        ).length
+        let coberturaSeccio
+        if (teDades) coberturaSeccio = 'amb-text'
+        else if (tePagina) coberturaSeccio = 'nomes-pagina'
+        else if (paginaBuida) coberturaSeccio = 'en-blanc'
+        else if (docsSeccio.length > 0 && llegiblesSeccio === 0) coberturaSeccio = 'publicat-no-llegit'
+        else if (entrades.length > 0 || pagina || docsSeccio.length > 0) coberturaSeccio = 'sense-font'
+        else coberturaSeccio = 'no-revisat'
+
+        const datesValides = datesSeccio
+          .map((d) => dataPlausible(d, { avui: AVUI, max: revisatMuni ?? AVUI }))
+          .filter(Boolean)
+          .sort()
+        const ultimSeccio = datesValides.at(-1) ?? null
+        const frescorSeccio = estatFrescor({
+          ultim: ultimSeccio,
+          periodicitat: seccio.periodicitat,
+          revisat: revisatMuni ?? AVUI,
+          avui: AVUI,
+        })
+        seccionsEstat.push({
+          id: seccio.id,
+          familia: familia.id,
+          periodicitat: seccio.periodicitat,
+          ultim: ultimSeccio,
+          frescor: frescorSeccio,
+          data_portal: pagina?.pagina?.data ?? null,
+          cobertura: coberturaSeccio,
+          n: nDocuments + nPortal,
+        })
 
         // Data de la darrera actualitzacio que declara el portal. Es l'unic
         // senyal de manteniment: una seccio de 2017 diu mes que cap text.
@@ -811,10 +1007,51 @@ for (const [ine, dadesMunicipi] of municipis) {
   }
 
   const datesOrdenades = datesPortal.sort()
+
+  // Les quatre dimensions del municipi (issue #66), les fonts (issue #67) i
+  // les novetats (issue #73). Es generen aquí mateix perquè surten del mateix
+  // recorregut que l'arbre i no poden quedar desfasades.
+  const nomMunicipi = dadesMunicipi.municipi.nom ?? municipiDirectori.nom ?? dadesMunicipi.slug
+  const comarcaMunicipi =
+    dadesMunicipi.municipi.comarca ?? municipiDirectori.comarca ?? null
+  const provinciaMunicipi =
+    dadesMunicipi.municipi.provincia ?? municipiDirectori.provincia ?? null
+  const graf = llegeixGraf(dadesMunicipi.slug)
+  const fonts = construeixFonts({
+    ine,
+    municipi: { ...municipiDirectori, ...dadesMunicipi.municipi },
+    portal,
+    tipus: dadesMunicipi.tipus,
+    plensIndex: plens.get(ine) ?? null,
+    graf,
+    revisat: revisatMuni,
+    totsDocs,
+  })
+  const estat = construeixEstat({
+    ine,
+    estatLectura: lectura,
+    fonts,
+    seccions: seccionsEstat,
+    plensIndex: plens.get(ine) ?? null,
+    població: municipiDirectori.poblacio ?? null,
+    revisat: revisatMuni ?? AVUI,
+    avui: AVUI,
+  })
+  const dimensions = resumDimensions(estat)
+  const novetats = construeixNovetats({
+    nom: nomMunicipi,
+    ine,
+    unics: unicsDocs,
+    avui: AVUI,
+    revisat: revisatMuni ?? AVUI,
+  })
+  const ingesta = INGESTA_ERRORS[ine] ?? null
+
   const sortida = {
     slug: dadesMunicipi.slug,
-    municipi: dadesMunicipi.municipi,
-    revisat: dadesMunicipi.tipus.map((t) => t.revisat).filter(Boolean).sort().pop() ?? null,
+    municipi: { ...municipiDirectori, ...dadesMunicipi.municipi },
+    revisat: revisatMuni,
+    ingesta: ingesta ? { motiu: ingesta.motiu ?? null, aparcat: Boolean(ingesta.aparcat), data: ingesta.data ?? null } : null,
     portal: {
       url: portal.url,
       slug: portal.slug,
@@ -855,30 +1092,113 @@ for (const [ine, dadesMunicipi] of municipis) {
       tipus_dominant: tipusDominant(perTipus),
       // Sessions estandarditzades (plens, juntes de govern) i quants PDFs
       // seus tenen el text transcrit.
-      sessions: plens.get(ine)?.sessions ?? 0,
-      sessions_amb_documents: plens.get(ine)?.amb_documents ?? 0,
+      sessions: plens.get(ine)?.resum?.sessions ?? 0,
+      sessions_amb_documents: plens.get(ine)?.resum?.amb_documents ?? 0,
+      // Les quatre xifres del llistat (issue #66): cap índex compost.
+      ...dimensions,
+      // Per comparar municipis semblants i explicar frescor a la fitxa.
+      ultim_document: estat.ajuntament.frescor.ultim_document,
+      publicat_no_llegit: estat.ajuntament.cobertura.publicat_no_llegit,
+      plens_ultima: estat.ajuntament.frescor.plens.ultima_sessio,
+      plens_any:
+        estat.ajuntament.frescor.plens.per_any.find(
+          (p) => p.any === Number(AVUI.slice(0, 4))
+        )?.sessions ?? 0,
+      plens_minim: estat.ajuntament.frescor.plens.minim_legal_any,
     },
     families,
   }
 
-  // La puntuació es calcula aquí, amb el resum ja complet, perquè la fitxa del
-  // municipi i el llistat no l'hagin de recalcular amb criteris diferents.
-  sortida.resum.puntuacio = puntuacioDe(sortida.resum)
-
-  await writeFile(resolve(destiMun, 'index.json'), `${JSON.stringify(sortida)}\n`, 'utf8')
+  // L'arbre sense documents: la fitxa no ha de baixar els 2,4 MB de l'índex
+  // sencer d'un municipi gran només per pintar les 135 seccions (issue #69).
+  // Els documents viuen a `families/<id>.json` (una per família, sis en total),
+  // que només baixa la vista de secció o de document quan li cal.
+  await writeFile(
+    resolve(destiMun, 'arbre.json'),
+    `${JSON.stringify(arbreDe(sortida))}\n`,
+    'utf8'
+  )
+  const familiesDesti = resolve(destiMun, 'families')
+  await mkdir(familiesDesti, { recursive: true })
+  for (const familia of sortida.families) {
+    await writeFile(
+      resolve(familiesDesti, `${familia.id}.json`),
+      `${JSON.stringify({ familia })}\n`,
+      'utf8'
+    )
+  }
+  await writeFile(resolve(destiMun, 'estat.json'), `${JSON.stringify(estat)}\n`, 'utf8')
+  await writeFile(resolve(destiMun, 'fonts.json'), `${JSON.stringify(fonts)}\n`, 'utf8')
+  const novetatsPubliques = novetats.map((n) => ({
+    id: n.id,
+    tipus: n.tipus,
+    titol: n.titol,
+    data: n.data,
+    seccio: n.seccio,
+    url: n.url,
+    estat: n.estat,
+  }))
+  await writeFile(
+    resolve(destiMun, 'novetats.json'),
+    `${JSON.stringify({ esquema: 1, ine, generat: AVUI, municipi: dadesMunicipi.municipi.nom, novetats: novetatsPubliques })}\n`,
+    'utf8'
+  )
+  await writeFile(
+    resolve(destiMun, 'novetats.xml'),
+    atomFeed({
+      titol: `Novetats de ${nomMunicipi} · MunicipIA`,
+      id: `${SITE}/dades/${dadesMunicipi.slug}/novetats.xml`,
+      link: `${SITE}/municipi/${ine}`,
+      self: `${SITE}/dades/${dadesMunicipi.slug}/novetats.xml`,
+      items: novetatsPubliques.map((n) => ({ ...n, ine })),
+      updated: novetatsPubliques[0]?.data ?? revisatMuni ?? AVUI,
+    }),
+    'utf8'
+  )
+  // Per a la portada («aquesta setmana»), el fil de Catalunya i els de comarca.
+  for (const n of novetats) {
+    novetatsCatalunya.push({ ...n, ine, nom: nomMunicipi })
+  }
+  if (comarcaMunicipi) {
+    const llista = novetatsComarques.get(comarcaMunicipi) ?? []
+    for (const n of novetats.slice(0, 10)) {
+      llista.push({ ...n, ine, nom: nomMunicipi })
+    }
+    novetatsComarques.set(comarcaMunicipi, llista)
+  }
   if (Object.keys(taulesMunicipi).length) {
     await writeFile(resolve(destiMun, 'taules.json'), `${JSON.stringify(taulesMunicipi)}\n`, 'utf8')
   }
+  seo[ine] = {
+    ine,
+    slug: dadesMunicipi.slug,
+    nom: nomMunicipi,
+    comarca: comarcaMunicipi,
+    provincia: provinciaMunicipi,
+    poblacio: municipiDirectori.poblacio ?? null,
+    documents: sortida.resum.documents,
+    seccions: sortida.resum.seccions,
+    amb_dades: sortida.resum.amb_dades,
+    actualitzat: sortida.resum.actualitzat ?? sortida.revisat,
+    revisat: sortida.revisat,
+    cob: dimensions.cob,
+    fres: dimensions.fres,
+    lect: dimensions.lect,
+    fonts: dimensions.fonts,
+  }
   resums[ine] = {
     slug: dadesMunicipi.slug,
-    nom: dadesMunicipi.municipi.nom,
+    nom: nomMunicipi,
+    comarca: comarcaMunicipi,
+    provincia: provinciaMunicipi,
+    poblacio: municipiDirectori.poblacio ?? null,
     ...sortida.resum,
     revisat: sortida.revisat,
   }
 
   const resum = sortida.resum
   console.log(
-    `${dadesMunicipi.municipi.nom} (${ine}): ${resum.seccions} seccions, ` +
+    `${nomMunicipi} (${ine}): ${resum.seccions} seccions, ` +
       `${resum.amb_dades} amb documents, ${resum.amb_pagina} amb text de la pàgina, ` +
       `${resum.pagina_buida} amb la pàgina en blanc, ` +
       `${resum.documents} documents, ${resum.pagines} pàgines`
@@ -886,6 +1206,81 @@ for (const [ine, dadesMunicipi] of municipis) {
 }
 
 await writeFile(resolve(DESTI, 'index.json'), `${JSON.stringify(mapa, null, 2)}\n`, 'utf8')
+
+// Mapa petit per a la Pages Function de SEO (issue #70): no ha de llegir el
+// resum.json sencer de 860 KB a cada petició d'un municipi.
+await writeFile(resolve(DESTI, 'seo.json'), `${JSON.stringify(seo)}\n`, 'utf8')
+
+// Novetats de tot Catalunya per a la portada (issue #73): els deu documents
+// més recents i les xifres de l'última setmana.
+const setmanaDes = new Date(Date.parse(`${AVUI}T00:00:00Z`) - 6 * 86400000)
+  .toISOString()
+  .slice(0, 10)
+const alaSetmana = novetatsCatalunya.filter((n) => n.data >= setmanaDes)
+const municipisSetmana = new Set(alaSetmana.map((n) => n.ine))
+novetatsCatalunya.sort(
+  (a, b) => b.data.localeCompare(a.data) || String(a.titol).localeCompare(String(b.titol), 'ca')
+)
+const topCatalunya = novetatsCatalunya.slice(0, 10)
+await writeFile(
+  resolve(DESTI, 'novetats-catalunya.json'),
+  `${JSON.stringify({
+    esquema: 1,
+    generat: AVUI,
+    setmana: {
+      desde: setmanaDes,
+      fins: AVUI,
+      documents: alaSetmana.length,
+      municipis: municipisSetmana.size,
+    },
+    novetats: topCatalunya.map((n) => ({
+      id: n.id,
+      tipus: n.tipus,
+      titol: n.titol,
+      data: n.data,
+      seccio: n.seccio,
+      url: n.url,
+      estat: n.estat,
+      ine: n.ine,
+      nom: n.nom,
+    })),
+  })}\n`,
+  'utf8'
+)
+
+// Fils Atom per comarca: els 30 documents més recents dels municipis de la
+// comarca. Es desen com a fitxers estàtics (42), no per Function.
+const slugComarca = (nom) =>
+  String(nom)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+await mkdir(resolve(DESTI, 'comarques'), { recursive: true })
+for (const [comarca, llista] of novetatsComarques) {
+  llista.sort(
+    (a, b) => b.data.localeCompare(a.data) || String(a.titol).localeCompare(String(b.titol), 'ca')
+  )
+  const top = llista.slice(0, 30)
+  const slug = slugComarca(comarca)
+  await writeFile(
+    resolve(DESTI, 'comarques', `${slug}.xml`),
+    atomFeed({
+      titol: `Novetats de ${comarca} · MunicipIA`,
+      id: `${SITE}/dades/comarques/${slug}.xml`,
+      link: `${SITE}/?comarca=${encodeURIComponent(comarca)}`,
+      self: `${SITE}/dades/comarques/${slug}.xml`,
+      items: top.map((n) => ({
+        ...n,
+        titol: `${n.nom}: ${n.titol}`,
+        enllac: `${SITE}/municipi/${n.ine}/document/${encodeURIComponent(n.id)}`,
+      })),
+      updated: top[0]?.data ?? AVUI,
+    }),
+    'utf8'
+  )
+}
 // Cataleg public (sense expressions regulars) i matriu «qui te que» de tot
 // Catalunya: un fitxer petit amb INE -> indices de `codis` que te publicats.
 const matriuOoff = construeixMatriu(vistesOoff, CATALEG_OOFF)
@@ -905,6 +1300,42 @@ await writeFile(
   `${JSON.stringify(resums, null, 2)}\n`,
   'utf8'
 )
+// El directori sencer (458 KB) i el meta, que també és el peu de pàgina.
+const directoriDades = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))
+const metaDirectori = directoriDades.meta
+// El mateix resum sense el detall que la portada i la fitxa no necessiten
+// (per tipus, paraules, dates...). És el que demanen la portada, el llistat i
+// la comparació amb municipis semblants: 237 KB en lloc de 1,2 MB, i arriba
+// amb la resta de la fitxa perquè no deixi un buit que mogui el peu (CLS,
+// issue #69). Porta prou camps perquè el llistat pugui pintar el directori
+// sense carregar `municipis.json` al bundle.
+const resumsCurt = {}
+for (const municipi of directoriDades.municipis) {
+  const ine = String(municipi.ine)
+  const r = resums[ine]
+  if (!r) continue
+  resumsCurt[ine] = {
+    slug: r.slug,
+    nom: r.nom,
+    comarca: r.comarca,
+    provincia: r.provincia,
+    poblacio: r.poblacio,
+    documents: r.documents,
+    pagines: r.pagines,
+    seccions: r.seccions,
+    amb_dades: r.amb_dades,
+    cob: r.cob,
+    fres: r.fres,
+    lect: r.lect,
+    fonts: r.fonts,
+    plens_any: r.plens_any,
+    revisat: r.revisat,
+  }
+}
+await writeFile(resolve(DESTI, 'resums-curt.json'), `${JSON.stringify(resumsCurt)}\n`, 'utf8')
+// La capçalera del peu (font i llicència del directori), en un fitxer diminut:
+// així `App.vue` no ha d'importar `municipis.json` sencer al bundle (issue #69).
+await writeFile(resolve(DESTI, 'meta.json'), `${JSON.stringify(metaDirectori)}\n`, 'utf8')
 console.log(`Web: ${totalDocs} documents amb text en ${municipis.size} municipis.`)
 
 // Les estadistiques de portada surten del mateix resum: aixi qualsevol build
