@@ -1,0 +1,226 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://municipia.cat/esquemes/index.schema.json",
+  "title": "dades/<tipus>/<municipi>/_index.json",
+  "description": "Índex d'un tipus de document en un municipi. Les claus són permissives: cada tipus hi afegeix camps (expedients, exercicis, pendents, sessions...). El que es valida és el que comparteixen tots.",
+  "type": "object",
+  "required": [
+    "municipi",
+    "resum",
+    "revisat"
+  ],
+  "properties": {
+    "municipi": {
+      "type": "object",
+      "required": [
+        "ine",
+        "nom"
+      ],
+      "properties": {
+        "ine": {
+          "type": "string",
+          "pattern": "^[0-9]{5}$"
+        },
+        "nom": {
+          "type": "string",
+          "minLength": 1
+        },
+        "comarca": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provincia": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "web": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "font": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ]
+    },
+    "revisat": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "resum": {
+      "type": "object"
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/document"
+      }
+    },
+    "ooff": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/document"
+      }
+    },
+    "anuncis": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/document"
+      }
+    },
+    "expedients": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "exercicis": {
+      "type": "array",
+      "items": {
+        "type": [
+          "integer",
+          "string",
+          "object"
+        ]
+      }
+    },
+    "pendents": {
+      "type": [
+        "array",
+        "number",
+        "object",
+        "null"
+      ]
+    },
+    "avisos": {
+      "type": "array"
+    },
+    "sessions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "definitions": {
+    "document": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "number"
+          ]
+        },
+        "titol": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "data": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}(-[0-9]{2}-[0-9]{2})?$"
+        },
+        "any": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "estat": {
+          "type": "string",
+          "enum": [
+            "extret",
+            "sense-text",
+            "error",
+            "sense-document",
+            "pendent-ocr",
+            "duplicat",
+            "publicada",
+            "no-publicada",
+            "dins-anunci",
+            "modificada",
+            "referenciada",
+            "nomes-modificacio"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pdf": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fitxer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "classe": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "seccio": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "motiu": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dins_de": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "veure": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

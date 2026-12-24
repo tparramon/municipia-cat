@@ -1,1101 +1,1236 @@
 {
- "versio": 1,
- "descripcio": "Cataleg de seccions del portal de transparencia AOC/seu-e. Cada seccio te la URL oficial i els datasets oberts que la nodreixen.",
- "plataforma": "seu-e",
- "familes": [
-  {
-   "id": "accio-de-govern-i-normativa",
-   "nom": "Acció de govern i normativa",
-   "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa",
-   "blocs": [
+  "versio": 2,
+  "descripcio": "Cataleg de seccions del portal de transparencia AOC/seu-e. Cada seccio te la URL oficial i els datasets oberts que la nodreixen.",
+  "plataforma": "seu-e",
+  "familes": [
     {
-     "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics",
-     "nom": "Acció de govern i grups polítics",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics",
-     "seccions": [
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-       "nom": "Acords de Junta de Govern",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-       "nom": "Actes administratius amb incidència al domini públic i als serveis públics",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-       "nom": "Actes de Ple",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-       "datasets": [
-        "agn-ag-actes-de-ple"
-       ]
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa",
-       "nom": "Actes objecte de revisió en via administrativa",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-       "nom": "Convocatòries de sessions del Ple",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius",
-       "nom": "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
-       "nom": "Notícies i opinions sobre les actuacions de govern i de l'oposició",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
-       "nom": "Opinions i propostes dels grups municipals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
-       "nom": "Resolucions administratives i judicials rellevants",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-       "nom": "Resolucions i decrets",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
-       "nom": "Tauler d'edictes i anuncis",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
-       "datasets": []
-      }
-     ]
+      "id": "accio-de-govern-i-normativa",
+      "nom": "Acció de govern i normativa",
+      "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa",
+      "blocs": [
+        {
+          "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics",
+          "nom": "Acció de govern i grups polítics",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics",
+          "seccions": [
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+              "nom": "Acords de Junta de Govern",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+              "datasets": [],
+              "periodicitat": "sessio"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+              "nom": "Actes administratius amb incidència al domini públic i als serveis públics",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+              "nom": "Actes de Ple",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+              "datasets": [
+                "agn-ag-actes-de-ple"
+              ],
+              "periodicitat": "sessio"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa",
+              "nom": "Actes objecte de revisió en via administrativa",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+              "nom": "Convocatòries de sessions del Ple",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+              "datasets": [],
+              "periodicitat": "sessio"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius",
+              "nom": "Dictàmens de la Comissió Jurídica Assessora i altres òrgans consultius",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/dictamens-de-la-comissio-juridica-assessora-i-altres-organs-consultius",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
+              "nom": "Notícies i opinions sobre les actuacions de govern i de l'oposició",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
+              "nom": "Opinions i propostes dels grups municipals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+              "nom": "Resolucions administratives i judicials rellevants",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+              "nom": "Resolucions i decrets",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+              "nom": "Tauler d'edictes i anuncis",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu",
+          "nom": "Gestió documental i arxiu",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu",
+          "seccions": [
+            {
+              "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
+              "nom": "Calendari de conservació i règim d'accés documental",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+              "nom": "Instruments de descripció documental",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
+              "nom": "Quadre de classificació documental",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents",
+              "nom": "Registre d'eliminació de documents",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        },
+        {
+          "id": "accio-de-govern-i-normativa/normativa-plans-i-programes",
+          "nom": "Normativa, plans i programes",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes",
+          "seccions": [
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/avaluacio-de-l-aplicacio-de-les-normes",
+              "nom": "Avaluació de l'aplicació de les normes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/avaluacio-de-l-aplicacio-de-les-normes",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+              "nom": "Calendari i padrons fiscals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+              "datasets": [
+                "agn-ag-calendaris-i-padrons-fiscals"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes",
+              "nom": "Directives, instruccions, circulars i respostes a consultes sobre les normes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+              "nom": "Estatuts",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+              "datasets": [
+                "agn-n-estatuts"
+              ],
+              "periodicitat": "mandat"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+              "nom": "Memòries i documents dels projectes normatius en curs",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+              "nom": "Ordenances fiscals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+              "datasets": [
+                "agn-n-ordenances-fiscals"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+              "nom": "Ordenances reguladores i reglaments",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+              "datasets": [
+                "agn-n-ordenances-reguladores-i-reglaments"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+              "nom": "Plans i programes destacats sobre les polítiques públiques",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+              "nom": "Plecs de clàusules generals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+              "datasets": [
+                "agn-n-plecs-de-clausules-generals"
+              ],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius",
+              "nom": "Tipus impositius",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius",
+              "datasets": [
+                "agn-npp-tipus-impositius"
+              ],
+              "periodicitat": "anual"
+            }
+          ]
+        },
+        {
+          "id": "accio-de-govern-i-normativa/urbanisme",
+          "nom": "Urbanisme",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme",
+          "seccions": [
+            {
+              "id": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+              "nom": "Estudis d'impacte ambiental i paisatgístic",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
+              "nom": "Informació geogràfica d'urbanisme",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+              "nom": "Normativa d'urbanisme",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+              "nom": "Planejament urbanístic",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme",
+              "nom": "Plans territorials d'urbanisme",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu",
-     "nom": "Gestió documental i arxiu",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu",
-     "seccions": [
-      {
-       "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
-       "nom": "Calendari de conservació i règim d'accés documental",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
-       "nom": "Instruments de descripció documental",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
-       "nom": "Quadre de classificació documental",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents",
-       "nom": "Registre d'eliminació de documents",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/registre-d-eliminacio-de-documents",
-       "datasets": []
-      }
-     ]
+      "id": "contractes-convenis-i-subvencions",
+      "nom": "Contractes, convenis i subvencions",
+      "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions",
+      "blocs": [
+        {
+          "id": "contractes-convenis-i-subvencions/convenis-i-subvencions",
+          "nom": "Convenis i subvencions",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions",
+          "seccions": [
+            {
+              "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+              "nom": "Ajuts atorgats",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+              "nom": "Convenis de col·laboració",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+              "datasets": [
+                "registre-de-convenis-de-col-laboracio-i-cooperacio"
+              ],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
+              "nom": "Convenis urbanístics",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+              "nom": "Convocatòries de subvencions i ajuts",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+              "datasets": [
+                "cc-c-convocatories-subvencions-i-ajuts"
+              ],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis",
+              "nom": "Informació de l'execució dels convenis",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/retribucio-de-les-persones-directives-beneficiaries-de-subvencions",
+              "nom": "Retribució de les persones directives beneficiàries de subvencions",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/retribucio-de-les-persones-directives-beneficiaries-de-subvencions",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+              "nom": "Subvencions atorgades",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+              "datasets": [
+                "cc-c-concessions-subvencions-i-ajuts-minhap"
+              ],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica",
+          "nom": "Informació de la contractació pública",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica",
+          "seccions": [
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/consultes-mes-frequents-sobre-contractacio",
+              "nom": "Consultes més freqüents sobre contractació",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/consultes-mes-frequents-sobre-contractacio",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio",
+              "nom": "Criteris interpretatius de contractació",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment",
+              "nom": "Informe de contractes adjudicats segons el procediment",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+              "nom": "Òrgans de contractació",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/personal-adscrit-pels-concessionaris-i-retribucions",
+              "nom": "Personal adscrit pels concessionaris i retribucions",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/personal-adscrit-pels-concessionaris-i-retribucions",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-d-empreses-classificades",
+              "nom": "Registre d'empreses classificades",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-d-empreses-classificades",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
+              "nom": "Registre de licitadors",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
+              "nom": "Resolucions de recursos, actes de desistiment, renúncia i resolució de contractes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "contractes-convenis-i-subvencions/relacio-de-contractes",
+          "nom": "Relació de contractes",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes",
+          "seccions": [
+            {
+              "id": "contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats",
+              "nom": "Contractes programats",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+              "nom": "Licitacions en tràmit (perfil de contractant)",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-de-contractes",
+              "nom": "Modificacions de contractes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-de-contractes",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+              "nom": "Registre de factures",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
+              "nom": "Relació de contractes adjudicats (històrics)",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+              "nom": "Relació de contractes menors (històric)",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
+              "nom": "Relació de proveïdors, adjudicataris i/o contractistes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "accio-de-govern-i-normativa/normativa-plans-i-programes",
-     "nom": "Normativa, plans i programes",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes",
-     "seccions": [
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/avaluacio-de-l-aplicacio-de-les-normes",
-       "nom": "Avaluació de l'aplicació de les normes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/avaluacio-de-l-aplicacio-de-les-normes",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-       "nom": "Calendari i padrons fiscals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-       "datasets": [
-        "agn-ag-calendaris-i-padrons-fiscals"
-       ]
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes",
-       "nom": "Directives, instruccions, circulars i respostes a consultes sobre les normes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
-       "nom": "Estatuts",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
-       "datasets": [
-        "agn-n-estatuts"
-       ]
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-       "nom": "Memòries i documents dels projectes normatius en curs",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-       "nom": "Ordenances fiscals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-       "datasets": [
-        "agn-n-ordenances-fiscals"
-       ]
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-       "nom": "Ordenances reguladores i reglaments",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-       "datasets": [
-        "agn-n-ordenances-reguladores-i-reglaments"
-       ]
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-       "nom": "Plans i programes destacats sobre les polítiques públiques",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
-       "nom": "Plecs de clàusules generals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
-       "datasets": [
-        "agn-n-plecs-de-clausules-generals"
-       ]
-      },
-      {
-       "id": "accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius",
-       "nom": "Tipus impositius",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius",
-       "datasets": [
-        "agn-npp-tipus-impositius"
-       ]
-      }
-     ]
+      "id": "gestio-economica",
+      "nom": "Gestió econòmica",
+      "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica",
+      "blocs": [
+        {
+          "id": "gestio-economica/gestio-economica",
+          "nom": "Gestió econòmica",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica",
+          "seccions": [
+            {
+              "id": "gestio-economica/gestio-economica/auditories-de-comptes",
+              "nom": "Auditories de comptes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/gestio-economica/cost-efectiu-dels-serveis",
+              "nom": "Cost efectiu dels serveis",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/cost-efectiu-dels-serveis",
+              "datasets": [
+                "ge-ge-cost-efectiu-serveis-minhap"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/gestio-economica/endeutament",
+              "nom": "Endeutament",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/endeutament",
+              "datasets": [
+                "ge-ge-endeutament"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/gestio-economica/indicadors-de-gestio-economica",
+              "nom": "Indicadors de gestió econòmica",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/indicadors-de-gestio-economica",
+              "datasets": [
+                "resum-indicadors-economics-ens"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+              "nom": "Període Mitjà de Pagament a Proveïdors (PMP)",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+              "datasets": [
+                "ge-ge-termini-pagament-proveidors"
+              ],
+              "periodicitat": "trimestral"
+            }
+          ]
+        },
+        {
+          "id": "gestio-economica/patrimoni",
+          "nom": "Patrimoni",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni",
+          "seccions": [
+            {
+              "id": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+              "nom": "Informació relativa a la gestió del patrimoni",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
+              "nom": "Inventari de béns mobles de valor històric i artístic",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+              "nom": "Inventari de vehicles oficials",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+              "nom": "Inventari general del patrimoni",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni",
+              "datasets": [],
+              "periodicitat": "anual"
+            }
+          ]
+        },
+        {
+          "id": "gestio-economica/pressupost",
+          "nom": "Pressupost",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost",
+          "seccions": [
+            {
+              "id": "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria",
+              "nom": "Compliment dels objectius d’estabilitat pressupostària",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria",
+              "datasets": [
+                "ge-p-compliment-obj-estabilitat-pressupostaria"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/compte-general",
+              "nom": "Compte general",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+              "nom": "Execució pressupostària trimestral",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+              "datasets": [],
+              "periodicitat": "trimestral"
+            },
+            {
+              "id": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
+              "nom": "Informació de les campanyes institucionals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/liquidacio-del-pressupost",
+              "nom": "Liquidació del pressupost",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost",
+              "datasets": [
+                "liquidacio-del-pressupost-execucio-per-capitols"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
+              "nom": "Despeses: classificació econòmica",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
+              "datasets": [
+                "ge-p-liquidacions-per-programes-detallat"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
+              "nom": "Despeses per programa",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
+              "datasets": [
+                "ge-p-liquidacions-per-programes-detallat"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
+              "nom": "Ingressos: classificació econòmica",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
+              "datasets": [
+                "ge-p-liquidacions-per-principals-ingressos-tributaris"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/modificacio-de-pressupostos",
+              "nom": "Modificació de pressupostos",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos",
+              "datasets": [],
+              "periodicitat": "trimestral"
+            },
+            {
+              "id": "gestio-economica/pressupost/pressupost",
+              "nom": "Pressupost",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost",
+              "datasets": [
+                "ge-p-pressupostos-i-plantilles"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/pressupost/despeses-classificacio-economica",
+              "nom": "Despeses: classificació econòmica",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica",
+              "datasets": [
+                "ge-p-pressupostos-per-programes-detallat"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/pressupost/despeses-per-programa",
+              "nom": "Despeses per programa",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa",
+              "datasets": [
+                "ge-p-pressupostos-per-programes-detallat"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
+              "nom": "Ingressos: classificació econòmica",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
+              "datasets": [
+                "ge-p-pressupostos-per-principals-ingressos-tributaris"
+              ],
+              "periodicitat": "anual"
+            }
+          ]
+        }
+      ]
     },
     {
-     "id": "accio-de-govern-i-normativa/urbanisme",
-     "nom": "Urbanisme",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme",
-     "seccions": [
-      {
-       "id": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
-       "nom": "Estudis d'impacte ambiental i paisatgístic",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
-       "nom": "Informació geogràfica d'urbanisme",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-       "nom": "Normativa d'urbanisme",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-       "nom": "Planejament urbanístic",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-       "datasets": []
-      },
-      {
-       "id": "accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme",
-       "nom": "Plans territorials d'urbanisme",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme",
-       "datasets": []
-      }
-     ]
+      "id": "informacio-institucional-i-organitzativa",
+      "nom": "Informació institucional i organitzativa",
+      "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa",
+      "blocs": [
+        {
+          "id": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica",
+          "nom": "Bon Govern i Integritat Pública",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica",
+          "seccions": [
+            {
+              "id": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+              "nom": "Codi de conducta dels alts càrrecs i de bon govern",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes",
+              "nom": "Registre de grups d'interès",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        },
+        {
+          "id": "informacio-institucional-i-organitzativa/empleats-publics",
+          "nom": "Empleats públics",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics",
+          "seccions": [
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals",
+              "nom": "Alliberats/ades sindicals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+              "nom": "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+              "datasets": [
+                "iio-p-convenis-funcionarials-laborals-sindicals"
+              ],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+              "nom": "Convocatòries de personal",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+              "datasets": [
+                "iio-p-convocatories-personal"
+              ],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
+              "nom": "Llistes de personal per cada procés de formació i/o promoció",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+              "nom": "Plantilla d'empleats públics",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
+              "nom": "Relació de contractes temporals i d'interinatge",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+              "nom": "Relació de llocs de treball (RLT)",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
+              "nom": "Resolucions sobre el règim d'incompatibilitats dels empleats públics",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa",
+              "nom": "Responsable de comunicació/premsa",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+              "nom": "Resultats de les convocatòries de personal",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+              "datasets": [
+                "iio-p-convocatories-personal-resultats"
+              ],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+              "nom": "Retribucions, indemnitzacions i dietes dels empleats públics",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens",
+              "nom": "Tècnics/es de l'ens",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        },
+        {
+          "id": "informacio-institucional-i-organitzativa/informacio-institucional",
+          "nom": "Informació institucional",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional",
+          "seccions": [
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats",
+              "nom": "Agenda d'activitats",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs",
+              "nom": "Agenda institucional dels alts càrrecs",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+              "nom": "Competències i funcions",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
+              "nom": "Dades estadístiques",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
+              "datasets": [
+                "iio-ii-padro-municipal-habitants-per-municipi-any-i-sexe"
+              ],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/dades-generals-de-l-ens",
+              "nom": "Dades generals de l'ens",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-generals-de-l-ens",
+              "datasets": [
+                "iio-ii-dades-generals-ens",
+                "iio-ii-dades-eadministracio-ens"
+              ],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal",
+              "nom": "Informació del terme municipal",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
+              "nom": "Informació històrica sobre el municipi",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+              "nom": "Organigrama de l'ens",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
+              "nom": "Organismes dels que forma part",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
+              "datasets": [
+                "iio-ii-organismes-dels-que-forma-part"
+              ],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
+              "nom": "Organismes dependents o vinculats",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
+              "datasets": [
+                "iio-ii-organismes-dependents"
+              ],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-que-el-formen",
+              "nom": "Organismes que el formen",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-que-el-formen",
+              "datasets": [
+                "iio-ii-organismes-que-el-formen"
+              ],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats",
+              "nom": "Registre de funcionaris habilitats",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        },
+        {
+          "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions",
+          "nom": "Organització política i retribucions",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions",
+          "seccions": [
+            {
+              "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+              "nom": "Alts càrrecs, personal directiu i càrrecs eventuals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+              "nom": "Càrrecs electes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+              "datasets": [
+                "iio-op-carrecs-electes"
+              ],
+              "periodicitat": "mandat"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+              "nom": "Cartipàs: organització política",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+              "datasets": [
+                "iio-op-cartipas"
+              ],
+              "periodicitat": "mandat"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+              "nom": "Grups polítics/municipals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+              "datasets": [],
+              "periodicitat": "sessio"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+              "nom": "Òrgans de govern i funcions",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+              "datasets": [],
+              "periodicitat": "mandat"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+              "nom": "Resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+              "datasets": [],
+              "periodicitat": "anual"
+            }
+          ]
+        },
+        {
+          "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals",
+          "nom": "Protecció de dades personals",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals",
+          "seccions": [
+            {
+              "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
+              "nom": "Delegat/da de Protecció de Dades",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+              "nom": "Exercici dels drets relatius a la protecció de dades personals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
+              "nom": "Registre de les activitats de tractament de dades personals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "participacio",
+      "nom": "Participació",
+      "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio",
+      "blocs": [
+        {
+          "id": "participacio/agenda-i-activitats-de-les-associacions",
+          "nom": "Agenda i activitats de les associacions",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/agenda-i-activitats-de-les-associacions",
+          "seccions": [
+            {
+              "id": "participacio/agenda-i-activitats-de-les-associacions",
+              "nom": "Agenda i activitats de les associacions",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/agenda-i-activitats-de-les-associacions",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
+          "nom": "Consultes més freqüents rebudes per la ciutadania o organitzacions",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
+          "seccions": [
+            {
+              "id": "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
+              "nom": "Consultes més freqüents rebudes per la ciutadania o organitzacions",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "participacio/directori-d-associacions-i-entitats",
+          "nom": "Directori d'associacions i entitats",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats",
+          "seccions": [
+            {
+              "id": "participacio/directori-d-associacions-i-entitats",
+              "nom": "Directori d'associacions i entitats",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats",
+              "datasets": [],
+              "periodicitat": "anual"
+            }
+          ]
+        },
+        {
+          "id": "participacio/espais-de-participacio-ciutadana",
+          "nom": "Espais de participació ciutadana",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana",
+          "seccions": [
+            {
+              "id": "participacio/espais-de-participacio-ciutadana",
+              "nom": "Espais de participació ciutadana",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
+          "nom": "Normativa, reglaments i directrius de participació ciutadana",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
+          "seccions": [
+            {
+              "id": "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
+              "nom": "Normativa, reglaments i directrius de participació ciutadana",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        },
+        {
+          "id": "participacio/processos-participatius-en-tramit",
+          "nom": "Processos participatius en tràmit",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit",
+          "seccions": [
+            {
+              "id": "participacio/processos-participatius-en-tramit",
+              "nom": "Processos participatius en tràmit",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "participacio/xarxes-socials",
+          "nom": "Xarxes socials",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/xarxes-socials",
+          "seccions": [
+            {
+              "id": "participacio/xarxes-socials",
+              "nom": "Xarxes socials",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/xarxes-socials",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serveis-i-tramits",
+      "nom": "Serveis i tràmits",
+      "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits",
+      "blocs": [
+        {
+          "id": "serveis-i-tramits/estat-dels-serveis",
+          "nom": "Estat dels serveis",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis",
+          "seccions": [
+            {
+              "id": "serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques",
+              "nom": "Avaluacions de les polítiques públiques",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics",
+              "nom": "Avaluacions de qualitat dels serveis públics",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis",
+              "nom": "Incidències de serveis",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "serveis-i-tramits/estat-dels-serveis/incidencies-de-transit",
+              "nom": "Incidències de trànsit",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-transit",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
+              "nom": "Indicadors de transparència",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "serveis-i-tramits/estat-dels-serveis/informacio-de-contaminacio-de-l-aire",
+              "nom": "Informació de la contaminació de l'aire",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/informacio-de-contaminacio-de-l-aire",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        },
+        {
+          "id": "serveis-i-tramits/serveis",
+          "nom": "Serveis",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis",
+          "seccions": [
+            {
+              "id": "serveis-i-tramits/serveis/atencio-ciutadana",
+              "nom": "Atenció ciutadana",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "serveis-i-tramits/serveis/calendari-dies-inhabils",
+              "nom": "Calendari dies inhàbils",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
+              "nom": "Catàleg i cartes de serveis",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "serveis-i-tramits/serveis/equipaments-municipals",
+              "nom": "Equipaments municipals",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals",
+              "datasets": [],
+              "periodicitat": "puntual"
+            }
+          ]
+        },
+        {
+          "id": "serveis-i-tramits/tramits",
+          "nom": "Tràmits",
+          "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits",
+          "seccions": [
+            {
+              "id": "serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
+              "nom": "Catàleg de tràmits i procediments",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
+              "datasets": [],
+              "periodicitat": "anual"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
+              "nom": "El meu espai personal",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/factures-electroniques",
+              "nom": "Factures electròniques",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/finestreta-unica-empresarial-fue",
+              "nom": "Finestreta Única Empresarial (FUE)",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/finestreta-unica-empresarial-fue",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/gestio-tributaria",
+              "nom": "Gestió tributària",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/instancia-generica",
+              "nom": "Instància genèrica",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/notificacions-electroniques",
+              "nom": "Notificacions electròniques",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/notificacions-electroniques",
+              "datasets": [],
+              "periodicitat": "continu"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
+              "nom": "Sol·licitud d'accés a la informació pública",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
+              "datasets": [],
+              "periodicitat": "puntual"
+            },
+            {
+              "id": "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes",
+              "nom": "Suggeriments, queixes i propostes",
+              "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/suggeriments-queixes-i-propostes",
+              "datasets": [],
+              "periodicitat": "continu"
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "contractes-convenis-i-subvencions",
-   "nom": "Contractes, convenis i subvencions",
-   "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions",
-   "blocs": [
-    {
-     "id": "contractes-convenis-i-subvencions/convenis-i-subvencions",
-     "nom": "Convenis i subvencions",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions",
-     "seccions": [
-      {
-       "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
-       "nom": "Ajuts atorgats",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-       "nom": "Convenis de col·laboració",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-       "datasets": [
-        "registre-de-convenis-de-col-laboracio-i-cooperacio"
-       ]
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
-       "nom": "Convenis urbanístics",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-       "nom": "Convocatòries de subvencions i ajuts",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-       "datasets": [
-        "cc-c-convocatories-subvencions-i-ajuts"
-       ]
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis",
-       "nom": "Informació de l'execució dels convenis",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/retribucio-de-les-persones-directives-beneficiaries-de-subvencions",
-       "nom": "Retribució de les persones directives beneficiàries de subvencions",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/retribucio-de-les-persones-directives-beneficiaries-de-subvencions",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-       "nom": "Subvencions atorgades",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-       "datasets": [
-        "cc-c-concessions-subvencions-i-ajuts-minhap"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica",
-     "nom": "Informació de la contractació pública",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica",
-     "seccions": [
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/consultes-mes-frequents-sobre-contractacio",
-       "nom": "Consultes més freqüents sobre contractació",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/consultes-mes-frequents-sobre-contractacio",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio",
-       "nom": "Criteris interpretatius de contractació",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment",
-       "nom": "Informe de contractes adjudicats segons el procediment",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
-       "nom": "Òrgans de contractació",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/personal-adscrit-pels-concessionaris-i-retribucions",
-       "nom": "Personal adscrit pels concessionaris i retribucions",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/personal-adscrit-pels-concessionaris-i-retribucions",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-d-empreses-classificades",
-       "nom": "Registre d'empreses classificades",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-d-empreses-classificades",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
-       "nom": "Registre de licitadors",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
-       "nom": "Resolucions de recursos, actes de desistiment, renúncia i resolució de contractes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "contractes-convenis-i-subvencions/relacio-de-contractes",
-     "nom": "Relació de contractes",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes",
-     "seccions": [
-      {
-       "id": "contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats",
-       "nom": "Contractes programats",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-       "nom": "Licitacions en tràmit (perfil de contractant)",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-de-contractes",
-       "nom": "Modificacions de contractes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-de-contractes",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-       "nom": "Registre de factures",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
-       "nom": "Relació de contractes adjudicats (històrics)",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-       "nom": "Relació de contractes menors (històric)",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-       "datasets": []
-      },
-      {
-       "id": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
-       "nom": "Relació de proveïdors, adjudicataris i/o contractistes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
-       "datasets": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "gestio-economica",
-   "nom": "Gestió econòmica",
-   "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica",
-   "blocs": [
-    {
-     "id": "gestio-economica/gestio-economica",
-     "nom": "Gestió econòmica",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica",
-     "seccions": [
-      {
-       "id": "gestio-economica/gestio-economica/auditories-de-comptes",
-       "nom": "Auditories de comptes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/gestio-economica/cost-efectiu-dels-serveis",
-       "nom": "Cost efectiu dels serveis",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/cost-efectiu-dels-serveis",
-       "datasets": [
-        "ge-ge-cost-efectiu-serveis-minhap"
-       ]
-      },
-      {
-       "id": "gestio-economica/gestio-economica/endeutament",
-       "nom": "Endeutament",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/endeutament",
-       "datasets": [
-        "ge-ge-endeutament"
-       ]
-      },
-      {
-       "id": "gestio-economica/gestio-economica/indicadors-de-gestio-economica",
-       "nom": "Indicadors de gestió econòmica",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/indicadors-de-gestio-economica",
-       "datasets": [
-        "resum-indicadors-economics-ens"
-       ]
-      },
-      {
-       "id": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
-       "nom": "Període Mitjà de Pagament a Proveïdors (PMP)",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
-       "datasets": [
-        "ge-ge-termini-pagament-proveidors"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gestio-economica/patrimoni",
-     "nom": "Patrimoni",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni",
-     "seccions": [
-      {
-       "id": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-       "nom": "Informació relativa a la gestió del patrimoni",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
-       "nom": "Inventari de béns mobles de valor històric i artístic",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-       "nom": "Inventari de vehicles oficials",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
-       "nom": "Inventari general del patrimoni",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "gestio-economica/pressupost",
-     "nom": "Pressupost",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost",
-     "seccions": [
-      {
-       "id": "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria",
-       "nom": "Compliment dels objectius d’estabilitat pressupostària",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria",
-       "datasets": [
-        "ge-p-compliment-obj-estabilitat-pressupostaria"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/compte-general",
-       "nom": "Compte general",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/compte-general",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-       "nom": "Execució pressupostària trimestral",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
-       "nom": "Informació de les campanyes institucionals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/pressupost/liquidacio-del-pressupost",
-       "nom": "Liquidació del pressupost",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost",
-       "datasets": [
-        "liquidacio-del-pressupost-execucio-per-capitols"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
-       "nom": "Despeses: classificació econòmica",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-classificacio-economica",
-       "datasets": [
-        "ge-p-liquidacions-per-programes-detallat"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
-       "nom": "Despeses per programa",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/despeses-per-programa",
-       "datasets": [
-        "ge-p-liquidacions-per-programes-detallat"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
-       "nom": "Ingressos: classificació econòmica",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/liquidacio-del-pressupost/ingressos-classificacio-economica",
-       "datasets": [
-        "ge-p-liquidacions-per-principals-ingressos-tributaris"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/modificacio-de-pressupostos",
-       "nom": "Modificació de pressupostos",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos",
-       "datasets": []
-      },
-      {
-       "id": "gestio-economica/pressupost/pressupost",
-       "nom": "Pressupost",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost",
-       "datasets": [
-        "ge-p-pressupostos-i-plantilles"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/pressupost/despeses-classificacio-economica",
-       "nom": "Despeses: classificació econòmica",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-classificacio-economica",
-       "datasets": [
-        "ge-p-pressupostos-per-programes-detallat"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/pressupost/despeses-per-programa",
-       "nom": "Despeses per programa",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/despeses-per-programa",
-       "datasets": [
-        "ge-p-pressupostos-per-programes-detallat"
-       ]
-      },
-      {
-       "id": "gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
-       "nom": "Ingressos: classificació econòmica",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost/ingressos-classificacio-economica",
-       "datasets": [
-        "ge-p-pressupostos-per-principals-ingressos-tributaris"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "informacio-institucional-i-organitzativa",
-   "nom": "Informació institucional i organitzativa",
-   "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa",
-   "blocs": [
-    {
-     "id": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica",
-     "nom": "Bon Govern i Integritat Pública",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica",
-     "seccions": [
-      {
-       "id": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-       "nom": "Codi de conducta dels alts càrrecs i de bon govern",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes",
-       "nom": "Registre de grups d'interès",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "informacio-institucional-i-organitzativa/empleats-publics",
-     "nom": "Empleats públics",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics",
-     "seccions": [
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals",
-       "nom": "Alliberats/ades sindicals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
-       "nom": "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
-       "datasets": [
-        "iio-p-convenis-funcionarials-laborals-sindicals"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-       "nom": "Convocatòries de personal",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-       "datasets": [
-        "iio-p-convocatories-personal"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
-       "nom": "Llistes de personal per cada procés de formació i/o promoció",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-       "nom": "Plantilla d'empleats públics",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
-       "nom": "Relació de contractes temporals i d'interinatge",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-       "nom": "Relació de llocs de treball (RLT)",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
-       "nom": "Resolucions sobre el règim d'incompatibilitats dels empleats públics",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa",
-       "nom": "Responsable de comunicació/premsa",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/responsable-de-comunicacio/premsa",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-       "nom": "Resultats de les convocatòries de personal",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-       "datasets": [
-        "iio-p-convocatories-personal-resultats"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-       "nom": "Retribucions, indemnitzacions i dietes dels empleats públics",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens",
-       "nom": "Tècnics/es de l'ens",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/tecnics-de-l-ens",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "informacio-institucional-i-organitzativa/informacio-institucional",
-     "nom": "Informació institucional",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional",
-     "seccions": [
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats",
-       "nom": "Agenda d'activitats",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs",
-       "nom": "Agenda institucional dels alts càrrecs",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-       "nom": "Competències i funcions",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
-       "nom": "Dades estadístiques",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-estadistiques",
-       "datasets": [
-        "iio-ii-padro-municipal-habitants-per-municipi-any-i-sexe"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/dades-generals-de-l-ens",
-       "nom": "Dades generals de l'ens",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/dades-generals-de-l-ens",
-       "datasets": [
-        "iio-ii-dades-generals-ens",
-        "iio-ii-dades-eadministracio-ens"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal",
-       "nom": "Informació del terme municipal",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
-       "nom": "Informació històrica sobre el municipi",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
-       "nom": "Organigrama de l'ens",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
-       "nom": "Organismes dels que forma part",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
-       "datasets": [
-        "iio-ii-organismes-dels-que-forma-part"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
-       "nom": "Organismes dependents o vinculats",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
-       "datasets": [
-        "iio-ii-organismes-dependents"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-que-el-formen",
-       "nom": "Organismes que el formen",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-que-el-formen",
-       "datasets": [
-        "iio-ii-organismes-que-el-formen"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats",
-       "nom": "Registre de funcionaris habilitats",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions",
-     "nom": "Organització política i retribucions",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions",
-     "seccions": [
-      {
-       "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
-       "nom": "Alts càrrecs, personal directiu i càrrecs eventuals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
-       "nom": "Càrrecs electes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
-       "datasets": [
-        "iio-op-carrecs-electes"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-       "nom": "Cartipàs: organització política",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-       "datasets": [
-        "iio-op-cartipas"
-       ]
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
-       "nom": "Grups polítics/municipals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
-       "nom": "Òrgans de govern i funcions",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-       "nom": "Resolucions relatives a les declaracions d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals",
-     "nom": "Protecció de dades personals",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals",
-     "seccions": [
-      {
-       "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
-       "nom": "Delegat/da de Protecció de Dades",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-       "nom": "Exercici dels drets relatius a la protecció de dades personals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals",
-       "datasets": []
-      },
-      {
-       "id": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
-       "nom": "Registre de les activitats de tractament de dades personals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
-       "datasets": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "participacio",
-   "nom": "Participació",
-   "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio",
-   "blocs": [
-    {
-     "id": "participacio/agenda-i-activitats-de-les-associacions",
-     "nom": "Agenda i activitats de les associacions",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/agenda-i-activitats-de-les-associacions",
-     "seccions": [
-      {
-       "id": "participacio/agenda-i-activitats-de-les-associacions",
-       "nom": "Agenda i activitats de les associacions",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/agenda-i-activitats-de-les-associacions",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
-     "nom": "Consultes més freqüents rebudes per la ciutadania o organitzacions",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
-     "seccions": [
-      {
-       "id": "participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
-       "nom": "Consultes més freqüents rebudes per la ciutadania o organitzacions",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/consultes-mes-frequents-rebudes-per-la-ciutadania-o-organitzacions",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "participacio/directori-d-associacions-i-entitats",
-     "nom": "Directori d'associacions i entitats",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats",
-     "seccions": [
-      {
-       "id": "participacio/directori-d-associacions-i-entitats",
-       "nom": "Directori d'associacions i entitats",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/directori-d-associacions-i-entitats",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "participacio/espais-de-participacio-ciutadana",
-     "nom": "Espais de participació ciutadana",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana",
-     "seccions": [
-      {
-       "id": "participacio/espais-de-participacio-ciutadana",
-       "nom": "Espais de participació ciutadana",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/espais-de-participacio-ciutadana",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
-     "nom": "Normativa, reglaments i directrius de participació ciutadana",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
-     "seccions": [
-      {
-       "id": "participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
-       "nom": "Normativa, reglaments i directrius de participació ciutadana",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/normativa-reglaments-i-directrius-de-participacio-ciutadana",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "participacio/processos-participatius-en-tramit",
-     "nom": "Processos participatius en tràmit",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit",
-     "seccions": [
-      {
-       "id": "participacio/processos-participatius-en-tramit",
-       "nom": "Processos participatius en tràmit",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/processos-participatius-en-tramit",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "participacio/xarxes-socials",
-     "nom": "Xarxes socials",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/xarxes-socials",
-     "seccions": [
-      {
-       "id": "participacio/xarxes-socials",
-       "nom": "Xarxes socials",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/participacio/xarxes-socials",
-       "datasets": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "serveis-i-tramits",
-   "nom": "Serveis i tràmits",
-   "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits",
-   "blocs": [
-    {
-     "id": "serveis-i-tramits/estat-dels-serveis",
-     "nom": "Estat dels serveis",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis",
-     "seccions": [
-      {
-       "id": "serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques",
-       "nom": "Avaluacions de les polítiques públiques",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics",
-       "nom": "Avaluacions de qualitat dels serveis públics",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis",
-       "nom": "Incidències de serveis",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/estat-dels-serveis/incidencies-de-transit",
-       "nom": "Incidències de trànsit",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-transit",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
-       "nom": "Indicadors de transparència",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/estat-dels-serveis/informacio-de-contaminacio-de-l-aire",
-       "nom": "Informació de la contaminació de l'aire",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/informacio-de-contaminacio-de-l-aire",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "serveis-i-tramits/serveis",
-     "nom": "Serveis",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis",
-     "seccions": [
-      {
-       "id": "serveis-i-tramits/serveis/atencio-ciutadana",
-       "nom": "Atenció ciutadana",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/serveis/calendari-dies-inhabils",
-       "nom": "Calendari dies inhàbils",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
-       "nom": "Catàleg i cartes de serveis",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/serveis/equipaments-municipals",
-       "nom": "Equipaments municipals",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals",
-       "datasets": []
-      }
-     ]
-    },
-    {
-     "id": "serveis-i-tramits/tramits",
-     "nom": "Tràmits",
-     "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits",
-     "seccions": [
-      {
-       "id": "serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
-       "nom": "Catàleg de tràmits i procediments",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
-       "nom": "El meu espai personal",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/estat-dels-meus-tramits-carpeta-del-ciutada",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/factures-electroniques",
-       "nom": "Factures electròniques",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/finestreta-unica-empresarial-fue",
-       "nom": "Finestreta Única Empresarial (FUE)",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/finestreta-unica-empresarial-fue",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/gestio-tributaria",
-       "nom": "Gestió tributària",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/gestio-tributaria",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/instancia-generica",
-       "nom": "Instància genèrica",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/notificacions-electroniques",
-       "nom": "Notificacions electròniques",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/notificacions-electroniques",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
-       "nom": "Sol·licitud d'accés a la informació pública",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
-       "datasets": []
-      },
-      {
-       "id": "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes",
-       "nom": "Suggeriments, queixes i propostes",
-       "url": "https://seu-e.cat/ca/web/{slug}/govern-obert-i-transparencia/serveis-i-tramits/tramits/suggeriments-queixes-i-propostes",
-       "datasets": []
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
