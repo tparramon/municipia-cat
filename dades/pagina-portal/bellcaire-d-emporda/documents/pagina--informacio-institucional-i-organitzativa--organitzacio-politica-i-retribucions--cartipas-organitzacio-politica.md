@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17018"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/bellcairedemporda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 193
+paraules: 239
 extraccio: "html"
 motor: "6"
 ---
@@ -84,3 +84,8 @@ Distribució de les àrees municipals:
 - Alcaldia.
 
 - Personal.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15799922) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2021-10-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9143277) | False |

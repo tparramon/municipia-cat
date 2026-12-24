@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17123"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/palolderevardit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-23"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 198
+paraules: 258
 extraccio: "html"
 motor: "6"
 ---
@@ -48,3 +48,9 @@ Totes les ordenances fiscals vigents
 - [Descarrega 15 - taxa per usos excepcionals dels camins i vies rurals municipals](https://seu-e.cat/documents/839633/4466772/15+-+taxa+per+usos+excepcionals+dels+camins+i+vies+rurals+municipals/c9a0d2ad-135f-4733-851f-5092317e0971)
 
 - [Descarrega 16 - taxa per aprofitament especial del domini públic local a favor d'emreses explotadores de serveis de subministraments d'interès general](https://seu-e.cat/documents/839633/4466772/16+-+taxa+per+aprofitament+especial+del+domini+p%C3%BAblic+local+a+favor+d%27emreses+explotadores+de+serveis+de+subministraments+d%27inter%C3%A8s+general/095bfd66-636d-47dc-9c49-2e8ca40ea8b5)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22276964) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-02-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20576489) | True |
+| Ordenances fiscals per a l'any 2024 | 2024-10-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16332674) | True |

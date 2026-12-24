@@ -26,10 +26,10 @@ Data de creació: Juliol 2023
 |  |  |
 | --- | --- |
 | Responsable del tractament | Ajuntament de Viladamat |
-| Dades de contacte | Plaça de l’1 d’Octubre, 1 Viladamat Telèfon: 972 788 082 a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1a7b706f746e7b777f746e5a6c73767b7e7b777b6e34797b6e) |
+| Dades de contacte | Plaça de l’1 d’Octubre, 1 Viladamat Telèfon: 972 788 082 a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#36575c435842575b53584276405f5a5752575b574218555742) |
 | Representant del responsable | Dolors Pons Sais |
 | Delegat de protecció de dades | Servei d’Assistència i Cooperació als Municipis de la Diputació de Girona |
-| Dades de contacte | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b3c3c1dcc7d6d0d0dadcd7d6d7d2d7d6c0f3d7d7d4da9dd0d2c7) |
+| Dades de contacte | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aededcc1dacbcdcdc7c1cacbcacfcacbddeecacac9c780cdcfda) |
 
 ÒRGANS DE GOVERN
 
@@ -408,7 +408,7 @@ PROCESSOS PARTICIPATIUS
 |  |  |
 | --- | --- |
 | Responsable del tractament | Ajuntament de Viladamat |
-| Dades de contacte | Plaça de l’1 d’Octubre, 1 Viladamat Telèfon: 972 788 082 a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1a7b706f746e7b777f746e5a6c73767b7e7b777b6e34797b6e) |
+| Dades de contacte | Plaça de l’1 d’Octubre, 1 Viladamat Telèfon: 972 788 082 a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#36575c435842575b53584276405f5a5752575b574218555742) |
 | Representant del responsable | Dolors Pons Sais |
 | Delegat de protecció de dades | Servei d’Assistència i Cooperació als Municipis de la Diputació de Girona |
-| Dades de contacte | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b3c3c1dcc7d6d0d0dadcd7d6d7d2d7d6c0f3d7d7d4da9dd0d2c7) |
+| Dades de contacte | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aededcc1dacbcdcdc7c1cacbcacfcacbddeecacac9c780cdcfda) |
