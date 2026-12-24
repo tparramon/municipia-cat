@@ -119,7 +119,9 @@ function validaFitxer(cami) {
   return 1
 }
 
-const fitxers = tot ? totsElsFitxers() : canviats ? gitDiff() : explicits
+// `--des`/`--fins` també volen dir «els canviats en aquest rang»: és el que
+// fa servir la CI quan la branca base no es diu `origin/main`.
+const fitxers = tot ? totsElsFitxers() : canviats || des || fins !== 'HEAD' ? gitDiff() : explicits
 if (!fitxers.length) {
   console.log('Cap fitxer de dades a validar.')
   process.exit(0)
