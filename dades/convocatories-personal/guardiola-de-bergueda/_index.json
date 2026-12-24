@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 11,
-  "amb_text": 10,
+  "total": 16,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 35,
+  "pagines": 45,
   "ocr": 0,
-  "pendents": 55
+  "pendents": 50
  },
- "pendents": 55,
+ "pendents": 50,
  "documents": [
   {
    "id": "CP-2026-6b2961",
@@ -143,6 +143,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/21275701"
   },
   {
+   "id": "CP-2026-6d07f9",
+   "titol": "Borsa de treball de places d'Oficial de manteniment d'obres — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2026-04-07",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809960009&idEdicte=620685",
+   "pdf": "https://tauler.seu-e.cat/api/documents/63be6808-d4d4-442a-b170-3f45cfbb94b9/info?ens=809960009",
+   "fitxer": "documents/CP-2026-6d07f9.md",
+   "pagines": 2,
+   "paraules": 529,
+   "sha256": "2bec9bb3d9c645da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21068376"
+  },
+  {
    "id": "CP-2026-71f87a",
    "titol": "1 plaça d'Oficial d'instal·lacions — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (BOPB 0)",
    "data": "2026-03-31",
@@ -200,6 +219,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/21275701"
   },
   {
+   "id": "CP-2026-313910",
+   "titol": "Borsa de treball de places d'Oficial de manteniment d'obres — Llista d'admesos i exclosos (TA 0)",
+   "data": "2026-03-20",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809960009&idEdicte=618212",
+   "pdf": "https://tauler.seu-e.cat/api/documents/59d7072a-b89c-436d-9b98-98dd44310a8b/info?ens=809960009",
+   "fitxer": "documents/CP-2026-313910.md",
+   "pagines": 2,
+   "paraules": 297,
+   "sha256": "011fa216ffbf4d3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21068376"
+  },
+  {
    "id": "CP-2026-a1ee17",
    "titol": "1 plaça de Socorrista aquàtic per a la piscina municipal — Oferta pública (BOPB 0)",
    "data": "2026-03-19",
@@ -236,6 +274,63 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19331497"
+  },
+  {
+   "id": "CP-2026-525701",
+   "titol": "1 plaça de Peó de jardineria. Pla Local d'Ocupació",
+   "data": "2026-03-05",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809960009&idEdicte=615648",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6907a593-9604-44d9-b717-5d6fcffe290e/info?ens=809960009",
+   "fitxer": "documents/CP-2026-525701.md",
+   "pagines": 2,
+   "paraules": 442,
+   "sha256": "cebdc254256f5202",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21053959"
+  },
+  {
+   "id": "CP-2026-2c3edd",
+   "titol": "1 plaça de Peó de jardineria. Pla Local d'Ocupació — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2026-02-26",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809960009&idEdicte=614486",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a5b3dc33-0c59-4b12-ba39-f91588ffcb68/info?ens=809960009",
+   "fitxer": "documents/CP-2026-2c3edd.md",
+   "pagines": 2,
+   "paraules": 487,
+   "sha256": "79b0344b6d007eaf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21053959"
+  },
+  {
+   "id": "CP-2026-14f24b",
+   "titol": "1 plaça de Peó de jardineria. Pla Local d'Ocupació — Modificació — Llista admesos i exclosos (TA 0)",
+   "data": "2026-02-20",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809960009&idEdicte=613525",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b37497d2-e437-45da-bc74-3308c4d848a2/info?ens=809960009",
+   "fitxer": "documents/CP-2026-14f24b.md",
+   "pagines": 2,
+   "paraules": 642,
+   "sha256": "2138043ef1183288",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21053959"
   }
  ]
 }

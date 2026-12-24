@@ -4,7 +4,7 @@
   "nom": "Vilajuïga",
   "comarca": "Alt Empordà",
   "provincia": "Girona",
-  "web": "http://www.vilajuiga.cat",
+  "web": "https://www.vilajuiga.cat/ca",
   "slug_portal": "vilajuiga"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/vilajuiga/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 12,
   "amb_text": 4,
-  "sense_document": 1,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 7,
+  "errors": 6,
   "pagines": 4,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2026-17a907",
@@ -113,8 +115,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/18172134 (https://ssl4.ddgi.cat/bopV1/pdf/2024/192/202419208565.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -190,7 +192,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13852374 (https://docs.gestionaweb.cat/2063/insta-ncia-subvencio-llibres-1899923.doc: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13852374 (https://docs.gestionaweb.cat/2063/insta-ncia-subvencio-llibres-1899923.doc: docs.gestionaweb.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -209,7 +211,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11776867 (https://docs.gestionaweb.cat/2063/x2021000213-voidv4-1641491.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11776867 (https://docs.gestionaweb.cat/2063/x2021000213-voidv4-1641491.pdf: docs.gestionaweb.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -228,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12080526 (https://docs.gestionaweb.cat/2063/1-bases-reguladores-subvencions-esportives-1620187.pdf: docs.gestionaweb.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12080526 (https://docs.gestionaweb.cat/2063/1-bases-reguladores-subvencions-esportives-1620187.pdf: docs.gestionaweb.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
