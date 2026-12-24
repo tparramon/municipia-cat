@@ -543,7 +543,7 @@ text, guanya el buit. Mentre el crawler de compartits treballa, l'OCR va amb
 
 L'índex derivat de la web **no desa cap URL del RPUC**: `pdfDe(doc)` i
 `fontDe(doc)`, a `web/src/lib/dades.js`, les reconstrueixen de l'id
-(`RPUC-<documentId>`) i del codi d'expedient. Són 210.000 documents i serien
+(`RPUC-<documentId>`) i del codi d'expedient. Són 210.832 documents i serien
 uns 40 MB de JSON repetit.
 
 El planejament **no compta com a cobertura del portal** (`nDocumentsRpuc` a
@@ -586,7 +586,7 @@ tests/      tests de node
 ```bash
 npm install                  # instal·la la web
 npm run dev                  # Vite a http://localhost:5173
-npm run build                # build estatic a web/dist (4,6 s)
+npm run build                # build estatic a web/dist (uns 15 s)
 npm test                     # tests de dades, text, cerca, portal, SEO i esquemes
 npm run indexa               # regenera l'arbre de la web des de dades/ (inclou OOFF)
 npm run publica              # catàleg del corpus i text pla a web/public/
@@ -603,12 +603,12 @@ npm run recull:estat
 npm run informa:ocr          # regenera docs/ocr-pendents.md
 ```
 
-`npm run build` encadena `indexa-web` i Vite. El bundle és petit (66 mòduls, un
-fitxer per vista i un `municipis.js` amb el directori): les dades de cada
-municipi, les taules, els resums i els índexs de cerca **no són al bundle**, són
-actius de `web/public/` que la web demana amb `fetch`. El que fa que el
-desplegament no sigui instantani és el volum d'aquests actius (~1,2 GB a
-`web/dist`), no la compilació, que dura 4,6 s.
+`npm run build` encadena `indexa-web` i Vite. El bundle és petit (un fitxer per
+vista i un `municipis.js` amb el directori): les dades de cada municipi, les
+taules, els resums i els índexs de cerca **no són al bundle**, són actius de
+`web/public/` que la web demana amb `fetch`. El que fa que el desplegament no
+sigui instantani és el volum d'aquests actius (~2,9 GB a `web/dist`), no la
+compilació, que dura uns 15 s.
 
 Els derivats es fan amb `npm run deriva`, que els llança en dues onades (vegeu la
 decisió 42 de `docs/decisions.md`): `indexa` i `publica` alhora, i després
@@ -619,8 +619,9 @@ surten al final del pas a l'Action.
 A GitHub els derivats van partits en dos workflows (decisió 56):
 
 - `desplega.yml`, a cada push: `npm run deriva:rapid` (`indexa`, i després
-  `publica` i `estadistiques`; uns 72 s) i reaprofita els índexs de cerca d'una
-  cau d'`actions/cache` que deixa l'altre workflow.
+  `publica` i `estadistiques`; uns 2-3 min en local i ~80 s a la CI) i
+  reaprofita els índexs de cerca d'una cau d'`actions/cache` que deixa l'altre
+  workflow.
 - `metriques.yml`, cada 6 hores: `npm run deriva` sencer i desa els índexs.
 
 Conseqüència: durant unes hores la llista de documents d'un municipi pot anar

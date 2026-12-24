@@ -34,8 +34,10 @@ accent, no un color de marca genèric.
 - **Títols**: Archivo 700.
 - **Text**: Archivo 400.
 
-La web carrega Archivo Variable autoallotjat amb `@fontsource-variable/archivo`, així
-que no depèn de cap CDN ni fa peticions a tercers.
+La web carrega Archivo Variable autoallotjat des de `web/public/fonts/`
+(`archivo-latin-wght-normal.woff2` i `archivo-latin-ext-wght-normal.woff2`), amb
+`@font-face` a `web/src/styles.css` i un `<link rel="preload">` a
+`web/index.html`, així que no depèn de cap CDN ni fa peticions a tercers.
 
 Als fitxers SVG el wordmark és text viu. **Pendent: convertir-lo a corbes** amb
 Archivo 800 abans de fer-lo servir en llocs on la tipografia no estigui

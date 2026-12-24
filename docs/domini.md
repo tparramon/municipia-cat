@@ -1,10 +1,10 @@
 # El domini: municipia.cat
 
 El domini es va comprar a **cdmon** (registrador) i el DNS viu a **Cloudflare**.
-El lloc el serveix el projecte de Cloudflare Pages `municipia`.
+El lloc el serveix el projecte de Cloudflare Pages `municipia-cat`.
 
 ```
-cdmon (registrador)  →  NS a Cloudflare  →  Pages `municipia`  →  web/dist
+cdmon (registrador)  →  NS a Cloudflare  →  Pages `municipia-cat`  →  web/dist
 ```
 
 | Peça | On | Valor |
@@ -52,8 +52,9 @@ Perquè el domini i el lloc visquin al mateix lloc:
    tot seguit.
 5. **`www` → vèrtex.** Afegir `www.municipia.cat` com a domini personalitzat
    (cal, perquè tingui certificat propi) i una *Redirect Rule* 301 cap a
-   `municipia.cat`. El `canonical` de `web/index.html` apunta al vèrtex. Vegeu
-   «Al codi» més avall: `_redirects` no serveix per a això.
+   `municipia.cat`. Totes les rutes absolutes del lloc (canonical, `og:url`,
+   sitemap, JSON-LD) apunten al vèrtex. Vegeu «Al codi» més avall: `_redirects`
+   no serveix per a això.
 
 Els registres que hi havia a cdmon i que cal conservar si el correu del domini
 s'ha de mantenir (si no, es poden deixar fora):
@@ -88,10 +89,14 @@ registrador i taparia qualsevol subdomini nou.
 
 ## Al codi
 
-- `web/index.html` porta el `canonical`, l'`og:url` i l'`og:image` absoluts.
-- `scripts/publica-text.mjs` genera `sitemap.xml`, `robots.txt` i `llms.txt` amb
-  `SITE` (`https://municipia.cat`); per generar-los amb un altre domini,
-  `SITE_URL=https://... npm run publica`.
+- `web/index.html` porta l'`og:image` i el JSON-LD del lloc amb URLs absolutes,
+  però **no** porta `canonical` ni `og:url`: són per ruta i els posa
+  `web/src/lib/seo.js` en navegar (`router.afterEach`) i, per a la fitxa del
+  municipi, `functions/municipi/[ine].js` a l'HTML abans de servir-lo.
+- `scripts/publica-text.mjs` genera `sitemap.xml`, `sitemap-index.xml` i els
+  sitemaps, `robots.txt`, `llms.txt`, `/.well-known/municipia.json` i
+  `/text/<ine>/llms.txt` amb `SITE` (`https://municipia.cat`); per generar-los
+  amb un altre domini, `SITE_URL=https://... npm run publica`.
 - `web/public/_redirects` **només** porta la caiguda de la SPA. No hi pot haver
   els redirectes de `www` ni del subdomini del projecte: Pages no accepta
   regles per domini (`Domain-level redirects: ❌` a la documentació de

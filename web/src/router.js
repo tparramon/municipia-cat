@@ -50,8 +50,9 @@ export const router = createRouter({
       name: 'agents',
       component: () => import('./views/Agents.vue'),
     },
-    // L'antiga pàgina del servidor MCP. Es manté l'adreça perquè hi ha enllaços
-    // fora (i al llms.txt dels desplegaments vells) que hi apunten.
+    // L'antiga pàgina del servidor MCP (decisió 74: el MCP va fora). Es manté
+    // l'adreça perquè hi ha enllaços fora (i al llms.txt dels desplegaments
+    // vells) que hi apunten.
     { path: '/mcp', redirect: '/agents' },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],

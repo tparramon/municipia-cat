@@ -32,6 +32,10 @@ detalls: dona'm uns dies per arreglar-ho abans de fer-ho públic.
   que llisten a `lib/pdf-hosts.mjs` i `/api/pagina` només els portals de
   transparència, amb clau (`CLAU_PROXY`) perquè només l'ha de fer servir la
   ingesta. Tots dos comproven on acaba la redirecció abans de servir res.
+- **Obert als cercadors i als models d'IA, a posta.** `robots.txt` permet tots
+  els rastrejadors (també els d'IA, nomenats un a un) i `/llms.txt`,
+  `/municipi/<ine>.md` i `/.well-known/municipia.json` donen el corpus en text
+  pla. No hi ha res privat a protegir-hi: és el propòsit del lloc (decisió 75).
 
 ## Què fa la CI
 

@@ -8,6 +8,15 @@ que generem. No cobreixen els documents originals.
 Les metadades del directori i el text extret dels documents es publiquen sota
 **CC-BY 4.0**. En pots fer servir sempre que citis la font.
 
+## Ús per màquines i models
+
+Amb la mateixa condició d'atribució, les metadades i el text es poden cercar,
+indexar, citar i fer servir per entrenar o avaluar models de llenguatge. Es
+demana citar **MunicipIA** (https://municipia.cat) i mantenir l'enllaç a la font
+oficial de cada document. Els endpoints, els formats i la citació recomanada
+són a https://municipia.cat/llms.txt i
+https://municipia.cat/.well-known/municipia.json.
+
 ## Documents originals
 
 Els documents els publiquen els ajuntaments i la Generalitat. **No són nostres i

@@ -15,8 +15,9 @@
 //                              corpus sencer, i el que es publica és l'arbre,
 //                              els catàlegs i les xifres de cobertura.
 //   npm run deriva:metriques   els índexs de cerca, el de cada municipi i el de
-//                              tot el corpus (uns 20 min). Va per cron cada 6
-//                              hores, que és el que costa memòria i CPU.
+//                              tot el corpus (uns 45 min en local, ~20 min a la
+//                              CI). Va per cron cada 6 hores, que és el que
+//                              costa memòria i CPU.
 //   npm run deriva             tot, com sempre.
 //
 // Les dues de la segona onada només necessiten la sortida de `publica`, i

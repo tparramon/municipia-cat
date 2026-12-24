@@ -29,22 +29,23 @@ cada ajuntament, i no per embellir la cobertura.
    ajuntament un any és el que ha publicat: la sèrie anual de documents és
    l'altra meitat del retrat, i no depèn del peu del portal.
 
-## Cobertura (13 de desembre de 2026)
+## Cobertura (24 de desembre de 2026)
 
-- **283** municipis amb el portal ingerit.
-- **239** tenen alguna pàgina amb text i data; **217** tenen data pròpia.
-- **2.113** seccions amb data, de les quals **1.445** són pròpies.
-- **44** municipis no tenen cap data perquè no tenen cap pàgina amb text que
-  digui res: el portal els dona buit (Cistella, Fontanilles, Gombrèn, Juià,
-  Madremanya…). No és una fallada d'extracció; és el que hi ha.
-- Els documents dels tipus (actes, decrets, contractes, ordenances…) tenen
-  data al **100%** de les 58.194 entrades transcrites. Les 4.300 entrades
-  sense data són del planejament (RPUC), on la data la dona el registre i no
-  sempre hi és.
+- **944** municipis amb el portal ingerit (de 947; falten Barcelona, Terrassa i
+  Puigcerdà).
+- **780** tenen alguna pàgina amb text i data; **705** tenen data pròpia i
+  **164** no tenen cap data perquè no tenen cap pàgina amb text que digui res:
+  el portal els dona buit. No és una fallada d'extracció; és el que hi ha.
+- **19.597** seccions amb data, de les quals **7.858** són pròpies.
+- Els documents dels tipus (actes, decrets, contractes, ordenances…) porten
+  data; les poques entrades sense data són del planejament (RPUC), on la data
+  la dona el registre i no sempre hi és.
 
-Any de l'última actualització pròpia: 80 municipis el 2026, 28 el 2025, 15 el
-2024, 10 el 2023 i 84 abans del 2023 (31 encara són al 2016). La corba surt de
-`manteniment.per_any` d'`estadistiques.json`.
+Any de l'última actualització pròpia (`manteniment.per_any`): 361 municipis el
+2026, 77 el 2025, 62 el 2024, 27 el 2023, 32 el 2022, 14 el 2021, 16 el 2020,
+21 el 2019, 10 el 2018, 28 el 2017, 56 el 2016 i 1 el 2015. Per franges de
+seccions aturades: 138 sense cap secció aturada, 340 fins a una de cinc, 145
+entre una de cinc i la meitat, i 157 amb més de la meitat aturades.
 
 ## Què vol dir «omplert»
 
@@ -55,15 +56,14 @@ quan la pàgina té text propi de debò (`amb-pagina`). **No** compta quan:
   peu de contacte que el portal repeteix a totes les seccions (decisió 39);
 - la pàgina només té una frase o un enllaç, encara que sigui text propi: per
   sota de **25 paraules** és un punter o una resposta d'una línia, no contingut
-  transcrit (decisió 50). Són 1.487 pàgines de 3.574;
+  transcrit (decisió 50);
 - la secció només té una fitxa oficial enllacada que no hem transcrit (les
   ordenances fiscals que només apunten al CIDO): es llista, però no omple res
-  (decisió 45). Són 170 seccions, gairebé totes d'ajuntaments petits.
+  (decisió 45).
 
-Amb aquests tres filtres cap municipi passa del **59%** (Sora), la mitjana dels
-283 ingerits és del **21,3%** i la mediana del 21%: el 90% de cobertura que
-ensenyaven alguns portals era, en bona part, plantilla, enllaços i frases
-d'una línia.
+Amb aquests tres filtres cap municipi passa del **46%** (Hostalric) i la
+mitjana dels 944 ingerits és del **22,7%**: el 90% de cobertura que ensenyaven
+alguns portals era, en bona part, plantilla, enllaços i frases d'una línia.
 
 ## Què pot llegir la gràfica
 

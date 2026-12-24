@@ -35,14 +35,14 @@ partit judicial) i, a més, el corpus transcrit:
 
 | Què | Abast | Xifra |
 |---|---|---|
-| Municipis amb documents del portal de transparència | uns 270 de 947 | uns 50.000 documents · 415.000 pàgines |
-| Municipis amb planejament del RPUC | **947 de 947** | 14.935 expedients · 210.908 documents · 43.821 amb text |
+| Municipis amb documents del portal de transparència | **944 de 947** | 398.989 documents · 5.833.792 pàgines |
+| Municipis amb planejament del RPUC | **947 de 947** | 14.931 expedients · 210.832 documents · 76.144 amb text |
 | Municipis amb pla propi vigent (NNSS o POUM) | 942 de 947 | els 5 restants els cobreix un pla plurimunicipal |
-| Municipis de menys de 10.000 habitants | 815 | 546 pendents d'ingerir |
+| Municipis de menys de 10.000 habitants | 815 | tots ingerits (cap pendent) |
 
 El recompte viu és a `web/public/dades/estadistiques.json`, que genera
 `npm run estadistiques` i alimenta la portada i la pàgina `/agents`. Les xifres
-d'aquesta taula són del 13 de desembre de 2026 i es mouen cada vegada que el
+d'aquesta taula són del 24 de desembre de 2026 i es mouen cada vegada que el
 bucle d'ingesta acaba un municipi.
 
 La fitxa de cada municipi reprodueix l'arbre del seu portal oficial — sis
@@ -77,13 +77,15 @@ no es confongui amb el que diu la Generalitat.
 
 ```
 web/        Aplicació Vue 3 + Vite (directori públic, sense autenticació)
+            web/public/robots.txt, llms.txt, .well-known/ (generat, AI SEO)
 dades/      Directori de municipis i documents transcrits, versionats
-functions/  Cloudflare Pages Functions (proxy de PDF oficials, /text/)
+functions/  Cloudflare Pages Functions: proxy de PDF, /text/, /municipi/:ine
+            (HTML amb SEO i JSON-LD, i fitxa en markdown a /municipi/:ine.md)
 identitat/  Logotips, icones, imatge social i normes de marca
 scripts/    Derivadors: índex web, text pla, cerca, estadístiques, identitat
 cataleg/    Catàleg de les 135 seccions del portal de transparència
 supabase/   Esquema de la base de dades (pla, encara no és dependència)
-docs/       Arquitectura, decisions, graf de portals i cua d'OCR
+docs/       Arquitectura, decisions, domini, graf de portals i cua d'OCR
 tests/      Tests de dades, text, cerca, SEO i esquemes
 ```
 
@@ -96,9 +98,9 @@ es comitegen aquí.
 ## Comandes
 
 ```bash
-npm install                 # instal·la web, el servidor local i les eines de build
+npm install                 # instal·la la web i les eines de build i de test
 npm run dev                 # http://localhost:5173
-npm test                    # tests de dades, text, cerca, portal i servidor local
+npm test                    # tests de dades, text, cerca, portal, SEO i esquemes
 npm run build               # build estàtic a web/dist (dades i text són actius, no bundle)
 ```
 
@@ -119,8 +121,8 @@ Cloudflare Pages, per a un ordinador de casa.
 A la CI van separats (decisió 56 de `docs/decisions.md`):
 
 ```bash
-npm run deriva:rapid        # indexa | publica + estadistiques (uns 72 s)
-npm run deriva:metriques    # cerca + cerca:global (uns 20 min)
+npm run deriva:rapid        # indexa | publica + estadistiques (uns 2-3 min)
+npm run deriva:metriques    # cerca + cerca:global (uns 45 min)
 ```
 
 `desplega.yml` fa només el primer a cada push i reaprofita els índexs de cerca
@@ -204,7 +206,9 @@ planejament urbanístic»). La cua d'OCR, amb una fitxa per municipi, és a
   les 135 pàgines del portal i documents enllaçats a mà).
 - Cada 20 minuts regenera els derivats (`indexa`, `publica`, `cerca`,
   `estadistiques`), fa **commit** de `dades/` i, com a molt cada 30 minuts,
-  **push** a `main`. El `Desplega` d'aquest repositori publica el que arriba.
+  **push** a la branca `dades` (no a `main`, que està protegit). El workflow
+  `Recull de dades` posa `dades` al dia amb `main` i obre o actualitza la
+  pull request; quan es fusiona, `Desplega` publica el que arriba.
 - Si un municipi no publica res a seu-e, s'anota a `dades/ingesta-errors.json` i
   no es reintenta sol. Un municipi que quedi a mitges es refà sencer la propera
   vegada.
@@ -216,13 +220,16 @@ Logs a `.ingesta/` (no versionat): `ingesta.log` i un fitxer per municipi.
 
 | Workflow | On viu | Què fa |
 |---|---|---|
-| `ci.yml` | aquí | tests de la web i del servidor local, i build |
-| `desplega.yml` | aquí | push a `main` i cada 12 h: derivats, tests, build i Cloudflare Pages |
+| `ci.yml` | aquí | a cada pull request i push a `main`: valida esquemes, tests i build |
+| `desplega.yml` | aquí | push a `main` i llançament a mà: derivats ràpids, build i Cloudflare Pages |
+| `metriques.yml` | aquí | cada 6 h i llançament a mà: `deriva` sencer (cerca inclosa), build i desplegament |
+| `recull.yml` | aquí | cada 20 min i push a `dades`: posa `dades` al dia amb `main` i obre o actualitza la pull request |
 | `ingesta.yml` | ops | un o uns quants municipis per INE (cal `MUNICIPIA_TOKEN`) |
 | `ingesta-nuvol.yml` | ops | tanda en paral·lel amb una matriu de runners |
 
-Al repositori públic només hi ha d'haver workflows de producte (`ci.yml` i
-`desplega.yml`). L'adquisició s'engega des de `ops`.
+Al repositori públic només hi ha d'haver workflows de producte (`ci.yml`,
+`desplega.yml`, `metriques.yml` i `recull.yml`). L'adquisició s'engega des de
+`ops`.
 
 ## Desplegar la web
 
@@ -231,7 +238,7 @@ npx wrangler login          # només el primer cop
 npm run deploy
 ```
 
-Projecte de Cloudflare Pages: `municipia`, publicat a https://municipia.cat
+Projecte de Cloudflare Pages: `municipia-cat`, publicat a https://municipia.cat
 (el desplegament també respon a `municipia-cat.pages.dev`, que redirigeix al
 domini; vegeu `docs/domini.md`).
 
