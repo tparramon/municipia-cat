@@ -1,11 +1,17 @@
-// Les xifres de cobertura són un actiu estàtic (`/dades/estadistiques.json`), no
-// un mòdul del bundle: 5 MB que només baixen les pàgines que els ensenyen
-// (/dades, /agents i el llistat), i que no obliguen a recompilar res quan canvien.
+// Les xifres de cobertura són actius estàtics, no un mòdul del bundle:
+//   /dades/xifres.json        les de capçalera i /agents (uns quants KB)
+//   /dades/estadistiques.json els blocs de /dades, amb la llista compacta
+//                             de municipis i els rànquings retallats
 //
-// El `fetch` va a dalt de tot perquè les vistes les fan servir de manera
-// síncrona dins de `computed`. Com que les vistes són rutes de càrrega mandrosa,
-// el fitxer només es demana quan algú hi entra.
-const resposta = await fetch('/dades/estadistiques.json')
-if (!resposta.ok) throw new Error(`No s'han pogut carregar les estadístiques (${resposta.status})`)
+// Cada vista demana el que necessita quan li cal (issue #69): abans
+// `estadistiques.json` eren 10 MB i la portada els baixava sempre per un
+// top-level await.
+import { carregaJson } from './carrega.js'
 
-export const estadistiques = await resposta.json()
+export function carregaXifres() {
+  return carregaJson('/dades/xifres.json')
+}
+
+export function carregaEstadistiques() {
+  return carregaJson('/dades/estadistiques.json')
+}

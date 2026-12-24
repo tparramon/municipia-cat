@@ -2,6 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { formataData, formataNombre } from '@/lib/dades.js'
+import EnllacExtern from '@/components/EnllacExtern.vue'
 import {
   carregaIndex,
   carregaIndexGlobal,
@@ -313,7 +314,7 @@ function enllacPagina(doc, fragment) {
           <p class="resultat-meta mono">
             <span v-if="doc.data">{{ formataData(doc.data) }}</span>
             <span v-if="doc.puntsText && doc.puntsText >= 80" class="frase">conté la frase</span>
-            <a v-if="doc.fitxer" :href="doc.fitxer" target="_blank" rel="noopener">Text pla ↗</a>
+            <EnllacExtern v-if="doc.fitxer" :href="doc.fitxer">Text pla</EnllacExtern>
           </p>
 
           <p v-if="doc.tambeA && doc.tambeA.length" class="tambe-a mono">

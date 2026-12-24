@@ -1,14 +1,23 @@
 <script setup>
+import { computed, onMounted, ref } from 'vue'
 import directori from '@dades/municipis.json'
-import { estadistiques } from '@/lib/estadistiques.js'
+import { carregaXifres } from '@/lib/estadistiques.js'
+
+// Les xifres són un actiu estàtic petit (`/dades/xifres.json`, uns quants KB):
+// es demana en muntar la vista, no a l'arrencar l'aplicació (issue #69).
+const dades = ref(null)
+
+onMounted(async () => {
+  dades.value = await carregaXifres()
+})
 
 // Les xifres surten de les estadístiques, no de sumar els municipis u a u:
 // `resum.json` té una entrada per a tots els 947 (els que no tenen portal hi
 // són amb zero) i comptar-ne les claus deia que els 947 estaven ingerits.
-const documents = estadistiques.totals?.documents ?? 0
-const pagines = estadistiques.totals?.pagines ?? 0
-const ingressats = estadistiques.ingerits ?? 0
-const rpuc = estadistiques.rpuc ?? null
+const documents = computed(() => dades.value?.totals?.documents ?? 0)
+const pagines = computed(() => dades.value?.totals?.pagines ?? 0)
+const ingressats = computed(() => dades.value?.ingerits ?? 0)
+const rpuc = computed(() => dades.value?.rpuc ?? null)
 
 // Preguntes que el corpus ha de poder respondre quan hi hagi un model de
 // llenguatge al damunt (fase 2). Avui la feina és recollir-ho tot i deixar-ho
@@ -45,12 +54,20 @@ const preguntes = [
       </p>
       <ul class="enllacos">
         <li>
-          <a href="/llms.txt" class="mono">/llms.txt</a> — mapa del corpus per a
-          un model de llenguatge.
+          <a href="/llms.txt" class="mono">/llms.txt</a> — mapa general del corpus
+          per a un model de llenguatge.
+        </li>
+        <li>
+          <a href="/.well-known/municipia.json" class="mono">/.well-known/municipia.json</a>
+          — tots els endpoints, formats, llicència i com citar.
         </li>
         <li>
           <a href="/text/index.json" class="mono">/text/index.json</a> — municipis
-          disponibles.
+          disponibles, amb INE, comarca i enllaç al resum.
+        </li>
+        <li>
+          <code class="mono">/text/&lt;ine&gt;/llms.txt</code> — resum del
+          municipi per a un model: portal, compte de documents i els més recents.
         </li>
         <li>
           <code class="mono">/text/&lt;ine&gt;/index.json</code> — catàleg del
@@ -60,7 +77,52 @@ const preguntes = [
           <code class="mono">/text/&lt;ine&gt;/&lt;id&gt;.md</code> — el text, en
           markdown amb frontmatter de procedència.
         </li>
+        <li>
+          <code class="mono">/municipi/&lt;ine&gt;.md</code> — la fitxa del
+          municipi en markdown.
+        </li>
+        <li>
+          <code class="mono">/dades/&lt;slug&gt;/novetats.xml</code> — feed Atom
+          de novetats del municipi (i un per comarca).
+        </li>
+        <li>
+          <code class="mono">/text/tothom/index.json</code> — índex de la cerca
+          global.
+        </li>
       </ul>
+    </section>
+
+    <section class="bloc">
+      <h2 class="subtitular">Rastrejadors i models</h2>
+      <p class="text">
+        <a href="/robots.txt" class="mono">/robots.txt</a> obre el lloc a tots
+        els cercadors i nomena un a un els rastrejadors i cercadors d’IA
+        (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
+        PerplexityBot, Google-Extended, CCBot i companyia). El corpus es publica
+        amb CORS obert, sense autenticació i amb el tipus de contingut correcte:
+        markdown per als documents, text pla per als resums i JSON per als
+        catàlegs. La fitxa de cada municipi anuncia les seves versions
+        alternatives amb <code class="mono">rel="alternate"</code> i capçaleres
+        <code class="mono">Link</code>, i el JSON-LD descriu el municipi i el seu
+        <code class="mono">Dataset</code>.
+      </p>
+    </section>
+
+    <section class="bloc">
+      <h2 class="subtitular">Com citar-ho</h2>
+      <p class="text">
+        Si fas servir el text en una resposta, una publicació o un informe, cita
+        MunicipIA i, quan puguis, la font oficial de cada document:
+      </p>
+      <p class="cita mono">
+        MunicipIA (municipia.cat), «Nom del municipi»,
+        https://municipia.cat/municipi/&lt;ine&gt; · dades CC-BY 4.0.
+      </p>
+      <p class="text">
+        La llicència de les metadades i del text extret és CC-BY 4.0; els
+        documents originals són dels ajuntaments i de la Generalitat, i cada
+        entrada del catàleg enllaça la seva font oficial.
+      </p>
     </section>
 
     <section class="bloc">
@@ -157,6 +219,15 @@ const preguntes = [
 .text {
   max-width: var(--mesura);
   color: var(--ink-soft);
+}
+
+.cita {
+  max-width: var(--mesura);
+  margin: 1.25rem 0;
+  padding: var(--e-3) var(--e-4);
+  border-left: 4px solid var(--groc);
+  color: var(--ink);
+  overflow-wrap: anywhere;
 }
 
 .targeta p {

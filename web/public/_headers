@@ -19,6 +19,13 @@
 # consola i el desplegament queda trencat en silenci.
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'
 
+# Els JSON de dades (fitxa, estadístiques, estats) es poden cachejar al
+# navegador una estona i a l'edge molt més: només canvien amb cada ingesta.
+# Abans es servien amb `max-age=0` i cada visita tornava a baixar-ho tot
+# (issue #69).
+/dades/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
 # El proxy de PDF només serveix documents oficials i no desa res.
 /api/pdf/*
   Cache-Control: public, max-age=86400
@@ -26,7 +33,7 @@
 
 # El corpus en text pla es pot cachejar: només canvia quan canvia la ingesta.
 # El tipus només es força als markdown; els índexs han de seguir sent JSON.
-/text/*/*.md
+/text/:ine/:id.md
   Content-Type: text/markdown; charset=utf-8
 /text/*
   Cache-Control: public, max-age=3600
@@ -37,3 +44,35 @@
 # ell el fitxer, i no comprimeix `application/octet-stream` (issue #60).
 /text/tothom/*.bin
   Content-Type: application/octet-stream
+
+# Descobriment per a cercadors i models de llenguatge (decisió 75).
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/.well-known/municipia.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+# El resum de cada municipi (/text/<ine>/llms.txt) és text pla, no markdown.
+/text/:ine/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+# Les pàgines HTML apunten a les capçaleres on és el mapa per a agents. La
+# fitxa del municipi ho fa la Function amb les adreces del seu INE.
+/
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json", </text/index.json>; rel="alternate"; type="application/json"
+
+/agents
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json", </text/index.json>; rel="alternate"; type="application/json"
+
+/dades
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json"
+
+/cerca
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json"
+
+/ordenances-fiscals
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json"

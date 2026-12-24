@@ -58,7 +58,7 @@ arengades:
     node: "gestiona"
     metode: "crawl-web"
     url: "https://santestevedepalautordera.eadministracio.cat/transparency/9a6c75fa-1a34-41d7-bd2f-777f3103fd06/"
-    confianca: "probable"
+    confianca: "deduit"
     comprovat: "2026-12-13"
     nota: "La pàgina del portal té 3 paraules (l'enllaç d'indicadors) i cap taula: HTTP 200, 0 <table>. Al Gestiona, la branca ACTES només té actes; convé mirar si la convocatòria surt a la secció d'anuncis oficials del mateix Gestiona abans de donar-la per no publicada."
 
@@ -86,7 +86,7 @@ arengades:
     node: "gestiona"
     metode: "crawl-web"
     url: "https://santestevedepalautordera.eadministracio.cat/transparency/766b7de5-678e-4b0f-a9e3-cd63819ce41b/"
-    confianca: "probable"
+    confianca: "deduit"
     comprovat: "2026-12-13"
     nota: "Enllaç «Normativa / Ordenances» del menú del web municipal; pendent de comprovar quants PDFs té."
 

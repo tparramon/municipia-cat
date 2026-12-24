@@ -1661,3 +1661,230 @@ real (la columna `pàgines` d'una tasca és l'estimació del municipi sencer qua
 es va encuar, no el que queda), i apujar `MAX_OCR_PAGINES` de manera global:
 un sol PDF de 900 fulls escanejats bloquejaria un worker mitja tarda i la
 resta del municipi no avançaria.
+
+## 62. L'estat de les dades substitueix la puntuació composta (substitueix la 57)
+
+**El problema.** La fitxa deia «Consolidat 62/100» alhora que «30 de 135
+seccions» i «93 en blanc». El número sortia de multiplicar quatre factors amb
+sostres que eren màxims observats, barrejant què publica l'ajuntament amb què
+n'hem pogut llegir nosaltres (els errors del BOP baixaven la nota com si fossin
+forats de l'ajuntament) i calculant-se dos cops amb «avui» diferents.
+
+**Decisió.**
+
+1. **Fora la puntuació composta.** S'elimina `web/src/lib/puntuacio.js` (i el
+   seu test). Cap vista ni cap rànquing no combina dimensions.
+2. **Quatre dimensions separades i explicables**, cadascuna amb el seu
+   «Com es calcula» a la fitxa:
+   - **cobertura** (ajuntament): de les 135 seccions, quantes tenen documents
+     llegits, quantes només pàgina, quantes en blanc, quantes tenen documents
+     que no hem pogut llegir i quantes no hem revisat;
+   - **frescor** (ajuntament): per secció, la data de l'últim document contra
+     la periodicitat del catàleg (al dia / endarrerit / aturat / sense data), i
+     les sessions ordinàries del Ple contra el mínim legal de l'article 46.2.a
+     LBRL (4 l'any fins a 5.000 habitants, 6 fins a 20.000, 12 per sobre);
+   - **lectura** (MunicipIA): documents enllaçats únics, quants n'hem extret,
+     per mètode, errors agrupats per host i motiu, OCR pendent i duplicats;
+   - **fonts** (MunicipIA): quantes fonts oficials han aportat algun document.
+3. **Al resum només hi ha quatre xifres** (`cob`, `fres`, `lect`, `fonts`) per
+   al llistat i els rànquings. Cada dimensió s'ordena sola: no hi ha índex
+   compost ni posició global. Els rànquings de `/dades` es filtren per franja de
+   població i comarca.
+4. **Tot es calcula un sol cop**, a `indexa-web` (`estat.json` per municipi),
+   amb el mateix «avui» i la mateixa data de revisió. La vista només llegeix.
+
+**Què s'ha descartat.** Un número de 0 a 100 amb una escala de nivells, encara
+que sigui més fàcil d'ordenar: no es pot explicar en una frase i sempre compararà
+amb el millor portal en lloc del que caldria publicar.
+
+## 63. Les fonts oficials es publiquen a `fonts.json`
+
+`indexa-web` genera `web/public/dades/<slug>/fonts.json` amb una fila per font:
+`tipus` (`portal-aoc`, `dataset-aoc`, `sede`, `web-municipal`, `gestiona`,
+`butlleti`, `plens`, `rpuc`), `id`, `nom`, `url`, `documents`, `amb_text`,
+`errors`, `revisat`, `metode`, `confianca` i `seccions`. Els butlletins es
+classifiquen pel host de la URL (BOP de Barcelona, Girona, Lleida, DOGC, CIDO).
+El graf de fonts (`dades/portals/<slug>.yaml`) completa el mapa sense duplicar
+les fonts ja calculades. `FontsDades.vue` pinta la taula, diu quan no hi ha graf
+i separa el deute nostre («N documents del BOP de Girona encara no els hem pogut
+obrir») del que publica l'ajuntament.
+
+## 64. Els duplicats es compten un sol cop als derivats
+
+`indexa-web`, `publica-text` i la cerca dedupliquen per `sha256` i per URL
+dins del municipi, preferint sempre el tipus de dataset sobre les pàgines del
+portal/web/seu. `publica-text` publica una sola `documents[]` per municipi (el
+catàleg de `/text/<ine>/index.json`) i la cerca llegeix aquest catàleg, de
+manera que no hi ha resultats repetits ni cal cap filtre a part.
+`scripts/marca-duplicats.mjs` és l'eina d'una sola vegada per deixar escrit
+`estat: "duplicat"` i `veure: "<tipus>/<id>"` als `_index.json` sense esborrar
+cap text (per defecte només informa; `--aplica` escriu).
+
+## 65. Novetats per municipi i fil Atom estàtic
+
+`indexa-web` genera `novetats.json` (30 documents més recents amb data ISO
+plausible, no futura ni posterior a la revisió) i `novetats.xml` (Atom) per
+municipi, un Atom per comarca a `dades/comarques/<slug>.xml` i un resum global
+`novetats-catalunya.json` amb la setmana en curs (des de dilluns fins a avui).
+La portada en mostra els 10 més recents. Els fils són estàtics: no gasten cap
+invocació de Function i es poden subscriure amb qualsevol lector RSS.
+
+## 66. SEO: metadades per ruta, Function a `/municipi/:ine` i sitemap index
+
+1. `web/src/lib/seo.js` concentra les metadades pures (títol, descripció,
+   canonical, OG i JSON-LD `GovernmentOrganization` + `Dataset`) i el router
+   les aplica a cada navegació; Municipi, Seccio, Document i Plens les refinen
+   quan ja tenen el nom.
+2. `functions/municipi/[ine].js` injecta amb `HTMLRewriter` el títol,
+   descripció, canonical, OG i JSON-LD a l'HTML de la fitxa a partir de
+   `dades/seo.json`, amb `Cache-Control` a l'edge. No genera cap fitxer al
+   desplegament (topall de 20.000 fitxers).
+3. `publica-text` genera `sitemap-index.xml` (i la còpia `sitemap.xml`),
+   `sitemaps/pagines.xml` i un sitemap per província amb els documents en rutes
+   SPA (`/municipi/<ine>/document/<id>`, no `.md`), amb `lastmod` real (data del
+   document o del `revisat` de la font) i talls de 45.000 URLs.
+
+## 67. Quota de Functions: `_routes.json` i cau de `/dades/*`
+
+`web/public/_routes.json` fa que les Pages Functions només s'invoquin per al que
+les necessita: `include: ["/text/*", "/api/*", "/municipi/*"]` i
+`exclude: ["/text/*.json", "/text/*.bin", "/municipi/*/seccio/*",
+"/municipi/*/document/*", "/municipi/*/plens"]`. Els comodins `*` de Cloudflare
+cobreixen qualsevol nombre de segments i les exclusions sempre guanyen.
+`_headers` dona `Cache-Control: public, max-age=300, stale-while-revalidate=86400`
+a `/dades/*`.
+
+## 68. Rendiment: fitxers petits i càrrega mandrosa
+
+1. Les dues rutes grans (`Llistat` i `Municipi`) són mandroses i cap mòdul de
+   `lib/` fa top-level await: cada vista demana el que necessita amb
+   `carregaJson`, que comprova el `content-type` i cacheja la promesa.
+2. `/dades/<slug>/index.json` (fins a 2,4 MB) desapareix: la fitxa llegeix
+   `arbre.json` (135 seccions sense documents) i `estat.json`/`fonts.json`/
+   `novetats.json`; les vistes de secció i document baixen una de les sis
+   `families/<id>.json` (agrupades per família per no superar el topall de
+   fitxers) i el catàleg de text.
+3. `estadistiques.json` passa de 8,5 MB a uns 560 KB: una sola llista compacta
+   de municipis amb dimensions, rànquings top-10 i plens per sota del mínim.
+   `xifres.json` (un fitxer petit) dona les xifres de portada i `/agents`.
+
+## 69. Model de dades: esquemes a la CI i slugs duals
+
+`cataleg/esquemes/` té tres JSON Schema (draft-07): `_index.json`,
+`_municipi.yaml` i `portals/*.yaml`. `scripts/valida-esquemes.mjs --des
+origin/main --fins HEAD` valida només els fitxers de dades canviats a la PR
+(`--tot` per al corpus sencer). Per posar-ho en marxa es van corregir les dades
+amb errors reals (4 `ine` sense cometes, 3 `confianca: probable` → `deduit`) i
+es van migrar els 2 INEs amb dos slugs (`cru-lles-…` i `vilaju-ga`) amb
+`scripts/migra-slugs-duals.mjs`, que també pot afegir redireccions 301 a
+`_redirects`. Ara zero slugs duals.
+
+## 70. Plens: òrgan normalitzat i cronologia amb el mínim legal
+
+`publica-text` afegeix `organ_normalitzat` (`ple | junta-govern | comissio |
+altre`) a cada sessió de `plens.json` fent servir `normalitzaOrgan()`, que
+només accepta «junta» com a paraula sencera (per no confondre «Ajuntament
+Ple»). La fitxa i `/municipi/:ine/plens` mostren la cronologia per any i mes
+(negre ordinària, groc extraordinària), filtren per òrgan normalitzat i només
+compten les ordinàries del Ple per al mínim legal; la Junta de Govern no hi
+compta. A `/dades` els municipis per sota del mínim surten amb redactat
+prudent: diu el que consta publicat, no que no es facin plens.
+
+## 71. Accessibilitat AA
+
+Els contrastos i les zones tàctils compleixen AA: els textos no baixen de
+4,5:1 (`--ink-faint` 4,99:1, i la vora forta ja no es fa servir per a text),
+l'escala mínima puja a 0,75 rem, botons, enllaços de navegació, camps, files del
+llistat i desplegables tenen 44 px d'alçada mínima, els enllaços externs porten
+un avís per a lectors de pantalla (`EnllacExtern.vue`) i els marcapàgines dels
+`summary` són els natius (cap `::before` que es llegeixi com a text).
+
+## 72. Duplicats: una sola clau i un sol guanyador entre derivats
+
+El `sha256` d'un document del portal pot arribar escurçat a 16 caràcters i el
+del mateix PDF al dataset sencer: la clau de duplicat compara els primers 16
+(`keyDe`, `clauDocument`, `clauDe`), i la URL es normalitza sense barra final i
+en minúscules. `publica-text` i `indexa-web` trien el mateix guanyador (tipus de
+dataset abans que pàgina; després tipus i id per ordre alfabètic) de manera que
+la fitxa no enlaci cap id que el catàleg de text pla ha descartat. La coincidència
+es va veure al 17212: el catàleg tenia `AP-2026-7b9810` i la secció enllacia
+`AP-2026-a4ea59`, que el catàleg havia retirat com a duplicat.
+
+## 73. Rendiment de la portada i la fitxa: res en sèrie abans del primer pintat
+
+El criteri de la issue #69 és que la portada i la fitxa no baixin
+`estadistiques.json` sencer (<300 KB inicials) i que el LCP de la fitxa en 4G
+simulat sigui <2,5 s. Per aconseguir-ho:
+
+- `resums-curt.json` (237 KB en lloc de 1,2 MB) substitueix `resum.json` a la
+  portada i a la comparació de la fitxa; `Llistat.vue` en treu el directori
+  (nom, comarca, província, població, xifres) i deixa de carregar
+  `municipis.json` al bundle (90 KB comprimits menys a l'arrencada).
+- Archivo viu a `web/public/fonts/` i `index.html` la precarrega: el canvi de
+  tipografia no mou la capçalera ni torna a pintar el text gran (CLS 0, LCP
+  estable). `@fontsource-variable/archivo` deixa de ser dependència.
+- `functions/municipi/[ine].js` injecta `<meta name="municipia-slug">` (la
+  fitxa no ha de demanar `dades/index.json` per saber el slug), precarrega
+  `arbre.json` i `estat.json`, i amb `manifest.json` (de Vite) fa
+  `modulepreload` del chunk de `Municipi.vue` i del seu CSS.
+- La fitxa pinta amb `arbre.json` + `estat.json`; novetats, fonts i comparació
+  arriben després (són més avall i no mouen res). A la portada, l'esquelet de
+  les xifres ocupa el lloc des del primer pintat i «Aquesta setmana» va després
+  dels exemples perquè, quan arriba, no empeny el que ja es veu.
+
+Mesurat amb Lighthouse 12 a `wrangler pages dev` (mòbil 4G simulat): portada
+95/100, LCP 2,3 s, CLS 0, 174 KiB; fitxa 98/100, LCP 2,2 s, CLS 0, 213 KiB;
+totes les rutes amb accessibilitat, bones pràctiques i SEO a 100.
+
+## 74. Fora el servidor MCP local
+
+La decisió 58 ja va deixar clar que MunicipIA no és un servidor MCP sinó un
+corpus per a models de llenguatge, i va mantenir `mcp/` com a eina de
+desenvolupament. El que ha passat després ho fa inútil: la porta per a qualsevol
+agent és el text pla HTTP, que no necessita cap client especial, i `mcp/` era un
+segon lloc on mantenir consultes, esquemes i tests que ningú més no feia servir.
+S'elimina `mcp/` (codi, README, workspace de `package.json`, script `npm run mcp`
+i el seu test), el job de CI passa a dir-se `web` i la documentació deixa de
+parlar-ne. Es manté la redirecció `/mcp → /agents` perquè hi ha enllaços antics
+fora. Les decisions anteriors que citen el MCP són història i no es reescriuen.
+
+## 75. SEO de les IA: que ChatGPT, Claude i companyia trobin i citin MunicipIA
+
+La feina de SEO general (issue #70) i el corpus en text pla ja hi eren, però
+faltava tot el que un model de llenguatge o un rastrejador d'IA mira abans de
+llegir una pàgina. Es deixa estàndard i sense autenticació:
+
+- **`robots.txt`** nomena un a un els rastrejadors i cercadors d'IA (`GPTBot`,
+  `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-SearchBot`,
+  `Claude-User`, `anthropic-ai`, `PerplexityBot`, `Perplexity-User`,
+  `Google-Extended`, `Applebot-Extended`, `CCBot`, `meta-externalagent`,
+  `Amazonbot`, `cohere-ai`, `MistralAI-User`, `DuckAssistBot`) amb `Allow: /`,
+  a més del grup `*`.
+- **`/llms.txt`** explica, a més del corpus, els resums per municipi, la fitxa
+  en markdown, els feeds Atom, com citar i el manifest. Cada municipi té el seu
+  **`/text/<ine>/llms.txt`** amb portal, compte de documents, adreces de lectura
+  i els 20 documents més recents (generat per `publica-text`; 947 fitxers més,
+  dins del topall de 20.000 de Pages).
+- **`/.well-known/municipia.json`** és el manifest de descobriment: endpoints,
+  formats, llicència CC-BY 4.0, citació, política de robots i compte del corpus.
+- **`/municipi/<ine>.md`** torna la fitxa en markdown (mateixa Function que
+  l'HTML; URL pròpia i no negociació per `Accept`, perquè la cau d'edge no
+  barregi HTML i markdown). Les pàgines HTML incorporen `<link rel="alternate">`
+  i `Link` headers cap al markdown, el catàleg JSON, el resum de text i
+  `llms.txt`.
+- **JSON-LD complet**: `index.html` porta `WebSite`, `Organization` i el
+  `Dataset` del corpus; la fitxa hi afegeix `identifier` (INE), `sameAs` (portal
+  i web oficial) i un `Dataset` amb `inLanguage`, `spatialCoverage`,
+  `dateModified`, `keywords` i tres `distribution` (catàleg JSON, resum de text
+  i fitxa markdown).
+- **`_headers`**: tipus de contingut i CORS per a `llms.txt`, els resums per
+  municipi i el manifest; `Link` headers a les pàgines que no passen per
+  Function.
+- La pàgina `/agents` documenta totes les portes i com citar.
+
+Es verifica amb tests (metadades, `municipiMarkdown`, generació de `llms.txt`,
+robots i manifest), `npm run build`, `npm test`, `wrangler pages dev` i
+`curl` a cada URL nova. A la zona de Cloudflare (`municipia.cat`) es comprova
+que el bot management no bloqueja res: `fight_mode: false`, `ai_bots_protection:
+disabled`, `ai_training: disabled`, WAF apagat i `robots.txt` no gestionat per
+Cloudflare, o sigui que mana el nostre.

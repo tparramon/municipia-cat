@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 jobs:
-  web-i-mcp:
+  web:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,5 +18,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Valida els esquemes dels fitxers de dades canviats
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --depth=1 origin "+refs/heads/${{ github.base_ref }}:refs/remotes/origin/${{ github.base_ref }}"
+          node scripts/valida-esquemes.mjs --des "origin/${{ github.base_ref }}" --fins HEAD
       - run: npm test
       - run: npm run build

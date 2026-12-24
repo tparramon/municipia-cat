@@ -1,10 +1,16 @@
 <script setup>
+import { onMounted, ref } from 'vue'
 import { RouterLink, RouterView, useRoute } from 'vue-router'
-import directori from '@dades/municipis.json'
 import Simbol from './components/Simbol.vue'
+import EnllacExtern from './components/EnllacExtern.vue'
+import { carregaMeta } from './lib/directori.js'
 
 const route = useRoute()
-const meta = directori.meta
+const meta = ref({})
+
+onMounted(async () => {
+  meta.value = (await carregaMeta()) ?? {}
+})
 </script>
 
 <template>
@@ -46,11 +52,6 @@ const meta = directori.meta
   <footer class="peu">
     <div class="marc">
       <p>
-        Directori generat a partir de
-        <a :href="meta.url" target="_blank" rel="noopener">{{ meta.nom }}</a>,
-        {{ meta.organisme }}. Llicència {{ meta.llicencia }}.
-      </p>
-      <p>
         Els documents originals els publica cada ajuntament i conserven la
         llicència del seu portal.
       </p>
@@ -62,6 +63,13 @@ const meta = directori.meta
       <p class="mono">
         descarregat {{ meta.descarregat }} · {{ meta.total_municipis }} municipis ·
         {{ meta.total_comarques }} comarques
+      </p>
+      <!-- Aquest paràgraf arriba amb `meta.json`: va al final perquè, quan
+           apareix, no empenyi cap altre element del peu (CLS). -->
+      <p v-if="meta.nom">
+        Directori generat a partir de
+        <EnllacExtern :href="meta.url">{{ meta.nom }}</EnllacExtern>,
+        {{ meta.organisme }}. Llicència {{ meta.llicencia }}.
       </p>
     </div>
   </footer>

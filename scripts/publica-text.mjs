@@ -3,10 +3,12 @@
 //
 // Sortida:
 //   web/public/text/<ine>/index.json   cataleg del municipi (una entrada per document)
+//   web/public/text/<ine>/llms.txt     resum del municipi per a models
 //   web/public/text/index.json         municipis disponibles
 //   web/public/llms.txt                resum per a agents (estil llms.txt)
+//   web/public/.well-known/municipia.json  descobriment d'endpoints i llicencia
 //   web/public/sitemap.xml             rutes publiques (web + text)
-//   web/public/robots.txt              obertura per a cercadors i agents
+//   web/public/robots.txt              obertura per a cercadors i agents (IA inclosa)
 //
 // Els `.md` no es copien: cada entrada del cataleg porta la `ruta` del fitxer a
 // `dades/`, i `/text/<ine>/<id>.md` el serveix la Pages Function de
@@ -20,6 +22,7 @@ import { mkdir, open, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { dataPlausible, dataIso, normalitzaOrgan } from '../web/src/lib/estat.js'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
@@ -108,6 +111,7 @@ for (const tipus of await readdir(DADES)) {
         forats.push(`${tipus}/${slug}/${doc.id}`)
         continue
       }
+      if (doc.estat === 'duplicat') continue
       entrada.documents.push({
         id: doc.id,
         tipus,
@@ -116,6 +120,12 @@ for (const tipus of await readdir(DADES)) {
         seccio: doc.seccio ?? null,
         classe: doc.classe ?? null,
         url: doc.url ?? doc.pdf ?? null,
+        pdf: doc.pdf ?? null,
+        format: doc.format ?? null,
+        extraccio: doc.extraccio ?? null,
+        rpuc: doc.rpuc ?? null,
+        rpuc_expedient: doc.rpuc_expedient ?? null,
+        sha256: doc.sha256 ?? null,
         paraules: doc.paraules ?? null,
         pagines: doc.pagines ?? null,
         estat: doc.estat,
@@ -145,6 +155,43 @@ async function origenDelFitxer(ruta) {
   } finally {
     await fitxer.close()
   }
+}
+
+// Un document publicat dos cops (el mateix PDF al dataset i a la pàgina del
+// portal, issue #79) es transcriu i es publica una sola vegada: mana el tipus
+// de dataset i, entre iguals, l'ordre alfabètic del tipus i de l'id. Així la
+// cerca i els comptadors no el veuen duplicat.
+function clauDocument(doc) {
+  // El sha256 del portal pot venir escurçat a 16 caràcters i el del dataset
+  // sencer: els primers 16 són els mateixos i n'hi ha prou per reconèixer-los.
+  if (doc.sha256) return `sha:${String(doc.sha256).slice(0, 16).toLowerCase()}`
+  if (doc.url) return `url:${String(doc.url).trim().replace(/\/+$/, '').toLowerCase()}`
+  return null
+}
+
+let duplicatsFora = 0
+for (const entrada of municipis.values()) {
+  const ordenats = [...entrada.documents].sort((a, b) => {
+    const pa = String(a.tipus).startsWith('pagina-') ? 1 : 0
+    const pb = String(b.tipus).startsWith('pagina-') ? 1 : 0
+    return (
+      pa - pb ||
+      String(a.tipus).localeCompare(String(b.tipus)) ||
+      String(a.id).localeCompare(String(b.id))
+    )
+  })
+  const vistes = new Set()
+  const unics = []
+  for (const doc of ordenats) {
+    const clau = clauDocument(doc)
+    if (clau && vistes.has(clau)) {
+      duplicatsFora += 1
+      continue
+    }
+    if (clau) vistes.add(clau)
+    unics.push(doc)
+  }
+  entrada.documents = unics
 }
 
 await rm(DESTI, { recursive: true, force: true })
@@ -220,22 +267,88 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
       municipi: index.municipi,
       generat: AVUI,
       resum: sessions.resum,
-      sessions: sessions.sessions,
+      sessions: (sessions.sessions ?? []).map((s) => ({
+        ...s,
+        organ_normalitzat: normalitzaOrgan(s.organ),
+      })),
     }
     await writeFile(resolve(carpeta, 'plens.json'), `${JSON.stringify(cos)}\n`, 'utf8')
   }
+
+  // Resum del municipi per a un model que hi arriba sol (AI SEO, decisio 75):
+  // `/text/<ine>/llms.txt`. Es curt a posta: les adreces de lectura i els
+  // documents recents, no el cataleg sencer (que ja es `index.json`).
+  const teNovetats = Boolean(
+    entrada.slug && existsSync(resolve(PUBLIC, 'dades', entrada.slug, 'novetats.xml'))
+  )
+  const recents = documents.slice(0, 20)
+  const llmsMunicipi = [
+    `# MunicipIA — ${entrada.nom}`,
+    '',
+    `> Text pla de la documentació pública de l'Ajuntament ${/^[aeiouàèéíòóú]/i.test(entrada.nom) ? `d'${entrada.nom}` : `de ${entrada.nom}`}` +
+      (entrada.comarca
+        ? ` (${entrada.comarca}${entrada.provincia ? `, ${entrada.provincia}` : ''})`
+        : '') +
+      ', en català i sense autenticació.',
+    '',
+    `- Municipi: ${entrada.nom} · INE ${entrada.ine}`,
+    ...(entrada.comarca
+      ? [
+          `- Comarca: ${entrada.comarca}` +
+            (entrada.provincia ? ` · Província: ${entrada.provincia}` : ''),
+        ]
+      : []),
+    `- Portal de transparència: ${entrada.portal}`,
+    ...(entrada.web ? [`- Web municipal: ${entrada.web}`] : []),
+    `- Documents amb text: ${documents.length}`,
+    ...(numSessions ? [`- Sessions de ple i govern: ${numSessions}`] : []),
+    `- Generat: ${AVUI}`,
+    '',
+    '## Com llegir-ho',
+    '',
+    `- Catàleg complet en JSON: ${SITE}/text/${entrada.ine}/index.json`,
+    `- Cada document, en markdown amb frontmatter YAML: ${SITE}/text/${entrada.ine}/<id>.md`,
+    `- Fitxa web: ${SITE}/municipi/${entrada.ine}`,
+    `- Fitxa en markdown: ${SITE}/municipi/${entrada.ine}.md`,
+    ...(numSessions ? [`- Plens i òrgans de govern: ${SITE}/text/${entrada.ine}/plens.json`] : []),
+    ...(teNovetats ? [`- Novetats (Atom): ${SITE}/dades/${entrada.slug}/novetats.xml`] : []),
+    `- Descobriment i llicència: ${SITE}/.well-known/municipia.json`,
+    `- Mapa de tot el corpus: ${SITE}/llms.txt`,
+    '',
+    ...(recents.length
+      ? [
+          '## Documents recents',
+          '',
+          ...recents.map(
+            (doc) =>
+              `- [${String(doc.titol ?? doc.id).replace(/[[\]]/g, '')}](${SITE}${encodeURI(doc.fitxer)})` +
+              (doc.data ? ` — ${doc.data}` : '') +
+              (doc.tipus ? ` · ${doc.tipus}` : '')
+          ),
+          '',
+        ]
+      : []),
+    'El text és una transcripció automàtica i pot contenir errors d\'OCR. La font',
+    'de veritat és el document oficial enllaçat a cada entrada.',
+    '',
+  ]
+  await writeFile(resolve(carpeta, 'llms.txt'), llmsMunicipi.join('\n'), 'utf8')
 
   catalegs.set(entrada.ine, documents)
 
   resumMunicipis.push({
     ine: entrada.ine,
     nom: entrada.nom,
+    slug: entrada.slug,
     comarca: entrada.comarca,
+    provincia: entrada.provincia,
     documents: documents.length,
     // Quantes sessions estandarditzades te (plens, juntes de govern). Si es 0
     // no hi ha `plens.json` i la fitxa no en mostra l'enllac.
     sessions: numSessions,
     index: `/text/${entrada.ine}/index.json`,
+    llms: `/text/${entrada.ine}/llms.txt`,
+    ...(teNovetats ? { novetats: `/dades/${entrada.slug}/novetats.xml` } : {}),
     portal: entrada.portal,
   })
 
@@ -267,6 +380,10 @@ const linies = [
   '  motiu diu per què i on s\'ha buscat.',
   '- Cada document és markdown amb frontmatter YAML i es pot llegir directament:',
   '  `/text/<ine>/<id>.md`.',
+  '- Cada municipi té un resum curt per a models: `/text/<ine>/llms.txt`, amb el',
+  '  portal, el compte de documents i els més recents.',
+  '- La fitxa de cada municipi també és markdown: `/municipi/<ine>.md`.',
+  '- Els endpoints, els formats i la llicència: `/.well-known/municipia.json`.',
   '- Els documents originals són sempre al portal oficial del municipi; aquí no',
   '  se n\'allotja cap còpia binària.',
   '- Si una peticio automatica rep un 403 amb `error code: 1010`, es la',
@@ -291,10 +408,24 @@ const linies = [
       ` · portal: ${m.portal}`
   ),
   '',
+  '## Novetats',
+  '',
+  '- Feeds Atom per municipi: `/dades/<slug>/novetats.xml`, i per comarca:',
+  '  `/dades/comarques/<slug>.xml`.',
+  '- Novetats de tot Catalunya: `/dades/novetats-catalunya.json`.',
+  '- Cerca global: `/text/tothom/index.json` (índex de termes i porcions).',
+  '',
+  '## Com citar',
+  '',
+  '- MunicipIA (municipia.cat), text pla de la documentació dels ajuntaments de',
+  '  Catalunya. Dades sota CC-BY 4.0; cada document enllaça la seva font oficial,',
+  '  que és la que mana.',
+  '',
   '## Més',
   '',
   `- Web: ${SITE}/`,
   `- Ús per a agents d'IA: ${SITE}/agents`,
+  `- Descobriment d'endpoints i llicència: ${SITE}/.well-known/municipia.json`,
   `- Codi i dades: https://github.com/tparramon/municipia-cat`,
   '',
   'El text és una transcripció automàtica i pot contenir errors d\'OCR. La font',
@@ -303,47 +434,224 @@ const linies = [
 ]
 await writeFile(resolve(PUBLIC, 'llms.txt'), linies.join('\n'), 'utf8')
 
-// Sitemap: la web publica i el corpus de text.
-// Un sitemap admet 50.000 URLs. Quan el corpus creixi, els documents
-// deixaran de caber-hi: les pagines de municipi i els catalegs hi son sempre,
-// i els `.md` s'hi afegeixen mentre hi hagi lloc. Els cercadors tambe els
-// troben pel cataleg de cada municipi.
-const TOPALL = 45000
-const urls = [`${SITE}/`, `${SITE}/agents`, `${SITE}/text/index.json`]
-for (const m of resumMunicipis) {
-  urls.push(`${SITE}/municipi/${m.ine}`, `${SITE}${m.index}`)
+// Sitemap index amb dates reals (issue #70). Un sitemap admet 50.000 URLs: es
+// parteix per provincia i, si cal, en trossos. Les pàgines de municipi van al
+// seu sitemap; els documents, al de la seva provincia. El `lastmod` és la data
+// del document o del darrer `revisat` de la font, no la data de la build.
+function ultimaData(entrada) {
+  let max = null
+  for (const o of entrada.origen ?? []) {
+    const iso = dataIso(o.revisat)
+    if (iso && iso <= AVUI && (!max || iso > max)) max = iso
+  }
+  for (const doc of entrada.documents ?? []) {
+    const iso = dataPlausible(doc.data, { avui: AVUI })
+    if (iso && (!max || iso > max)) max = iso
+  }
+  return max ?? AVUI
 }
-let fora = 0
+
+const lastmodDe = new Map()
+for (const entrada of municipis.values()) lastmodDe.set(entrada.ine, ultimaData(entrada))
+
+function escapaXml(valor) {
+  return String(valor ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;')
+}
+
+function entradaSitemap(loc, lastmod) {
+  return `  <url><loc>${escapaXml(loc)}</loc><lastmod>${lastmod}</lastmod></url>`
+}
+
+function fitxerSitemap(urls) {
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...urls,
+    '</urlset>',
+    '',
+  ].join('\n')
+}
+
+const SITEMAPS = resolve(PUBLIC, 'sitemaps')
+await rm(SITEMAPS, { recursive: true, force: true })
+await mkdir(SITEMAPS, { recursive: true })
+const sitemapsGenerats = []
+const MAX_URLS = 45000
+
+// 1. Pàgines de la web: portada, eines i fitxa de cada municipi.
+const pagines = [
+  entradaSitemap(`${SITE}/`, AVUI),
+  entradaSitemap(`${SITE}/dades`, AVUI),
+  entradaSitemap(`${SITE}/cerca`, AVUI),
+  entradaSitemap(`${SITE}/agents`, AVUI),
+  entradaSitemap(`${SITE}/ordenances-fiscals`, AVUI),
+  entradaSitemap(`${SITE}/llms.txt`, AVUI),
+]
 for (const m of resumMunicipis) {
+  const lastmod = lastmodDe.get(m.ine) ?? AVUI
+  pagines.push(entradaSitemap(`${SITE}/municipi/${m.ine}`, lastmod))
+  if (m.sessions > 0) pagines.push(entradaSitemap(`${SITE}/municipi/${m.ine}/plens`, lastmod))
+  // El resum per a models de cada municipi tambe es una porta d'entrada.
+  pagines.push(entradaSitemap(`${SITE}${m.llms}`, lastmod))
+}
+await writeFile(resolve(SITEMAPS, 'pagines.xml'), fitxerSitemap(pagines), 'utf8')
+sitemapsGenerats.push({ fitxer: 'sitemaps/pagines.xml', urls: pagines.length })
+
+// 2. Un sitemap per provincia amb els catàlegs de text i les pàgines dels
+// documents (les rutes de la SPA, que són estàtiques i no gasten Function).
+const slugProvincia = (nom) =>
+  String(nom ?? 'altres')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '') || 'altres'
+
+const perProvincia = new Map()
+for (const m of resumMunicipis) {
+  const provincia = slugProvincia(m.provincia)
+  const llista = perProvincia.get(provincia) ?? []
+  const lastmod = lastmodDe.get(m.ine) ?? AVUI
+  llista.push(entradaSitemap(`${SITE}${m.index}`, lastmod))
   for (const doc of catalegs.get(m.ine) ?? []) {
-    // Els documents compartits surten a centenars de municipis: al sitemap hi
-    // anirien 400 vegades la mateixa pàgina i traurien les altres.
     if (String(doc.ruta ?? '').includes('/_compartits/')) continue
-    if (urls.length >= TOPALL) {
-      fora += 1
-      continue
-    }
-    urls.push(`${SITE}${doc.fitxer}`)
+    const dataDoc = dataPlausible(doc.data, { avui: AVUI }) ?? lastmod
+    llista.push(
+      entradaSitemap(
+        `${SITE}/municipi/${m.ine}/document/${encodeURIComponent(doc.id)}`,
+        dataDoc
+      )
+    )
+  }
+  perProvincia.set(provincia, llista)
+}
+
+for (const [provincia, urls] of [...perProvincia.entries()].sort()) {
+  for (let i = 0, tros = 1; i < urls.length; i += MAX_URLS, tros += 1) {
+    const nom = `${provincia}${urls.length > MAX_URLS ? `-${tros}` : ''}.xml`
+    await writeFile(resolve(SITEMAPS, `text-${nom}`), fitxerSitemap(urls.slice(i, i + MAX_URLS)), 'utf8')
+    sitemapsGenerats.push({ fitxer: `sitemaps/text-${nom}`, urls: Math.min(MAX_URLS, urls.length - i) })
   }
 }
-const sitemap = [
+
+// L'índex: `sitemap-index.xml` i el mateix a `sitemap.xml` per als robots que
+// ja el tenien apuntat. L'`lastmod` de cada sitemap és el més recent que hi ha.
+const dataMaxSitemap = [...lastmodDe.values()].sort().at(-1) ?? AVUI
+const indexSitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...urls.map((u) => `  <url><loc>${u}</loc><lastmod>${AVUI}</lastmod></url>`),
-  '</urlset>',
+  '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...sitemapsGenerats.map(
+    (s) =>
+      `  <sitemap><loc>${escapaXml(`${SITE}/${s.fitxer}`)}</loc><lastmod>${dataMaxSitemap}</lastmod></sitemap>`
+  ),
+  '</sitemapindex>',
   '',
 ].join('\n')
-await writeFile(resolve(PUBLIC, 'sitemap.xml'), sitemap, 'utf8')
-
+await writeFile(resolve(PUBLIC, 'sitemap-index.xml'), indexSitemap, 'utf8')
+await writeFile(resolve(PUBLIC, 'sitemap.xml'), indexSitemap, 'utf8')
+// Robots amb els rastrejadors i cercadors d'IA nomenats un a un (decisio 75):
+// ja cauen dins de `*`, pero explicitar-los fa clar que hi són benvinguts.
+const AGENTS_IA = [
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'Claude-SearchBot',
+  'Claude-User',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Perplexity-User',
+  'Google-Extended',
+  'Applebot-Extended',
+  'CCBot',
+  'meta-externalagent',
+  'Amazonbot',
+  'cohere-ai',
+  'MistralAI-User',
+  'DuckAssistBot',
+]
 const robots = [
   '# MunicipIA: text public, sense autenticació. Els agents hi són benvinguts.',
   'User-agent: *',
   'Allow: /',
   '',
-  `Sitemap: ${SITE}/sitemap.xml`,
+  '# Rastrejadors i cercadors d\'IA: el corpus és obert i es pot citar.',
+  ...AGENTS_IA.map((agent) => `User-agent: ${agent}`),
+  'Allow: /',
+  '',
+  `Sitemap: ${SITE}/sitemap-index.xml`,
   '',
 ].join('\n')
 await writeFile(resolve(PUBLIC, 'robots.txt'), robots, 'utf8')
+
+// `.well-known/municipia.json`: el manifest de descobriment per a agents. Diu
+// on és cada cosa, amb quin format, quina llicència té i com es cita, sense
+// haver de llegir la web (que es una SPA).
+await mkdir(resolve(PUBLIC, '.well-known'), { recursive: true })
+const manifestAgents = {
+  nom: 'MunicipIA',
+  descripcio:
+    'Directori i cercador de la documentació dels ajuntaments de Catalunya en text pla: plens, pressupostos, ordenances i planejament urbanístic, amb l\'enllaç a la font oficial.',
+  url: SITE,
+  idioma: 'ca',
+  generat: AVUI,
+  autenticacio: null,
+  cors: '*',
+  contacte: 'https://github.com/tparramon/municipia-cat',
+  llicencia: {
+    dades: 'CC-BY-4.0',
+    url: 'https://creativecommons.org/licenses/by/4.0/',
+    nota: 'Els documents originals són dels ajuntaments i de la Generalitat; MunicipIA en publica el text extret i l\'enllaç a la font oficial.',
+  },
+  citacio: `MunicipIA (${SITE.replace(/^https?:\/\//, '')}), text pla de la documentació dels ajuntaments de Catalunya, CC-BY 4.0.`,
+  robots: {
+    url: `${SITE}/robots.txt`,
+    agents_benvinguts: true,
+    usuaris: ['*', ...AGENTS_IA],
+  },
+  corpus: {
+    municipis: resumMunicipis.length,
+    documents: totalDocuments,
+    fitxers_text: totalFitxers,
+  },
+  endpoints: {
+    llms: `${SITE}/llms.txt`,
+    index_municipis: `${SITE}/text/index.json`,
+    cataleg_municipi: `${SITE}/text/<ine>/index.json`,
+    resum_municipi: `${SITE}/text/<ine>/llms.txt`,
+    document: `${SITE}/text/<ine>/<id>.md`,
+    plens: `${SITE}/text/<ine>/plens.json`,
+    fitxa: `${SITE}/municipi/<ine>`,
+    fitxa_markdown: `${SITE}/municipi/<ine>.md`,
+    novetats_atom: `${SITE}/dades/<slug>/novetats.xml`,
+    novetats_catalunya: `${SITE}/dades/novetats-catalunya.json`,
+    cerca: `${SITE}/text/tothom/index.json`,
+    xifres: `${SITE}/dades/xifres.json`,
+    arbre: `${SITE}/dades/<slug>/arbre.json`,
+    estat: `${SITE}/dades/<slug>/estat.json`,
+    fonts: `${SITE}/dades/<slug>/fonts.json`,
+    sitemap: `${SITE}/sitemap-index.xml`,
+    guia: `${SITE}/agents`,
+  },
+  formats: {
+    json: 'application/json',
+    markdown: 'text/markdown; charset=utf-8',
+    text: 'text/plain; charset=utf-8',
+    atom: 'application/atom+xml',
+  },
+  actualitzacio:
+    'El corpus es regenera a cada ingesta; els catàlegs i aquest manifest porten el camp generat.',
+}
+await writeFile(
+  resolve(PUBLIC, '.well-known', 'municipia.json'),
+  `${JSON.stringify(manifestAgents, null, 2)}\n`,
+  'utf8'
+)
 
 // Una empremta del corpus, per saber si el desplegament ha canviat.
 const empremta = createHash('sha256')
@@ -353,8 +661,9 @@ const empremta = createHash('sha256')
 
 console.log(
   `Text pla: ${totalDocuments} documents, ${totalFitxers} fitxers, ` +
-    `${resumMunicipis.length} municipis (${empremta}).` +
-    (fora > 0 ? ` ${fora} documents fora del sitemap (topall de ${TOPALL} URLs).` : '')
+    `${resumMunicipis.length} municipis (${empremta}). ` +
+    `${duplicatsFora} duplicats fora. ` +
+    `${sitemapsGenerats.length} sitemaps (${sitemapsGenerats.reduce((n, s) => n + s.urls, 0)} URLs).`
 )
 if (forats.length) {
   console.warn(

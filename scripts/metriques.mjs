@@ -1,6 +1,6 @@
 // Mètriques de cada municipi: quants documents publica i cada any.
 //
-// Afegeix el camp `metriques` a `web/public/dades/<slug>/index.json`, el fitxer
+// Afegeix el camp `metriques` a `web/public/dades/<slug>/arbre.json`, el fitxer
 // que deixa `indexa-web` i que la fitxa del municipi ja demana. No s'escriu un
 // fitxer a part: amb un `metriques.json` per municipi el desplegament passava de
 // 19.000 fitxers i Cloudflare Pages en topa a 20.000 (run 50503543752). Si un
@@ -44,11 +44,11 @@ for (const m of ctx.municipis) {
   if (carpetes[m.ine]) m.carpeta = carpetes[m.ine]
   const d = metriques(ctx, m)
   if (NOMES_COMPTA) continue
-  const index = join(DESTI, m.carpeta ?? slug(m.nom), 'index.json')
-  if (!existsSync(index)) continue
-  const dades = JSON.parse(readFileSync(index, 'utf8'))
+  const arbre = join(DESTI, m.carpeta ?? slug(m.nom), 'arbre.json')
+  if (!existsSync(arbre)) continue
+  const dades = JSON.parse(readFileSync(arbre, 'utf8'))
   dades.metriques = d
-  writeFileSync(index, JSON.stringify(dades) + '\n')
+  writeFileSync(arbre, JSON.stringify(dades) + '\n')
   escrites += 1
 }
 

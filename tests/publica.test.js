@@ -50,5 +50,46 @@ test('els agents tenen un mapa del corpus', opcions, () => {
   const llms = readFileSync(new URL('llms.txt', ARREL), 'utf8')
   assert.ok(llms.startsWith('# MunicipIA'))
   assert.ok(llms.includes('/text/index.json'))
+  assert.ok(llms.includes('/text/<ine>/llms.txt'))
+  assert.ok(llms.includes('/municipi/<ine>.md'))
+  assert.ok(llms.includes('/.well-known/municipia.json'))
+  assert.ok(llms.includes('## Com citar'))
   assert.ok(llms.includes('portal'))
+})
+
+test('cada municipi té el seu resum per a models', opcions, () => {
+  const index = JSON.parse(readFileSync(new URL('index.json', TEXT), 'utf8'))
+  const mostra = index.municipis.slice(0, 20)
+  for (const m of mostra) {
+    const resum = readFileSync(new URL(`${m.ine}/llms.txt`, TEXT), 'utf8')
+    assert.ok(resum.startsWith(`# MunicipIA — ${m.nom}`))
+    assert.ok(resum.includes(`INE ${m.ine}`))
+    assert.ok(resum.includes(`${m.portal}`))
+    assert.ok(resum.includes(`/text/${m.ine}/index.json`))
+    assert.ok(resum.includes(`/municipi/${m.ine}.md`))
+    assert.ok(resum.includes('/.well-known/municipia.json'))
+  }
+})
+
+test('robots.txt obre el lloc als rastrejadors d IA', opcions, () => {
+  const robots = readFileSync(new URL('robots.txt', ARREL), 'utf8')
+  assert.match(robots, /^User-agent: \*/m)
+  for (const agent of ['GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'CCBot']) {
+    assert.ok(robots.includes(`User-agent: ${agent}`), `falta ${agent}`)
+  }
+  assert.match(robots, /Sitemap: .*sitemap-index\.xml/)
+})
+
+test('el manifest .well-known descriu endpoints, llicència i citació', opcions, () => {
+  const manifest = JSON.parse(
+    readFileSync(new URL('.well-known/municipia.json', ARREL), 'utf8')
+  )
+  assert.equal(manifest.nom, 'MunicipIA')
+  assert.equal(manifest.autenticacio, null)
+  assert.equal(manifest.cors, '*')
+  assert.equal(manifest.llicencia.dades, 'CC-BY-4.0')
+  assert.ok(manifest.citacio.includes('MunicipIA'))
+  for (const clau of ['llms', 'index_municipis', 'cataleg_municipi', 'resum_municipi', 'document', 'fitxa_markdown', 'novetats_atom']) {
+    assert.match(manifest.endpoints[clau], /^https:\/\/municipia\.cat\//, clau)
+  }
 })

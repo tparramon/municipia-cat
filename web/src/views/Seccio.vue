@@ -2,8 +2,17 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { RouterLink } from 'vue-router'
 import { fontDe, formataData, formataNombre, pdfDe } from '@/lib/dades.js'
-import { documentsDe, documentsDeSeccio, seccioDe, taulaDe } from '@/lib/ooff.js'
+import {
+  arbreDe,
+  documentsDeSeccio,
+  familiaDe,
+  seccioDeArbre,
+  seccioDeFamilia,
+  taulaDe,
+} from '@/lib/ooff.js'
+import { actualitzaMetadades, ORIGEN } from '@/lib/seo.js'
 import TaulaDades from '@/components/TaulaDades.vue'
+import EnllacExtern from '@/components/EnllacExtern.vue'
 import TaulaOoff from '@/components/TaulaOoff.vue'
 
 const props = defineProps({
@@ -11,12 +20,11 @@ const props = defineProps({
   slug: { type: String, required: true },
 })
 
-const dades = ref(null)
+const arbre = ref(null)
+const seccio = ref(null)
 const carregant = ref(true)
 const taules = ref([])
 const carregantTaula = ref(false)
-
-const seccio = computed(() => seccioDe(dades.value, props.slug))
 // La data pot venir d'un dataset que refresca sol (presidència, Hisenda, AOC).
 // En aquest cas no diu quan va tocar la secció l'ajuntament, i la fitxa no ho
 // ha de fer semblar: es diu de qui és la data.
@@ -43,8 +51,24 @@ watch(
 
 async function carregaSeccio() {
   carregant.value = true
-  dades.value = await documentsDe(props.ine)
+  seccio.value = null
+  arbre.value = await arbreDe(props.ine)
+  const resum = seccioDeArbre(arbre.value, props.slug)
+  if (resum) {
+    const familia = await familiaDe(props.ine, resum.familiaId)
+    seccio.value = familia ? seccioDeFamilia(familia, props.slug) : null
+  }
   carregant.value = false
+  if (seccio.value) {
+    const nom = arbre.value?.municipi?.nom ?? ''
+    actualitzaMetadades({
+      title: `${seccio.value.nom}${nom ? ` · ${nom}` : ''} · MunicipIA`,
+      description: `${seccio.value.nom} del portal de transparència de ${nom}: ${seccio.value.n ?? 0} documents${
+        seccio.value.actualitzat ? `, actualitzada el ${seccio.value.actualitzat}` : ''
+      }.`,
+      url: `${ORIGEN}${window.location.pathname}`,
+    })
+  }
   if (mode.value === 'taula') await carregaTaules()
 }
 
@@ -66,7 +90,8 @@ function nomDe(entrada) {
 let versioTaules = 0
 
 async function carregaTaules() {
-  if (!dades.value) return
+  const slug = arbre.value?.slug
+  if (!slug) return
   const versio = ++versioTaules
   const entrades = seccio.value?.taules ?? []
   const ids = entrades.length ? entrades.map(idDe) : [seccio.value?.tipus?.[0]]
@@ -74,7 +99,7 @@ async function carregaTaules() {
   const carregades = []
   try {
     for (const [index, id] of ids.filter(Boolean).entries()) {
-      const taula = await taulaDe(dades.value.slug, id)
+      const taula = await taulaDe(slug, id)
       if (taula) carregades.push({ id, nom: nomDe(entrades[index]) ?? null, taula })
     }
     if (versio === versioTaules) taules.value = carregades
@@ -181,12 +206,12 @@ function externUrl(d) {
             actualitzada el {{ formataData(seccio.actualitzat) }}
             <template v-if="fontExterna"> (la data la posa la font oficial, no l'ajuntament)</template>
           </span>
-          <a :href="seccio.url" target="_blank" rel="noopener">Secció al portal oficial ↗</a>
+          <EnllacExtern :href="seccio.url">Secció al portal oficial</EnllacExtern>
         </p>
         <p v-if="rpuc" class="font-rpuc">
           Els documents de planejament venen del
-          <a :href="rpuc" target="_blank" rel="noopener">Registre de Planejament
-          Urbanístic de Catalunya (RPUC) ↗</a>, el registre de la Generalitat on
+          <EnllacExtern :href="rpuc">Registre de Planejament
+          Urbanístic de Catalunya (RPUC)</EnllacExtern>, el registre de la Generalitat on
           l'ajuntament diposita els plans aprovats. Cada document enllaça al seu
           expedient oficial; el text que llegiu aquí és la transcripció.
         </p>
@@ -270,27 +295,23 @@ function externUrl(d) {
                 <template v-else-if="d.extraccio === 'mixt'">· OCR parcial</template>
               </span>
             </RouterLink>
-            <a
+            <EnllacExtern
               v-if="potObrir(d) && externUrl(d)"
               class="doc-pdf mono"
               :href="externUrl(d)"
-              target="_blank"
-              rel="noopener"
               :title="`Obre el document oficial de ${d.titol ?? d.id}`"
-              >PDF ↗</a
+              >PDF</EnllacExtern
             >
 
-            <a
+            <EnllacExtern
               v-else-if="externUrl(d)"
               class="doc-enllac extern"
               :href="externUrl(d)"
-              target="_blank"
-              rel="noopener"
             >
               <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
-              <span class="doc-meta mono">{{ d.extern ? 'Fitxa oficial ↗' : 'PDF ↗' }}</span>
-            </a>
+              <span class="doc-meta mono">{{ d.extern ? 'Fitxa oficial' : 'PDF' }}</span>
+            </EnllacExtern>
 
             <div v-else class="doc-enllac pendent">
               <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
@@ -305,12 +326,12 @@ function externUrl(d) {
           <template v-if="seccio.estat === 'sense-dades'">
             El portal oficial no publica cap document ni cap text en aquesta
             secció. La podeu consultar directament a
-            <a :href="seccio.url" target="_blank" rel="noopener">la font oficial ↗</a>.
+            <EnllacExtern :href="seccio.url">la font oficial</EnllacExtern>.
           </template>
           <template v-else-if="seccio.estat === 'pagina-buida'">
             {{ seccio.motiu || 'La pàgina d\'aquesta secció existeix al portal, però no hi ha res publicat.' }}
             No comptem com a informació el que encara no hi és.
-            <a :href="seccio.url" target="_blank" rel="noopener">Comprova-ho al portal ↗</a>
+            <EnllacExtern :href="seccio.url">Comprova-ho al portal</EnllacExtern>
           </template>
           <template v-else>
             Encara no hi ha documents indexats en aquesta secció.

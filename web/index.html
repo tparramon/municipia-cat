@@ -6,15 +6,87 @@
     <title>MunicipIA · Els 947 municipis de Catalunya</title>
     <meta
       name="description"
-      content="Directori dels municipis de Catalunya amb les dades oficials, preparat per indexar la documentacio dels portals de transparencia."
+      content="Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text cercable: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial."
     />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#14120F" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 
+    <link
+      rel="preload"
+      href="/fonts/archivo-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="describedby" type="text/plain" href="/llms.txt" />
+    <link rel="describedby" type="application/json" href="/.well-known/municipia.json" />
+    <link rel="alternate" type="application/json" href="/text/index.json" title="Índex de municipis en JSON" />
+
+    <!-- Vocabulari del lloc i del corpus per a cercadors i models d'IA
+         (decisió 75). La fitxa de cada municipi hi afegeix el seu propi
+         GovernmentOrganization + Dataset des de la Pages Function. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://municipia.cat/#website",
+            "name": "MunicipIA",
+            "url": "https://municipia.cat/",
+            "inLanguage": "ca",
+            "description": "Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text cercable: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial.",
+            "publisher": { "@id": "https://municipia.cat/#organitzacio" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://municipia.cat/#organitzacio",
+            "name": "MunicipIA",
+            "url": "https://municipia.cat/",
+            "logo": "https://municipia.cat/icon-512.png",
+            "sameAs": "https://github.com/tparramon/municipia-cat"
+          },
+          {
+            "@type": "Dataset",
+            "@id": "https://municipia.cat/#corpus",
+            "name": "Text pla de la documentació dels ajuntaments de Catalunya",
+            "description": "Corpus en català dels portals de transparència dels 947 municipis de Catalunya i del planejament urbanístic del RPUC, amb l’enllaç a la font oficial de cada document.",
+            "url": "https://municipia.cat/text/index.json",
+            "inLanguage": "ca",
+            "isAccessibleForFree": true,
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "creator": { "@id": "https://municipia.cat/#organitzacio" },
+            "publisher": { "@id": "https://municipia.cat/#organitzacio" },
+            "spatialCoverage": { "@type": "Place", "name": "Catalunya" },
+            "distribution": [
+              {
+                "@type": "DataDownload",
+                "name": "Índex de municipis en JSON",
+                "encodingFormat": "application/json",
+                "contentUrl": "https://municipia.cat/text/index.json"
+              },
+              {
+                "@type": "DataDownload",
+                "name": "Mapa del corpus per a models de llenguatge",
+                "encodingFormat": "text/plain",
+                "contentUrl": "https://municipia.cat/llms.txt"
+              },
+              {
+                "@type": "DataDownload",
+                "name": "Manifest de descobriment d’endpoints",
+                "encodingFormat": "application/json",
+                "contentUrl": "https://municipia.cat/.well-known/municipia.json"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="MunicipIA" />
@@ -22,7 +94,7 @@
     <meta property="og:title" content="MunicipIA · Els 947 municipis de Catalunya" />
     <meta
       property="og:description"
-      content="Les dades oficials de cada ajuntament i, aviat, la documentacio dels seus portals de transparencia."
+      content="Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text cercable: plens, pressupostos, ordenances i planejament urbanístic."
     />
     <!-- El canonical i og:url els posa el router a cada ruta (router.js). Aquí
          no n'hi ha cap: és el mateix HTML per a totes les rutes, i un canonical

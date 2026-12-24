@@ -31,7 +31,8 @@ portal de transparència (seu-e / AOC)        RPUC (Generalitat)
         v                  v                  v
    web (Vue 3) en Cloudflare Pages + proxy /api/pdf + /text/
         |
-        +--> mcp (Node, stdio)   eina local de desenvolupament (decisió 58)
+        +--> robots.txt, llms.txt, /.well-known/municipia.json (per a cercadors
+             i models de llenguatge, decisió 75)
 ```
 
 No hi ha base de dades en calent. El repositori és la font de veritat: cada

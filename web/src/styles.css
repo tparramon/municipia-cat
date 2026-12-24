@@ -19,6 +19,31 @@
       solt en una vista és un error d'estil, no una excepció.
    ------------------------------------------------------------------ */
 
+/* Archivo, servida des de `public/fonts/` i precarregada a `index.html`: així
+   arriba abans del primer pintat i el canvi de tipografia no mou els enllaços
+   de la capçalera ni torna a pintar el text gran (CLS i LCP, issue #69). */
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/archivo-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("/fonts/archivo-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF,
+    U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
 :root {
   /* Paleta de marca. Són els únics colors permesos. */
   --negre: #14120f;
@@ -49,8 +74,8 @@
   --e-8: 4.5rem;
 
   /* Escala tipogràfica. */
-  --t-2xs: 0.68rem;
-  --t-xs: 0.75rem;
+  --t-2xs: 0.75rem; /* lectura còmoda: abans 0,68 rem (issue #71) */
+  --t-xs: 0.8125rem;
   --t-s: 0.85rem;
   --t-m: 1rem;
   --t-l: 1.2rem;
@@ -109,6 +134,15 @@ a {
 a:hover {
   color: var(--accent);
   text-decoration-color: currentColor;
+}
+
+/* La fletxa de sortida dels enllaços externs és decorativa: el nom accessible
+   l'aporta l'element `s`, que el component `EnllacExtern` ja hi posa. */
+.enllac-extern-marca {
+  display: inline-block;
+  margin-left: 0.15em;
+  font-size: 0.85em;
+  line-height: 1;
 }
 
 /* L'anell de focus va en negre, no en vermell: el vermell en aquesta web vol
@@ -214,6 +248,9 @@ p {
 }
 
 .navegacio a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   text-decoration: none;
   padding-bottom: 3px;
   border-bottom: 3px solid transparent;
@@ -227,6 +264,16 @@ p {
 .navegacio a[aria-current="page"] {
   color: var(--ink);
   border-bottom-color: var(--groc);
+}
+
+@media (max-width: 480px) {
+  .navegacio {
+    gap: var(--e-2);
+  }
+
+  .navegacio a {
+    white-space: nowrap;
+  }
 }
 
 .franja {
@@ -255,7 +302,18 @@ p {
   color: var(--ink-faint);
 }
 
+/* La vista s'arriba a muntar quan el seu chunk ja ha baixat: fins llavors
+   `<main>` és buit i el peu puja fins a la capçalera. Reservar una finestra
+   d'alçada evita que el peu saltés (CLS) en el primer pintat. */
+#contingut {
+  min-height: 100vh;
+}
+
 /* Utilitats */
+
+.invisible {
+  visibility: hidden;
+}
 
 .mono {
   font-family: var(--mono);
@@ -297,6 +355,17 @@ p {
   background: var(--paper-alt);
   border: var(--vora);
   padding: var(--e-5);
+}
+
+/* Els desplegables tenen una zona de clic còmoda i el marcador natiu, que els
+   lectors de pantalla ja anuncien com a «desplegable» (issue #71). */
+details > summary {
+  cursor: pointer;
+}
+
+details > summary:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
 }
 
 /* Text només per a lectors de pantalla. */
@@ -642,11 +711,12 @@ a.barra-fila:hover .barra-nom {
 
 .camp input,
 .camp select {
+  min-height: 44px;
   font: inherit;
   font-size: var(--t-s);
   color: var(--ink);
   background: var(--paper-alt);
-  border: 1px solid var(--rule-strong);
+  border: 1px solid var(--ink-faint);
   padding: 0.55rem 0.7rem;
   border-radius: var(--radi);
   width: 100%;
@@ -677,7 +747,7 @@ a.barra-fila:hover .barra-nom {
 .badge {
   margin-left: var(--e-2);
   padding: 0.1rem 0.4rem;
-  border: 1px solid var(--rule-strong);
+  border: 1px solid var(--ink-faint);
   color: var(--ink-soft);
   font-size: var(--t-2xs);
   font-weight: 500;
@@ -723,11 +793,15 @@ a.barra-fila:hover .barra-nom {
 
 .boto,
 .enllac-boto {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
   font: inherit;
   font-size: var(--t-s);
   cursor: pointer;
   background: none;
-  border: 1px solid var(--rule-strong);
+  border: 1px solid var(--ink-faint);
   border-radius: var(--radi);
   padding: 0.45rem 0.9rem;
   color: var(--ink);
@@ -742,14 +816,17 @@ a.barra-fila:hover .barra-nom {
 
 .enllac-boto {
   border: 0;
-  border-bottom: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--ink-faint);
   padding: 0 0 0.1rem;
 }
 
 /* Accions principals: una de forta (el portal oficial, cercar) i una de plana. */
 .boto-fort,
 .boto-pla {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
   padding: 0.55rem 0.95rem;
   font-size: var(--t-s);
   text-decoration: none;

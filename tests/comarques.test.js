@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { contextComarca, resumPerComarca } from '../web/src/lib/comarques.js'
+import { comparacioSemblant, contextComarca, resumPerComarca } from '../web/src/lib/comarques.js'
 
 // Tres municipis d'una comarca i un d'una altra: un de revisat i amb
 // documents, un de revisat sense documents i un que encara no s'ha mirat.
@@ -97,4 +97,25 @@ test('sense dos municipis que es puguin comparar no hi ha context', () => {
     }),
     null
   )
+})
+
+test('la comparació només barreja la mateixa comarca i la mateixa franja de població', () => {
+  const municipis = [
+    { ine: '08001', nom: 'Alfa', comarca: 'Pla', poblacio: 1200 },
+    { ine: '08002', nom: 'Beta', comarca: 'Pla', poblacio: 1500 },
+    { ine: '08003', nom: 'Gamma', comarca: 'Pla', poblacio: 300 }, // una altra franja
+    { ine: '17001', nom: 'Delta', comarca: 'Munt', poblacio: 1300 }, // una altra comarca
+  ]
+  const resums = {
+    '08001': { documents: 40, cob: 40, fres: 20, lect: 90, fonts: 4, plens_any: 6 },
+    '08002': { documents: 20, cob: 20, fres: 10, lect: 80, fonts: 2, plens_any: 4 },
+    '08003': { documents: 999, cob: 99, fres: 99, lect: 99, fonts: 9, plens_any: 12 },
+    '17001': { documents: 999, cob: 99, fres: 99, lect: 99, fonts: 9, plens_any: 12 },
+  }
+  const c = comparacioSemblant({ ine: '08001', municipi: municipis[0], municipis, resums })
+  assert.equal(c.franja.id, '500-2k')
+  assert.equal(c.ambDocuments, 1)
+  assert.deepEqual(c.veins.map((m) => m.nom), ['Beta'])
+  assert.equal(c.mitjanes.cob, 20)
+  assert.equal(c.mitjanes.fonts, 2)
 })

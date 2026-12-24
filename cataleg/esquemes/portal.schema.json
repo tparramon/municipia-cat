@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://municipia.cat/esquemes/portal.schema.json",
+  "title": "dades/portals/<municipi>.yaml",
+  "description": "Graf de fonts d'un municipi: quins nodes (portal, web, datasets...) hi ha i quina secció del catàleg en surt de cadascun.",
+  "type": "object",
+  "required": ["esquema", "ine", "nom", "nodes", "arengades"],
+  "properties": {
+    "esquema": { "type": "integer", "enum": [1] },
+    "ine": { "type": "string", "pattern": "^[0-9]{5}$" },
+    "nom": { "type": "string", "minLength": 1 },
+    "comarca": { "type": ["string", "null"] },
+    "codi_ens": { "type": ["string", "null"] },
+    "revisat": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "base": { "type": "string", "enum": ["cataleg", "cap"] },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "tipus", "url"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "tipus": {
+            "type": "string",
+            "enum": ["portal-aoc", "web-municipal", "gestiona", "etauler", "sede", "dataset-aoc", "wayback"]
+          },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "nota": { "type": ["string", "null"] }
+        },
+        "additionalProperties": true
+      }
+    },
+    "arengades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["seccio", "node", "metode", "confianca", "comprovat"],
+        "properties": {
+          "seccio": { "type": "string", "minLength": 3 },
+          "node": { "type": "string", "minLength": 1 },
+          "metode": { "type": "string", "enum": ["dataset", "enllac-manual", "crawl-web", "wayback"] },
+          "dataset": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"] },
+          "confianca": { "type": "string", "enum": ["verificat", "deduit"] },
+          "comprovat": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "nota": { "type": ["string", "null"] }
+        },
+        "additionalProperties": true
+      }
+    },
+    "sense_font": { "type": "array", "items": { "type": "object" } },
+    "notes": { "type": ["string", "null"] }
+  },
+  "additionalProperties": true
+}
