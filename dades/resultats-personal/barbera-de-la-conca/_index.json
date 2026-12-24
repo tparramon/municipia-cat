@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 25,
-  "amb_text": 25,
+  "total": 28,
+  "amb_text": 28,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 145,
+  "pagines": 166,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-8f13f3",
@@ -502,6 +502,63 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/10471176"
+  },
+  {
+   "id": "RP-2020-fd4285",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2020-07-24",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=257568&idens=4302130008",
+   "pdf": "https://tauler.seu-e.cat/api/documents/953172db-f249-4272-9714-8b038ab6c3a2/info?ens=4302130008",
+   "fitxer": "documents/RP-2020-fd4285.md",
+   "pagines": 3,
+   "paraules": 610,
+   "sha256": "6d94ec9c6a71e813",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9802388"
+  },
+  {
+   "id": "RP-2020-97cb10",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2020-07-13",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=255681&idens=4302130008",
+   "pdf": "https://tauler.seu-e.cat/api/documents/cca53805-c0c7-4fd9-a7bb-a6632ce86aef/info?ens=4302130008",
+   "fitxer": "documents/RP-2020-97cb10.md",
+   "pagines": 4,
+   "paraules": 1038,
+   "sha256": "25f903c6c9b90b2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9802388"
+  },
+  {
+   "id": "RP-2020-68b2d0",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2020-02-28",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200228&anyp=2020&num=01403&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200228&anyp=2020&num=01403&v=i",
+   "fitxer": "documents/RP-2020-68b2d0.md",
+   "pagines": 14,
+   "paraules": 6733,
+   "sha256": "f6e8827541c479e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9802388"
   }
  ]
 }
