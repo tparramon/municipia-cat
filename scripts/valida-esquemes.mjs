@@ -46,11 +46,19 @@ const explicits = args.filter(
 
 function gitDiff() {
   const base = des ?? (process.env.GITHUB_BASE_REF ? `origin/${process.env.GITHUB_BASE_REF}` : 'origin/main')
+  // Només `dades/`: és l'únic que valida aquest script. Sense el filtre, el
+  // diff de dues puntes d'un clon superficial pot llistar tot el repositori
+  // (més de 1 MB de camins) i `execFileSync` peta amb ENOBUFS.
   const llista = (separador) =>
-    execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', `${base}${separador}${fins}`], {
-      cwd: ARREL,
-      encoding: 'utf8',
-    })
+    execFileSync(
+      'git',
+      ['diff', '--name-only', '--diff-filter=ACMR', `${base}${separador}${fins}`, '--', 'dades'],
+      {
+        cwd: ARREL,
+        encoding: 'utf8',
+        maxBuffer: 256 * 1024 * 1024,
+      }
+    )
       .split('\n')
       .filter(Boolean)
   try {
