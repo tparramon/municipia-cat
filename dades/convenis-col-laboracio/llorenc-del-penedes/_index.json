@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/llorencdelpenedes/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 20,
-  "amb_text": 16,
+  "total": 21,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 145,
-  "ocr": 13,
-  "pendents": 1
+  "pagines": 153,
+  "ocr": 14,
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-c23a6d",
@@ -405,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2015-5b0114",
+   "titol": "Conveni entre el Consell Comarcal de Baix Penedès i els ajuntaments d'Albinyana, l'Arboç, Banyeres del Penedès, Bellvei, la Bisbal del Penedès, Calafell, Cunit, Llorenç del Penedès, el Montmell, Santa Oliva, Sant Jaume dels Domenys i el Vendrell per a l'encàrrec de gestió del manteniment de l'Àrea Recreativa Forestal del Montmell.",
+   "data": "2015-09-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0042/2015_11_0042_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0042/2015_11_0042_0.pdf",
+   "fitxer": "documents/CVL-2015-5b0114.md",
+   "pagines": 8,
+   "paraules": 3001,
+   "sha256": "4b090c349d8642cd",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": null
   }

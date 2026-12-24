@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
   "total": 1135,
   "pagines": 135,
   "pagines_text": 42,
   "documents": 1000,
-  "documents_text": 981,
+  "documents_text": 983,
   "sense_text": 93,
-  "errors": 19,
-  "paraules": 3386085,
+  "errors": 17,
+  "paraules": 3386379,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 35,
   "seccions_antigues": 5,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal només té una frase o un enllaç: hi ha un punter, però no contingut transcrit."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e41eea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43024",
+   "titol": "ORDRE DEL DIA JUNTA DE GOVERN 07_04_2016",
+   "url": "https://seu-e.cat/documents/2021878/4080421/ORDRE+DEL+DIA+JUNTA+DE+GOVERN+07_04_2016.pdf/496f3866-e30b-485d-aade-93906cb45493",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2021878/4080421/ORDRE+DEL+DIA+JUNTA+DE+GOVERN+07_04_2016.pdf/496f3866-e30b-485d-aade-93906cb45493",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 443,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7f1fddfab96bca53afcb50114a93d13e047e7d06891ad8080b16371e211a04d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e41eea.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--851c19",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2226,24 +2244,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fde35f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e41eea",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "43024",
-   "titol": "ORDRE DEL DIA JUNTA DE GOVERN 07_04_2016",
-   "url": "https://seu-e.cat/documents/2021878/4080421/ORDRE+DEL+DIA+JUNTA+DE+GOVERN+07_04_2016.pdf/496f3866-e30b-485d-aade-93906cb45493",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2021878/4080421/ORDRE+DEL+DIA+JUNTA+DE+GOVERN+07_04_2016.pdf/496f3866-e30b-485d-aade-93906cb45493",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 443,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "7f1fddfab96bca53afcb50114a93d13e047e7d06891ad8080b16371e211a04d4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e41eea.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--91c7d0",
@@ -3818,18 +3818,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d5cb65.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fecf0d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--366257",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "43024",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf",
-   "data": "2017",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf (https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf: HTTP Error 404: Not Found)"
+   "titol": "JGL 21_01_2016",
+   "url": "https://seu-e.cat/documents/2021878/4080421/JGL+21_01_2016/b22703a5-2abc-433a-ac3c-4fae6d4487ad",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2021878/4080421/JGL+21_01_2016/b22703a5-2abc-433a-ac3c-4fae6d4487ad",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 354,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "db90f4deafd5ed0d599124c91204299e55795a35bd7a456be6ff99fed6a68319",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--366257.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--90f478",
@@ -3945,18 +3949,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc2a1f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e85e8",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fecf0d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2015/1404127c-c9d8-4e45-a742-4f2a6f9680f9/11%20Ple%20Extraordinari%20urgent%20del%2025%%20de%205%20de%20novembre%20de%202015.doc",
-   "data": "2015",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf",
+   "data": "2017",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2015/1404127c-c9d8-4e45-a742-4f2a6f9680f9/11%20Ple%20Extraordinari%20urgent%20del%2025%%20de%205%20de%20novembre%20de%202015.doc (https://media.seu-e.cat/acteca/4302490004/2015/1404127c-c9d8-4e45-a742-4f2a6f9680f9/11%20Ple%20Extraordinari%20urgent%20del%2025%%20de%205%20de%20novembre%20de%202015.doc: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf (https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--020851",
@@ -4184,18 +4188,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--13468c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d1ef6",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e85e8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf",
-   "data": "2014",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2015/1404127c-c9d8-4e45-a742-4f2a6f9680f9/11%20Ple%20Extraordinari%20urgent%20del%2025%%20de%205%20de%20novembre%20de%202015.doc",
+   "data": "2015",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf (https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2015/1404127c-c9d8-4e45-a742-4f2a6f9680f9/11%20Ple%20Extraordinari%20urgent%20del%2025%%20de%205%20de%20novembre%20de%202015.doc (https://media.seu-e.cat/acteca/4302490004/2015/1404127c-c9d8-4e45-a742-4f2a6f9680f9/11%20Ple%20Extraordinari%20urgent%20del%2025%%20de%205%20de%20novembre%20de%202015.doc: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4b282d",
@@ -4338,18 +4342,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f5c13c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9195a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d1ef6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf",
-   "data": "2013",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf",
+   "data": "2014",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf (https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf (https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f9957f",
@@ -4478,18 +4482,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c453c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--438435",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9195a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf",
-   "data": "2012",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf",
+   "data": "2013",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf (https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf (https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7bb63c",
@@ -4862,18 +4866,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--52a7f4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental--baddd0",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--438435",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
-   "titol": "criteris marcats per la CNAATD",
-   "url": "http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf",
-   "data": null,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf",
+   "data": "2012",
    "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf (http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf (https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--55b2d6",
@@ -12781,19 +12785,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--49eacd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--333074",
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental--baddd0",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
    "ine": "43024",
-   "titol": "Instrument de política de seguretat i informació — Aprovació definitiva (TA 0)",
-   "url": "https://bellvei.eadministracio.cat/?x=KzFYFERAWguuRArlUrLT76UPK2EGftxTD7ApaqbXx4DXkIknnzlahDBY4m74zKSx8w8cyCOlwvUJWl*OM-xmESx4btBy2lpUdlht5UeEJqFU*Qr*Zn7p3Q",
-   "data": "2023-10-23",
+   "titol": "criteris marcats per la CNAATD",
+   "url": "http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf",
+   "data": null,
    "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/16243711",
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/?x=KzFYFERAWguuRArlUrLT76UPK2EGftxTD7ApaqbXx4DXkIknnzlahDBY4m74zKSx8w8cyCOlwvUJWl*OM-xmESx4btBy2lpUdlht5UeEJqFU*Qr*Zn7p3Q"
+   "motiu": "ValueError: No s'ha pogut llegir http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf (http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66b63a",
@@ -14000,25 +14003,30 @@
    "titol": "SUBVENCIONS CONCEDIDES 2018",
    "url": "https://seu-e.cat/documents/2021878/0/SUBVENCIONS+CONCEDIDES+2018.xlsx/94bfc0c4-9c8a-4fd3-bf74-81e493afc03f",
    "data": "2018",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/2021878/0/SUBVENCIONS+CONCEDIDES+2018.xlsx/94bfc0c4-9c8a-4fd3-bf74-81e493afc03f",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2021878/0/SUBVENCIONS+CONCEDIDES+2018.xlsx/94bfc0c4-9c8a-4fd3-bf74-81e493afc03f (https://seu-e.cat/documents/2021878/0/SUBVENCIONS+CONCEDIDES+2018.xlsx/94bfc0c4-9c8a-4fd3-bf74-81e493afc03f: ZIP que no sabem llegir a https://seu-e.cat/documents/2021878/0/SUBVENCIONS+CONCEDIDES+2018.xlsx/94bfc0c4-9c8a-4fd3-bf74)"
+   "paraules": 167,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "7f85e1c1a69d68233604ddc6d1514da7daab25b13240b96476e90761d197ab82",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--31b469.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d12270",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--333074",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43024",
-   "titol": "Subvencions atorgades any 2019",
-   "url": "https://seu-e.cat/documents/2021878/0/Subvencions+atorgades+any+2019.xlsx/9f11d84f-a000-4c6e-acf9-0072d2c24f75",
-   "data": "2019",
+   "titol": "Instrument de política de seguretat i informació — Aprovació definitiva (TA 0)",
+   "url": "https://bellvei.eadministracio.cat/?x=KzFYFERAWguuRArlUrLT76UPK2EGftxTD7ApaqbXx4DXkIknnzlahDBY4m74zKSx8w8cyCOlwvUJWl*OM-xmESx4btBy2lpUdlht5UeEJqFU*Qr*Zn7p3Q",
+   "data": "2023-10-23",
    "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/16243711",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2021878/0/Subvencions+atorgades+any+2019.xlsx/9f11d84f-a000-4c6e-acf9-0072d2c24f75 (https://seu-e.cat/documents/2021878/0/Subvencions+atorgades+any+2019.xlsx/9f11d84f-a000-4c6e-acf9-0072d2c24f75: ZIP que no sabem llegir a https://seu-e.cat/documents/2021878/0/Subvencions+atorgades+any+2019.xlsx/9f11d84f-a000-4c6e-a)"
+   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/?x=KzFYFERAWguuRArlUrLT76UPK2EGftxTD7ApaqbXx4DXkIknnzlahDBY4m74zKSx8w8cyCOlwvUJWl*OM-xmESx4btBy2lpUdlht5UeEJqFU*Qr*Zn7p3Q"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--4fc777",
@@ -18419,7 +18427,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/259137",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/05/20070511/BOPT_20070511_021_021.pdf&f6c39fb4c6e6dc33f185adef7ae3953c6eff9d7127f590570210cb46b4b727ad (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/05/20070511/BOPT_20070511_021_021.pdf&f6c39fb4c6e6dc33f185adef7ae3953c6eff9d7127f590570210cb46b4b727ad (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/05/20070511/BOPT_20070511_021_021.pdf&f6c39fb4c6e6dc33f185adef7ae3953c6eff9d7127f590570210cb46b4b727ad: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--720852",
@@ -18782,22 +18790,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5ba1f3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--366257",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--048019",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43024",
-   "titol": "JGL 21_01_2016",
-   "url": "https://seu-e.cat/documents/2021878/4080421/JGL+21_01_2016/b22703a5-2abc-433a-ac3c-4fae6d4487ad",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2021878/4080421/JGL+21_01_2016/b22703a5-2abc-433a-ac3c-4fae6d4487ad",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 354,
-   "pagines": 2,
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació pressupostària — 1/05 (BOPT 257)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/11/20051109/BOPT_20051109_010_010.pdf&890a8ddaacb69b4fbbd465ad929595b7377e6364200bdbde91ddd8212a043fe1",
+   "data": "2005-11-09",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2005_11_20051109_BOPT_20051109_010_010.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/154566",
+   "paraules": 940,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "db90f4deafd5ed0d599124c91204299e55795a35bd7a456be6ff99fed6a68319",
+   "sha256": "8c09f70c01b41da082e4a2eb084d7fadc373c02ce597c7a0a4d1c4eb51ea9fe9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--366257.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--048019.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4aa811",
@@ -18870,30 +18884,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fa3f4d.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--048019",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43024",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació pressupostària — 1/05 (BOPT 257)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/11/20051109/BOPT_20051109_010_010.pdf&890a8ddaacb69b4fbbd465ad929595b7377e6364200bdbde91ddd8212a043fe1",
-   "data": "2005-11-09",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2005_11_20051109_BOPT_20051109_010_010.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/154566",
-   "paraules": 940,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8c09f70c01b41da082e4a2eb084d7fadc373c02ce597c7a0a4d1c4eb51ea9fe9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--048019.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--893275",
@@ -19064,30 +19054,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7331a1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--63b3df",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43024",
-   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPT 50)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030301/BOPT_20030301_010_010.pdf&f648a44a1b8903664378fe46ee14709d22f853ee61c8fabd12aa0b44f80742eb",
-   "data": "2003-03-01",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_03_20030301_BOPT_20030301_010_010.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/64126",
-   "paraules": 837,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "fc1915ac31440d5102e5c794023598ed81697c4549dded2e637148169d7ef9ae",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--63b3df.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8e901a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -19110,6 +19076,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8e901a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--63b3df",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43024",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPT 50)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030301/BOPT_20030301_010_010.pdf&f648a44a1b8903664378fe46ee14709d22f853ee61c8fabd12aa0b44f80742eb",
+   "data": "2003-03-01",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_03_20030301_BOPT_20030301_010_010.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/64126",
+   "paraules": 837,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fc1915ac31440d5102e5c794023598ed81697c4549dded2e637148169d7ef9ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--63b3df.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--65ba14",
@@ -19304,30 +19294,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba23da.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6b4682",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43024",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació pressupostària (BOPT 2)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/01/20030103/BOPT_20030103_006_006.pdf&c143b8aea9caab794c762bdc56b382e393514f374a26031c5fdcfc50e8c7bb30",
-   "data": "2003-01-03",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_01_20030103_BOPT_20030103_006_006.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/70838",
-   "paraules": 972,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e1410dd6a394591fa9e624cc2a1362e0ce9d2260ec83a07fecac0f91ba63f19f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6b4682.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--16e632",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -19350,6 +19316,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--16e632.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6b4682",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43024",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació pressupostària (BOPT 2)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/01/20030103/BOPT_20030103_006_006.pdf&c143b8aea9caab794c762bdc56b382e393514f374a26031c5fdcfc50e8c7bb30",
+   "data": "2003-01-03",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_01_20030103_BOPT_20030103_006_006.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/70838",
+   "paraules": 972,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e1410dd6a394591fa9e624cc2a1362e0ce9d2260ec83a07fecac0f91ba63f19f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6b4682.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--16e9c2",
@@ -19478,25 +19468,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--680939.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a508c3",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
-   "url": "https://bellvei.eadministracio.cat/board",
-   "data": "2026-08-10",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/21855524",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/board"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b9a32a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -19518,6 +19489,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b9a32a.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d12270",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43024",
+   "titol": "Subvencions atorgades any 2019",
+   "url": "https://seu-e.cat/documents/2021878/0/Subvencions+atorgades+any+2019.xlsx/9f11d84f-a000-4c6e-acf9-0072d2c24f75",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/2021878/0/Subvencions+atorgades+any+2019.xlsx/9f11d84f-a000-4c6e-acf9-0072d2c24f75",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
+   "paraules": 127,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "7b3cabe3c05fe1971298591d5a193d9b0d036e0718f0bff688f62328d4586506",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d12270.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8f87e7",
@@ -19566,29 +19555,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--02085b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a44df0",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "1 plaça d'Arquitecte municipal — Convocatòria (BOE 174)",
-   "url": "https://www.boe.es/boe/dias/2026/07/18/pdfs/BOE-A-2026-15706.pdf",
-   "data": "2026-07-18",
-   "pdf": "https://www.boe.es/boe/dias/2026/07/18/pdfs/BOE-A-2026-15706.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/21681753",
-   "paraules": 213,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5b4ed75a4a1c1cb0fec8dc7200141d8d0c88a07ff360c418dd74d7026ef3bf95",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a44df0.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--618a56",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -19610,6 +19576,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--618a56.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a44df0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "1 plaça d'Arquitecte municipal — Convocatòria (BOE 174)",
+   "url": "https://www.boe.es/boe/dias/2026/07/18/pdfs/BOE-A-2026-15706.pdf",
+   "data": "2026-07-18",
+   "pdf": "https://www.boe.es/boe/dias/2026/07/18/pdfs/BOE-A-2026-15706.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/21681753",
+   "paraules": 213,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5b4ed75a4a1c1cb0fec8dc7200141d8d0c88a07ff360c418dd74d7026ef3bf95",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a44df0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5f80dd",
@@ -19750,29 +19739,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--422772.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6dc24",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/353557",
-   "data": "2025-12-01",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353557",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/20050948",
-   "paraules": 1254,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "eefa56a302743ceaa17f0f270e4d57160628aee1abb517128b11c78b20d7027a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6dc24.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--55252d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -19794,6 +19760,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--55252d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6dc24",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353557",
+   "data": "2025-12-01",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353557",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/20050948",
+   "paraules": 1254,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "eefa56a302743ceaa17f0f270e4d57160628aee1abb517128b11c78b20d7027a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6dc24.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fd0683",
@@ -19842,29 +19831,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b4c664.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d23419",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Educador de la Llar d'infants Els Cargolins — Convocatòria (DOGC 9368)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008696&type=01&language=ca_ES",
-   "data": "2025-03-11",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008696&type=01&language=ca_ES",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/19013015",
-   "paraules": 213,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "dbfd87f564bc41d0f15b2d555c2c3d0ae7b12ceb9798c39c0cb6d7857b072d8b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d23419.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--411d25",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -19886,6 +19852,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--411d25.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d23419",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Educador de la Llar d'infants Els Cargolins — Convocatòria (DOGC 9368)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008696&type=01&language=ca_ES",
+   "data": "2025-03-11",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1008696&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/19013015",
+   "paraules": 213,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dbfd87f564bc41d0f15b2d555c2c3d0ae7b12ceb9798c39c0cb6d7857b072d8b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d23419.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--994413",
@@ -19980,25 +19969,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2b33b1.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--324272",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Operari de serveis — Resolució de la convocatòria (TA 0)",
-   "url": "https://bellvei.eadministracio.cat/transparency/c9c8562a-3899-4c2b-b7e1-051490adf9e0/",
-   "data": "2025-06-26",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/19139644",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/transparency/c9c8562a-3899-4c2b-b7e1-051490adf9e0/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b12207",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20022,42 +19992,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b12207.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--df5854",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--324272",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://bellvei.eadministracio.cat/preview-document/fce00b26-1753-4248-a933-4bebbe989399/",
-   "data": "2024-09-18",
+   "titol": "Borsa de treball de places d'Operari de serveis — Resolució de la convocatòria (TA 0)",
+   "url": "https://bellvei.eadministracio.cat/transparency/c9c8562a-3899-4c2b-b7e1-051490adf9e0/",
+   "data": "2025-06-26",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/17642995",
+   "fitxa": "https://cido.diba.cat/oposicions/19139644",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bellvei.eadministracio.cat/preview-document/fce00b26-1753-4248-a933-4bebbe989399/ (https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuui2IsjWSQKnGQM6vD7qYHP6gRcTWIIIU9Ekr7Pq9VjAA1sr2CHHQY6L8ZCrCkXmGxBcahb6P1Bdm4H3A-xDMzN59jTOGsXqWqYhz-6IC5ZqStUG3WUK-rIP0VPUtbtVS8Mw-H0CjB4Ak1SYLjEBz0.pdf: HTTP Error 403: Forbidden)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8afead",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
-   "url": "https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/",
-   "data": "2024-11-05",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/17642995",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/ (https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk3GFQdefV4f04EYLSGzTV92cZbk7L4s9mQHWGGCZc9cCp-tzEbC8vWjcp7IU8YMdGxBcahb6P1Bdm4H3A-xDMzkI6fuUGrx6ofOAU7Zlw3jQW4GFEedVbtIHwtjp0YASUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/transparency/c9c8562a-3899-4c2b-b7e1-051490adf9e0/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1a8ffe",
@@ -20083,6 +20034,44 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1a8ffe.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a508c3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "url": "https://bellvei.eadministracio.cat/board",
+   "data": "2026-08-10",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/21855524",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/board"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--df5854",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://bellvei.eadministracio.cat/preview-document/fce00b26-1753-4248-a933-4bebbe989399/",
+   "data": "2024-09-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/17642995",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://bellvei.eadministracio.cat/preview-document/fce00b26-1753-4248-a933-4bebbe989399/ (https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgWqqqxeknI3hBNObDoA_HHxAoOlrbEA7_O_4CsQYdcSt_kLZH4Hse6NzOvs5hGDTGxBcahb6P1Bdm4H3A-xDMx-sSBkmBOEB9JRua3bzP5E26_Y_F06Uj2SNhHrJhhpcUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--222915",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20106,25 +20095,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--222915.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9ec801",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "1 plaça de Subaltern — Bases generals (TA 0)",
-   "url": "https://bellvei.eadministracio.cat/board/",
-   "data": "2022-12-16",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13488787",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/board/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d5de48",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20146,6 +20116,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d5de48.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8afead",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/",
+   "data": "2024-11-05",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/17642995",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/ (https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu58DviWwv9mwuhHNKOKmyl0qap0PtUNtRbw_b1bGlHoIiuF75-YqzwirJBeMq9Au2xBcahb6P1Bdm4H3A-xDMwl96TEovXDGXTr9MVHZ7pX4ShtoP9iovTCsLPE5gLvFUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--739147",
@@ -20217,29 +20206,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45a115.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--122e29",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "1 plaça de Subaltern — Correcció d'errades — Anunci 21/12/2022 (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230906&anyp=2023&num=07784&v=i",
-   "data": "2023-09-06",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230906&anyp=2023&num=07784&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13488787",
-   "paraules": 103,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "fc16478b37ba7f65d3878da30955df7eb51e8baffc39c452ec4e2e7db7c4e1ee",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--122e29.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--14d336",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20261,6 +20227,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--14d336.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--122e29",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "1 plaça de Subaltern — Correcció d'errades — Anunci 21/12/2022 (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230906&anyp=2023&num=07784&v=i",
+   "data": "2023-09-06",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230906&anyp=2023&num=07784&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13488787",
+   "paraules": 103,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fc16478b37ba7f65d3878da30955df7eb51e8baffc39c452ec4e2e7db7c4e1ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--122e29.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--450793",
@@ -20401,6 +20390,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cf2421.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aebc2e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231116&anyp=2023&num=10142&v=i",
+   "data": "2023-11-16",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231116&anyp=2023&num=10142&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/16101711",
+   "paraules": 690,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1fcdce693ac3f435018c8545b16ad42780d07e80c17de08227e510400d7f7bf2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aebc2e.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--93c4b4",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20445,29 +20457,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--049023.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aebc2e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231116&anyp=2023&num=10142&v=i",
-   "data": "2023-11-16",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231116&anyp=2023&num=10142&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/16101711",
-   "paraules": 690,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "1fcdce693ac3f435018c8545b16ad42780d07e80c17de08227e510400d7f7bf2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aebc2e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a2c547",
@@ -20585,6 +20574,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9684ac.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--72465d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211008&anyp=2021&num=08780&v=i",
+   "data": "2021-10-08",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211008&anyp=2021&num=08780&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12345042",
+   "paraules": 7900,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "763a1f0fabd5e43fac1ae2bfa9d9502063a539e7ae4ea4d356849e73314f8b87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--72465d.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--40450d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20627,29 +20639,6 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf (http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--72465d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211008&anyp=2021&num=08780&v=i",
-   "data": "2021-10-08",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211008&anyp=2021&num=08780&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/12345042",
-   "paraules": 7900,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "763a1f0fabd5e43fac1ae2bfa9d9502063a539e7ae4ea4d356849e73314f8b87",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--72465d.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b636f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20671,6 +20660,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b636f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--832541",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211129&anyp=2021&num=10263&v=i",
+   "data": "2021-11-29",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211129&anyp=2021&num=10263&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12345042",
+   "paraules": 1151,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d169a83684f49005ec95bddbb7f51ee27e50089be480eda8cb3cde875c43f37b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--832541.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ed5631",
@@ -20696,23 +20708,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ed5631.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2e3eed",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9ec801",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Deserta (TA 0)",
-   "url": "http://www.bellveidelpenedes.com/noticies/resultat-proves-tipus-test",
-   "data": "2022-01-12",
+   "titol": "1 plaça de Subaltern — Bases generals (TA 0)",
+   "url": "https://bellvei.eadministracio.cat/board/",
+   "data": "2022-12-16",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/12345042",
+   "fitxa": "https://cido.diba.cat/oposicions/13488787",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.bellveidelpenedes.com/noticies/resultat-proves-tipus-test"
+   "motiu": "ValueError: Cap document a https://bellvei.eadministracio.cat/board/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6e17e4",
@@ -20736,29 +20748,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6e17e4.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--832541",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211129&anyp=2021&num=10263&v=i",
-   "data": "2021-11-29",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211129&anyp=2021&num=10263&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/12345042",
-   "paraules": 1151,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "d169a83684f49005ec95bddbb7f51ee27e50089be480eda8cb3cde875c43f37b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--832541.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--27d968",
@@ -20807,6 +20796,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--48b0d5.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bbcb8f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Educador infantil de l'escola bressol — Convocatòria (DOGC 8386)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=898045&type=01&language=ca_ES",
+   "data": "2021-04-14",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=898045&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11496715",
+   "paraules": 211,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d494078367c37c042f12971052f15127cec57906eab0c174480a7da5f19bf04b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bbcb8f.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--85fa2d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20851,29 +20863,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--74548a.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bbcb8f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places d'Educador infantil de l'escola bressol — Convocatòria (DOGC 8386)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=898045&type=01&language=ca_ES",
-   "data": "2021-04-14",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=898045&type=01&language=ca_ES",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11496715",
-   "paraules": 211,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d494078367c37c042f12971052f15127cec57906eab0c174480a7da5f19bf04b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bbcb8f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bad0a1",
@@ -21083,25 +21072,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c67dcd.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a75511",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43024",
-   "titol": "Borsa de treball de places de Dinamitzador cultural — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "http://bellvei.eadministracio.cat/board/",
-   "data": "2018-01-17",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/7365088",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bellvei.eadministracio.cat/board/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f1aba",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -21123,6 +21093,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f1aba.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a75511",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places de Dinamitzador cultural — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "http://bellvei.eadministracio.cat/board/",
+   "data": "2018-01-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7365088",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://bellvei.eadministracio.cat/board/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--73f375",
@@ -21392,6 +21381,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--beb099.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--1b7bc8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "43024",
+   "titol": "Retribucions mensuals Personal Funcionari i Laboral, any 2020",
+   "url": "https://seu-e.cat/documents/2021878/0/Retribucions+mensuals+Personal+Funcionari+i+Laboral%2C+any+2020.pdf/6df5651d-8d8d-4b3f-99e2-b5f249f6af32",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2021878/0/Retribucions+mensuals+Personal+Funcionari+i+Laboral%2C+any+2020.pdf/6df5651d-8d8d-4b3f-99e2-b5f249f6af32",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "paraules": 359,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "2a7293f49def3ca10aaf7bdd61ace980124e03e0c8f2d4d8b051d88cc606d692",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--1b7bc8.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--7dd1b4",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
@@ -21412,25 +21420,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--7dd1b4.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--1b7bc8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "ine": "43024",
-   "titol": "Retribucions mensuals Personal Funcionari i Laboral, any 2020",
-   "url": "https://seu-e.cat/documents/2021878/0/Retribucions+mensuals+Personal+Funcionari+i+Laboral%2C+any+2020.pdf/6df5651d-8d8d-4b3f-99e2-b5f249f6af32",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/2021878/0/Retribucions+mensuals+Personal+Funcionari+i+Laboral%2C+any+2020.pdf/6df5651d-8d8d-4b3f-99e2-b5f249f6af32",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "paraules": 359,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "2a7293f49def3ca10aaf7bdd61ace980124e03e0c8f2d4d8b051d88cc606d692",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--1b7bc8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--6b0ae8",
@@ -21539,29 +21528,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--e679d3.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--1693bd",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "43024",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Junta de Govern Local (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230718&anyp=2023&num=06047&v=i",
-   "data": "2023-07-18",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230718&anyp=2023&num=06047&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15790746",
-   "paraules": 338,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "17da685201b1f0235824b4211c1ea67d842a0a3fbb075b7f54923873b74af84f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--1693bd.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--414aee",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -21583,6 +21549,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--414aee.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--1693bd",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "43024",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Junta de Govern Local (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230718&anyp=2023&num=06047&v=i",
+   "data": "2023-07-18",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230718&anyp=2023&num=06047&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15790746",
+   "paraules": 338,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "17da685201b1f0235824b4211c1ea67d842a0a3fbb075b7f54923873b74af84f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--1693bd.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--8b685e",
@@ -21815,29 +21804,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--259c30.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--822aa1",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "43024",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/361418",
-   "data": "2026-06-30",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361418",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15790746",
-   "paraules": 1438,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "9d99d8050454ea4a2227b2611b9fe7f7f8ffa61c4274709e4c8d95210e0cd9c1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--822aa1.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--cc3ec0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -21859,6 +21825,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--cc3ec0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--822aa1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "43024",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361418",
+   "data": "2026-06-30",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361418",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15790746",
+   "paraules": 1438,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9d99d8050454ea4a2227b2611b9fe7f7f8ffa61c4274709e4c8d95210e0cd9c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--822aa1.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--14d31f",
@@ -22206,6 +22195,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d82b85.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2777b2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "43024",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPT 163)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150715&anyp=2015&num=07097&v=i",
+   "data": "2015-07-15",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150715&anyp=2015&num=07097&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6131665",
+   "paraules": 315,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7de748306a63805a7581d2ce6d5022cd74c0330f22899660da43492083cc27e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2777b2.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--4c76d7",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -22252,27 +22264,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--aab3cb.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2777b2",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--79e11c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "43024",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPT 163)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150715&anyp=2015&num=07097&v=i",
-   "data": "2015-07-15",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150715&anyp=2015&num=07097&v=i",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Delegacions del Ple en la Junta de Govern Local (BOPT 164)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150716&anyp=2015&num=07149&v=i",
+   "data": "2015-07-16",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150716&anyp=2015&num=07149&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6131665",
-   "paraules": 315,
+   "paraules": 519,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "7de748306a63805a7581d2ce6d5022cd74c0330f22899660da43492083cc27e5",
+   "sha256": "e16e3335971e627a9772e2bae3425e47e8874b9c4f2c7f1095126a55caeeb224",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2777b2.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--79e11c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--40bdd2",
@@ -22321,29 +22333,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--396051.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--79e11c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "43024",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Delegacions del Ple en la Junta de Govern Local (BOPT 164)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150716&anyp=2015&num=07149&v=i",
-   "data": "2015-07-16",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150716&anyp=2015&num=07149&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6131665",
-   "paraules": 519,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e16e3335971e627a9772e2bae3425e47e8874b9c4f2c7f1095126a55caeeb224",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--79e11c.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a3a61b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -22365,29 +22354,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a3a61b.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--db8046",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "43024",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Regidories (BOPT 176)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170912&anyp=2017&num=07406&v=i",
-   "data": "2017-09-12",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170912&anyp=2017&num=07406&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6131665",
-   "paraules": 315,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "203bc59d4acc99fc52d0c216da802fc384cf25ff6bf25fb077cc24bddb96cb55",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--db8046.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--761cd6",
@@ -22413,23 +22379,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--761cd6.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--383af6",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--db8046",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "43024",
-   "titol": "Delegacio de competencies propies de l'alcaldia",
-   "url": "https://seu-e.cat/documents/2021878/0/Delegacio+de+competencies+propies+de+l%27alcaldia/283a4396-0b2c-4da4-bb78-8c2b5f365f17",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2021878/0/Delegacio+de+competencies+propies+de+l%27alcaldia/283a4396-0b2c-4da4-bb78-8c2b5f365f17",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
-   "paraules": 1097,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "9976b7c5caae57a1869fcfebbdefc08d2bbaa30975cd980547260a6ee0ae05f6",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Regidories (BOPT 176)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170912&anyp=2017&num=07406&v=i",
+   "data": "2017-09-12",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170912&anyp=2017&num=07406&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6131665",
+   "paraules": 315,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "203bc59d4acc99fc52d0c216da802fc384cf25ff6bf25fb077cc24bddb96cb55",
    "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--383af6.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--db8046.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--966dcc",
@@ -22455,22 +22425,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--966dcc.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1550e0",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--383af6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
    "ine": "43024",
-   "titol": "Nomenament i cessio regidors",
-   "url": "https://seu-e.cat/documents/2021878/0/Nomenament+i+cessio+regidors/1a062cb2-7fc1-47c9-b5e2-d398327efa32",
+   "titol": "Delegacio de competencies propies de l'alcaldia",
+   "url": "https://seu-e.cat/documents/2021878/0/Delegacio+de+competencies+propies+de+l%27alcaldia/283a4396-0b2c-4da4-bb78-8c2b5f365f17",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2021878/0/Nomenament+i+cessio+regidors/1a062cb2-7fc1-47c9-b5e2-d398327efa32",
+   "pdf": "https://seu-e.cat/documents/2021878/0/Delegacio+de+competencies+propies+de+l%27alcaldia/283a4396-0b2c-4da4-bb78-8c2b5f365f17",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
-   "paraules": 299,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8a3c851ffd3e8b6db7860eecebf688212fbd4fac8e106701b3c51a9cd559b435",
+   "paraules": 1097,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "9976b7c5caae57a1869fcfebbdefc08d2bbaa30975cd980547260a6ee0ae05f6",
    "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1550e0.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--383af6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--791758",
@@ -22490,6 +22461,24 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--791758.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1550e0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "43024",
+   "titol": "Nomenament i cessio regidors",
+   "url": "https://seu-e.cat/documents/2021878/0/Nomenament+i+cessio+regidors/1a062cb2-7fc1-47c9-b5e2-d398327efa32",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2021878/0/Nomenament+i+cessio+regidors/1a062cb2-7fc1-47c9-b5e2-d398327efa32",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
+   "paraules": 299,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8a3c851ffd3e8b6db7860eecebf688212fbd4fac8e106701b3c51a9cd559b435",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1550e0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--71ab09",
@@ -22625,24 +22614,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--300fd6.md"
   },
   {
-   "id": "doc--participacio--agenda-i-activitats-de-les-associacions--c0c4db",
-   "classe": "document",
-   "seccio": "participacio/agenda-i-activitats-de-les-associacions",
-   "ine": "43024",
-   "titol": "cartell2017_v2",
-   "url": "https://seu-e.cat/documents/2021878/0/cartell2017_v2.pdf/3f4b32ca-3b9f-4867-bb49-83d08f60ebf2",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2021878/0/cartell2017_v2.pdf/3f4b32ca-3b9f-4867-bb49-83d08f60ebf2",
-   "dins_de": "pagina--participacio--agenda-i-activitats-de-les-associacions",
-   "paraules": 80,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5a8a8f7008bdafeccb60fd1dfa756c671cbd31fb0e8aa8dd562271d5634c7f1d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--participacio--agenda-i-activitats-de-les-associacions--c0c4db.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades--6bded8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
@@ -22662,22 +22633,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades--6bded8.md"
   },
   {
-   "id": "doc--serveis-i-tramits--tramits--gestio-tributaria--42ace4",
+   "id": "doc--participacio--agenda-i-activitats-de-les-associacions--c0c4db",
    "classe": "document",
-   "seccio": "serveis-i-tramits/tramits/gestio-tributaria",
+   "seccio": "participacio/agenda-i-activitats-de-les-associacions",
    "ine": "43024",
-   "titol": "Calendari tributs any 2019",
-   "url": "https://seu-e.cat/documents/2021878/0/Calendari+tributs+any+2019.pdf/a89f8867-cfbb-4f36-9dda-c11be1588e43",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/2021878/0/Calendari+tributs+any+2019.pdf/a89f8867-cfbb-4f36-9dda-c11be1588e43",
-   "dins_de": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
-   "paraules": 446,
-   "pagines": 2,
+   "titol": "cartell2017_v2",
+   "url": "https://seu-e.cat/documents/2021878/0/cartell2017_v2.pdf/3f4b32ca-3b9f-4867-bb49-83d08f60ebf2",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2021878/0/cartell2017_v2.pdf/3f4b32ca-3b9f-4867-bb49-83d08f60ebf2",
+   "dins_de": "pagina--participacio--agenda-i-activitats-de-les-associacions",
+   "paraules": 80,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0cb7d3904bbee8576791dd4f9c56af641d67ad00dd788b24d707f3b27071641a",
+   "sha256": "5a8a8f7008bdafeccb60fd1dfa756c671cbd31fb0e8aa8dd562271d5634c7f1d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--tramits--gestio-tributaria--42ace4.md"
+   "fitxer": "documents/doc--participacio--agenda-i-activitats-de-les-associacions--c0c4db.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--calendari-dies-inhabils--f37751",
@@ -22697,6 +22668,24 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--calendari-dies-inhabils--f37751.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--tramits--gestio-tributaria--42ace4",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/tramits/gestio-tributaria",
+   "ine": "43024",
+   "titol": "Calendari tributs any 2019",
+   "url": "https://seu-e.cat/documents/2021878/0/Calendari+tributs+any+2019.pdf/a89f8867-cfbb-4f36-9dda-c11be1588e43",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/2021878/0/Calendari+tributs+any+2019.pdf/a89f8867-cfbb-4f36-9dda-c11be1588e43",
+   "dins_de": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
+   "paraules": 446,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0cb7d3904bbee8576791dd4f9c56af641d67ad00dd788b24d707f3b27071641a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--tramits--gestio-tributaria--42ace4.md"
   },
   {
    "id": "doc--serveis-i-tramits--tramits--instancia-generica--ae6d84",
@@ -22739,7 +22728,26 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--tramits--instancia-generica--0f2d2e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2e3eed",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43024",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Deserta (TA 0)",
+   "url": "http://www.bellveidelpenedes.com/noticies/resultat-proves-tipus-test",
+   "data": "2022-01-12",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12345042",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.bellveidelpenedes.com/noticies/resultat-proves-tipus-test"
   }
  ],
- "pendents": 19
+ "pendents": 17
 }
