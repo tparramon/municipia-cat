@@ -187,6 +187,7 @@ cada ajuntament (issue #75):
 | `sense-text` | no hi ha text llegible: un document oficial que és un stub o un escaneig buit, o una pàgina del portal que només té la descripció de plantilla de l'AOC |
 | `sense-document` | la fitxa oficial no enllaça cap document |
 | `error` | no s'ha pogut baixar o llegir; el motiu queda desat |
+| `duplicat` | el mateix document (mateix `sha256` o mateixa URL) ja és en un altre tipus del municipi; `veure: <tipus>/<id>` diu on. No es torna a comptar ni a indexar |
 
 Confondre `modificada` amb `no-publicada` és un error de fons: son coses
 diferents i la segona només es pot afirmar després de buscar.
@@ -319,32 +320,95 @@ cd ../municipia-cat-ops && npm run importa -- "/ruta/al/recull.md"
 
 La web no és un directori de documents: és un mirall del portal de
 transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
-`dades/` i genera:
+`dades/` i genera, per municipi, dins de `web/public/dades/<slug>/`:
 
-- `index.json` amb l'arbre famílies > blocs > seccions, l'estat de cada secció
-  (`amb-dades`, `amb-pagina`, `pagina-buida`, `sense-text`, `sense-dades`) i
-  l'enllaç al portal oficial.
-- `ruta` de cada document: el fitxer `.md` de `dades/` que conté el text. El
-  bundle no porta cap fitxer per document; el text el serveix
-  `functions/text/[[path]].js` a `/text/<ine>/<id>.md` i el navegador el
-  renderitza (`web/src/lib/markdown.js`).
-- `taules/<tipus>.json` amb les taules grans, carregades només en obrir la
-  secció.
-- `seccio.ooff` dins de l'`index.json` de cada municipi, `ooff-matriu.json` i
-  `ooff-cataleg.json` per a la vista estandarditzada i la matriu «qui té què»
+- **`arbre.json`**: l'arbre famílies > blocs > seccions amb l'estat de cada
+  secció (`amb-dades`, `amb-pagina`, `pagina-buida`, `sense-text`,
+  `sense-dades`, `duplicat`), l'enllaç al portal oficial, el `resum` (xifres de
+  capçalera i de cobertura) i les mètriques. No porta els documents.
+- **`families/<familia>.json`** (6 fitxers): els blocs, seccions, documents i
+  `seccio.ooff` de cada família, carregats només en obrir-la. Agrupar per
+  família, no per secció, és el que respecta el topall de fitxers de Cloudflare
+  (decisió 68).
+- **`estat.json`**: «l'estat de les dades» en dues meitats separades: què
+  publica l'ajuntament (`cobertura` i `frescor`, amb el mínim legal de plens) i
+  què n'hem llegit nosaltres (`lectura` i `fonts`). Font de «Estat de les dades»
+  a la fitxa.
+- **`fonts.json`**: cada font del graf (portal, butlletí, dataset, plens,
+  RPUC...) amb quants documents ha aportat, quants tenen text, errors i quan es
+  va revisar. És el que pinta `FontsDades.vue`.
+- **`novetats.json`** i **`novetats.xml`** (Atom): els últims documents amb data
+  plausible del municipi, amb enllaç a la font o a la fitxa.
+- **`taules.json`** quan el municipi té taules grans (`pressupost`, `plantilla`,
+  `carrecs`), carregades només en obrir la secció.
+
+I a l'arrel de `web/public/dades/`:
+
+- **`resum.json`**: una entrada per municipi amb totes les xifres (per tipus,
+  pàgines, paraules, dates...). És el que llegeixen `estadistiques.mjs` i els
+  derivats; no el baixa cap portada.
+- **`resums-curt.json`**: el mateix resum sense el detall que no cal (237 KB en
+  lloc de 1,2 MB): slug, nom, comarca, província, població, documents, pàgines,
+  seccions, `amb_dades`, les quatre dimensions, `plens_any` i `revisat`. El
+  demanen la portada (llistat i comparació de comarques), la fitxa (comparació
+  amb municipis semblants) i `Llistat.vue`, que en treu el directori sense
+  carregar `municipis.json` al bundle.
+- **`meta.json`**: la capçalera del peu (font, organisme, llicència, dates) en
+  un fitxer diminut, perquè `App.vue` no importi `municipis.json` sencer.
+- **`xifres.json`**: xifres globals petites (les de la capçalera de la portada).
+- **`estadistiques.json`**: l'agregat de `/dades` i `/agents` (una sola llista
+  de municipis amb les xifres, i rànquings calculats al client; abans eren 8,5 MB
+  perquè repetia la llista a cada rànquing).
+- **`seo.json`**: el títol, la descripció i les dades de cada ruta de municipi
+  per a la Pages Function de SEO.
+- **`index.json`**: INE → slug; `novetats-catalunya.json`: el que s'ha publicat
+  aquesta setmana al conjunt del país; `comarques/<slug>.xml`: feed Atom per
+  comarca; `ooff-matriu.json` i `ooff-cataleg.json`: matriu «qui té què»
   d'ordenances fiscals.
 
-El `resum` de cada municipi porta també el que necessita un agent per
-orientar-se sense llegir el corpus: `per_tipus` (documents amb text de cada
-tipus), `tipus_dominant` (el que en publica més), `actualitzat`,
-`seccions_amb_data`, `seccions_antigues`, `actualitzat_propi` (la data que
-declara l'ajuntament, sense les seccions que s'omplen soles des d'un dataset) i
-`seccions_propies_amb_data`. `scripts/estadistiques.mjs` els
-agrega a `web/public/dades/estadistiques.json`: el bloc `xifres` porta les xifres
-de capçalera amb els denominadors ja calculats, i la portada (`/`) i
-`/dades` no en divideixen cap. L'informe d'OCR
-pendent, amb una fitxa per municipi, viu a `docs/ocr-pendents.md` i el genera
-`npm run informa:ocr` al repositori d'operació.
+`ruta` de cada document: el fitxer `.md` de `dades/` que conté el text. El
+bundle no porta cap fitxer per document; el text el serveix
+`functions/text/[[path]].js` a `/text/<ine>/<id>.md` i el navegador el
+renderitza (`web/src/lib/markdown.js`).
+
+Les quatre xifres de cobertura (`cob` cobertura del que publica el portal,
+`fres` frescor, `lect` lectura del que hem enllaçat, `fonts` fonts amb
+documents) **no es combinen en cap índex ni puntuació** (decisió 62). El bloc
+`xifres` d'`estadistiques.json` en porta la mitjana per separat. El `resum` de
+cada municipi porta també el que necessita un agent per orientar-se sense llegir
+el corpus: `per_tipus` (documents amb text de cada tipus), `tipus_dominant` (el
+que en publica més), `actualitzat`, `seccions_amb_data`, `seccions_antigues`,
+`actualitzat_propi` (la data que declara l'ajuntament, sense les seccions que
+s'omplen soles des d'un dataset) i `seccions_propies_amb_data`.
+`scripts/estadistiques.mjs` els agrega a `web/public/dades/estadistiques.json`.
+L'informe d'OCR pendent, amb una fitxa per municipi, viu a
+`docs/ocr-pendents.md` i el genera `npm run informa:ocr` al repositori
+d'operació.
+
+`scripts/publica-text.mjs` genera també, a `web/public/`: `sitemap-index.xml`
+amb un sitemap per província i un de pàgines (`sitemaps/`), cadascun amb el
+`lastmod` real de l'últim document, `robots.txt` i `llms.txt`; i a
+`web/public/text/<ine>/`: `index.json` (catàleg sense duplicats), `plens.json`
+(amb `organ_normalitzat`) i `cerca.json`. Els duplicats (mateix `sha256` o
+mateixa URL) es queden al tipus de dataset i no es compten ni s'indexen dues
+vegades; `scripts/marca-duplicats.mjs` marca al corpus els que ja hi eren
+(`estat: duplicat`, `veure`).
+
+**SEO i rendiment de la fitxa.** `web/src/lib/seo.js` calcula títol,
+descripció, canonical, Open Graph i JSON-LD per ruta i `router.afterEach` els
+aplica al document. Com que la web és una SPA, `functions/municipi/[ine].js`
+intercepta `/municipi/<ine>` amb `HTMLRewriter` i injecta aquelles mateixes
+etiquetes a l'HTML abans de servir-lo (llegeix `seo.json` de `ASSETS`), només
+per a les rutes de municipi: la resta de rutes de la SPA les exclou
+`web/public/_routes.json`. Aquest fitxer també exclou del compte de Functions
+tot el que no necessita còdi (`/text/*.json`, `/text/*.bin`,
+`/municipi/*/seccio/*`...), perquè el pla gratuït té 100.000 invocacions diàries
+(decisió 67). La mateixa Function afegeix a l'HTML `<meta
+name="municipia-slug">`, precarrega `arbre.json` i `estat.json` (les dades que
+pinten la part de dalt) i, amb el `manifest.json` de Vite, el `modulepreload`
+del chunk de `Municipi.vue` i el seu CSS; així la fitxa no ha d'esperar cap
+petició en sèrie abans del primer pintat (decisió 73). La tipografia Archivo
+es serveix des de `web/public/fonts/` i es precarrega a `index.html`.
 
 ### La cerca
 
@@ -488,16 +552,19 @@ una llista global d'URLs: el graf és per municipi.
 
 ```
 web/        Vue 3 + Vite, directori public
-            web/public/dades/ arbre, resums, estadístiques i taules (generat)
+            web/public/dades/ arbre, estat, fonts, families, resums, estadístiques i taules (generat)
             web/public/text/  catàlegs i índexs de cerca (generat; el text ve de dades/)
+            web/public/sitemaps/ i sitemap-index.xml (generat)
 mcp/        servidor local en stdio, eina de desenvolupament (decisió 58)
 dades/      municipis.json i documents transcrits, versionats
             planejament-rpuc/_compartits/  text compartit dels plans, una sola còpia
-functions/  Pages Functions (proxy de PDF i servei de /text/)
-cataleg/    transparencia.json (6 famílies i 135 seccions) i ooff.yaml (catàleg OOFF)
+functions/  Pages Functions: proxy de PDF, servei de /text/ i SEO de /municipi/:ine
+cataleg/    transparencia.json (6 famílies i 135 seccions), ooff.yaml (catàleg OOFF)
+            esquemes/ JSON Schema de _index.json, _municipi.yaml i portals/*.yaml
 supabase/   schema.sql
 docs/       arquitectura, decisions, graf de portals i cua d'OCR
-scripts/    generadors, derivadors i lib/ooff-classifica.mjs + lib/ooff-vista.mjs
+scripts/    generadors, derivadors, lib/ooff-classifica.mjs + lib/ooff-vista.mjs
+            + lib/estat-municipi.mjs; valida-esquemes, marca-duplicats, migra-slugs-duals
 tests/      tests de node
 ```
 
@@ -513,6 +580,8 @@ npm run publica              # catàleg del corpus i text pla a web/public/
 npm run cerca                # índex invertit de cada municipi
 npm run cerca:global         # índex invertit de tot el corpus
 npm run estadistiques        # xifres de la portada i de /agents
+npm run valida:esquemes      # valida _index.json, _municipi.yaml i portals/*.yaml (--canviats a la CI)
+npm run duplicats            # marca duplicats al corpus (per defecte només informa; --aplica escriu)
 npm run identitat            # logotips, icones i imatge social
 npm run deploy               # tots els derivats, build i Cloudflare Pages
 

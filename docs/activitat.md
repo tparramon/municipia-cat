@@ -78,8 +78,9 @@ d'una línia.
   - `mes_actius` i `menys_actius`: el rànquing, amb un mínim de cinc seccions
     pròpies perquè una sola pàgina no faci un extrem.
 - `web/public/dades/resum.json`: el mateix per municipi, sense rànquing.
-- `web/public/dades/<slug>/index.json`: `actualitzat` de cada secció i `data` de
-  cada document, per fer la sèrie mensual o anual d'un ajuntament.
+- `web/public/dades/<slug>/arbre.json` i `families/<id>.json`: `actualitzat` de
+  cada secció i `data` de cada document, per fer la sèrie mensual o anual d'un
+  ajuntament; `resum.json` en té el resum per municipi.
 
 ## Com es regenera
 
