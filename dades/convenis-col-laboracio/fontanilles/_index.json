@@ -4,7 +4,8 @@
   "nom": "Fontanilles",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.ajfontanilles.cat"
+  "web": "http://www.ajfontanilles.cat",
+  "slug_portal": "fontanilles"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/fontanilles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-12",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 10,
   "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 55,
-  "ocr": 3
+  "ocr": 3,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2024-43994b",
@@ -40,7 +44,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2023-866aa4",
@@ -58,7 +63,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-a46e3e",
@@ -76,7 +82,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-5c9978",
@@ -94,7 +101,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-662243",
@@ -112,7 +120,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-24462c",
@@ -130,7 +139,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-d58d97",
@@ -148,7 +158,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-d45ac3",
@@ -166,7 +177,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-5083ca",
@@ -184,7 +196,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-57ac31",
@@ -202,7 +215,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

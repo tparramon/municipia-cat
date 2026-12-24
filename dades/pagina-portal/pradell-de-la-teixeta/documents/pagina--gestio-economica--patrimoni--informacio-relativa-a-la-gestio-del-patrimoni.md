@@ -8,14 +8,12 @@ titol: "Informació relativa a la gestió del patrimoni"
 url: "https://seu-e.cat/ca/web/pradelldelateixeta/govern-obert-i-transparencia/gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni"
 data: "2016-02-03"
 pagines: 1
-paraules: 177
+paraules: 184
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/pradelldelateixeta/indicadors-de-transparencia)
-
 | Bé | Classificació del bé | Operació | Import | Prioritat |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Parc Eòlic del Trucafort | Patrimonial (SNU) | Conveni de col·laboració entre l'excel·lentíssim Ajuntament de Pradell de la Teixeta i la societat Ecotècnia SCCL (08/10/1997) | 6347.0 |  |
 | Parcel·la 115 del polígon 5 | Patrimonial (finca rústica) | Conveni entre l'ajuntament de Pradell de la Teixeta i particular per a la cessió d'ús a precari d'una porció de finca no urbanitzable | 0.0 |  |
 | Finques registrals núm. 915 i 258 (Àrea de transferència de residus municipal) | Demanials i de domini públic | Compra venda (02/02/2016) | 1500.0 |  |

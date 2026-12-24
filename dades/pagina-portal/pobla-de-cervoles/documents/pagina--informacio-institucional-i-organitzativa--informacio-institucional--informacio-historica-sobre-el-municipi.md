@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/in
 data: "2016-11-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 272
+paraules: 269
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ## Informació sobre el nostre poble
 
@@ -24,5 +24,3 @@ La resta de l'any podeu venir a celebrar amb la gent del poble la Fira de l'Oli 
 Al nostre poble podreu visitar el conjunt de carrers que formen el poble, amb un encant especial, l'edifici de l'Ajuntament, on també hi ha l'Ecomuseu de l'oli. Ben a prop també podreu visitar l'església parroquial i l'ermita de Sant Miquel. També podreu descansar de la visita en alguna de les boniques places que tenim a la població com són la plaça Nova i la plaça de les Pobles. Si us agrada fer exercici físic podeu caminar o bé córrer per la ruta marcada de la Transllena que passa per la Serra la Llena i on podreu contemplar paisatges fantàstics.
 
 Al poble tenim dos cellers en els quals s'hi fan vins molt mimats i de gran qualitat, són Cérvoles Celler i Mas Blanch i Jove, són visitables.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lapobladecervoles/indicadors-de-transparencia)

@@ -30,7 +30,7 @@
    }
   ]
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-23",
  "motor": "6",
  "resum": {
   "total": 20,
@@ -50,22 +50,6 @@
   "pagines_pdf": 67
  },
  "documents": [
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--51173c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "25223",
-   "titol": "PLA LOCAL DE JOVENTUT 2022-2025",
-   "url": "https://www.tora.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13",
-   "data": "2022",
-   "pdf": null,
-   "dins_de": "https://www.tora.cat/ajuntament/plans-i-programes-1",
-   "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.tora.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13 (https://www.tora.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13: HTTP Error 404: Not Found)"
-  },
   {
    "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--2f80b4",
    "classe": "document",
@@ -87,24 +71,20 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--2f80b4.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--116b65",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--51173c",
    "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
    "ine": "25223",
-   "titol": "Normes escolars curs 26-27",
-   "url": "https://www.tora.cat/contenidor/normes-escolars-26-27.pdf",
-   "data": null,
-   "pdf": "https://www.tora.cat/contenidor/normes-escolars-26-27.pdf",
-   "dins_de": "doc--serveis-i-tramits--serveis--equipaments-municipals--2f80b4",
+   "titol": "PLA LOCAL DE JOVENTUT 2022-2025",
+   "url": "https://www.tora.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13",
+   "data": "2022",
+   "pdf": null,
+   "dins_de": "https://www.tora.cat/ajuntament/plans-i-programes-1",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 864,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "d84ce7e7446093198dcd28dc2bfc20c47ce2e565189f7bd43e1131257a7403f7",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--serveis-i-tramits--serveis--equipaments-municipals--2f80b4)."
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.tora.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13 (https://www.tora.cat/documents/1604047/0/PLJ2022-2025_Tor%C3%A0.pdf/2119bd9e-d3ed-47b6-abe7-d304530b9f13: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--ad2814",
@@ -227,6 +207,26 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--ba26e1.md"
   },
   {
+   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--116b65",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
+   "ine": "25223",
+   "titol": "Normes escolars curs 26-27",
+   "url": "https://www.tora.cat/contenidor/normes-escolars-26-27.pdf",
+   "data": null,
+   "pdf": "https://www.tora.cat/contenidor/normes-escolars-26-27.pdf",
+   "dins_de": "doc--serveis-i-tramits--serveis--equipaments-municipals--2f80b4",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 864,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d84ce7e7446093198dcd28dc2bfc20c47ce2e565189f7bd43e1131257a7403f7",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--serveis-i-tramits--serveis--equipaments-municipals--2f80b4)."
+  },
+  {
    "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--6eb8e8",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
@@ -257,26 +257,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://www.tora.cat/actualitat/noticies/anunci-bases-i-convocatoria-del-proces-selectiu-per-la-cobertura-definitiva-mitjancant-concurs-oposicio-lliure-duna-placa-doficial-de-primera-brigada-municipal-vacant-a-la-plantilla-de-personal-laboral-fix-de-lajuntament-de-tora-grup-c-subgrup-c2/model-instancia.docx/view (https://www.tora.cat/actualitat/noticies/anunci-bases-i-convocatoria-del-proces-selectiu-per-la-cobertura-definitiva-mitjancant-concurs-oposicio-lliure-duna-placa-doficial-de-primera-brigada-municipal-vacant-a-la-plantilla-de-personal-laboral-fix-de-lajuntament-de-tora-grup-c-subgrup-c2/model-instancia.docx/view: File is not a zip file)"
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--e6a3b1",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
-   "ine": "25223",
-   "titol": "View",
-   "url": "https://www.tora.cat/actualitat/noticies/anunci-bases-i-convocatoria-del-proces-selectiu-per-la-cobertura-definitiva-mitjancant-concurs-oposicio-lliure-duna-placa-doficial-de-primera-brigada-municipal-vacant-a-la-plantilla-de-personal-laboral-fix-de-lajuntament-de-tora-grup-c-subgrup-c2/anunci-bop-186-de-data-1-doctubre-de-2025-convocatoria-proces-selectiu-cap-de-brigada-per-cobertura-definitiva-concurs-oposicio.pdf/view",
-   "data": "2025-10-03",
-   "pdf": "https://www.tora.cat/actualitat/noticies/anunci-bases-i-convocatoria-del-proces-selectiu-per-la-cobertura-definitiva-mitjancant-concurs-oposicio-lliure-duna-placa-doficial-de-primera-brigada-municipal-vacant-a-la-plantilla-de-personal-laboral-fix-de-lajuntament-de-tora-grup-c-subgrup-c2/anunci-bop-186-de-data-1-doctubre-de-2025-convocatoria-proces-selectiu-cap-de-brigada-per-cobertura-definitiva-concurs-oposicio.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 649,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "3f4d6bcb7fc5fb8ba0d1e82be201618c4df673d0f500bf77fd5f17513038affa",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--e6a3b1.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--53f2a7",
@@ -339,22 +319,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--0e78e5.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--cc5640",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
-   "ine": "25223",
-   "titol": "View",
-   "url": "https://www.tora.cat/actualitat/noticies/annex-i-instancia.docx/view",
-   "data": "2022-01-13",
-   "pdf": null,
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.tora.cat/actualitat/noticies/annex-i-instancia.docx/view (https://www.tora.cat/actualitat/noticies/annex-i-instancia.docx/view: File is not a zip file)"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--3a1e70",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
@@ -373,6 +337,22 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--3a1e70.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--cc5640",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
+   "ine": "25223",
+   "titol": "View",
+   "url": "https://www.tora.cat/actualitat/noticies/annex-i-instancia.docx/view",
+   "data": "2022-01-13",
+   "pdf": null,
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.tora.cat/actualitat/noticies/annex-i-instancia.docx/view (https://www.tora.cat/actualitat/noticies/annex-i-instancia.docx/view: File is not a zip file)"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--7d6540",
@@ -433,6 +413,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--f6b784.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--e6a3b1",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
+   "ine": "25223",
+   "titol": "View",
+   "url": "https://www.tora.cat/actualitat/noticies/anunci-bases-i-convocatoria-del-proces-selectiu-per-la-cobertura-definitiva-mitjancant-concurs-oposicio-lliure-duna-placa-doficial-de-primera-brigada-municipal-vacant-a-la-plantilla-de-personal-laboral-fix-de-lajuntament-de-tora-grup-c-subgrup-c2/anunci-bop-186-de-data-1-doctubre-de-2025-convocatoria-proces-selectiu-cap-de-brigada-per-cobertura-definitiva-concurs-oposicio.pdf/view",
+   "data": "2025-10-03",
+   "pdf": "https://www.tora.cat/actualitat/noticies/anunci-bases-i-convocatoria-del-proces-selectiu-per-la-cobertura-definitiva-mitjancant-concurs-oposicio-lliure-duna-placa-doficial-de-primera-brigada-municipal-vacant-a-la-plantilla-de-personal-laboral-fix-de-lajuntament-de-tora-grup-c-subgrup-c2/anunci-bop-186-de-data-1-doctubre-de-2025-convocatoria-proces-selectiu-cap-de-brigada-per-cobertura-definitiva-concurs-oposicio.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 649,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3f4d6bcb7fc5fb8ba0d1e82be201618c4df673d0f500bf77fd5f17513038affa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--e6a3b1.md"
   }
  ],
  "pendents": 0,

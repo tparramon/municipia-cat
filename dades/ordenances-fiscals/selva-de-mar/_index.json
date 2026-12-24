@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/laselvademar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 11,
+  "pagines": 0,
   "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
@@ -36,44 +36,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes (8, 12, 14 i 15) (BOPG 202)",
    "data": "2024-10-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/202/202420208911.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/202/202420208911.pdf",
-   "fitxer": "documents/OF-2024-507e0c.md",
-   "pagines": 1,
-   "paraules": 256,
-   "sha256": "0a539e72e2e1768f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/202/202420208911.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/202/202420208911.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18254986",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-TAULES",
-     "TX-PARADES"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "12"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-TAULES": [
-      "14"
-     ],
-     "TX-PARADES": [
-      "15"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -89,44 +70,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre taxes (8, 12, 14 i 15) (BOPG 244)",
    "data": "2024-12-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011085.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011085.pdf",
-   "fitxer": "documents/OF-2024-6d4dbc.md",
-   "pagines": 2,
-   "paraules": 568,
-   "sha256": "f7aaa85a683f25fb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011085.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011085.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18254986",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-TAULES",
-     "TX-PARADES"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "12"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-TAULES": [
-      "14"
-     ],
-     "TX-PARADES": [
-      "15"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -142,19 +104,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa de subministrament d'aigua (BOPG 41)",
    "data": "2025-02-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101589.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101589.pdf",
-   "fitxer": "documents/OF-2025-c5aee7.md",
-   "pagines": 1,
-   "paraules": 184,
-   "sha256": "a775a4e7e0b9f99c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101589.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101589.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18254986",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -178,62 +140,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i 1 sobre preus públics (BOPG 189)",
    "data": "2025-10-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908738.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908738.pdf",
-   "fitxer": "documents/OF-2025-21f245.md",
-   "pagines": 2,
-   "paraules": 390,
-   "sha256": "c86e9e7550b0e9c1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908738.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/189/202518908738.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20368025",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-TAULES",
-     "TX-PARADES",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IVTM": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "12"
-     ],
-     "TX-CLAVEGUERAM": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "10"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-TAULES": [
-      "14"
-     ],
-     "TX-PARADES": [
-      "15"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -249,58 +174,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes i 1 sobre preus públics (BOPG 227)",
    "data": "2025-11-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010640.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010640.pdf",
-   "fitxer": "documents/OF-2025-5a9b8f.md",
-   "pagines": 5,
-   "paraules": 1411,
-   "sha256": "d35915322ee6a18b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010640.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010640.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 5,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20368025",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-TAULES",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IVTM": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "12"
-     ],
-     "TX-CLAVEGUERAM": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "10"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-TAULES": [
-      "14"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,

@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/vilanovadelaguda/govern-obert-i-transparencia/inf
 data: "2017-02-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 224
+paraules: 222
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+Història
+
 El terme és format per dos agrupaments històrics, el castell de l'Aguda i el de Ribelles. El castell de l' Agulla és ja documentat el 1022 passant a mans del Bisbat d'Urgell que a partir de mitjan segle XI es convertirà en el propietari tant del castell com de les esglésies del seu terme, fins a finals del segle XII. L'antiga Baronia de Ribelles està documentada des de mitjans del segle XI i els seus propietaris, vassalls dels comtes de Cerdanya van tenir un paper molt rellevant en la conquesta i colonització del Comtat d'Urgell.
 
 Llocs d'interès
@@ -44,5 +46,3 @@ Llocs d'interès
 - Santuari de Sant Magí de Guardiola
 
 - Església de Sant Martí de Guardiola
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vilanovadelaguda/indicadors-de-transparencia)

@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/camarles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 17,
-  "amb_text": 8,
-  "sense_document": 9,
+  "total": 18,
+  "amb_text": 9,
+  "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 100,
+  "errors": 1,
+  "pagines": 101,
   "ocr": 0,
-  "pendents": 54
+  "pendents": 72
  },
- "pendents": 54,
+ "pendents": 72,
  "documents": [
   {
    "id": "CP-2026-6b035a",
@@ -65,6 +65,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2026-7da6b9",
+   "titol": "2 places d'Agent de la Policia Local",
+   "data": "2026-12-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367154",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367154",
+   "fitxer": "documents/CP-2026-7da6b9.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "6c0b0fffb5a75c09",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22628786"
   },
   {
    "id": "CP-2026-9bd126",
@@ -295,6 +314,25 @@
    "fitxa": null
   },
   {
+   "id": "CP-2026-5c2ae4",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2026-05-26",
+   "url": "https://cido.diba.cat/oposicions/21038589",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "cido.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2026-521da4",
    "titol": "Borsa de treball de places d'Infermer — Bases específiques. Convocatòria (BOPT 0)",
    "data": "2026-05-13",
@@ -312,25 +350,6 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/21570826"
-  },
-  {
-   "id": "CP-2026-5fbc12",
-   "titol": "Borsa de treball de places de Tècnic mitjà d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "data": "2026-05-12",
-   "url": "https://tauler.seu-e.cat/detall?idEns=4390390004&idEdicte=627054",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
   },
   {
    "id": "CP-2026-1d9bf8",

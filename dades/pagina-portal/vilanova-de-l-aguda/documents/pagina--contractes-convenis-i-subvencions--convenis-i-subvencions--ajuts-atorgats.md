@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/vilanovadelaguda/govern-obert-i-transparencia/con
 data: "2017-02-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 40
+paraules: 37
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 AJUNTS ATORGATS A LES ENTITATS DE VILANOVA DE L'AGUDA
 
 Unió Esportiva Vilanova de l'Aguda, pel foment de l'activitat física i l'esport 2.016,00 Euros
 
 Associació de Joves de Vilanova de l'Aguda, pel foment de l'activitat Cultural 1.600,00 Euros
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vilanovadelaguda/indicadors-de-transparencia)

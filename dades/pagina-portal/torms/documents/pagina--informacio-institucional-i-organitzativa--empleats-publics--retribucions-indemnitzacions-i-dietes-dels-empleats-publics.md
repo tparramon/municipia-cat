@@ -9,19 +9,15 @@ url: "https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/informacio-ins
 data: "2016-03-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 57
+paraules: 65
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Normativa urbanística](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme)
-
-[Tauler d'edictes](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis)
-
-[Perfil de contractant](https://seu-e.cat/ca/web/torms/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant)
-
 CÀRREC ELECTE (ALCALDE)
 
 Jornada: 75%
+
+Sou brut anual (12 pagues) : 9.299,04 euros
 
 Seguretat Social: 3.472,01 euros
 
@@ -29,11 +25,17 @@ TOTAL COST: 12.771,05 EUROS
 
 PLAÇA FUNCIONARI AMINISTRATIU, GRUP C1, NIVELL 22
 
+Jornada: Parcial
+
 Sou brut anual (14 pagues): 11.269,08 euros
 
 Seguretat Social: 2.776,45 euros
 
 TOTAL COST: 14.045,53 EUROS
+
+PLAÇA LABORAL AGUTZIL
+
+Jornada: Parcial
 
 Sou brut anual (12 pagues): 6.262,00 euros
 

@@ -9,22 +9,12 @@ url: "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/co
 data: "2016-11-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 51
+paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-| Alboretum |
- | xxxxxx euros |
- | |
-| Orgue |
- | xxxxxx euros |
- | |
-| TOTAL |
- | xxxxxxxx EUROS |
- | |
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lapobladecervoles/indicadors-de-transparencia)
-
+|  |  |  |
+| --- | --- | --- |
 | Alboretum | xxxxxx euros |  |
 | Orgue | xxxxxx euros |  |
 | TOTAL | xxxxxxxx EUROS |  |
