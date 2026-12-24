@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 80,
+  "total": 90,
   "amb_text": 40,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 40,
+  "errors": 50,
   "pagines": 54,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 18
  },
- "pendents": 3,
+ "pendents": 18,
  "documents": [
   {
    "id": "PR-2026-ee0c33",
@@ -561,6 +561,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11116490"
   },
   {
+   "id": "PR-2020-3bb316",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPB 0)",
+   "data": "2020-12-31",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021459.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021459.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021459.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2020-3aac9b",
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPB 0)",
    "data": "2020-12-31",
@@ -578,6 +597,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/11116490"
+  },
+  {
+   "id": "PR-2020-4f268b",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 7/20 (BOPB 0)",
+   "data": "2020-12-31",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021460.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021460.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021460.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2020-950849",
@@ -599,6 +637,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9624367"
   },
   {
+   "id": "PR-2020-ba8f72",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 3/20 (BOPB 0)",
+   "data": "2020-09-22",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013829.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013829.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013829.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2020-4f4a58",
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 3/20 (BOPB 0)",
    "data": "2020-09-22",
@@ -618,6 +675,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9624367"
   },
   {
+   "id": "PR-2020-328d7c",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 2/20 (BOPB 0)",
+   "data": "2020-09-22",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013828.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013828.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013828.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2020-23a6b4",
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 2/20 (BOPB 0)",
    "data": "2020-09-22",
@@ -635,6 +711,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/9624367"
+  },
+  {
+   "id": "PR-2020-a4e9ac",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 3/20 (BOPB 0)",
+   "data": "2020-07-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010057.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010057.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010057.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2020-61675a",
@@ -675,6 +770,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9624367"
   },
   {
+   "id": "PR-2020-8e3bc6",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 2/20 (BOPB 0)",
+   "data": "2020-07-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010028.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010028.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010028.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2020-78d992",
    "titol": "Pressupost i plantilla per a l'any 2019",
    "data": "2020-07-03",
@@ -692,6 +806,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/8423821"
+  },
+  {
+   "id": "PR-2020-ee9bc1",
+   "titol": "Pressupost i plantilla per a l'any 2019",
+   "data": "2020-07-03",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009039.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009039.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009039.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2020-1e3129",
@@ -713,6 +846,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9624367"
   },
   {
+   "id": "PR-2020-c983c4",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva (BOPB 0)",
+   "data": "2020-03-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020003496.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020003496.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020003496.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2020-c62367",
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPB 0)",
    "data": "2020-01-07",
@@ -732,6 +884,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9624367"
   },
   {
+   "id": "PR-2020-81d905",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPB 0)",
+   "data": "2020-01-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023181.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023181.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023181.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2019-d2aef8",
    "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 5/19 (BOPB 0)",
    "data": "2019-12-09",
@@ -749,6 +920,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/8423821"
+  },
+  {
+   "id": "PR-2019-fc8e78",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 5/19 (BOPB 0)",
+   "data": "2019-12-09",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019020996.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019020996.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019020996.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2019-837c93",

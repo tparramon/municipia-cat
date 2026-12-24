@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 23,
-  "amb_text": 22,
+  "total": 24,
+  "amb_text": 23,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 132,
+  "pagines": 144,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-ff471d",
@@ -462,6 +462,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10500897"
+  },
+  {
+   "id": "RP-2020-6fd393",
+   "titol": "1 plaça de Secretari interventor — Bases específiques. Convocatòria. Temari (BOPL 148)",
+   "data": "2020-08-03",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_148_4796",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_148_4796",
+   "fitxer": "documents/RP-2020-6fd393.md",
+   "pagines": 12,
+   "paraules": 5772,
+   "sha256": "44a0d1c863094d65",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/10500897"
   }
