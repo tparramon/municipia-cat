@@ -57,3 +57,13 @@ export async function onRequestGet({ request }) {
     },
   })
 }
+
+// HEAD amb les mateixes capçaleres que GET i sense cos.
+export async function onRequestHead(context) {
+  const resposta = await onRequestGet(context)
+  return new Response(null, {
+    status: resposta.status,
+    statusText: resposta.statusText,
+    headers: resposta.headers,
+  })
+}

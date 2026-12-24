@@ -619,7 +619,7 @@ surten al final del pas a l'Action.
 A GitHub els derivats van partits en dos workflows (decisió 56):
 
 - `desplega.yml`, a cada push: `npm run deriva:rapid` (`indexa`, i després
-  `publica` i `estadistiques`; uns 2-3 min en local i ~80 s a la CI) i
+  `publica` i `estadistiques`; uns 2-3 min en local i ~5 min a la CI) i
   reaprofita els índexs de cerca d'una cau d'`actions/cache` que deixa l'altre
   workflow.
 - `metriques.yml`, cada 6 hores: `npm run deriva` sencer i desa els índexs.

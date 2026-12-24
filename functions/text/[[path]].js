@@ -73,6 +73,17 @@ export async function onRequestGet({ request, env, params }) {
   })
 }
 
+// HEAD ha de tornar les mateixes capçaleres que GET i cap cos (si només hi ha
+// `onRequestGet`, Cloudflare Pages el deixa caure a l'actiu estàtic).
+export async function onRequestHead(context) {
+  const resposta = await onRequestGet(context)
+  return new Response(null, {
+    status: resposta.status,
+    statusText: resposta.statusText,
+    headers: resposta.headers,
+  })
+}
+
 // Primari i alternatiu: si el repositori no respon (o la CDN el te en cache
 // freda), es prova l'altre abans de donar error.
 async function baixa(desti, env) {

@@ -186,3 +186,16 @@ export async function onRequestGet({ request, env, params }) {
 
   return new Response(html.body, { status: resposta.status, headers: capçaleres })
 }
+
+// HEAD ha de tornar les mateixes capçaleres que GET i cap cos. Sense això,
+// Cloudflare Pages deixa caure el HEAD a l'actiu estàtic (la SPA): un
+// rastrejador o un comprovador d'enllaços veuria `text/html` i cap `Link` a
+// `/municipi/<ine>.md` ni a la fitxa.
+export async function onRequestHead(context) {
+  const resposta = await onRequestGet(context)
+  return new Response(null, {
+    status: resposta.status,
+    statusText: resposta.statusText,
+    headers: resposta.headers,
+  })
+}

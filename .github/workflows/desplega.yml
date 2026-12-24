@@ -3,10 +3,11 @@ name: Desplega
 # Desplegament de dades: el que ha canviat és `dades/`, no el corpus sencer.
 #
 # Aquí només es regenera el que depèn de `dades/` i és barat (`indexa`,
-# `publica` i `estadistiques`, uns 80 s), es publica i prou. Els índexs de cerca
-# —que són els que costen 20 minuts i 6 GB de memòria— no es refan aquí: es
-# baixen de la cau que deixa el workflow `Mètriques` cada 6 hores (vegeu
-# `metriques.yml`). Així el desplegament passa d'uns 27 minuts a uns 4.
+# `publica` i `estadistiques`, uns 5 min), es publica i prou. Els índexs de cerca
+# —que són els que costen una hora i mitja i 6 GB de memòria— no es refan aquí:
+# es baixen de la cau que deixa el workflow `Mètriques` cada 6 hores (vegeu
+# `metriques.yml`). Així el desplegament passa d'uns 100 minuts a uns 15 (el
+# checkout del repositori ja en són 8).
 #
 # Conseqüència que cal tenir present: la llista de documents d'un municipi i el
 # percentatge de cobertura s'actualitzen a cada push, però la cerca pot trigar
@@ -36,12 +37,13 @@ concurrency:
 jobs:
   desplega:
     runs-on: ubuntu-latest
-    # El camí normal són uns 4 minuts i mig, però quan no hi ha cau (el primer
-    # cop, o si s'esgota la quota) el mateix run refà els índexs de cerca i
-    # passa dels 26. Amb 25 el primer desplegament després d'aquest canvi es va
-    # cancel·lar a mig pujar a Cloudflare (`The operation was canceled.`), just
-    # després d'haver desat la cau: la feina feta i el desplegament perdut.
-    timeout-minutes: 45
+    # El camí normal són uns 15 minuts (checkout inclòs), però quan no hi ha
+    # cau (el primer cop, o si s'esgota la quota) el mateix run refà els índexs
+    # de cerca i passa dels 100. Amb 25 el primer desplegament després d'aquest
+    # canvi es va cancel·lar a mig pujar a Cloudflare (`The operation was
+    # canceled.`), just després d'haver desat la cau: la feina feta i el
+    # desplegament perdut. 180 dona marge perquè el camí sense cau acabi.
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -81,7 +83,7 @@ jobs:
         if: steps.fresc.outputs.salta != 'si'
 
       # `indexa` primer, i després `publica` i `estadistiques` alhora: les xifres
-      # surten del `resum.json` que deixa `indexa`. Tot plegat, uns 80 s.
+      # surten del `resum.json` que deixa `indexa`. Tot plegat, uns 5 min.
       - name: Regenera els derivats de dades
         if: steps.fresc.outputs.salta != 'si'
         env:
@@ -121,7 +123,7 @@ jobs:
         env:
           NODE_OPTIONS: --max-old-space-size=8192
         run: |
-          echo "::warning::No hi ha cap cau d'índexs de cerca. Es refan (uns 20 min); els propers desplegaments ja els trobaran desats."
+          echo "::warning::No hi ha cap cau d'índexs de cerca. Es refan (uns 90 min); els propers desplegaments ja els trobaran desats."
           npm run deriva:metriques
 
       - name: Empaqueta els índexs per desar-los
