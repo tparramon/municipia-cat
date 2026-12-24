@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 22,
+  "total": 23,
   "amb_text": 6,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 7,
+  "errors": 8,
   "pagines": 6,
   "ocr": 0,
-  "pendents": 20
+  "pendents": 19
  },
- "pendents": 20,
+ "pendents": 19,
  "documents": [
   {
    "id": "CP-2026-2f7e43",
@@ -445,6 +445,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9208401"
+  },
+  {
+   "id": "CP-2021-181d2e",
+   "titol": "2 places de Netejador — Bases específiques. Convocatòria. Temari (BOPG 172)",
+   "data": "2021-09-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/172/202117207597.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/172/202117207597.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/172/202117207597.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
