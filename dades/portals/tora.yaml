@@ -1,0 +1,68 @@
+# Graf de fonts de Torà (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25223"
+nom: Torà
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/tora/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://www.tora.cat
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://tora.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+diposits:
+  - https://seu-e.cat/documents/
+arengades:
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.tora.cat/ajuntament/plans-i-programes-1
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: serveis-i-tramits/serveis/equipaments-municipals
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.tora.cat/llar-dinfants-el-jardi
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 4 enllaços (normes escolars 2026-27 i documents de la llar d'infants);
+      HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/urbanisme/planejament-urbanistic
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.tora.cat/ajuntament/informacio-urbanistica
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Pàgina d'urbanisme amb visors i normativa; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.tora.cat/
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: "Portada: normes escolars 26-27.pdf i 26-27-1.pdf; HTTP 200 el 2026-12-24."
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal.

@@ -1,0 +1,238 @@
+# Graf de fonts de Solsona (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25207"
+nom: Solsona
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/solsona/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://www.ajsolsona.cat
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://solsona.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+  - id: transparencia
+    tipus: web-municipal
+    url: https://transparencia.ajsolsona.cat
+    nota: Portal de transparència propi (Plone) amb el sitemap complet; revisat el
+      2026-12-24.
+arengades:
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/reglaments-ordenances-i-bans/reglaments/reglaments-relacionats-amb-la-participacio-i-el-govern-obert/reglaments-dels-organs-municipals-de-participacio
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.ajsolsona.cat/ajuntament/reglaments-ordenances-i-bans/ordenances/ordenanca-municipal-de-circulacio
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/junta-de-govern-local/actes
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 84 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200
+      el 2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/ple-municipal/plens-municipals-nou
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 80 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200
+      el 2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/ple-municipal/convocatories-dels-plens
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 25 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200
+      el 2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+    node: web
+    metode: crawl-web
+    profunditat: 2
+    url: https://www.ajsolsona.cat/ajuntament/ple-municipal
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 86 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200
+      el 2026-12-24).
+  - seccio: gestio-economica/pressupost/pressupost
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/informacio-economica/hisenda
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: gestio-economica/pressupost/pressupost
+    node: web
+    metode: crawl-web
+    profunditat: 2
+    url: https://www.ajsolsona.cat/ajuntament/informacio-economica
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes
+    node: web
+    metode: crawl-web
+    profunditat: 2
+    url: https://www.ajsolsona.cat/ajuntament/grups-municipals
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/normativa-i-informacio-juridica/plens-municipals
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Plens municipals del portal de transparència; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/normativa-i-informacio-juridica/junta-de-govern-local
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Junta de govern local; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/normativa-i-informacio-juridica/decrets
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Decrets; HTTP 200 el 2026-12-24.
+  - seccio: contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/normativa-i-informacio-juridica/convenis
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Convenis; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/normativa-i-informacio-juridica/documentacio-en-periode-dexposicio-publica
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Documentació en període d'exposició pública; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/urbanisme/planejament-urbanistic
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/urbanisme
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Urbanisme; HTTP 200 el 2026-12-24.
+  - seccio: contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/contractacio-de-serveis/contractes
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Contractes; HTTP 200 el 2026-12-24.
+  - seccio: gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors
+    node: transparencia
+    metode: crawl-web
+    profunditat: 0
+    url: https://transparencia.ajsolsona.cat/la-transparencia/informacio-economico-financera/proveidors
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Proveïdors (PMP); HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques
+    node: transparencia
+    metode: crawl-web
+    profunditat: 1
+    url: https://transparencia.ajsolsona.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/plans-de-mandat-anteriors-1
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Plans de mandat; HTTP 200 el 2026-12-24.
+  - seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes
+    node: transparencia
+    metode: crawl-web
+    profunditat: 0
+    url: https://transparencia.ajsolsona.cat/la-transparencia/informacio-economico-financera/declaracions-anuals-de-bens-i-activitats-de-representants-locals-1
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Declaracions de béns i activitats; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/reglaments-ordenances-i-bans/ordenances
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Ordenances municipals; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/reglaments-ordenances-i-bans/reglaments
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Reglaments; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://www.ajsolsona.cat/ajuntament/reglaments-ordenances-i-bans/bans-dalcaldia
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Bans d'alcaldia; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.ajsolsona.cat/ajuntament/reglaments-ordenances-i-bans/ordenances-municipals-a-consulta-publica
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Ordenances a consulta pública; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.ajsolsona.cat/ajuntament/reglaments-ordenances-i-bans/ordenances-i-reglaments-a-informacio-publica
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Ordenances i reglaments a informació pública; HTTP 200 el 2026-12-24.
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal.

@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/pontdemolins/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 106,
-  "amb_text": 38,
+  "total": 111,
+  "amb_text": 43,
   "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 62,
-  "pagines": 261,
+  "pagines": 272,
   "ocr": 0,
-  "pendents": 29
+  "pendents": 24
  },
- "pendents": 29,
+ "pendents": 24,
  "documents": [
   {
    "id": "OR-2026-e105df",
@@ -1758,6 +1758,44 @@
    "fitxa": null
   },
   {
+   "id": "OR-2014-9a0e12",
+   "titol": "Ordenança reguladora de l'aplicació de fems, purins i fangs de depuració",
+   "data": "2014-03-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=656276&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=656276&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2014-9a0e12.md",
+   "pagines": 1,
+   "paraules": 150,
+   "sha256": "6f25231d7f58c4c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/409741"
+  },
+  {
+   "id": "OR-2014-a2390f",
+   "titol": "Ordenança reguladora de l'aplicació de fems, purins i fangs de depuració — Aprovació definitiva (BOPG 37)",
+   "data": "2014-02-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/37/20143701739.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/37/20143701739.pdf",
+   "fitxer": "documents/OR-2014-a2390f.md",
+   "pagines": 4,
+   "paraules": 1120,
+   "sha256": "d66c53bdb3e077ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/409741"
+  },
+  {
    "id": "OR-2013-49984f",
    "titol": "Ordenança de civisme i convivència ciutadana — Anunci de referència (DOGC 6490)",
    "data": "2013-10-29",
@@ -1796,6 +1834,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2013-8efa89",
+   "titol": "Reglament d'ús del local social municipal",
+   "data": "2013-10-15",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=645946&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=645946&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2013-8efa89.md",
+   "pagines": 1,
+   "paraules": 158,
+   "sha256": "2a4c31af12a51f1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/433244"
+  },
+  {
    "id": "OR-2013-afb7d4",
    "titol": "Ordenança reguladora del soroll i les vibracions i els seus annexos, el mapa de capacitat acústica i la memòria — Anunci de referència (DOGC 6473)",
    "data": "2013-10-04",
@@ -1813,6 +1870,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/433243"
+  },
+  {
+   "id": "OR-2013-15bfb4",
+   "titol": "Reglament d'ús del local social municipal — Aprovació definitiva (BOPG 185)",
+   "data": "2013-09-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/185/2013185010465.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/185/2013185010465.pdf",
+   "fitxer": "documents/OR-2013-15bfb4.md",
+   "pagines": 4,
+   "paraules": 1372,
+   "sha256": "d6ed9cfe925fd244",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/433244"
   },
   {
    "id": "OR-2013-74d64f",
@@ -1851,6 +1927,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/273680"
+  },
+  {
+   "id": "OR-2013-fd72d0",
+   "titol": "Reglament d'ús del local social municipal — Aprovació inicial (DOGC 6429)",
+   "data": "2013-07-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=642078&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=642078&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2013-fd72d0.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "84fe086c65416300",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/433244"
   },
   {
    "id": "OR-2013-b0993e",

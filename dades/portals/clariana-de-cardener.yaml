@@ -1,0 +1,85 @@
+# Graf de fonts de Clariana de Cardener (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25075"
+nom: Clariana de Cardener
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/clarianadecardener/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://clarianacardener.ddl.net
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://clarianadecardener.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+arengades:
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://clarianacardener.ddl.net/ajuntament/ple-municipal/convocatories-dels-plens
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://clarianacardener.ddl.net/ajuntament/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/urbanisme/planejament-urbanistic
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://clarianacardener.ddl.net/tramits/comunicacio-previa-dobres-o-llicencia-urbanistica
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://clarianacardener.ddl.net/subvencions
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://clarianacardener.ddl.net/ajuntament/normativa-plans-i-programes
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Pàgina de normativa, plans i programes; HTTP 200 el 2026-12-24.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://clarianacardener.ddl.net/ajuntament/ple-municipal
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Pàgina del ple municipal (les actes pengen de l'AOC); HTTP 200 el
+      2026-12-24.
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal.

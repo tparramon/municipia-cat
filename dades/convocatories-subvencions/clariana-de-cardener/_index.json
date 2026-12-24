@@ -4,7 +4,7 @@
   "nom": "Clariana de Cardener",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://clarianacardener.ddl.net",
+  "web": "https://clarianacardener.ddl.net",
   "slug_portal": "clarianadecardener"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/clarianadecardener/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 10,
   "amb_text": 8,
-  "sense_document": 2,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 2,
   "pagines": 24,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2026-2a2fac",
@@ -75,8 +77,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "cido.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -170,8 +172,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "cido.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

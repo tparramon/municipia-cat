@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/tora/govern-obert-i-transparencia/contractes-conv
 data: "2022-08-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 401
+paraules: 403
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
+2021
+
 [Conveni de col·laboració entre el Consell Comarcal de la Segarra i l'Ajuntament de Torà en matèria de polítiques de Joventut.](https://seu-e.cat/documents/1604047/13129142/20210101-CVJoventutCCS.pdf/efa7bfab-d1a2-4389-a765-4755351e293f)
 
 [Conveni de col·laboració entre l'Ajuntament de Torà i la Comissió Central de subministraments, en què s'estableixen les condicions de participació en el sistema central d'adquisisicons de béns i serveis de la Generalitat de Catalunya.](https://seu-e.cat/documents/1604047/13129142/20210212-CVComissioCentralSubministraments.pdf/19cb48d9-b62e-4ed2-b47f-2ea9994c2bab)
@@ -26,6 +28,8 @@ motor: "5"
 [Aprovació de l’actualització de l’annex 1 del conveni de col·laboració per al finançament de diversos Serveis Comarcals](https://seu-e.cat/documents/1604047/0/Aprovaci%C3%B3+de+l%E2%80%99actualitzaci%C3%B3+de+l%E2%80%99annex+1+del+conveni+de+col%E2%80%A2laboraci%C3%B3+per+al+finan%C3%A7ament+de+diversos+Serveis+Comarcals.pdf/91c81847-382a-4c4c-8fc5-da9b638dd98c)
 
 [Aprovació de la pròrroga del conveni de col·laboració entre el Consell Comarcal de la Segarra i l’Ajuntament de Torà en matèria d’assistència informàtica i l’annex/addenda corresponent](https://seu-e.cat/documents/1604047/0/Aprovaci%C3%B3+de+la+pr%C3%B2rroga+del+conveni+de+col%E2%80%A2laboraci%C3%B3+entre+el+Consell+Comarcal+de+la+Segarra+i.pdf/8db88a17-9fbb-495e-8ad7-6cc80b035979)
+
+2020
 
 [Conveni de col·laboració entre l'ajuntament de Torà i el Consell Comarcal de la Segarra per a la realització d'accions d'experiència laboral, en el marc del programa treball i formació. ](https://seu-e.cat/documents/1604047/0/20200121-CV-TreballiFormacioCCS.pdf/10a6f7b2-c492-4507-8883-2564b81e340b)
 

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/oden/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 158,
   "amb_text": 152,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 6,
   "pagines": 443,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-aa2787",
@@ -1034,6 +1036,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11334433"
   },
   {
+   "id": "CF-2021-fba109",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari de cobrança de l'impost sobre béns immobles de naturalesa urbana / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
+   "data": "2021-11-18",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
+   "fitxer": "documents/CF-2021-fba109.md",
+   "pagines": 6,
+   "paraules": 2589,
+   "sha256": "4e50d29f0b2af8ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8568480"
+  },
+  {
    "id": "CF-2021-8f3715",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa de recollida de residus municipals (BOPL 220)",
    "data": "2021-11-15",
@@ -1127,6 +1148,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/11334433"
+  },
+  {
+   "id": "CF-2021-46a623",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de subministrament d'aigua, 3r trimestre (BOPL 21)",
+   "data": "2021-09-17",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_219_7693",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_219_7693",
+   "fitxer": "documents/CF-2021-46a623.md",
+   "pagines": 1,
+   "paraules": 369,
+   "sha256": "c4f472c5d47c917c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8568480"
   },
   {
    "id": "CF-2021-9562d9",
@@ -1509,25 +1549,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8568480"
   },
   {
-   "id": "CF-2019-905344",
-   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de subministrament d'aigua, 3r trimestre (BOPL 21)",
-   "data": "2019-11-13",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_219_7693",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_219_7693",
-   "fitxer": "documents/CF-2019-905344.md",
-   "pagines": 1,
-   "paraules": 369,
-   "sha256": "c4f472c5d47c917c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8568480"
-  },
-  {
    "id": "CF-2019-3f8f55",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari de cobrança de 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 18)",
    "data": "2019-09-18",
@@ -1619,25 +1640,6 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8568480"
-  },
-  {
-   "id": "CF-2019-06019a",
-   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari de cobrança de l'impost sobre béns immobles de naturalesa urbana / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
-   "data": "2019-04-26",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
-   "fitxer": "documents/CF-2019-06019a.md",
-   "pagines": 6,
-   "paraules": 2589,
-   "sha256": "4e50d29f0b2af8ce",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/8568480"
   },

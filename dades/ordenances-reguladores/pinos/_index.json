@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/pinos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 19,
-  "amb_text": 16,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 113,
-  "ocr": 0
+  "errors": 2,
+  "pagines": 168,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-500af9",
@@ -164,19 +166,19 @@
    "titol": "Planejament urbanístic — Aprovació definitiva — Pla director urbanístic de les Vies Blaves Barcelona / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 8225)",
    "data": "2020-09-15",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf (https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf: HTTP Error 404: Not Found)",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf",
+   "fitxer": "documents/OR-2020-88146c.md",
+   "pagines": 55,
+   "paraules": 24334,
+   "sha256": "3751371ebca67e59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 55,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7704244"
   },
   {
    "id": "OR-2019-5bf361",

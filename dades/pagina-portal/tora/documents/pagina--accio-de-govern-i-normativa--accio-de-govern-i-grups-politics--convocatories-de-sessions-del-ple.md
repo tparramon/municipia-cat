@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 12497
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 En sessió ordinària de ple de data 14 de gener de 2022 s'ha adoptat el següent acord:
 

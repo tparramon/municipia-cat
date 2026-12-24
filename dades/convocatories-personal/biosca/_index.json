@@ -4,7 +4,7 @@
   "nom": "Biosca",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://biosca.ddl.net",
+  "web": "https://biosca.ddl.net",
   "slug_portal": "biosca"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 8,
   "amb_text": 5,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 41,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2024-b1301d",

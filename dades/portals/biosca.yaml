@@ -1,0 +1,43 @@
+# Graf de fonts de Biosca (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25055"
+nom: Biosca
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://biosca.ddl.net
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://biosca.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+arengades:
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://biosca.ddl.net/
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Únic PDF del web (avis bactiscrub, 1,9 MB); la resta de seccions del DDL
+      redirigeixen a l'AOC o són buides; HTTP 200 el 2026-12-24.
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal. El web DDL
+  només publica un avís; la resta de documentació surt del portal de l'AOC i de
+  la seu.
