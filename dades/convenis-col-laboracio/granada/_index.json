@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/lagranada/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 17,
-  "amb_text": 13,
+  "total": 19,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 118,
+  "pagines": 147,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-1e6762",
@@ -348,6 +348,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2019-42ed78",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de l'Alt Penedès, la Mancomunitat Penedès Garraf i els ajuntaments adherits al Pla Comarcal de Drogues de l'Alt Penedès 'Efecte-D' 2019-2023",
+   "data": "2019-05-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
+   "fitxer": "documents/CVL-2019-42ed78.md",
+   "pagines": 8,
+   "paraules": 1733,
+   "sha256": "7f88a84e9bcc08b9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-24aad1",
+   "titol": "Conveni de cooperació interadministrativa per a la prestació conjunta del servei del taxi a la comarca de l'Alt Penedès.",
+   "data": "2018-01-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "fitxer": "documents/CVL-2018-24aad1.md",
+   "pagines": 21,
+   "paraules": 16125,
+   "sha256": "9906bb5c693d7832",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
    "motor": "3",
    "fitxa": null
   }

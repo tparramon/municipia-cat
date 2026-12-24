@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/avinyonetdepuigventos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 21,
-  "amb_text": 5,
+  "total": 22,
+  "amb_text": 6,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 7,
-  "pagines": 5,
+  "pagines": 6,
   "ocr": 0,
-  "pendents": 21
+  "pendents": 20
  },
- "pendents": 21,
+ "pendents": 20,
  "documents": [
   {
    "id": "CP-2026-2f7e43",
@@ -426,6 +426,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2021-1aaba0",
+   "titol": "2 places de Netejador — Convocatòria (DOGC 8511)",
+   "data": "2021-09-28",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=910944&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=910944&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2021-1aaba0.md",
+   "pagines": 1,
+   "paraules": 263,
+   "sha256": "b3f4815a83747c7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9208401"
   }
  ]
 }
