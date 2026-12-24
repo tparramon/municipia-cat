@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/bellvei/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 25,
-  "publicacions": 16,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "pagines": 28,
+  "publicacions": 17,
+  "publicacions_text": 17,
+  "amb_text": 17
  },
  "exercicis": [
   2025,
@@ -602,6 +602,42 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Taxa pel servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-845669",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa pel servei de recollida d'escombraries (BOPT 0)",
+   "data": "2026-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367965",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367965",
+   "fitxer": "documents/OF-2026-845669.md",
+   "pagines": 3,
+   "paraules": 604,
+   "sha256": "c7a9c49d370cb3de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22285832",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa pel servei de recollida d'escombraries",
     "butlleti": {
      "nom": "BOPT",
      "num": 0
