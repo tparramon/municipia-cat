@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 41,
   "documents": 581,
-  "documents_text": 474,
+  "documents_text": 487,
   "sense_text": 104,
-  "errors": 57,
-  "paraules": 2494640,
+  "errors": 44,
+  "paraules": 2505323,
   "actualitzat": "2026-12-24",
   "seccions_amb_data": 35,
   "seccions_antigues": 4,
   "actualitzat_propi": "2024-02-21",
   "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-12-24",
-  "pagines_pdf": 5190
+  "pagines_pdf": 5229
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f577a3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "ACTA 7-2026.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/ACTA+7-2026.pdf/6979e530-8d75-4a91-a3e8-9596c2bbf798",
-   "data": "2026-08-06",
-   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+7-2026.pdf/6979e530-8d75-4a91-a3e8-9596c2bbf798",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 25564,
-   "pagines": 77,
-   "extraccio": "text-natiu",
-   "sha256": "4133c563b42f011ce296e3279cb44990a7ca1ad2240288971f72f2da83fa9644",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f577a3.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--474b15",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2228,6 +2210,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--474b15.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f577a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "ACTA 7-2026.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/ACTA+7-2026.pdf/6979e530-8d75-4a91-a3e8-9596c2bbf798",
+   "data": "2026-08-06",
+   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+7-2026.pdf/6979e530-8d75-4a91-a3e8-9596c2bbf798",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 25564,
+   "pagines": 77,
+   "extraccio": "text-natiu",
+   "sha256": "4133c563b42f011ce296e3279cb44990a7ca1ad2240288971f72f2da83fa9644",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f577a3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--625d5f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2244,6 +2244,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--625d5f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--054833",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "ACTA 4-2026.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/ACTA+4-2026.pdf/5e46a90c-3cc7-4b37-ad3f-8934c2923abd",
+   "data": "2026-05-26",
+   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+4-2026.pdf/5e46a90c-3cc7-4b37-ad3f-8934c2923abd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 13338,
+   "pagines": 38,
+   "extraccio": "mixt",
+   "sha256": "69188efd266172c3c7114f7a977c4e06ccbe6c9462e438a30e60c43f713542b6",
+   "format": "pdf",
+   "avisos": "1 de 38 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--054833.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d20dff",
@@ -2283,23 +2302,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3861d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--054833",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--57161d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25151",
-   "titol": "ACTA 4-2026.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/ACTA+4-2026.pdf/5e46a90c-3cc7-4b37-ad3f-8934c2923abd",
-   "data": "2026-05-26",
-   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+4-2026.pdf/5e46a90c-3cc7-4b37-ad3f-8934c2923abd",
+   "titol": "ACTA 2-2026.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/ACTA+2-2026.pdf/7c390ad3-7f8d-43d2-80b5-588e00e4c467",
+   "data": "2026-03-03",
+   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+2-2026.pdf/7c390ad3-7f8d-43d2-80b5-588e00e4c467",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 13338,
-   "pagines": 38,
+   "paraules": 64668,
+   "pagines": 217,
    "extraccio": "mixt",
-   "sha256": "69188efd266172c3c7114f7a977c4e06ccbe6c9462e438a30e60c43f713542b6",
+   "sha256": "59cc0f358ee9e4ef29587b664dfc442337e378666f138987a04042efc5749e65",
    "format": "pdf",
-   "avisos": "1 de 38 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "1 de 217 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--054833.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--57161d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d1d841",
@@ -2372,25 +2391,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4f2542.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--57161d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "ACTA 2-2026.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/ACTA+2-2026.pdf/7c390ad3-7f8d-43d2-80b5-588e00e4c467",
-   "data": "2026-03-03",
-   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+2-2026.pdf/7c390ad3-7f8d-43d2-80b5-588e00e4c467",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 64668,
-   "pagines": 217,
-   "extraccio": "mixt",
-   "sha256": "59cc0f358ee9e4ef29587b664dfc442337e378666f138987a04042efc5749e65",
-   "format": "pdf",
-   "avisos": "1 de 217 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--57161d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8b4eed",
@@ -2627,20 +2627,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8ecbc3.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59612e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "ACTA 2-2024.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6",
-   "data": "2024-02-27",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6 (https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6: El document supera 120 MB: https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39f343",
@@ -2901,24 +2887,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59d9d9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--82dcf1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "ACTA 1-2023.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/ACTA+1-2023.pdf/e2d49447-f454-4121-a935-56a04d581a6d",
-   "data": "2023-01-18",
-   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+1-2023.pdf/e2d49447-f454-4121-a935-56a04d581a6d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1611,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "6391de2420701eaea86d9a08ab94d7205fcf27c3b4f1fe37f6147f54f3d67d6d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--82dcf1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86142f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2935,6 +2903,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86142f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--82dcf1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "ACTA 1-2023.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/ACTA+1-2023.pdf/e2d49447-f454-4121-a935-56a04d581a6d",
+   "data": "2023-01-18",
+   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+1-2023.pdf/e2d49447-f454-4121-a935-56a04d581a6d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1611,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "6391de2420701eaea86d9a08ab94d7205fcf27c3b4f1fe37f6147f54f3d67d6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--82dcf1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a8761",
@@ -2992,6 +2978,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c287f7.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3dc78d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "ACTA 6 - 2022.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/ACTA+6+-+2022.pdf/e12b956f-1099-467e-abea-8fe0d1fcbc9f",
+   "data": "2022-08-01",
+   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+6+-+2022.pdf/e12b956f-1099-467e-abea-8fe0d1fcbc9f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 14352,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "118db0741096dae6450c66307c8433242894f78fff51c76734b99e4c8bd7f768",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3dc78d.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c0d8e5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3044,24 +3048,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--789ff6.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3dc78d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "ACTA 6 - 2022.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/ACTA+6+-+2022.pdf/e12b956f-1099-467e-abea-8fe0d1fcbc9f",
-   "data": "2022-08-01",
-   "pdf": "https://seu-e.cat/documents/832645/0/ACTA+6+-+2022.pdf/e12b956f-1099-467e-abea-8fe0d1fcbc9f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 14352,
-   "pagines": 44,
-   "extraccio": "text-natiu",
-   "sha256": "118db0741096dae6450c66307c8433242894f78fff51c76734b99e4c8bd7f768",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3dc78d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3b6081",
@@ -3325,6 +3311,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--edc2a2.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--58c2ad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "Acta 3-2020.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/Acta+3-2020.pdf/36a437f0-1d5e-4043-9658-db764c0166c0",
+   "data": "2020-08-03",
+   "pdf": "https://seu-e.cat/documents/832645/0/Acta+3-2020.pdf/36a437f0-1d5e-4043-9658-db764c0166c0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 8924,
+   "pagines": 24,
+   "extraccio": "mixt",
+   "sha256": "83221b14d4f6a74981f975e2b37ebdfb3765946d54d558d0af13b95c635c1562",
+   "format": "pdf",
+   "avisos": "23 de 24 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--58c2ad.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7bbe05",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3399,25 +3404,6 @@
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8785af.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--58c2ad",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "Acta 3-2020.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/Acta+3-2020.pdf/36a437f0-1d5e-4043-9658-db764c0166c0",
-   "data": "2020-08-03",
-   "pdf": "https://seu-e.cat/documents/832645/0/Acta+3-2020.pdf/36a437f0-1d5e-4043-9658-db764c0166c0",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 8924,
-   "pagines": 24,
-   "extraccio": "mixt",
-   "sha256": "83221b14d4f6a74981f975e2b37ebdfb3765946d54d558d0af13b95c635c1562",
-   "format": "pdf",
-   "avisos": "23 de 24 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--58c2ad.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cc007f",
@@ -3931,6 +3917,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9f5b00.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--adbed3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "Acta 2-2017.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/Acta+2-2017.pdf/3bc8e874-4687-421c-ba60-01cf7bbb7010",
+   "data": "2017-04-03",
+   "pdf": "https://seu-e.cat/documents/832645/0/Acta+2-2017.pdf/3bc8e874-4687-421c-ba60-01cf7bbb7010",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 11205,
+   "pagines": 28,
+   "extraccio": "mixt",
+   "sha256": "91c7ab94e5eb6bc3bbeb8f810946668d78ec0f901eb8245f59fc2a87aca4e2f5",
+   "format": "pdf",
+   "avisos": "27 de 28 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--adbed3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c385a2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4230,25 +4235,6 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f577a3)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--adbed3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "Acta 2-2017.pdf",
-   "url": "https://seu-e.cat/documents/832645/0/Acta+2-2017.pdf/3bc8e874-4687-421c-ba60-01cf7bbb7010",
-   "data": "2017-04-03",
-   "pdf": "https://seu-e.cat/documents/832645/0/Acta+2-2017.pdf/3bc8e874-4687-421c-ba60-01cf7bbb7010",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 11205,
-   "pagines": 28,
-   "extraccio": "mixt",
-   "sha256": "91c7ab94e5eb6bc3bbeb8f810946668d78ec0f901eb8245f59fc2a87aca4e2f5",
-   "format": "pdf",
-   "avisos": "27 de 28 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--adbed3.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d07143",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4301,6 +4287,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bfd9aa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--791a2f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2515170005/2025/b6e8650d-86c1-4468-8b9f-e5d06ef38ba3/20251204_Acta_Acta%20de%20ple2025-0006.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/2515170005/2025/b6e8650d-86c1-4468-8b9f-e5d06ef38ba3/20251204_Acta_Acta%20de%20ple2025-0006.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3004,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "1b41c33698fb3b8b0ea00cd0024d31191a5de45e9083f7e31249efb068473219",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--791a2f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--48f521",
@@ -4576,24 +4580,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a2ea7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--791a2f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2515170005/2025/b6e8650d-86c1-4468-8b9f-e5d06ef38ba3/20251204_Acta_Acta%20de%20ple2025-0006.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/2515170005/2025/b6e8650d-86c1-4468-8b9f-e5d06ef38ba3/20251204_Acta_Acta%20de%20ple2025-0006.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3004,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "1b41c33698fb3b8b0ea00cd0024d31191a5de45e9083f7e31249efb068473219",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--791a2f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dca0ee",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4610,6 +4596,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dca0ee.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36b7cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2515170005/2023/8f7818e8-9b63-4c91-981c-82d7606f0aff/ACTA%20PLE%20ORDINARI%2028112023.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/2515170005/2023/8f7818e8-9b63-4c91-981c-82d7606f0aff/ACTA%20PLE%20ORDINARI%2028112023.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 16144,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "26135f329c03635f996f9603e6d9987a22e7ab6faf063e71f67c298129757527",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36b7cc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9da78e",
@@ -5396,24 +5400,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f28c2b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36b7cc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2515170005/2023/8f7818e8-9b63-4c91-981c-82d7606f0aff/ACTA%20PLE%20ORDINARI%2028112023.pdf",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2515170005/2023/8f7818e8-9b63-4c91-981c-82d7606f0aff/ACTA%20PLE%20ORDINARI%2028112023.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 16144,
-   "pagines": 44,
-   "extraccio": "text-natiu",
-   "sha256": "26135f329c03635f996f9603e6d9987a22e7ab6faf063e71f67c298129757527",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36b7cc.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--940bcc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -5430,6 +5416,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--940bcc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b9e21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2515170005/2014/84a58f6b-cca4-45c3-bf20-f8926eec5d0f/Acta%204-14.pdf",
+   "data": "2014",
+   "pdf": "https://media.seu-e.cat/acteca/2515170005/2014/84a58f6b-cca4-45c3-bf20-f8926eec5d0f/Acta%204-14.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2517,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "5bf2e78456348551992858bcff781b76be0a7081ab8bd1047e06d69a5a36b768",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b9e21.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0d219",
@@ -5504,22 +5508,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--26d014.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b9e21",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad214d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25151",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2515170005/2014/84a58f6b-cca4-45c3-bf20-f8926eec5d0f/Acta%204-14.pdf",
-   "data": "2014",
-   "pdf": "https://media.seu-e.cat/acteca/2515170005/2014/84a58f6b-cca4-45c3-bf20-f8926eec5d0f/Acta%204-14.pdf",
+   "url": "https://media.seu-e.cat/acteca/2515170005/2012/02a220f1-fd41-4f72-bc57-86a1d8a74d70/Acta%204-12.pdf",
+   "data": "2012",
+   "pdf": "https://media.seu-e.cat/acteca/2515170005/2012/02a220f1-fd41-4f72-bc57-86a1d8a74d70/Acta%204-12.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2517,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "5bf2e78456348551992858bcff781b76be0a7081ab8bd1047e06d69a5a36b768",
+   "paraules": 2971,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "e1d558a4c3ed35dba53008b018e59ba1d05c8b94b9a43ce1c772b57077e53e14",
    "format": "pdf",
+   "avisos": "1 de 12 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b9e21.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad214d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3663e7",
@@ -5740,25 +5745,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--722d9b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad214d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25151",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2515170005/2012/02a220f1-fd41-4f72-bc57-86a1d8a74d70/Acta%204-12.pdf",
-   "data": "2012",
-   "pdf": "https://media.seu-e.cat/acteca/2515170005/2012/02a220f1-fd41-4f72-bc57-86a1d8a74d70/Acta%204-12.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2971,
-   "pagines": 12,
-   "extraccio": "mixt",
-   "sha256": "e1d558a4c3ed35dba53008b018e59ba1d05c8b94b9a43ce1c772b57077e53e14",
-   "format": "pdf",
-   "avisos": "1 de 12 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad214d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e4b67",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5776,6 +5762,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e4b67.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1ea5f0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25151",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 38)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801310.pdf",
+   "data": "2026-02-25",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801310.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/21029084",
+   "paraules": 1526,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3820f1594183655a7acb67fb074382eea5532da37b1f9f0e74cdf145e9885407",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1ea5f0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--138868",
@@ -6044,25 +6049,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1f82d0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1ea5f0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 38)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801310.pdf",
-   "data": "2026-02-25",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801310.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/21029084",
-   "paraules": 1526,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "3820f1594183655a7acb67fb074382eea5532da37b1f9f0e74cdf145e9885407",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1ea5f0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1fc74c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6099,6 +6085,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ab669d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4a3255",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25151",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 38)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801311.pdf",
+   "data": "2026-02-25",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801311.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18993407",
+   "paraules": 2510,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "7331e9118783bd884adb3c510ad62852a279061321f637fc424f09b3cf32debb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4a3255.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5c0b5c",
@@ -6158,25 +6163,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--25c9af.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4a3255",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 38)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801311.pdf",
-   "data": "2026-02-25",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/38/20263801311.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18993407",
-   "paraules": 2510,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "7331e9118783bd884adb3c510ad62852a279061321f637fc424f09b3cf32debb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4a3255.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a423bf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6194,6 +6180,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a423bf.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2efdcf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25151",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari de cobrança de 3 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 84)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/84/20248403594.pdf",
+   "data": "2024-04-30",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/84/20248403594.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/16935558",
+   "paraules": 3417,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "ce8dc5c1e3d4e92ca030846a0ee9049bc9cd95f0c2dee8d747fe286bfd7b0bf4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2efdcf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fcff4",
@@ -6272,25 +6277,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--75dc4d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2efdcf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari de cobrança de 3 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 84)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/84/20248403594.pdf",
-   "data": "2024-04-30",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/84/20248403594.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/16935558",
-   "paraules": 3417,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "ce8dc5c1e3d4e92ca030846a0ee9049bc9cd95f0c2dee8d747fe286bfd7b0bf4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2efdcf.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e12daa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6308,6 +6294,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e12daa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--38cd15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25151",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de l'impost sobre vehicles de tracció mecànica / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 39)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1592",
+   "data": "2023-02-24",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1592",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/14946638",
+   "paraules": 847,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "105aa291242ae600e7a0369a5538850fdb918d373e0591e61ada23e8ec11cf20",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--38cd15.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4c33dd",
@@ -6367,23 +6372,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--09c294.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--38cd15",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0acb9b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de l'impost sobre vehicles de tracció mecànica / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 39)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1592",
-   "data": "2023-02-24",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1592",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 96)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4377",
+   "data": "2023-05-18",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4377",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/14946638",
-   "paraules": 847,
+   "paraules": 769,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "105aa291242ae600e7a0369a5538850fdb918d373e0591e61ada23e8ec11cf20",
+   "sha256": "15561d09827e4d0282d4682c0e5eec61aaee70dbb0298966f8ab248fe4e2f05c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--38cd15.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0acb9b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--503536",
@@ -6462,25 +6467,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--541caf.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0acb9b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 96)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4377",
-   "data": "2023-05-18",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4377",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/14946638",
-   "paraules": 769,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "15561d09827e4d0282d4682c0e5eec61aaee70dbb0298966f8ab248fe4e2f05c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0acb9b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2595e6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6517,6 +6503,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ddedef.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc5bc5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25151",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 82)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_82_3245",
+   "data": "2022-04-29",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_82_3245",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/12954673",
+   "paraules": 1178,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a9db7c0cf55f4b852816a743d5f888511b4abfe6d4af00a334716529b72d493a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc5bc5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9c166b",
@@ -6690,23 +6695,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3ca9e4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc5bc5",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ff6e78",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 82)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_82_3245",
-   "data": "2022-04-29",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_82_3245",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Matrícula de l'impost d'activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 95)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_95_3918",
+   "data": "2021-05-19",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_95_3918",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/12954673",
-   "paraules": 1178,
+   "fitxa": "https://cido.diba.cat/normativa_local/11281440",
+   "paraules": 775,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "a9db7c0cf55f4b852816a743d5f888511b4abfe6d4af00a334716529b72d493a",
+   "sha256": "b4c223cb5df6207682caca48215e7487f01fa206efc24cc877cea88fe3f67a8a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc5bc5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ff6e78.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d7eea2",
@@ -6899,23 +6904,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--faf0d3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ff6e78",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8792ed",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Matrícula de l'impost d'activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 95)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_95_3918",
-   "data": "2021-05-19",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_95_3918",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padrons de l'impost sobre béns immobles de naturalesa rústica i de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 196)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_196_6400",
+   "data": "2020-10-09",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_196_6400",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11281440",
-   "paraules": 775,
+   "fitxa": "https://cido.diba.cat/normativa_local/9754780",
+   "paraules": 1378,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "b4c223cb5df6207682caca48215e7487f01fa206efc24cc877cea88fe3f67a8a",
+   "sha256": "eebd3d930e0ad9a99651d5ee9cc32837283e26de4404aa05626ee5fe03c98774",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ff6e78.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8792ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f33472",
@@ -6994,23 +6999,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b1c162.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8792ed",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--de06cc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padrons de l'impost sobre béns immobles de naturalesa rústica i de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 196)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_196_6400",
-   "data": "2020-10-09",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_196_6400",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari de cobrança de 3 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
+   "data": "2019-04-26",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/9754780",
-   "paraules": 1378,
-   "pagines": 2,
+   "fitxa": "https://cido.diba.cat/normativa_local/8509209",
+   "paraules": 2589,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "eebd3d930e0ad9a99651d5ee9cc32837283e26de4404aa05626ee5fe03c98774",
+   "sha256": "4e50d29f0b2af8ceafac7715d9aec1c631a97c3028ecd4f971b6e1b25b6b4a9d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8792ed.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--de06cc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--63724f",
@@ -7108,23 +7113,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b3dc0b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--de06cc",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db1a69",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari de cobrança de 3 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
-   "data": "2019-04-26",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_81_2956",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari de la 1a cobrança de l'impost sobre vehicles de tracció mecànica / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals (BOPL 39)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_39_1440",
+   "data": "2018-02-23",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_39_1440",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/8509209",
-   "paraules": 2589,
-   "pagines": 6,
+   "fitxa": "https://cido.diba.cat/normativa_local/7577497",
+   "paraules": 1622,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "4e50d29f0b2af8ceafac7715d9aec1c631a97c3028ecd4f971b6e1b25b6b4a9d",
+   "sha256": "793984477616c844559d6d4ac151d5de459080bee04773ad4079245f79f291c2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--de06cc.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db1a69.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--144c46",
@@ -7184,25 +7189,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f3481a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db1a69",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari de la 1a cobrança de l'impost sobre vehicles de tracció mecànica / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals (BOPL 39)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_39_1440",
-   "data": "2018-02-23",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_39_1440",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7577497",
-   "paraules": 1622,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "793984477616c844559d6d4ac151d5de459080bee04773ad4079245f79f291c2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db1a69.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7eaf1a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -7220,6 +7206,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7eaf1a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cd1aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25151",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 181)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_181_6492",
+   "data": "2018-09-18",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_181_6492",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/7577497",
+   "paraules": 1381,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "399a5d5bb542b462be53fbfdade5554eec11f4bf8f51cbe89b0294c6fd0c42ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cd1aa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b9c6e3",
@@ -7431,23 +7436,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2f0634.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cd1aa",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2a1b58",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 181)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_181_6492",
-   "data": "2018-09-18",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_181_6492",
+   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 65)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_65_2350",
+   "data": "2016-04-06",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_65_2350",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7577497",
-   "paraules": 1381,
+   "fitxa": "https://cido.diba.cat/normativa_local/6293245",
+   "paraules": 779,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "399a5d5bb542b462be53fbfdade5554eec11f4bf8f51cbe89b0294c6fd0c42ee",
+   "sha256": "0183a7b2eebe2b1519f447a9e3ad75650bbdd24941157c7175a5dccd94000402",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cd1aa.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2a1b58.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--638765",
@@ -7469,23 +7474,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--638765.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2a1b58",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--185e01",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 65)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_65_2350",
-   "data": "2016-04-06",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_65_2350",
+   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padrons fiscals de l'IBI de naturalesa urbana i de l'IBI de característiques especials / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 82)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_82_3013",
+   "data": "2016-04-29",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_82_3013",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6293245",
-   "paraules": 779,
+   "paraules": 1173,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "0183a7b2eebe2b1519f447a9e3ad75650bbdd24941157c7175a5dccd94000402",
+   "sha256": "453e6c356c04a9201ee48a31ec18843a339e738e559c4ecf03c1edcfbc7671f6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2a1b58.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--185e01.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--398cc2",
@@ -7621,25 +7626,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7b5518.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--185e01",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padrons fiscals de l'IBI de naturalesa urbana i de l'IBI de característiques especials / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 82)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_82_3013",
-   "data": "2016-04-29",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_82_3013",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6293245",
-   "paraules": 1173,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "453e6c356c04a9201ee48a31ec18843a339e738e559c4ecf03c1edcfbc7671f6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--185e01.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0258dd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -7695,6 +7681,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--76fa6d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d82f70",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25151",
+   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — Padró de la taxa de recollida d'escombraries (BOPL 25)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_25_1164",
+   "data": "2014-02-06",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_25_1164",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/450219",
+   "paraules": 380,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "06034758ac163577f608cbbaf0ae4d05f75dc83fb996023d175d04a79c73bdf2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d82f70.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f24f2e",
@@ -8157,23 +8162,45 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d82f70",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--405469",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25151",
-   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — Padró de la taxa de recollida d'escombraries (BOPL 25)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_25_1164",
-   "data": "2014-02-06",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_25_1164",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/450219",
-   "paraules": 380,
-   "pagines": 1,
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues (BOPL 242)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010526.pdf",
+   "data": "2025-12-19",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010526.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
+   "paraules": 589,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "06034758ac163577f608cbbaf0ae4d05f75dc83fb996023d175d04a79c73bdf2",
+   "sha256": "5d8da18a85fd5d3e10a06c4ae7354aebc95259cd278222a2cbf543809002aa81",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d82f70.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--405469.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca0ba2",
@@ -8609,47 +8636,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0ba44f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--405469",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues (BOPL 242)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010526.pdf",
-   "data": "2025-12-19",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010526.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/20559422",
-   "paraules": 589,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "5d8da18a85fd5d3e10a06c4ae7354aebc95259cd278222a2cbf543809002aa81",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--405469.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ESPORTS": [
-      "11"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "OF núm. 11, taxa del servei de piscines i instal·lacions anàlogues",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 242
-    }
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc4057",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -8667,6 +8653,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc4057.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--070dee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "Planejament urbanístic — Aprovació definitiva — Pla especial urbanístic d'usos i ordenació d'equipaments, àmbits A i B (BOPL 50)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/50/20255002045.pdf",
+   "data": "2025-03-13",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/50/20255002045.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6755458",
+   "paraules": 366,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d090cf9e7c8a8fcf1b1c03aa62c6c31115757b22e84b3c98043e8d20f8c306d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--070dee.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2d5dc2",
@@ -8840,23 +8845,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37a60a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--070dee",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--412932",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25151",
-   "titol": "Planejament urbanístic — Aprovació definitiva — Pla especial urbanístic d'usos i ordenació d'equipaments, àmbits A i B (BOPL 50)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/50/20255002045.pdf",
-   "data": "2025-03-13",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/50/20255002045.pdf",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Pla d'ordenació urbanística municipal relatiu a la regulació de les energies renovables en sòl no urbanitzable / Anunci emès pel Departament de Territori, Habitatge i Transició Ecològica (DOGC 9799)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059678&type=01&language=ca_ES",
+   "data": "2026-11-20",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059678&type=01&language=ca_ES",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/6755458",
-   "paraules": 366,
-   "pagines": 1,
+   "paraules": 1614,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "d090cf9e7c8a8fcf1b1c03aa62c6c31115757b22e84b3c98043e8d20f8c306d2",
+   "sha256": "390c846211dfaa69bfeaa625eadcca59db85c885d57b70fbbc6d0964c0eb5b6b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--070dee.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--412932.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--529a34",
@@ -8897,23 +8902,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc0108.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--412932",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91fa59",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25151",
-   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Pla d'ordenació urbanística municipal relatiu a la regulació de les energies renovables en sòl no urbanitzable / Anunci emès pel Departament de Territori, Habitatge i Transició Ecològica (DOGC 9799)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059678&type=01&language=ca_ES",
-   "data": "2026-11-20",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059678&type=01&language=ca_ES",
+   "titol": "Planejament urbanístic — Modificació — Pla d'ordenació urbanística municipal A_Condicions de l'edificació / B_Serveis tècnics en sòl urbanitzable (BOPL 240)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010634.pdf",
+   "data": "2026-12-16",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010634.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/6755458",
-   "paraules": 1614,
-   "pagines": 4,
+   "paraules": 707,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "390c846211dfaa69bfeaa625eadcca59db85c885d57b70fbbc6d0964c0eb5b6b",
+   "sha256": "eb6fde921184b3ab2e13a6b3c3d09375f05f72b10a37024d749800f77ef73059",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--412932.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91fa59.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2575c5",
@@ -8955,25 +8960,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a6cab9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91fa59",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25151",
-   "titol": "Planejament urbanístic — Modificació — Pla d'ordenació urbanística municipal A_Condicions de l'edificació / B_Serveis tècnics en sòl urbanitzable (BOPL 240)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010634.pdf",
-   "data": "2026-12-16",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010634.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/6755458",
-   "paraules": 707,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "eb6fde921184b3ab2e13a6b3c3d09375f05f72b10a37024d749800f77ef73059",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91fa59.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66be49",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -8991,6 +8977,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66be49.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5e6c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPL 156)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/156/202615606992.pdf",
+   "data": "2026-08-17",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/156/202615606992.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/22138609",
+   "paraules": 379,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b7d184529674f9e42b564bdcd4b5f54957f3dca05004a994ac5d82acc33f4514",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5e6c1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5844b3",
@@ -9187,23 +9192,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9f838d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5e6c1",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eaf018",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25151",
-   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPL 156)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/156/202615606992.pdf",
-   "data": "2026-08-17",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/156/202615606992.pdf",
+   "titol": "Ordenança de convivència ciutadana i ús de la via pública — Aprovació definitiva de modificació (BOPL 126)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_126_4767",
+   "data": "2017-06-30",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_126_4767",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/22138609",
-   "paraules": 379,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/normativa_local/354336",
+   "paraules": 1071,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "b7d184529674f9e42b564bdcd4b5f54957f3dca05004a994ac5d82acc33f4514",
+   "sha256": "97af0bc8f67079fcb179b1c2c6edf511dfa92375c4d4961e0225a66e2b391743",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5e6c1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eaf018.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--67e918",
@@ -9336,23 +9341,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/01/20010118/BOPL_20010118_014_014.pdf&bce94f4358471d87a736ddad3f6574983af9c17f363944650989f180ecba329b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eaf018",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d1d851",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25151",
-   "titol": "Ordenança de convivència ciutadana i ús de la via pública — Aprovació definitiva de modificació (BOPL 126)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_126_4767",
-   "data": "2017-06-30",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_126_4767",
+   "titol": "Ordenança reguladora de la tinença d'animals de companyia — Aprovació inicial (BOPL 209)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908949.pdf",
+   "data": "2025-11-03",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908949.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/354336",
-   "paraules": 1071,
-   "pagines": 3,
+   "fitxa": "https://cido.diba.cat/normativa_local/3487",
+   "paraules": 356,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "97af0bc8f67079fcb179b1c2c6edf511dfa92375c4d4961e0225a66e2b391743",
+   "sha256": "e2563b99897f73aacb0839f0ec8e4f81cdab1a32490b9d150f5f33fe78771279",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eaf018.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d1d851.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3f2cf5",
@@ -9621,12 +9626,16 @@
    "titol": "Ordenança reguladora de subvencions — Aprovació inicial (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=416922&idens=2515170005",
    "data": "2023-03-22",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/a9f9e88b-9cf2-4a7a-8e06-efa27d5693b3/info?ens=2515170005",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/15144903",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=416922&idens=2515170005"
+   "paraules": 347,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "334c7867ed5ad52b58a740f79e12cfcef4a84f715b2b45759d7feb08058c3367",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dae4c0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d8c18e",
@@ -9648,23 +9657,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d8c18e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d1d851",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c4b02",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25151",
-   "titol": "Ordenança reguladora de la tinença d'animals de companyia — Aprovació inicial (BOPL 209)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908949.pdf",
-   "data": "2025-11-03",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/209/202520908949.pdf",
+   "titol": "Ordenança reguladora de subvencions — Aprovació definitiva (BOPL 96)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4245",
+   "data": "2023-05-18",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4245",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/3487",
-   "paraules": 356,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/normativa_local/15144903",
+   "paraules": 14519,
+   "pagines": 30,
    "extraccio": "text-natiu",
-   "sha256": "e2563b99897f73aacb0839f0ec8e4f81cdab1a32490b9d150f5f33fe78771279",
+   "sha256": "b7051703ee87f1b424d8fbfa9ad528aec0e7e1ce3294ee6fccf5f94ef26a45bd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d1d851.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c4b02.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8bf5da",
@@ -9705,23 +9714,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--59cab0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c4b02",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbb7a8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25151",
-   "titol": "Ordenança reguladora de subvencions — Aprovació definitiva (BOPL 96)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4245",
-   "data": "2023-05-18",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_96_4245",
+   "titol": "Mapa de capacitat acústica — Aprovació inicial (DOGC 8668)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=927893&type=01&language=ca_ES",
+   "data": "2022-05-16",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=927893&type=01&language=ca_ES",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/15144903",
-   "paraules": 14519,
-   "pagines": 30,
+   "fitxa": "https://cido.diba.cat/normativa_local/13325997",
+   "paraules": 338,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "b7051703ee87f1b424d8fbfa9ad528aec0e7e1ce3294ee6fccf5f94ef26a45bd",
+   "sha256": "627f2cd06990349e3a297133f047b2271fe9c9987a3cf1f9e0dd605812f4769a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c4b02.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbb7a8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77cd71",
@@ -9902,12 +9911,17 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Ampliació del calendari de cobrança de l'impost sobre vehicles de tracció mecànica (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=245439&idens=2515170005",
    "data": "2020-04-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/7ccfb51d-4743-4ef0-a55d-f57c09858d05/info?ens=2515170005",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/10034893",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=245439&idens=2515170005"
+   "paraules": 278,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "8a839691f53445f04b91e79cf6c396144667fc408717c37321d2f34cf12b8406",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f4c212.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d8566",
@@ -9917,12 +9931,17 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Modificació del calendari de cobrança (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=245592&idens=2515170005",
    "data": "2020-04-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/53aa307f-65fd-46e2-aafa-03a1c8242212/info?ens=2515170005",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/10034893",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=245592&idens=2515170005"
+   "paraules": 452,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "a8add03bf1c23d43f3e7c7c526fb7ade45fbcdd0d64ebd38646502db3ff01227",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d8566.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--214d15",
@@ -10042,25 +10061,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080715/08190080.pdf&89f41fc522bb1071e0dc6a556edaf059fd50c4ff70d7b779f34fbc7ebab4ea85 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbb7a8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25151",
-   "titol": "Mapa de capacitat acústica — Aprovació inicial (DOGC 8668)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=927893&type=01&language=ca_ES",
-   "data": "2022-05-16",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=927893&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/13325997",
-   "paraules": 338,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "627f2cd06990349e3a297133f047b2271fe9c9987a3cf1f9e0dd605812f4769a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbb7a8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87f1f3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -10099,25 +10099,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6534a5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8fd71c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25151",
-   "titol": "Reglament de la Llar d'Infants el Pi — Aprovació inicial de modificació (BOPL 160)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6092",
-   "data": "2017-08-18",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6092",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/299025",
-   "paraules": 220,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9a870cf7a8bf20e201f38de95c863a37b0a5f44177ef65948f8e4c39b4fbd3fe",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8fd71c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ff9d4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -10137,6 +10118,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ff9d4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8fd71c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "Reglament de la Llar d'Infants el Pi — Aprovació inicial de modificació (BOPL 160)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6092",
+   "data": "2017-08-18",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6092",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/299025",
+   "paraules": 220,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9a870cf7a8bf20e201f38de95c863a37b0a5f44177ef65948f8e4c39b4fbd3fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8fd71c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32efe8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -10154,6 +10154,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32efe8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbf4be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "Protocol d'autocontrol a les piscines municipals — Aprovació inicial (BOPL 160)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6090",
+   "data": "2017-08-18",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6090",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/7230773",
+   "paraules": 174,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b5c5d2f7cad30c071367a59e2bbfc3f49e9a7569a4126f56b955ec9ee54fc6d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbf4be.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08ace2",
@@ -10308,23 +10327,23 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbf4be",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf7f48",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "25151",
-   "titol": "Protocol d'autocontrol a les piscines municipals — Aprovació inicial (BOPL 160)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6090",
-   "data": "2017-08-18",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6090",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/7230773",
-   "paraules": 174,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b5c5d2f7cad30c071367a59e2bbfc3f49e9a7569a4126f56b955ec9ee54fc6d6",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2438/2023_11_2438_0.pdf",
+   "data": "2023",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2438/2023_11_2438_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 3071,
+   "pagines": 9,
+   "extraccio": "ocr",
+   "sha256": "d788182eb93c0cdf8596ce765927a72a60995f33ae2422abf5ad609aa5b93d7d",
    "format": "pdf",
+   "avisos": "9 de 9 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbf4be.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf7f48.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--31bdcd",
@@ -10503,25 +10522,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--717d38.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf7f48",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25151",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2438/2023_11_2438_0.pdf",
-   "data": "2023",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2438/2023_11_2438_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 3071,
-   "pagines": 9,
-   "extraccio": "ocr",
-   "sha256": "d788182eb93c0cdf8596ce765927a72a60995f33ae2422abf5ad609aa5b93d7d",
-   "format": "pdf",
-   "avisos": "9 de 9 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf7f48.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--28549f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10571,6 +10571,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--12038c.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--42e46d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25151",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació — Plantilla (BOPL 48)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/48/20264801831.pdf",
+   "data": "2026-03-11",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/48/20264801831.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/20727941",
+   "paraules": 260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e1226b8d3fe31bfed35bf722751e51b47e9e3cc5776e008c4eafdfa466297475",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--42e46d.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ea54ff",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10595,14 +10619,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ea54ff.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--42e46d",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fedf98",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació — Plantilla (BOPL 48)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/48/20264801831.pdf",
-   "data": "2026-03-11",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/48/20264801831.pdf",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació — 4/26 (BOPL 104)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404355.pdf",
+   "data": "2026-06-03",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404355.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10610,13 +10634,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20727941",
-   "paraules": 260,
-   "pagines": 1,
+   "paraules": 317,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "e1226b8d3fe31bfed35bf722751e51b47e9e3cc5776e008c4eafdfa466297475",
+   "sha256": "d0cb924d17224d983c460b1aba5e4ee3f484f8bdd28846a67c3efc9aabd63349",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--42e46d.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fedf98.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec9995",
@@ -10667,30 +10691,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c59a50.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fedf98",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació — 4/26 (BOPL 104)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404355.pdf",
-   "data": "2026-06-03",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404355.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/20727941",
-   "paraules": 317,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "d0cb924d17224d983c460b1aba5e4ee3f484f8bdd28846a67c3efc9aabd63349",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fedf98.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f5b095",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10713,6 +10713,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f5b095.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c32d5b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25151",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 9/26 (BOPL 171)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/171/202617107515.pdf",
+   "data": "2026-09-07",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/171/202617107515.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/20727941",
+   "paraules": 364,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1be69c89c74ded3e9091d4fc3024313714af2427c29f4625453fbe7341a95377",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c32d5b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1239e3",
@@ -11603,28 +11627,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0c2c49.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c32d5b",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--177008",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 9/26 (BOPL 171)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/171/202617107515.pdf",
-   "data": "2026-09-07",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/171/202617107515.pdf",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 2/22 (BOPL 67)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_67_2678",
+   "data": "2022-04-06",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_67_2678",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/20727941",
-   "paraules": 364,
-   "pagines": 2,
+   "fitxa": "https://cido.diba.cat/normativa_local/12605039",
+   "paraules": 226,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "1be69c89c74ded3e9091d4fc3024313714af2427c29f4625453fbe7341a95377",
+   "sha256": "2ffbea359847c28046d8af4882f497cd0748a6b8b3602034920f72925f060c61",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c32d5b.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--177008.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7b3dea",
@@ -11675,14 +11699,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--feaf09.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--177008",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b6dd7",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 2/22 (BOPL 67)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_67_2678",
-   "data": "2022-04-06",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_67_2678",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 3/22 (BOPL 98)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_98_3929",
+   "data": "2022-05-23",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_98_3929",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -11690,13 +11714,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12605039",
-   "paraules": 226,
+   "paraules": 234,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "2ffbea359847c28046d8af4882f497cd0748a6b8b3602034920f72925f060c61",
+   "sha256": "f8975ca829326140e843e99ffb04539bc629268077fcf67cb4c3e8295904f75f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--177008.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b6dd7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e03e2a",
@@ -11745,30 +11769,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a05d8.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b6dd7",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 3/22 (BOPL 98)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_98_3929",
-   "data": "2022-05-23",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_98_3929",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12605039",
-   "paraules": 234,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f8975ca829326140e843e99ffb04539bc629268077fcf67cb4c3e8295904f75f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b6dd7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--45133d",
@@ -11865,6 +11865,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0dd9a7.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f0fd82",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25151",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 6/22 (BOPL 214)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_214_8876",
+   "data": "2022-11-08",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_214_8876",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12605039",
+   "paraules": 398,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "724bcfca2414b34076b14281eed2f01266791b7b41b798e3b44feb183b17c2b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f0fd82.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b12a2e",
@@ -12059,28 +12083,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9344ed.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f0fd82",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--10639d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 6/22 (BOPL 214)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_214_8876",
-   "data": "2022-11-08",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_214_8876",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 3/21 (BOPL 221)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_221_8944",
+   "data": "2021-11-16",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_221_8944",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12605039",
-   "paraules": 398,
+   "fitxa": "https://cido.diba.cat/normativa_local/10986724",
+   "paraules": 418,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "724bcfca2414b34076b14281eed2f01266791b7b41b798e3b44feb183b17c2b3",
+   "sha256": "3a706d3ad4abad34bb97fe67fa6ee1389dad2344fb6d9b987524a5812a112440",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f0fd82.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--10639d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--255031",
@@ -12105,30 +12129,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--255031.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--10639d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 3/21 (BOPL 221)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_221_8944",
-   "data": "2021-11-16",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_221_8944",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/10986724",
-   "paraules": 418,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3a706d3ad4abad34bb97fe67fa6ee1389dad2344fb6d9b987524a5812a112440",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--10639d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d803b5",
@@ -12201,6 +12201,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--575f44.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b52f2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25151",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPL 53)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_53_2044",
+   "data": "2021-03-18",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_53_2044",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9485393",
+   "paraules": 121,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eaf00c9d18eb61ba040efdfef3522d240a455c087c9910b37b19775ce45d26e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b52f2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--659fd7",
@@ -12347,28 +12371,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e4f785.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b52f2",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--734e79",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPL 53)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_53_2044",
-   "data": "2021-03-18",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_53_2044",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària (BOPL 161)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_161_6078",
+   "data": "2018-08-20",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_161_6078",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9485393",
-   "paraules": 121,
+   "fitxa": "https://cido.diba.cat/normativa_local/7413942",
+   "paraules": 184,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "eaf00c9d18eb61ba040efdfef3522d240a455c087c9910b37b19775ce45d26e8",
+   "sha256": "f5b2ea5aa2510990aa869a9f3503d2c611324089365eaf85a043d99f82f1c1b3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b52f2.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--734e79.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9dd236",
@@ -12419,30 +12443,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f2170f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--734e79",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària (BOPL 161)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_161_6078",
-   "data": "2018-08-20",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_161_6078",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/7413942",
-   "paraules": 184,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f5b2ea5aa2510990aa869a9f3503d2c611324089365eaf85a043d99f82f1c1b3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--734e79.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--906a70",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12465,6 +12465,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--906a70.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99ab85",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25151",
+   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària (BOPL 160)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6091",
+   "data": "2017-08-18",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6091",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6707073",
+   "paraules": 187,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "79a0214ba8f05f077a8243328de7b367ec2dcdb3f9b567a3fc6449ea7ae21656",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--99ab85.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a4d7b3",
@@ -12491,28 +12515,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a4d7b3.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99ab85",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8c7ea8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària (BOPL 160)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6091",
-   "data": "2017-08-18",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_160_6091",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPL 238)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_238_10017",
+   "data": "2015-12-11",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_238_10017",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6707073",
-   "paraules": 187,
+   "fitxa": "https://cido.diba.cat/normativa_local/6243216",
+   "paraules": 145,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "79a0214ba8f05f077a8243328de7b367ec2dcdb3f9b567a3fc6449ea7ae21656",
+   "sha256": "32001fc3a2b0f1377738a19ceabdf3a94ffd780ef3c887f93626534cec7edb3e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--99ab85.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8c7ea8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8940d1",
@@ -12563,14 +12587,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ad4259.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8c7ea8",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--70e0d0",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPL 238)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_238_10017",
-   "data": "2015-12-11",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_238_10017",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Informació pública del compte general (BOPL 75)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_75_2778",
+   "data": "2017-04-19",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_75_2778",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12578,13 +12602,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6243216",
-   "paraules": 145,
+   "paraules": 122,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "32001fc3a2b0f1377738a19ceabdf3a94ffd780ef3c887f93626534cec7edb3e",
+   "sha256": "998eb38de8766f32e6d4c9dd39a4ef74fdc1f82492237527ff7fdfbcd5d08c5a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8c7ea8.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--70e0d0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d2dfd1",
@@ -12635,28 +12659,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fc48a8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--70e0d0",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fef98d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Informació pública del compte general (BOPL 75)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_75_2778",
-   "data": "2017-04-19",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_75_2778",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària (BOPL 237)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_237_9955",
+   "data": "2015-12-10",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_237_9955",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6243216",
-   "paraules": 122,
+   "fitxa": "https://cido.diba.cat/normativa_local/1665424",
+   "paraules": 179,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "998eb38de8766f32e6d4c9dd39a4ef74fdc1f82492237527ff7fdfbcd5d08c5a",
+   "sha256": "bd7a42b255f39417244aa72b787b818faa7b55c456ca0cae824cc2e141239472",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--70e0d0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fef98d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--844d99",
@@ -13275,47 +13299,41 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--3631c7.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fef98d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25151",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària (BOPL 237)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_237_9955",
-   "data": "2015-12-10",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_237_9955",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/1665424",
-   "paraules": 179,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "bd7a42b255f39417244aa72b787b818faa7b55c456ca0cae824cc2e141239472",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fef98d.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--749f55",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1d77a0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25151",
-   "titol": "1 plaça de Peó de neteja a jornada parcial — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=632055",
-   "data": "2026-06-05",
-   "pdf": null,
+   "titol": "1 plaça de Peó de neteja a jornada parcial — Bases específiques. Convocatòria. Temari (DOGC 9654)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042906&type=01&language=ca_ES",
+   "data": "2026-04-28",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042906&type=01&language=ca_ES",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21486113",
+   "paraules": 9011,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "ecedceb2a1f00426657771f20e59ffaadfddd39b85cbe37d3f4595b37ebd6527",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1d77a0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59612e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25151",
+   "titol": "ACTA 2-2024.pdf",
+   "url": "https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6",
+   "data": "2024-02-27",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=632055"
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6 (https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6: El document supera 120 MB: https://seu-e.cat/documents/832645/0/ACTA+2-2024.pdf/248933ca-72e2-4ee9-b028-6890af336ae6)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8559cb",
@@ -13364,23 +13382,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--db17dd.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--07439f",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--749f55",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25151",
-   "titol": "1 plaça de Peó de neteja a jornada parcial — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=637037",
-   "data": "2026-07-02",
-   "pdf": null,
+   "titol": "1 plaça de Peó de neteja a jornada parcial — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=632055",
+   "data": "2026-06-05",
+   "pdf": "https://tauler.seu-e.cat/api/documents/dbd4c1cf-3267-4686-8058-cc451140543e/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21486113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=637037"
+   "paraules": 668,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "59e986d51abbd0a5bb84606adc11ba80090dcb7acc2811f23df43a9b96378aba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--749f55.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2a034f",
@@ -13452,23 +13474,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3e017.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--182386",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--07439f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25151",
-   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=636187",
-   "data": "2026-06-26",
-   "pdf": null,
+   "titol": "1 plaça de Peó de neteja a jornada parcial — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=637037",
+   "data": "2026-07-02",
+   "pdf": "https://tauler.seu-e.cat/api/documents/1cc4a41f-8311-48cf-bd14-8a4b27e0fe15/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/21442266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=636187"
+   "fitxa": "https://cido.diba.cat/oposicions/21486113",
+   "paraules": 333,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "31a69747301e9f857351e1219abd42639034d33cc173395fa01aa78e7e32d01c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--07439f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--19615e",
@@ -13510,7 +13536,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/19967544",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=583861"
+   "motiu": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--90dd1b",
@@ -13536,23 +13562,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--90dd1b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7d82f8",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--182386",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25151",
-   "titol": "1 plaça d'Operari de brigada — Bases específiques. Convocatòria (TA 0)",
-   "url": "http://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=563772",
-   "data": "2025-05-07",
-   "pdf": null,
+   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=636187",
+   "data": "2026-06-26",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4f6f3555-aa48-475a-a967-90db6d7eb445/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/19399968",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=563772"
+   "fitxa": "https://cido.diba.cat/oposicions/21442266",
+   "paraules": 800,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "bd36bea65034777c4b4220cfb8030b77eeaf6f094e9b27cebb3dabb14d68e8d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--182386.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7d7cf3",
@@ -13647,27 +13677,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83eaf5.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1d77a0",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--231f2d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25151",
-   "titol": "1 plaça de Peó de neteja a jornada parcial — Bases específiques. Convocatòria. Temari (DOGC 9654)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042906&type=01&language=ca_ES",
-   "data": "2026-04-28",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042906&type=01&language=ca_ES",
+   "titol": "1 plaça d'Operari de brigada — Bases específiques. Convocatòria. Temari (BOPL 62)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_62_2425",
+   "data": "2021-03-31",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_62_2425",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/21486113",
-   "paraules": 9011,
-   "pagines": 16,
+   "fitxa": "https://cido.diba.cat/oposicions/11378880",
+   "paraules": 4567,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "ecedceb2a1f00426657771f20e59ffaadfddd39b85cbe37d3f4595b37ebd6527",
+   "sha256": "cd6a1bbca87daa163d1ffb2fa1a591c9b27aa5a10fa732e8255f7bb2c28390d6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1d77a0.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--231f2d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--32f6e7",
@@ -13693,6 +13723,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--32f6e7.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7d82f8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25151",
+   "titol": "1 plaça d'Operari de brigada — Bases específiques. Convocatòria (TA 0)",
+   "url": "http://tauler.seu-e.cat/detall?idEns=2515170005&idEdicte=563772",
+   "data": "2025-05-07",
+   "pdf": "https://tauler.seu-e.cat/api/documents/564a91b0-ae9d-4a60-a766-3dcd096eb324/info?ens=2515170005",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/19399968",
+   "paraules": 1148,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "93339cc1c069b9a7cf4a8a81b09e2887ba6e369fe4a0bf1732323d61957d9d43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7d82f8.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--244330",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -13700,16 +13753,20 @@
    "titol": "1 plaça d'Operari de brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=298839&idens=2515170005",
    "data": "2021-05-04",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/afdff7a8-4512-4fbf-9b27-053c51a7f9bd/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11378880",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=298839&idens=2515170005"
+   "paraules": 1029,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "40627ea3774d851f13d00c54f306c4f2ac9c0f062266d394592c5c51cb950475",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--244330.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f08ea6",
@@ -13719,35 +13776,20 @@
    "titol": "1 plaça d'Operari de brigada — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=301312&idens=2515170005",
    "data": "2021-05-18",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/7dc02e27-530a-4763-943f-a57e9eff3849/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11378880",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=301312&idens=2515170005"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a320fe",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25151",
-   "titol": "1 plaça d'Operari de brigada — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=305309&idens=2515170005",
-   "data": "2021-06-08",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11378880",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=305309&idens=2515170005"
+   "paraules": 566,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ac894631d8d7a10445a060bb22647ba71723ccf24fff1c70f016c89084b64498",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f08ea6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2506c0",
@@ -13780,35 +13822,43 @@
    "titol": "1 plaça de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=298609&idens=2515170005",
    "data": "2021-05-03",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/de89fe78-0a67-4b7d-a075-be7405e39612/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11378876",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=298609&idens=2515170005"
+   "paraules": 1076,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a06140c638796618606c6a4344e6ac21ca93be753de204bf6f6f9326258c0632",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--17d89a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4145e6",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a320fe",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25151",
-   "titol": "1 plaça de Tècnic d'administració general — Llista d'admesos i exclosos. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=300831&idens=2515170005",
-   "data": "2021-05-15",
-   "pdf": null,
+   "titol": "1 plaça d'Operari de brigada — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=305309&idens=2515170005",
+   "data": "2021-06-08",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c31daef1-b034-4a76-af11-2772faedb706/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/11378876",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=300831&idens=2515170005"
+   "fitxa": "https://cido.diba.cat/oposicions/11378880",
+   "paraules": 1843,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "5c832ae779a7635a3b871215b66b750a76458e07fe72cf47cd282bb9dc5e9998",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a320fe.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b2a86",
@@ -13818,16 +13868,20 @@
    "titol": "1 plaça de Tècnic d'administració general — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=303054&idens=2515170005",
    "data": "2021-05-27",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/f5d8db3a-dfc0-4d0e-a47e-8d38a43d3e97/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11378876",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=303054&idens=2515170005"
+   "paraules": 536,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f8021b755ab4f0e7618d1a4f87fe27eb3bbe4ca8c7463975596f068026e1378d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b2a86.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--0cea25",
@@ -13866,28 +13920,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a37a3f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--231f2d",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4145e6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25151",
-   "titol": "1 plaça d'Operari de brigada — Bases específiques. Convocatòria. Temari (BOPL 62)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_62_2425",
-   "data": "2021-03-31",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_62_2425",
+   "titol": "1 plaça de Tècnic d'administració general — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=300831&idens=2515170005",
+   "data": "2021-05-15",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e86a7965-dd1e-4a38-88ae-4529db7c95ae/info?ens=2515170005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/11378880",
-   "paraules": 4567,
-   "pagines": 9,
+   "fitxa": "https://cido.diba.cat/oposicions/11378876",
+   "paraules": 1607,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "cd6a1bbca87daa163d1ffb2fa1a591c9b27aa5a10fa732e8255f7bb2c28390d6",
+   "sha256": "a5e60e9898c76d98e4001542be43cdc01322de29987829b69583dd53ede3af92",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--231f2d.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4145e6.md"
   }
  ],
- "pendents": 57
+ "pendents": 44
 }
