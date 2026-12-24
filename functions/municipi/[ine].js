@@ -12,7 +12,7 @@
 // Les dades surten de `dades/seo.json` (un fitxer petit generat per
 // `indexa-web`), no del `resum.json` sencer.
 
-import { etiquetesSeo, metadadesMunicipi } from '../../web/src/lib/seo.js'
+import { etiquetesSeo, metadadesMunicipi, municipiMarkdown } from '../../web/src/lib/seo.js'
 
 // El mapa de SEO es llegeix una vegada per aïllament: és el mateix fitxer de
 // 250 KB per a totes les peticions. Si la lectura falla, es torna a provar.
@@ -88,14 +88,43 @@ function meta(selector, metadades) {
 
 export async function onRequestGet({ request, env, params }) {
   const url = new URL(request.url)
-  const ine = String(params.ine ?? '')
+  const cru = String(params.ine ?? '')
+  // `/municipi/<ine>.md` és la mateixa fitxa en markdown per a agents
+  // (decisió 75). És una URL pròpia, no negociació per `Accept`: així la cau
+  // d'edge no barreja mai l'HTML i el markdown.
+  const esMarkdown = /\.md$/i.test(cru)
+  const ine = esMarkdown ? cru.replace(/\.md$/i, '') : cru
+  const mapa = await mapaSeo(env, url)
+  const entrada = mapa?.[ine] ?? null
+
+  if (esMarkdown) {
+    const cos = municipiMarkdown(entrada)
+    if (!cos) {
+      return new Response('Municipi desconegut\n', {
+        status: 404,
+        headers: {
+          'content-type': 'text/plain; charset=utf-8',
+          'cache-control': 'public, max-age=0, s-maxage=60',
+        },
+      })
+    }
+    return new Response(cos, {
+      status: 200,
+      headers: {
+        'content-type': 'text/markdown; charset=utf-8',
+        'cache-control': 'public, max-age=0, s-maxage=3600',
+        'access-control-allow-origin': '*',
+        'x-municipia-seo': entrada.ine,
+        // El markdown és una representació alternativa; la pàgina HTML és la canònica.
+        link: `<${url.origin}/municipi/${entrada.ine}>; rel="canonical"`,
+      },
+    })
+  }
+
   const resposta = await env.ASSETS.fetch(
     new Request(new URL('/index.html', url), { headers: request.headers })
   )
   if (!resposta.ok) return resposta
-
-  const mapa = await mapaSeo(env, url)
-  const entrada = mapa?.[ine] ?? null
 
   // Un INE que no és al mapa (o un seo.json que no respon) es queda amb
   // l'HTML de la SPA tal com és: no hi ha res millor a injectar.
@@ -108,6 +137,18 @@ export async function onRequestGet({ request, env, params }) {
   // que canvien a cada desplegament. L'edge sí que el pot reaprofitar.
   capçaleres.set('cache-control', 'public, max-age=0, s-maxage=3600')
   capçaleres.set('x-municipia-seo', ine)
+  // Per a agents que llegeixin les capçaleres abans que l'HTML (decisió 75).
+  const ineSegur = String(entrada.ine)
+  capçaleres.set(
+    'link',
+    [
+      `</municipi/${ineSegur}.md>; rel="alternate"; type="text/markdown"`,
+      `</text/${ineSegur}/index.json>; rel="alternate"; type="application/json"`,
+      `</text/${ineSegur}/llms.txt>; rel="alternate"; type="text/plain"`,
+      `</llms.txt>; rel="describedby"; type="text/plain"`,
+      `</.well-known/municipia.json>; rel="describedby"; type="application/json"`,
+    ].join(', ')
+  )
 
   // Les dades que pinten la part superior de la fitxa (issue #69): el
   // navegador les comença a baixar mentre encara baixa i executa el bundle,

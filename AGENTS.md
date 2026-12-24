@@ -410,6 +410,19 @@ del chunk de `Municipi.vue` i el seu CSS; així la fitxa no ha d'esperar cap
 petició en sèrie abans del primer pintat (decisió 73). La tipografia Archivo
 es serveix des de `web/public/fonts/` i es precarrega a `index.html`.
 
+**Descobribilitat per a la IA (decisió 75).** `publica-text` genera
+`/text/<ine>/llms.txt` (resum del municipi), `/llms.txt` (mapa general),
+`robots.txt` amb els rastrejadors i cercadors d'IA nomenats un a un,
+`/.well-known/municipia.json` (endpoints, formats, llicència i citació) i el
+sitemap. La mateixa Function de `/municipi/:ine` serveix `/municipi/<ine>.md`
+(la fitxa en markdown), posa `Link` headers amb les versions alternatives i
+afegeix al JSON-LD el `Dataset` amb `distribution` (catàleg JSON, resum de text
+i fitxa markdown), `sameAs` (portal i web oficial) i `identifier` (INE).
+`index.html` porta el JSON-LD del lloc (`WebSite`, `Organization`, `Dataset` del
+corpus) i els enllaços `describedby` a `llms.txt` i al manifest. `_headers` fixa
+el tipus de contingut i el CORS d'aquests fitxers; `/text/*/llms.txt` queda
+exclòs de Functions a `_routes.json` perquè el serveixi la CDN.
+
 ### La cerca
 
 L'índex invertit és a nivell de document (terme → documents), sense posicions.
@@ -555,7 +568,7 @@ web/        Vue 3 + Vite, directori public
             web/public/dades/ arbre, estat, fonts, families, resums, estadístiques i taules (generat)
             web/public/text/  catàlegs i índexs de cerca (generat; el text ve de dades/)
             web/public/sitemaps/ i sitemap-index.xml (generat)
-mcp/        servidor local en stdio, eina de desenvolupament (decisió 58)
+            web/public/robots.txt, llms.txt i .well-known/ (generat)
 dades/      municipis.json i documents transcrits, versionats
             planejament-rpuc/_compartits/  text compartit dels plans, una sola còpia
 functions/  Pages Functions: proxy de PDF, servei de /text/ i SEO de /municipi/:ine
@@ -571,10 +584,10 @@ tests/      tests de node
 ## Comandes
 
 ```bash
-npm install                  # instal·la web i el servidor local
+npm install                  # instal·la la web
 npm run dev                  # Vite a http://localhost:5173
 npm run build                # build estatic a web/dist (4,6 s)
-npm test                     # tests de dades, text, cerca, portal i servidor local
+npm test                     # tests de dades, text, cerca, portal, SEO i esquemes
 npm run indexa               # regenera l'arbre de la web des de dades/ (inclou OOFF)
 npm run publica              # catàleg del corpus i text pla a web/public/
 npm run cerca                # índex invertit de cada municipi
@@ -618,29 +631,22 @@ a la cerca», mira primer quan va passar l'última passada de `Mètriques`.
 ## Com ho fa servir un agent
 
 MunicipIA no és un servidor MCP ni un xat: és un corpus obert que ha de poder
-llegir qualsevol model de llenguatge (decisió 58). La fase 2, un model de
+llegir qualsevol model de llenguatge (decisions 58 i 74). La fase 2, un model de
 llenguatge al damunt que respongui preguntes amb la font citada, es treballa a
-part. Hi ha tres portes, totes sense autenticació i totes amb la mateixa font
+part. Hi ha dues portes, totes sense autenticació i totes amb la mateixa font
 (`dades/`). Tria la que et vagi bé:
 
 1. **Text pla HTTP**, la porta principal, per a qualsevol agent o cercador, a
-   `https://municipia.cat`: `/text/index.json`, `/text/<ine>/index.json`,
-   `/text/<ine>/<id>.md` i `/llms.txt`. Cada entrada de catàleg porta `url` (la
-   font oficial) i `fitxer`. Si reps un 403 amb `error code: 1010`, és la
-   protecció anti-bot de `pages.dev` i no el corpus (el domini propi no la té):
-   envia un `User-Agent` identificatiu o llegeix el mateix text a
-   `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
+   `https://municipia.cat`: `/llms.txt` (mapa general), `/text/<ine>/llms.txt`
+   (resum del municipi), `/text/index.json` (municipis), `/text/<ine>/index.json`
+   (catàleg), `/text/<ine>/<id>.md` (el text), `/municipi/<ine>.md` (fitxa en
+   markdown), `/dades/<slug>/novetats.xml` (feed Atom) i
+   `/.well-known/municipia.json` (descobriment d'endpoints i llicència). Cada
+   entrada de catàleg porta `url` (la font oficial) i `fitxer`. Si reps un 403
+   amb `error code: 1010`, és la protecció anti-bot de `pages.dev` i no el
+   corpus (el domini propi no la té): envia un `User-Agent` identificatiu o
+   llegeix el mateix text a `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
 2. **Els JSON derivats** (`web/public/dades/`), si treballes dins del repositori.
-3. **El servidor local de desenvolupament** (`npm run mcp`), si tens un clon
-   amb `dades/` i un client d'agent que parli MCP. Eines amb esquema, paginació
-   i text retallat. Ordre recomanat:
-   - `municipia_cercar` per trobar l'INE; `municipia_portal` per veure què hi ha
-     i en quin estat.
-   - `municipia_documents` per llistar; `municipia_document` per llegir (accepta
-     `pagina_inici`/`pagina_fi` en documents grans, com un POUM).
-   - `municipia_cerca_documents` per buscar dins d'un municipi.
-   - `municipia_taula` per pressupost, plantilla i càrrecs (files i columnes).
-   - `municipia_font` per citar la font i la llicència.
 
 Regles per a un agent que respongui amb aquest corpus:
 
@@ -658,7 +664,7 @@ Regles per a un agent que respongui amb aquest corpus:
 ## Convencions
 
 - JavaScript pla, sense TypeScript. Vue 3 amb SFC i CSS amb custom properties.
-- Tests amb `node --test`. El servidor local es testa arrencant-lo de veritat.
+- Tests amb `node --test`. Les Functions es proven amb `wrangler pages dev`.
 - Noms de codi i de dades en català, sense accents als identificadors.
 - Els textos de la interfície es tracten com a contingut de disseny: descriptius,
   en veu activa, sense farciment.

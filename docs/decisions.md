@@ -1835,3 +1835,56 @@ simulat sigui <2,5 s. Per aconseguir-ho:
 Mesurat amb Lighthouse 12 a `wrangler pages dev` (mòbil 4G simulat): portada
 95/100, LCP 2,3 s, CLS 0, 174 KiB; fitxa 98/100, LCP 2,2 s, CLS 0, 213 KiB;
 totes les rutes amb accessibilitat, bones pràctiques i SEO a 100.
+
+## 74. Fora el servidor MCP local
+
+La decisió 58 ja va deixar clar que MunicipIA no és un servidor MCP sinó un
+corpus per a models de llenguatge, i va mantenir `mcp/` com a eina de
+desenvolupament. El que ha passat després ho fa inútil: la porta per a qualsevol
+agent és el text pla HTTP, que no necessita cap client especial, i `mcp/` era un
+segon lloc on mantenir consultes, esquemes i tests que ningú més no feia servir.
+S'elimina `mcp/` (codi, README, workspace de `package.json`, script `npm run mcp`
+i el seu test), el job de CI passa a dir-se `web` i la documentació deixa de
+parlar-ne. Es manté la redirecció `/mcp → /agents` perquè hi ha enllaços antics
+fora. Les decisions anteriors que citen el MCP són història i no es reescriuen.
+
+## 75. SEO de les IA: que ChatGPT, Claude i companyia trobin i citin MunicipIA
+
+La feina de SEO general (issue #70) i el corpus en text pla ja hi eren, però
+faltava tot el que un model de llenguatge o un rastrejador d'IA mira abans de
+llegir una pàgina. Es deixa estàndard i sense autenticació:
+
+- **`robots.txt`** nomena un a un els rastrejadors i cercadors d'IA (`GPTBot`,
+  `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-SearchBot`,
+  `Claude-User`, `anthropic-ai`, `PerplexityBot`, `Perplexity-User`,
+  `Google-Extended`, `Applebot-Extended`, `CCBot`, `meta-externalagent`,
+  `Amazonbot`, `cohere-ai`, `MistralAI-User`, `DuckAssistBot`) amb `Allow: /`,
+  a més del grup `*`.
+- **`/llms.txt`** explica, a més del corpus, els resums per municipi, la fitxa
+  en markdown, els feeds Atom, com citar i el manifest. Cada municipi té el seu
+  **`/text/<ine>/llms.txt`** amb portal, compte de documents, adreces de lectura
+  i els 20 documents més recents (generat per `publica-text`; 947 fitxers més,
+  dins del topall de 20.000 de Pages).
+- **`/.well-known/municipia.json`** és el manifest de descobriment: endpoints,
+  formats, llicència CC-BY 4.0, citació, política de robots i compte del corpus.
+- **`/municipi/<ine>.md`** torna la fitxa en markdown (mateixa Function que
+  l'HTML; URL pròpia i no negociació per `Accept`, perquè la cau d'edge no
+  barregi HTML i markdown). Les pàgines HTML incorporen `<link rel="alternate">`
+  i `Link` headers cap al markdown, el catàleg JSON, el resum de text i
+  `llms.txt`.
+- **JSON-LD complet**: `index.html` porta `WebSite`, `Organization` i el
+  `Dataset` del corpus; la fitxa hi afegeix `identifier` (INE), `sameAs` (portal
+  i web oficial) i un `Dataset` amb `inLanguage`, `spatialCoverage`,
+  `dateModified`, `keywords` i tres `distribution` (catàleg JSON, resum de text
+  i fitxa markdown).
+- **`_headers`**: tipus de contingut i CORS per a `llms.txt`, els resums per
+  municipi i el manifest; `Link` headers a les pàgines que no passen per
+  Function.
+- La pàgina `/agents` documenta totes les portes i com citar.
+
+Es verifica amb tests (metadades, `municipiMarkdown`, generació de `llms.txt`,
+robots i manifest), `npm run build`, `npm test`, `wrangler pages dev` i
+`curl` a cada URL nova. A la zona de Cloudflare (`municipia.cat`) es comprova
+que el bot management no bloqueja res: `fight_mode: false`, `ai_bots_protection:
+disabled`, `ai_training: disabled`, WAF apagat i `robots.txt` no gestionat per
+Cloudflare, o sigui que mana el nostre.

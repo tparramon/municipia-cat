@@ -1181,6 +1181,10 @@ for (const [ine, dadesMunicipi] of municipis) {
     amb_dades: sortida.resum.amb_dades,
     actualitzat: sortida.resum.actualitzat ?? sortida.revisat,
     revisat: sortida.revisat,
+    // Portal i web oficials: la fitxa en markdown i el JSON-LD els enllacen
+    // com a `sameAs` (decisio 75).
+    portal: portal.url ?? null,
+    web: municipiDirectori.web ?? null,
     cob: dimensions.cob,
     fres: dimensions.fres,
     lect: dimensions.lect,

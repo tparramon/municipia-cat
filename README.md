@@ -77,7 +77,6 @@ no es confongui amb el que diu la Generalitat.
 
 ```
 web/        Aplicació Vue 3 + Vite (directori públic, sense autenticació)
-mcp/        Servidor local en stdio, eina de desenvolupament (decisió 58)
 dades/      Directori de municipis i documents transcrits, versionats
 functions/  Cloudflare Pages Functions (proxy de PDF oficials, /text/)
 identitat/  Logotips, icones, imatge social i normes de marca
@@ -85,7 +84,7 @@ scripts/    Derivadors: índex web, text pla, cerca, estadístiques, identitat
 cataleg/    Catàleg de les 135 seccions del portal de transparència
 supabase/   Esquema de la base de dades (pla, encara no és dependència)
 docs/       Arquitectura, decisions, graf de portals i cua d'OCR
-tests/      Tests de dades, de text, de cerca i del servidor local
+tests/      Tests de dades, text, cerca, SEO i esquemes
 ```
 
 El motor d'adquisició (ingesta, OCR, cua de municipis, crawler del RPUC) no és
@@ -128,40 +127,17 @@ npm run deriva:metriques    # cerca + cerca:global (uns 20 min)
 d'una cau; `metriques.yml` fa els cinc passos sencers cada 6 hores i deixa la
 cau plena.
 
-## Servidor local per a desenvolupadors
+## Per a agents d'IA
 
-MunicipIA no és un servidor MCP: és un corpus obert pensat perquè el llegeixi
-una persona o un model de llenguatge (vegeu la decisió 58). La porta per a
-agents és el text pla de més avall. El que hi ha a `mcp/` és una eina de
-desenvolupament que llegeix `dades/` d'un clon local i exposa les mateixes
-consultes amb el protocol MCP; serveix per provar el corpus des d'un client
-d'agent mentre es prepara la fase 2 (un model de llenguatge al damunt).
+MunicipIA no és un servidor MCP ni un xat: és un corpus obert pensat perquè el
+llegeixi una persona o un model de llenguatge (decisions 58 i 74). La porta per
+a agents és el text pla de més avall. No hi ha cap connector ni eina local: el
+que cal és un `fetch` a les URLs públiques.
 
-```bash
-npm run mcp
-```
-
-Configuració per a un client que parli MCP:
-
-```json
-{
-  "mcpServers": {
-    "municipia": {
-      "command": "node",
-      "args": ["/ruta/a/municipia-cat/mcp/server.js"]
-    }
-  }
-}
-```
-
-Nou eines: `municipia_cercar`, `municipia_municipi`, `municipia_comarques`,
-`municipia_portal`, `municipia_documents`, `municipia_document`,
-`municipia_cerca_documents`, `municipia_taula` i `municipia_font`. El detall és
-a `mcp/README.md`.
-
-Si ets un agent i has de treballar amb aquest corpus, comença per `AGENTS.md`:
-hi ha l'ordre de les eines, què vol dir cada estat d'un document, com es cita la
-font i què és del portal i què és del registre de planejament.
+Si ets un agent i has de treballar amb aquest corpus, comença per `AGENTS.md` o
+per `https://municipia.cat/llms.txt`: hi ha l'ordre de lectura, què vol dir cada
+estat d'un document, com es cita la font i què és del portal i què és del
+registre de planejament.
 
 ## Text pla per a agents i cercadors
 
@@ -172,12 +148,27 @@ de producció (`https://municipia.cat`); per generar-los amb un altre domini,
 `SITE_URL=https://...`.
 
 - `https://municipia.cat/llms.txt` — mapa del corpus per a un agent.
+- `https://municipia.cat/.well-known/municipia.json` — manifest de descobriment:
+  endpoints, formats, llicència i com citar.
 - `https://municipia.cat/text/index.json` — municipis disponibles.
+- `https://municipia.cat/text/<ine>/llms.txt` — resum curt del municipi per a
+  un model: portal, compte de documents i els més recents.
 - `https://municipia.cat/text/<ine>/index.json` — catàleg del municipi:
   una entrada per document amb títol, data, tipus, URL oficial i camí del text.
 - `https://municipia.cat/text/<ine>/<id>.md` — el text, en markdown amb
   frontmatter de procedència. El serveix una Pages Function a partir dels `.md`
   versionats a `dades/`, amb la cache d'edge al davant.
+- `https://municipia.cat/municipi/<ine>.md` — la fitxa del municipi en markdown,
+  generada per la mateixa Function que l'HTML.
+- `https://municipia.cat/dades/<slug>/novetats.xml` — feed Atom de novetats del
+  municipi (i `/dades/comarques/<slug>.xml` per comarca).
+
+`robots.txt` obre el lloc a tots els cercadors i nomena un a un els rastrejadors
+i cercadors d'IA (GPTBot, OAI-SearchBot, ClaudeBot, Claude-SearchBot,
+PerplexityBot, Google-Extended, CCBot...). Les capçaleres `Link` de les pàgines
+i les etiquetes `rel="alternate"` de la fitxa apunten a les versions per a
+agents; el JSON-LD de cada municipi descriu el `GovernmentOrganization` i el seu
+`Dataset` amb `distribution`, llicència i cobertura.
 
 Cada fitxer enllaça el document oficial; aquí no s'allotja cap PDF. El text no
 es copia dins del desplegament: Cloudflare Pages admet 20.000 fitxers per

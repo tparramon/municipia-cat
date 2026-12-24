@@ -4,6 +4,7 @@
   "exclude": [
     "/text/*.json",
     "/text/*.bin",
+    "/text/*/llms.txt",
     "/municipi/*/seccio/*",
     "/municipi/*/document/*",
     "/municipi/*/plens"

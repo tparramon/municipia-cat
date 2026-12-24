@@ -44,3 +44,35 @@
 # ell el fitxer, i no comprimeix `application/octet-stream` (issue #60).
 /text/tothom/*.bin
   Content-Type: application/octet-stream
+
+# Descobriment per a cercadors i models de llenguatge (decisió 75).
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/.well-known/municipia.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+# El resum de cada municipi (/text/<ine>/llms.txt) és text pla, no markdown.
+/text/:ine/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+# Les pàgines HTML apunten a les capçaleres on és el mapa per a agents. La
+# fitxa del municipi ho fa la Function amb les adreces del seu INE.
+/
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json", </text/index.json>; rel="alternate"; type="application/json"
+
+/agents
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json", </text/index.json>; rel="alternate"; type="application/json"
+
+/dades
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json"
+
+/cerca
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json"
+
+/ordenances-fiscals
+  Link: </llms.txt>; rel="describedby"; type="text/plain; charset=utf-8", </.well-known/municipia.json>; rel="describedby"; type="application/json"

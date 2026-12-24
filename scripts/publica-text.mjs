@@ -3,10 +3,12 @@
 //
 // Sortida:
 //   web/public/text/<ine>/index.json   cataleg del municipi (una entrada per document)
+//   web/public/text/<ine>/llms.txt     resum del municipi per a models
 //   web/public/text/index.json         municipis disponibles
 //   web/public/llms.txt                resum per a agents (estil llms.txt)
+//   web/public/.well-known/municipia.json  descobriment d'endpoints i llicencia
 //   web/public/sitemap.xml             rutes publiques (web + text)
-//   web/public/robots.txt              obertura per a cercadors i agents
+//   web/public/robots.txt              obertura per a cercadors i agents (IA inclosa)
 //
 // Els `.md` no es copien: cada entrada del cataleg porta la `ruta` del fitxer a
 // `dades/`, i `/text/<ine>/<id>.md` el serveix la Pages Function de
@@ -273,11 +275,71 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
     await writeFile(resolve(carpeta, 'plens.json'), `${JSON.stringify(cos)}\n`, 'utf8')
   }
 
+  // Resum del municipi per a un model que hi arriba sol (AI SEO, decisio 75):
+  // `/text/<ine>/llms.txt`. Es curt a posta: les adreces de lectura i els
+  // documents recents, no el cataleg sencer (que ja es `index.json`).
+  const teNovetats = Boolean(
+    entrada.slug && existsSync(resolve(PUBLIC, 'dades', entrada.slug, 'novetats.xml'))
+  )
+  const recents = documents.slice(0, 20)
+  const llmsMunicipi = [
+    `# MunicipIA — ${entrada.nom}`,
+    '',
+    `> Text pla de la documentació pública de l'Ajuntament ${/^[aeiouàèéíòóú]/i.test(entrada.nom) ? `d'${entrada.nom}` : `de ${entrada.nom}`}` +
+      (entrada.comarca
+        ? ` (${entrada.comarca}${entrada.provincia ? `, ${entrada.provincia}` : ''})`
+        : '') +
+      ', en català i sense autenticació.',
+    '',
+    `- Municipi: ${entrada.nom} · INE ${entrada.ine}`,
+    ...(entrada.comarca
+      ? [
+          `- Comarca: ${entrada.comarca}` +
+            (entrada.provincia ? ` · Província: ${entrada.provincia}` : ''),
+        ]
+      : []),
+    `- Portal de transparència: ${entrada.portal}`,
+    ...(entrada.web ? [`- Web municipal: ${entrada.web}`] : []),
+    `- Documents amb text: ${documents.length}`,
+    ...(numSessions ? [`- Sessions de ple i govern: ${numSessions}`] : []),
+    `- Generat: ${AVUI}`,
+    '',
+    '## Com llegir-ho',
+    '',
+    `- Catàleg complet en JSON: ${SITE}/text/${entrada.ine}/index.json`,
+    `- Cada document, en markdown amb frontmatter YAML: ${SITE}/text/${entrada.ine}/<id>.md`,
+    `- Fitxa web: ${SITE}/municipi/${entrada.ine}`,
+    `- Fitxa en markdown: ${SITE}/municipi/${entrada.ine}.md`,
+    ...(numSessions ? [`- Plens i òrgans de govern: ${SITE}/text/${entrada.ine}/plens.json`] : []),
+    ...(teNovetats ? [`- Novetats (Atom): ${SITE}/dades/${entrada.slug}/novetats.xml`] : []),
+    `- Descobriment i llicència: ${SITE}/.well-known/municipia.json`,
+    `- Mapa de tot el corpus: ${SITE}/llms.txt`,
+    '',
+    ...(recents.length
+      ? [
+          '## Documents recents',
+          '',
+          ...recents.map(
+            (doc) =>
+              `- [${String(doc.titol ?? doc.id).replace(/[[\]]/g, '')}](${SITE}${encodeURI(doc.fitxer)})` +
+              (doc.data ? ` — ${doc.data}` : '') +
+              (doc.tipus ? ` · ${doc.tipus}` : '')
+          ),
+          '',
+        ]
+      : []),
+    'El text és una transcripció automàtica i pot contenir errors d\'OCR. La font',
+    'de veritat és el document oficial enllaçat a cada entrada.',
+    '',
+  ]
+  await writeFile(resolve(carpeta, 'llms.txt'), llmsMunicipi.join('\n'), 'utf8')
+
   catalegs.set(entrada.ine, documents)
 
   resumMunicipis.push({
     ine: entrada.ine,
     nom: entrada.nom,
+    slug: entrada.slug,
     comarca: entrada.comarca,
     provincia: entrada.provincia,
     documents: documents.length,
@@ -285,6 +347,8 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
     // no hi ha `plens.json` i la fitxa no en mostra l'enllac.
     sessions: numSessions,
     index: `/text/${entrada.ine}/index.json`,
+    llms: `/text/${entrada.ine}/llms.txt`,
+    ...(teNovetats ? { novetats: `/dades/${entrada.slug}/novetats.xml` } : {}),
     portal: entrada.portal,
   })
 
@@ -316,6 +380,10 @@ const linies = [
   '  motiu diu per què i on s\'ha buscat.',
   '- Cada document és markdown amb frontmatter YAML i es pot llegir directament:',
   '  `/text/<ine>/<id>.md`.',
+  '- Cada municipi té un resum curt per a models: `/text/<ine>/llms.txt`, amb el',
+  '  portal, el compte de documents i els més recents.',
+  '- La fitxa de cada municipi també és markdown: `/municipi/<ine>.md`.',
+  '- Els endpoints, els formats i la llicència: `/.well-known/municipia.json`.',
   '- Els documents originals són sempre al portal oficial del municipi; aquí no',
   '  se n\'allotja cap còpia binària.',
   '- Si una peticio automatica rep un 403 amb `error code: 1010`, es la',
@@ -340,10 +408,24 @@ const linies = [
       ` · portal: ${m.portal}`
   ),
   '',
+  '## Novetats',
+  '',
+  '- Feeds Atom per municipi: `/dades/<slug>/novetats.xml`, i per comarca:',
+  '  `/dades/comarques/<slug>.xml`.',
+  '- Novetats de tot Catalunya: `/dades/novetats-catalunya.json`.',
+  '- Cerca global: `/text/tothom/index.json` (índex de termes i porcions).',
+  '',
+  '## Com citar',
+  '',
+  '- MunicipIA (municipia.cat), text pla de la documentació dels ajuntaments de',
+  '  Catalunya. Dades sota CC-BY 4.0; cada document enllaça la seva font oficial,',
+  '  que és la que mana.',
+  '',
   '## Més',
   '',
   `- Web: ${SITE}/`,
   `- Ús per a agents d'IA: ${SITE}/agents`,
+  `- Descobriment d'endpoints i llicència: ${SITE}/.well-known/municipia.json`,
   `- Codi i dades: https://github.com/tparramon/municipia-cat`,
   '',
   'El text és una transcripció automàtica i pot contenir errors d\'OCR. La font',
@@ -408,11 +490,14 @@ const pagines = [
   entradaSitemap(`${SITE}/cerca`, AVUI),
   entradaSitemap(`${SITE}/agents`, AVUI),
   entradaSitemap(`${SITE}/ordenances-fiscals`, AVUI),
+  entradaSitemap(`${SITE}/llms.txt`, AVUI),
 ]
 for (const m of resumMunicipis) {
   const lastmod = lastmodDe.get(m.ine) ?? AVUI
   pagines.push(entradaSitemap(`${SITE}/municipi/${m.ine}`, lastmod))
   if (m.sessions > 0) pagines.push(entradaSitemap(`${SITE}/municipi/${m.ine}/plens`, lastmod))
+  // El resum per a models de cada municipi tambe es una porta d'entrada.
+  pagines.push(entradaSitemap(`${SITE}${m.llms}`, lastmod))
 }
 await writeFile(resolve(SITEMAPS, 'pagines.xml'), fitxerSitemap(pagines), 'utf8')
 sitemapsGenerats.push({ fitxer: 'sitemaps/pagines.xml', urls: pagines.length })
@@ -469,15 +554,104 @@ const indexSitemap = [
 ].join('\n')
 await writeFile(resolve(PUBLIC, 'sitemap-index.xml'), indexSitemap, 'utf8')
 await writeFile(resolve(PUBLIC, 'sitemap.xml'), indexSitemap, 'utf8')
+// Robots amb els rastrejadors i cercadors d'IA nomenats un a un (decisio 75):
+// ja cauen dins de `*`, pero explicitar-los fa clar que hi són benvinguts.
+const AGENTS_IA = [
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'Claude-SearchBot',
+  'Claude-User',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Perplexity-User',
+  'Google-Extended',
+  'Applebot-Extended',
+  'CCBot',
+  'meta-externalagent',
+  'Amazonbot',
+  'cohere-ai',
+  'MistralAI-User',
+  'DuckAssistBot',
+]
 const robots = [
   '# MunicipIA: text public, sense autenticació. Els agents hi són benvinguts.',
   'User-agent: *',
+  'Allow: /',
+  '',
+  '# Rastrejadors i cercadors d\'IA: el corpus és obert i es pot citar.',
+  ...AGENTS_IA.map((agent) => `User-agent: ${agent}`),
   'Allow: /',
   '',
   `Sitemap: ${SITE}/sitemap-index.xml`,
   '',
 ].join('\n')
 await writeFile(resolve(PUBLIC, 'robots.txt'), robots, 'utf8')
+
+// `.well-known/municipia.json`: el manifest de descobriment per a agents. Diu
+// on és cada cosa, amb quin format, quina llicència té i com es cita, sense
+// haver de llegir la web (que es una SPA).
+await mkdir(resolve(PUBLIC, '.well-known'), { recursive: true })
+const manifestAgents = {
+  nom: 'MunicipIA',
+  descripcio:
+    'Directori i cercador de la documentació dels ajuntaments de Catalunya en text pla: plens, pressupostos, ordenances i planejament urbanístic, amb l\'enllaç a la font oficial.',
+  url: SITE,
+  idioma: 'ca',
+  generat: AVUI,
+  autenticacio: null,
+  cors: '*',
+  contacte: 'https://github.com/tparramon/municipia-cat',
+  llicencia: {
+    dades: 'CC-BY-4.0',
+    url: 'https://creativecommons.org/licenses/by/4.0/',
+    nota: 'Els documents originals són dels ajuntaments i de la Generalitat; MunicipIA en publica el text extret i l\'enllaç a la font oficial.',
+  },
+  citacio: `MunicipIA (${SITE.replace(/^https?:\/\//, '')}), text pla de la documentació dels ajuntaments de Catalunya, CC-BY 4.0.`,
+  robots: {
+    url: `${SITE}/robots.txt`,
+    agents_benvinguts: true,
+    usuaris: ['*', ...AGENTS_IA],
+  },
+  corpus: {
+    municipis: resumMunicipis.length,
+    documents: totalDocuments,
+    fitxers_text: totalFitxers,
+  },
+  endpoints: {
+    llms: `${SITE}/llms.txt`,
+    index_municipis: `${SITE}/text/index.json`,
+    cataleg_municipi: `${SITE}/text/<ine>/index.json`,
+    resum_municipi: `${SITE}/text/<ine>/llms.txt`,
+    document: `${SITE}/text/<ine>/<id>.md`,
+    plens: `${SITE}/text/<ine>/plens.json`,
+    fitxa: `${SITE}/municipi/<ine>`,
+    fitxa_markdown: `${SITE}/municipi/<ine>.md`,
+    novetats_atom: `${SITE}/dades/<slug>/novetats.xml`,
+    novetats_catalunya: `${SITE}/dades/novetats-catalunya.json`,
+    cerca: `${SITE}/text/tothom/index.json`,
+    xifres: `${SITE}/dades/xifres.json`,
+    arbre: `${SITE}/dades/<slug>/arbre.json`,
+    estat: `${SITE}/dades/<slug>/estat.json`,
+    fonts: `${SITE}/dades/<slug>/fonts.json`,
+    sitemap: `${SITE}/sitemap-index.xml`,
+    guia: `${SITE}/agents`,
+  },
+  formats: {
+    json: 'application/json',
+    markdown: 'text/markdown; charset=utf-8',
+    text: 'text/plain; charset=utf-8',
+    atom: 'application/atom+xml',
+  },
+  actualitzacio:
+    'El corpus es regenera a cada ingesta; els catàlegs i aquest manifest porten el camp generat.',
+}
+await writeFile(
+  resolve(PUBLIC, '.well-known', 'municipia.json'),
+  `${JSON.stringify(manifestAgents, null, 2)}\n`,
+  'utf8'
+)
 
 // Una empremta del corpus, per saber si el desplegament ha canviat.
 const empremta = createHash('sha256')
