@@ -23,7 +23,7 @@
    2027
   ],
   "pagines": 0,
-  "publicacions": 6,
+  "publicacions": 7,
   "publicacions_text": 0,
   "amb_text": 0
  },
@@ -235,6 +235,40 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 207
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dd1021",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre preus públics (BOPG 246)",
+   "data": "2026-12-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246010978.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246010978.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246010978.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 7 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
     }
    }
   }

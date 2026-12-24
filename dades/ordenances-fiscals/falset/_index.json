@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/falset/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -501,25 +501,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20584314",
    "classificacio": {
     "codis": [
-     "IBI",
-     "IAE",
-     "IVTM"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ]
-    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -811,17 +798,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20584314",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
