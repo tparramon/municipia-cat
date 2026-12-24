@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/castelloli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 50,
-  "amb_text": 48,
+  "total": 53,
+  "amb_text": 49,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 3707,
-  "ocr": 9,
-  "pendents": 3
+  "errors": 4,
+  "pagines": 3709,
+  "ocr": 10,
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -977,6 +977,63 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/97770"
+  },
+  {
+   "id": "CF-2003-3d5ea4",
+   "titol": "Calendari i padrons fiscals per a l'any 2003",
+   "data": "2003-01-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf&24a8fca4f9dd6ec9efa2542db75efd1e2ddf5062afdad45f543e8f29ac4bb15e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2003_01_20030127_BOPB_20030127_029_030.pdf",
+   "fitxer": "documents/CF-2003-3d5ea4.md",
+   "pagines": 2,
+   "paraules": 2215,
+   "sha256": "84444c2c515a38c1",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/59616"
+  },
+  {
+   "id": "CF-2002-8f6678",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 310)",
+   "data": "2002-12-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf&5c5cbbeb075c8173fd6a889ec500c1c65199f7ae4b7cf1777374185435f1e692",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf&5c5cbbeb075c8173fd6a889ec500c1c65199f7ae4b7cf1777374185435f1e692 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf&5c5cbbeb0",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CF-2001-f1a3e1",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2001-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf&9e751046b889e73778fc398cf9c6ed2e67da4c95e8117cb1fbfe7f20ee9e3ecf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf&9e751046b889e73778fc398cf9c6ed2e67da4c95e8117cb1fbfe7f20ee9e3ecf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf&9e751046b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
