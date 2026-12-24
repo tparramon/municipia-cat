@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 29,
-  "amb_text": 5,
+  "total": 31,
+  "amb_text": 6,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 16,
-  "pagines": 32,
+  "errors": 17,
+  "pagines": 39,
   "ocr": 0,
-  "pendents": 6
+  "pendents": 4
  },
- "pendents": 6,
+ "pendents": 4,
  "documents": [
   {
    "id": "CP-2026-0b8aad",
@@ -578,6 +578,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/11682291"
+  },
+  {
+   "id": "CP-2021-ee9ba1",
+   "titol": "2 places d'Agent cívic per a l'estiu 2021 — Bases específiques. Convocatòria (BOPG 87)",
+   "data": "2021-05-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/87/20218703756.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/87/20218703756.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/87/20218703756.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2020-e885df",
+   "titol": "1 plaça d'Agent cívic per la temporada d'estiu",
+   "data": "2020-05-18",
+   "url": "http://www.canet-adri.cat/media/sites/28/Bases_contracte_agent_civic_2020.pdf",
+   "pdf": "http://www.canet-adri.cat/media/sites/28/Bases_contracte_agent_civic_2020.pdf",
+   "fitxer": "documents/CP-2020-e885df.md",
+   "pagines": 7,
+   "paraules": 2142,
+   "sha256": "2f6561ed0bfb8f1b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10145251"
   }
  ]
 }
