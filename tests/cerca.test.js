@@ -189,11 +189,26 @@ test('la cerca global troba documents de qualsevol municipi', senseGlobal, async
   const manifest = JSON.parse(readFileSync(GLOBAL, 'utf8'))
   // Sense xarxa: es fa servir el sistema de fitxers com si fos el servidor.
   const original = globalThis.fetch
-  globalThis.fetch = async (url) => {
+  globalThis.fetch = async (url, opcions = {}) => {
     const cami = new URL(String(url), 'http://local/')
     try {
-      const text = readFileSync(new URL(`../web/public${cami.pathname}`, import.meta.url), 'utf8')
-      return { ok: true, json: async () => JSON.parse(text) }
+      const bytes = readFileSync(new URL(`../web/public${cami.pathname}`, import.meta.url))
+      const rang = opcions.headers?.Range ?? opcions.headers?.range
+      if (rang) {
+        const m = /bytes=(\d+)-(\d+)/.exec(rang)
+        const tros = m ? bytes.subarray(Number(m[1]), Number(m[2]) + 1) : bytes
+        return {
+          ok: true,
+          status: 206,
+          arrayBuffer: async () =>
+            tros.buffer.slice(tros.byteOffset, tros.byteOffset + tros.byteLength),
+        }
+      }
+      return {
+        ok: true,
+        arrayBuffer: async () => bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength),
+        json: async () => JSON.parse(bytes.toString('utf8')),
+      }
     } catch {
       return { ok: false, json: async () => null }
     }
