@@ -365,6 +365,7 @@ const FORMATS = {
   doc: 'Word antic',
   rtf: 'RTF',
   odt: 'OpenDocument',
+  xlsx: 'Full de càlcul',
   html: 'Pàgina web',
 }
 const nomFormat = computed(() => FORMATS[doc.value?.format] ?? 'PDF')
@@ -389,6 +390,7 @@ const metode = computed(() => {
   if (m === 'docx') return 'text del Word'
   if (m === 'rtf') return 'text del RTF'
   if (m === 'odt') return 'text de l\'OpenDocument'
+  if (m === 'xlsx') return 'text del full de càlcul'
   return m
 })
 </script>
