@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 31,
-  "amb_text": 6,
+  "total": 33,
+  "amb_text": 7,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 17,
-  "pagines": 39,
+  "errors": 18,
+  "pagines": 52,
   "ocr": 0,
-  "pendents": 4
+  "pendents": 2
  },
- "pendents": 4,
+ "pendents": 2,
  "documents": [
   {
    "id": "CP-2026-0b8aad",
@@ -616,6 +616,44 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/10145251"
+  },
+  {
+   "id": "CP-2020-b9f0c3",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2020-02-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/28/2020280812.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/28/2020280812.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/28/2020280812.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2020-79e45c",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (DOGC 8060)",
+   "data": "2020-02-10",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=867578&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=867578&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2020-79e45c.md",
+   "pagines": 13,
+   "paraules": 6790,
+   "sha256": "6458e3e35dbf83c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9730761"
   }
  ]
 }

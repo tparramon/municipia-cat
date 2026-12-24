@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 14,
-  "amb_text": 5,
+  "total": 15,
+  "amb_text": 6,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 7,
+  "pagines": 8,
   "ocr": 0,
-  "pendents": 80
+  "pendents": 79
  },
- "pendents": 80,
+ "pendents": 79,
  "documents": [
   {
    "id": "CP-2026-c30464",
@@ -293,6 +293,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19376963"
+  },
+  {
+   "id": "CP-2025-80cc05",
+   "titol": "1 plaça d'Educador infantil de la Llar d'infants municipal — Modificació — Termini i apartat 6.1.2 (BOPL 104)",
+   "data": "2025-06-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/104/202510404453.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/104/202510404453.pdf",
+   "fitxer": "documents/CP-2025-80cc05.md",
+   "pagines": 1,
+   "paraules": 215,
+   "sha256": "5e1f7919a751675e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19377000"
   }
  ]
 }
