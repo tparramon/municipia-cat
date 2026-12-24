@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 17,
+  "total": 18,
   "amb_text": 6,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 62,
   "ocr": 0,
-  "pendents": 50
+  "pendents": 49
  },
- "pendents": 50,
+ "pendents": 49,
  "documents": [
   {
    "id": "CP-2026-9fc74c",
@@ -345,6 +345,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2024-a36e40",
+   "titol": "1 plaça d'Arquitecte municipal",
+   "data": "2024-11-14",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=532165&idens=829000000",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

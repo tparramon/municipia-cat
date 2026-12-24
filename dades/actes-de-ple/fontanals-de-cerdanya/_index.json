@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 100,
-  "amb_text": 77,
+  "total": 102,
+  "amb_text": 79,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 23,
   "errors": 0,
-  "pagines": 1621,
+  "pagines": 1639,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-216dd8",
@@ -1925,6 +1925,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 23,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-acce9b",
+   "titol": "Acta del Ple ordinària del 16 de desembre de 2010",
+   "data": "2010-12-16",
+   "url": "https://media.seu-e.cat/acteca/1706940003/2010/f3c742f0-af0e-452b-a8b0-fc11de30aca1/Acta%2012.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706940003/2010/f3c742f0-af0e-452b-a8b0-fc11de30aca1/Acta%2012.pdf",
+   "fitxer": "documents/AP-2010-acce9b.md",
+   "pagines": 12,
+   "paraules": 4264,
+   "sha256": "e12de77422b04909",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-4d2d65",
+   "titol": "Acta del Ple ordinària del 21 de setembre de 2010",
+   "data": "2010-09-21",
+   "url": "https://media.seu-e.cat/acteca/1706940003/2010/d69d53a3-3e05-468f-bdcd-65f7c55666c8/Acta%2009.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706940003/2010/d69d53a3-3e05-468f-bdcd-65f7c55666c8/Acta%2009.pdf",
+   "fitxer": "documents/AP-2010-4d2d65.md",
+   "pagines": 6,
+   "paraules": 1686,
+   "sha256": "510a9a224e08344b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   }
