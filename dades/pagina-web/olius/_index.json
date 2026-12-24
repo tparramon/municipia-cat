@@ -38,17 +38,17 @@
    }
   ]
  },
- "revisat": "2026-12-23",
+ "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
   "total": 176,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 176,
-  "documents_text": 170,
+  "documents_text": 176,
   "sense_text": 0,
-  "errors": 6,
-  "paraules": 108006,
+  "errors": 0,
+  "paraules": 111533,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
@@ -59,98 +59,24 @@
  },
  "documents": [
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a963ca",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--024893",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25151",
-   "titol": "OF 3 IMPOST DE VEHICLES DE TRACCIÓ MECÀNICA - IVTM",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-3-ivtm.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-3-ivtm.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 773,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "1c97465cedac091647a2f7383e4ca698f86386361b539d94238c4de0e4b793c0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a963ca.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-GUALS",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "10"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "5"
-     ],
-     "TX-CLAVEGUERAM": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "15"
-     ],
-     "TX-RASES": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "12"
-     ],
-     "TX-ESPORTS": [
-      "11"
-     ]
-    }
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fadc32",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "OF 2 IMPOST D'ACTIVITATS ECONÒMIQUES - IAE (modif. 21 d'octubre de 2019)",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-2-iae.pdf/view",
+   "titol": "OF 1 IMPOST DE BENS IMMOBLES - IBI (aprov. 21 d'octubre de 2019)",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-1-ibi.pdf/view",
    "data": "2019",
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-2-iae.pdf/view",
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-1-ibi.pdf/view",
    "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 783,
    "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "2c47fe1c100e4cf3c7736d76c4aaa190be82ada98bcbe4c3f3d2a7fad510c361",
+   "sha256": "41e33127280f3c09f8c0a0093f14a3ac0c820f27c7932e501fcf36bd38137629",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fadc32.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--024893.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -167,7 +93,7 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -208,24 +134,24 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--024893",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fadc32",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25151",
-   "titol": "OF 1 IMPOST DE BENS IMMOBLES - IBI (aprov. 21 d'octubre de 2019)",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-1-ibi.pdf/view",
+   "titol": "OF 2 IMPOST D'ACTIVITATS ECONÒMIQUES - IAE (modif. 21 d'octubre de 2019)",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-2-iae.pdf/view",
    "data": "2019",
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-1-ibi.pdf/view",
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-2-iae.pdf/view",
    "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 783,
    "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "41e33127280f3c09f8c0a0093f14a3ac0c820f27c7932e501fcf36bd38137629",
+   "sha256": "2c47fe1c100e4cf3c7736d76c4aaa190be82ada98bcbe4c3f3d2a7fad510c361",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--024893.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fadc32.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -242,7 +168,7 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -316,7 +242,7 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -350,6 +276,231 @@
       "11"
      ]
     }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f65e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "OF 5 TAXA SERVEI GESTIO DE RESIDUS MUNICIPALS DEF MODIF 2024",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-5-taxa-servei-gestio-residus-municipals-def.pdf/view",
+   "data": "2024",
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-5-taxa-servei-gestio-residus-municipals-def.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 782,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "68a2aea7c3aa9440298e44f85b8311c61ec4e37faebb9609cb369b5fa0adb232",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f65e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-GUALS",
+     "TX-RASES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "10"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-RASES": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "OF 5 TAXA SERVEI GESTIO DE RESIDUS MUNICIPALS DEF MODIF 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a963ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "OF 3 IMPOST DE VEHICLES DE TRACCIÓ MECÀNICA - IVTM",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-3-ivtm.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-3-ivtm.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 773,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "1c97465cedac091647a2f7383e4ca698f86386361b539d94238c4de0e4b793c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a963ca.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-GUALS",
+     "TX-RASES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "10"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-RASES": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d9f02",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "OF 7 TAXA OBERTURA, SONDATGES I RASES A LA VIA PÚBLICA",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-7-taxa-obert-sondatges-o-rases-via-publ.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-7-taxa-obert-sondatges-o-rases-via-publ.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 786,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ad8d314be5ce457658d70a7c6848ff6d4ed3d1aa04a03befefc1854383fabe63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d9f02.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-GUALS",
+     "TX-RASES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "10"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-RASES": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "detall": "OF 7 TAXA OBERTURA, SONDATGES I RASES A LA VIA PÚBLICA"
    }
   },
   {
@@ -428,81 +579,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d9f02",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "OF 7 TAXA OBERTURA, SONDATGES I RASES A LA VIA PÚBLICA",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-7-taxa-obert-sondatges-o-rases-via-publ.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-7-taxa-obert-sondatges-o-rases-via-publ.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 786,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "ad8d314be5ce457658d70a7c6848ff6d4ed3d1aa04a03befefc1854383fabe63",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d9f02.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-GUALS",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "10"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "5"
-     ],
-     "TX-CLAVEGUERAM": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "15"
-     ],
-     "TX-RASES": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "12"
-     ],
-     "TX-ESPORTS": [
-      "11"
-     ]
-    },
-    "detall": "OF 7 TAXA OBERTURA, SONDATGES I RASES A LA VIA PÚBLICA"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bf911",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -578,6 +654,80 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--670980",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "OF 10 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES - ICIO",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-10-icio.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-10-icio.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 780,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "acf7ccf10a1a7b76b9c11c582717898a55ffda667bfda963f5d09fa84b84406b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--670980.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-GUALS",
+     "TX-RASES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "10"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-RASES": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "11"
+     ]
+    }
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ea438",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -612,7 +762,7 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -653,80 +803,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--670980",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "OF 10 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES - ICIO",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-10-icio.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-10-icio.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 780,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "acf7ccf10a1a7b76b9c11c582717898a55ffda667bfda963f5d09fa84b84406b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--670980.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-GUALS",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "10"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "5"
-     ],
-     "TX-CLAVEGUERAM": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "15"
-     ],
-     "TX-RASES": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "12"
-     ],
-     "TX-ESPORTS": [
-      "11"
-     ]
-    }
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c5ba2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -761,7 +837,7 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -800,82 +876,6 @@
     },
     "exercici": 2026,
     "detall": "OF 11 TAXA PISCINES TEXT MODIF JULIOL 2026"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b6be3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "OF 12 TAXA LLAR D'INFANTS DEF MODIF 2022",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-12-taxa-llar-infants-def.pdf/view",
-   "data": "2022",
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-12-taxa-llar-infants-def.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 778,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "f6b8976d002a093591ffc03a65f028110266194847fed5df98570c50796c1c5e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b6be3.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-GUALS",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "10"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "5"
-     ],
-     "TX-CLAVEGUERAM": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "15"
-     ],
-     "TX-RASES": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "12"
-     ],
-     "TX-ESPORTS": [
-      "11"
-     ]
-    },
-    "exercici": 2022,
-    "detall": "OF 12 TAXA LLAR D'INFANTS DEF MODIF 2022"
    }
   },
   {
@@ -955,24 +955,24 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f65e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b6be3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25151",
-   "titol": "OF 5 TAXA SERVEI GESTIO DE RESIDUS MUNICIPALS DEF MODIF 2024",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-5-taxa-servei-gestio-residus-municipals-def.pdf/view",
-   "data": "2024",
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-5-taxa-servei-gestio-residus-municipals-def.pdf/view",
+   "titol": "OF 12 TAXA LLAR D'INFANTS DEF MODIF 2022",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-12-taxa-llar-infants-def.pdf/view",
+   "data": "2022",
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-12-taxa-llar-infants-def.pdf/view",
    "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 782,
+   "paraules": 778,
    "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "68a2aea7c3aa9440298e44f85b8311c61ec4e37faebb9609cb369b5fa0adb232",
+   "sha256": "f6b8976d002a093591ffc03a65f028110266194847fed5df98570c50796c1c5e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f65e.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b6be3.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -989,7 +989,7 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -1026,29 +1026,29 @@
       "11"
      ]
     },
-    "exercici": 2024,
-    "detall": "OF 5 TAXA SERVEI GESTIO DE RESIDUS MUNICIPALS DEF MODIF 2024"
+    "exercici": 2022,
+    "detall": "OF 12 TAXA LLAR D'INFANTS DEF MODIF 2022"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--131528",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8426a1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25151",
-   "titol": "OF 15 TAXA GUALS",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-15-taxa-guals.pdf/view",
+   "titol": "OF 14 TAXA ÚS INSTAL. I EQUIP. MUNICIPALS DEF",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-14-taxa-us-instal-i-equip-municipals-def.pdf/view",
    "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-15-taxa-guals.pdf/view",
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-14-taxa-us-instal-i-equip-municipals-def.pdf/view",
    "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 764,
+   "paraules": 779,
    "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "825ce093c265e6d88c0ebc54b8908430fdc27c962f0c9ed736ac3856e404f178",
+   "sha256": "89d1b9dab8226cb972b98439db084f1f2ac0fd896e1dd2b3d4dd6a8583007bf0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--131528.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8426a1.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -1063,9 +1063,9 @@
      "TX-ESCOLA-BRESSOL",
      "TX-ESPORTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -1102,7 +1102,7 @@
       "11"
      ]
     },
-    "detall": "OF 15 TAXA GUALS"
+    "detall": "OF 14 TAXA ÚS INSTAL. I EQUIP. MUNICIPALS DEF"
    }
   },
   {
@@ -1181,6 +1181,81 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--131528",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "OF 15 TAXA GUALS",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-15-taxa-guals.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-15-taxa-guals.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 764,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "825ce093c265e6d88c0ebc54b8908430fdc27c962f0c9ed736ac3856e404f178",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--131528.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-GUALS",
+     "TX-RASES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "10"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "15"
+     ],
+     "TX-RASES": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "11"
+     ]
+    },
+    "detall": "OF 15 TAXA GUALS"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31cf0a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1216,7 +1291,7 @@
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -1261,34 +1336,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39b310",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "PLA DE MESURES ANTIFRAU",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/plan-de-medidas-antifraude.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/plan-de-medidas-antifraude.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 552,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "e0a5368b3a6d364fcfad737b71192cfc32def966ac32f3dafcfa26846cf9be97",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39b310.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "resum",
-    "detall": "PLA DE MESURES ANTIFRAU"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccf36a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1311,30 +1358,38 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "resum",
     "detall": "II PLA INTERN D'IGUALTAT D'OPORTUNITATS ENTRE DONES I HOMES"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9016c8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39b310",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25151",
-   "titol": "ORD CONVIVÈNCIA I ÚS VIA PÚBLICA MODIF 2025",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-convivencia-i-us-via-publ.pdf/view",
-   "data": "2025",
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-convivencia-i-us-via-publ.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
+   "titol": "PLA DE MESURES ANTIFRAU",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/plan-de-medidas-antifraude.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/plan-de-medidas-antifraude.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 681,
-   "pagines": 7,
+   "paraules": 552,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "e3f865578b982556abbb5c83a4df161431704fa631956c5037f7080e16bc5b81",
+   "sha256": "e0a5368b3a6d364fcfad737b71192cfc32def966ac32f3dafcfa26846cf9be97",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9016c8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39b310.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "detall": "PLA DE MESURES ANTIFRAU"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1ba782",
@@ -1357,6 +1412,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1ba782.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9016c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "ORD CONVIVÈNCIA I ÚS VIA PÚBLICA MODIF 2025",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-convivencia-i-us-via-publ.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-convivencia-i-us-via-publ.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 681,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e3f865578b982556abbb5c83a4df161431704fa631956c5037f7080e16bc5b81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9016c8.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e9b67e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1375,26 +1450,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e9b67e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b305c9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25151",
-   "titol": "ORD REG SUBVENCIONS NOMIN I EXCEP",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reg-subv-nomin-i-excep.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reg-subv-nomin-i-excep.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 673,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "5d741be411af7a832309c45f47f55d29c6fcedc6d909aebbde43de65acd5ff14",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b305c9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--059f3f",
@@ -1417,6 +1472,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--059f3f.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b305c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "ORD REG SUBVENCIONS NOMIN I EXCEP",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reg-subv-nomin-i-excep.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reg-subv-nomin-i-excep.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 673,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "5d741be411af7a832309c45f47f55d29c6fcedc6d909aebbde43de65acd5ff14",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b305c9.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1b3ce5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1435,81 +1510,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1b3ce5.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8426a1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "OF 14 TAXA ÚS INSTAL. I EQUIP. MUNICIPALS DEF",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-14-taxa-us-instal-i-equip-municipals-def.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2/of-14-taxa-us-instal-i-equip-municipals-def.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals-2",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 779,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "89d1b9dab8226cb972b98439db084f1f2ac0fd896e1dd2b3d4dd6a8583007bf0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8426a1.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-GUALS",
-     "TX-RASES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "10"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "5"
-     ],
-     "TX-CLAVEGUERAM": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "15"
-     ],
-     "TX-RASES": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "12"
-     ],
-     "TX-ESPORTS": [
-      "11"
-     ]
-    },
-    "detall": "OF 14 TAXA ÚS INSTAL. I EQUIP. MUNICIPALS DEF"
-   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5ba71",
@@ -1532,6 +1532,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5ba71.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8ebb4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "ORD REGULADORA EN EMBASSAMENT SANT PONÇ",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ordenanca-reguladora-en-embassament-sant-ponc.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ordenanca-reguladora-en-embassament-sant-ponc.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 675,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "fac4cbe7b6ae3d8400567337ac9ac142a21de5cd5dfd76a0dc63d89fd2c2c3d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8ebb4.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a154e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1550,26 +1570,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a154e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a58f19",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25151",
-   "titol": "ORD REGULADORA DE LA TINENÇA D'ANIMALS DE COMPANYIA - DESEMBRE 2025",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reguladora-tinenca-danimals-compayia-desembre-2025.pdf/view",
-   "data": "2025",
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reguladora-tinenca-danimals-compayia-desembre-2025.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 683,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "fd9385443a79b1075465a000f87f7b8e3aa4c3e2e4e512630367c426c7ae8abb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a58f19.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--755ae7",
@@ -1592,24 +1592,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--755ae7.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5a47ad",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a58f19",
    "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25151",
-   "titol": "20260430_Cartografia_Olius_compressed_DILIG",
-   "url": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/20260430_cartografia_olius_compressed_dilig.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/20260430_cartografia_olius_compressed_dilig.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius",
+   "titol": "ORD REGULADORA DE LA TINENÇA D'ANIMALS DE COMPANYIA - DESEMBRE 2025",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reguladora-tinenca-danimals-compayia-desembre-2025.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ord-reguladora-tinenca-danimals-compayia-desembre-2025.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 574,
-   "pagines": 6,
+   "paraules": 683,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "63fbce6a7be4656fbd624dd7fef9d81d9f0430c5bde83d564fe9dbd47875e881",
+   "sha256": "fd9385443a79b1075465a000f87f7b8e3aa4c3e2e4e512630367c426c7ae8abb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5a47ad.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a58f19.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8d0dfc",
@@ -1632,24 +1632,24 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8d0dfc.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--a6ffb5",
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5a47ad",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
    "ine": "25151",
-   "titol": "Inventari Olius_dilig",
-   "url": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/inventari-olius_dilig.pdf/view",
+   "titol": "20260430_Cartografia_Olius_compressed_DILIG",
+   "url": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/20260430_cartografia_olius_compressed_dilig.pdf/view",
    "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/inventari-olius_dilig.pdf/view",
+   "pdf": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/20260430_cartografia_olius_compressed_dilig.pdf/view",
    "dins_de": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 585,
+   "paraules": 574,
    "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "15d3e369434c01a875443771f9c8daca3e564e4ea34ed220674b20e69d947810",
+   "sha256": "63fbce6a7be4656fbd624dd7fef9d81d9f0430c5bde83d564fe9dbd47875e881",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--a6ffb5.md"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5a47ad.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--518ca4",
@@ -1672,6 +1672,26 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--518ca4.md"
   },
   {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--a6ffb5",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "25151",
+   "titol": "Inventari Olius_dilig",
+   "url": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/inventari-olius_dilig.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius/inventari-olius_dilig.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/accio-climatica/inventari-de-camins-rurals-i-camins-i-pistes-forestals-dolius",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 585,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "15d3e369434c01a875443771f9c8daca3e564e4ea34ed220674b20e69d947810",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--a6ffb5.md"
+  },
+  {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--2d4e99",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
@@ -1690,26 +1710,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--2d4e99.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cb97ef",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "PEU DOCUMENT COMPRENSIU_Olius",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/peu-document-compresiu_olius.pdf/view",
-   "data": "2025",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/peu-document-compresiu_olius.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 789,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "a2a41b874601a19d49a3ee2c5ae8ac094a7ea6ee8b98ee34792604874d8dcc56",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cb97ef.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d2bd5e",
@@ -1732,6 +1732,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d2bd5e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cb97ef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "PEU DOCUMENT COMPRENSIU_Olius",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/peu-document-compresiu_olius.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/peu-document-compresiu_olius.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 789,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "a2a41b874601a19d49a3ee2c5ae8ac094a7ea6ee8b98ee34792604874d8dcc56",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cb97ef.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--873e34",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1750,26 +1770,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--873e34.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c061f2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "20250307_EDICTE APROV DEFINITIVA PEU USOS I ORD EQ",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/20250307_edicte-aprov-definitiva-peu-usos-i-ord-eq.pdf/view",
-   "data": "2025",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/20250307_edicte-aprov-definitiva-peu-usos-i-ord-eq.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 804,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "4b5774f85f528f0546e7bd16953be97f18c36a61bfdf67ef652a4387f9372073",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c061f2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--530018",
@@ -1792,6 +1792,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--530018.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c061f2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "20250307_EDICTE APROV DEFINITIVA PEU USOS I ORD EQ",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/20250307_edicte-aprov-definitiva-peu-usos-i-ord-eq.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025/20250307_edicte-aprov-definitiva-peu-usos-i-ord-eq.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/pla-especial-urbanistica-dusos-i-ordenacio-dequipaments-aprovacio-definitiva-febrer-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 804,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "4b5774f85f528f0546e7bd16953be97f18c36a61bfdf67ef652a4387f9372073",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c061f2.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4af121",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1810,26 +1830,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4af121.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4e17f3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "PROJECTE_LA MASIA - Modificacio puntual catàleg (2)_dilig",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-cataleg-de-masies-i-cases-rurals-fitxa-b-10-masia-aprovacio-provisional-marc-2025/projecte_la-masia-modificacio-puntual-cata-leg-2-_dilig.pdf/view",
-   "data": "2025",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-cataleg-de-masies-i-cases-rurals-fitxa-b-10-masia-aprovacio-provisional-marc-2025/projecte_la-masia-modificacio-puntual-cata-leg-2-_dilig.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-cataleg-de-masies-i-cases-rurals-fitxa-b-10-masia-aprovacio-provisional-marc-2025",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 792,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "29354d859bee1a244cf27c3e64cc4ea05df1e7d4c5234552e431befed24881e2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4e17f3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e916cf",
@@ -1852,6 +1852,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e916cf.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4e17f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "PROJECTE_LA MASIA - Modificacio puntual catàleg (2)_dilig",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-cataleg-de-masies-i-cases-rurals-fitxa-b-10-masia-aprovacio-provisional-marc-2025/projecte_la-masia-modificacio-puntual-cata-leg-2-_dilig.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-cataleg-de-masies-i-cases-rurals-fitxa-b-10-masia-aprovacio-provisional-marc-2025/projecte_la-masia-modificacio-puntual-cata-leg-2-_dilig.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-cataleg-de-masies-i-cases-rurals-fitxa-b-10-masia-aprovacio-provisional-marc-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 792,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "29354d859bee1a244cf27c3e64cc4ea05df1e7d4c5234552e431befed24881e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4e17f3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ef016a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1870,26 +1890,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ef016a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--610140",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "9_O.2._Ordenació_del_sòl_no_urbanitzable",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/9_o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
-   "data": "2025",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/9_o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 803,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "e19ff8e6d38c3016c3963d5f30efb688d20171b1164809c1b382bd88c000aa97",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--610140.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d8013b",
@@ -1912,6 +1912,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d8013b.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--610140",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "9_O.2._Ordenació_del_sòl_no_urbanitzable",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/9_o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/9_o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 803,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e19ff8e6d38c3016c3963d5f30efb688d20171b1164809c1b382bd88c000aa97",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--610140.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--403686",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1930,26 +1950,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--403686.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--613dc0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "20250520_Uns altres_Memòria_Memòria modificació puntual v1",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/20250520_uns-altres_memoria_memoria-modificacio-puntual-v1.pdf/view",
-   "data": "2025",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/20250520_uns-altres_memoria_memoria-modificacio-puntual-v1.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 813,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "b122865b6f116ff629ddb450e4b8adbde3b22e355a9c4dedf35351358b9d14d7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--613dc0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9e34a4",
@@ -1972,6 +1972,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9e34a4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--613dc0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "20250520_Uns altres_Memòria_Memòria modificació puntual v1",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/20250520_uns-altres_memoria_memoria-modificacio-puntual-v1.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025/20250520_uns-altres_memoria_memoria-modificacio-puntual-v1.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-inicial-maig-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 813,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "b122865b6f116ff629ddb450e4b8adbde3b22e355a9c4dedf35351358b9d14d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--613dc0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2de9da",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1990,26 +2010,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2de9da.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f974c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "20250528_Uns altres_EDICTE APROV INICIAL PROJ OBRES CUNETES CAL TEIXIDOR",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-les-obres-de-formacio-de-noves-cunetes-de-formigo-al-cami-de-serrols-cal-teixidor/20250528_uns-altres_edicte-aprov-inicial-proj-obres-cunetes-cal-teixidor.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-les-obres-de-formacio-de-noves-cunetes-de-formigo-al-cami-de-serrols-cal-teixidor/20250528_uns-altres_edicte-aprov-inicial-proj-obres-cunetes-cal-teixidor.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-les-obres-de-formacio-de-noves-cunetes-de-formigo-al-cami-de-serrols-cal-teixidor",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 809,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "e3c0cd072e42f9187b1b1122ac9361eb514ae7be987a8bae417f565e289f9ac5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f974c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--069a8a",
@@ -2032,6 +2032,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--069a8a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f974c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "20250528_Uns altres_EDICTE APROV INICIAL PROJ OBRES CUNETES CAL TEIXIDOR",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-les-obres-de-formacio-de-noves-cunetes-de-formigo-al-cami-de-serrols-cal-teixidor/20250528_uns-altres_edicte-aprov-inicial-proj-obres-cunetes-cal-teixidor.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-les-obres-de-formacio-de-noves-cunetes-de-formigo-al-cami-de-serrols-cal-teixidor/20250528_uns-altres_edicte-aprov-inicial-proj-obres-cunetes-cal-teixidor.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-les-obres-de-formacio-de-noves-cunetes-de-formigo-al-cami-de-serrols-cal-teixidor",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 809,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e3c0cd072e42f9187b1b1122ac9361eb514ae7be987a8bae417f565e289f9ac5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f974c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4d7445",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2050,26 +2070,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4d7445.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--14918d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "Memòria_MP_EERR_Aprov_provisional",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/i-memoria-modificacio-puntual-v4_mp_eerr_olius_dilig_sd.pdf/view",
-   "data": "2026",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/i-memoria-modificacio-puntual-v4_mp_eerr_olius_dilig_sd.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 777,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "e44f0ef724ce1b2fe281e5c531c73c384634479a1425d10f21fa02d49b8fdbc9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--14918d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ef69e6",
@@ -2092,6 +2092,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ef69e6.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--14918d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "Memòria_MP_EERR_Aprov_provisional",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/i-memoria-modificacio-puntual-v4_mp_eerr_olius_dilig_sd.pdf/view",
+   "data": "2026",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/i-memoria-modificacio-puntual-v4_mp_eerr_olius_dilig_sd.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 777,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e44f0ef724ce1b2fe281e5c531c73c384634479a1425d10f21fa02d49b8fdbc9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--14918d.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1711c7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2110,26 +2130,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1711c7.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f771f2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "DOC_COMPRENSIU_MP_EERR_Aprov_Provisional",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/iv-document-comprensiu-v4_mp_eerr_olius_dilig_sd.pdf/view",
-   "data": "2026",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/iv-document-comprensiu-v4_mp_eerr_olius_dilig_sd.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 776,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "32bf0d320d35c31c03f7eaa36505f1e4c18f4fa4594c6093a0c460c8ef8161e9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f771f2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8615c4",
@@ -2152,6 +2152,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8615c4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f771f2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "DOC_COMPRENSIU_MP_EERR_Aprov_Provisional",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/iv-document-comprensiu-v4_mp_eerr_olius_dilig_sd.pdf/view",
+   "data": "2026",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026/iv-document-comprensiu-v4_mp_eerr_olius_dilig_sd.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-regulacio-energies-renovables-en-snu-aprovacio-provisional-abril-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 776,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "32bf0d320d35c31c03f7eaa36505f1e4c18f4fa4594c6093a0c460c8ef8161e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f771f2.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d77072",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2170,6 +2190,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d77072.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f03832",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "MpPOUM_A_NNUU_B_SSTT_sign_dilig",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_condiciona-edificacio-b_sstt-en-su-aprovacio-inicial-agost-2026/mppoum_a_nnuu_b_sstt_sign_dilig.pdf/view",
+   "data": "2026",
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_condiciona-edificacio-b_sstt-en-su-aprovacio-inicial-agost-2026/mppoum_a_nnuu_b_sstt_sign_dilig.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_condiciona-edificacio-b_sstt-en-su-aprovacio-inicial-agost-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 785,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "41c023dc61aad90c8fd2e01dc3a5cccdbbc1619b6b53369c32047c02ce25ac13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f03832.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6ab551",
@@ -2192,26 +2232,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6ab551.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8ebb4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25151",
-   "titol": "ORD REGULADORA EN EMBASSAMENT SANT PONÇ",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ordenanca-reguladora-en-embassament-sant-ponc.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments/ordenanca-reguladora-en-embassament-sant-ponc.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/ordenances-reguladores-i-reblaments",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 675,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "fac4cbe7b6ae3d8400567337ac9ac142a21de5cd5dfd76a0dc63d89fd2c2c3d2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8ebb4.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e9fa59",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2230,26 +2250,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e9fa59.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2e87c6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "PROJECTE DE CONSTRUCCIÓ DE COBERT PER A CONTENIDORS",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-cobert-per-a-contenidors/20260804_pbe_contenidors_olius_sg-_anonimitzat_dilig.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-cobert-per-a-contenidors/20260804_pbe_contenidors_olius_sg-_anonimitzat_dilig.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-cobert-per-a-contenidors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 770,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "471ed64f6c659877038b7ab8bb455c18c7cb2c876b4291ade69cbf5f299a55d7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2e87c6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3141cd",
@@ -2272,6 +2272,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3141cd.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2e87c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "PROJECTE DE CONSTRUCCIÓ DE COBERT PER A CONTENIDORS",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-cobert-per-a-contenidors/20260804_pbe_contenidors_olius_sg-_anonimitzat_dilig.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-cobert-per-a-contenidors/20260804_pbe_contenidors_olius_sg-_anonimitzat_dilig.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-cobert-per-a-contenidors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 770,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "471ed64f6c659877038b7ab8bb455c18c7cb2c876b4291ade69cbf5f299a55d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2e87c6.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d98a8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2290,26 +2310,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d98a8.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--780d19",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "PROJECTE DE CONSTRUCCIÓ DE 12 PISTES DE BITLLES CATALANES AL PI DE SANT JUST",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-12-pistes-de-bitlles-catalanes-al-pi-de-sant-just/pb_bitlles_12_pistes_olius_copia_autentica_diligpdf.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-12-pistes-de-bitlles-catalanes-al-pi-de-sant-just/pb_bitlles_12_pistes_olius_copia_autentica_diligpdf.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-12-pistes-de-bitlles-catalanes-al-pi-de-sant-just",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 791,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "f1679df144c0c09e2416a8f7ec5d60d18253a87f1368aaa1913cefb2c4d8d444",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--780d19.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--675ac6",
@@ -2332,6 +2332,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--675ac6.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--780d19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25151",
+   "titol": "PROJECTE DE CONSTRUCCIÓ DE 12 PISTES DE BITLLES CATALANES AL PI DE SANT JUST",
+   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-12-pistes-de-bitlles-catalanes-al-pi-de-sant-just/pb_bitlles_12_pistes_olius_copia_autentica_diligpdf.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-12-pistes-de-bitlles-catalanes-al-pi-de-sant-just/pb_bitlles_12_pistes_olius_copia_autentica_diligpdf.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/projecte-de-construccio-de-12-pistes-de-bitlles-catalanes-al-pi-de-sant-just",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 791,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f1679df144c0c09e2416a8f7ec5d60d18253a87f1368aaa1913cefb2c4d8d444",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--780d19.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--96d1d1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2350,26 +2370,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--96d1d1.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e469ca",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25151",
-   "titol": "Mapa",
-   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/mapa-capacitat-acustica-dolius/mca-olius.pdf/view",
-   "data": null,
-   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/mapa-capacitat-acustica-dolius/mca-olius.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/mapa-capacitat-acustica-dolius",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 563,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "0ac845f5eaee17ce1dcc572dd1fc994639c5090d1cd2116e63939ab4aa262d3e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e469ca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--049b73",
@@ -2394,10 +2394,30 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e469ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25151",
+   "titol": "Mapa",
+   "url": "https://www.olius.cat/ajuntament/reglaments-i-normatives/mapa-capacitat-acustica-dolius/mca-olius.pdf/view",
+   "data": null,
+   "pdf": "https://www.olius.cat/ajuntament/reglaments-i-normatives/mapa-capacitat-acustica-dolius/mca-olius.pdf/view",
+   "dins_de": "https://www.olius.cat/ajuntament/reglaments-i-normatives/mapa-capacitat-acustica-dolius",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 563,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0ac845f5eaee17ce1dcc572dd1fc994639c5090d1cd2116e63939ab4aa262d3e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e469ca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59e4c2",
@@ -2422,31 +2442,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9af70d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/declaracio_responsable_punt_recarrega_olius.docx/view",
-   "data": "2026-09-15",
-   "pdf": null,
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/declaracio_responsable_punt_recarrega_olius.docx/view (https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/declaracio_responsable_punt_recarrega_olius.docx/view: File is not a zip file)",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2474,7 +2470,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2502,7 +2498,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2550,7 +2546,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2578,7 +2574,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2606,7 +2602,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2634,7 +2630,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2647,18 +2643,22 @@
    "titol": "View",
    "url": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/7-sol-licitud-canvi-de-titularitat-llicencia-dobres.docx/view",
    "data": "2026-01-12",
-   "pdf": null,
+   "pdf": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/7-sol-licitud-canvi-de-titularitat-llicencia-dobres.docx",
    "dins_de": "sitemap",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/7-sol-licitud-canvi-de-titularitat-llicencia-dobres.docx/view (https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/7-sol-licitud-canvi-de-titularitat-llicencia-dobres.docx/view: File is not a zip file)",
+   "paraules": 304,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "0cebdcab28c568c9d9717cebe86115fff864a9f5d864717086748976b9de6af1",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9f998.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2686,7 +2686,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2714,7 +2714,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2742,7 +2742,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2770,7 +2770,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2783,18 +2783,22 @@
    "titol": "View",
    "url": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-declaracio-responsable-de-gestio-de-residus.docx/view",
    "data": "2025-10-14",
-   "pdf": null,
+   "pdf": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-declaracio-responsable-de-gestio-de-residus.docx",
    "dins_de": "sitemap",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-declaracio-responsable-de-gestio-de-residus.docx/view (https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-declaracio-responsable-de-gestio-de-residus.docx/view: File is not a zip file)",
+   "paraules": 64,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "c4ee0afab667463fb1125f1f7d347a2277645624ed654540884193c2f1bf97b9",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--652578.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2822,7 +2826,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2850,7 +2854,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2878,7 +2882,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2891,18 +2895,22 @@
    "titol": "View",
    "url": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-document-dacceptacio-de-residus-de-la-construccio-i-o-demolicio.docx/view",
    "data": "2025-10-14",
-   "pdf": null,
+   "pdf": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-document-dacceptacio-de-residus-de-la-construccio-i-o-demolicio.docx",
    "dins_de": "sitemap",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-document-dacceptacio-de-residus-de-la-construccio-i-o-demolicio.docx/view (https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/6-document-dacceptacio-de-residus-de-la-construccio-i-o-demolicio.docx/view: File is not a zip file)",
+   "paraules": 266,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "c2ef02df94f6701e65872589ab44e8c3ebf1420dcc6deb56f113e0ea2b9d077d",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21e343.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2915,18 +2923,22 @@
    "titol": "View",
    "url": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/comunic-previa_llic-obres-per-omplir.docx/view",
    "data": "2025-10-14",
-   "pdf": null,
+   "pdf": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/comunic-previa_llic-obres-per-omplir.docx",
    "dins_de": "sitemap",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/comunic-previa_llic-obres-per-omplir.docx/view (https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/comunic-previa_llic-obres-per-omplir.docx/view: File is not a zip file)",
+   "paraules": 1702,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "e0d40a24c4b0ae802433e00b4a0b6f01a8d0c9d885210c56a9e7a9848b240985",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1fd52.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2954,7 +2966,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -2982,7 +2994,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3010,7 +3022,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3038,7 +3050,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3066,7 +3078,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3094,7 +3106,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3122,7 +3134,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3150,7 +3162,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3178,7 +3190,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3206,7 +3218,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3234,7 +3246,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3262,7 +3274,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3290,7 +3302,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3318,195 +3330,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f03832",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25151",
-   "titol": "MpPOUM_A_NNUU_B_SSTT_sign_dilig",
-   "url": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_condiciona-edificacio-b_sstt-en-su-aprovacio-inicial-agost-2026/mppoum_a_nnuu_b_sstt_sign_dilig.pdf/view",
-   "data": "2026",
-   "pdf": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_condiciona-edificacio-b_sstt-en-su-aprovacio-inicial-agost-2026/mppoum_a_nnuu_b_sstt_sign_dilig.pdf/view",
-   "dins_de": "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_condiciona-edificacio-b_sstt-en-su-aprovacio-inicial-agost-2026",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 785,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "41c023dc61aad90c8fd2e01dc3a5cccdbbc1619b6b53369c32047c02ce25ac13",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f03832.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f34749",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/3-bases-subv-arranj-camins-particulars_ok.pdf/view",
-   "data": "2024-09-23",
-   "pdf": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/3-bases-subv-arranj-camins-particulars_ok.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 562,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "55a94365ae4907133f36f2519042d56598f2a9a988e9ab5c348d38811d5c2962",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f34749.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23e03b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/model-de-sol-licitud.pdf/view",
-   "data": "2024-09-23",
-   "pdf": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/model-de-sol-licitud.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 562,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "45d206b9bbb8c693c559d4a81940a466b5793d3abc3fd86b91448087cf89532f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23e03b.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--123eda",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/compte-justif-simplif.pdf/view",
-   "data": "2024-09-23",
-   "pdf": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/compte-justif-simplif.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 559,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "679056586c1c519932d0d1ea8e5053f9b3bd93c94680251e5f7e0b95f6fa8db7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--123eda.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8847f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/actualitat/noticies/nous-horaris-del-bus-interurba-solsona-olius/horaris-setembre-2024_ok.pdf/view",
-   "data": "2024-08-28",
-   "pdf": "https://www.olius.cat/actualitat/noticies/nous-horaris-del-bus-interurba-solsona-olius/horaris-setembre-2024_ok.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 513,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "715869ff96d3a5d3e31bba1704aa48b7a73d8b49ed6f0bc1806c0d73eff9c2fb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8847f.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bff72",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/actualitat/noticies/aprovades-les-bases-de-les-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars/7-edicte-exp-publ-bases-especif-subv-camins-particulars_bases_sig.pdf/view",
-   "data": "2024-08-01",
-   "pdf": "https://www.olius.cat/actualitat/noticies/aprovades-les-bases-de-les-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars/7-edicte-exp-publ-bases-especif-subv-camins-particulars_bases_sig.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 551,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "87e5b8a89c2c2f49aabcdc9e9e9e70befb171964158ec7940c4177c5ab1e9daf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bff72.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--834731",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
-   "data": "2024-06-06",
-   "pdf": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 537,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "bcf0c05c57ab579197ba543ce9924645a8e216f41225faec197ce91c99717c8a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--834731.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3534,7 +3358,203 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f34749",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/3-bases-subv-arranj-camins-particulars_ok.pdf/view",
+   "data": "2024-09-23",
+   "pdf": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/3-bases-subv-arranj-camins-particulars_ok.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 562,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "55a94365ae4907133f36f2519042d56598f2a9a988e9ab5c348d38811d5c2962",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f34749.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23e03b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/model-de-sol-licitud.pdf/view",
+   "data": "2024-09-23",
+   "pdf": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/model-de-sol-licitud.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 562,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "45d206b9bbb8c693c559d4a81940a466b5793d3abc3fd86b91448087cf89532f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23e03b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--123eda",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/compte-justif-simplif.pdf/view",
+   "data": "2024-09-23",
+   "pdf": "https://www.olius.cat/actualitat/noticies/convocatoria-de-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars-d2019olius/compte-justif-simplif.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 559,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "679056586c1c519932d0d1ea8e5053f9b3bd93c94680251e5f7e0b95f6fa8db7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--123eda.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8847f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/actualitat/noticies/nous-horaris-del-bus-interurba-solsona-olius/horaris-setembre-2024_ok.pdf/view",
+   "data": "2024-08-28",
+   "pdf": "https://www.olius.cat/actualitat/noticies/nous-horaris-del-bus-interurba-solsona-olius/horaris-setembre-2024_ok.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 513,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "715869ff96d3a5d3e31bba1704aa48b7a73d8b49ed6f0bc1806c0d73eff9c2fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8847f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bff72",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/actualitat/noticies/aprovades-les-bases-de-les-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars/7-edicte-exp-publ-bases-especif-subv-camins-particulars_bases_sig.pdf/view",
+   "data": "2024-08-01",
+   "pdf": "https://www.olius.cat/actualitat/noticies/aprovades-les-bases-de-les-subvencions-per-al-manteniment-i-arranjament-de-camins-particulars/7-edicte-exp-publ-bases-especif-subv-camins-particulars_bases_sig.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 551,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "87e5b8a89c2c2f49aabcdc9e9e9e70befb171964158ec7940c4177c5ab1e9daf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bff72.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--834731",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
+   "data": "2024-06-06",
+   "pdf": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/o-2-_ordenacio_del_sol_no_urbanitzable.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 537,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bcf0c05c57ab579197ba543ce9924645a8e216f41225faec197ce91c99717c8a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--834731.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c8894",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/20240531_uns-altres_edicte-sobre-suspensio-potestativa-de-tramitacions-i-llic-urbanistiques-1.pdf/view",
+   "data": "2024-06-06",
+   "pdf": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/20240531_uns-altres_edicte-sobre-suspensio-potestativa-de-tramitacions-i-llic-urbanistiques-1.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 563,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "c3c4e3ca73111588be2d8cbc00005d2203dfccd356d88e71ab9fced3aea01e1c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c8894.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3562,7 +3582,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3590,7 +3610,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3618,7 +3638,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3646,7 +3666,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3674,7 +3694,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3702,7 +3722,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3730,7 +3750,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3758,7 +3778,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3786,7 +3806,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3814,7 +3834,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3842,7 +3862,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3870,7 +3890,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3898,7 +3918,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3926,7 +3946,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3954,7 +3974,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -3982,7 +4002,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4010,7 +4030,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4039,7 +4059,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4067,7 +4087,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4095,7 +4115,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4123,7 +4143,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4151,7 +4171,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4179,7 +4199,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4207,7 +4227,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4235,7 +4255,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4263,7 +4283,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4291,7 +4311,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4319,7 +4339,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4347,7 +4367,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4375,7 +4395,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4403,7 +4423,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4453,7 +4473,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4481,7 +4501,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4509,7 +4529,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4537,7 +4557,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4565,7 +4585,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4593,7 +4613,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4621,7 +4641,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4649,7 +4669,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4677,7 +4697,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4705,7 +4725,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4763,7 +4783,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "resum",
     "detall": "View"
    }
@@ -4791,7 +4811,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4819,7 +4839,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4847,35 +4867,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c8894",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/20240531_uns-altres_edicte-sobre-suspensio-potestativa-de-tramitacions-i-llic-urbanistiques-1.pdf/view",
-   "data": "2024-06-06",
-   "pdf": "https://www.olius.cat/actualitat/noticies/edicte-suspencio-llicencies-en-sol-no-urbanitzable/20240531_uns-altres_edicte-sobre-suspensio-potestativa-de-tramitacions-i-llic-urbanistiques-1.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 563,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "c3c4e3ca73111588be2d8cbc00005d2203dfccd356d88e71ab9fced3aea01e1c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c8894.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4903,7 +4895,35 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9914a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/tramits/permis-dobres/1-com-demanar-permis-obres.pdf/view",
+   "data": "2022-06-07",
+   "pdf": "https://www.olius.cat/tramits/permis-dobres/1-com-demanar-permis-obres.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 636,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c7a509b22b160c5f5c719d201eaf48f101b8fc2b0a7d2d4a60680f2dc943c82a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9914a2.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4931,7 +4951,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4959,7 +4979,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -4987,7 +5007,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5016,7 +5036,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5029,18 +5049,22 @@
    "titol": "View",
    "url": "https://www.olius.cat/actualitat/noticies/casal-de-setmana-santa-2022/2-declaracio-responsable-families.docx/view",
    "data": "2022-03-30",
-   "pdf": null,
+   "pdf": "https://www.olius.cat/actualitat/noticies/casal-de-setmana-santa-2022/2-declaracio-responsable-families.docx",
    "dins_de": "sitemap",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.olius.cat/actualitat/noticies/casal-de-setmana-santa-2022/2-declaracio-responsable-families.docx/view (https://www.olius.cat/actualitat/noticies/casal-de-setmana-santa-2022/2-declaracio-responsable-families.docx/view: File is not a zip file)",
+   "paraules": 352,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "5972d3e4c72454eda403c4f714dbe79137553b74e78d2b415884d7faba885fae",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dfe8cb.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5068,7 +5092,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5096,7 +5120,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5124,7 +5148,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5152,35 +5176,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
-    "detall": "View"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9914a2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25151",
-   "titol": "View",
-   "url": "https://www.olius.cat/tramits/permis-dobres/1-com-demanar-permis-obres.pdf/view",
-   "data": "2022-06-07",
-   "pdf": "https://www.olius.cat/tramits/permis-dobres/1-com-demanar-permis-obres.pdf/view",
-   "dins_de": "sitemap",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 636,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "c7a509b22b160c5f5c719d201eaf48f101b8fc2b0a7d2d4a60680f2dc943c82a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9914a2.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5208,7 +5204,35 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ba2f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25151",
+   "titol": "View",
+   "url": "https://www.olius.cat/tramits/expedients/5-annex_pista_poliesportiva_olius_signat.pdf/view",
+   "data": "2021-12-30",
+   "pdf": "https://www.olius.cat/tramits/expedients/5-annex_pista_poliesportiva_olius_signat.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 593,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "48a458b27d0a49d4ef046d10f14eeb46e1621517600026d27013222361c00a9e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ba2f7.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5236,7 +5260,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5294,7 +5318,7 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
@@ -5323,36 +5347,43 @@
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0,
+    "confianca": 0.0,
     "contingut": "fora",
     "detall": "View"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ba2f7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9af70d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25151",
    "titol": "View",
-   "url": "https://www.olius.cat/tramits/expedients/5-annex_pista_poliesportiva_olius_signat.pdf/view",
-   "data": "2021-12-30",
-   "pdf": "https://www.olius.cat/tramits/expedients/5-annex_pista_poliesportiva_olius_signat.pdf/view",
+   "url": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/declaracio_responsable_punt_recarrega_olius.docx/view",
+   "data": "2026-09-15",
+   "pdf": "https://www.olius.cat/tramits/permis-dobres/documentacio-necessaria-per-comunicar-o-sol-licitar-una-obra/declaracio_responsable_punt_recarrega_olius.docx",
    "dins_de": "sitemap",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 593,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "48a458b27d0a49d4ef046d10f14eeb46e1621517600026d27013222361c00a9e",
-   "format": "pdf",
+   "paraules": 839,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "f0fcb54e297c6d3d3a83045855b36809620d1bb6ef20c51d140f0d8a87d171af",
+   "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ba2f7.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9af70d.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0,
-    "contingut": "fora",
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "10"
+     ]
+    },
     "detall": "View"
    }
   }
