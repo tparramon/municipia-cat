@@ -1,0 +1,67 @@
+# Graf de fonts de Espinelves (Osona).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb el rastreig del web municipal.
+---
+esquema: 1
+ine: "17063"
+nom: "Espinelves"
+comarca: "Osona"
+revisat: "2026-12-24"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://espinelves.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-24."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/"
+    confianca: "verificat"
+    comprovat: "2026-12-24"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-24)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://espinelves.cat/navega/pressupostos-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-24"
+    nota: "16 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-24)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://espinelves.cat/seu-electronica/ordenances-locals/"
+    confianca: "verificat"
+    comprovat: "2026-12-24"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-24)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://espinelves.cat/parentpage/subvencions/"
+    confianca: "verificat"
+    comprovat: "2026-12-24"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-24)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

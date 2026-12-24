@@ -1,0 +1,301 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2bfac"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "25223"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/2522340003/2023/048674b7-65d5-4b58-a15e-9221e536b535/20230528_Acta_Acta%20ple_ACTA%20PLE%202023%2002%2028.pdf"
+data: "2023"
+pdf: "https://media.seu-e.cat/acteca/2522340003/2023/048674b7-65d5-4b58-a15e-9221e536b535/20230528_Acta_Acta%20ple_ACTA%20PLE%202023%2002%2028.pdf"
+pagines: 13
+paraules: 2795
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>ACTA DE LA SESSIÓ CELEBRADA PEL PLE DE L’AJUNTAMENT DE TORÀ</u>** 
+
+**Identificació de la sessió:** Núm. 2/2023 <u>DIA:</u> 28 de FEBRER de 2023 <u>SESSIÓ:</u> Extraordinària <u>LLOC:</u> Sala actes <u>HORA D’INICI:</u> 21:00 hores <u>HORA D’ACABAMENT:</u> 21:20 hores **<u>ASSISTENTS</u> Alcalde** : Sr. Magí COSCOLLOLA i ANDREU (ERC-AM) **Regidors:** <u>Grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERCd’Esquerra Republicana de Catalunya – Acord Municipal (ERC’Esquerra Republicana de Catalunya – Acord Municipal (ERCEsquerra Republicana de Catalunya – Acord Municipal (ERC– Acord Municipal (ERC Acord Municipal (ERC-AM)</u> Sr. Francesc Xavier NIÑEROLA i XUCLÀ <u>Grup municipal de Junts per Torà (JUNTS):</u> Sra. Mercè VALLS I QUEROL Sra. Laia CEREROLS i SALA Sr. Felip DURAN i BLASI <u>Grup municipal d’Endavant Torà- Primàries Catalunya ( PRIMÀRIES) :</u> Sra. Isabel TORRES CRESPO Sra. Montserrat MIRÓ FOIX Sra. Secretària Interventora Accidental: 
+
+**Regidors:** <u>Grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERCd’Esquerra Republicana de Catalunya – Acord Municipal (ERC’Esquerra Republicana de Catalunya – Acord Municipal (ERCEsquerra Republicana de Catalunya – Acord Municipal (ERC– Acord Municipal (ERC Acord Municipal (ERC-AM)</u> Sr. Francesc Xavier NIÑEROLA i XUCLÀ 
+
+Sra. Secretària Interventora Accidental: Núria Castellà Gou 
+
+
+# **<u>ABSÈNCIES</u>** 
+
+**Relació de regidors que han justificat la seva absència:** <u>Grup municipal d’Esquerra Republicana de Catalunya – Acord Municipal (ERC-AM)</u> Sr. Joan CLOSA i VILADRICH Sra. M. Angeles LOUZAN i VÁZQUEZ 
+
+# **Relació de regidors que no han justificat la seva absència:** 
+
+Cap. 
+
+Es fa constar que el Ple es constitueix vàlidament en existir el quòrum d’assistència legal establerta en l’art. 90.1 del Reglament d’Organització, Funcionament i Règim Jurídic de les Entitats Locals (RD 2568/86, de 28 de novembre), i els articles  46.2.c) de la Llei 7/85 de 2 d’abril, Reguladora de les Bases del Règim Local, i 98.c) del Decret Legislatiu 2/2003 de 28 d’abril pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, l’Alcalde obre la sessió. 
+
+Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597 
+
+1
+
+<!-- pàgina 2 -->
+
+# **<u>Desenvolupament de la Sessió:</u>** 
+
+Tot seguit, el Sr. Alcalde passa a tractar els assumptes de l’ordre del dia següent: 
+
+- **1.-** Aprovació, si s’escau, de reconeixement extrajudicial de crèdit d’obligacions (factures). 
+
+- **2.-** Aprovació, si s’escau, de reconeixement extrajudicial de crèdit d’obligacions (nòmines). 
+
+# **<u>ASSUMPTES TRACTATS I ACORDS ADOPTATS</u>** 
+
+# **<u>1.APROVACIÓ, SI S’ESCAU, DE RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT D’OBLIGACIONS (FACTURES).</u>** 
+
+**Nombre de regidors presents durant la votació: 7 Vots a favor: 7** 
+
+**S’aprova per unanimitat dels presents** 
+
+**Acord:** Aprovar la proposta d’acord que tot seguit es transcriu, 
+
+“APROVACIÓ, SI ESCAU, DE RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT  D’OBLIGACIONS (FACTURES) 
+
+# **Antecedents** 
+
+Vistes les Resolucions d’alcaldia de data 23 de febrer de 2023, en la qual es convalida les despeses de les obligacions/factures i es resolt continuar amb  el procediment de reconeixement de les obligacions mitjançant l’aprovació d’un reconeixement    extrajudicial de crèdit (REC), així com els informes existents a l’esmentat expedient, procedeix  iniciar la tramitació del reconeixement extrajudicial de crèdit d’aquestes obligacions. 
+
+L’aprovació del REC en cap cas esmena els defectes de l’expedient. La seva finalitat és únicament la imputació en el pressupost corrent de les obligacions derivades de despeses compromeses indegudament, sense perjudici de que s’hagin d’exigir les responsabilitats corresponents per haver-se realitzat despeses sense consignació pressupostària i/o sense cobertura contractual. 
+
+Expedient OFI núm. 2023/03 ( Exp. 64/2023) 
+
+# **Fonaments de dret** 
+
+1. Base 17 de les Bases del pressupost de l’exercici 2023 prorrogat. 
+
+D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de la Corporació l’adopció del següent: 
+
+# **ACORD** 
+
+
+2
+
+<!-- pàgina 3 -->
+
+**Únic.-** Aprovar el reconeixement extrajudicial de crèdit de les següents obligacions i autoritzar, disposar i reconèixer les obligacions en el pressupost 2023, tal com segueix: 
+
+
+3
+
+<!-- pàgina 4 -->
+
+|**Descripció**|**Aplicació**<br>**pressupostaria**|<br>**Raó social de l'interessat**|**Import brut**<br>**sense IVA**<br>**en euros**|**Import**<br>**líquid amb**<br>**IVA inclòs**|
+|---|---|---|---|---|
+|||||**en euros**|
+|Servei telefònic agost  2022<br>|920000-22200|Vodafone Servicios, SLU|475,00|574,75|
+|Servei telefònic setembre<br>2022<br>|920000-22200|Vodafone Servicios, SLU|475,00|574,75|
+|Servei telefònic octubre<br>2022|920000-22200|Vodafone Servicios, SLU|475,00|574,75|
+|Servei telefònic novembre<br>2022|920000-22200|Vodafone Servicios, SLU|475,00|574,75|
+|Servei telefònic desembre<br>2022|920000-22200|Vodafone Servicios, SLU|475,00|574,75|
+|Sonoritzacions i muntatge<br>Festa Major 2022|338001-20300|David Jounou Masanés|3.970,00|4.803,70|
+|Serveis de jardineria|171000-21000|Artemi Peguero Perello|6.726,65|8.116,92|
+|Subministrament de<br>pastilles rentavaixelles|231001-22110||139,00||
+|Residència||Miramunt-vilamú slu||168,19|
+|Servei de control de plagues<br>anual Residència|231001-22700|Plagas milsan sa|300,00|363,00|
+||920000-22000||22,90||
+|Subministrament de material|231001-22000||36,70||
+|d’oficina|338001-22609|MªRosa Mases Riu|47,75|107,35|
+|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Nati Zaldo Viladrich|216,15|224,80|
+|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Nati Zaldo Viladrich|199,20|207,17|
+|Serveis d’especialitats<br>tècniques i vigilància de la<br>salut de juny a agost –<br>Residència|231001-22799|GABINETE SME Y<br>PREVENCIÓN SL|287,97|337,94|
+|Serveis d’especialitats<br>tècniques i vigilància de la<br>salut de juny a agost –<br>Ajuntament|920000-22799|GABINETE SME Y<br>PREVENCIÓN SL|187,65|220,23|
+|Serveis d’especialitats<br>tècniques i vigilància de la<br>salut de setembre a||GABINETE SME Y|||
+|novembre–Residència|231001-22799|PREVENCIÓN SL|287,97|337,94|
+
+
+4
+
+<!-- pàgina 5 -->
+
+|Serveis d’especialitats|||||
+|---|---|---|---|---|
+|tècniques i vigilància de la<br>salut  de setembre a<br>novembre–Ajuntament|920000-22799|GABINETE SME Y<br>PREVENCIÓN SL|187,65|220,23|
+|Subministrament de<br>productes de neteja<br>Residència|231001-22110|QUIMICEL HIGIENE SL|255,05|308,61|
+|Subministrament de<br>productes de neteja|||||
+|Residència|231001-22110|QUIMICEL HIGIENE SL|255,05|308,61|
+|Subministrament de<br>productes de neteja<br>Residència|231001-22110|QUIMICEL HIGIENE SL|180,84|218,82|
+|Subministrament de<br>productes de neteja|231001-22110|QUIMICEL HIGIENE, SL|676,21|818,21|
+|Residència|||||
+|Subministrament de<br>productes clor piscina|920000-22110|APLICLOR SA|442,09|442,09|
+|Devolució envàs<br>Subministrament de<br>productes clor piscina|920000-22110|APLICLOR SA|-202,08|-244,52|
+|<br>Subministrament de<br>productes clor piscina|920000-22110|APLICLOR SA|546,00|660,66|
+|Subministrament de gasoil<br>furgoneta i bufador|163000-22103|ES MAS, SCP|53,51|64,75|
+|Subministrament de gasoil<br>calefacció per escola St. Gil|323001-22103|ES MAS, SCP|1.942,15|2.350,00|
+|Subministrament gasoil<br>generador Torre de|333000-22103||||
+|<br>Vallferosa||ES MAS, SCP|45,48|55,03|
+|Subministrament de gasoil<br>furgoneta i bufador|163000-22103|ES MAS, SCP|78,47|94,95|
+|Subministrament de gasoil<br>furgoneta i bufador|163000-22103|ES MAS, SCP|72,85|88,15|
+|Subministrament de gasoil<br>furgoneta i bufador|163000-22103|ES MAS, SCP|70,30|85,06|
+|<br>Subministrament gasoil<br>generador Torre de<br>Vallferosa|333000-22103|ES MAS, SCP|37,07|44,85|
+|Subministrament de gasoil<br>calefacció per escola St. Gil|323001-22103|ES MAS, SCP|950,41|1.150,00|
+|Subministrament de gasoil<br>furgoneta i bufador|163000-22103|ES MAS, SCP|79,87|96,64|
+|<br>Subministrament de gasoil<br>furgoneta i bufador|163000-22103|ES MAS, SCP|93,51|113,15|
+|Subministrament de gasoil|||||
+|furgoneta i bufador|163000-22103|ES MAS, SCP|26,76|32,38|
+
+
+5
+
+<!-- pàgina 6 -->
+
+|Subministrament de gasoil<br>calefacció per escola St. Gil|163000-22103|ES MAS, SCP|1.933,88|2.339,99|
+|---|---|---|---|---|
+|Subministrament de gasoil<br>calefacció per escola St. Gil|323001-22103|ES MAS, SCP|1.653,42|2.000,64|
+|||VUNKERS IT EXPERTS|||
+|Bigbubo 1 any|920000-20600|SLU|247,11|299,00|
+|Servei telefònic setembre<br>2022|920000-22200|VUNKERS IT EXPERTS<br>SLU|67,92|82,18|
+|Servei telefònic octubre<br>2022|920000-22200|VUNKERS IT EXPERTS<br>SLU|63,17|76,44|
+|Servei telefònic novembre<br>2022|920000-22200|VUNKERS IT EXPERTS<br>SLU|64,27|77,77|
+|Subministrament de gas a la<br>a la Residència agost<br>setembre 2022|231001-22102|XESGAS BY ELECTRA<br>CALDENSE,SAU|330,64|400,08|
+|Subministrament de gas a la<br>Llar d’infants agost<br>setembre 2022|323000-22102|XESGAS BY ELECTRA<br>CALDENSE,SAU|80,64|97,58|
+|Subministrament de gas a la<br>Llar d’infants setembre<br>octubre 2022|323000-22102|XESGAS BY ELECTRA<br>CALDENSE,SAU|49,43|59,81|
+|Subministrament de gas<br>Residència setembre<br>octubre 2022|231001-22102|XESGAS BY ELECTRA<br>CALDENSE,SAU|504,82|610,83|
+|Subministrament de gas a la<br>Llar d’infants setembre -<br>octubre 2022|323000-22102|XESGAS BY ELECTRA<br>CALDENSE,SAU|165,88|200,71|
+|Subministrament de gas a la<br>Residència octubre<br>novembre 2022|231001-22102|XESGAS BY ELECTRA<br>CALDENSE,SAU|1.524,61|1.844,78|
+|Servei de neteja  de les<br>instal·lacions municipals per||VINTAGE QUALITY SL|2.970,00||
+|substitució IT|920000-22700|||3.593,70|
+|Servei de manteniment<br>sistema de detecció<br>d’incendis escola|323001-21300|Star Foc Anoia S.L.U|97,00|117,37|
+|Subministrament de<br>productes alimentaris<br>Residència (oli)|231001– 22105|Olis J. Macià S.L.|375,80|413,38|
+|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Silcor Carnica SL|1.016,53|1.112,52|
+
+
+6
+
+<!-- pàgina 7 -->
+
+|Subministrament de<br>productes alimentaris<br>Residència (carn)|231001-22105|Frigorífics Ferrer, SA|869,80|946,64|
+|---|---|---|---|---|
+|Subministrament productes<br>de neteja|920000- 22110|Miramunt-Vilamú, SLU|270,12|326,85|
+|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Distribuidora Bosch Hnos,<br>SA|439,14|485,18|
+|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Distribuidora Bosch Hnos,<br>SA|416,81|451,18|
+|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Distribuidora Bosch Hnos,<br>SA|897,90|979,65|
+|Subministrament de<br>productes alimentaris<br>Residència|231001-22105|Espècies Teixidor S.L.|90,84|99,92|
+|Subministrament productes<br>de neteja|231001-22110|Ilerda Serveis, SA|510,90|618,19|
+|**TOTAL**|||**35.228,76 **|**41.903,05**|
+
+
+7
+
+<!-- pàgina 8 -->
+
+**Intervencions :** En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
+
+El Sr. Alcalde diu que es passen les factures que no han estat objecte de licitació o no hi ha el pressupostos. 
+
+La Sra. Mercè VALLS QUEROL, representant del Grup municipal de Junts per Torà (JUNTS), diu que hi ha factures del 2022 i suposo que és degut a la baixa. 
+
+El Sr. Alcalde diu que amb el canvi de persona s’ha tingut de començar una mica de zero. La Sra. Isabel TORRES CRESPO, representant del Grup municipal d’Endavant Torà- Primàries Catalunya ( PRIMÀRIES) diu que també hi hagut retard en fer les informes justificatius de l’òrgan gestor. 
+
+El Sr. Alcalde diu que en aquests informes s’ha de justificar que la despesa realitzada és a preu de mercat, en les factures de gasoil no és tant complicat però en altres sí. 
+
+# **<u>2.APROVACIÓ, SI S’ESCAU, DE RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT D’OBLIGACIONS (NÒMINES).</u>** 
+
+**Nombre de regidors presents durant la votació: 7 Vots a favor: 7** 
+
+**S’aprova per unanimitat dels presents** 
+
+**Acord:** Aprovar la proposta d’acord que tot seguit es transcriu, 
+
+“APROVACIÓ, SI ESCAU, DE RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT D’OBLIGACIONS ( NÒMINES) 
+
+# **Antecedents** 
+
+Vistes les Resolucions d’alcaldia de data 23 de febrer de 2023, en les quals es resol continuar amb el procediment de reconeixement de les obligacions mitjançant l’aprovació d’un reconeixement extrajudicial de crèdit (REC), així com els informes existents a l’esmentat expedient, procedeix iniciar la tramitació del reconeixement extrajudicial de crèdit d’aquestes obligacions. 
+
+L’aprovació del REC en cap cas esmena els defectes de l’expedient. La seva finalitat és únicament la imputació en el pressupost corrent de les obligacions derivades de despeses compromeses indegudament, sense perjudici de que s’hagin d’exigir les responsabilitats corresponents per haver-se realitzat despeses sense seguir el procediment selectiu. 
+
+Exp. 2023/04 OFI  ( EXP 78/2023) 
+
+# **Fonaments de dret** 
+
+1. Base 17 de les Bases del pressupost de l’exercici 2023. 
+
+D’acord amb els antecedents i fonaments de dret indicats, es proposa al ple de la Corporació l’adopció dels següents **ACORDS:** 
+
+
+8
+
+<!-- pàgina 9 -->
+
+**1.-** Aprovar el reconeixement extrajudicial de crèdit de les següents obligacions, nòmines del mes en curs: 
+
+
+9
+
+<!-- pàgina 10 -->
+
+|TREBALLADO<br>R/A|IMPORT<br>BRUT|APLICACIÓ<br>PRESSUPOSTARIA|S<br>Social<br>EMPRESA|PERÍODE|APLICACIÓ<br>PRESSUPOSTA<br>RIA|CATEGORIA|LLOC<br>DE<br>TREBALL|
+|---|---|---|---|---|---|---|---|
+|C.E.R.|1.098,65€|231001-13100|406,89€|FEBRER 2023|231001-16000|Cuidador<br>Gerocultor|Residència|
+|C.N.M.|1.058,89€|231001-13100|398,46€|FEBRER 2023|231001-16000<br>na 10 de 13|Neteja|Residència|
+|S. DE LOS S.F.|1.329,94€|231001-13100|488,78€|FEBRER 2023|231001-16000<br>na | Pàgi|Cuinera|Residència|
+|O.P.|1.220,37€|231001-13100|453,85€|FEBRER 2023|231001-16000<br>o Gestio|Cuinera|Residència|
+|F.M. M.|891,60€|231001-13100|322,52€|FEBRER  2023|231001-16000<br>664S<br>taforma esPublic|Cuidadora<br>Gerocultora|Residència|
+|P.H.E.|1.098,65€|231001-13100|406,89€|FEBRER  2023|231001-16000<br>L76XAGR5JXW<br>istracio.cat/<br>ent des de la pla|Cuidadora<br>Gerocultora|Residència|
+|M. F. C.|201,20€|231001-13100|64,18€|FEBRER 2023|231001-16000<br>9P7JR<br>eadmin<br>ònicam|Psicòloga|Residència|
+|N. N.  J.|1.098,65€|231001-13100<br>|422,19€<br>|FEBRER  2023<br>|231001-16000<br> <br>Codi Validació: 7QD4Y<br>Verificació: https://tora.<br>Document signat electr|Cuidadora<br>Gerocultora|Residència|
+
+
+10
+
+<!-- pàgina 11 -->
+
+|R. O. M. N.|865,20€|231001-13100|332,50€|FEBRER 2023|231001-16000|Cuidadora<br>Gerocultora|Residència|
+|---|---|---|---|---|---|---|---|
+|||||FEBRER 2023||Cuidador||
+|S.L.A.|1.261,13€|231001-13100|458,73€||231001-16000|Gerocultor|Residència|
+|S. C. M.|1.320,25€|231001-13100|495,54€|FEBRER 2023|231001-16000<br>a | Pàgina 11 de 13|Cuidador<br>Gerocultor|Residència|
+|R.H.A. L.|1.492,85€|231001-13100|70,49€|LIQUIDACIÓ<br>DE L’1 AL 4 DE<br>FEBRER DE<br>2023|231001-16000<br>XAGR5JXW664S<br>cio.cat/<br>des de la plataforma esPublico Gestion|Cuidador<br>Gerocultor|Residència|
+|TV|233,66 €|920000-13100|105,94 €|FEBRER 2023|920000-16000<br>7JRL76<br>dministra<br>icament|Personal<br>de|Ajuntament i<br>consultori|
+|.|233,66 €|312000-13100|105,94 €||312000-16000<br>QD4Y9P<br>://tora.ea<br>t electròn|neteja|<br>mèdic|
+|M.V.A|1.215,97 €|920000-13100<br>Pl. del Va|441,96 €<br>ll, 1  - 25750 Torà|FEBRER 2023<br>- Tf. 973.473.028 - Fax 9|920000-16000<br>73.473.597<br>Codi Validació: 7<br>Verificació: https<br>Document signa|Peó de brigada|Ajuntament|
+
+
+11
+
+<!-- pàgina 12 -->
+
+||||Substitució IT|
+|---|---|---|---|
+|**TOTAL**|**14.620,67€**|**4.974,86 €**|**Nòmines i liquidacions mes FEBRER de 2023**|
+
+
+<!-- Start of picture text -->
+Codi Validació: 7QD4Y9P7JRL76XAGR5JXW664S  Verificació: https://tora.eadministracio.cat/ Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 12 de 13<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Pl. del Vall, 1  - 25750 Torà - Tf. 973.473.028 - Fax 973.473.597<br><!-- End of picture text -->
+
+12
+
+<!-- pàgina 13 -->
+
+**Intervencions :** En compliment de l’article 110 d) i g) del Decret Legislatiu 2/2003, de 28 d’abril, pel què s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya (TRLMRLC), es fa constar que el resum de les intervencions i opinions emeses és el següent: 
+
+El Sr. Alcalde diu que la majoria són les nòmines del personal de la residència que no han estat objecte de concurs. 
+
+En compliment de l’article 111 del Decret Legislatiu 2/2003, estenc la present acta. 
+
+Dono fe del seu contingut. 
+
+Vistiplau 
+
+La Secretària                                                              L’alcalde 
+
+Núria CASTELLÀ i GOU Magí COSCOLLOLA i ANDREU 
+
+Essent les 21:20 h  es donen per finalitzades les intervencions dels regidors. 
+
+
+13
+

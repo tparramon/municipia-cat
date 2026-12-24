@@ -14,19 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/cabanes/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 184,
+  "total": 187,
   "amb_text": 51,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 132,
+  "errors": 135,
   "pagines": 59,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-a021fb",
@@ -3523,6 +3523,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/68353"
+  },
+  {
+   "id": "PR-2002-e1b8dc",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 1/02 (BOPG 225)",
+   "data": "2002-11-25",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021125/BOPG_20021125_031_031.pdf&6c10cc2902b44d029ec12f9bce03adbd5aec5e3d8fed4f85e81c4003dec0e824",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021125/BOPG_20021125_031_031.pdf&6c10cc2902b44d029ec12f9bce03adbd5aec5e3d8fed4f85e81c4003dec0e824 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PR-2002-7c359c",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva (BOPG 45)",
+   "data": "2002-03-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020305/BOPG_20020305_015_015.pdf&4c5cc16a686f22b143668e57b53e5f042bf103a188295787821ea581e1c28304",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020305/BOPG_20020305_015_015.pdf&4c5cc16a686f22b143668e57b53e5f042bf103a188295787821ea581e1c28304 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PR-2002-53b9b8",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPG 10)",
+   "data": "2002-01-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/01/20020115/BOPG_20020115_045_046.pdf&a243c742d788d5b2a7c51bd706d0a179b11d519aab7034a84caf7a86a547b88f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/01/20020115/BOPG_20020115_045_046.pdf&a243c742d788d5b2a7c51bd706d0a179b11d519aab7034a84caf7a86a547b88f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
