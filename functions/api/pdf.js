@@ -1,4 +1,4 @@
-import { permes } from '../../lib/pdf-hosts.mjs'
+import { esTauler, permes, resolTauler } from '../../lib/pdf-hosts.mjs'
 
 // Proxy de PDF oficials.
 //
@@ -19,7 +19,18 @@ export async function onRequestGet({ request }) {
     return new Response('Aquest origen no esta permès', { status: 403 })
   }
 
-  const resposta = await fetch(url, {
+  // El tauler electrònic desa a l'índex la URL estable del seu API
+  // (`…/api/documents/<uuid>/info?ens=<ens>`), que respon un JSON amb la URL
+  // signada del PDF. Es resol aquí perquè el visor pugui incrustar el document.
+  let desti = url
+  if (esTauler(url)) {
+    desti = await resolTauler(url, { 'user-agent': 'MunicipIA/0.1' })
+    if (!desti || !permes(desti)) {
+      return new Response('El tauler no dona cap document', { status: 502 })
+    }
+  }
+
+  const resposta = await fetch(desti, {
     headers: {
       'user-agent': 'MunicipIA/0.1 (+https://github.com/tparramon/municipia-cat)',
       accept: 'application/pdf,*/*',

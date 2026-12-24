@@ -243,9 +243,16 @@ contingut, no el nom del fitxer.
 
 Dues coses queden fora a posta: la normativa de l'Estat al `boe.es` (la llei de
 bases del règim local no és un document de l'ajuntament i ompliria cada
-municipi amb la mateixa llei) i la closca del DOGC i l'eTauler, que són
-JavaScript i no es poden llegir. L'eTauler sí que es reconeix com a
-`sense-document` amb el motiu, perquè consti que hi és i que no s'hi pot entrar.
+municipi amb la mateixa llei) i la closca del DOGC, que és JavaScript i no es
+pot llegir.
+
+**El tauler electrònic (eTauler) sí que es llegeix**, per l'API del tauler: la
+pàgina de l'edicte és JavaScript, però `/api/edictes/<idEdicte>?ens=<idEns>`
+diu quins documents hi ha penjats i `/api/documents/<uuid>/info?ens=<idEns>`
+dona l'URL signada del PDF (`extraccio.documents_del_tauler`). L'índex desa la
+URL estable de l'API com a `pdf` i el proxy `/api/pdf` resol la signada en el
+moment de servir el document al visor. Un edicte sense cap document penjat
+queda com a `sense-document` amb el motiu.
 
 L'anunci pot ser un PDF, un PDF sense extensió a la URL (el BOP de Lleida el
 serveix així) o una pàgina HTML que enllaca el PDF (el BOP de Barcelona). Tot
