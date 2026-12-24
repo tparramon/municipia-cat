@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/darnius/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -565,22 +565,11 @@
    "motor": "3",
    "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM",
-     "TX-OVP-MATERIALS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-CLAVEGUERAM": [
-      "7"
-     ],
-     "TX-OVP-MATERIALS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "derogacio",
     "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (1, 7 i 10) / Inclou derogació de l'OF núm. 12",

@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/darnius/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 43,
-  "amb_text": 29,
+  "amb_text": 30,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 14,
-  "pagines": 187,
-  "ocr": 1
+  "errors": 13,
+  "pagines": 205,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-592604",
@@ -202,19 +204,19 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19",
    "data": "2020-04-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf",
+   "fitxer": "documents/OR-2020-3bf070.md",
+   "pagines": 18,
+   "paraules": 5886,
+   "sha256": "ceecd21702401097",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 18,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/10052326"
   },
   {
    "id": "OR-2019-0f14fd",

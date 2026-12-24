@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/molletdeperalada/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "amb_text": 3,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 6,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2026-0c937a",
@@ -42,7 +44,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CT-2019-3a3cce",
@@ -60,7 +63,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CT-2015-eb6b37",
@@ -78,7 +82,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

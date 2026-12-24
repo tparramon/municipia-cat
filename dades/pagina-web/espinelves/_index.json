@@ -1,0 +1,1258 @@
+{
+ "municipi": {
+  "ine": "17063",
+  "nom": "Espinelves",
+  "comarca": "Osona",
+  "provincia": "Girona",
+  "web": "http://www.espinelves.cat",
+  "slug_portal": "espinelves"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://espinelves.cat/navega/pressupostos-municipals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://espinelves.cat/seu-electronica/ordenances-locals/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://espinelves.cat/parentpage/subvencions/"
+   }
+  ]
+ },
+ "revisat": "2026-12-24",
+ "motor": "6",
+ "resum": {
+  "total": 45,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 45,
+  "documents_text": 45,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 62284,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 192
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6f7e43",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 2. Impost sobre activitats econòmiques",
+   "url": "https://espinelves.cat/media/sites/132/OF2_IAE-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF2_IAE-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3875,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "3faa1152432497eba2685146c566a5c60d89acd7f1add791571604ef2834ce74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6f7e43.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 2. Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b3e42b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 1. Impost sobre béns immobles",
+   "url": "https://espinelves.cat/media/sites/132/OF1_IBI-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF1_IBI-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6784,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "ab83ee530e7ad6f71923311b6b51e6535d915bb9f3ee800385d4341ba08c0fe6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b3e42b.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 1. Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce97c2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 3. Impost sobre vehicles de tracció mecànica",
+   "url": "https://espinelves.cat/media/sites/132/OF3_IVTM-2.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF3_IVTM-2.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3309,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "97b53b9f8617fb1a08e9ef0ca7eb673784d61e43c0e6c0dc65d8e188edd55beb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce97c2.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 3. Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24d427",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana",
+   "url": "https://espinelves.cat/media/sites/132/OF4-IIVTNU.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF4-IIVTNU.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4452,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "821fd5d7200c824c0eb5aaddecade3d084fd61ece4b0e19c5bcb6300119e9172",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24d427.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcd9e4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 5. Impost sobre construccions, instal·lacions i obres",
+   "url": "https://espinelves.cat/media/sites/132/OF5_CONSTRUCCIO-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF5_CONSTRUCCIO-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4177,
+   "pagines": 13,
+   "extraccio": "mixt",
+   "sha256": "c0664eec9a475aaa5b75072fdbd8a59de18d02b41256294a4073c0a70a8275b0",
+   "format": "pdf",
+   "avisos": "1 de 13 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcd9e4.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 5. Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1c05d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 6. Taxa per aprofitament especial del domini públic local, a favor d’empreses explotadores de serveis de subministraments d’interés general",
+   "url": "https://espinelves.cat/media/sites/132/OF6_APROFITAMENT-ESPECIAL-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF6_APROFITAMENT-ESPECIAL-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3486,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "893083027e5e2d01ad5521166d01132d6d835f7b4b20412817e3df8c069bac31",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1c05d.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 6. Taxa per aprofitament especial del domini públic local, a favor d’empreses explotadores de serveis de subministraments d’interés general"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e7fc1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 7. Taxa per l’obertura de sondatges o rases en terrenys d’ús públic i qualsevol remoguda en la via pública del paviment o de les voreres",
+   "url": "https://espinelves.cat/media/sites/132/OF7_OBERT-RASES-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF7_OBERT-RASES-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 992,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d06be6939de708d6363c18bd7e01dfcc4f8f9cfd26fc03b6e67ecb4a646768d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e7fc1.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "7"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 7. Taxa per l’obertura de sondatges o rases en terrenys d’ús públic i qualsevol remoguda en la via pública del paviment o de les voreres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5815e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 8. Taxa per l’ocupació de terrenys d’ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues",
+   "url": "https://espinelves.cat/media/sites/132/OF8_OCUP-VIA-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF8_OCUP-VIA-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1500,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d1fc6214e0b26be113ea1ead3c65d1cf727a6a18fb1dc8368db1ed023f89ce97",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5815e2.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 8. Taxa per l’ocupació de terrenys d’ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7935a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 9. Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+   "url": "https://espinelves.cat/media/sites/132/OF9_GUAL-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF9_GUAL-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1451,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8a1bddd8842539ebe5f76508a77d2e335cc0576e7cbc9fc013a0673e01746542",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7935a0.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "9"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 9. Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--436342",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 10. Taxa per l’ocupació de terrenys d’ús públic amb taules i cadires amb finalitat lucrativa",
+   "url": "https://espinelves.cat/media/sites/132/OF10_OCUP-VIA-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF10_OCUP-VIA-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1214,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "55659e4befb36690337aab096821adcac7329fe996cff0731a162d5860b849de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--436342.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "10"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 10. Taxa per l’ocupació de terrenys d’ús públic amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--975849",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 11. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d’ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+   "url": "https://espinelves.cat/media/sites/132/OF11_PARADES-BARRAQUES-I-CASETES-VENDA-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF11_PARADES-BARRAQUES-I-CASETES-VENDA-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1372,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "00adb243ff6945dc27e96b1392f7c5363fbdd55e67b9aca7ce174a315abf56e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--975849.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "11"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 11. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d’ús públic i indústries del carrer i ambulants i rodatge cinematogràfic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31ffaa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 12. Taxa per expedició de documents administratius",
+   "url": "https://espinelves.cat/media/sites/132/OF12_DOCUM-ADM-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF12_DOCUM-ADM-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1286,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f3304cba0c8926466a26da604478ca3f9a983423f328904916f78374a7745292",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31ffaa.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "12"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 12. Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27b24a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 13. Taxa per la utilització de l’escut del municipi",
+   "url": "https://espinelves.cat/media/sites/132/OF13_US-ESCUT-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF13_US-ESCUT-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1017,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7aad2f7da3d7f527a6ecfb9655cb783a4b85ff06614a3bdb9f1d251cb1b49fba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27b24a.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 13. Taxa per la utilització de l’escut del municipi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a159d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 14. Taxa per llicències urbanístiques",
+   "url": "https://espinelves.cat/media/sites/132/OF14_LLIC-URB-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF14_LLIC-URB-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1135,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f77f8cb949d5d69b9d48c81ff5f9353f94d44c7f6c8db6f1f48460f29dc74765",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a159d5.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "14"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 14. Taxa per llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c6b34",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 15. Taxa per la prestació dels serveis d’intervenció integral de l’administració municipal en les activitats i instal·lacions",
+   "url": "https://espinelves.cat/media/sites/132/OF15_INTER-INTE-1.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF15_INTER-INTE-1.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1343,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1afd4cfd4411b39a6abacd0d4a9610776dba5bb68b25a630ead4909132838c65",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c6b34.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "15"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 15. Taxa per la prestació dels serveis d’intervenció integral de l’administració municipal en les activitats i instal·lacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4cd907",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 16. Taxa per la recollida, tractament i eliminació d’escombraries i altres residus urbans",
+   "url": "https://espinelves.cat/media/sites/132/OF16-TRACTAMENT-I-ELIMINACIO-ESCOMBRARIES.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF16-TRACTAMENT-I-ELIMINACIO-ESCOMBRARIES.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1031,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8b8c4c0ab002a4a3c60702c2e771536b0f87a848541688b6d9e84f9a6751f0f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4cd907.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 16. Taxa per la recollida, tractament i eliminació d’escombraries i altres residus urbans"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--990a60",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 17. Taxa pel subministrament d’aigua",
+   "url": "https://espinelves.cat/media/sites/132/OF17_AIGUA-27102021.pdf",
+   "data": "2021-10-27",
+   "pdf": "https://espinelves.cat/media/sites/132/OF17_AIGUA-27102021.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1285,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7bff189652343f227190eece3910a95b960487df8e36247832be5385e852f0f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--990a60.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 17. Taxa pel subministrament d’aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--186afc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 18. Taxa pel servei de clavegueram",
+   "url": "https://espinelves.cat/media/sites/132/OF18_CLAVEGUERAM.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF18_CLAVEGUERAM.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1292,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0f7d457796ec0f4507fd86a503c1a084f7e6cc992b2e2470d45ef09c7a297c69",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--186afc.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "18"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 18. Taxa pel servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2eb1fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 19. Taxes diverses per altres aprofitaments especials i utilitzacions privatives del domini públic local",
+   "url": "https://espinelves.cat/media/sites/132/OF19-TAXA-APROFITAMENT-I-US-DEL-DOMINI-PUBLIC.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF19-TAXA-APROFITAMENT-I-US-DEL-DOMINI-PUBLIC.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1200,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "940d6a039c8c923ae4b23062c649a37e68e85b91e1dcb520f8547e77410575c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2eb1fd.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "19"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 19. Taxes diverses per altres aprofitaments especials i utilitzacions privatives del domini públic local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ce8f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17063",
+   "titol": "Ordenança Fiscal núm. 20. Reguladora de la taxa per l’estacionament públic de vehicles",
+   "url": "https://espinelves.cat/media/sites/132/OF20-TAXA-ESTACIONAMENT-PUBLIC-VEHICLES.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/OF20-TAXA-ESTACIONAMENT-PUBLIC-VEHICLES.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-fiscals-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 607,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e5aeb9b895ab7f6f5b691d97a113f165ec6a9bee6af87385fa728ebeb06ed19b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ce8f7.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 20. Reguladora de la taxa per l’estacionament públic de vehicles"
+   }
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--372692",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos",
+   "url": "https://espinelves.cat/media/sites/132/pressupost-de-ingressos-2024.pdf",
+   "data": "2024",
+   "pdf": "https://espinelves.cat/media/sites/132/pressupost-de-ingressos-2024.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 192,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "92f12f6d9dba7bb84bd39940fc01d440307caa3d5fd8800d14b92139f7bfcc80",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--372692.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--de1219",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos i despeses",
+   "url": "https://espinelves.cat/media/sites/132/PRESSUPOST-2022.pdf",
+   "data": "2022",
+   "pdf": "https://espinelves.cat/media/sites/132/PRESSUPOST-2022.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 108,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cb3b7ac270696230d86eaa41d3e9f3818b2b396df26d2483888518d5ad0b729d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--de1219.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--0ceb88",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos i despeses",
+   "url": "https://espinelves.cat/media/sites/132/PRESSUPOST-2021.pdf",
+   "data": "2021",
+   "pdf": "https://espinelves.cat/media/sites/132/PRESSUPOST-2021.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 106,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0bcdfa56d6462430c46071b34d92ac20ae5821ce3329971e1574a3dc2eccd8e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0ceb88.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a8bad6",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos i despeses",
+   "url": "https://espinelves.cat/media/sites/132/pressupost-2020.pdf",
+   "data": "2020",
+   "pdf": "https://espinelves.cat/media/sites/132/pressupost-2020.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 112,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d3fe55b44509aee3c39a7356aca095c7a010d4a358cb3793162557ee67cfbb88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a8bad6.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--87d636",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos i despeses",
+   "url": "https://espinelves.cat/media/sites/132/PRESSUPOST-2017_c.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/PRESSUPOST-2017_c.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 111,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "24a0c6a5b80c5bc4c434297452753716c817d1f32c7a94c615620bf73320736a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--87d636.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e0c4f5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos i despeses",
+   "url": "https://espinelves.cat/media/sites/132/PRESSUPOST-2016.pdf",
+   "data": "2016",
+   "pdf": "https://espinelves.cat/media/sites/132/PRESSUPOST-2016.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 119,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8e4b319471c2e9af128fed02eea4f16c676242e640e3aae2713f67dc426e354f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e0c4f5.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--ec3e9b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Despeses",
+   "url": "https://espinelves.cat/media/sites/132/pressupost-de-despesa-2024.pdf",
+   "data": "2024",
+   "pdf": "https://espinelves.cat/media/sites/132/pressupost-de-despesa-2024.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2027,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "b24830386c0da5c1ea5eeb4c22263d62260fdc5c6298987033ce9ccde211c631",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ec3e9b.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--497f45",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos i despeses",
+   "url": "https://espinelves.cat/media/sites/132/20151007173626773.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/20151007173626773.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 170,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "ea0384a6b44d579c684afc7a2473a74e445e18bfe87a86c1b40d369bd1c1ea61",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--497f45.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e52f72",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Despeses",
+   "url": "https://espinelves.cat/media/sites/132/pressupost-2013_resum-despeses.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/pressupost-2013_resum-despeses.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 75,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1e0a9791e501bb6272bd95232dace1004cba1c86572af41c4d3a30328fa43fff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e52f72.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--2e413b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos",
+   "url": "https://espinelves.cat/media/sites/132/pressupost-2013_resum-ingressos.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/pressupost-2013_resum-ingressos.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 82,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cd40b2419a8f9b804f6ee6e3239e90054c2263653bbd633077f4668d90ce2a3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2e413b.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--f5e8ba",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Detall ingressos",
+   "url": "https://espinelves.cat/media/sites/132/pressupost-2013_detall-ingressos.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/pressupost-2013_detall-ingressos.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 350,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ae2127e1d0d12fa337c9fa12985c121aca4067255c4c9dc1ed6689bcf6dd76c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f5e8ba.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--adb100",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Detall despeses",
+   "url": "https://espinelves.cat/media/sites/132/pressupost-2013_detall-despeses.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/pressupost-2013_detall-despeses.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 989,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "1e1cdca7f2966fc89b57d5c81cc68d53fac1b3b96d14034482c3f6797feb9e09",
+   "format": "pdf",
+   "avisos": "1 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--adb100.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--0aaeb2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Resum Despeses",
+   "url": "https://espinelves.cat/media/sites/132/resum-de-despeses2012.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/resum-de-despeses2012.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 79,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4163eb1cf01799092ca8e921d41467e77632c540aa10b9fe919d5724b0a1aaf1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0aaeb2.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--0781d5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Despeses",
+   "url": "https://espinelves.cat/media/sites/132/despeses2012.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/despeses2012.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 884,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9ff2c9c971131bfc4b440f881ae738829e45b7ee766568be233217d5558b90fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0781d5.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--d8fc4c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Resum Ingressos",
+   "url": "https://espinelves.cat/media/sites/132/resum-ingressos2012.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/resum-ingressos2012.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 86,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "119614b063b58acd68445174bd6a3ef9d0796964b838a6bc19f75e4df3b547c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d8fc4c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1f0b82",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17063",
+   "titol": "Ingressos",
+   "url": "https://espinelves.cat/media/sites/132/ingressos2012.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/ingressos2012.pdf",
+   "dins_de": "https://espinelves.cat/navega/pressupostos-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 310,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bc225c69be617d2888c75e43dff656d4461f601c0415cd7b1f12ab2e13dde8c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1f0b82.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21b4a9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17063",
+   "titol": "Ordenança municipal reguladora de la neteja, tancament de terrenys i solars",
+   "url": "https://espinelves.cat/media/sites/132/2011_ordenanca-municipal-reguladora-de-la-neteja-tancament-de-terrenys.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/2011_ordenanca-municipal-reguladora-de-la-neteja-tancament-de-terrenys.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-locals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1886,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bfa1aaabec284711e8ea059c554f0f5c0ed46dab67f355cdb8c83ff532f7d5a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21b4a9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--991725",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17063",
+   "titol": "Ordenança municipal reguladora de l’ús temporal o esporàdic d’edificis, locals i instal·lacions municipals",
+   "url": "https://espinelves.cat/media/sites/132/2011_ordenanca-municipal-reguladora-de-lus-temporal-o-esporadic-dedifici.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/2011_ordenanca-municipal-reguladora-de-lus-temporal-o-esporadic-dedifici.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-locals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1574,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ed4df0e9c1421b803ae62b07bb1c060fa418c38507ed7692b360b87cf630ea18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--991725.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f1376b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17063",
+   "titol": "Ordenança municipal reguladora de la gestió de runes i terres",
+   "url": "https://espinelves.cat/media/sites/132/2011_ordenanca-municipal-reguladora-de-la-gestio-de-runes-i-terres.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/2011_ordenanca-municipal-reguladora-de-la-gestio-de-runes-i-terres.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-locals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4213,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "d6595b5148fa4589d17a4f1e0f077627115a97138836e11002693e926f8ac673",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f1376b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b009f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17063",
+   "titol": "Ordenança municipal per a la tinença d’animals",
+   "url": "https://espinelves.cat/media/sites/132/2011_ordenanca_municipal_tienca_animals.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/2011_ordenanca_municipal_tienca_animals.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-locals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2555,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "3a6a09e6484ed6fb3d051f6f217b54fd52062f8dd45ba2485ff30c641b5f0580",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b009f6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd4e1d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17063",
+   "titol": "Ordenança municipal reguladora del trànsit en el casc urbà",
+   "url": "https://espinelves.cat/media/sites/132/2011_ordenanca-reguladora-circulacio-vehicles-casc-urba.pdf",
+   "data": null,
+   "pdf": "https://espinelves.cat/media/sites/132/2011_ordenanca-reguladora-circulacio-vehicles-casc-urba.pdf",
+   "dins_de": "https://espinelves.cat/seu-electronica/ordenances-locals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3058,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "ae4e050d9e2de0c6d6b21cc2a7d293bebd316fc01a8f372459d47e078087eb0c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd4e1d.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4c267d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17063",
+   "titol": "Subvencions de la Diputació de Girona per a diverses actuacions al municipi d’Espinelves 2026",
+   "url": "https://espinelves.cat/media/sites/132/SUBVENCIONS-DIPUTACIO-2026-correcte.pdf",
+   "data": "2026",
+   "pdf": "https://espinelves.cat/media/sites/132/SUBVENCIONS-DIPUTACIO-2026-correcte.pdf",
+   "dins_de": "https://espinelves.cat/parentpage/subvencions/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 63,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5bfa984eb8c01412bba1e04d09c561067901114b24fd977b7c4be81b092f7052",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4c267d.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--54eeed",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17063",
+   "titol": "Document informatiu de les subvencions 2025",
+   "url": "https://espinelves.cat/media/sites/132/SUBVENCIONS-DIPUTACIO-2025.pdf",
+   "data": "2025",
+   "pdf": "https://espinelves.cat/media/sites/132/SUBVENCIONS-DIPUTACIO-2025.pdf",
+   "dins_de": "https://espinelves.cat/parentpage/subvencions/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 59,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6c78c9e244d51b3fc2f2f7f9dcf1881f31eda895c67d9f14c3e3738420562232",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--54eeed.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6bb487",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17063",
+   "titol": "Document informatiu de les subvencions 2024",
+   "url": "https://espinelves.cat/media/sites/132/SUBVENCIONS-2024_B.pdf",
+   "data": "2024",
+   "pdf": "https://espinelves.cat/media/sites/132/SUBVENCIONS-2024_B.pdf",
+   "dins_de": "https://espinelves.cat/parentpage/subvencions/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 75,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1294a2d1c349876edb3518454ae77cdf30d51bf0bc08346302f2aeca847eb442",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6bb487.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--dc194a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17063",
+   "titol": "Document informatiu de les subvencions 2023",
+   "url": "https://espinelves.cat/media/sites/132/Subvencions-de-la-diputacio-i-dipsalut-2023.pdf",
+   "data": "2023",
+   "pdf": "https://espinelves.cat/media/sites/132/Subvencions-de-la-diputacio-i-dipsalut-2023.pdf",
+   "dins_de": "https://espinelves.cat/parentpage/subvencions/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 193,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ad760360c43d1127a0b1759f64b04092128eb77d0b6d54a65e4d9b9ec942039d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--dc194a.md"
+  }
+ ],
+ "pendents": 0
+}

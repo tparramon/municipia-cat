@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
   "total": 552,
   "pagines": 135,
   "pagines_text": 33,
   "documents": 417,
-  "documents_text": 331,
+  "documents_text": 332,
   "sense_text": 102,
-  "errors": 48,
-  "paraules": 2569984,
+  "errors": 47,
+  "paraules": 2570192,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 27,
   "seccions_antigues": 1,
   "actualitzat_propi": "2021-05-06",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 4897
+  "pagines_pdf": 4898
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--404fd7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2026/11406502-db32-471d-992d-5cc54b7996a4/ACTA%2020260910.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2026/11406502-db32-471d-992d-5cc54b7996a4/ACTA%2020260910.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3707,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "40058b8d11b5f6af92f63a139d631628542b07b5d12baabffd94e07b1d8ed0c2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--404fd7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--384f94",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2244,6 +2226,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a66167.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--404fd7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2026/11406502-db32-471d-992d-5cc54b7996a4/ACTA%2020260910.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2026/11406502-db32-471d-992d-5cc54b7996a4/ACTA%2020260910.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3707,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "40058b8d11b5f6af92f63a139d631628542b07b5d12baabffd94e07b1d8ed0c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--404fd7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b8aab",
@@ -2300,24 +2300,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--25898f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--faf512",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2026/6c4c4a57-48bc-488f-8235-cc05b17f8aef/2026_1_PLE%20EXTRAORDINARI_05022026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2026/6c4c4a57-48bc-488f-8235-cc05b17f8aef/2026_1_PLE%20EXTRAORDINARI_05022026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4748,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "305d54b90fdb8e92dc7abc5fdc4d981424f86030057743d0a5fc1a8a7c7a67cb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--faf512.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3ab9a9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2352,6 +2334,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cf7faf.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--faf512",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2026/6c4c4a57-48bc-488f-8235-cc05b17f8aef/2026_1_PLE%20EXTRAORDINARI_05022026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2026/6c4c4a57-48bc-488f-8235-cc05b17f8aef/2026_1_PLE%20EXTRAORDINARI_05022026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 4748,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "305d54b90fdb8e92dc7abc5fdc4d981424f86030057743d0a5fc1a8a7c7a67cb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--faf512.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e5e971",
@@ -2444,24 +2444,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f31e26.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--555cf8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2025/f8ea6159-c9ca-47ab-b1d0-989fbbc7127e/2025_1_PLE%20EXTRAORDINARI_20022025.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2025/f8ea6159-c9ca-47ab-b1d0-989fbbc7127e/2025_1_PLE%20EXTRAORDINARI_20022025.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5490,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "62174445df8fd7949e26fdaddd6ec39bf6261b05bf99de52f6adf42dedab6ac8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--555cf8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc168a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2478,6 +2460,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc168a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--555cf8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2025/f8ea6159-c9ca-47ab-b1d0-989fbbc7127e/2025_1_PLE%20EXTRAORDINARI_20022025.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2025/f8ea6159-c9ca-47ab-b1d0-989fbbc7127e/2025_1_PLE%20EXTRAORDINARI_20022025.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5490,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "62174445df8fd7949e26fdaddd6ec39bf6261b05bf99de52f6adf42dedab6ac8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--555cf8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--61cbd7",
@@ -2534,24 +2534,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--302abf.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7c377",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2024/2da35801-948f-4a97-a335-cdeee4ecb13c/2024_6_PLE%20ORDINARI_13062024.pdf",
-   "data": "2024",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2024/2da35801-948f-4a97-a335-cdeee4ecb13c/2024_6_PLE%20ORDINARI_13062024.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3016,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "0789af028219145b53c566aaf2fcdce588e39b448c4af96247bd9623e6700ff6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7c377.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7d83ab",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2568,6 +2550,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7d83ab.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7c377",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2024/2da35801-948f-4a97-a335-cdeee4ecb13c/2024_6_PLE%20ORDINARI_13062024.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2024/2da35801-948f-4a97-a335-cdeee4ecb13c/2024_6_PLE%20ORDINARI_13062024.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3016,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0789af028219145b53c566aaf2fcdce588e39b448c4af96247bd9623e6700ff6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7c377.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--69a77a",
@@ -2822,22 +2822,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--34c9eb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c2457",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--540226",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08280",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2022/15391bc4-5374-4e42-8cd3-5819bd6addfc/Acta%2013-12-2022.pdf",
+   "url": "https://media.seu-e.cat/acteca/828020002/2022/a274b403-b14a-41f6-9202-0789bad94ff3/Acta%2018-10-2022.pdf",
    "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/15391bc4-5374-4e42-8cd3-5819bd6addfc/Acta%2013-12-2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/a274b403-b14a-41f6-9202-0789bad94ff3/Acta%2018-10-2022.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2336,
-   "pagines": 5,
+   "paraules": 6126,
+   "pagines": 13,
    "extraccio": "text-natiu",
-   "sha256": "98d0efd3e31ef647dd1410acdd872fe10b32e0e5d370c62e195d67a79d9e1fde",
+   "sha256": "e05ea670d78ae458294267155d0e64af5a048099e73165f9c97956ec55d92ab4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c2457.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--540226.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7eecb4",
@@ -2858,22 +2858,22 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c2457)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--540226",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c2457",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08280",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2022/a274b403-b14a-41f6-9202-0789bad94ff3/Acta%2018-10-2022.pdf",
+   "url": "https://media.seu-e.cat/acteca/828020002/2022/15391bc4-5374-4e42-8cd3-5819bd6addfc/Acta%2013-12-2022.pdf",
    "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/a274b403-b14a-41f6-9202-0789bad94ff3/Acta%2018-10-2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/15391bc4-5374-4e42-8cd3-5819bd6addfc/Acta%2013-12-2022.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6126,
-   "pagines": 13,
+   "paraules": 2336,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "e05ea670d78ae458294267155d0e64af5a048099e73165f9c97956ec55d92ab4",
+   "sha256": "98d0efd3e31ef647dd1410acdd872fe10b32e0e5d370c62e195d67a79d9e1fde",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--540226.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c2457.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a3f61b",
@@ -2894,24 +2894,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a3f61b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59cda4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2022/b0ff21f4-76ac-4fd6-9135-1322e3cdf19d/Acta%20%2028-07-2022.pdf",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/b0ff21f4-76ac-4fd6-9135-1322e3cdf19d/Acta%20%2028-07-2022.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3223,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "5eebbe73f4a73f2bea198351b0b56c42c0a578aa5b71e9feee34ff735d86e927",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59cda4.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--318c12",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2928,6 +2910,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--318c12.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59cda4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2022/b0ff21f4-76ac-4fd6-9135-1322e3cdf19d/Acta%20%2028-07-2022.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/b0ff21f4-76ac-4fd6-9135-1322e3cdf19d/Acta%20%2028-07-2022.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3223,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "5eebbe73f4a73f2bea198351b0b56c42c0a578aa5b71e9feee34ff735d86e927",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59cda4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--58b49b",
@@ -2948,24 +2948,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--58b49b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d5bde",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2022/4a951ac2-311a-44c8-8a21-1b863c04bf50/Acta%2017-03-2022.pdf",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/4a951ac2-311a-44c8-8a21-1b863c04bf50/Acta%2017-03-2022.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5567,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "fd5ac5f0e3c7caa91f9d18c311a93d8888b127710694bd9432e3b783b5478864",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d5bde.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7a21a8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2984,6 +2966,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7a21a8.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d5bde",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2022/4a951ac2-311a-44c8-8a21-1b863c04bf50/Acta%2017-03-2022.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2022/4a951ac2-311a-44c8-8a21-1b863c04bf50/Acta%2017-03-2022.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5567,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "fd5ac5f0e3c7caa91f9d18c311a93d8888b127710694bd9432e3b783b5478864",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d5bde.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0f5483",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3000,25 +3000,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0f5483.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3a2f64",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2021/adb09ea1-4b59-454f-8f55-f09c5d8d5f71/ACTA_PLE__Acta%20del%20Ple%2020211011_19012024-1.PDF",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2021/adb09ea1-4b59-454f-8f55-f09c5d8d5f71/ACTA_PLE__Acta%20del%20Ple%2020211011_19012024-1.PDF",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1160,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "48f7e320b06c86faa5c59a4ae82a8ab88b7b4ef39462a10ab21a74e0e3051cb9",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3a2f64.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4472a8",
@@ -3040,6 +3021,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4472a8.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3a2f64",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2021/adb09ea1-4b59-454f-8f55-f09c5d8d5f71/ACTA_PLE__Acta%20del%20Ple%2020211011_19012024-1.PDF",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2021/adb09ea1-4b59-454f-8f55-f09c5d8d5f71/ACTA_PLE__Acta%20del%20Ple%2020211011_19012024-1.PDF",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1160,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "48f7e320b06c86faa5c59a4ae82a8ab88b7b4ef39462a10ab21a74e0e3051cb9",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3a2f64.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43e8ad",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3057,25 +3057,6 @@
    "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43e8ad.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08dc86",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2020/66023c87-6807-4d86-90d4-5fe143f98839/Acta%20n%fam.2%20-30072020.pdf",
-   "data": "2020-07-30",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2020/66023c87-6807-4d86-90d4-5fe143f98839/Acta%20n%fam.2%20-30072020.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2989,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "f8d2e61736308bb447ebad3e30de7d9bfa78d70e7f1028661d9e123f9db610fe",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08dc86.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7c5b4",
@@ -3097,6 +3078,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e7c5b4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08dc86",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2020/66023c87-6807-4d86-90d4-5fe143f98839/Acta%20n%fam.2%20-30072020.pdf",
+   "data": "2020-07-30",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2020/66023c87-6807-4d86-90d4-5fe143f98839/Acta%20n%fam.2%20-30072020.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2989,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "f8d2e61736308bb447ebad3e30de7d9bfa78d70e7f1028661d9e123f9db610fe",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08dc86.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0648fa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3114,6 +3114,24 @@
    "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0648fa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a53eb9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2016/02525139-88c5-409d-9ba9-08e0078653bd/Acta%20del%20Ple%202%20abril.docx",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2016/02525139-88c5-409d-9ba9-08e0078653bd/Acta%20del%20Ple%202%20abril.docx",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5402,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "4b88869f84eea66c5c9cabce0320f1af8507418978c49a4895f65d6ec472a11e",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a53eb9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--317ad7",
@@ -3135,24 +3153,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--317ad7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a53eb9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2016/02525139-88c5-409d-9ba9-08e0078653bd/Acta%20del%20Ple%202%20abril.docx",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2016/02525139-88c5-409d-9ba9-08e0078653bd/Acta%20del%20Ple%202%20abril.docx",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5402,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "4b88869f84eea66c5c9cabce0320f1af8507418978c49a4895f65d6ec472a11e",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a53eb9.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--247ab3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3169,24 +3169,6 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--247ab3.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4220b5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2015/5c99509e-3845-49d0-b3d5-e9804deb28b7/Acta%20del%20Ple%2011.docx",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/5c99509e-3845-49d0-b3d5-e9804deb28b7/Acta%20del%20Ple%2011.docx",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1074,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "3e2b21e76236e652676805e9c828244f689ae9cb8e27eac91748325c7650fd92",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4220b5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--26c48f",
@@ -3207,6 +3189,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--26c48f.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4220b5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2015/5c99509e-3845-49d0-b3d5-e9804deb28b7/Acta%20del%20Ple%2011.docx",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/5c99509e-3845-49d0-b3d5-e9804deb28b7/Acta%20del%20Ple%2011.docx",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1074,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "3e2b21e76236e652676805e9c828244f689ae9cb8e27eac91748325c7650fd92",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4220b5.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43363c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3223,25 +3223,6 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43363c.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2230d8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2015/4a6801c9-5090-4c4a-95a5-334b6611f937/Acta%208-2015.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/4a6801c9-5090-4c4a-95a5-334b6611f937/Acta%208-2015.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2716,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "08bab326415ac57b9ac407641e47dd47977dbe1f1fd59a908eb127cb3567f6e4",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2230d8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0bffe8",
@@ -3263,6 +3244,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0bffe8.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2230d8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2015/4a6801c9-5090-4c4a-95a5-334b6611f937/Acta%208-2015.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/4a6801c9-5090-4c4a-95a5-334b6611f937/Acta%208-2015.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2716,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "08bab326415ac57b9ac407641e47dd47977dbe1f1fd59a908eb127cb3567f6e4",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2230d8.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e367b7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3280,25 +3280,6 @@
    "avisos": "10 de 11 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e367b7.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11990a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2015/2eff86cf-b0b5-43fa-ba8e-f81099f76ee2/ACTA%20Num.5.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/2eff86cf-b0b5-43fa-ba8e-f81099f76ee2/ACTA%20Num.5.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2287,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "4ed0b1d61e9bfe90b164317ab882cd3e1460881b74f165d90995098804c15f6d",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11990a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--75c38a",
@@ -3320,6 +3301,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--75c38a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11990a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2015/2eff86cf-b0b5-43fa-ba8e-f81099f76ee2/ACTA%20Num.5.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/2eff86cf-b0b5-43fa-ba8e-f81099f76ee2/ACTA%20Num.5.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2287,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "4ed0b1d61e9bfe90b164317ab882cd3e1460881b74f165d90995098804c15f6d",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11990a.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1ac449",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3337,25 +3337,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1ac449.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3f7477",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2015/30ef99c6-3a21-461c-8551-2ce9bfa7368f/Acta%202.2015.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/30ef99c6-3a21-461c-8551-2ce9bfa7368f/Acta%202.2015.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2880,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "4ef6919ca396e9aa6c03bbbe32af8bd4c3d9a7b19fcb177185074a844c4046be",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3f7477.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2bacfe",
@@ -3377,6 +3358,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2bacfe.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3f7477",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2015/30ef99c6-3a21-461c-8551-2ce9bfa7368f/Acta%202.2015.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2015/30ef99c6-3a21-461c-8551-2ce9bfa7368f/Acta%202.2015.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2880,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "4ef6919ca396e9aa6c03bbbe32af8bd4c3d9a7b19fcb177185074a844c4046be",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3f7477.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2e6ba2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3393,24 +3393,6 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2e6ba2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c14281",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2014/14a7a2fe-2918-4616-93cd-0422cac282a3/ACTA%20Sessio%20Ple%20Extraord.%20Nov%202014_delegacio%20compet%20contractio.docx",
-   "data": "2014",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2014/14a7a2fe-2918-4616-93cd-0422cac282a3/ACTA%20Sessio%20Ple%20Extraord.%20Nov%202014_delegacio%20compet%20contractio.docx",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2270,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "bc06dec773e8bb3b2cd78f418a69d0e8786de4c90f7f5f36640ce00ac01bfda9",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c14281.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9d58fc",
@@ -3431,6 +3413,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9d58fc.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c14281",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2014/14a7a2fe-2918-4616-93cd-0422cac282a3/ACTA%20Sessio%20Ple%20Extraord.%20Nov%202014_delegacio%20compet%20contractio.docx",
+   "data": "2014",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2014/14a7a2fe-2918-4616-93cd-0422cac282a3/ACTA%20Sessio%20Ple%20Extraord.%20Nov%202014_delegacio%20compet%20contractio.docx",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2270,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "bc06dec773e8bb3b2cd78f418a69d0e8786de4c90f7f5f36640ce00ac01bfda9",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c14281.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a6269d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3447,24 +3447,6 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a6269d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8496",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2014/ee4cd7c7-1b8b-42bc-b35b-4c5c5070c2e3/Acta%20Sessi%f3%20extraordinari%20Ple%20juliol%202014.docx",
-   "data": "2014",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2014/ee4cd7c7-1b8b-42bc-b35b-4c5c5070c2e3/Acta%20Sessi%f3%20extraordinari%20Ple%20juliol%202014.docx",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1133,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "555e7503be483823f628a2e5db9483cb188243c7b2ca7a8b9115cd5fa580b127",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8496.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--de2f2b",
@@ -3485,6 +3467,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--de2f2b.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8496",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2014/ee4cd7c7-1b8b-42bc-b35b-4c5c5070c2e3/Acta%20Sessi%f3%20extraordinari%20Ple%20juliol%202014.docx",
+   "data": "2014",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2014/ee4cd7c7-1b8b-42bc-b35b-4c5c5070c2e3/Acta%20Sessi%f3%20extraordinari%20Ple%20juliol%202014.docx",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1133,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "555e7503be483823f628a2e5db9483cb188243c7b2ca7a8b9115cd5fa580b127",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8496.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c6e13d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3503,24 +3503,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c6e13d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--359508",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2014/06b15728-5fd2-406c-9698-f4877bdfd2eb/Acta%20Sessi%f3%20Ple%20febrer%202014.docx",
-   "data": "2014",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2014/06b15728-5fd2-406c-9698-f4877bdfd2eb/Acta%20Sessi%f3%20Ple%20febrer%202014.docx",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 609,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "a0226dff78d7df729a276d35a86bc0b2674bd374c508afebc052a9687504cedc",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--359508.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b36ab",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3537,6 +3519,24 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b36ab.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--359508",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2014/06b15728-5fd2-406c-9698-f4877bdfd2eb/Acta%20Sessi%f3%20Ple%20febrer%202014.docx",
+   "data": "2014",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2014/06b15728-5fd2-406c-9698-f4877bdfd2eb/Acta%20Sessi%f3%20Ple%20febrer%202014.docx",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 609,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "a0226dff78d7df729a276d35a86bc0b2674bd374c508afebc052a9687504cedc",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--359508.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--83b103",
@@ -3558,25 +3558,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--83b103.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--81bd0e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2013/8317ff39-2f53-48c4-bb2b-1adb8070acbd/Acta%202.pdf",
-   "data": "2013",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2013/8317ff39-2f53-48c4-bb2b-1adb8070acbd/Acta%202.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2891,
-   "pagines": 7,
-   "extraccio": "ocr",
-   "sha256": "eb64cb5a6b0f43c84cf60628a3b12d7f2a8637b088ce7f469e57d637aa96a61c",
-   "format": "pdf",
-   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--81bd0e.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--765c55",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3594,6 +3575,25 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--765c55.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--81bd0e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2013/8317ff39-2f53-48c4-bb2b-1adb8070acbd/Acta%202.pdf",
+   "data": "2013",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2013/8317ff39-2f53-48c4-bb2b-1adb8070acbd/Acta%202.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2891,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "eb64cb5a6b0f43c84cf60628a3b12d7f2a8637b088ce7f469e57d637aa96a61c",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--81bd0e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--282764",
@@ -3615,22 +3615,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--282764.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b8ad00",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a4bb24",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08280",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2012/7e9af315-d8d8-4e94-b51e-3345a6e5a9d0/Acta%2010.09.2012.odt",
-   "data": "2012",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2012/7e9af315-d8d8-4e94-b51e-3345a6e5a9d0/Acta%2010.09.2012.odt",
+   "url": "https://media.seu-e.cat/acteca/828020002/2011/62cc5617-4cf9-45e0-8b92-a942b3aefc14/Acta%2015.12.2011.doc",
+   "data": "2011",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2011/62cc5617-4cf9-45e0-8b92-a942b3aefc14/Acta%2015.12.2011.doc",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3410,
+   "paraules": 1848,
    "pagines": null,
-   "extraccio": "odt",
-   "sha256": "c13b0d620cf34a77428227d63cd797a7c9bc1a8f59e6fa102fc93d77ebf99278",
-   "format": "odt",
+   "extraccio": "doc (textutil)",
+   "sha256": "d9dfd968bd779eb33d0ceb035017b8e81e0c2a4546d16d89e6a60eff68a16dfb",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b8ad00.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a4bb24.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2fda99",
@@ -3680,25 +3681,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/828020002/2011/2d04aa35-c94c-4069-a381-ad71a776ed00/Acta%2020%20de%20setembre.doc (https://media.seu-e.cat/acteca/828020002/2011/2d04aa35-c94c-4069-a381-ad71a776ed00/Acta%2020%20de%20setembre.doc: És un .doc antic i no hi ha cap convertidor instal·lat (antiword, catdoc o libreoffice))"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a4bb24",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2011/62cc5617-4cf9-45e0-8b92-a942b3aefc14/Acta%2015.12.2011.doc",
-   "data": "2011",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2011/62cc5617-4cf9-45e0-8b92-a942b3aefc14/Acta%2015.12.2011.doc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1848,
-   "pagines": null,
-   "extraccio": "doc (textutil)",
-   "sha256": "d9dfd968bd779eb33d0ceb035017b8e81e0c2a4546d16d89e6a60eff68a16dfb",
-   "format": "doc",
-   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a4bb24.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36ff8f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3735,6 +3717,43 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a1b8fe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b8ad00",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2012/7e9af315-d8d8-4e94-b51e-3345a6e5a9d0/Acta%2010.09.2012.odt",
+   "data": "2012",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2012/7e9af315-d8d8-4e94-b51e-3345a6e5a9d0/Acta%2010.09.2012.odt",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3410,
+   "pagines": null,
+   "extraccio": "odt",
+   "sha256": "c13b0d620cf34a77428227d63cd797a7c9bc1a8f59e6fa102fc93d77ebf99278",
+   "format": "odt",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b8ad00.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5e8eab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08280",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2011/80f0bad4-8b3b-45e8-bb5a-9b0f67fd0c44/Acta%2027.04.2011.doc",
+   "data": "2011",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2011/80f0bad4-8b3b-45e8-bb5a-9b0f67fd0c44/Acta%2027.04.2011.doc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1489,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "2749170ccfe0b1ba4136b018deb39ed64f185ed843e30c7e26e57795b285c015",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5e8eab.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--76bedf",
@@ -3775,25 +3794,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c551c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5e8eab",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2011/80f0bad4-8b3b-45e8-bb5a-9b0f67fd0c44/Acta%2027.04.2011.doc",
-   "data": "2011",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2011/80f0bad4-8b3b-45e8-bb5a-9b0f67fd0c44/Acta%2027.04.2011.doc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1489,
-   "pagines": null,
-   "extraccio": "doc (textutil)",
-   "sha256": "2749170ccfe0b1ba4136b018deb39ed64f185ed843e30c7e26e57795b285c015",
-   "format": "doc",
-   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5e8eab.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--adb405",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3811,25 +3811,6 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87c9b7)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87c9b7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08280",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/828020002/2010/145803a4-5d95-4df2-8606-63c1c97feed4/Acta%2022.10.2010.doc",
-   "data": "2010",
-   "pdf": "https://media.seu-e.cat/acteca/828020002/2010/145803a4-5d95-4df2-8606-63c1c97feed4/Acta%2022.10.2010.doc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1326,
-   "pagines": null,
-   "extraccio": "doc (textutil)",
-   "sha256": "aad51e07eb74ca5f5a16dc95fa50bc324f35903b3b8709fba6f742a14214a2da",
-   "format": "doc",
-   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87c9b7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1f334e",
@@ -3851,22 +3832,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1f334e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3bb783",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87c9b7",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08280",
-   "titol": "Convocatòria del Ple de l'ajuntament del dia 10 de desembre de 2026",
-   "url": "https://seu-e.cat/documents/6365720/0/Convocat%C3%B2ria+del+Ple+de+l%27ajuntament+del+dia+10+de+desembre+de+2026/63782a23-5625-445d-ba3f-8e2290960bdb",
-   "data": "2026-12-10",
-   "pdf": "https://seu-e.cat/documents/6365720/0/Convocat%C3%B2ria+del+Ple+de+l%27ajuntament+del+dia+10+de+desembre+de+2026/63782a23-5625-445d-ba3f-8e2290960bdb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 473,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "4796706e7313deb1eb6b29ecf2c0792910d0009a1b24169fee7144113c75c0a3",
-   "format": "pdf",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/828020002/2010/145803a4-5d95-4df2-8606-63c1c97feed4/Acta%2022.10.2010.doc",
+   "data": "2010",
+   "pdf": "https://media.seu-e.cat/acteca/828020002/2010/145803a4-5d95-4df2-8606-63c1c97feed4/Acta%2022.10.2010.doc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1326,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "aad51e07eb74ca5f5a16dc95fa50bc324f35903b3b8709fba6f742a14214a2da",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3bb783.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87c9b7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4f915a",
@@ -3885,6 +3867,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4f915a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3bb783",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08280",
+   "titol": "Convocatòria del Ple de l'ajuntament del dia 10 de desembre de 2026",
+   "url": "https://seu-e.cat/documents/6365720/0/Convocat%C3%B2ria+del+Ple+de+l%27ajuntament+del+dia+10+de+desembre+de+2026/63782a23-5625-445d-ba3f-8e2290960bdb",
+   "data": "2026-12-10",
+   "pdf": "https://seu-e.cat/documents/6365720/0/Convocat%C3%B2ria+del+Ple+de+l%27ajuntament+del+dia+10+de+desembre+de+2026/63782a23-5625-445d-ba3f-8e2290960bdb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 473,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4796706e7313deb1eb6b29ecf2c0792910d0009a1b24169fee7144113c75c0a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3bb783.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--336b5d",
@@ -4094,25 +4094,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d9171.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2fc0d5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08280",
-   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Delegacions en les tinències d'Alcaldia (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3670801",
-   "data": "2024-09-06",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3670801",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/16515342",
-   "paraules": 191,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "227cde16aa67c17c0e2afca2d0d4bf732659a0c156b5cbdb1fa00987604a4b9a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2fc0d5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe5762",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4246,25 +4227,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e45bc2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e1caa",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08280",
-   "titol": "Calendari i padrons fiscals per a l'any 2020 — Correcció d'errades — Anunci 25/03/2020 / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/temp/03_022020004535.pdf",
-   "data": "2020-03-27",
-   "pdf": "https://bop.diba.cat/temp/03_022020004535.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/9547399",
-   "paraules": 4025,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "a47ed8a2d8b1a762beb53e9f4f1d7774a8813349f9ffd95a87969ed6ae33386e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e1caa.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1b22ab",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4282,6 +4244,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1b22ab.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e1caa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08280",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Correcció d'errades — Anunci 25/03/2020 / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/temp/03_022020004535.pdf",
+   "data": "2020-03-27",
+   "pdf": "https://bop.diba.cat/temp/03_022020004535.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/9547399",
+   "paraules": 4025,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "a47ed8a2d8b1a762beb53e9f4f1d7774a8813349f9ffd95a87969ed6ae33386e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e1caa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c70a0e",
@@ -4340,6 +4321,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5b6252.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--df8c74",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08280",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques, quota municipal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&03/022019004418.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2019-03-28",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&03/022019004418.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/8426542",
+   "paraules": 1208,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "931e120c45f46f847508dd18f54d9901c63d4c3dbdaaf0839d8a32123e00cba0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--df8c74.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7247f3",
@@ -4665,23 +4665,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54ccbd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--df8c74",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a78e04",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08280",
-   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques, quota municipal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&03/022019004418.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2019-03-28",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&03/022019004418.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "titol": "Calendari i padrons fiscals per a l'any 2012 — Correcció d'errades — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012024029.pdf&7798d112d63a6bdb2fb445a26277c74bbc402afe81cba16e7e83dd2bb1541492",
+   "data": "2012-10-25",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012024029.pdf&7798d112d63a6bdb2fb445a26277c74bbc402afe81cba16e7e83dd2bb1541492",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/8426542",
-   "paraules": 1208,
-   "pagines": 4,
+   "fitxa": "https://cido.diba.cat/normativa_local/394939",
+   "paraules": 133,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "931e120c45f46f847508dd18f54d9901c63d4c3dbdaaf0839d8a32123e00cba0",
+   "sha256": "2d3eb458517a308e1f4cd4ff99db6494e11cbd80b1da6e2cfa4effdf3a60b243",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--df8c74.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a78e04.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b75f17",
@@ -4723,25 +4723,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7becf2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a78e04",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08280",
-   "titol": "Calendari i padrons fiscals per a l'any 2012 — Correcció d'errades — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012024029.pdf&7798d112d63a6bdb2fb445a26277c74bbc402afe81cba16e7e83dd2bb1541492",
-   "data": "2012-10-25",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012024029.pdf&7798d112d63a6bdb2fb445a26277c74bbc402afe81cba16e7e83dd2bb1541492",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/394939",
-   "paraules": 133,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2d3eb458517a308e1f4cd4ff99db6494e11cbd80b1da6e2cfa4effdf3a60b243",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a78e04.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0f9587",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4780,6 +4761,26 @@
    "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--af7977.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f44dde",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08280",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 71)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf&37f3f5eb2e17e769f409230f3469dde1a3da59f686fe8b1eef8c827c1f7afee4",
+   "data": "2006-03-24",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_03_20060324_BOPB_20060324_013_015.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/203671",
+   "paraules": 2326,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "5f274adbee9c11352d16987b0217febea427d41b1ed9d051454b90dfb88acb5b",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f44dde.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5d6fcb",
@@ -4922,26 +4923,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cd58df.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f44dde",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08280",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 71)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf&37f3f5eb2e17e769f409230f3469dde1a3da59f686fe8b1eef8c827c1f7afee4",
-   "data": "2006-03-24",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_03_20060324_BOPB_20060324_013_015.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/203671",
-   "paraules": 2326,
-   "pagines": 3,
-   "extraccio": "ocr",
-   "sha256": "5f274adbee9c11352d16987b0217febea427d41b1ed9d051454b90dfb88acb5b",
-   "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f44dde.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9d8af2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4960,6 +4941,40 @@
    "avisos": "9 de 9 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9d8af2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df5f5f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08280",
+   "titol": "https://bop.diba.cat/anunci/908806/notificacio-d-expedients-de-l-administracio-de-l-estat-en-fase-executiva-direccio-provincial-de-la-tresoreria-general-de-la-seguretat-social-de-barcelona",
+   "url": "https://bop.diba.cat/anunci/908806/notificacio-d-expedients-de-l-administracio-de-l-estat-en-fase-executiva-direccio-provincial-de-la-tresoreria-general-de-la-seguretat-social-de-barcelona",
+   "data": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/908806",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3254,
+   "pagines": 128,
+   "extraccio": "text-natiu",
+   "sha256": "f63ce4e4f53ea4c7771954a98504ddeb96322696cddd0de845b82eeb7dcb3956",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (128 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 2–3, 95–96); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df5f5f.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "https://bop.diba.cat/anunci/908806/notificacio-d-expedients-de-l-administracio-de-l-estat-en-fase-executiva-direccio-provincial-de-la-tresoreria-general-de-la-seguretat-social-de-barcelona"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b51c1",
@@ -6206,37 +6221,47 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df5f5f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a6882",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08280",
-   "titol": "https://bop.diba.cat/anunci/908806/notificacio-d-expedients-de-l-administracio-de-l-estat-en-fase-executiva-direccio-provincial-de-la-tresoreria-general-de-la-seguretat-social-de-barcelona",
-   "url": "https://bop.diba.cat/anunci/908806/notificacio-d-expedients-de-l-administracio-de-l-estat-en-fase-executiva-direccio-provincial-de-la-tresoreria-general-de-la-seguretat-social-de-barcelona",
-   "data": null,
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/908806",
+   "titol": "Ordenances fiscals per a l'any 2022 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3145508",
+   "data": "2021-11-08",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3145508",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 3254,
-   "pagines": 128,
+   "paraules": 409,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "f63ce4e4f53ea4c7771954a98504ddeb96322696cddd0de845b82eeb7dcb3956",
+   "sha256": "f4cc11a296f5502a133571b0fd30a70415dcf97dc4079e77f5f228d6f784476f",
    "format": "pdf",
-   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (128 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 2–3, 95–96); la resta del número són altres anuncis.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df5f5f.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a6882.md",
    "classificacio": {
     "codis": [
-     "IBI"
+     "ICIO",
+     "TX-URBANISME"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "IBI": [
-      "1"
+     "ICIO": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "20"
      ]
     },
-    "detall": "https://bop.diba.cat/anunci/908806/notificacio-d-expedients-de-l-administracio-de-l-estat-en-fase-executiva-direccio-provincial-de-la-tresoreria-general-de-la-seguretat-social-de-barcelona"
+    "exercici": 2022,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
    }
   },
   {
@@ -6712,50 +6737,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a6882",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08280",
-   "titol": "Ordenances fiscals per a l'any 2022 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3145508",
-   "data": "2021-11-08",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3145508",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 409,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "f4cc11a296f5502a133571b0fd30a70415dcf97dc4079e77f5f228d6f784476f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a6882.md",
-   "classificacio": {
-    "codis": [
-     "ICIO",
-     "TX-URBANISME"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "ICIO": [
-      "5"
-     ],
-     "TX-URBANISME": [
-      "20"
-     ]
-    },
-    "exercici": 2022,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a33296",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6908,6 +6889,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7bc37d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--726164",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08280",
+   "titol": "Pla de protecció civil — Aprovació inicial — Pla de prevenció d'incendis forestals (PPI), 2020-2025 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020004481.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2020-03-31",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020004481.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/387491",
+   "paraules": 167,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "00ce8d676ff5ced84ecdfb248a8ff1ec9df778e1e292963570413174fb192d72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--726164.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3fb1ce",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6944,25 +6944,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bc439a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--726164",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08280",
-   "titol": "Pla de protecció civil — Aprovació inicial — Pla de prevenció d'incendis forestals (PPI), 2020-2025 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020004481.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2020-03-31",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020004481.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/387491",
-   "paraules": 167,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "00ce8d676ff5ced84ecdfb248a8ff1ec9df778e1e292963570413174fb192d72",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--726164.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74cf8a",
@@ -7424,25 +7405,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e69409.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--beb72c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08280",
-   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial de modificació (DOGC 4708)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/08/20060830/DOGC_20060830_091_091.pdf&0a284ed6998331d678d4a5685b162dbc6c1dd061790d9d909ffec539336a36a4",
-   "data": "2006-08-30",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_08_20060830_DOGC_20060830_091_091.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/1906",
-   "paraules": 1113,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7e8033d3fb9569a857f2f1c5aef3096dbc448304a12d9013792b5bada584451a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--beb72c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd3bc1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7461,6 +7423,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd3bc1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--beb72c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08280",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial de modificació (DOGC 4708)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/08/20060830/DOGC_20060830_091_091.pdf&0a284ed6998331d678d4a5685b162dbc6c1dd061790d9d909ffec539336a36a4",
+   "data": "2006-08-30",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_08_20060830_DOGC_20060830_091_091.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/1906",
+   "paraules": 1113,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7e8033d3fb9569a857f2f1c5aef3096dbc448304a12d9013792b5bada584451a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--beb72c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--995715",
@@ -7522,6 +7503,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87d7ed.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--47cb72",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08280",
+   "titol": "Reglament d'abocament d'aigües residuals de la comarca d'Osona — Aprovació inicial d'adhesió (DOGC 4670)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/07/20060706/DOGC_20060706_103_103.pdf&ea3bb4acb1f6029a49a44044b594a26303b3bf3adfd5213b14e4a0b9d3d81a79",
+   "data": "2006-07-06",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_07_20060706_DOGC_20060706_103_103.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/211569",
+   "paraules": 1223,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2fd98e36a69b19abdc71ff4bd706c4eeff091ab7fa503ceb1f22fffce4eccf8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--47cb72.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--811cf8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -7564,25 +7564,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8932bd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--47cb72",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08280",
-   "titol": "Reglament d'abocament d'aigües residuals de la comarca d'Osona — Aprovació inicial d'adhesió (DOGC 4670)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/07/20060706/DOGC_20060706_103_103.pdf&ea3bb4acb1f6029a49a44044b594a26303b3bf3adfd5213b14e4a0b9d3d81a79",
-   "data": "2006-07-06",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_07_20060706_DOGC_20060706_103_103.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/211569",
-   "paraules": 1223,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2fd98e36a69b19abdc71ff4bd706c4eeff091ab7fa503ceb1f22fffce4eccf8f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--47cb72.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--eddcc7",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -7605,30 +7586,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--eddcc7.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--feb5f4",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 1/26 (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3957720",
-   "data": "2026-06-16",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3957720",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/21068209",
-   "paraules": 298,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "bc59e95a40af7263cbca60af4b3b72e9259da5ad99227f06dfb5ec8d367fc4a5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--feb5f4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--102504",
@@ -7655,6 +7612,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--102504.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--feb5f4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 1/26 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3957720",
+   "data": "2026-06-16",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3957720",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/21068209",
+   "paraules": 298,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bc59e95a40af7263cbca60af4b3b72e9259da5ad99227f06dfb5ec8d367fc4a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--feb5f4.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--144a87",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -7677,6 +7658,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--144a87.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c906c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 2/26 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3970676",
+   "data": "2026-07-17",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3970676",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/21068209",
+   "paraules": 253,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c657953863059db3870a7e1a7892eb7eace93d3418eeda908c456904aaef991a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c906c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e5a908",
@@ -7725,30 +7730,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--50046f.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c906c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 2/26 (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3970676",
-   "data": "2026-07-17",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3970676",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/21068209",
-   "paraules": 253,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c657953863059db3870a7e1a7892eb7eace93d3418eeda908c456904aaef991a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c906c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--15c55c",
@@ -8111,26 +8092,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8404d9.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--38bedc",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació — Plantilla (BOPG 114)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/114/202511405321.pdf",
-   "data": "2025-06-16",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/19020785",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/114/202511405321.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/114/202511405321.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--052a78",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8153,6 +8114,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--052a78.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--38bedc",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació — Plantilla (BOPG 114)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/114/202511405321.pdf",
+   "data": "2025-06-16",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/114/202511405321.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/19020785",
+   "paraules": 208,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "de57afe44d5456b97f1a4b9b28df6b80ec44e47f0cb92ce244bd0615d38b0dda",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--38bedc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--81e520",
@@ -8251,6 +8236,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--24c93b.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e91161",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 3/25 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3815297",
+   "data": "2025-09-15",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3815297",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/19020785",
+   "paraules": 561,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "45d837e65e1ed136611361909dc21a7c04bbcf50f026fd216d53b8db982dc1c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e91161.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec7042",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8297,30 +8306,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d82d7f.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e91161",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 3/25 (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3815297",
-   "data": "2025-09-15",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3815297",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/19020785",
-   "paraules": 561,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "45d837e65e1ed136611361909dc21a7c04bbcf50f026fd216d53b8db982dc1c2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e91161.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6ba01c",
@@ -8755,30 +8740,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4641c8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1424cb",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000246.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2020-01-16",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000246.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9650984",
-   "paraules": 169,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7fcf67431882db27e72cc459c60f9440316c636e2b2f8e256e7eab89d2a061b8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1424cb.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--962e6a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8801,6 +8762,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--962e6a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1424cb",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000246.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2020-01-16",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000246.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9650984",
+   "paraules": 169,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7fcf67431882db27e72cc459c60f9440316c636e2b2f8e256e7eab89d2a061b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1424cb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d9d1a3",
@@ -8923,30 +8908,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b4e243.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a23b9e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022017000186.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2017-01-18",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022017000186.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6788948",
-   "paraules": 177,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0d1df6bfcce19affee93bdaecc4a4d81a35e2792eac3c04acbe0e60df80ac189",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a23b9e.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfb015",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8969,6 +8930,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfb015.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a23b9e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022017000186.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2017-01-18",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022017000186.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6788948",
+   "paraules": 177,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0d1df6bfcce19affee93bdaecc4a4d81a35e2792eac3c04acbe0e60df80ac189",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a23b9e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--66ba62",
@@ -8995,30 +8980,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--66ba62.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b98701",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028610.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2016-01-12",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028610.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6269826",
-   "paraules": 177,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8d5c106cac265af452a3c461dd76812079ffab02108f50cfeb31bf186c603433",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b98701.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9458d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9041,6 +9002,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9458d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b98701",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028610.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2016-01-12",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028610.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6269826",
+   "paraules": 177,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8d5c106cac265af452a3c461dd76812079ffab02108f50cfeb31bf186c603433",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b98701.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--35f0c5",
@@ -9067,30 +9052,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--35f0c5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6d03c8",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004269.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2015-02-23",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004269.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/1698400",
-   "paraules": 319,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d8ea77993143c3c8e62e79deb06fddbf553bda8f4475eeed99260f735a813dfc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6d03c8.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ea2e5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9113,6 +9074,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ea2e5.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6d03c8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004269.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2015-02-23",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004269.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1698400",
+   "paraules": 319,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d8ea77993143c3c8e62e79deb06fddbf553bda8f4475eeed99260f735a813dfc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6d03c8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ae30d0",
@@ -9139,30 +9124,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ae30d0.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a09238",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014004470.pdf&de49dc986cbe00ab95a78f2114ed9b2b1ce3d99ed7402ef97d3aad3e9a5b203a",
-   "data": "2014-03-03",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014004470.pdf&de49dc986cbe00ab95a78f2114ed9b2b1ce3d99ed7402ef97d3aad3e9a5b203a",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/451740",
-   "paraules": 125,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b371b1fb4722da691b1e9bd5da0c5c0927972d77ba3f981973b039bd09b1d1a3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a09238.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--90ebdb",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9185,6 +9146,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--90ebdb.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a09238",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014004470.pdf&de49dc986cbe00ab95a78f2114ed9b2b1ce3d99ed7402ef97d3aad3e9a5b203a",
+   "data": "2014-03-03",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014004470.pdf&de49dc986cbe00ab95a78f2114ed9b2b1ce3d99ed7402ef97d3aad3e9a5b203a",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/451740",
+   "paraules": 125,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b371b1fb4722da691b1e9bd5da0c5c0927972d77ba3f981973b039bd09b1d1a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a09238.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f9902",
@@ -9211,30 +9196,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f9902.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e2d69",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 2/14 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014022060.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2014-08-25",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014022060.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/451740",
-   "paraules": 259,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "35ce5642d0a14548ab2020eafd9fbaaf28c8e190d914ed4e0f119f3ad1de86c9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e2d69.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--161c22",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9257,6 +9218,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--161c22.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e2d69",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 2/14 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014022060.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2014-08-25",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014022060.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/451740",
+   "paraules": 259,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "35ce5642d0a14548ab2020eafd9fbaaf28c8e190d914ed4e0f119f3ad1de86c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e2d69.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2f1c8",
@@ -9283,30 +9268,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2f1c8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec17b3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000641.pdf&2f6e08392a4bf0a66a8965bafbc2e3deac5d3e4cb7f1fc93fdec1162f9785870",
-   "data": "2013-01-16",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000641.pdf&2f6e08392a4bf0a66a8965bafbc2e3deac5d3e4cb7f1fc93fdec1162f9785870",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/424404",
-   "paraules": 119,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "27331098986a52cc35d97d77d0f6f11b4105795aff117a2d6e37fecef81b38bd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec17b3.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--18c611",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9329,6 +9290,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--18c611.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec17b3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000641.pdf&2f6e08392a4bf0a66a8965bafbc2e3deac5d3e4cb7f1fc93fdec1162f9785870",
+   "data": "2013-01-16",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000641.pdf&2f6e08392a4bf0a66a8965bafbc2e3deac5d3e4cb7f1fc93fdec1162f9785870",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/424404",
+   "paraules": 119,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "27331098986a52cc35d97d77d0f6f11b4105795aff117a2d6e37fecef81b38bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec17b3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--204ec1",
@@ -9355,30 +9340,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--204ec1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--321423",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020152.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2014-08-04",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020152.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/424404",
-   "paraules": 134,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "129bd25e57e46a5c9284fc4b7b4d2929f2b45acbd6017f84e7ed1fa604aa1d3c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--321423.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aaf5cd",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9401,6 +9362,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aaf5cd.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--321423",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020152.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2014-08-04",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020152.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/424404",
+   "paraules": 134,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "129bd25e57e46a5c9284fc4b7b4d2929f2b45acbd6017f84e7ed1fa604aa1d3c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--321423.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--33a4fa",
@@ -9427,30 +9412,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--33a4fa.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f4c2ad",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 5/12 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021850.pdf&c54613b6b769dccbafa087d7c07848ea3c32b619c17faae1d2071326c13b31da",
-   "data": "2012-10-04",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021850.pdf&c54613b6b769dccbafa087d7c07848ea3c32b619c17faae1d2071326c13b31da",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397254",
-   "paraules": 117,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d5b3bb7ba830689bfebf491bcaf07803b805e6e5afa8e765a27db9b817d8f5d1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f4c2ad.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a2ca86",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9473,6 +9434,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a2ca86.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f4c2ad",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 5/12 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021850.pdf&c54613b6b769dccbafa087d7c07848ea3c32b619c17faae1d2071326c13b31da",
+   "data": "2012-10-04",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021850.pdf&c54613b6b769dccbafa087d7c07848ea3c32b619c17faae1d2071326c13b31da",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/397254",
+   "paraules": 117,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d5b3bb7ba830689bfebf491bcaf07803b805e6e5afa8e765a27db9b817d8f5d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f4c2ad.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0b2125",
@@ -9499,30 +9484,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0b2125.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5f52da",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 4/12 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025269.pdf&cb1ab1d846080acb9d06e1d30802d971193b754121d4042dd8480b1eaa0cae3f",
-   "data": "2012-11-14",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025269.pdf&cb1ab1d846080acb9d06e1d30802d971193b754121d4042dd8480b1eaa0cae3f",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397254",
-   "paraules": 279,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2c6fc1bef141f64e0eb080b17864c6dbe350f0c572b77c371cf7310d5a7a270d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5f52da.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9c4eaa",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9545,6 +9506,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9c4eaa.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5f52da",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 4/12 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025269.pdf&cb1ab1d846080acb9d06e1d30802d971193b754121d4042dd8480b1eaa0cae3f",
+   "data": "2012-11-14",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025269.pdf&cb1ab1d846080acb9d06e1d30802d971193b754121d4042dd8480b1eaa0cae3f",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/397254",
+   "paraules": 279,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2c6fc1bef141f64e0eb080b17864c6dbe350f0c572b77c371cf7310d5a7a270d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5f52da.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a18e13",
@@ -9571,30 +9556,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a18e13.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3d3e39",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017010.pdf&38cb748e7711348a9a52b0de8c173e1d0a3827d42ea3bbad5148a071334d7ea5",
-   "data": "2013-07-15",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017010.pdf&38cb748e7711348a9a52b0de8c173e1d0a3827d42ea3bbad5148a071334d7ea5",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397254",
-   "paraules": 136,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "35f9ce0fb5adfb8a4bce256e9105e6a21af2c4d2575969733050fc3769ebc140",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3d3e39.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--741ea0",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9617,6 +9578,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--741ea0.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3d3e39",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017010.pdf&38cb748e7711348a9a52b0de8c173e1d0a3827d42ea3bbad5148a071334d7ea5",
+   "data": "2013-07-15",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017010.pdf&38cb748e7711348a9a52b0de8c173e1d0a3827d42ea3bbad5148a071334d7ea5",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/397254",
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "35f9ce0fb5adfb8a4bce256e9105e6a21af2c4d2575969733050fc3769ebc140",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3d3e39.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f6c1ed",
@@ -9643,30 +9628,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f6c1ed.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b3586e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial de modificació pressupostària — 4/11 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&10/022011025236.pdf&7fee2aab1b3c7c85c5e0eb3a1d08e329ece3d99985cc20dc26f31cd4fe82dbfa",
-   "data": "2011-10-26",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&10/022011025236.pdf&7fee2aab1b3c7c85c5e0eb3a1d08e329ece3d99985cc20dc26f31cd4fe82dbfa",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/369946",
-   "paraules": 117,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "621b478f325f7284648c79757d639d98d3675fe396c010a7729b425f61ffa6b8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b3586e.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--719fe8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9689,6 +9650,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--719fe8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b3586e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial de modificació pressupostària — 4/11 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&10/022011025236.pdf&7fee2aab1b3c7c85c5e0eb3a1d08e329ece3d99985cc20dc26f31cd4fe82dbfa",
+   "data": "2011-10-26",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&10/022011025236.pdf&7fee2aab1b3c7c85c5e0eb3a1d08e329ece3d99985cc20dc26f31cd4fe82dbfa",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/369946",
+   "paraules": 117,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "621b478f325f7284648c79757d639d98d3675fe396c010a7729b425f61ffa6b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b3586e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1dce0",
@@ -9715,6 +9700,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1dce0.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b27d95",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva de modificació pressupostària — 3/11 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011028908.pdf&fb59d81df7c7bc3bed5177bd1d702e9dfd6d633145b5db291cd41920d2d6910c",
+   "data": "2011-12-07",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011028908.pdf&fb59d81df7c7bc3bed5177bd1d702e9dfd6d633145b5db291cd41920d2d6910c",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/369946",
+   "paraules": 268,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "654c3bc70e0ee9b2eb6c4e39d209ac2a3fcdbb3ceb7d91eccee79ab0c8bdb65c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b27d95.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--617593",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9739,14 +9748,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--617593.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b27d95",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dd50bc",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva de modificació pressupostària — 3/11 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011028908.pdf&fb59d81df7c7bc3bed5177bd1d702e9dfd6d633145b5db291cd41920d2d6910c",
-   "data": "2011-12-07",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011028908.pdf&fb59d81df7c7bc3bed5177bd1d702e9dfd6d633145b5db291cd41920d2d6910c",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018122.pdf&cc879fb12a76075ae428f561635bd7420ffe358e4ed366d9913b0f5bcb917f0b",
+   "data": "2012-08-06",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018122.pdf&cc879fb12a76075ae428f561635bd7420ffe358e4ed366d9913b0f5bcb917f0b",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9754,13 +9763,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/369946",
-   "paraules": 268,
+   "paraules": 135,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "654c3bc70e0ee9b2eb6c4e39d209ac2a3fcdbb3ceb7d91eccee79ab0c8bdb65c",
+   "sha256": "2f494522de2bc38198763b50a2d97f0556e7133d3d0cd619515e0c6f6c78a1d6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b27d95.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--dd50bc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8fe765",
@@ -9803,28 +9812,28 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091231/B904_20091231_126_126.pdf&4c5aa46fdd66a3c03159a867c0ba3c4f8a03f64a22dbbdd3550a6539bdbfdd9e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dd50bc",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a7c1c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018122.pdf&cc879fb12a76075ae428f561635bd7420ffe358e4ed366d9913b0f5bcb917f0b",
-   "data": "2012-08-06",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018122.pdf&cc879fb12a76075ae428f561635bd7420ffe358e4ed366d9913b0f5bcb917f0b",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 6/10 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010033832.pdf&af83237dd8db1f5e49c261e105fe9aad1d388f7216e2e933be5bf0d675518e8b",
+   "data": "2010-11-23",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010033832.pdf&af83237dd8db1f5e49c261e105fe9aad1d388f7216e2e933be5bf0d675518e8b",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/369946",
-   "paraules": 135,
+   "fitxa": "https://cido.diba.cat/normativa_local/343535",
+   "paraules": 117,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "2f494522de2bc38198763b50a2d97f0556e7133d3d0cd619515e0c6f6c78a1d6",
+   "sha256": "046f375404321c9b0a8797fccddc68128e4ef1e50a9be279cf05754559ba5655",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--dd50bc.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a7c1c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb6ab4",
@@ -9851,30 +9860,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb6ab4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a7c1c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 6/10 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010033832.pdf&af83237dd8db1f5e49c261e105fe9aad1d388f7216e2e933be5bf0d675518e8b",
-   "data": "2010-11-23",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010033832.pdf&af83237dd8db1f5e49c261e105fe9aad1d388f7216e2e933be5bf0d675518e8b",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/343535",
-   "paraules": 117,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "046f375404321c9b0a8797fccddc68128e4ef1e50a9be279cf05754559ba5655",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a7c1c.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e0e47",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9897,6 +9882,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e0e47.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--819dda",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08280",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació pressupostària — 5/10 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010036737.pdf&4b162b21efc4d12b12fa8ca000eaf80a755e18c9e2050f09446d6a3b0db50125",
+   "data": "2010-12-29",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010036737.pdf&4b162b21efc4d12b12fa8ca000eaf80a755e18c9e2050f09446d6a3b0db50125",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/343535",
+   "paraules": 181,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c02ada9a2c3f8d97eecce896198734bdcaf05aed0e6b8aa0a305562235e1264a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--819dda.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc0c3d",
@@ -10003,28 +10012,28 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091125/BOPB_20091125_077_078.pdf&be73f31d8849aee662bc823beb7133b2334a6bc4acc12ae98c9ab751d97ef9c0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--819dda",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b5d9fe",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació pressupostària — 5/10 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010036737.pdf&4b162b21efc4d12b12fa8ca000eaf80a755e18c9e2050f09446d6a3b0db50125",
-   "data": "2010-12-29",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010036737.pdf&4b162b21efc4d12b12fa8ca000eaf80a755e18c9e2050f09446d6a3b0db50125",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Informació pública del compte general (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010026102.pdf&b7ea1e6c6aad0dbfae3ad2eac55edd8ee3e24f5ca657b053ce2535bd8c293c6c",
+   "data": "2010-09-01",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010026102.pdf&b7ea1e6c6aad0dbfae3ad2eac55edd8ee3e24f5ca657b053ce2535bd8c293c6c",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/343535",
-   "paraules": 181,
+   "fitxa": "https://cido.diba.cat/normativa_local/319189",
+   "paraules": 135,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "c02ada9a2c3f8d97eecce896198734bdcaf05aed0e6b8aa0a305562235e1264a",
+   "sha256": "65de0abec0edefa23bcad143012e8dabb6ccbced93cd424f3ec3de73cbd36440",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--819dda.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b5d9fe.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--93dfe3",
@@ -10607,28 +10616,27 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/06/20030621/BOPB_20030621_026_026.pdf&6b4dcd64ff88caabbd855e6af05f0b098c319651dcd1cb7d3ca71184abd1bf08 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b5d9fe",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21d8db",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08280",
-   "titol": "Pressupost i plantilla per a l'any 2009 — Informació pública del compte general (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010026102.pdf&b7ea1e6c6aad0dbfae3ad2eac55edd8ee3e24f5ca657b053ce2535bd8c293c6c",
-   "data": "2010-09-01",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010026102.pdf&b7ea1e6c6aad0dbfae3ad2eac55edd8ee3e24f5ca657b053ce2535bd8c293c6c",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (DOGC 8679)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929998&type=01&language=ca_ES",
+   "data": "2022-05-31",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929998&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/319189",
-   "paraules": 135,
+   "fitxa": "https://cido.diba.cat/oposicions/13599661",
+   "paraules": 370,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "65de0abec0edefa23bcad143012e8dabb6ccbced93cd424f3ec3de73cbd36440",
+   "sha256": "df3a0f8e158f93b4ee008b83c724ed4878e8037735839ed195111c1238eb3ca6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b5d9fe.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21d8db.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--be01d1",
@@ -10654,29 +10662,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--be01d1.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21d8db",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08280",
-   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (DOGC 8679)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929998&type=01&language=ca_ES",
-   "data": "2022-05-31",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929998&type=01&language=ca_ES",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13599661",
-   "paraules": 370,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "df3a0f8e158f93b4ee008b83c724ed4878e8037735839ed195111c1238eb3ca6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21d8db.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--79a141",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -10698,6 +10683,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--79a141.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7481f8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08280",
+   "titol": "1 plaça d'Auxiliar administratiu — Convocatòria (DOGC 8849)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=951215&type=01&language=ca_ES",
+   "data": "2023-02-07",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=951215&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13599661",
+   "paraules": 183,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3e1394b578822c0e427afb31b728c8b4eaa3a0b19f6d2ef04dcf1fd04a185b1d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7481f8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--62368b",
@@ -10761,29 +10769,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80967f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7481f8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08280",
-   "titol": "1 plaça d'Auxiliar administratiu — Convocatòria (DOGC 8849)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=951215&type=01&language=ca_ES",
-   "data": "2023-02-07",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=951215&type=01&language=ca_ES",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13599661",
-   "paraules": 183,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3e1394b578822c0e427afb31b728c8b4eaa3a0b19f6d2ef04dcf1fd04a185b1d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7481f8.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--11b738",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -10805,29 +10790,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--11b738.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--987df1",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08280",
-   "titol": "1 plaça d'Agutzil - subaltern — Modificació — Oferta pública (DOGC 9449)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1018940&type=01&language=ca_ES",
-   "data": "2025-07-08",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1018940&type=01&language=ca_ES",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/19226863",
-   "paraules": 341,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7f3c77fefb7ecbdaf646f1320facd7374dba6d1d7b372aab805b1f353cae97e5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--987df1.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4250d6",
@@ -10853,6 +10815,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4250d6.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--987df1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08280",
+   "titol": "1 plaça d'Agutzil - subaltern — Modificació — Oferta pública (DOGC 9449)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1018940&type=01&language=ca_ES",
+   "data": "2025-07-08",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1018940&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/19226863",
+   "paraules": 341,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7f3c77fefb7ecbdaf646f1320facd7374dba6d1d7b372aab805b1f353cae97e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--987df1.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--040e5d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -10874,6 +10859,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--040e5d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45d167",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08280",
+   "titol": "1 plaça d'Agutzil - subaltern — Convocatòria (DOGC 9506)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024908&type=01&language=ca_ES",
+   "data": "2025-09-25",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024908&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/19226863",
+   "paraules": 219,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f96e4c33e51e2c160450caf525452b8cd6d5c8f396e6400a08b01bdc88cfcc4b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45d167.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--04c71d",
@@ -10937,27 +10945,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c2624a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45d167",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--368150",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08280",
-   "titol": "1 plaça d'Agutzil - subaltern — Convocatòria (DOGC 9506)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024908&type=01&language=ca_ES",
-   "data": "2025-09-25",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024908&type=01&language=ca_ES",
+   "titol": "1 plaça de Peó de la brigada d'obres i serveis — Convocatòria (DOGC 9424)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1015356&type=01&language=ca_ES",
+   "data": "2025-05-30",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1015356&type=01&language=ca_ES",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/19226863",
-   "paraules": 219,
+   "fitxa": "https://cido.diba.cat/oposicions/19428342",
+   "paraules": 203,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "f96e4c33e51e2c160450caf525452b8cd6d5c8f396e6400a08b01bdc88cfcc4b",
+   "sha256": "0eb25fbab108859e318566cb6d37b923c4b69c274526f4b1029bb1e32e71af83",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45d167.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--368150.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d16c72",
@@ -11017,27 +11025,27 @@
    "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=828020002&idEdicte=593225"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--368150",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ff920",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08280",
-   "titol": "1 plaça de Peó de la brigada d'obres i serveis — Convocatòria (DOGC 9424)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1015356&type=01&language=ca_ES",
-   "data": "2025-05-30",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1015356&type=01&language=ca_ES",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3599313",
+   "data": "2024-03-13",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3599313",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/19428342",
-   "paraules": 203,
+   "fitxa": "https://cido.diba.cat/oposicions/17048254",
+   "paraules": 258,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0eb25fbab108859e318566cb6d37b923c4b69c274526f4b1029bb1e32e71af83",
+   "sha256": "5426068145fe1f36e8c9e30c50dae32af5e81a5a0258d1881bc4da64145a4c39",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--368150.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ff920.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f4059a",
@@ -11082,29 +11090,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1007989&type=01&language=ca_ES  (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1007989&type=01&language=ca_ES : El servidor ha respost buit: https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1007989&type)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ff920",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08280",
-   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3599313",
-   "data": "2024-03-13",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3599313",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/17048254",
-   "paraules": 258,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5426068145fe1f36e8c9e30c50dae32af5e81a5a0258d1881bc4da64145a4c39",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ff920.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fb1306",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11126,6 +11111,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fb1306.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47fc29",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08280",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3750848",
+   "data": "2025-04-07",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3750848",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/17048254",
+   "paraules": 7751,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "d4dd9b25447c494562d2ac64c9dbc0aad350edf48d28a6f9792dd62b59687024",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47fc29.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--736262",
@@ -11189,29 +11197,6 @@
    "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=828020002&idEdicte=584041"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47fc29",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08280",
-   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3750848",
-   "data": "2025-04-07",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3750848",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/17048254",
-   "paraules": 7751,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "d4dd9b25447c494562d2ac64c9dbc0aad350edf48d28a6f9792dd62b59687024",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47fc29.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f8b51e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11233,29 +11218,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f8b51e.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41a26b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08280",
-   "titol": "1 plaça de Secretari — Bases específiques. Convocatòria. Temari (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3129930",
-   "data": "2021-10-08",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3129930",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/12332728",
-   "paraules": 6841,
-   "pagines": 20,
-   "extraccio": "text-natiu",
-   "sha256": "eda96789a7dc3497a498aa17c32b932f8324f140669c4f73dc7c5c71a2d2fcfe",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41a26b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8bed41",
@@ -11281,6 +11243,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8bed41.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41a26b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08280",
+   "titol": "1 plaça de Secretari — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3129930",
+   "data": "2021-10-08",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3129930",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12332728",
+   "paraules": 6841,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "eda96789a7dc3497a498aa17c32b932f8324f140669c4f73dc7c5c71a2d2fcfe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41a26b.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9e808c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11302,29 +11287,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9e808c.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--38ae34",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08280",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3511646",
-   "data": "2023-08-22",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3511646",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15940966",
-   "paraules": 394,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "36cf2e5a1587248cde1cec3e2f5abcafffab261c85cee434bc7a35b59ca247c0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--38ae34.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8cccf3",
@@ -11350,6 +11312,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8cccf3.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--38ae34",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08280",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3511646",
+   "data": "2023-08-22",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3511646",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15940966",
+   "paraules": 394,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "36cf2e5a1587248cde1cec3e2f5abcafffab261c85cee434bc7a35b59ca247c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--38ae34.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--92d8c8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -11371,29 +11356,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--92d8c8.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a449e2",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08280",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Rpegim de retribucions (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3804188",
-   "data": "2025-08-06",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3804188",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15940966",
-   "paraules": 271,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "14e0939ed2f00cced675c0ce0141d557a7c8f821acc2655ec723202ae062ad75",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a449e2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b30763",
@@ -11419,6 +11381,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b30763.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a449e2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08280",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Rpegim de retribucions (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3804188",
+   "data": "2025-08-06",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3804188",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15940966",
+   "paraules": 271,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "14e0939ed2f00cced675c0ce0141d557a7c8f821acc2655ec723202ae062ad75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a449e2.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--494b77",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -11440,29 +11425,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--494b77.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--62838f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08280",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012599.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2019-07-15",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012599.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9042349",
-   "paraules": 147,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6844ef8a0661ece8ce51b3cf81bc20a5ed731593c26a0d394b4d0cf454eb5882",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--62838f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5226e8",
@@ -11488,6 +11450,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5226e8.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--62838f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08280",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012599.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2019-07-15",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012599.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9042349",
+   "paraules": 147,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6844ef8a0661ece8ce51b3cf81bc20a5ed731593c26a0d394b4d0cf454eb5882",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--62838f.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--938b7a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -11511,29 +11496,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--938b7a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b9a65d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08280",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació i retribucions (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3393385",
-   "data": "2023-02-17",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3393385",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9042349",
-   "paraules": 256,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "04869934ca0dced2b9cf217fb047d30f5b47385d6f9a5aac46af14b17cf5fb63",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b9a65d.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c1fa4d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -11555,6 +11517,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c1fa4d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b9a65d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08280",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació i retribucions (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3393385",
+   "data": "2023-02-17",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3393385",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9042349",
+   "paraules": 256,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "04869934ca0dced2b9cf217fb047d30f5b47385d6f9a5aac46af14b17cf5fb63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b9a65d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a1006c",
@@ -11601,7 +11586,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--400efe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2fc0d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08280",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Delegacions en les tinències d'Alcaldia (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3670801",
+   "data": "2024-09-06",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3670801",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/16515342",
+   "paraules": 191,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "227cde16aa67c17c0e2afca2d0d4bf732659a0c156b5cbdb1fa00987604a4b9a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2fc0d5.md"
   }
  ],
- "pendents": 48
+ "pendents": 47
 }

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/molletdeperalada/govern-obert-i-transparencia/con
 data: "2019-02-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 39
+paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [CONVENI MARC DE DELEGACIÓ, PER A LA REALITZACIÓ DE LES ACTIVITATS DE
 
@@ -20,5 +20,3 @@ TALLERS DE MEMÒRIA I TALLERS DE GIMNÀSTICA PER A PERSONES GRANS
 ENTRE EL CONSELL COMARCAL DE L'ALT EMPORDÀ I DIVERSOS AJUNTAMENTS
 
 DE LA COMARCA.](http://drive.google.com/open?id=1LuD9PZzl6he8lD3ksg_PVahhgMGdeeyF)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/molletdeperalada/indicadors-de-transparencia)

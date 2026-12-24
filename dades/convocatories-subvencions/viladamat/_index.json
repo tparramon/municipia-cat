@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "17217",
+  "nom": "Viladamat",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://viladamat.cat",
+  "slug_portal": "viladamat"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/viladamat/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-24",
+ "resum": {
+  "total": 4,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2023-4e5872",
+   "titol": "4a Edició Beca per a treballs de recerca de batxillerat i cicles formatius",
+   "data": "2023-09-22",
+   "url": "https://cido.diba.cat/subvencions/16080297",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/16080297 (https://ssl4.ddgi.cat/bopV1/pdf/2021/20/2021200450.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-803f38",
+   "titol": "3a Edició Beca per a treballs de recerca de batxillerat i cicles formatius",
+   "data": "2022-09-23",
+   "url": "https://cido.diba.cat/subvencions/14002250",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/14002250 (https://ssl4.ddgi.cat/bopV1/pdf/2021/20/2021200450.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2021-f6e45f",
+   "titol": "2a Edició Beca per a treballs de recerca de Batxillerat i cicles formatius",
+   "data": "2021-11-26",
+   "url": "https://cido.diba.cat/subvencions/11230930",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11230930 (https://ssl4.ddgi.cat/bopV1/pdf/2021/20/2021200450.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-9509d4",
+   "titol": "Ajuts a particulars i empreses del municipi en el marc de l'estat d'alarma per la COVID-19",
+   "data": "2020-05-15",
+   "url": "https://cido.diba.cat/subvencions/10140072",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/castelletilagornal/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 19,
-  "amb_text": 17,
+  "total": 21,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 168,
+  "pagines": 206,
   "ocr": 5,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-919c67",
@@ -386,6 +386,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-257ca2",
+   "titol": "Conveni tipus entre la Diputació de Barcelona, l'Ajuntament de Castellet i la Gornal i l'Agrupació de Defensa Forestal Puig de l'Àliga per al desenvolupament de programes territorials del pla de suport als municipis en matèria de prevenció d'incendis forestals (2018/0006859)",
+   "data": "2018-09-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0853/2018_11_0853_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0853/2018_11_0853_0.pdf",
+   "fitxer": "documents/CVL-2018-257ca2.md",
+   "pagines": 17,
+   "paraules": 6506,
+   "sha256": "a0a03ed59fb94c1a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-24aad1",
+   "titol": "Conveni de cooperació interadministrativa per a la prestació conjunta del servei del taxi a la comarca de l'Alt Penedès.",
+   "data": "2018-01-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "fitxer": "documents/CVL-2018-24aad1.md",
+   "pagines": 21,
+   "paraules": 16125,
+   "sha256": "9906bb5c693d7832",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
    "motor": "3",
    "fitxa": null
   }

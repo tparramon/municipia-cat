@@ -4,7 +4,7 @@
   "nom": "Clariana de Cardener",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://clarianacardener.ddl.net",
+  "web": "https://clarianacardener.ddl.net",
   "slug_portal": "clarianadecardener"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/clarianadecardener/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 159,
   "amb_text": 159,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1509,
-  "ocr": 11
+  "ocr": 11,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-32e91e",
@@ -483,6 +485,25 @@
    "fitxa": null
   },
   {
+   "id": "AP-2023-c088fd",
+   "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
+   "data": "2023-06-14",
+   "url": "https://media.seu-e.cat/acteca/2507530008/2023/7ca090de-d0ce-42c6-bda9-aeb3c46d4a3f/20230919_ACTA%20DEL%20PLE%202023-0005%20[Acta%20ple%20extraordinari%204.2023%20fi%20mandat].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2507530008/2023/7ca090de-d0ce-42c6-bda9-aeb3c46d4a3f/20230919_ACTA%20DEL%20PLE%202023-0005%20[Acta%20ple%20extraordinari%204.2023%20fi%20mandat].pdf",
+   "fitxer": "documents/AP-2023-c088fd.md",
+   "pagines": 2,
+   "paraules": 510,
+   "sha256": "134a92dddc333700",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "AP-2023-bca99e",
    "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
    "data": "2023-06-14",
@@ -517,25 +538,6 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "AP-2023-c088fd",
-   "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
-   "data": "2023-06-14",
-   "url": "https://media.seu-e.cat/acteca/2507530008/2023/7ca090de-d0ce-42c6-bda9-aeb3c46d4a3f/20230919_ACTA%20DEL%20PLE%202023-0005%20[Acta%20ple%20extraordinari%204.2023%20fi%20mandat].pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2507530008/2023/7ca090de-d0ce-42c6-bda9-aeb3c46d4a3f/20230919_ACTA%20DEL%20PLE%202023-0005%20[Acta%20ple%20extraordinari%204.2023%20fi%20mandat].pdf",
-   "fitxer": "documents/AP-2023-c088fd.md",
-   "pagines": 2,
-   "paraules": 510,
-   "sha256": "134a92dddc333700",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   },

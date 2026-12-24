@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/serradedaro/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 122,
   "amb_text": 0,
-  "sense_document": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 121,
+  "errors": 122,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-e56604",
@@ -208,8 +210,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "serradedaro.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -228,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://serradedaro.cat/media/sites/196/ACORD_PLE-DONAR-COMPTE-PLA-ANUAL-CONTROL-FINANCER-2026.pdf (https://serradedaro.cat/media/sites/196/ACORD_PLE-DONAR-COMPTE-PLA-ANUAL-CONTROL-FINANCER-2026.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://serradedaro.cat/media/sites/196/ACORD_PLE-DONAR-COMPTE-PLA-ANUAL-CONTROL-FINANCER-2026.pdf (https://serradedaro.cat/media/sites/196/ACORD_PLE-DONAR-COMPTE-PLA-ANUAL-CONTROL-FINANCER-2026.pdf: serradedaro.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -23,7 +23,7 @@ Telèfon: 972 78 80 82
 
 Fax: 972 76 50 31
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#630209160d17020e060d1723150a0f0207020e02174d000217)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#94f5fee1fae0f5f9f1fae0d4e2fdf8f5f0f5f9f5e0baf7f5e0)
 
 ##### Horari d’atenció al públic :
 

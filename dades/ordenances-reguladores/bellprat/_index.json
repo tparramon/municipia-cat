@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/bellprat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 5,
   "amb_text": 3,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 7,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-f6c990",
@@ -95,7 +97,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090128/BOPB_20090128_028_028.pdf&364e436046cc56d0823cd1d8b0799c9828df15df2123b3d56a5850cae7518c7d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090128/BOPB_20090128_028_028.pdf&364e436046cc56d0823cd1d8b0799c9828df15df2123b3d56a5850cae7518c7d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090128/BOPB_20090128_028_028.pdf&364e43604",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -114,7 +116,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971224/BOPB_19971224_022_022.pdf&51f0ff89f787e7da759f925e80d7350abbb8fbec6b23140aa4f9d41f9c429da2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971224/BOPB_19971224_022_022.pdf&51f0ff89f787e7da759f925e80d7350abbb8fbec6b23140aa4f9d41f9c429da2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971224/BOPB_19971224_022_022.pdf&51f0ff89f",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

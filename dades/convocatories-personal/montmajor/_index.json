@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/montmajor/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 68,
+  "total": 71,
   "amb_text": 47,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 17,
+  "errors": 20,
   "pagines": 173,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-39f650",
@@ -1319,6 +1319,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7041107"
+  },
+  {
+   "id": "CP-2016-3b11f0",
+   "titol": "Joves en pràctiques (PFO)",
+   "data": "2016-10-26",
+   "url": "http://www.montmajor.cat/media/tauler/bases_generals_jenp16.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.montmajor.cat/media/tauler/bases_generals_jenp16.pdf (http://www.montmajor.cat/media/tauler/bases_generals_jenp16.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2016-69b82b",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2016-09-23",
+   "url": "http://www.montmajor.cat/media/tauler/bases_urgencia.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.montmajor.cat/media/tauler/bases_urgencia.pdf (http://www.montmajor.cat/media/tauler/bases_urgencia.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2015-e7476d",
+   "titol": "1 plaça de Tècnic de la llar d'infants (PFO)",
+   "data": "2015-08-05",
+   "url": "http://www.montmajor.cat/media/noticies/infants.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.montmajor.cat/media/noticies/infants.pdf (http://www.montmajor.cat/media/noticies/infants.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/bonastre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 35,
-  "amb_text": 28,
+  "total": 38,
+  "amb_text": 31,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 113,
+  "pagines": 117,
   "ocr": 0,
-  "pendents": 20
+  "pendents": 17
  },
- "pendents": 20,
+ "pendents": 17,
  "documents": [
   {
    "id": "OR-2025-3524f9",
@@ -692,6 +692,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/6919098"
+  },
+  {
+   "id": "OR-2016-896ad9",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Correcció d'errades — Anunci 04/12/2015 (BOPT 48)",
+   "data": "2016-03-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160310&anyp=2016&num=01700&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160310&anyp=2016&num=01700&v=i",
+   "fitxer": "documents/OR-2016-896ad9.md",
+   "pagines": 1,
+   "paraules": 455,
+   "sha256": "fed003aa8e489949",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/219372"
+  },
+  {
+   "id": "OR-2015-577286",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial de modificació — 3 fitxers (BOPT 281)",
+   "data": "2015-12-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151204&anyp=2015&num=11112&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151204&anyp=2015&num=11112&v=i",
+   "fitxer": "documents/OR-2015-577286.md",
+   "pagines": 2,
+   "paraules": 1043,
+   "sha256": "a2ad86c755aa39e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/219372"
+  },
+  {
+   "id": "OR-2015-d79957",
+   "titol": "Pla de protecció civil — Aprovació inicial — Incendis forestals (BOPT 63)",
+   "data": "2015-03-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150317&anyp=2015&num=02602&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150317&anyp=2015&num=02602&v=i",
+   "fitxer": "documents/OR-2015-d79957.md",
+   "pagines": 1,
+   "paraules": 187,
+   "sha256": "6bc401d612458dea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1724822"
   }
  ]
 }

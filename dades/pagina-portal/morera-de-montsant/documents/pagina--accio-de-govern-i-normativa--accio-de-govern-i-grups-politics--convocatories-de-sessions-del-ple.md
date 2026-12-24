@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lamorerademontsant/govern-obert-i-transparencia/a
 data: "2022-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 168
+paraules: 165
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Convocatòria Ple Juny 2021](https://seu-e.cat/documents/857392/4091782/Convocat%C3%B2ria+Ple+Juny+2021/54c8bacd-4b04-47a4-9908-37cad4eaf120)
 
@@ -50,5 +50,3 @@ motor: "3"
 - [Descarrega Convocatòria ple extraordinari del 26 de setembre](https://seu-e.cat/documents/857392/0/Convocat%C3%B2ria+ple+extraordinari+del+26+de+setembre/a70b576d-dda9-47c3-b06c-da48ff3abfd6)
 
 - [Descarrega Convocatòria Ple Ordinari 4 art Trimestre 2022](https://seu-e.cat/documents/857392/0/Convocat%C3%B2ria+Ple+Ordinari+4+art+Trimestre+2022/18beba65-a645-43b4-b5ed-29cbd410212e)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lamorerademontsant/indicadors-de-transparencia)

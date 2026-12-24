@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1071
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 D’acord amb l’article 21.1 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del Règim Local, així com l’article 53.1 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i del règim local de Catalunya, l’alcalde o alcaldessa presideix la corporació i té atribuïdes les següents funcions:
 

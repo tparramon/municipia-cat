@@ -1,0 +1,317 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--069a8a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25151"
+titol: "MP POUM A_LA GUINGUETA / B_PUIGGALI DOC COMPRENSIU"
+url: "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_la-guingueta-b_puiggali/20260616_20260518_mppoum_a_lg_b_pg_doc_comprensiu_sign_dilig.pdf/view"
+pdf: "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-puntual-del-poum-a_la-guingueta-b_puiggali/20260616_20260518_mppoum_a_lg_b_pg_doc_comprensiu_sign_dilig.pdf/view"
+pagines: 7
+paraules: 790
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>Saltar al contingut Saltar a la navegació Informació de contacte</u> 
+
+### Menú 
+
+- ○ ○ ○ ○ 
+
+   - 
+
+   - 
+
+   - ○ 
+
+- ○ ○ ○ ○ ○ ○ ○ 
+
+   - 
+
+- ○ ○ ○ ○ ○ ○ 
+
+   - 
+
+   - ○ ○
+
+<!-- pàgina 2 -->
+
+- 
+
+- 
+
+- 
+
+- 
+
+• 
+
+- ○ 
+
+- 
+
+• 
+
+   - 
+
+   - 
+
+   - 
+
+   - 
+
+   - 
+
+- 
+
+   - 
+
+   - 
+
+   - 
+
+- ○ 
+
+   - 
+
+Cerca Cerca 
+
+- <u>Inici</u> 
+
+- <u>Contacte</u> 
+
+<u>[image] Ajuntament d'Olius</u> 
+
+- [image] 12º / 1º
+
+<!-- pàgina 3 -->
+
+- ○ <u>Inici</u> 
+
+   - <u>Contacte</u> 
+
+- Choose language 
+
+- Cerca 
+
+- <u>Ajuntament</u> 
+
+   - <u>Alcaldia</u> 
+
+   - <u>Composició Consistori</u> 
+
+   - <u>Reglaments i normatives</u> 
+
+   - <u>Informació Urbanística</u> 
+
+   - <u>Atenció ciutadana</u> 
+
+   - <u>Cartipàs Municipal</u> 
+
+   - <u>ACCIÓ CLIMÀTICA i Medi Ambient</u> 
+
+   - <u>Plans d'emergència i protecció</u> 
+
+- <u>El Municipi</u> 
+
+   - <u>En xifres</u> 
+
+   - <u>Història i patrimoni</u> 
+
+   - <u>Turisme</u> 
+
+   - <u>TRANSPORTS</u> ic 
+
+   - <u>Recull fotogràfic</u> 
+
+   - <u>El Pi de Sant Just - celebració del 50è aniversari</u> 
+
+   - ○ <u>LLIBRE DE LA GENT GRAN D'OLIUS - HISTÒRIES SÀVIES DEL MUNICIPI D'OLIUS</u> 
+
+   - <u>INFORMACIO PLA ALFA AL MUNICIPI</u> 
+
+- <u>Tràmits</u> 
+
+   - <u>Obtenir el meu idCAT Mòbil</u> 
+
+   - <u>Seu electrònica - Instància genèrica, tràmits i gestions</u> 
+
+   - ○ <u>CANAL EMPRESA - (FUE) FINESTRA ÚNICA EMPRESARIAL</u> 
+
+   - <u>PADRÓ HABITANTS</u> 
+
+   - <u>Canal de denúncies - Llei 2/2023</u> 
+
+   - <u>Tauler Electrònic</u> 
+
+   - <u>EXPOSICIÓ PÚBLICA</u> il Contractant 
+
+   - <u>Perfil Contractant</u> 
+
+   - <u>Factura Electrònica</u>
+
+<!-- pàgina 4 -->
+
+- <u>COM CREAR FACTURES AL NOU PORTAL DE LLIURAMENT E-FACT</u> 
+
+   - <u>COMUNICACIÓ I/O PERMÍS D'OBRES</u> 
+
+   - <u>COM FER EL CANVI DE DOMICILI DEL VEHICLE ON S'ESTIGUI EMPADRONAT</u> 
+
+   - <u>REGISTRE D'ANIMALS DE COMPANYIA</u> 
+
+   - ○ <u>SERVEI DE VÍDEO ATENCIÓ DE TRIBUTS DE LLEIDA</u> 
+
+- <u>Guia</u> 
+
+   - <u>Mapa interactiu</u> 
+
+   - <u>Directori</u> 
+
+   - <u>Telèfons d'interès</u> 
+
+- <u>Actualitat</u> 
+
+   - <u>Agenda</u> 
+
+   - <u>Notícies</u> 
+
+   - <u>Avisos / Pregons</u> 
+
+   - <u>Altres publicacions</u> 
+
+   - <u>Destacats</u> 
+
+- <u>RECOLLIDA PaP</u> 
+
+   - <u>NOTÍCIES RECOLLIDA PaP</u> 
+
+   - <u>INFORMES RECOLLIDA PORTA A PORTA</u> 
+
+   - <u>CALENDARIS RECOLLIDA PaP 2026</u> 
+
+- <u>ESPORTS</u> 
+
+   - <u>PISCINES MUNICIPALS EL PI</u> 
+
+   - ○ <u>RESERVA EN LÍNIA DE LES PISTES POLIESPORTIVA I PÀDEL</u> 
+
+[image] 
+
+Sou a: 
+
+1. <u>Inici</u>
+
+<!-- pàgina 5 -->
+
+2. <u>Ajuntament</u> 
+
+3. <u>Informació Urbanística</u> 
+
+4. <u>MODIFICACIÓ PUNTUAL DEL POUM A_LA GUINGUETA / B_PUIGGALÍ (Aprovació inicial - agost 2026)</u> 
+
+5. MP POUM A_LA GUINGUETA / B_PUIGGALI DOC COMPRENSIU 
+
+# **MP POUM A_LA GUINGUETA / B_PUIGGALI DOC COMPRENSIU** 
+
+<u>[image]</u> 
+
+<u>20260616_20260518_MpPOUM_A_LG_B_PG_DOC_COMPRENSIU_sign_DILIG.pdf</u> — 8540 KB 
+
+<u>Navegació</u> 
+
+- <u>Alcaldia</u> 
+
+- <u>Composició Consistori</u> 
+
+- <u>Reglaments i normatives</u> 
+
+- <u>Informació Urbanística</u> 
+
+   - <u>Visor de cartografia</u> 
+
+   - <u>Visor de planejament urbanístic</u> 
+
+   - ○ <u>Visor d’incidències de carreteres de la Diputació de Lleida</u> 
+
+   - <u>Visor i normativa urbanística Generalitat de CatalunyaPOUM</u> 
+
+   - ○ <u>[image] PROPOSTA MODIFICACIÓ PUNTUAL POUM OLIUS ARTICLES 121, 130, 138, 140 I 141</u> 
+
+   - ○ <u>MODIFICACIÓ PUNTUAL DEL CATÀLEG DE MASIES I CASES RURALS - FITXA B-10 (MASIA) (Aprovació inicial - febrer 2025)</u> 
+
+   - <u>MODIFICACIÓ PUNTUAL DEL CATÀLEG DE MASIES I CASES RURALS - FITXA B-10 (MASIA) (Aprovació provisional - març 2025)</u>
+
+<!-- pàgina 6 -->
+
+<!-- Start of picture text -->
+○ PLA ESPECIAL URBANÍSTICA D'USOS I<br>ORDENACIÓ D'EQUIPAMENTS (Aprovació definitiva -<br>febrer 2025)<br>○ MODIFICACIÓ PUNTUAL DEL POUM - REGULACIÓ<br>ENERGIES RENOVABLES EN SNU (Aprovació inicial -<br>maig 2025)<br>○ PROJECTE DE LES OBRES DE FORMACIÓ DE<br>NOVES CUNETES DE FORMIGÓ AL CAMÍ DE<br>SERROLS - CAL TEIXIDOR<br>○ MODIFICACIÓ PUNTUAL DEL POUM A_LA<br>GUINGUETA / B_PUIGGALÍ (Aprovació inicial - agost<br>2026)<br>■ [image] MP POUM A_LA GUINGUETA /<br>B_PUIGGALI DOC COMPRENSIU<br>■ [image] MP POUM A_LA GUINGUETA /<br>B_PUIGGALI<br>○ MODIFICACIÓ PUNTUAL DEL POUM - REGULACIÓ<br>ENERGIES RENOVABLES EN SNU (Aprovació<br>provisional - abril 2026)<br>○ MODIFICACIÓ PUNTUAL DEL POUM<br>A_CONDICIONS EDIFICACIÓ/ B_SSTT EN SU<br>(Aprovació inicial - Agost 2026)<br>○ PROJECTE DE CONSTRUCCIÓ DE COBERT PER A<br>CONTENIDORS<br>○ MODIFICACIÓ PUNTUAL DEL POUM<br>A_CONDICIONA EDIFICACIÓ/ B_SSTT EN SU<br>(Aprovació provisional - Octubre2026)<br>○ PROJECTE DE CONSTRUCCIÓ DE 12 PISTES DE<br>BITLLES CATALANES AL PI DE SANT JUST<br>○ PROJECTE SNU CONSTRUCCIÓ EXPLOTACIÓ<br>AVÍCOLA COR DE ROURE<br><!-- End of picture text -->
+
+- <u>Atenció ciutadana</u> 
+
+- <u>Cartipàs Municipal</u> 
+
+- <u>ACCIÓ CLIMÀTICA i Medi Ambient</u> 
+
+- <u>Plans d'emergència i protecció</u>
+
+<!-- pàgina 7 -->
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+Compartir 
+
+- <u>facebook</u> 
+
+- <u>twitter</u> 
+
+- <u>linkedin</u> 
+
+- <u>Whatsapp</u> 
+
+<u>[image]</u> 
+
+### <u>Ajuntament d'Olius</u> 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+- <u>instagram</u> 
+
+- Ajuntament d'Olius 
+
+- Plaça de l'Olivera, 1, Olius 
+
+- Tel: <u>973480961</u> 
+
+- 25280 
+
+- P2518900B 
+
+- <u>ajuntament@olius.cat</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar Cerca
+

@@ -1,0 +1,88 @@
+# Graf de fonts de Guixers (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25111"
+nom: Guixers
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/guixers/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://www.guixers.cat
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://guixers.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+diposits:
+  - https://seu-e.cat/documents/
+arengades:
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.guixers.cat/ajuntament/ordenances-municipals/ordenances-municipals
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.guixers.cat/ajuntament/subvencions-nominatives-2024/subvencions-nominatives-2024
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.guixers.cat/ajuntament/subvencions-nominatives-2024/subvencions-nominatives-2025
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/urbanisme/planejament-urbanistic
+    node: web
+    metode: crawl-web
+    profunditat: 2
+    url: https://www.guixers.cat/ajuntament/informacio-urbanistica
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 31 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200
+      el 2026-12-24).
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.guixers.cat/ajuntament/ordenances-municipals
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: participacio/processos-participatius-en-tramit
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://www.guixers.cat/tramits/participacio-ciutadana-en-processos-normatius
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal.

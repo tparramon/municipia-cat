@@ -1,0 +1,185 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--066507"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17088"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/1708870005/2026/1fb13220-e4ee-480d-b45c-81835331a290/ACTA%20PLE%20ORDINARI%20GENER%202026.pdf"
+data: "2026"
+pdf: "https://media.seu-e.cat/acteca/1708870005/2026/1fb13220-e4ee-480d-b45c-81835331a290/ACTA%20PLE%20ORDINARI%20GENER%202026.pdf"
+pagines: 5
+paraules: 1737
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 698f3d2f-6fbe-4486-bc89-10979212bb8e Origen: Administració Identificador document: ES_L01170887_2026_34170548 Data d'impressió: 30/04/2026 13:56:03 Pàgina 1 de 5 
+
+ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2026000012 SIGNATURES 1.- OLGA SERRATS JUANOLA (SIG) (Secretària - Interventora), 04/02/2026 11:54 2.-  JORDI PUIG (R: P1709500A) (Alcalde), 04/02/2026 11:55 
+
+
+**ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 13 DE GENER DE 2026** 
+
+**Identificació de la sessió:** Núm.  PLE2026000001 Caràcter: Sessió Ordinària Data: 13 de gener de 2026 Hora d’inici: 20:35 h Hora de fi: 20:54 h Lloc: Sala de Plens 
+
+**Hi assisteixen:** Jordi Puig Castellano, Alcalde Joaquim Tremoleda Trilla, 1r Tinent D'alcaldia Nuria Serrat Clausell, Regidora Joan Marc Trulls Vilarrodona, Regidor Maria Nicolas Llorens, Regidora Josep Maria Capallera Arnau, Regidor Josep Antoni Ginesta Pujadas, Regidor 
+
+Olga Serrats Juanola, Secretària 
+
+**Amb veu i sense vot:** Robert Capallera Sergi Horts 
+
+**Han excusat la seva absència:** Cap 
+
+**Desenvolupament de la sessió:** 
+
+Un cop la secretària ha comprovat l’existència del quòrum que cal perquè es pugui iniciar la sessió, es comencen a tractar els assumptes inclosos en l’ordre del dia. 
+
+# **1.0.- APROVACIÓ ACTA ANTERIOR** 
+
+Vista l’acta de la sessió de data 16 de desembre de 2025 (14/2025) i pendent d’aprovació. 
+
+És aprovada amb el vot favorable dels 7 assistents. 
+
+# **2.0.- DONAR COMPTE DELS DECRETS D'ALCALDIA** 
+
+Com a Secretària - Interventora dono comptes dels següents decrets d'alcaldia dictats des del num 289 a 334 de 2025 i de l’1 al 8 de 2026:
+
+<!-- pàgina 2 -->
+
+DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2026000012 Codi Segur de Verificació: SIGNATURES 698f3d2f-6fbe-4486-bc89-10979212bb8e 1.- OLGA SERRATS JUANOLA (SIG) (Secretària - Interventora), 04/02/2026 11:54 Origen: Administració 2.-  JORDI PUIG (R: P1709500A) (Alcalde), 04/02/2026 11:55 Identificador document: ES_L01170887_2026_34170548 Data d'impressió: 30/04/2026 13:56:03 Pàgina 2 de 5 
+
+
+|**Nº de Decret**|**Nº**<br>**Expedient**|**Data**|**Títol**|
+|---|---|---|---|
+|2026DECR000008|X2026000007|08/01/2026|DEC ALCALDIA BESTRETA CAIXA FIXA NURIA<br>SERRAT CLAUSELL|
+|2026DECR000007|X2025000779|08/01/2026|DEC<br>DECRET<br>APROVACIO<br>CONTRACTACIO<br>WCPUBLICS|
+|2026DECR000006|X2025000744|08/01/2026|DEC<br>ALCALDIA<br>RECTIFICACIO<br>ACCEPTACIO<br>RENUNCIA NINXOLS 17 I 19|
+|2026DECR000005|X2025000784|08/01/2026|DEC ALCALDIA DEVOLUCIO FIANÇA US PRIVATIU<br>CADIRES 25 DESEMBRE|
+|2026DECR000004|X2025000744|05/01/2026|DEC ALCALDIA ACCEPTACIO RENUNCIA NINXOLS<br>17 I 19|
+|2026DECR000003|X2025000714|05/01/2026|DEC DECRET ALCALDIA ELECCIONS AGRARIES<br>2026|
+|2026DECR000002|X2025000634|02/01/2026|DEC ALCALDIA COMUNICACIO PREVIA OBRA I OVP<br>PER ARREMOLINAT CORTS C/ SERRA 7|
+|2026DECR000001|X2025000476|02/01/2026|DEC ALCALDIA  LLICENCIA OBRES CONSTRUCCIO<br>PISCINA MAS RICARBO|
+|2025DECR000334|X2025000784|30/12/2025|DEC<br>ALCALDIA US<br>PRIVATIU CADIRES 25<br>DESEMBRE|
+|2025DECR000333|X2025000655|30/12/2025|DEC ALCALDIA COMPLIMENT MATERIAL PER FER<br>LA QUINA DE LLADO 25 DESEMBRE|
+|2025DECR000332|X2025000776|19/12/2025|DEC ALCALDIA CESSIO US TAULELL DE NUMEROS<br>PER QUINA AMPA NAVATA 1 GENER|
+|2025DECR000331|X2025000772|18/12/2025|<br>DEC ALCALDIA BESTRETA CAIXA FIXA JORDI PUIG<br>CASTELLANO|
+|2025DECR000330|X2025000768|18/12/2025|DEC ALCALDIA CESSIO US TAULELL DE NUMEROS<br>PER QUINA NAVATA 27 DESEMBRE|
+|2025DECR000329|X2025000766|17/12/2025|DEC ALCALDIA DIETES I DESPLAÇAMENT MERCE<br>CABANAS|
+|2025DECR000328|X2025000752|17/12/2025|APROVACIO NOMINES I ASSISTENCIES DESEMBRE|
+|2025DECR000327|X2025000765|17/12/2025|DEC ALCALDIA CESSIO US TAULELL DE NUMEROS<br>PER QUINA NAVATA|
+|2025DECR000326|X2025000734|17/12/2025|DEC ALCALDIA CESSIO US PAVELLO PER ASSAJOS<br>I CONCERT DE NADAL ESCOLA|
+|2025DECR000325|X2025000738|17/12/2025|APROVACIO FACTURES MES DE DESEMBRE|
+|2025DECR000324|X2025000753|16/12/2025|DEC decret Contractar amb MICELI RURAL COOP<br>Diagnosi de reptes i potencials per la generació de<br>polítiques d’habitatge regeneratives a Lladó|
+|2025DECR000323|X2025000656|16/12/2025|DEC DECRRET LIQUIDACIO PROVISIONAL ICIO<br>TAXA I GARANTIA|
+|2025DECR000322|X2025000756|15/12/2025|DEC ALCALDIA BESTRETA CAIXA FIXA SONIA<br>CARAGOL|
+|2025DECR000321|X2025000683|15/12/2025|DEC ALCALDIA DIETES I DESPLAÇAMENTS OLGA<br>SERRATS|
+
+<!-- pàgina 3 -->
+
+DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2026000012 Codi Segur de Verificació: SIGNATURES 698f3d2f-6fbe-4486-bc89-10979212bb8e 1.- OLGA SERRATS JUANOLA (SIG) (Secretària - Interventora), 04/02/2026 11:54 Origen: Administració 2.-  JORDI PUIG (R: P1709500A) (Alcalde), 04/02/2026 11:55 Identificador document: ES_L01170887_2026_34170548 Data d'impressió: 30/04/2026 13:56:03 Pàgina 3 de 5 
+
+
+|2025DECR000320|X2025000746|15/12/2025|DEC RECTIFICATIU SUBVENCIO AFA ESCOLA 2025|
+|---|---|---|---|
+|2025DECR000319|X2025000743|12/12/2025|DEC ALCALDIA US PRIVATIU TAULES I CADIRES<br>DINAR CAÇADORS|
+|2025DECR000318|X2025000704|12/12/2025|DEC ALCALDIA CESSIO ESPAI PER BUSTIA CORREU<br>POSTAL C/ DELS HORTS|
+|2025DECR000317|X2025000730|11/12/2025|DEC ORDRE DEL DIA 10122025|
+|2025DECR000316|X2025000751|11/12/2025|APROVACIO EXTRES DE NADAL|
+|2025DECR000315|X2025000746|10/12/2025|DEC ALCALDIA SUBVENCIO AFA 2025|
+|2025DECR000314|X2025000705|10/12/2025|DEC DEV. INGRESSOS INDEGUTS FUITA AIGUA<br>MARIA TERESA GUELL|
+|2025DECR000313|X2025000659|10/12/2025|APROVACIO FACTURES NOVEMBRE|
+|2025DECR000312|X2025000690|10/12/2025|DEC ALCALDIA DEVOLUCIO FIANÇA BAR PISCINA<br>28 NOVEMBRE|
+|2025DECR000311|X2025000696|10/12/2025|DEC ALCALDIA DEVOLUCIO FIANÇA BAR PISCINA 8<br>DESEMBRE|
+|2025DECR000310|X2025000608|10/12/2025|APROVACIO FACTURES OCTUBRE|
+|2025DECR000309|X2025000656|09/12/2025|DEC<br>ALCALDIA<br>FINALITZACIO<br>EDIFICI<br>PLURIFAMILIAR C/BESALU 6|
+|2025DECR000308|X2025000739|09/12/2025|DEC ALCALDIA CESSIO US SALA SANT JOAN PER<br>DONACIO DE SANG|
+|2025DECR000307|X2025000733|28/11/2025|APROVACIO APROVACIO NOMINES, ASSISTENCIES<br>I REGULARITZACIÓ MES DE NOVEMBRE|
+|2025DECR000306|X2025000726|21/11/2025|DEC ALCALDIA TARGETA APARCAMENT LOLA<br>VENTOS|
+|2025DECR000305|X2025000720|20/11/2025|DEC decret alcaldica reconeixement trienni a<br>funcionari de carrera|
+|2025DECR000304|X2025000710|20/11/2025|DEC BESTRETA CAIXA FIXA 13-25 ROSA BADRUNA|
+|2025DECR000303|X2025000728|20/11/2025|DEC ORDRE DEL DIA 20112025|
+|2025DECR000302|X2025000707|17/11/2025|DEC DECRET ALCALDIA AROVACIO CONVENI<br>INTERADMINISTRATIU AMB AJUNT DE NAVATA|
+|2025DECR000301|X2025000696|17/11/2025|DEC ALCALDIA CESSIO US BAR PISCINA 8<br>DESEMBRE|
+|2025DECR000300|X2025000658|17/11/2025|DEC ALCALDIA CESSIO US SALA SANT JOAN<br>JORNADA DE TERAPIES 13 DESEMBRE|
+|2025DECR000299|X2025000652|17/11/2025|DEC DEV. INGRESSOS INDEGUTS FUITA AIGUA<br>GERMAN DE SOLER|
+|2025DECR000298|X2025000709|14/11/2025|DEC ALCALDIA ACTIVITAT MARATO TV3 PLAÇA<br>MAJOR 15 DESEMBRE|
+|2025DECR000297|X2025000503|14/11/2025|DEC DECRET RECTIFICATIU LLISTA DEFINITVA<br>ADMESOS EXCLOSOS , TRIBUNAL I DATA PROVES|
+|2025DECR000296|X2025000503|11/11/2025|DEC<br>DECRET<br>ALCALDIA LLISTA DEFINITVA<br>ADMESOS I EXCLOSOS I DATA PROVES AUXILIAR<br>ADM 11112025|
+|2025DECR000295|X2025000693|11/11/2025|DEC ALCALDIA  DEVOLUCIO FIANÇA CESSIO US<br>BAR PISCINA 8 DE NOVEMBRE|
+
+<!-- pàgina 4 -->
+
+DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2026000012 Codi Segur de Verificació: SIGNATURES 698f3d2f-6fbe-4486-bc89-10979212bb8e 1.- OLGA SERRATS JUANOLA (SIG) (Secretària - Interventora), 04/02/2026 11:54 Origen: Administració 2.-  JORDI PUIG (R: P1709500A) (Alcalde), 04/02/2026 11:55 Identificador document: ES_L01170887_2026_34170548 Data d'impressió: 30/04/2026 13:56:03 Pàgina 4 de 5 
+
+
+|2025DECR000294 X2025000514|11/11/2025 DEC PADRO TAXA COMUNITAT ENERGETICA 2025|
+|---|---|
+|2025DECR000293 X2024000250|11/11/2025 DEC<br>ALCALDIA<br>RECTIFICATIU<br>CONCESSIO<br>COLUMBARI Nº1 JOSEP MARIA CAPALLERA|
+|2025DECR000292 X2024000250|10/11/2025 DEC ALCALDIA  CONCESSIO COLUMBARI Nº1<br>JOSEP MARIA CAPALLERA|
+|2025DECR000291 X2025000690|07/11/2025 DEC ALCALDIA CESSIO US BAR PISCINA 28<br>NOVEMBRE|
+|2025DECR000290 X2025000693|07/11/2025 DEC ALCALDIA CESSIO US BAR PISCINA 8 DE<br>NOVEMBRE|
+|2025DECR000289 X2025000436|07/11/2025 DEC ALCALDIA OCUPACIO VIA PUBLICA OBRES C/<br>GRAN 23/10|
+
+
+**El Ple es dona per assabentat.** 
+
+# **3.0.- LIQUIDACIO CONTRACTE I DEVOLUCIO GARANTIA :MILLORA DELS ACCESOS I L'ENTORN AL BCIN DE SANTA MARIA DE LLADÓ** 
+
+En relació amb l'expedient relatiu a la liquidació del següent contracte d'obres: 
+
+|Tipus de contracte: administratiu|
+|---|
+|Objecte del contracte: obres|
+|Procediment de contractació: obert simplificat<br>Tipus de Tramitació: ordinària|
+|Codi CPV: 45233140-2 Obras viales|
+|Valor estimat del contracte: 523.005 €|
+|Pressupost base de licitació IVA exclòs: 523.005 € IVA%:21|
+|Pressupost base de licitació IVA inclòs: 632.836,05€|
+|Òrgan de Contractació: Ple|
+|Concessionari: EXCAVACIONS J. PERAFERRER, S.L|
+|Garantia Definitiva: 22.225,00€<br>Garantia Complementària: 0€|
+|Data de Formalització:<br>Núm. de Contracte:|
+|Data fi d'Execució: 16/02/2024<br>Durada màxima: 2 mesos|
+
+
+A la vista dels següents antecedents: 
+
+|**Document**|**Data/Núm.**|
+|---|---|
+|Sol·licitud de l'Interessat|10/11/2025-E2025001999|
+|Provisió d'Alcaldia|22/12/2025|
+|Informe de Secretaria|22/12/2025|
+
+<!-- pàgina 5 -->
+
+DOCUMENT ÒRGAN EXPEDIENT ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ X2026000012 Codi Segur de Verificació: SIGNATURES 698f3d2f-6fbe-4486-bc89-10979212bb8e 1.- OLGA SERRATS JUANOLA (SIG) (Secretària - Interventora), 04/02/2026 11:54 Origen: Administració 2.-  JORDI PUIG (R: P1709500A) (Alcalde), 04/02/2026 11:55 Identificador document: ES_L01170887_2026_34170548 Data d'impressió: 30/04/2026 13:56:03 Pàgina 5 de 5 
+
+
+<u>Informe del Director Facultatiu</u> <u><mark>19/12/2025</mark> Informe de Fiscalització i Intervenció Prèvia</u> <u><mark>22/12/2025</mark></u> 
+
+Examinada la documentació que l'acompanya, i de conformitat amb allò que s'ha fixat en la Disposició Addicional Segona de la Llei 9/2017 de 8 de novembre, de Contractes del Sector Públic, per la qual es traslladen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, es **PROPOSA** al Ple, l’adopció dels següents acords: 
+
+**PRIMER.** Aprovar definitivament la liquidació del contracte d'obres per a la **:** MILLORA DELS ACCESOS I L'ENTORN AL BCIN DE SANTA MARIA DE LLADÓ 
+
+**SEGON.** Aprovar, disposar i reconèixer la quantitat de 22.225,00€ a la qual ascendeix la liquidació del contracte per les obligacions pendents d'abonar. 
+
+**TERCER.** Ordenar l'abonament de les quantitats degudes a favor de EXCAVACIONS J. PERAFERRER, S.L , d'acord amb l'informe de fiscalització emès per la Intervenció, i procedir a la  devolució de la garantia. 
+
+**QUART** Notificar el present Acordo al contractista EXCAVACIONS J. PERAFERRER, S.L, als efectes oportuns. 
+
+Aprovat per 7 vots a favor (Jordi Puig Castellano, Joaquim Tremoleda Trilla, Nuria Serrat Clausell, Joan Marc Trulls Vilarrodona, Maria Nicolas Llorens, Josep Maria Capallera Arnau, Josep Antoni Ginesta Pujadas) 
+
+**4.0.- ASSUMPTES URGENTS** 
+
+**No n’hi ha** 
+
+**5.0.- PRECS I PREGUNTES** 
+
+No n’hi ha 
+
+L’alcalde aixeca la sessió, de la qual, com a secretària, estenc aquesta acta. 
+
+**Signat electrònicament,**
+

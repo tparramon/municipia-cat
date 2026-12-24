@@ -4,7 +4,7 @@
   "nom": "Molsosa",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://molsosa.ddl.net",
+  "web": "https://molsosa.ddl.net",
   "slug_portal": "lamolsosa"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lamolsosa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 12,
   "amb_text": 7,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 11,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2022-c01659",
@@ -160,10 +162,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/427300"
   },
   {
-   "id": "OR-2013-7ed037",
+   "id": "OR-2013-13216f",
    "titol": "Reglament de creació i funcionament de la seu electrònica — Aprovació inicial (BOPL 27)",
    "data": "2013-02-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130221/BOPL_20130221_021_021.pdf&a3e1a932e0514a2845053708c79a19c09f8514a919450859ccf7d169a355e91e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130221/BOPL_20130221_021_021.pdf&4fbf9e904392dcbceb9bce7fdedc81dd68847d234cae35fda51a72e8b05559c6",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -171,7 +173,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130221/BOPL_20130221_021_021.pdf&a3e1a932e0514a2845053708c79a19c09f8514a919450859ccf7d169a355e91e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130221/BOPL_20130221_021_021.pdf&4fbf9e904392dcbceb9bce7fdedc81dd68847d234cae35fda51a72e8b05559c6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130221/BOPL_20130221_021_021.pdf&4fbf9e904",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -179,10 +181,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-31d9a3",
+   "id": "OR-2011-26d4e7",
    "titol": "Ordenança municipal per al desenvolupament de l'Administració electrònica",
    "data": "2011-12-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111220/BOPL_20111220_033_043.pdf&1fffdbdd81f1fc85cb4f260a5d3c74160aac5b9abfb8c64f8fbfa9180b3e381c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111220/BOPL_20111220_033_043.pdf&1789c1639a5e4397a57a02d0e88fa992444682d84c61e48db2b61ebe70ab1fd9",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -190,7 +192,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111220/BOPL_20111220_033_043.pdf&1fffdbdd81f1fc85cb4f260a5d3c74160aac5b9abfb8c64f8fbfa9180b3e381c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111220/BOPL_20111220_033_043.pdf&1789c1639a5e4397a57a02d0e88fa992444682d84c61e48db2b61ebe70ab1fd9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111220/BOPL_20111220_033_043.pdf&1789c1639",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -198,10 +200,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-60956c",
+   "id": "OR-2011-f9b61b",
    "titol": "Ordenança municipal per al desenvolupament de l'Administració electrònica — Aprovació inicial (BOPL 166)",
    "data": "2011-11-22",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111122/BOPL_20111122_017_017.pdf&ec72a6fbcf2bddedc69078679ddaa03adde0451d14cd6facc19ce2aae77ee734",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111122/BOPL_20111122_017_017.pdf&9da5c7ee1884867333cb18e35ea09aab11d0bd7f52604e7dc793e265fe2ec7b4",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -209,7 +211,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111122/BOPL_20111122_017_017.pdf&ec72a6fbcf2bddedc69078679ddaa03adde0451d14cd6facc19ce2aae77ee734 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111122/BOPL_20111122_017_017.pdf&9da5c7ee1884867333cb18e35ea09aab11d0bd7f52604e7dc793e265fe2ec7b4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111122/BOPL_20111122_017_017.pdf&9da5c7ee1",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -217,10 +219,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-38efa6",
+   "id": "OR-2011-e1285e",
    "titol": "Ordenança municipal per al desenvolupament de l'Administració electrònica — Aprovació inicial (BOPL 163)",
    "data": "2011-11-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111117/BOPL_20111117_050_050.pdf&f1472d0304edb27ffa7d7548c181454a40b0229957a549338546649a74e68492",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111117/BOPL_20111117_050_050.pdf&60d2e56da1f0ce993d51fb0c6ee5790703a892212e47177ddfce2d0997f92af0",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -228,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111117/BOPL_20111117_050_050.pdf&f1472d0304edb27ffa7d7548c181454a40b0229957a549338546649a74e68492 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111117/BOPL_20111117_050_050.pdf&60d2e56da1f0ce993d51fb0c6ee5790703a892212e47177ddfce2d0997f92af0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111117/BOPL_20111117_050_050.pdf&60d2e56da",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -236,10 +238,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-1c8bc6",
+   "id": "OR-2011-578827",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2011-08-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110804/BOPL_20110804_033_034.pdf&dac579eee75a220b0abbcbdb5a3a58cd6f1b5bef93c2bbfa47ba2f63bb27bc78",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110804/BOPL_20110804_033_034.pdf&56357033e57ca24ec473b08fa5915ab6741b5d562a663c91a71af8e473bb74ef",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -247,7 +249,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110804/BOPL_20110804_033_034.pdf&dac579eee75a220b0abbcbdb5a3a58cd6f1b5bef93c2bbfa47ba2f63bb27bc78 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110804/BOPL_20110804_033_034.pdf&56357033e57ca24ec473b08fa5915ab6741b5d562a663c91a71af8e473bb74ef (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110804/BOPL_20110804_033_034.pdf&56357033e",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

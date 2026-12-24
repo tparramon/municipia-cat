@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
   "total": 198,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "17140",
+   "titol": "Ple extraordinari 11-10-2016",
+   "url": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
+   "data": "2016-10-11",
+   "pdf": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 172,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8290fa9285aee54d25bf423076662b0b77c343f0a987aa3c84d2ace0482a0b63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2221,25 +2239,41 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "Ple extraordinari 11-10-2016",
-   "url": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
-   "data": "2016-10-11",
-   "pdf": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 172,
-   "pagines": 1,
+   "titol": "OF núm 1 IBI urbana i rústica 2017",
+   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7050,
+   "pagines": 16,
    "extraccio": "text-natiu",
-   "sha256": "8290fa9285aee54d25bf423076662b0b77c343f0a987aa3c84d2ace0482a0b63",
+   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "OF núm 1 IBI urbana i rústica 2017"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
@@ -2293,39 +2327,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 3 Vehicles tracció mecànica",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 3246,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "dea7fdfc0aaf3495b26bf5c6a298ed4cfd76293538221f5a05f1b82a179235f8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c.md",
-   "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
-    "detall": "OF núm 3 Vehicles tracció mecànica"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--069a82",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2359,6 +2360,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 3 Vehicles tracció mecànica",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3246,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "dea7fdfc0aaf3495b26bf5c6a298ed4cfd76293538221f5a05f1b82a179235f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "OF núm 3 Vehicles tracció mecànica"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2389,39 +2423,6 @@
      ]
     },
     "detall": "OF num 5 Construccions, instal·lacions i obres"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2847cc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 6 Ocupacions subsòl, sòl i volada",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+6+Ocupacions+subs%C3%B2l%2C+s%C3%B2l+i+volada.pdf/eabdc498-14e7-4bbb-9cd8-d2d3e1dc781b",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+6+Ocupacions+subs%C3%B2l%2C+s%C3%B2l+i+volada.pdf/eabdc498-14e7-4bbb-9cd8-d2d3e1dc781b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 2366,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "4b7660103ddbe24c1728e6bab2585b1cf232275dd787cdae5f6adedea079617d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2847cc.md",
-   "classificacio": {
-    "codis": [
-     "TX-OVP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-OVP-GENERAL": [
-      "6"
-     ]
-    },
-    "detall": "OF núm 6 Ocupacions subsòl, sòl i volada"
    }
   },
   {
@@ -2915,31 +2916,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2847cc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF núm 22 Preu públic prestació servei de deixalleria municipal",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
+   "titol": "OF núm 6 Ocupacions subsòl, sòl i volada",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+6+Ocupacions+subs%C3%B2l%2C+s%C3%B2l+i+volada.pdf/eabdc498-14e7-4bbb-9cd8-d2d3e1dc781b",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+6+Ocupacions+subs%C3%B2l%2C+s%C3%B2l+i+volada.pdf/eabdc498-14e7-4bbb-9cd8-d2d3e1dc781b",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1166,
-   "pagines": 3,
+   "paraules": 2366,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "fb60a57d0c98ba95dc40a5f8e570ef07e1cea1c8abfcca1944c03e728254257b",
+   "sha256": "4b7660103ddbe24c1728e6bab2585b1cf232275dd787cdae5f6adedea079617d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2847cc.md",
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1.0,
+    "confianca": 0.8,
     "contingut": "base",
-    "detall": "OF núm 22 Preu públic prestació servei de deixalleria municipal"
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
+    "detall": "OF núm 6 Ocupacions subsòl, sòl i volada"
    }
   },
   {
@@ -3065,6 +3071,34 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 22 Preu públic prestació servei de deixalleria municipal",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+22++Preu+p%C3%BAblic+prestaci%C3%B3+servei+de+deixalleria+municipal.pdf/0c3de2a9-25a1-47c6-896b-d3c40459d422",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1166,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "fb60a57d0c98ba95dc40a5f8e570ef07e1cea1c8abfcca1944c03e728254257b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2986c6.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OF núm 22 Preu públic prestació servei de deixalleria municipal"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3081,24 +3115,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2011 - ORDENANÇA DE RESIDUS DE LA CONSTRUCCIÓ",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
-   "data": "2011",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 2465,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "dc7b30ec40576a569358db3f1de58e352437d3332e6c44383aa6be7a32caa95f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b",
@@ -3631,38 +3647,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17140",
-   "titol": "OF núm 1 IBI urbana i rústica 2017",
-   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 7050,
-   "pagines": 16,
+   "titol": "2011 - ORDENANÇA DE RESIDUS DE LA CONSTRUCCIÓ",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
+   "data": "2011",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2465,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
+   "sha256": "dc7b30ec40576a569358db3f1de58e352437d3332e6c44383aa6be7a32caa95f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "exercici": 2017,
-    "detall": "OF núm 1 IBI urbana i rústica 2017"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b.md"
   }
  ],
  "pendents": 2

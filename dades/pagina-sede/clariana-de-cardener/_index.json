@@ -4,7 +4,7 @@
   "nom": "Clariana de Cardener",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://clarianacardener.ddl.net",
+  "web": "https://clarianacardener.ddl.net",
   "slug_portal": "clarianadecardener"
  },
  "font": {
@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
   "total": 4,
@@ -50,23 +50,23 @@
  },
  "documents": [
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--92bc02",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40282d",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "25075",
-   "titol": "Anunci del Extracte de la Convocatoria BOP",
-   "url": "https://clarianadecardener.eadministracio.cat/preview-document/b260a924-d702-4bdb-aa87-ddbf215f6692",
+   "titol": "Anunci en el Butlletí Oficial de la Província",
+   "url": "https://clarianadecardener.eadministracio.cat/preview-document/71123412-b785-4a04-9323-95f2766da382",
    "data": null,
-   "dins_de": "https://clarianadecardener.eadministracio.cat/transparency/b4854df2-79f5-418b-baa0-744b17775ff5/",
+   "dins_de": "https://clarianadecardener.eadministracio.cat/transparency/cdec784d-7b4b-4a32-871c-973c2082c70d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2650,
-   "pagines": 10,
+   "paraules": 362,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "ed2d98c6a3bed6099a9b0c1b683b0e7369d4ba1e6f905cdc774e9abeb2d79e17",
+   "sha256": "95a18f210ef07957558904147b4cd5e1fb8562341bc8b4836c2f94d6d2199092",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--92bc02.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40282d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--95d008",
@@ -88,23 +88,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--95d008.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40282d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--92bc02",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "25075",
-   "titol": "Anunci en el Butlletí Oficial de la Província",
-   "url": "https://clarianadecardener.eadministracio.cat/preview-document/71123412-b785-4a04-9323-95f2766da382",
+   "titol": "Anunci del Extracte de la Convocatoria BOP",
+   "url": "https://clarianadecardener.eadministracio.cat/preview-document/b260a924-d702-4bdb-aa87-ddbf215f6692",
    "data": null,
-   "dins_de": "https://clarianadecardener.eadministracio.cat/transparency/cdec784d-7b4b-4a32-871c-973c2082c70d/",
+   "dins_de": "https://clarianadecardener.eadministracio.cat/transparency/b4854df2-79f5-418b-baa0-744b17775ff5/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 362,
-   "pagines": 1,
+   "paraules": 2650,
+   "pagines": 10,
    "extraccio": "text-natiu",
-   "sha256": "95a18f210ef07957558904147b4cd5e1fb8562341bc8b4836c2f94d6d2199092",
+   "sha256": "ed2d98c6a3bed6099a9b0c1b683b0e7369d4ba1e6f905cdc774e9abeb2d79e17",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40282d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--92bc02.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--8ea11b",

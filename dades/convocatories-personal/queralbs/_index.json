@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/queralbs/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 4,
   "amb_text": 0,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 4,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2021-6124b7",
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "ajqueralbs.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "ajqueralbs.cat: 9 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -57,7 +59,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.ajqueralbs.cat/media/sites/114/Anunci.pdf (http://www.ajqueralbs.cat/media/sites/114/Anunci.pdf: ajqueralbs.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir http://www.ajqueralbs.cat/media/sites/114/Anunci.pdf (http://www.ajqueralbs.cat/media/sites/114/Anunci.pdf: ajqueralbs.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

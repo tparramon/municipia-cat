@@ -10,7 +10,7 @@ data: "2017-06-21"
 pagines: 1
 paraules: 89
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Any | Grup | Nivell | Descripció | Retribucions anuals | Indemnitzacions anuals | Dietes anuals | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- | --- |

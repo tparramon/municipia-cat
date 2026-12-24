@@ -14,19 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/alp/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 145,
+  "total": 147,
   "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 124,
+  "errors": 126,
   "pagines": 24,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-e669f9",
@@ -2782,6 +2782,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/71891"
+  },
+  {
+   "id": "PR-2003-591450",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPG 82)",
+   "data": "2003-04-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030430/BOPG_20030430_012_012.pdf&cfc67568b5eedd796688bb2909787234c5de6d16f8380fe4f4b4710736d77d65",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030430/BOPG_20030430_012_012.pdf&cfc67568b5eedd796688bb2909787234c5de6d16f8380fe4f4b4710736d77d65 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030430/BOPG_20030430_012_012.pdf&cfc67568b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "PR-2002-735a2c",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPG 127)",
+   "data": "2002-07-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020703/BOPG_20020703_008_008.pdf&7ba2f69a2f35b43573dad80ed09c529036628d38633f3b7a5e1c979150a08899",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020703/BOPG_20020703_008_008.pdf&7ba2f69a2f35b43573dad80ed09c529036628d38633f3b7a5e1c979150a08899 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020703/BOPG_20020703_008_008.pdf&7ba2f69a2",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

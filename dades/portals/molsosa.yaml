@@ -1,0 +1,28 @@
+# Graf de fonts de Molsosa (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25136"
+nom: Molsosa
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/lamolsosa/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://molsosa.ddl.net
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+arengades: []
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal. El web DDL
+  no publica PDFs; els documents surten del portal de l'AOC.

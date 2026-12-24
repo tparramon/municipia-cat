@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 208,
+  "pagines": 58,
   "publicacions": 10,
-  "publicacions_text": 9,
-  "amb_text": 9
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
@@ -44,19 +44,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles, OF núm. 10, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-11-06",
    "url": "http://bop.diba.cat/anunci/3693751",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693751",
-   "fitxer": "documents/OF-2024-1f66ac.md",
-   "pagines": 2,
-   "paraules": 717,
-   "sha256": "bd27066263c8b116",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18365361",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -90,19 +90,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles, OF núm. 10, taxa per la prestació del servei de gestió de residus municipals i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-12-24",
    "url": "http://bop.diba.cat/anunci/3715031",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715031",
-   "fitxer": "documents/OF-2024-b06711.md",
-   "pagines": 78,
-   "paraules": 35442,
-   "sha256": "7dedeebfc7dd01df",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (78 pàgines). S'ha transcrit el que fa referència a Brull (pàg. 1–78); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–78",
-   "pagines_text": 78,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18365361",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -112,7 +112,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "IBI": [
       "1"
@@ -136,40 +136,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-11-05",
    "url": "http://bop.diba.cat/anunci/3851602",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3851602",
-   "fitxer": "documents/OF-2025-1fbc74.md",
-   "pagines": 2,
-   "paraules": 565,
-   "sha256": "71af947fe1cc3c33",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20576017",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "ICIO",
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -185,41 +170,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-22",
    "url": "http://bop.diba.cat/anunci/3877962",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877962",
-   "fitxer": "documents/OF-2025-cbdd23.md",
-   "pagines": 66,
-   "paraules": 32551,
-   "sha256": "b9fadbace42b7eda",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (66 pàgines). S'ha transcrit el que fa referència a Brull (pàg. 1–66); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–66",
-   "pagines_text": 66,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20576017",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "ICIO",
-     "OGGIR",
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -235,36 +204,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-11-05",
    "url": "http://bop.diba.cat/anunci/4011346",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011346",
-   "fitxer": "documents/OF-2026-b6f931.md",
-   "pagines": 2,
-   "paraules": 659,
-   "sha256": "aa3f3daa072e57f1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22444953",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "TX-PARADES"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "TX-PARADES": [
-      "15"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

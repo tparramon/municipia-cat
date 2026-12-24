@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/gualta/govern-obert-i-transparencia/informacio-in
 data: "2020-01-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 69
+paraules: 129
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,9 @@ ESQUERRA REPÚBLICANA DE CATALUNYA – ACORD MUNICIPAL (ERC – AM)
 Joan Tarrés i Parera
 
 Montserrat de las Cuevas Garcia
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2023-08-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15725905) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2019-08-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9140132) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2015-07-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6146955) | False |

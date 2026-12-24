@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lamorerademontsant/govern-obert-i-transparencia/a
 data: "2022-12-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 58
+paraules: 55
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Decret gener 2022](https://seu-e.cat/documents/857392/13826422/Decret+gener+2022/b100ecf1-2978-4f3c-8779-7ba5efc94e44)
 
@@ -34,5 +34,3 @@ motor: "3"
 - [Descarrega Decret Octubre 2022](https://seu-e.cat/documents/857392/13826422/Decret+Octubre+2022/e051995f-4f8c-4dac-8585-f9ad6240fcf6)
 
 - [Descarrega Decret Novembre 2022](https://seu-e.cat/documents/857392/13826422/Decret+Novembre+2022/a7e19643-8b56-4c6a-aa97-1c8aa295ee11)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lamorerademontsant/indicadors-de-transparencia)

@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 107,
-  "publicacions": 14,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "pagines": 43,
+  "publicacions": 15,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -44,44 +44,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-11-04",
    "url": "http://bop.diba.cat/anunci/3692246",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3692246",
-   "fitxer": "documents/OF-2024-8e7969.md",
-   "pagines": 1,
-   "paraules": 348,
-   "sha256": "e9cea83a815b098b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350439",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-EQUIPAMENTS": [
-      "15"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -97,45 +78,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-12-20",
    "url": "http://bop.diba.cat/anunci/3712957",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712957",
-   "fitxer": "documents/OF-2024-d011d5.md",
-   "pagines": 50,
-   "paraules": 31667,
-   "sha256": "67e3ef64bb342095",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (50 pàgines). S'ha transcrit el que fa referència a Santa Maria de Besora (pàg. 1–50); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–50",
-   "pagines_text": 50,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18350439",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-EQUIPAMENTS": [
-      "15"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -151,19 +112,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 26, taxa per la prestació de serveis de cementiris i OF núm. 28, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
    "data": "2025-10-31",
    "url": "http://bop.diba.cat/anunci/3848819",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3848819",
-   "fitxer": "documents/OF-2025-8bbbae.md",
-   "pagines": 1,
-   "paraules": 281,
-   "sha256": "fe4d550aabbb608b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20547818",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
@@ -196,19 +157,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 26, taxa per la prestació de serveis de cementiris i OF núm. 28, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
    "data": "2025-12-18",
    "url": "http://bop.diba.cat/anunci/3875594",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875594",
-   "fitxer": "documents/OF-2025-7cb836.md",
-   "pagines": 8,
-   "paraules": 4298,
-   "sha256": "5bf478030ca0a1c6",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 8,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20547818",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
@@ -217,7 +178,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-RESIDUS": [
       "28"
@@ -241,19 +202,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 30, taxa per la prestació del servei de casal d'estiu (BOPB 0)",
    "data": "2026-05-15",
    "url": "http://bop.diba.cat/anunci/3940697",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3940697",
-   "fitxer": "documents/OF-2026-da7e73.md",
-   "pagines": 1,
-   "paraules": 247,
-   "sha256": "9cbb481c82eadd30",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20547818",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -282,19 +243,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 30, taxa per la prestació del servei de casal d'estiu (BOPB 0)",
    "data": "2026-07-13",
    "url": "http://bop.diba.cat/anunci/3966731",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3966731",
-   "fitxer": "documents/OF-2026-a9f64d.md",
-   "pagines": 2,
-   "paraules": 897,
-   "sha256": "3ccdc7c3c2a25ce7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20547818",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -302,7 +263,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-ENSENYAMENT": [
       "30"
@@ -322,19 +283,19 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 28, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
    "data": "2026-10-30",
    "url": "http://bop.diba.cat/anunci/4008666",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008666",
-   "fitxer": "documents/OF-2026-7d423f.md",
-   "pagines": 1,
-   "paraules": 266,
-   "sha256": "80ad27374caa6d21",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22413827",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -350,6 +311,47 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cd5cdd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 28, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4030433",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 28, taxa per la prestació del servei de gestió de residus municipals",
     "butlleti": {

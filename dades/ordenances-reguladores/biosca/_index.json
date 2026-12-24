@@ -4,7 +4,7 @@
   "nom": "Biosca",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://biosca.ddl.net",
+  "web": "https://biosca.ddl.net",
   "slug_portal": "biosca"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/biosca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 33,
   "amb_text": 33,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 177,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-8b2050",

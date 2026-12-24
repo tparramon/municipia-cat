@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/pinos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 19,
-  "amb_text": 16,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 113,
-  "ocr": 0
+  "errors": 2,
+  "pagines": 168,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-500af9",
@@ -164,19 +166,19 @@
    "titol": "Planejament urbanístic — Aprovació definitiva — Pla director urbanístic de les Vies Blaves Barcelona / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 8225)",
    "data": "2020-09-15",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf (https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf: HTTP Error 404: Not Found)",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8225/1812051.pdf",
+   "fitxer": "documents/OR-2020-88146c.md",
+   "pagines": 55,
+   "paraules": 24334,
+   "sha256": "3751371ebca67e59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 55,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7704244"
   },
   {
    "id": "OR-2019-5bf361",
@@ -350,10 +352,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/396640"
   },
   {
-   "id": "OR-2011-36bc6e",
+   "id": "OR-2011-e2af88",
    "titol": "Ordenança reguladora de l'Administració electrònica — Aprovació inicial (BOPL 183)",
    "data": "2011-12-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111227/BOPL_20111227_030_030.pdf&c69ae8d36434d31de51aca80569a753ee036821f854a25ff68004c60993b4b13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111227/BOPL_20111227_030_030.pdf&77ebe65663828a7a56dc2de3cf77fbfb018c8904e790b7546b5e3a28a49cc3e5",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -361,7 +363,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111227/BOPL_20111227_030_030.pdf&c69ae8d36434d31de51aca80569a753ee036821f854a25ff68004c60993b4b13 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111227/BOPL_20111227_030_030.pdf&77ebe65663828a7a56dc2de3cf77fbfb018c8904e790b7546b5e3a28a49cc3e5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111227/BOPL_20111227_030_030.pdf&77ebe6566",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -369,10 +371,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2007-1d2372",
+   "id": "OR-2007-5ef902",
    "titol": "Reglament del registre municipal d'unions estables de parella",
    "data": "2007-01-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070118/BOPL_20070118_026_027.pdf&9fb6211f6098344e685a0e900340cb5c591ecfb2a4257d4215ca69f93afb0be0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070118/BOPL_20070118_026_027.pdf&b3c848b4c84ba9ad20bddc0a43398a7338d82397414de2cf5f71dd1190ad42a4",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -380,7 +382,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070118/BOPL_20070118_026_027.pdf&9fb6211f6098344e685a0e900340cb5c591ecfb2a4257d4215ca69f93afb0be0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070118/BOPL_20070118_026_027.pdf&b3c848b4c84ba9ad20bddc0a43398a7338d82397414de2cf5f71dd1190ad42a4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070118/BOPL_20070118_026_027.pdf&b3c848b4c",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

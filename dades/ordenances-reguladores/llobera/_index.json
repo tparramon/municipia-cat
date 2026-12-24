@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/llobera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 40,
   "amb_text": 29,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 11,
   "pagines": 65,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-9052f9",
@@ -578,10 +580,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/426975"
   },
   {
-   "id": "OR-2013-72c275",
+   "id": "OR-2013-7338ad",
    "titol": "Reglament de creació i funcionament de la seu electrònica — Aprovació inicial (BOPL 22)",
    "data": "2013-02-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130212/BOPL_20130212_016_016.pdf&f43f415e01bdf55a7182da41af7c215af406a669242aa339d1dc9fea696bbf41",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130212/BOPL_20130212_016_016.pdf&d175e7410cde35be19f8c37bd02dbd9d718a69dd41456b71fd1c167b8e64d49e",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -589,7 +591,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130212/BOPL_20130212_016_016.pdf&f43f415e01bdf55a7182da41af7c215af406a669242aa339d1dc9fea696bbf41 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130212/BOPL_20130212_016_016.pdf&d175e7410cde35be19f8c37bd02dbd9d718a69dd41456b71fd1c167b8e64d49e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130212/BOPL_20130212_016_016.pdf&d175e7410",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -597,10 +599,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-a48e10",
+   "id": "OR-2011-a0f877",
    "titol": "Pla estratègic de subvencions",
    "data": "2011-12-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111203/BOPL_20111203_036_036.pdf&9139a32e0c01c0d01e5bdb15be94168d8875b4b0efd88fb7855a5b6acce512cc",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111203/BOPL_20111203_036_036.pdf&edc6cf48ce2eb842d1292a06ccfa894ef5109670dc2a84454fdcb961afea1f6d",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -608,7 +610,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111203/BOPL_20111203_036_036.pdf&9139a32e0c01c0d01e5bdb15be94168d8875b4b0efd88fb7855a5b6acce512cc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111203/BOPL_20111203_036_036.pdf&edc6cf48ce2eb842d1292a06ccfa894ef5109670dc2a84454fdcb961afea1f6d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/12/20111203/BOPL_20111203_036_036.pdf&edc6cf48c",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -616,10 +618,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-aec2ec",
+   "id": "OR-2011-5f7ba3",
    "titol": "Ordenança reguladora de l'Administració electrònica",
    "data": "2011-11-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_024_033.pdf&1bfaee931021c3190cd7adcb162516f837e09677cb82cd34c86b8b66b9a2814e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_024_033.pdf&f93da43babdd52fede7f1ddde59c8ab2e5f3caec7335e98d3f0d38d98156cd96",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -627,7 +629,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_024_033.pdf&1bfaee931021c3190cd7adcb162516f837e09677cb82cd34c86b8b66b9a2814e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_024_033.pdf&f93da43babdd52fede7f1ddde59c8ab2e5f3caec7335e98d3f0d38d98156cd96 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_024_033.pdf&f93da43ba",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -635,10 +637,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-854642",
+   "id": "OR-2011-bd6711",
    "titol": "Ordenança reguladora de l'Administració electrònica — Aprovació inicial (DOGC 5960)",
    "data": "2011-09-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/09/20110909/11249025.pdf&59f93bc0dab29db6ffdb8bd7b0970ef390b66c775daa441e1ee3147c2e53a1e4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/09/20110909/11249025.pdf&caba0166ac0e1cd3174a7217c2ef5643999b836c818f28c36d39f5c249e54f5b",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -646,7 +648,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/09/20110909/11249025.pdf&59f93bc0dab29db6ffdb8bd7b0970ef390b66c775daa441e1ee3147c2e53a1e4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/09/20110909/11249025.pdf&caba0166ac0e1cd3174a7217c2ef5643999b836c818f28c36d39f5c249e54f5b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/09/20110909/11249025.pdf&caba0166ac0e1cd3174a7217c2ef5643999",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -654,10 +656,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-261b7d",
+   "id": "OR-2011-7a776e",
    "titol": "Ordenança reguladora de l'Administració electrònica — Aprovació inicial (BOPL 116)",
    "data": "2011-08-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110816/BOPL_20110816_018_018.pdf&719540785afd98d6194ab2535f9c894bfa3b7154275a89d259fdc80a4115b61e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110816/BOPL_20110816_018_018.pdf&87d088ad3b2d517c17b9d12fdaf051ba3bb123be37add21acbdc8bd2e4f609de",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -665,7 +667,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110816/BOPL_20110816_018_018.pdf&719540785afd98d6194ab2535f9c894bfa3b7154275a89d259fdc80a4115b61e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110816/BOPL_20110816_018_018.pdf&87d088ad3b2d517c17b9d12fdaf051ba3bb123be37add21acbdc8bd2e4f609de (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/08/20110816/BOPL_20110816_018_018.pdf&87d088ad3",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -673,10 +675,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2010-8191d5",
+   "id": "OR-2010-534392",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPL 94)",
    "data": "2010-07-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100708/BOPL_20100708_023_025.pdf&dedf79ec6e08827a3c28bc366ba4851db1c50e62761ab2d488666184d1595553",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100708/BOPL_20100708_023_025.pdf&d66a2ecec1050039277017071643f431e9e16b1f66c6888f3ea3237667115c9c",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -684,7 +686,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100708/BOPL_20100708_023_025.pdf&dedf79ec6e08827a3c28bc366ba4851db1c50e62761ab2d488666184d1595553 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100708/BOPL_20100708_023_025.pdf&d66a2ecec1050039277017071643f431e9e16b1f66c6888f3ea3237667115c9c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100708/BOPL_20100708_023_025.pdf&d66a2ecec",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -692,10 +694,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2010-212122",
+   "id": "OR-2010-6e6195",
    "titol": "Ordenança reguladora del servei de taxi",
    "data": "2010-02-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100203/10028093.pdf&fbfc0fd4ad552bc55f524ebf11af60bf0bbd16f89bfca6e826f5ba661333ab30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100203/10028093.pdf&ffc7d7227802649940eddd28e2cddf1a46563b63f6c448c6f4e7e01c695c6828",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -703,7 +705,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100203/10028093.pdf&fbfc0fd4ad552bc55f524ebf11af60bf0bbd16f89bfca6e826f5ba661333ab30 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100203/10028093.pdf&ffc7d7227802649940eddd28e2cddf1a46563b63f6c448c6f4e7e01c695c6828 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100203/10028093.pdf&ffc7d7227802649940eddd28e2cddf1a465",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -711,10 +713,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2010-9107c9",
+   "id": "OR-2010-c8d451",
    "titol": "Ordenança reguladora del servei de taxi — Aprovació definitiva (BOPL 13)",
    "data": "2010-01-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100126/BOPL_20100126_045_048.pdf&a3301a1b55c6bd17488929b74ff54a572e1d1ddea278592b3a07a907b07a3972",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100126/BOPL_20100126_045_048.pdf&48b831e75d09e492586672b93538c65fc806a08414863df459aff868d42f87b5",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -722,7 +724,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100126/BOPL_20100126_045_048.pdf&a3301a1b55c6bd17488929b74ff54a572e1d1ddea278592b3a07a907b07a3972 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100126/BOPL_20100126_045_048.pdf&48b831e75d09e492586672b93538c65fc806a08414863df459aff868d42f87b5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100126/BOPL_20100126_045_048.pdf&48b831e75",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -730,10 +732,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2009-f49474",
+   "id": "OR-2009-d8ce4f",
    "titol": "Ordenança reguladora del servei de taxi — Aprovació inicial (DOGC 5504)",
    "data": "2009-11-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091112/09314022.pdf&1efacb8ab64ebf28f431c54927a1d8ab8df692772a54f716af1b485cd7646f56",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091112/09314022.pdf&29631a0649d3100ee6ab4c221ab29470815e07ff6e707ae72650818696308d6d",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -741,7 +743,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091112/09314022.pdf&1efacb8ab64ebf28f431c54927a1d8ab8df692772a54f716af1b485cd7646f56 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091112/09314022.pdf&29631a0649d3100ee6ab4c221ab29470815e07ff6e707ae72650818696308d6d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091112/09314022.pdf&29631a0649d3100ee6ab4c221ab29470815",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -749,10 +751,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2009-aff79b",
+   "id": "OR-2009-3d693d",
    "titol": "Ordenança reguladora del servei de taxi — Aprovació inicial (BOPL 159)",
    "data": "2009-11-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/11/20091112/BOPL_20091112_033_033.pdf&1a06be01bca474cdc4906d61fd84a5e4f40efd62dbd13260c6a3367fffa4568a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/11/20091112/BOPL_20091112_033_033.pdf&bb09e37d0497ac608da6dcbcf3f1d54ab73b533d28eb6756660a3df54245a579",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -760,7 +762,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/11/20091112/BOPL_20091112_033_033.pdf&1a06be01bca474cdc4906d61fd84a5e4f40efd62dbd13260c6a3367fffa4568a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/11/20091112/BOPL_20091112_033_033.pdf&bb09e37d0497ac608da6dcbcf3f1d54ab73b533d28eb6756660a3df54245a579 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/11/20091112/BOPL_20091112_033_033.pdf&bb09e37d0",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -768,10 +770,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2005-b180c3",
+   "id": "OR-2005-567671",
    "titol": "Pla estratègic de subvencions — Aprovació inicial (BOPL 171)",
    "data": "2005-12-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051215/BOPL_20051215_036_036.pdf&0484ddf27ea3942fd701e551678bea10cf45c2ee469229665e5159d27589747e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051215/BOPL_20051215_036_036.pdf&5bebccba325f8a5fbc53b52a4bc9d2093b2195ad4db9a1098952db8a188a67c9",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -779,7 +781,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051215/BOPL_20051215_036_036.pdf&0484ddf27ea3942fd701e551678bea10cf45c2ee469229665e5159d27589747e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051215/BOPL_20051215_036_036.pdf&5bebccba325f8a5fbc53b52a4bc9d2093b2195ad4db9a1098952db8a188a67c9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051215/BOPL_20051215_036_036.pdf&5bebccba3",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

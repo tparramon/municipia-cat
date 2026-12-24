@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1031
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 ### Decàleg de bones pràctiques
 

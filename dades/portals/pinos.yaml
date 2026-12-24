@@ -1,0 +1,41 @@
+# Graf de fonts de Pinós (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25167"
+nom: Pinós
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/pinos/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://pinos.ddl.net
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://pinos.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+arengades:
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://pinos.ddl.net/ajuntament/reglaments-i-normatives
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200
+      el 2026-12-24).
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal.

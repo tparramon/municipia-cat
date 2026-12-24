@@ -1,0 +1,95 @@
+# Graf de fonts de Castellar de la Ribera (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25064"
+nom: Castellar de la Ribera
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/castellardelaribera/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://castellarribera.ddl.net
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://castellarribera.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+arengades:
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://castellarribera.ddl.net/ajuntament/participacio-ciutadana-en-processos-normatius/participacio-ciutadana-en-processos-normatius/instruccions-sobre-consulta-publica-en-el-procediment-d2019elaboracio-i-modificacio-d2019ordenances-i-regalments-municipals
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://castellarribera.ddl.net/ajuntament/anuncis-edictes-consultes-1/anunci-de-modificacio-de-lordenanca-fiscal-reguladora-de-la-taxa-de-prestacio-del-servei-de-recollida-domiciliaria-d2019escombraries-o-residus-solids-urbans
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://castellarribera.ddl.net/ajuntament/anuncis-edictes-consultes-1/ordenanca-fiscal-del-preu-public-per-la-prestacio-als-particulars-i-entitats-de-serveis-materials-i-bens-de-propietat-municipal-de-castellar-de-la-ribera
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://castellarribera.ddl.net/ajuntament/anuncis-edictes-consultes-1/projecte-dobres-de-rehabilitacio-de-lajuntament-de-castellar-de-la-ribera-1
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://castellarribera.ddl.net/ajuntament/anuncis-edictes-consultes-1/pla-dordenacio-urbanistica-municipal
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://castellarribera.ddl.net/ajuntament/reglaments-i-normatives
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 17 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200
+      el 2026-12-24).
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://castellarribera.ddl.net/ajuntament/anuncis-edictes-consultes-1
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal.

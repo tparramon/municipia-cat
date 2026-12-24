@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
   "total": 477,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--17e4fe",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08241",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/824180001/2026/edbabd71-c7a6-4c66-ae38-b7965f091373/ACTA_PLE%204_2026%20EXTRAORDINARIA%2003082026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/824180001/2026/edbabd71-c7a6-4c66-ae38-b7965f091373/ACTA_PLE%204_2026%20EXTRAORDINARIA%2003082026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 40201,
-   "pagines": 67,
-   "extraccio": "text-natiu",
-   "sha256": "505cc25e033e8593218638d890da6c981a391ec467208baf0f5c2d7e71486a4e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--17e4fe.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--14c4e1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2262,6 +2244,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--239a15.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f03b11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08241",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/824180001/2026/c379cb97-1a0f-44b4-b724-5fb41702d07b/ACTA_PLE%202_2026%2013042026%20ORDINARI%2016042026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/824180001/2026/c379cb97-1a0f-44b4-b724-5fb41702d07b/ACTA_PLE%202_2026%2013042026%20ORDINARI%2016042026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3882,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "be9e1ad3587aae178d17f388299d1661f29f8c2fc3e7dd5a3bda7fc3b9e47f45",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f03b11.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c3690",
@@ -2462,22 +2462,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--618b34.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7501d1",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--17e4fe",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08241",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/824180001/2024/86835181-fa50-47a4-a9d9-d99ad9a32c58/ACTA_PLE%201_2024%20ORDINARI%2005022024.pdf",
-   "data": "2024",
-   "pdf": "https://media.seu-e.cat/acteca/824180001/2024/86835181-fa50-47a4-a9d9-d99ad9a32c58/ACTA_PLE%201_2024%20ORDINARI%2005022024.pdf",
+   "url": "https://media.seu-e.cat/acteca/824180001/2026/edbabd71-c7a6-4c66-ae38-b7965f091373/ACTA_PLE%204_2026%20EXTRAORDINARIA%2003082026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/824180001/2026/edbabd71-c7a6-4c66-ae38-b7965f091373/ACTA_PLE%204_2026%20EXTRAORDINARIA%2003082026.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2196,
-   "pagines": 5,
+   "paraules": 40201,
+   "pagines": 67,
    "extraccio": "text-natiu",
-   "sha256": "af0979390af569a0c0bfefb57987902e6aa67ba1ecc9c19f7e34e05f127d80bc",
+   "sha256": "505cc25e033e8593218638d890da6c981a391ec467208baf0f5c2d7e71486a4e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7501d1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--17e4fe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--943fad",
@@ -3976,7 +3976,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_inv.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_inv.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_inv.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_inv.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--21d5bf",
@@ -3990,7 +3990,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_qc.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_qc.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir http://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_qc.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/sant_sadurni_osormort_101_qc.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df",
@@ -9341,22 +9341,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--820c63.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f03b11",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7501d1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08241",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/824180001/2026/c379cb97-1a0f-44b4-b724-5fb41702d07b/ACTA_PLE%202_2026%2013042026%20ORDINARI%2016042026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/824180001/2026/c379cb97-1a0f-44b4-b724-5fb41702d07b/ACTA_PLE%202_2026%2013042026%20ORDINARI%2016042026.pdf",
+   "url": "https://media.seu-e.cat/acteca/824180001/2024/86835181-fa50-47a4-a9d9-d99ad9a32c58/ACTA_PLE%201_2024%20ORDINARI%2005022024.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/824180001/2024/86835181-fa50-47a4-a9d9-d99ad9a32c58/ACTA_PLE%201_2024%20ORDINARI%2005022024.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3882,
-   "pagines": 7,
+   "paraules": 2196,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "be9e1ad3587aae178d17f388299d1661f29f8c2fc3e7dd5a3bda7fc3b9e47f45",
+   "sha256": "af0979390af569a0c0bfefb57987902e6aa67ba1ecc9c19f7e34e05f127d80bc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f03b11.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7501d1.md"
   }
  ],
  "pendents": 49

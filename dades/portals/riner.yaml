@@ -1,0 +1,50 @@
+# Graf de fonts de Riner (Solsonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web municipal.
+---
+esquema: 1
+ine: "25186"
+nom: Riner
+comarca: Solsonès
+revisat: 2026-12-24
+base: cataleg
+nodes:
+  - id: aoc
+    tipus: portal-aoc
+    url: https://seu-e.cat/ca/web/riner/govern-obert-i-transparencia
+    nota: Portal de transparència de l'AOC.
+  - id: web
+    tipus: web-municipal
+    url: https://riner.ddl.net
+    nota: Web municipal verificada amb HTTP 200 el 2026-12-24.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+  - id: seu
+    tipus: sede
+    url: https://riner.eadministracio.cat
+    nota: Seu electrònica (espublico/Gestiona). El portal de transparència propi pot
+      estar deshabilitat; es mira el tauler i els tràmits.
+arengades:
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs
+    node: web
+    metode: crawl-web
+    profunditat: 0
+    url: https://riner.ddl.net/ajuntament/memories-i-documents-del-projectes-normatius-en-curs
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: 5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el
+      2026-12-24).
+  - seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes
+    node: web
+    metode: crawl-web
+    profunditat: 1
+    url: https://riner.ddl.net/ajuntament/
+    confianca: verificat
+    comprovat: 2026-12-24
+    nota: Retribucions dels membres de l'ajuntament i II Pla d'Igualtat; HTTP 200 el
+      2026-12-24.
+notes: Revisat el 2026-12-24 amb les URL facilitades i el rastreig del web
+  municipal. Les arengades crawl-web les llegeix `municipia.cli web`; les
+  pàgines que redirigeixen a l'AOC (seu-e.cat) es resolen pel portal.

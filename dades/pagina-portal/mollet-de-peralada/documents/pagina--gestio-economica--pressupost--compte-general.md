@@ -10,10 +10,8 @@ data: "2022-11-04"
 pagines: 1
 paraules: 49
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/molletdeperalada/indicadors-de-transparencia)
-
 | Any | Data d'aprovació | Data de registre a la Sindicatura | Enllaç | Documents | Més informació |
-|---|---|---|---|---|---|
-|  |  |  |  |  | Informe 13/2022 de la Sindicatura de Comptes de Catalunya [Informe 13/2022 de la Sindicatura de Comptes de Catalunya](https://www.sindicatura.cat/documents/36414/85841/2022_13_ca.pdf) |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | [Informe 13/2022 de la Sindicatura de Comptes de Catalunya](https://www.sindicatura.cat/documents/36414/85841/2022_13_ca.pdf) |

@@ -1,0 +1,47 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--db7af9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "25207"
+titol: "Pla de protecció civil — Aprovació inicial de modificació — Incendis forestals (DOGC 6187)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=614775&type=01&language=ca_ES"
+data: "2012-08-07"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=614775&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/normativa_local/386715"
+pagines: 1
+paraules: 196
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Diari Oicial de la Generalitat de Catalunya  Núm. 6187 – 7.8.2012 
+
+39790 
+
+CVE-DOGC-A-12213077-2012 
+
+SOLSONA 
+
+# **EDICTE** 
+
+_de l’Ajuntament de Solsona, sobre aprovació inicial de la revisió d’un manual d’actuació per a incendis._ 
+
+El Ple de l’Ajuntament de Solsona, en sessió ordinària duta a terme el dia 26 de juliol de 2012 aprovà inicialment la revisió del Manual d’actuació per a incendis forestals del municipi de Solsona. 
+
+Durant el termini de trenta dies comptats a partir de l’endemà de la inserció d’aquest anunci, s’obre un període d’informació pública. Dins aquest termini, l’expedient podrà ser examinat per qualsevol persona i podran formular-s’hi les al·legacions que es creguin pertinents. 
+
+L’acord d’aprovació inicial es considerarà elevat a definitiu sense necessitat d’adopció de cap altre acord, en el cas que no es presenti cap al·legació o reclamació en el termini d’informació pública. 
+
+Solsona, 27 de juliol de 2012 
+
+DAvID RODRígUEz I gONzáLEz Alcalde president PG-318096 (12.213.077) 
+
+
+**Anuncis de l’Administració local** 
+
+http://www.gencat.cat/dogc 
+
+ISSN 1988-298X DL B-38014-2007
+

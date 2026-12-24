@@ -4,14 +4,14 @@
   "nom": "Biosca",
   "comarca": "Solsonès",
   "provincia": "Lleida",
-  "web": "http://biosca.ddl.net",
+  "web": "https://biosca.ddl.net",
   "slug_portal": "biosca"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
   "total": 140,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d825fc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25055",
-   "titol": "Convocatòria de la sessió ordinària del Ple de l'Ajuntament de Biosca - 20201228",
-   "url": "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+2020.pdf/8c0fcc02-48d0-4223-8e6e-07ea5e7fa77d",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+2020.pdf/8c0fcc02-48d0-4223-8e6e-07ea5e7fa77d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 159,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "899a23f43b10b21d139d7fe7e1384d4dc3851fb917e518953c801b378c2a6df3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d825fc.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--38abf9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2228,23 +2210,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--38abf9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5dfb2b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d825fc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "25055",
-   "titol": "Convocatòria de la sessió constitutiva de l'Auntament de Biosca - 20190615",
-   "url": "https://seu-e.cat/documents/3009626/0/CV-20190615.pdf/eaa374fd-a18f-4aa3-b03a-6e8ab7679522",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3009626/0/CV-20190615.pdf/eaa374fd-a18f-4aa3-b03a-6e8ab7679522",
+   "titol": "Convocatòria de la sessió ordinària del Ple de l'Ajuntament de Biosca - 20201228",
+   "url": "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+2020.pdf/8c0fcc02-48d0-4223-8e6e-07ea5e7fa77d",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/3009626/0/Convocat%C3%B2ria+ple28+DESEMBRE+2020.pdf/8c0fcc02-48d0-4223-8e6e-07ea5e7fa77d",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 388,
+   "paraules": 159,
    "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "fb5e86fadf47531ba6d80974710de50293365461628a22ffd0b52feeb237c2f7",
+   "extraccio": "text-natiu",
+   "sha256": "899a23f43b10b21d139d7fe7e1384d4dc3851fb917e518953c801b378c2a6df3",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5dfb2b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d825fc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--980af2",
@@ -2264,6 +2245,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--980af2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5dfb2b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25055",
+   "titol": "Convocatòria de la sessió constitutiva de l'Auntament de Biosca - 20190615",
+   "url": "https://seu-e.cat/documents/3009626/0/CV-20190615.pdf/eaa374fd-a18f-4aa3-b03a-6e8ab7679522",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3009626/0/CV-20190615.pdf/eaa374fd-a18f-4aa3-b03a-6e8ab7679522",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 388,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "fb5e86fadf47531ba6d80974710de50293365461628a22ffd0b52feeb237c2f7",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5dfb2b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--361b74",

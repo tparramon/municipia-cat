@@ -4,7 +4,7 @@
   "nom": "Vilajuïga",
   "comarca": "Alt Empordà",
   "provincia": "Girona",
-  "web": "http://www.vilajuiga.cat",
+  "web": "https://www.vilajuiga.cat/ca",
   "slug_portal": "vilajuiga"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/vilajuiga/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 81,
   "amb_text": 81,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 862,
-  "ocr": 4
+  "ocr": 4,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2020-8c0beb",
@@ -103,25 +105,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2019-8ddbd6",
-   "titol": "Acta del Ple ordinària del 5 de setembre de 2019",
-   "data": "2019-09-05",
-   "url": "https://media.seu-e.cat/acteca/1722350006/2019/40391116-73d1-42dc-a44b-732f31422803/ACTA%20PLE%2005%2009%202019.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1722350006/2019/40391116-73d1-42dc-a44b-732f31422803/ACTA%20PLE%2005%2009%202019.pdf",
-   "fitxer": "documents/AP-2019-8ddbd6.md",
-   "pagines": 30,
-   "paraules": 13232,
-   "sha256": "f8f974300eb741ac",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 30,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2019-a445f3",
    "titol": "Acta del Ple ordinària del 5 de setembre de 2019",
    "data": "2019-09-05",
@@ -141,21 +124,21 @@
    "fitxa": null
   },
   {
-   "id": "AP-2019-3e6181",
-   "titol": "Acta del Ple extraordinària del 9 de juliol de 2019",
-   "data": "2019-07-09",
-   "url": "https://media.seu-e.cat/acteca/1722350006/2019/077833b7-e6cc-4d24-9c6d-e07a21060296/ACTA%20PE%2009072019.docx.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1722350006/2019/077833b7-e6cc-4d24-9c6d-e07a21060296/ACTA%20PE%2009072019.docx.pdf",
-   "fitxer": "documents/AP-2019-3e6181.md",
-   "pagines": 20,
-   "paraules": 7767,
-   "sha256": "5797766feb66f4b2",
+   "id": "AP-2019-8ddbd6",
+   "titol": "Acta del Ple ordinària del 5 de setembre de 2019",
+   "data": "2019-09-05",
+   "url": "https://media.seu-e.cat/acteca/1722350006/2019/40391116-73d1-42dc-a44b-732f31422803/ACTA%20PLE%2005%2009%202019.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1722350006/2019/40391116-73d1-42dc-a44b-732f31422803/ACTA%20PLE%2005%2009%202019.pdf",
+   "fitxer": "documents/AP-2019-8ddbd6.md",
+   "pagines": 30,
+   "paraules": 13232,
+   "sha256": "f8f974300eb741ac",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 20,
+   "pagines_text": 30,
    "motor": "3",
    "fitxa": null
   },
@@ -169,6 +152,25 @@
    "pagines": 20,
    "paraules": 7761,
    "sha256": "b848c1cb81797b15",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-3e6181",
+   "titol": "Acta del Ple extraordinària del 9 de juliol de 2019",
+   "data": "2019-07-09",
+   "url": "https://media.seu-e.cat/acteca/1722350006/2019/077833b7-e6cc-4d24-9c6d-e07a21060296/ACTA%20PE%2009072019.docx.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1722350006/2019/077833b7-e6cc-4d24-9c6d-e07a21060296/ACTA%20PE%2009072019.docx.pdf",
+   "fitxer": "documents/AP-2019-3e6181.md",
+   "pagines": 20,
+   "paraules": 7767,
+   "sha256": "5797766feb66f4b2",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

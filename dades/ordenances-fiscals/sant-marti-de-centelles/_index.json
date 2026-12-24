@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 163,
+  "pagines": 63,
   "publicacions": 15,
-  "publicacions_text": 12,
-  "amb_text": 12
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
@@ -44,27 +44,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
    "data": "2024-10-28",
    "url": "http://bop.diba.cat/anunci/3688826",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3688826",
-   "fitxer": "documents/OF-2024-dcd6d5.md",
-   "pagines": 2,
-   "paraules": 664,
-   "sha256": "240a2b41d36ce5a5",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18317134",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "anunci",
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -79,102 +77,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 16 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-12-20",
    "url": "http://bop.diba.cat/anunci/3712202",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712202",
-   "fitxer": "documents/OF-2024-971cfa.md",
-   "pagines": 120,
-   "paraules": 15926,
-   "sha256": "bb637a914b4bf23b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (120 pàgines). S'ha transcrit el que fa referència a Sant Martí de Centelles (pàg. 1–2, 28–29, 39–40, 45–46, 58–59, 66–67, 72–73, 75–76, 79–80, 82–83, 85–86, 91–92, 94–95, 97–98, 101–104, 106–107, 109–110, 112–119); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–2, 28–29, 39–40, 45–46, 58–59, 66–67, 72–73, 75–76, 79–80, 82–83, 85–86, 91–92, 94–95, 97–98, 101–104, 106–107, 109–110, 112–119",
-   "pagines_text": 44,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18317134",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-RASES",
-     "TX-GRUA",
-     "TX-AUTOTAXI",
-     "TX-CASAMENTS",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "7"
-     ],
-     "TX-CEMENTIRI": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-ACTIVITATS": [
-      "12"
-     ],
-     "TX-GUALS": [
-      "16"
-     ],
-     "TX-TAULES": [
-      "23"
-     ],
-     "TX-OVP-MATERIALS": [
-      "22"
-     ],
-     "TX-PARADES": [
-      "18"
-     ],
-     "TX-RASES": [
-      "13"
-     ],
-     "TX-GRUA": [
-      "24"
-     ],
-     "TX-AUTOTAXI": [
-      "20"
-     ],
-     "TX-CASAMENTS": [
-      "29"
-     ],
-     "TX-EQUIPAMENTS": [
-      "16",
-      "28"
-     ],
-     "TX-ESPECTACLES": [
-      "17"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -190,19 +111,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Tarifes i dels preus no tarifaris, subministrament d'aigua potable (BOPB 0)",
    "data": "2025-10-13",
    "url": "http://bop.diba.cat/anunci/3825698",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3825698",
-   "fitxer": "documents/OF-2025-74e8c0.md",
-   "pagines": 1,
-   "paraules": 321,
-   "sha256": "434f93a5a7c9f464",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418948",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -226,19 +147,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 14 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-31",
    "url": "http://bop.diba.cat/anunci/3848865",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3848865",
-   "fitxer": "documents/OF-2025-90f5d3.md",
-   "pagines": 2,
-   "paraules": 703,
-   "sha256": "5ff90723043beb2e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418948",
+   "fitxa": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -260,110 +181,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 14 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-23",
    "url": "http://bop.diba.cat/anunci/3876230",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876230",
-   "fitxer": "documents/OF-2025-5426bd.md",
-   "pagines": 134,
-   "paraules": 17259,
-   "sha256": "5ca04ad3e3ee0bf1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (134 pàgines). S'ha transcrit el que fa referència a Sant Martí de Centelles (pàg. 1–2, 28–29, 39–40, 45–46, 51–52, 64–65, 72–73, 81–82, 84–85, 88–89, 92–93, 95–96, 98–99, 104–105, 107–108, 110–111, 115–118, 120–121, 123–124, 126–133); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–2, 28–29, 39–40, 45–46, 51–52, 64–65, 72–73, 81–82, 84–85, 88–89, 92–93, 95–96, 98–99, 104–105, 107–108, 110–111, 115–118, 120–121, 123–124, 126–133",
-   "pagines_text": 48,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418948",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-RASES",
-     "TX-GRUA",
-     "TX-AUTOTAXI",
-     "TX-CASAMENTS",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "7"
-     ],
-     "TX-CEMENTIRI": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-URBANISME": [
-      "11"
-     ],
-     "TX-ACTIVITATS": [
-      "12"
-     ],
-     "TX-GUALS": [
-      "16"
-     ],
-     "TX-TAULES": [
-      "23"
-     ],
-     "TX-OVP-MATERIALS": [
-      "22"
-     ],
-     "TX-PARADES": [
-      "18"
-     ],
-     "TX-RASES": [
-      "13"
-     ],
-     "TX-GRUA": [
-      "24"
-     ],
-     "TX-AUTOTAXI": [
-      "20"
-     ],
-     "TX-CASAMENTS": [
-      "29"
-     ],
-     "TX-EQUIPAMENTS": [
-      "16",
-      "28"
-     ],
-     "TX-ESPECTACLES": [
-      "17"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -379,19 +215,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Tarifes i dels preus no tarifaris, subministrament d'aigua potable (BOPB 0)",
    "data": "2025-12-24",
    "url": "http://bop.diba.cat/anunci/3877023",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877023",
-   "fitxer": "documents/OF-2025-07c2e3.md",
-   "pagines": 31,
-   "paraules": 702,
-   "sha256": "467e4de9a6c7bccb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (31 pàgines). S'ha transcrit el que fa referència a Sant Martí de Centelles (pàg. 1–2); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–2",
-   "pagines_text": 2,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20418948",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -399,12 +235,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-AIGUA": [
-      "19"
-     ]
-    },
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -420,48 +251,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
    "data": "2026-11-11",
    "url": "http://bop.diba.cat/anunci/4011445",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011445",
-   "fitxer": "documents/OF-2026-d5db69.md",
-   "pagines": 1,
-   "paraules": 394,
-   "sha256": "a8f5d6d7da9a06ee",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22476484",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "7"
-     ],
-     "TX-CLAVEGUERAM": [
-      "10"
-     ],
-     "TX-EQUIPAMENTS": [
-      "28"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,

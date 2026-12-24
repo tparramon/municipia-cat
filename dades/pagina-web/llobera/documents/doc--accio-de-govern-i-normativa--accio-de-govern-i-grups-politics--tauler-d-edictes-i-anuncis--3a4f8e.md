@@ -1,0 +1,246 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--3a4f8e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+municipi: "25129"
+titol: "FileAlertes de salut"
+url: "https://www.llobera.cat/actualitat/altres-publicacions/20240723___20240722_alerta-nuxe-very-rose-agua-micelar_tmas0001_tmas0001_035b9a3e-57de-47e9-b7a1-2980166dc6ea.pdf/view"
+pdf: "https://www.llobera.cat/actualitat/altres-publicacions/20240723___20240722_alerta-nuxe-very-rose-agua-micelar_tmas0001_tmas0001_035b9a3e-57de-47e9-b7a1-2980166dc6ea.pdf/view"
+pagines: 5
+paraules: 369
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>Saltar al contingut Saltar a la navegació Informació de contacte</u> 
+
+### Menú 
+
+- 
+
+   - ○ 
+
+   - 
+
+   - 
+
+   - 
+
+   - 
+
+- 
+
+   - ○ 
+
+   - 
+
+- 
+
+   - ○ 
+
+   - 
+
+   - 
+
+   - 
+
+   - 
+
+- 
+
+   - ○ 
+
+   - ○ 
+
+- ○ ○ ○ ○
+
+<!-- pàgina 2 -->
+
+- 
+
+- 
+
+- 
+
+### Cerca Cerca 
+
+   - <u>Inici</u> 
+
+   - <u>Contacte</u> 
+
+- <u>[image] Ajuntament de Llobera</u> 
+
+   - [image] 9º / -1º 
+
+   - 
+
+   - <u>Inici</u> 
+
+   - <u>Contacte</u> 
+
+- Choose language 
+
+- Cerca 
+
+- <u>Ajuntament</u> 
+
+   - <u>Alcaldia</u> 
+
+   - <u>Òrgans de govern</u> 
+
+   - <u>Reglaments i normatives</u> 
+
+   - <u>Informació Urbanística</u> 
+
+   - <u>Atenció ciutadana</u> 
+
+   - <u>Actes dels plens</u> 
+
+- <u>El Municipi</u> 
+
+   - <u>En Xifres</u> 
+
+   - <u>Història i patrimoni</u> 
+
+   - <u>Turisme</u> 
+
+- <u>Tràmits</u> 
+
+   - <u>Seu Electrònica</u> 
+
+   - <u>Tauler Electrònic</u> il Contractant 
+
+   - <u>Perfil Contractant</u> icació Electrònica 
+
+   - <u>Notificació Electrònica</u> 
+
+   - <u>Factura Electrònica</u>
+
+<!-- pàgina 3 -->
+
+- <u>Models de sol·licituds</u> 
+
+- <u>Guia</u> 
+
+   - <u>Mapa interactiu</u> 
+
+   - <u>Directori</u> 
+
+   - <u>Polígons i empreses</u> 
+
+   - <u>Activitats econòmiques</u> 
+
+- <u>Actualitat</u> 
+
+   - <u>Agenda</u> 
+
+   - <u>Notícies</u> 
+
+   - <u>Avisos / Pregons</u> 
+
+   - <u>Altres publicacions</u> 
+
+   - <u>Destacats</u> 
+
+- <u>TRACTAMENTS AJUNTAMENT LLOBERA.pdf</u> 
+
+- <u>Decàleg per garantir l'empadronament a Catalunya</u> 
+
+[image] 
+
+Sou a: 
+
+1. <u>Inici</u> 
+
+2. <u>Actualitat</u> 
+
+3. <u>Altres publicacions</u> 
+
+4. Alertes de salut 
+
+# **Alertes de salut** 
+
+<u>[image] 20240723___20240722_Alerta Nuxe-Very Rose-Agua Micelar_TMAS0001_TMAS0001_035B9A3E-57DE-47E9B7A1-2980166DC6EA.pdf</u> — 155 KB 
+
+<u>Navegació</u>
+
+<!-- pàgina 4 -->
+
+- <u>Agenda</u> 
+
+- <u>Notícies</u> 
+
+- <u>Avisos / Pregons</u> 
+
+- <u>Altres publicacions</u> 
+
+   - <u>[image] Instrucció de funcionament del Sistema intern d'Alertes de l'Ajuntament de Llobera</u> 
+
+   - <u>[image] Alertes de salut</u> 
+
+   - <u>[image] Alertes de salut</u> 
+
+   - <u>[image] Sis pobles, un objectiu</u> 
+
+- <u>Destacats</u> 
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+### Compartir 
+
+   - <u>facebook</u> 
+
+   - <u>twitter</u> 
+
+   - <u>linkedin</u> 
+
+   - <u>Whatsapp</u> 
+
+- <u>[image]</u> 
+
+### <u>Ajuntament de Llobera</u> 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+- Ajuntament de Llobera
+
+<!-- pàgina 5 -->
+
+- Casa Consistorial, Llobera 
+
+- Tel: <u>973483829</u> 
+
+- Fax: 973480272 
+
+- 25281 
+
+- P2516300G 
+
+- <u>ajuntament@llobera.cat</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar Cerca
+

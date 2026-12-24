@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 918,
   "amb_text": 495,
-  "sense_document": 423,
+  "sense_document": 421,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 2,
   "pagines": 4348,
-  "ocr": 39
+  "ocr": 39,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-2d15e6",
@@ -5974,10 +5976,10 @@
    "fitxa": null
   },
   {
-   "id": "CP-2024-29a5f5",
+   "id": "CP-2024-4a9729",
    "titol": "1 plaça de Cap del servei de mediació — Llista d'admesos i exclosos (TA 0)",
    "data": "2024-07-16",
-   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RE&id=4403",
+   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RD&id=4403",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -5993,10 +5995,10 @@
    "fitxa": null
   },
   {
-   "id": "CP-2024-4a9729",
+   "id": "CP-2024-29a5f5",
    "titol": "1 plaça de Cap del servei de mediació — Llista d'admesos i exclosos (TA 0)",
    "data": "2024-07-16",
-   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RD&id=4403",
+   "url": "https://seuelectronica.vic.cat/siac/Publicacion_ver_doc.aspx?coddoc=ARH18I01RE&id=4403",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -10525,8 +10527,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -10601,8 +10603,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

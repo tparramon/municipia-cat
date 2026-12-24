@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santllorencdhortons/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 16,
-  "amb_text": 11,
+  "total": 17,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 136,
+  "pagines": 152,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-8a6f1a",
@@ -329,6 +329,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-4276c2",
+   "titol": "Conveni entre la Diputació de Barcelona, l'Ajuntament de Sant Llorenç d'Hortons i l'Agrupació de Defensa Forestal Hortonenca per al desenvolupament de programes territorials del Pla de suport als municipis en matèria de prevenció d'incendis forestals.",
+   "data": "2018-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1346/2018_11_1346_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1346/2018_11_1346_0.pdf",
+   "fitxer": "documents/CVL-2018-4276c2.md",
+   "pagines": 16,
+   "paraules": 6167,
+   "sha256": "b9352004d2b7f74c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
    "motor": "3",
    "fitxa": null
   }

@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/ponts/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 6,
-  "amb_text": 6,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 18,
+  "errors": 1,
+  "pagines": 17,
   "ocr": 0,
   "pendents": 0
  },
@@ -124,23 +124,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6428266"
   },
   {
-   "id": "ET-2009-a02683",
+   "id": "ET-2009-6beef7",
    "titol": "Estatuts de l'Empresa Municipal de Distribució d'Energia Elèctrica de Ponts, SL",
    "data": "2009-09-19",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090919/BOPL_20090919_058_058.pdf&f0a1bf149118052848211a9eb01eba48daac63de6c3c5e7145f35af2957ce644",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_09_20090919_BOPL_20090919_058_058.pdf",
-   "fitxer": "documents/ET-2009-a02683.md",
-   "pagines": 1,
-   "paraules": 813,
-   "sha256": "019c63f9bcce092d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090919/BOPL_20090919_058_058.pdf&422e744df40860088ee1632cebd2fe78710780680966f49dba98a600c7228c5d",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090919/BOPL_20090919_058_058.pdf&422e744df40860088ee1632cebd2fe78710780680966f49dba98a600c7228c5d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090919/BOPL_20090919_058_058.pdf&422e744df",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/340180"
+   "fitxa": null
   }
  ]
 }

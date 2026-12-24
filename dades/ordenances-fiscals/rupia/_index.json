@@ -4,7 +4,8 @@
   "nom": "Rupià",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.rupia.cat"
+  "web": "http://www.rupia.cat",
+  "slug_portal": "rupia"
  },
  "font": {
   "datasets": [
@@ -13,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/rupia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -21,7 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 0,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
