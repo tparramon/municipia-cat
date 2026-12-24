@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 45,
-  "amb_text": 22,
+  "total": 47,
+  "amb_text": 24,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 15,
-  "pagines": 58,
+  "pagines": 103,
   "ocr": 0,
-  "pendents": 15
+  "pendents": 13
  },
- "pendents": 15,
+ "pendents": 13,
  "documents": [
   {
    "id": "CP-2026-b02e0f",
@@ -880,6 +880,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "CP-2022-5f1de4",
+   "titol": "4 places de Netejador — Bases específiques. Convocatòria (DOGC 8823)",
+   "data": "2022-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947754&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947754&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2022-5f1de4.md",
+   "pagines": 20,
+   "paraules": 10150,
+   "sha256": "19ca1b5058a5cc98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "CP-2022-6b18da",
+   "titol": "4 places de Netejador — Bases específiques. Convocatòria (BOPG 246)",
+   "data": "2022-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011857.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011857.pdf",
+   "fitxer": "documents/CP-2022-6b18da.md",
+   "pagines": 25,
+   "paraules": 9966,
+   "sha256": "2445468ee4b77e43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13339160"
   }

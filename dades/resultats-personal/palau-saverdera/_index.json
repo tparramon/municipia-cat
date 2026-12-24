@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 46,
-  "amb_text": 23,
-  "sense_document": 8,
+  "total": 48,
+  "amb_text": 24,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 15,
-  "pagines": 78,
+  "pagines": 79,
   "ocr": 0,
-  "pendents": 12
+  "pendents": 10
  },
- "pendents": 12,
+ "pendents": 10,
  "documents": [
   {
    "id": "RP-2026-29e649",
@@ -901,6 +901,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "RP-2022-c056b2",
+   "titol": "4 places de Netejador — Oferta pública (BOPG 93)",
+   "data": "2022-05-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/93/20229303965.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/93/20229303965.pdf",
+   "fitxer": "documents/RP-2022-c056b2.md",
+   "pagines": 1,
+   "paraules": 363,
+   "sha256": "67ddb4cf011fcef8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13339160"
+  },
+  {
+   "id": "RP-2018-903e2e",
+   "titol": "1 plaça d'Administratiu per a l'Àrea de Recaptació",
+   "data": "2018-07-31",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=167407&idens=1712080001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

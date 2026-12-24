@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 128,
+  "total": 129,
   "amb_text": 111,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 12,
+  "pendent_ocr": 13,
   "errors": 5,
-  "pagines": 964,
+  "pagines": 968,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-8c8b72",
@@ -2454,6 +2454,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2012-406640",
+   "titol": "Acta del Ple del 15 de març de 2012",
+   "data": "2012-03-15",
+   "url": "https://media.seu-e.cat/acteca/1708520002/2012/530863b1-c7aa-4f68-9822-c3a5b6c7ecd3/2012%201%20PLE%202012%2003%2015.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1708520002/2012/530863b1-c7aa-4f68-9822-c3a5b6c7ecd3/2012%201%20PLE%202012%2003%2015.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "1570bb7ab5c40c43",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

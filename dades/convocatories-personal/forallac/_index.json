@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 62,
-  "amb_text": 25,
+  "total": 63,
+  "amb_text": 26,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 28,
-  "pagines": 44,
+  "pagines": 50,
   "ocr": 0,
-  "pendents": 33
+  "pendents": 39
  },
- "pendents": 33,
+ "pendents": 39,
  "documents": [
   {
    "id": "CP-2026-65e469",
@@ -1186,6 +1186,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2021-9604b9",
+   "titol": "1 plaça d'Operari de suport a la Brigada per al projecte Va de feina 2021 (PFO) — Bases específiques. Convocatòria (BOPG 73)",
+   "data": "2021-04-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/73/20217302911.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/73/20217302911.pdf",
+   "fitxer": "documents/CP-2021-9604b9.md",
+   "pagines": 6,
+   "paraules": 2270,
+   "sha256": "f323f459dfeb8b05",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11577621"
   },
   {
    "id": "CP-2020-e676e9",

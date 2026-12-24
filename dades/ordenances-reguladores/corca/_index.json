@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 118,
+  "total": 119,
   "amb_text": 34,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 83,
+  "errors": 84,
   "pagines": 76,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-f272c7",
@@ -2264,6 +2264,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/01/20020129/BOPG_20020129_028_030.pdf&1831d571a97322ff0c1e5b04c9ab67af2fd995952822f2bf9f376ab756ba3877 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/01/20020129/BOPG_20020129_028_030.pdf&1831d571a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-2001-60dd80",
+   "titol": "Reglament regulador del servei de cementiri municipal — Aprovació inicial (BOPG 168)",
+   "data": "2001-08-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/08/20010830/BOPG_20010830_021_021.pdf&1da957e70aaea523f2f217a067b7cf8252f9641d5ffc499323630bf43fadf26a",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/08/20010830/BOPG_20010830_021_021.pdf&1da957e70aaea523f2f217a067b7cf8252f9641d5ffc499323630bf43fadf26a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

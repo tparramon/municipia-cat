@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 33,
-  "amb_text": 7,
+  "total": 35,
+  "amb_text": 9,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 18,
-  "pagines": 52,
+  "pagines": 80,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-0b8aad",
@@ -654,6 +654,44 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9730761"
+  },
+  {
+   "id": "CP-2020-9fb725",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (TA 0)",
+   "data": "2020-02-04",
+   "url": "http://www.canet-adri.cat/media/sites/28/ANUNCI-CONVOCATORIA-PROCES-SELECTIU.pdf",
+   "pdf": "http://www.canet-adri.cat/media/sites/28/ANUNCI-CONVOCATORIA-PROCES-SELECTIU.pdf",
+   "fitxer": "documents/CP-2020-9fb725.md",
+   "pagines": 16,
+   "paraules": 6853,
+   "sha256": "76943e91895f7928",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9730761"
+  },
+  {
+   "id": "CP-2018-47164b",
+   "titol": "1 plaça d'Operari de manteniment",
+   "data": "2018-08-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/159/201815907359.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/159/201815907359.pdf",
+   "fitxer": "documents/CP-2018-47164b.md",
+   "pagines": 12,
+   "paraules": 8356,
+   "sha256": "ddb9b86e0b163ae2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8043783"
   }
  ]
 }

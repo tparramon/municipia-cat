@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 19,
+  "total": 20,
   "amb_text": 7,
-  "sense_document": 9,
+  "sense_document": 10,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 2,
   "pagines": 37,
   "ocr": 0,
-  "pendents": 34
+  "pendents": 33
  },
- "pendents": 34,
+ "pendents": 33,
  "documents": [
   {
    "id": "RP-2026-4bdcb2",
@@ -375,6 +375,25 @@
    "titol": "1 plaça d'Auxiliar - vigilant de la Policia Local",
    "data": "2023-02-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=806670005_33844&idens=806670005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2022-b057ca",
+   "titol": "1 plaça de Treballador - educador social — Resolució de la convocatòria (TA 0)",
+   "data": "2022-12-30",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=806670005_32762&idens=806670005",
    "pdf": null,
    "fitxer": null,
    "pagines": null,

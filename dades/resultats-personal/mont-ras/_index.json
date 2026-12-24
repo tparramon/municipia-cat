@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 24,
-  "amb_text": 1,
+  "total": 25,
+  "amb_text": 2,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 14,
-  "pagines": 15,
+  "pagines": 18,
   "ocr": 0,
-  "pendents": 40
+  "pendents": 39
  },
- "pendents": 40,
+ "pendents": 39,
  "documents": [
   {
    "id": "RP-2026-4c5c0a",
@@ -481,6 +481,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17859641"
+  },
+  {
+   "id": "RP-2024-8672b1",
+   "titol": "1 plaça de Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2024-10-07",
+   "url": "https://mont-ras.cat/media/sites/157/Decret-aprovacio-definitiva-llista-persones-admeses.pdf",
+   "pdf": "https://mont-ras.cat/media/sites/157/Decret-aprovacio-definitiva-llista-persones-admeses.pdf",
+   "fitxer": "documents/RP-2024-8672b1.md",
+   "pagines": 3,
+   "paraules": 730,
+   "sha256": "74ef180e351e3fa8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17859641"
   }

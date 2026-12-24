@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 29,
-  "amb_text": 1,
+  "total": 31,
+  "amb_text": 3,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 20,
-  "pagines": 4,
+  "pagines": 6,
   "ocr": 0,
-  "pendents": 55
+  "pendents": 53
  },
- "pendents": 55,
+ "pendents": 53,
  "documents": [
   {
    "id": "CP-2026-c2c38a",
@@ -578,6 +578,44 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19075324"
+  },
+  {
+   "id": "CP-2025-3fe116",
+   "titol": "1 plaça de Netejador",
+   "data": "2025-02-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901456.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901456.pdf",
+   "fitxer": "documents/CP-2025-3fe116.md",
+   "pagines": 1,
+   "paraules": 393,
+   "sha256": "4f5ea0a7e5e18c13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19084520"
+  },
+  {
+   "id": "CP-2025-a520ed",
+   "titol": "1 plaça d'Auxiliar operari de la brigada municipal — Oferta pública (BOPG 39)",
+   "data": "2025-02-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901456.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901456.pdf",
+   "fitxer": "documents/CP-2025-a520ed.md",
+   "pagines": 1,
+   "paraules": 393,
+   "sha256": "4f5ea0a7e5e18c13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18993801"
   }
  ]
 }
