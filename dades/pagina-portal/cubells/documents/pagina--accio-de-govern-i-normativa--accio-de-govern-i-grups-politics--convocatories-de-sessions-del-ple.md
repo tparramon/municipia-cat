@@ -10,7 +10,7 @@ data: "2017-06-21"
 pagines: 1
 paraules: 553
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 644
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 # [Història](http://www.ccnoguera.cat/cubells/index.php/el-municipi/historia)
 
