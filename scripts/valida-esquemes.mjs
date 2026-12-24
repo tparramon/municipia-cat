@@ -46,16 +46,25 @@ const explicits = args.filter(
 
 function gitDiff() {
   const base = des ?? (process.env.GITHUB_BASE_REF ? `origin/${process.env.GITHUB_BASE_REF}` : 'origin/main')
-  try {
-    return execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', `${base}...${fins}`], {
+  const llista = (separador) =>
+    execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', `${base}${separador}${fins}`], {
       cwd: ARREL,
       encoding: 'utf8',
     })
       .split('\n')
       .filter(Boolean)
+  try {
+    return llista('...')
   } catch (error) {
-    console.error(`No s'ha pogut fer el diff contra ${base}: ${error.message}`)
-    process.exit(1)
+    // A la CI el checkout és superficial (fetch-depth: 1) i pot no haver-hi
+    // merge base per al `...`: el diff de dues puntes contra les mateixes
+    // arbres funciona igual.
+    try {
+      return llista('..')
+    } catch (error2) {
+      console.error(`No s'ha pogut fer el diff contra ${base}: ${error2.message}`)
+      process.exit(1)
+    }
   }
 }
 
