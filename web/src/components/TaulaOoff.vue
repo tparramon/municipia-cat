@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
 import { formataNombre } from '@/lib/dades.js'
+import EnllacExtern from './EnllacExtern.vue'
 
 const props = defineProps({
   ooff: { type: Object, required: true },
@@ -83,15 +84,13 @@ const grups = computed(() =>
                 >
                   {{ d.titol ?? d.id }}
                 </RouterLink>
-                <a
+                <EnllacExtern
                   v-else-if="d.url"
                   :href="d.url"
-                  target="_blank"
-                  rel="noopener"
                   class="doc-ref"
                 >
-                  {{ d.titol ?? d.id }} ↗
-                </a>
+                  {{ d.titol ?? d.id }}
+                </EnllacExtern>
                 <span v-else class="doc-ref pendent">{{ d.titol ?? d.id }}</span>
               </template>
               <span v-if="e.n > e.docs.length" class="mes mono">+{{ e.n - e.docs.length }}</span>

@@ -5,7 +5,12 @@
 // ha passat per la plantilla d'estandarditzacio.
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
+import directori from '@dades/municipis.json'
 import { formataData, formataNombre } from '@/lib/dades.js'
+import { minimLegalPlens, normalitzaOrgan, NOMS_ORGAN } from '@/lib/estat.js'
+import { carregaJson } from '@/lib/carrega.js'
+import { actualitzaMetadades, ORIGEN } from '@/lib/seo.js'
+import EnllacExtern from '@/components/EnllacExtern.vue'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -19,25 +24,66 @@ const filtreOrgan = ref(null)
 const consulta = ref('')
 const oberts = ref(new Set())
 
+const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
+const anyActual = new Date().getFullYear()
+
 onMounted(async () => {
   try {
-    const resposta = await fetch(`/text/${props.ine}/plens.json`)
-    if (!resposta.ok) {
-      dades.value = null
-      return
-    }
-    dades.value = await resposta.json()
+    dades.value = await carregaJson(`/text/${props.ine}/plens.json`)
   } catch (e) {
     error.value = String(e)
   } finally {
     carregant.value = false
+  }
+  if (municipi.value) {
+    const nom = municipi.value.nom
+    actualitzaMetadades({
+      title: `Plens i sessions de ${nom} (${municipi.value.comarca}) · MunicipIA`,
+      description: `Les sessions del Ple i dels òrgans de govern de ${nom} (${municipi.value.comarca}): dates, tipus de sessió, documents enllaçats i el mínim legal de l’article 46.2.a LBRL.`,
+      url: `${ORIGEN}/municipi/${props.ine}/plens`,
+    })
   }
 })
 
 const sessions = computed(() => dades.value?.sessions ?? [])
 const nom = computed(() => dades.value?.municipi?.nom ?? '')
 const anyos = computed(() => Object.keys(dades.value?.resum?.anys ?? {}).filter((a) => /^\d{4}$/.test(a)))
-const organs = computed(() => [...new Set(sessions.value.map((s) => s.organ).filter(Boolean))].sort())
+// L'òrgan arriba normalitzat de l'índex (`ple`, `junta-govern`, `comissio`,
+// `altre`); el text original es conserva per si no hi és.
+function organDe(sessio) {
+  return sessio.organ_normalitzat ?? normalitzaOrgan(sessio.organ)
+}
+
+const organs = computed(() => {
+  const vistos = new Set(sessions.value.map((s) => organDe(s)))
+  return [...vistos].sort()
+})
+
+function nomOrgan(organ) {
+  return NOMS_ORGAN[organ] ?? organ
+}
+
+// El mínim legal de l'article 46.2.a LBRL depèn de la població del municipi.
+const poblacio = computed(() => Number(municipi.value?.poblacio) || 0)
+const minimLegal = computed(() => minimLegalPlens(poblacio.value))
+
+const sessionsPleAnyActual = computed(
+  () =>
+    sessions.value.filter(
+      (s) =>
+        organDe(s) === 'ple' &&
+        s.any === String(anyActual) &&
+        !/extraord|urgent/i.test(String(s.tipus ?? ''))
+    ).length
+)
+
+const ultimaSessioPle = computed(() => {
+  const dates = sessions.value
+    .filter((s) => organDe(s) === 'ple' && /^\d{4}-\d{2}-\d{2}$/.test(String(s.data ?? '')))
+    .map((s) => s.data)
+    .sort()
+  return dates.at(-1) ?? null
+})
 
 function normalitza(text) {
   return String(text ?? '')
@@ -50,7 +96,7 @@ const visibles = computed(() => {
   const agulla = normalitza(consulta.value.trim())
   return sessions.value.filter((s) => {
     if (filtreAny.value && s.any !== filtreAny.value) return false
-    if (filtreOrgan.value && s.organ !== filtreOrgan.value) return false
+    if (filtreOrgan.value && organDe(s) !== filtreOrgan.value) return false
     if (!agulla) return true
     const palla = normalitza(
       [s.numero, s.lloc, s.tipus, s.ordre_del_dia, ...(s.documents ?? []).map((d) => d.titol)].join(' ')
@@ -70,6 +116,53 @@ const perAny = computed(() => {
   }
   return [...grups.entries()].map(([any, llista]) => ({ any, sessions: llista }))
 })
+
+// ---- Cronologia per any i mes (issue #72) ----
+//
+// Un punt per sessió del Ple: negre si és ordinària, groc si és extraordinària.
+// La línia vermella és el mínim legal de sessions ordinàries de l'any.
+const MESOS = ['gen', 'feb', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'des']
+
+const cronologia = computed(() => {
+  const perAny = new Map()
+  for (const s of sessions.value) {
+    if (organDe(s) !== 'ple') continue
+    if (!/^\d{4}$/.test(String(s.any ?? ''))) continue
+    const any = String(s.any)
+    const mes = Number(String(s.data ?? '').slice(5, 7)) - 1
+    if (mes < 0 || mes > 11) continue
+    if (!perAny.has(any)) {
+      perAny.set(any, {
+        any,
+        mesos: Array.from({ length: 12 }, () => ({ ordinaria: 0, extraordinaria: 0 })),
+        ordinaries: 0,
+        total: 0,
+      })
+    }
+    const entrada = perAny.get(any)
+    const extraordinaria = /extraord|urgent/i.test(String(s.tipus ?? ''))
+    entrada.mesos[mes][extraordinaria ? 'extraordinaria' : 'ordinaria'] += 1
+    if (extraordinaria) entrada.total += 1
+    else {
+      entrada.ordinaries += 1
+      entrada.total += 1
+    }
+  }
+  return [...perAny.values()]
+    .sort((a, b) => b.any.localeCompare(a.any))
+    .slice(0, 14)
+    .map((a) => ({ ...a, compleix: a.ordinaries >= minimLegal.value }))
+})
+
+function mesComplet(any, i) {
+  return `${MESOS[i]} ${any}`
+}
+
+function ariaMes(any, i, cel) {
+  const total = cel.ordinaria + cel.extraordinaria
+  if (!total) return `${mesComplet(any, i)}: cap sessió`
+  return `${mesComplet(any, i)}: ${cel.ordinaria} ordinàries i ${cel.extraordinaria} extraordinàries`
+}
 
 function alterna(id) {
   const nou = new Set(oberts.value)
@@ -107,6 +200,11 @@ function teOrdre(sessio) {
           <span class="mono">·</span> {{ anyos[anyos.length - 1] }}–{{ anyos[0] }}
         </template>
       </p>
+      <p v-if="ultimaSessioPle" class="minim">
+        Últim ple: <strong>{{ formataData(ultimaSessioPle) }}</strong> ·
+        {{ sessionsPleAnyActual }} {{ sessionsPleAnyActual === 1 ? 'sessió ordinària' : 'sessions ordinàries' }}
+        el {{ anyActual }} (mínim legal: {{ minimLegal }}).
+      </p>
       <p class="nota">
         Cada ajuntament publica els plens a la seva manera. Aquí els hem
         estandarditzat: òrgan, número, data, hora, lloc, tipus, ordre del dia i
@@ -114,7 +212,59 @@ function teOrdre(sessio) {
       </p>
     </header>
 
-    <p v-if="carregant" class="buit">Carregant les sessions…</p>
+    <section v-if="cronologia.length" class="cronologia" aria-labelledby="cronologia-titol">
+      <div class="cap-seccio">
+        <h2 id="cronologia-titol" class="subtitular">Cronologia dels plens</h2>
+        <p class="nota-dades">
+          Un punt per sessió del Ple, per mes: negre si és ordinària i groc si és
+          extraordinària. La línia vermella de sota cada any és el mínim legal
+          de sessions ordinàries segons la població ({{ formataNombre(poblacio) }}
+          habitants: {{ minimLegal }} l’any).
+        </p>
+      </div>
+      <ol class="crono-anys">
+        <li v-for="any in cronologia" :key="any.any" :class="{ incompleix: !any.compleix }">
+          <div class="crono-cap">
+            <span class="crono-any mono">{{ any.any }}</span>
+            <span class="crono-recompte mono">
+              {{ any.ordinaries }} {{ any.ordinaries === 1 ? 'ordinària' : 'ordinàries' }}
+              <template v-if="any.total - any.ordinaries">
+                · {{ any.total - any.ordinaries }} extraordinàries
+              </template>
+            </span>
+          </div>
+          <ol class="crono-mesos">
+            <li
+              v-for="(cel, i) in any.mesos"
+              :key="i"
+              class="crono-mes"
+              :aria-label="ariaMes(any.any, i, cel)"
+              :title="ariaMes(any.any, i, cel)"
+            >
+              <span class="crono-punts" aria-hidden="true">
+                <span
+                  v-for="n in cel.ordinaria"
+                  :key="`o${n}`"
+                  class="punt ordinaria"
+                ></span>
+                <span
+                  v-for="n in cel.extraordinaria"
+                  :key="`e${n}`"
+                  class="punt extraordinaria"
+                ></span>
+              </span>
+              <span class="crono-mes-nom mono" aria-hidden="true">{{ MESOS[i] }}</span>
+            </li>
+          </ol>
+          <div class="crono-minim" aria-hidden="true">
+            <span class="crono-minim-marca"></span>
+            <span class="crono-minim-text mono">mínim legal: {{ minimLegal }}</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <p v-if="carregant" class="buit" role="status">Carregant les sessions…</p>
 
     <template v-else-if="!sessions.length">
       <p class="buit">
@@ -156,7 +306,7 @@ function teOrdre(sessio) {
           <span class="sr-only">Òrgan</span>
           <select v-model="filtreOrgan">
             <option :value="null">Tots els òrgans</option>
-            <option v-for="organ in organs" :key="organ" :value="organ">{{ organ }}</option>
+            <option v-for="organ in organs" :key="organ" :value="organ">{{ nomOrgan(organ) }}</option>
           </select>
         </label>
 
@@ -206,10 +356,10 @@ function teOrdre(sessio) {
                   {{ fitxer.titol }}
                   <span class="mono text">text</span>
                 </RouterLink>
-                <a v-else class="boto-doc extern" :href="fitxer.url" target="_blank" rel="noopener">
+                <EnllacExtern v-else class="boto-doc extern" :href="fitxer.url">
                   {{ fitxer.titol }}
-                  <span class="mono text">PDF ↗</span>
-                </a>
+                  <span class="mono text">PDF</span>
+                </EnllacExtern>
               </li>
             </ul>
 
@@ -475,4 +625,140 @@ function teOrdre(sessio) {
   color: var(--ink-soft);
 }
 
+
+/* ---- Cronologia ---- */
+
+.cronologia {
+  margin: var(--e-5) 0 0;
+}
+
+.minim {
+  margin: 0.75rem 0 0;
+  font-size: var(--t-s);
+  color: var(--ink);
+}
+
+.crono-anys {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.crono-anys > li {
+  padding: var(--e-3) 0;
+  border-bottom: var(--vora);
+}
+
+.crono-cap {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--e-3);
+  margin-bottom: var(--e-1);
+}
+
+.crono-any {
+  font-weight: 700;
+  font-size: var(--t-s);
+}
+
+.crono-recompte {
+  font-size: var(--t-2xs);
+  color: var(--ink-faint);
+}
+
+.crono-anys > li.incompleix .crono-recompte {
+  color: var(--accent);
+}
+
+.crono-mesos {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.crono-mes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: 2.4rem;
+  padding: 2px 1px;
+  background: color-mix(in srgb, var(--rule) 35%, transparent);
+}
+
+.crono-punts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  min-height: 0.85rem;
+  align-content: flex-start;
+}
+
+.punt {
+  display: block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 1px solid var(--ink);
+}
+
+.punt.ordinaria {
+  background: var(--ink);
+}
+
+.punt.extraordinaria {
+  background: var(--groc);
+}
+
+.crono-mes-nom {
+  font-size: 0.55rem;
+  color: var(--ink-faint);
+  line-height: 1;
+}
+
+.crono-minim {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--e-2);
+  margin-top: 3px;
+}
+
+.crono-minim-marca {
+  flex: 1;
+  height: 0;
+  border-top: 2px solid var(--vermell);
+}
+
+.crono-minim-text {
+  font-size: 0.6rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.crono-anys > li.compleix .crono-minim-marca {
+  border-color: var(--rule-strong);
+}
+
+.crono-anys > li.compleix .crono-minim-text {
+  color: var(--ink-faint);
+}
+
+@media (max-width: 640px) {
+  .crono-mes-nom {
+    display: none;
+  }
+
+  .crono-mes {
+    min-height: 1.2rem;
+  }
+
+  .any-boto {
+    min-height: 44px;
+  }
+}
 </style>

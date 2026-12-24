@@ -1,10 +1,12 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
-import { documentPerId, documentsDe, seccionsDe, textDe } from '@/lib/ooff.js'
+import { arbreDe, documentDe, seccionsDelArbre, textDe } from '@/lib/ooff.js'
+import { actualitzaMetadades, ORIGEN } from '@/lib/seo.js'
 import { renderitza } from '@/lib/markdown.js'
 import directori from '@dades/municipis.json'
 import { fontDe, formataNombre, pdfDe } from '@/lib/dades.js'
+import EnllacExtern from '@/components/EnllacExtern.vue'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -14,8 +16,7 @@ const props = defineProps({
 const route = useRoute()
 const router = useRouter()
 
-const dades = ref(null)
-const doc = computed(() => documentPerId(dades.value, props.id))
+const doc = ref(null)
 const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
 
 const contingut = ref('')
@@ -57,22 +58,33 @@ async function carrega() {
   index.value = []
   totalPagines.value = 0
   pagina.value = 1
-  dades.value = await documentsDe(props.ine)
+  const arbre = await arbreDe(props.ine)
+  doc.value = await documentDe(props.ine, props.id)
 
   // Una pàgina del portal que no té text no és un document del catàleg: el que
   // hi ha és la secció, amb el motiu pel qual és buida o amb els documents que
   // en pengen. En comptes de dir «no s'ha trobat el document», hi anem.
   if (!doc.value && props.id.startsWith('pagina--')) {
     const slug = props.id.slice('pagina--'.length)
-    const seccio = seccionsDe(dades.value).find((s) => s.slug === slug)
+    const seccio = seccionsDelArbre(arbre).find((s) => s.slug === slug)
     if (seccio) {
       await router.replace(`/municipi/${props.ine}/seccio/${slug}`)
       return
     }
   }
 
-  const text = doc.value?.ruta ? await textDe(props.ine, props.id) : null
+  const text = doc.value?.fitxer
+    ? await textDe(props.ine, props.id, doc.value.fitxer)
+    : null
   contingut.value = text ? renderitza(text) : ''
+  if (doc.value) {
+    const nom = arbre?.municipi?.nom ?? ''
+    actualitzaMetadades({
+      title: `${doc.value.titol ?? doc.value.id}${nom ? ` · ${nom}` : ''} · MunicipIA`,
+      description: `${doc.value.titol ?? doc.value.id} — document oficial de l’Ajuntament de ${nom}, en text consultable.`,
+      url: `${ORIGEN}${window.location.pathname}`,
+    })
+  }
   carregant.value = false
   await nextTick()
   preparaIndex()
@@ -453,30 +465,30 @@ const metode = computed(() => {
               <div v-if="fontDe(doc)">
                 <dt>Font oficial</dt>
                 <dd>
-                  <a :href="fontDe(doc)" target="_blank" rel="noopener">{{ fontDe(doc) }}</a>
+                  <EnllacExtern :href="fontDe(doc)">{{ fontDe(doc) }}</EnllacExtern>
                 </dd>
               </div>
               <div v-if="doc.estat === 'extret' || doc.estat === 'duplicat'">
                 <dt>Text pla</dt>
                 <dd>
-                  <a :href="`/text/${ine}/${doc.id}.md`" target="_blank" rel="noopener">
+                  <EnllacExtern :href="`/text/${ine}/${doc.id}.md`">
                     Descarrega el text (markdown)
-                  </a>
+                  </EnllacExtern>
                   — per citar-lo o perquè el llegeixi un agent.
                 </dd>
               </div>
               <div v-if="doc.rpuc">
                 <dt>Expedient urbanístic</dt>
                 <dd>
-                  <a :href="doc.rpuc" target="_blank" rel="noopener">
-                    RPUC, expedient {{ doc.rpuc_expedient ?? '—' }} ↗
-                  </a>
+                  <EnllacExtern :href="doc.rpuc">
+                    RPUC, expedient {{ doc.rpuc_expedient ?? '—' }}
+                  </EnllacExtern>
                   — el registre oficial on consten els documents aprovats.
                 </dd>
               </div>
               <div v-if="pdfDe(doc) && pdfDe(doc) !== fontDe(doc)">
                 <dt>{{ nomFormat }}</dt>
-                <dd><a :href="pdfDe(doc)" target="_blank" rel="noopener">{{ pdfDe(doc) }}</a></dd>
+                <dd><EnllacExtern :href="pdfDe(doc)">{{ pdfDe(doc) }}</EnllacExtern></dd>
               </div>
               <div v-if="doc.estat !== 'publicada'">
                 <dt>Transcripció</dt>

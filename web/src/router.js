@@ -1,6 +1,11 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import Llistat from './views/Llistat.vue'
-import Municipi from './views/Municipi.vue'
+import { actualitzaMetadades, metadadesRuta, ORIGEN } from './lib/seo.js'
+
+// Les dues rutes grans són mandroses com la resta (issue #69): abans importar
+// `Llistat` arrossegava `estadistiques.json` (8,5 MB) i `resum.json` a totes
+// les rutes, inclosa la fitxa.
+const Llistat = () => import('./views/Llistat.vue')
+const Municipi = () => import('./views/Municipi.vue')
 
 export const router = createRouter({
   history: createWebHistory(),
@@ -66,25 +71,14 @@ export const router = createRouter({
   },
 })
 
-// Cada ruta és la seva pròpia URL canònica. L'HTML no en porta cap (és el
-// mateix per a totes les rutes); aquí es crea i s'actualitza a cada navegació.
-const ORIGEN = 'https://municipia.cat'
-
-function etiqueta(selector, crea) {
-  let el = document.head.querySelector(selector)
-  if (!el) {
-    el = crea()
-    document.head.appendChild(el)
-  }
-  return el
-}
-
+// Cada ruta té el seu títol, la seva descripció i la seva URL canònica. L'HTML
+// és el mateix per a totes les rutes; la Pages Function de `/municipi/*`
+// injecta les metadades bones abans que el JavaScript s'executi i les vistes
+// les refinen quan ja tenen el nom del municipi o del document (issue #70).
 router.afterEach((to) => {
-  const url = `${ORIGEN}${to.path}`
-  etiqueta('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' })).href = url
-  etiqueta('meta[property="og:url"]', () => {
-    const meta = document.createElement('meta')
-    meta.setAttribute('property', 'og:url')
-    return meta
-  }).setAttribute('content', url)
+  const metadades = metadadesRuta(to)
+  actualitzaMetadades({
+    ...metadades,
+    url: `${ORIGEN}${to.path}`,
+  })
 })

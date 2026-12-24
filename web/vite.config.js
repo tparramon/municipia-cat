@@ -47,6 +47,10 @@ export default defineConfig({
     // (top-level await): és el que fa que canviar dades no obligui a recompilar
     // res. El navegador més antic que això deixa fora és de 2021.
     target: 'es2022',
+    // El manifest el llegeix la Pages Function de SEO per precarregar el chunk
+    // i el CSS de la fitxa mentre el navegador encara baixa el bundle (LCP,
+    // issue #69).
+    manifest: 'manifest.json',
   },
   resolve: {
     alias: {
