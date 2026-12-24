@@ -2,7 +2,7 @@ import { Readable } from 'node:stream'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-import { permes } from '../lib/pdf-hosts.mjs'
+import { esTauler, permes, resolTauler } from '../lib/pdf-hosts.mjs'
 
 // El proxy de PDF existeix a `functions/api/pdf.js` per a produccio. En
 // desenvolupament el mateix endpoint el serveix aquest middleware, perque el
@@ -19,7 +19,15 @@ function proxyPdf() {
           return
         }
         try {
-          const resposta = await fetch(url, {
+          // El tauler electrònic: la URL de l'índex és la del seu API, que
+          // dona la signada del PDF (mateix cas que `functions/api/pdf.js`).
+          const desti = esTauler(url) ? await resolTauler(url) : url
+          if (!desti || !permes(desti)) {
+            res.statusCode = 502
+            res.end('El tauler no dona cap document')
+            return
+          }
+          const resposta = await fetch(desti, {
             headers: { 'user-agent': 'MunicipIA/0.1' },
             redirect: 'follow',
           })
