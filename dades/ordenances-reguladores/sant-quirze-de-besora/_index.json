@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/santquirzedebesora/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 118,
   "amb_text": 111,
-  "sense_document": 5,
+  "sense_document": 4,
   "sense_text": 1,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 2,
   "pagines": 986,
-  "ocr": 36
+  "ocr": 36,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-e6d9ba",
@@ -930,8 +932,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

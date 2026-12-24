@@ -1,0 +1,57 @@
+---
+id: "OR-2019-2dbbdf"
+tipus: "ordenances-reguladores"
+municipi: "08117"
+titol: "Reglament orgànic municipal — Aprovació inicial (DOGC 7983)"
+data: "2019-10-17"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/PDF/7983/1765359.pdf"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/PDF/7983/1765359.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "4d538d00c464d04e"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6321377"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 7983 - 17.10.2019 
+
+CVE-DOGC-A-19281020-2019 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE LES MASIES DE VOLTREGÀ** 
+
+### **EDICTE sobre aprovació inicial de l'Ordenança reguladora de l'estacionament en horari limitat.** 
+
+Es fa públic que, en data de 19 de maig de 2019, el Ple de l'Ajuntament de Les Masies de Voltregà, en sessió ordinària va acordar l'aprovació inicial del Reglament Orgànic Municipal de l'ajuntament de Les Masies de Voltregà. 
+
+Aquest acord se sotmet a informació pública mitjançant un anunci publicat en el Butlletí Oficial de la Província de Barcelona, el Diari Oficial de la Generalitat de Catalunya, a un dels mitjans de comunicació escrita diària, el portal de transparència de l'Ajuntament de Les Masies de Voltregà i el tauler d'anuncis de la corporació, pel termini mínim de trenta dies a comptar des del dia següent de la seva publicació, perquè les persones interessades puguin examinar l'expedient i formular les reclamacions i suggeriments que estimin pertinents, d'acord amb els articles 22.2 i 49 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, l'article 178 del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya i els articles 63, 65 i 66 del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'Obres, Activitats i Serveis dels Ens Locals. 
+
+L'expedient podrà ser consultat a l'Ajuntament de Les Masies de Voltregà ( Ctra. C-17z, pk.70,400, Casa Forta el Despujol) en horari d'atenció al públic (de dilluns a divendres de 9 a 14 hores, i també, dilluns i dijous de 17 a 19 hores). 
+
+En el supòsit de què no es presentin reclamacions o suggeriments contra l'aprovació inicial d'aquesta derogació en el termini d'informació pública i audiència als interessats, s'entendrà aprovat definitivament l'esmentat acord, de conformitat amb l'article 65 del Decret 179/1995, de 13 de juny. 
+
+Les Masies de Voltregà, 7 d'octubre de 2019 
+
+Sergi Vilamala Bastarras 
+
+Alcalde president 
+
+(19.281.020) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc

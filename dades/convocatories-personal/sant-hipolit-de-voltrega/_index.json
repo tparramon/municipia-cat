@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santhipolitdevoltrega/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 214,
   "amb_text": 155,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 682,
-  "ocr": 6
+  "ocr": 6,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-4c3ba2",
@@ -2592,15 +2594,15 @@
    "fitxa": "https://cido.diba.cat/oposicions/13614789"
   },
   {
-   "id": "CP-2022-e928fc",
+   "id": "CP-2022-cc3ad9",
    "titol": "1 plaça d'Auxiliar de biblioteca — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "data": "2022-07-04",
-   "url": "http://bop.diba.cat/anunci/3264035",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3264035",
-   "fitxer": "documents/CP-2022-e928fc.md",
+   "url": "http://bop.diba.cat/anunci/3264047",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3264047",
+   "fitxer": "documents/CP-2022-cc3ad9.md",
    "pagines": 9,
    "paraules": 3567,
-   "sha256": "124be33d2f00f718",
+   "sha256": "aa0ad48d58958cb7",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -2611,15 +2613,15 @@
    "fitxa": "https://cido.diba.cat/oposicions/13614638"
   },
   {
-   "id": "CP-2022-cc3ad9",
+   "id": "CP-2022-e928fc",
    "titol": "1 plaça d'Auxiliar de biblioteca — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "data": "2022-07-04",
-   "url": "http://bop.diba.cat/anunci/3264047",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3264047",
-   "fitxer": "documents/CP-2022-cc3ad9.md",
+   "url": "http://bop.diba.cat/anunci/3264035",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3264035",
+   "fitxer": "documents/CP-2022-e928fc.md",
    "pagines": 9,
    "paraules": 3567,
-   "sha256": "aa0ad48d58958cb7",
+   "sha256": "124be33d2f00f718",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

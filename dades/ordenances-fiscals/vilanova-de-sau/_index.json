@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 75,
+  "pagines": 62,
   "publicacions": 13,
-  "publicacions_text": 11,
-  "amb_text": 11
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
@@ -44,36 +44,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-10-16",
    "url": "http://bop.diba.cat/anunci/3685451",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685451",
-   "fitxer": "documents/OF-2024-9d34a0.md",
-   "pagines": 1,
-   "paraules": 372,
-   "sha256": "b7e035acdc109531",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18240753",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-ESPORTS": [
-      "9"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -89,35 +78,31 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm 8, taxa per la prestació del servei de gestió de residus municipals i OF núm. 9 de la prestació de serveis en la piscina municipal de Vilanova de Sau (BOPB 0)",
    "data": "2024-12-09",
    "url": "http://bop.diba.cat/anunci/3707029",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707029",
-   "fitxer": "documents/OF-2024-09058b.md",
-   "pagines": 43,
-   "paraules": 2759,
-   "sha256": "21e9008b14dca38d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (43 pàgines). S'ha transcrit el que fa referència a Vilanova de Sau (pàg. 1–2, 34–35, 40–41); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–2, 34–35, 40–41",
-   "pagines_text": 6,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18240753",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "OGGIR",
      "TX-RESIDUS",
      "TX-ESPORTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-RESIDUS": [
       "8"
-     ],
-     "TX-ESPORTS": [
-      "9"
      ]
     },
     "exercici": 2025,
@@ -135,36 +120,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-09",
    "url": "http://bop.diba.cat/anunci/3829284",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3829284",
-   "fitxer": "documents/OF-2025-c3ac78.md",
-   "pagines": 1,
-   "paraules": 366,
-   "sha256": "4c4fedd5736d7c02",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20401059",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-AIGUA"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-AIGUA": [
-      "7"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -180,36 +154,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-11-25",
    "url": "http://bop.diba.cat/anunci/3864229",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3864229",
-   "fitxer": "documents/OF-2025-a89887.md",
-   "pagines": 44,
-   "paraules": 1365,
-   "sha256": "c376e952a2f4ccca",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (44 pàgines). S'ha transcrit el que fa referència a Vilanova de Sau (pàg. 1, 34–35); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1, 34–35",
-   "pagines_text": 3,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20401059",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-AIGUA"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-AIGUA": [
-      "7"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -225,19 +188,19 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 8, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
    "data": "2026-10-22",
    "url": "http://bop.diba.cat/anunci/4005272",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005272",
-   "fitxer": "documents/OF-2026-a9aab0.md",
-   "pagines": 1,
-   "paraules": 374,
-   "sha256": "ae35ac679d10f4ca",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22367407",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -266,19 +229,19 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 7, taxa pel subministrament d'aigua (BOPB 0)",
    "data": "2026-10-23",
    "url": "http://bop.diba.cat/anunci/4005666",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005666",
-   "fitxer": "documents/OF-2026-871ab6.md",
-   "pagines": 1,
-   "paraules": 413,
-   "sha256": "69f5877b64dd704f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22367407",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"

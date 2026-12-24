@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/taradell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 312,
   "amb_text": 310,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 1429,
-  "ocr": 60
+  "ocr": 60,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-9ac003",
@@ -5947,7 +5949,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970416/BOPB_19970416_081_082.pdf&ed8ac2df1efd15c0a94cb927bcb2216ebf7ba265d4724b267adec985eb5d4e4c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970416/BOPB_19970416_081_082.pdf&ed8ac2df1efd15c0a94cb927bcb2216ebf7ba265d4724b267adec985eb5d4e4c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970416/BOPB_19970416_081_082.pdf&ed8ac2df1",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

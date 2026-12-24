@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/calldetenes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 148,
   "amb_text": 145,
-  "sense_document": 2,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 2,
   "pagines": 717,
-  "ocr": 24
+  "ocr": 24,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-72af89",
@@ -759,8 +761,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2831,7 +2833,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971011/BOPB_19971011_022_028.pdf&0da1cd61152aa63233c4b73e2b2eb3cd2424b4d5775cd939197a1763db337ea4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971011/BOPB_19971011_022_028.pdf&0da1cd61152aa63233c4b73e2b2eb3cd2424b4d5775cd939197a1763db337ea4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971011/BOPB_19971011_022_028.pdf&0da1cd611",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

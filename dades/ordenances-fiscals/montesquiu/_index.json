@@ -20,17 +20,17 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 449,
+  "pagines": 60,
   "publicacions": 12,
-  "publicacions_text": 11,
-  "amb_text": 11
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
@@ -42,19 +42,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
    "data": "2024-10-31",
    "url": "http://bop.diba.cat/anunci/3691727",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691727",
-   "fitxer": "documents/OF-2024-2044b4.md",
-   "pagines": 1,
-   "paraules": 238,
-   "sha256": "ad2f9331ba4c1763",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343034",
+   "fitxa": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -75,121 +75,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació (BOPB 0)",
    "data": "2024-12-24",
    "url": "http://bop.diba.cat/anunci/3714616",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714616",
-   "fitxer": "documents/OF-2024-15c1ac.md",
-   "pagines": 196,
-   "paraules": 104051,
-   "sha256": "e38be5230f93416d",
-   "extraccio": "mixt",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (196 pàgines). S'ha transcrit el que fa referència a Montesquiu (pàg. 1–196); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–196",
-   "pagines_text": 196,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343034",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS",
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "CE": [
-      "37"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-CLAVEGUERAM": [
-      "27"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-CEMENTIRI": [
-      "26"
-     ],
-     "TX-DOCUMENTS": [
-      "16"
-     ],
-     "TX-URBANISME": [
-      "20"
-     ],
-     "TX-ACTIVITATS": [
-      "21"
-     ],
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-TAULES": [
-      "11"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ],
-     "TX-PARADES": [
-      "13"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "24"
-     ],
-     "TX-ESPORTS": [
-      "25"
-     ],
-     "TX-EQUIPAMENTS": [
-      "39"
-     ],
-     "TX-SERVEIS-SOCIALS": [
-      "46"
-     ],
-     "PP-EQUIPAMENTS": [
-      "45"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -204,19 +108,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 24/12/2025 / OF núm. 44, preus públics dels serveis de la zona verda de la Font d'en Nando (BOPB 0)",
    "data": "2025-01-31",
    "url": "http://bop.diba.cat/anunci/3727277",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3727277",
-   "fitxer": "documents/OF-2025-ecd056.md",
-   "pagines": 1,
-   "paraules": 177,
-   "sha256": "737a39741f681fa9",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343034",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -239,44 +143,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes 1 sobre preus públics (16, 29 i 24) (BOPB 0)",
    "data": "2025-11-27",
    "url": "http://bop.diba.cat/anunci/3865829",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865829",
-   "fitxer": "documents/OF-2025-b74eae.md",
-   "pagines": 2,
-   "paraules": 604,
-   "sha256": "f9650b329db0aa40",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698238",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-AIGUA",
-     "TX-DOCUMENTS",
-     "TX-ESCOLA-BRESSOL",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-DOCUMENTS": [
-      "16"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "24"
-     ],
-     "TX-EQUIPAMENTS": [
-      "39"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -292,117 +177,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 15 sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-03-26",
    "url": "http://bop.diba.cat/anunci/3915049",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3915049",
-   "fitxer": "documents/OF-2026-43d0ee.md",
-   "pagines": 182,
-   "paraules": 88372,
-   "sha256": "c86d754a074b0933",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (182 pàgines). S'ha transcrit el que fa referència a Montesquiu (pàg. 1–182); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–182",
-   "pagines_text": 182,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698238",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS",
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-CLAVEGUERAM": [
-      "27"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-CEMENTIRI": [
-      "26"
-     ],
-     "TX-DOCUMENTS": [
-      "16"
-     ],
-     "TX-URBANISME": [
-      "20"
-     ],
-     "TX-ACTIVITATS": [
-      "21"
-     ],
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-TAULES": [
-      "11"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ],
-     "TX-PARADES": [
-      "13"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "24"
-     ],
-     "TX-ESPORTS": [
-      "25"
-     ],
-     "TX-EQUIPAMENTS": [
-      "39"
-     ],
-     "TX-SERVEIS-SOCIALS": [
-      "46"
-     ],
-     "PP-EQUIPAMENTS": [
-      "45"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -418,64 +211,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 26/03/2026 (BOPB 0)",
    "data": "2026-04-02",
    "url": "http://bop.diba.cat/anunci/3921852",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921852",
-   "fitxer": "documents/OF-2026-c42268.md",
-   "pagines": 7,
-   "paraules": 1855,
-   "sha256": "47038c993696c5f4",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 7,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698238",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "ICIO",
-     "IIVTNU",
-     "TX-AIGUA",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-DOCUMENTS": [
-      "16"
-     ],
-     "TX-ACTIVITATS": [
-      "21"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "24"
-     ],
-     "TX-ESPORTS": [
-      "25"
-     ],
-     "TX-EQUIPAMENTS": [
-      "39"
-     ],
-     "PP-EQUIPAMENTS": [
-      "45"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 26/03/2026",
@@ -692,7 +446,8 @@
    "codi_oficina": "130",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
@@ -700,6 +455,9 @@
     "contingut": "base",
     "numeros": {
      "TX-GUALS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
       "10"
      ]
     },

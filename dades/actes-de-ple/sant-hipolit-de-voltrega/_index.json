@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santhipolitdevoltrega/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-24",
  "resum": {
   "total": 167,
   "amb_text": 161,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 2204,
-  "ocr": 103
+  "ocr": 103,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-3e7189",
@@ -1034,25 +1036,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2020-305ab1",
-   "titol": "Acta del Ple ordinària del 6 de juliol de 2020",
-   "data": "2020-07-06",
-   "url": "https://media.seu-e.cat/acteca/821530008/2020/c30b8bec-bbe9-4506-99f1-b7ecbb4a6658/ACTA%20N%daM.%204%20PLE%20DE%20DATA%2006.07.2020-%202.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/821530008/2020/c30b8bec-bbe9-4506-99f1-b7ecbb4a6658/ACTA%20N%daM.%204%20PLE%20DE%20DATA%2006.07.2020-%202.pdf",
-   "fitxer": "documents/AP-2020-305ab1.md",
-   "pagines": 12,
-   "paraules": 6725,
-   "sha256": "2469e9d503e107c1",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 12,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2020-6fb664",
    "titol": "Acta del Ple ordinària del 6 de juliol de 2020",
    "data": "2020-07-06",
@@ -1072,10 +1055,29 @@
    "fitxa": null
   },
   {
-   "id": "AP-2020-7d2769",
+   "id": "AP-2020-305ab1",
+   "titol": "Acta del Ple ordinària del 6 de juliol de 2020",
+   "data": "2020-07-06",
+   "url": "https://media.seu-e.cat/acteca/821530008/2020/c30b8bec-bbe9-4506-99f1-b7ecbb4a6658/ACTA%20N%daM.%204%20PLE%20DE%20DATA%2006.07.2020-%202.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/821530008/2020/c30b8bec-bbe9-4506-99f1-b7ecbb4a6658/ACTA%20N%daM.%204%20PLE%20DE%20DATA%2006.07.2020-%202.pdf",
+   "fitxer": "documents/AP-2020-305ab1.md",
+   "pagines": 12,
+   "paraules": 6725,
+   "sha256": "2469e9d503e107c1",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2020-af52cb",
    "titol": "Acta del Ple ordinària del 4 de maig de 2020",
    "data": "2020-05-04",
-   "url": "https://media.seu-e.cat/acteca/821530008/2020/3b9f6451-47ec-44e7-8f52-f4a803b5becc/ACTA%20N%daM.%203%20PLE%2004.05.2020-4.pdf.7z",
+   "url": "https://media.seu-e.cat/acteca/821530008/2020/5e604bc5-b873-4283-99f3-93080ff5b483/ACTA%20N%daM.%203%20PLE%2004.05.2020-3.pdf.7z",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1083,7 +1085,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/821530008/2020/3b9f6451-47ec-44e7-8f52-f4a803b5becc/ACTA%20N%daM.%203%20PLE%2004.05.2020-4.pdf.7z (https://media.seu-e.cat/acteca/821530008/2020/3b9f6451-47ec-44e7-8f52-f4a803b5becc/ACTA%20N%daM.%203%20PLE%2004.05.2020-4.pdf.7z: Failed to open stre",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/821530008/2020/5e604bc5-b873-4283-99f3-93080ff5b483/ACTA%20N%daM.%203%20PLE%2004.05.2020-3.pdf.7z (https://media.seu-e.cat/acteca/821530008/2020/5e604bc5-b873-4283-99f3-93080ff5b483/ACTA%20N%daM.%203%20PLE%2004.05.2020-3.pdf.7z: Failed to open stre",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1110,10 +1112,10 @@
    "fitxa": null
   },
   {
-   "id": "AP-2020-af52cb",
+   "id": "AP-2020-7d2769",
    "titol": "Acta del Ple ordinària del 4 de maig de 2020",
    "data": "2020-05-04",
-   "url": "https://media.seu-e.cat/acteca/821530008/2020/5e604bc5-b873-4283-99f3-93080ff5b483/ACTA%20N%daM.%203%20PLE%2004.05.2020-3.pdf.7z",
+   "url": "https://media.seu-e.cat/acteca/821530008/2020/3b9f6451-47ec-44e7-8f52-f4a803b5becc/ACTA%20N%daM.%203%20PLE%2004.05.2020-4.pdf.7z",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1121,7 +1123,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/821530008/2020/5e604bc5-b873-4283-99f3-93080ff5b483/ACTA%20N%daM.%203%20PLE%2004.05.2020-3.pdf.7z (https://media.seu-e.cat/acteca/821530008/2020/5e604bc5-b873-4283-99f3-93080ff5b483/ACTA%20N%daM.%203%20PLE%2004.05.2020-3.pdf.7z: Failed to open stre",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/821530008/2020/3b9f6451-47ec-44e7-8f52-f4a803b5becc/ACTA%20N%daM.%203%20PLE%2004.05.2020-4.pdf.7z (https://media.seu-e.cat/acteca/821530008/2020/3b9f6451-47ec-44e7-8f52-f4a803b5becc/ACTA%20N%daM.%203%20PLE%2004.05.2020-4.pdf.7z: Failed to open stre",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
