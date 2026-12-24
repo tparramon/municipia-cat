@@ -69,17 +69,17 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 200,
-  "documents_text": 39,
+  "documents_text": 44,
   "sense_text": 0,
-  "errors": 161,
-  "paraules": 872795,
+  "errors": 156,
+  "paraules": 1008942,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2784
+  "pagines_pdf": 3115
  },
  "documents": [
   {
@@ -835,13 +835,18 @@
    "titol": "Acta aprovada AJT-JGL-20-2023_2205_Censurado",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2023/acta-aprovada-ajt-jgl-20-2023_2205_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-20-2023_2205_Censurado.pdf",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2023/acta-aprovada-ajt-jgl-20-2023_2205_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-20-2023_2205_Censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2023",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2023/acta-aprovada-ajt-jgl-20-2023_2205_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-20-2023_2205_Censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2023/acta-aprovada-ajt-jgl-20-2023_2205_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-20-2023_2205_Censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 68542,
+   "pagines": 169,
+   "extraccio": "mixt",
+   "sha256": "cac6e5bfa067d2dfeeb685e1dab14580a06dca8dfd87147edd8bfae9e7ce7780",
+   "format": "pdf",
+   "avisos": "98 de 169 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--43ea40.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3a9339",
@@ -872,13 +877,18 @@
    "titol": "Acta aprovada AJT-JGL-2-2024_0801_Censurado",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-2-2024_0801_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-2-2024_0801_Censurado.pdf",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-2-2024_0801_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-2-2024_0801_Censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-2-2024_0801_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-2-2024_0801_Censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-2-2024_0801_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-2-2024_0801_Censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 5421,
+   "pagines": 13,
+   "extraccio": "mixt",
+   "sha256": "f67f5e119a37324a53875098d7880473784eb181270065d8ae99694bfc5551a2",
+   "format": "pdf",
+   "avisos": "6 de 13 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--384d58.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5504d0",
@@ -888,13 +898,18 @@
    "titol": "Acta aprovada AJT-JGL-3-2024_1501_Censurado",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-3-2024_1501_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-3-2024_1501_Censurado.pdf",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-3-2024_1501_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-3-2024_1501_Censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-3-2024_1501_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-3-2024_1501_Censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-3-2024_1501_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-3-2024_1501_Censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 13039,
+   "pagines": 32,
+   "extraccio": "mixt",
+   "sha256": "8062a8eea3d70ce39d5f074fed8b508ce1ae14c1055b260b65f967e53d90363f",
+   "format": "pdf",
+   "avisos": "15 de 32 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5504d0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a2255d",
@@ -904,13 +919,18 @@
    "titol": "Acta aprovada AJT-JGL-4-2024_2201_Censurado",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-4-2024_2201_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-4-2024_2201_Censurado.pdf",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-4-2024_2201_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-4-2024_2201_Censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-4-2024_2201_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-4-2024_2201_Censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-4-2024_2201_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-4-2024_2201_Censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 22552,
+   "pagines": 53,
+   "extraccio": "mixt",
+   "sha256": "72901c47400c099773d691bd72f273195e104209e3f117b439fc9d4ed9a8a511",
+   "format": "pdf",
+   "avisos": "26 de 53 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a2255d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8e12e6",
@@ -936,13 +956,18 @@
    "titol": "Acta aprovada AJT-JGL-6-2024_0502_Censurado",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-6-2024_0502_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-6-2024_0502_Censurado.pdf",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-6-2024_0502_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-6-2024_0502_Censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-6-2024_0502_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-6-2024_0502_Censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2024/acta-aprovada-ajt-jgl-6-2024_0502_censurado.pdf/@@download/file/Acta aprovada AJT-JGL-6-2024_0502_Censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 26593,
+   "pagines": 64,
+   "extraccio": "mixt",
+   "sha256": "1dfbbef227ec9ea633f434562c8c25b93d69a9302eb4f1339e642f35c77b8fe1",
+   "format": "pdf",
+   "avisos": "34 de 64 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a7b674.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a66dd1",
@@ -3467,6 +3492,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/fitxers/ajuntament/publicacions/nous_carrers_2012_2025.pdf (https://www.vic.cat/fitxers/ajuntament/publicacions/nous_carrers_2012_2025.pdf: HTTP Error 403: Forbidden)"
   }
  ],
- "pendents": 192,
+ "pendents": 187,
  "en_curs": true
 }
