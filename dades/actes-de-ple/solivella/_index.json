@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 70,
-  "amb_text": 66,
+  "total": 72,
+  "amb_text": 68,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 1255,
+  "pagines": 1285,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2025-05b1ae",
@@ -1355,6 +1355,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2013-340504",
+   "titol": "Acta del Ple extraordinària del 8 de febrer de 2013",
+   "data": "2013-02-08",
+   "url": "https://media.seu-e.cat/acteca/4314760009/2013/78542a6c-62d5-4980-9700-f822f92ccda7/08022013.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4314760009/2013/78542a6c-62d5-4980-9700-f822f92ccda7/08022013.pdf",
+   "fitxer": "documents/AP-2013-340504.md",
+   "pagines": 3,
+   "paraules": 984,
+   "sha256": "39eef26aa8ca57f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2013-1f31a5",
+   "titol": "Acta del Ple extraordinària del 1 de gener de 2013",
+   "data": "2013-01-01",
+   "url": "https://media.seu-e.cat/acteca/4314760009/2013/a2727974-6efb-4e8c-a2ee-a85f05011c0f/31012013.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4314760009/2013/a2727974-6efb-4e8c-a2ee-a85f05011c0f/31012013.pdf",
+   "fitxer": "documents/AP-2013-1f31a5.md",
+   "pagines": 27,
+   "paraules": 13119,
+   "sha256": "49a2c55bf759b778",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
    "motor": "3",
    "fitxa": null
   }

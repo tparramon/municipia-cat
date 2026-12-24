@@ -16,13 +16,13 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 60,
-  "amb_text": 22,
+  "total": 70,
+  "amb_text": 32,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 38,
-  "pagines": 42,
+  "pagines": 54,
   "ocr": 0,
   "pendents": 24
  },
@@ -979,6 +979,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2020-32a905",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 7/20 (BOPB 0)",
+   "data": "2020-11-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020017329.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020017329.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2020-32a905.md",
+   "pagines": 1,
+   "paraules": 280,
+   "sha256": "81ac85b7b8916929",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9754386"
+  },
+  {
    "id": "PR-2020-ff5035",
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 7/20 (BOPB 0)",
    "data": "2020-11-10",
@@ -996,6 +1015,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2020-a910e8",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 5/20 (BOPB 0)",
+   "data": "2020-10-14",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&10/022020015268.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&10/022020015268.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2020-a910e8.md",
+   "pagines": 1,
+   "paraules": 345,
+   "sha256": "6b35469db6944bc8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9754386"
   },
   {
    "id": "PR-2020-6a7ee3",
@@ -1017,6 +1055,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2020-6ccdb3",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPB 0)",
+   "data": "2020-08-05",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/022020011658.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/022020011658.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2020-6ccdb3.md",
+   "pagines": 1,
+   "paraules": 121,
+   "sha256": "0956e151956b7905",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8382115"
+  },
+  {
    "id": "PR-2020-ad4841",
    "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPB 0)",
    "data": "2020-08-05",
@@ -1036,6 +1093,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2020-b90813",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació — Plantilla i relació de llocs de treball (BOPB 0)",
+   "data": "2020-06-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020007514.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020007514.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2020-b90813.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "d307c09676a1cdd2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9754386"
+  },
+  {
    "id": "PR-2020-c57ccd",
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació — Plantilla i relació de llocs de treball (BOPB 0)",
    "data": "2020-06-11",
@@ -1053,6 +1129,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2020-9d05f7",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 2/20 (BOPB 0)",
+   "data": "2020-06-09",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020007028.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020007028.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2020-9d05f7.md",
+   "pagines": 3,
+   "paraules": 813,
+   "sha256": "30683f0ef815e647",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9754386"
   },
   {
    "id": "PR-2020-8db851",
@@ -1093,6 +1188,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2020-d0732c",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPB 0)",
+   "data": "2020-02-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020001744.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020001744.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2020-d0732c.md",
+   "pagines": 1,
+   "paraules": 245,
+   "sha256": "dc7cce867f28cd41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9754386"
+  },
+  {
    "id": "PR-2019-acab9f",
    "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 7/19 (BOPB 0)",
    "data": "2019-12-16",
@@ -1110,6 +1224,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2019-ad1e27",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 7/19 (BOPB 0)",
+   "data": "2019-12-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021554.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021554.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2019-ad1e27.md",
+   "pagines": 1,
+   "paraules": 249,
+   "sha256": "fbb073dcb80bc2a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8382115"
   },
   {
    "id": "PR-2019-9864e0",
@@ -1131,6 +1264,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2019-7cc9d1",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 5/19 (BOPB 0)",
+   "data": "2019-10-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017417.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017417.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2019-7cc9d1.md",
+   "pagines": 1,
+   "paraules": 208,
+   "sha256": "bf8ff36eb35e2872",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8382115"
+  },
+  {
    "id": "PR-2019-e5159e",
    "titol": "Pressupost i plantilla per a l'any 2018",
    "data": "2019-08-07",
@@ -1150,6 +1302,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2019-3ace1b",
+   "titol": "Pressupost i plantilla per a l'any 2018",
+   "data": "2019-08-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014524.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014524.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2019-3ace1b.md",
+   "pagines": 1,
+   "paraules": 121,
+   "sha256": "90f4a1ed1fc6a35f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7566854"
+  },
+  {
    "id": "PR-2019-98825c",
    "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació — Relació de llocs de treball (BOPB 0)",
    "data": "2019-06-03",
@@ -1167,6 +1338,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2019-95b609",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació — Relació de llocs de treball (BOPB 0)",
+   "data": "2019-06-03",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019009962.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019009962.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2019-95b609.md",
+   "pagines": 1,
+   "paraules": 141,
+   "sha256": "2b356881d8da7b3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8382115"
   }
  ]
 }

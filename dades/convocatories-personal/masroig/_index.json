@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 57,
-  "amb_text": 48,
+  "total": 58,
+  "amb_text": 49,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 346,
+  "pagines": 348,
   "ocr": 0,
-  "pendents": 5
+  "pendents": 4
  },
- "pendents": 5,
+ "pendents": 4,
  "documents": [
   {
    "id": "CP-2026-186d67",
@@ -1110,6 +1110,25 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7189716"
+  },
+  {
+   "id": "CP-2017-649e7e",
+   "titol": "1 plaça de Secretari Interventor",
+   "data": "2017-05-25",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170525&anyp=2017&num=04109&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170525&anyp=2017&num=04109&v=i",
+   "fitxer": "documents/CP-2017-649e7e.md",
+   "pagines": 2,
+   "paraules": 620,
+   "sha256": "f0818ea34fd33273",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6843314"
   }
  ]
 }

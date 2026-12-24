@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 58,
-  "amb_text": 38,
+  "total": 68,
+  "amb_text": 47,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 1,
+  "pendent_ocr": 2,
   "errors": 19,
-  "pagines": 517,
+  "pagines": 536,
   "ocr": 0,
-  "pendents": 21
+  "pendents": 25
  },
- "pendents": 21,
+ "pendents": 25,
  "documents": [
   {
    "id": "OR-2026-bb3b34",
@@ -599,6 +599,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2020-121537",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Normes subsidiàries de planejament en sòl no urbanitzable, clau 4 (BOPB 0)",
+   "data": "2020-11-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020017334.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020017334.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "286b78925a46db1b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7050925"
+  },
+  {
    "id": "OR-2020-4109c7",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Normes subsidiàries de planejament en sòl no urbanitzable, clau 4 (BOPB 0)",
    "data": "2020-11-10",
@@ -675,6 +694,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7050925"
   },
   {
+   "id": "OR-2020-fbef4f",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva — Subministrament d'aigua potable de Castelltallat (BOPB 0)",
+   "data": "2020-07-31",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020011270.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020011270.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2020-fbef4f.md",
+   "pagines": 9,
+   "paraules": 4071,
+   "sha256": "14ade0723dc07974",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9873581"
+  },
+  {
    "id": "OR-2020-45a0eb",
    "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva — Subministrament d'aigua potable de Castelltallat (BOPB 0)",
    "data": "2020-07-31",
@@ -711,6 +749,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2020-653e3d",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial — Subministrament d'aigua potable de Castelltallat (BOPB 0)",
+   "data": "2020-03-02",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020002917.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020002917.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2020-653e3d.md",
+   "pagines": 1,
+   "paraules": 286,
+   "sha256": "5e9dfbc8e83d1d2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9873581"
   },
   {
    "id": "OR-2020-ce61b7",
@@ -751,6 +808,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7050925"
   },
   {
+   "id": "OR-2020-24d576",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic per a la connexió del ramal d'abastament del nucli de Castelltallat a Salo i Coaner (BOPB 0)",
+   "data": "2020-01-03",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023019.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023019.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2020-24d576.md",
+   "pagines": 2,
+   "paraules": 918,
+   "sha256": "32a1aefb4d7731ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7050925"
+  },
+  {
    "id": "OR-2020-a29cc3",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic per a la connexió del ramal d'abastament del nucli de Castelltallat a Salo i Coaner (BOPB 0)",
    "data": "2020-01-03",
@@ -787,6 +863,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/7050925"
+  },
+  {
+   "id": "OR-2019-e8eb7c",
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPB 0)",
+   "data": "2019-04-12",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006409.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006409.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2019-e8eb7c.md",
+   "pagines": 1,
+   "paraules": 411,
+   "sha256": "24cdb24c2cfc2328",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/380870"
   },
   {
    "id": "OR-2019-7dd541",
@@ -960,6 +1055,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2018-7ccde7",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Normes subsidiàries de planejament per a l'adequació del règim d'usos de les masies i cases rurals (BOPB 0)",
+   "data": "2018-02-19",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018003246.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018003246.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2018-7ccde7.md",
+   "pagines": 1,
+   "paraules": 493,
+   "sha256": "1ff16a0c28fb8b4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7050925"
+  },
+  {
    "id": "OR-2017-439df2",
    "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Normes subsidiàries de planejament en l'article 92, informe ambiental estratègic / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 7376)",
    "data": "2017-05-24",
@@ -998,6 +1112,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2015-10c90c",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Pla d'autoprotecció de la cursa de muntanya de Castelltallat (BOPB 0)",
+   "data": "2015-02-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015003572.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015003572.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2015-10c90c.md",
+   "pagines": 1,
+   "paraules": 283,
+   "sha256": "496c0a7f7b142235",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/380870"
+  },
+  {
    "id": "OR-2014-84fdec",
    "titol": "Pla de protecció civil — Aprovació inicial — Pla d'autoprotecció de la cursa de muntanya de Castelltallat (BOPB 0)",
    "data": "2014-12-24",
@@ -1017,6 +1150,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2014-5347ac",
+   "titol": "Pla de protecció civil — Aprovació inicial — Pla d'autoprotecció de la cursa de muntanya de Castelltallat (BOPB 0)",
+   "data": "2014-12-24",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014033634.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014033634.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/OR-2014-5347ac.md",
+   "pagines": 1,
+   "paraules": 310,
+   "sha256": "03dd5cc14f29f49f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/380870"
+  },
+  {
    "id": "OR-2013-50d538",
    "titol": "Pla de protecció civil — Aprovació definitiva — Inundacions (BOPB 0)",
    "data": "2013-10-15",
@@ -1034,6 +1186,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2013-f0330c",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Inundacions (BOPB 0)",
+   "data": "2013-10-15",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023820.pdf&a4a5f62e80aca1675b08feb0973aa9bb8d1cbbd3afb00cb02c8339b808d25c6b",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023820.pdf&a4a5f62e80aca1675b08feb0973aa9bb8d1cbbd3afb00cb02c8339b808d25c6b",
+   "fitxer": "documents/OR-2013-f0330c.md",
+   "pagines": 1,
+   "paraules": 265,
+   "sha256": "78106a04b6b5b9c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/380870"
   },
   {
    "id": "OR-2013-683519",
@@ -1072,6 +1243,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2013-d651dd",
+   "titol": "Pla de protecció civil — Aprovació inicial — Inundacions (BOPB 0)",
+   "data": "2013-07-15",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013016812.pdf&cb4ab3d64d71443ba5ab9093bb277602d96ad06ff5ecd0c5649a7a073b7106ce",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013016812.pdf&cb4ab3d64d71443ba5ab9093bb277602d96ad06ff5ecd0c5649a7a073b7106ce",
+   "fitxer": "documents/OR-2013-d651dd.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "1328a2629895de33",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/380870"
   },
   {
    "id": "OR-2013-841430",

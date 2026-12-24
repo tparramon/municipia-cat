@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 65,
-  "amb_text": 31,
+  "total": 66,
+  "amb_text": 32,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 34,
   "errors": 0,
-  "pagines": 360,
-  "ocr": 1,
-  "pendents": 1
+  "pagines": 369,
+  "ocr": 2,
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-ef041e",
@@ -1260,6 +1260,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-1998-2bca68",
+   "titol": "Conveni de col·laboració regulador del finançament de la contractació del personal destinat a l'EAIA.",
+   "data": "1998-03-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/1998/1998_11_0001/1998_11_0001_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/1998/1998_11_0001/1998_11_0001_0.pdf",
+   "fitxer": "documents/CVL-1998-2bca68.md",
+   "pagines": 9,
+   "paraules": 2450,
+   "sha256": "5eb543232ee23498",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }
