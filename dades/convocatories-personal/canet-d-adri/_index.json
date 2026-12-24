@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/canetdadri/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-24",
  "resum": {
-  "total": 27,
-  "amb_text": 3,
+  "total": 29,
+  "amb_text": 5,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 16,
-  "pagines": 23,
+  "pagines": 32,
   "ocr": 0,
-  "pendents": 8
+  "pendents": 6
  },
- "pendents": 8,
+ "pendents": 6,
  "documents": [
   {
    "id": "CP-2026-0b8aad",
@@ -540,6 +540,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2022-b1edb9",
+   "titol": "2 places d'Agent cívic per a l'estiu 2022 — Bases específiques. Convocatòria (TA 0)",
+   "data": "2022-04-26",
+   "url": "http://www.canet-adri.cat/media/sites/28/anunci-convocatoria-2022.pdf",
+   "pdf": "http://www.canet-adri.cat/media/sites/28/anunci-convocatoria-2022.pdf",
+   "fitxer": "documents/CP-2022-b1edb9.md",
+   "pagines": 7,
+   "paraules": 2727,
+   "sha256": "d1295e60d574c1b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13238568"
+  },
+  {
+   "id": "CP-2021-ec42d8",
+   "titol": "2 places d'Agent cívic per a l'estiu 2021",
+   "data": "2021-06-08",
+   "url": "http://www.canet-adri.cat/media/sites/28/ANUNCI-RESULTATS-FASE-OPOSICIO-AGENT-CIVIC.pdf",
+   "pdf": "http://www.canet-adri.cat/media/sites/28/ANUNCI-RESULTATS-FASE-OPOSICIO-AGENT-CIVIC.pdf",
+   "fitxer": "documents/CP-2021-ec42d8.md",
+   "pagines": 2,
+   "paraules": 429,
+   "sha256": "2ccbd7569ef0c1da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11682291"
   }
  ]
 }
