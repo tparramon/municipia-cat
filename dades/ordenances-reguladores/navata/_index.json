@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 90,
-  "amb_text": 27,
+  "total": 92,
+  "amb_text": 28,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 1,
+  "pendent_ocr": 2,
   "errors": 62,
-  "pagines": 1421,
+  "pagines": 1424,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-38b32e",
@@ -1737,6 +1737,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/60331"
+  },
+  {
+   "id": "OR-2002-1e3faa",
+   "titol": "Ordenança reguladora dels fems, purins i fangs de depuració i protecció medioambiental de les aigües contra la contaminació produïda per adobs químics i nitrats utilitzats a l'agricultura — Aprovació inicial (BOPG 149)",
+   "data": "2002-08-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/08/20020805/BOPG_20020805_045_046.pdf&be065f9733967dcb8a76f240e0e4c95ab55f43b865fa0615796f4eca2131f93c",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_08_20020805_BOPG_20020805_045_046.pdf",
+   "fitxer": "documents/OR-2002-1e3faa.md",
+   "pagines": 2,
+   "paraules": 1517,
+   "sha256": "8219e4016c2269a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/74391"
+  },
+  {
+   "id": "OR-2000-b22474",
+   "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions i als contractes de consultoria i assistència, serveis i de subministraments — Aprovació inicial (BOPG 166)",
+   "data": "2000-11-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2000/11/20001110/BOPG_20001110_039_039.pdf&5e8fe96a8a66288fc85f1e84a4ce68bfe03579f2781fb3b74c5dcb7e22275b54",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2000_11_20001110_BOPG_20001110_039_039.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "2c09f2777a48f71d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/69990"
   }
  ]
 }
