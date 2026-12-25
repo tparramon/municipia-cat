@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 55,
+  "total": 56,
   "amb_text": 32,
   "sense_document": 11,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 12,
+  "errors": 13,
   "pagines": 55,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-3e4037",
@@ -1067,6 +1067,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir http://www.monistroldecalders.cat/fitxer/1967/BASES%20TEI.pdf (http://www.monistroldecalders.cat/fitxer/1967/BASES%20TEI.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2015-acfbb2",
+   "titol": "2 places de Peó de brigada d'obres (PFO)",
+   "data": "2015-04-07",
+   "url": "http://www.monistroldecalders.cat/fitxer/1799/BASES%20PE%D3%20BRIGADA.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.monistroldecalders.cat/fitxer/1799/BASES%20PE%D3%20BRIGADA.pdf (http://www.monistroldecalders.cat/fitxer/1799/BASES%20PE%D3%20BRIGADA.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

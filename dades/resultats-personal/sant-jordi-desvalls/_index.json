@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 49,
-  "amb_text": 38,
+  "total": 51,
+  "amb_text": 40,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 11,
-  "pagines": 177,
+  "pagines": 186,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-0ae09b",
@@ -958,6 +958,44 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13116468"
+  },
+  {
+   "id": "RP-2022-14f60c",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2022-03-07",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1716680001_225448&idens=1716680001",
+   "pdf": "https://tauler.seu-e.cat/api/documents/cd50e17e-ca4a-4866-a00b-896f7026ad44/info?ens=1716680001",
+   "fitxer": "documents/RP-2022-14f60c.md",
+   "pagines": 3,
+   "paraules": 1063,
+   "sha256": "c41b5eab5831716f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12956355"
+  },
+  {
+   "id": "RP-2022-194af6",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (TA 0)",
+   "data": "2022-02-23",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1716680001_222065&idens=1716680001",
+   "pdf": "https://tauler.seu-e.cat/api/documents/65b7c3ed-9b22-4e28-8bd6-d8ef6e4a21a5/info?ens=1716680001",
+   "fitxer": "documents/RP-2022-194af6.md",
+   "pagines": 6,
+   "paraules": 2335,
+   "sha256": "ab0e496e7b8c9095",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12956355"
   }
  ]
 }

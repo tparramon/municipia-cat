@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 84,
-  "amb_text": 24,
+  "total": 88,
+  "amb_text": 26,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 2,
+  "pendent_ocr": 4,
   "errors": 58,
-  "pagines": 105,
+  "pagines": 111,
   "ocr": 0,
-  "pendents": 4
+  "pendents": 0
  },
- "pendents": 4,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-a42921",
@@ -1568,6 +1568,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2003-55f862",
+   "titol": "Reglament orgànic municipal — Aprovació inicial (BOPB 182)",
+   "data": "2003-07-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/07/20030731/B903_20030731_126_127.pdf&cd678819f0d74d7b736a5f56ae170430d3ab31abb71d4578ddf1e966810d9e53",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2003_07_20030731_B903_20030731_126_127.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 2441,
+   "sha256": "9e1c662146899932",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/74373"
+  },
+  {
    "id": "OR-2003-a712cb",
    "titol": "Reglament orgànic municipal — Aprovació inicial (BOPB 182)",
    "data": "2003-07-31",
@@ -1585,6 +1604,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2001-b01139",
+   "titol": "Reglament d'organització i funcionament del Registre municipal d'unions civils",
+   "data": "2001-07-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010724/BOPB_20010724_096_097.pdf&9abf9b10d167419676f84f01d5f2ad83ff984be50e595619290475b0fa9d9725",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_07_20010724_BOPB_20010724_096_097.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 2457,
+   "sha256": "35247cf40a2df7b4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/3157"
   },
   {
    "id": "OR-2001-5df11f",
@@ -1606,6 +1644,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-1999-cc3194",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions",
+   "data": "1999-11-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991126/BOPB_19991126_063_063.pdf&edfadf92a2df54e398ad4047fe36f2ab97d93c2c2e7d308d84aebe0f085102d8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1999_11_19991126_BOPB_19991126_063_063.pdf",
+   "fitxer": "documents/OR-1999-cc3194.md",
+   "pagines": 1,
+   "paraules": 114,
+   "sha256": "458f35046ad56093",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Sant Quirze Safaja.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1885"
+  },
+  {
    "id": "OR-1999-a14b6a",
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions",
    "data": "1999-11-26",
@@ -1623,6 +1680,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-1999-e95787",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial d'adhesió (BOPB 212)",
+   "data": "1999-09-04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/09/19990904/BOPB_19990904_023_023.pdf&e15d8062d6dcbe13b05ea1c80a609cba0673451ff43a69b7057bf358edcfbe8c",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1999_09_19990904_BOPB_19990904_023_023.pdf",
+   "fitxer": "documents/OR-1999-e95787.md",
+   "pagines": 1,
+   "paraules": 142,
+   "sha256": "a33539a094d2a0f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Sant Quirze Safaja.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1885"
   }
  ]
 }
