@@ -1,0 +1,243 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--363ac4"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25138"
+titol: "View"
+url: "https://www.montgai.cat/actualitat/agenda/montgai-magic-13a-fira-de-la-magia-al-carrer-de-montgai/montgai-magic-2021-normes-per-als-paradistes.pdf/view"
+data: "2021-09-17"
+pdf: "https://www.montgai.cat/actualitat/agenda/montgai-magic-13a-fira-de-la-magia-al-carrer-de-montgai/montgai-magic-2021-normes-per-als-paradistes.pdf/view"
+pagines: 5
+paraules: 451
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>Saltar al contingut Saltar a la navegació Informació de contacte</u> 
+
+- Menú • ○ ○ ○ ○ ○ ○ ○ ○ ○ ○ ○ ○ ○ ○ 
+
+- • ○ ○ ○ 
+
+      - 
+
+      - 
+
+      - 
+
+      - 
+
+      - 
+
+      - ○ 
+
+   - ○ ○ ○ ○
+
+<!-- pàgina 2 -->
+
+- ○ ○ ○ ○ ○ 
+
+- • ○ ○ ○ ○ 
+
+- Cerca Cerca 
+
+   - <u>Inici</u> 
+
+   - <u>Contacte</u> 
+
+<u>[image] Ajuntament de Montgai</u> 
+
+- [image] 8º / 2º 
+
+- ○ <u>Inici</u> ○ <u>Contacte</u> 
+
+- Choose language 
+
+- Cerca 
+
+- <u>Ajuntament</u> 
+
+   - <u>Tauler electrònic</u> 
+
+   - <u>Factura electrònica</u> il contractant 
+
+   - <u>Perfil contractant</u> 
+
+   - <u>Tràmits i gestions</u> 
+
+   - <u>Seu electrònica</u> 
+
+   - <u>Govern obert i portal de transparència</u> 
+
+   - <u>Informació pública</u> 
+
+   - <u>Mapa de capacitat acústica</u> 
+
+   - <u>Plens de la Corporació</u> 
+
+   - <u>Grups municipals</u> 
+
+   - <u>Atenció ciutadana</u>
+
+<!-- pàgina 3 -->
+
+- <u>Informació urbanística</u> 
+
+   - <u>Òrgans de govern</u> 
+
+   - <u>Alcaldia</u> 
+
+- <u>El municipi</u> 
+
+   - <u>El terme municipal</u> 
+
+   - <u>Serveis del municipi</u> 
+
+   - <u>Entitats i associacions</u> 
+
+   - <u>Empreses</u> 
+
+   - <u>En xifres</u> 
+
+   - <u>Història</u> 
+
+   - <u>Patrimoni immoble</u> 
+
+   - <u>Publicacions</u> 
+
+   - <u>Projectes patrimonials</u> 
+
+   - <u>Estació meteorològica de Montgai</u> 
+
+- <u>Descobreix</u> 
+
+   - <u>Descobreix Montgai</u> 
+
+   - <u>Descobreix Butsènit</u> 
+
+   - <u>Descobreix el terme</u> 
+
+   - <u>Visites guiades</u> ires 
+
+   - <u>Festes i fires</u> 
+
+   - <u>Rutes</u> 
+
+   - <u>Turisme de natura</u> 
+
+   - <u>Esports</u> 
+
+   - <u>Guia turística de Montgai i Butsènit</u> 
+
+   - <u>+ informació</u> 
+
+- <u>Actualitat</u> 
+
+   - <u>Agenda</u> 
+
+   - <u>Borsa d'habitatge</u> 
+
+   - <u>Borsa de treball</u> 
+
+   - <u>Continguts</u> 
+
+[image]
+
+<!-- pàgina 4 -->
+
+### Sou a: 
+
+1. <u>Inici</u> 
+
+2. <u>Actualitat</u> 
+
+3. <u>Agenda</u> 
+
+4. <u>Montgai Màgic. 13a Fira de la màgia al carrer de Montgai</u> 
+
+5. Montgai Màgic 2021. Normes per als paradistes.pdf 
+
+# **Montgai Màgic 2021. Normes per als paradistes.pdf** 
+
+<u>[image] Montgai Màgic 2021. Normes per als paradistes.pdf</u> — 225 KB 
+
+### <u>Navegació</u> 
+
+- <u>[image] Agenda</u> 
+
+   - <u>[image] Montgai Màgic. 13a Fira de la màgia al carrer de Montgai</u> 
+
+      - <u>[image] Montgai Màgic 2021. Normes per als paradistes.pdf</u> 
+
+      - <u>[image] Montgai Màgic 2021. Sol·licitud de parada.pdf</u> 
+
+- <u>[image] Borsa d'habitatge</u> 
+
+- <u>[image] Borsa de treball</u> 
+
+- <u>Continguts</u> 
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+Compartir
+
+<!-- pàgina 5 -->
+
+- <u>facebook</u> 
+
+- <u>twitter</u> 
+
+- <u>linkedin</u> 
+
+- <u>Whatsapp</u> 
+
+<u>[image]</u> 
+
+<u>Ajuntament de Montgai</u> 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+- <u>facebook</u> 
+
+- <u>instagram</u> 
+
+- Ajuntament de Montgai 
+
+- Prat de la Riba, 1, Montgai 
+
+- Tel: <u>973430005</u> 
+
+- 25616 
+
+- P2517400D 
+
+- <u>ajuntament@montgai.cat</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar 
+
+Cerca
+
