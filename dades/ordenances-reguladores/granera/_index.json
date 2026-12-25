@@ -4,7 +4,7 @@
   "nom": "Granera",
   "comarca": "Moianès",
   "provincia": "Barcelona",
-  "web": "http://www.granera.cat",
+  "web": "https://www.granera.cat",
   "slug_portal": "granera"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 48,
   "amb_text": 43,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 174,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-f62967",
@@ -844,10 +846,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6675245"
   },
   {
-   "id": "OR-2010-60340c",
+   "id": "OR-2010-63d5da",
    "titol": "Plecs de clàusules administratives generals de contractació, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als contractes de serveis, de subministraments, a altres contractes administratius i als privats (PCAG SEA) i als contractes d'obres i instal·lacions i als de concessió d'obra pública (PCAG COI-CCOP)",
    "data": "2010-04-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100424/BOPB_20100424_059_059.pdf&4775781a59974c79e42f3325c70ca9123d127b227032807c17aa3a3db96e02c8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100424/BOPB_20100424_059_059.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -855,7 +857,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100424/BOPB_20100424_059_059.pdf&4775781a59974c79e42f3325c70ca9123d127b227032807c17aa3a3db96e02c8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100424/BOPB_20100424_059_059.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100424/BOPB_20100424_059_059.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -863,10 +865,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2007-1d4a1f",
+   "id": "OR-2007-ef9d11",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2007-04-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070416/BOPB_20070416_025_026.pdf&cc5ae13ba1ad0b8f95edaa2337aaddfbea8c041e30370945770c500bcfc2c31f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070416/BOPB_20070416_025_026.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -874,7 +876,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070416/BOPB_20070416_025_026.pdf&cc5ae13ba1ad0b8f95edaa2337aaddfbea8c041e30370945770c500bcfc2c31f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070416/BOPB_20070416_025_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070416/BOPB_20070416_025_026.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -882,10 +884,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2001-b5d2b6",
+   "id": "OR-2001-f8cbee",
    "titol": "Reglament d'organització i funcionament del Registre municipal d'unions civils",
    "data": "2001-07-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010712/BOPB_20010712_027_027.pdf&4b3928109f0eb02f71fc602b1678957ca832f6b838c95eb734293c46ef95c950",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010712/BOPB_20010712_027_027.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -893,7 +895,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010712/BOPB_20010712_027_027.pdf&4b3928109f0eb02f71fc602b1678957ca832f6b838c95eb734293c46ef95c950 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010712/BOPB_20010712_027_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010712/BOPB_20010712_027_027.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -901,10 +903,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1999-19c7d1",
+   "id": "OR-1999-9df1c6",
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions",
    "data": "1999-12-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991218/BOPB_19991218_010_010.pdf&cf2711ea50522b4bff3b242248b56880d2d1b2958624941927d901fe15dcf464",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991218/BOPB_19991218_010_010.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -912,7 +914,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991218/BOPB_19991218_010_010.pdf&cf2711ea50522b4bff3b242248b56880d2d1b2958624941927d901fe15dcf464 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991218/BOPB_19991218_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991218/BOPB_19991218_010_010.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -920,10 +922,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1999-d189f0",
+   "id": "OR-1999-968fd9",
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial (BOPB 237)",
    "data": "1999-10-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991004/BOPB_19991004_023_023.pdf&735fa20c29531e940eb5110f21d8e544c10298ea90b864c7d202f3a4a8f1b83f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991004/BOPB_19991004_023_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -931,7 +933,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991004/BOPB_19991004_023_023.pdf&735fa20c29531e940eb5110f21d8e544c10298ea90b864c7d202f3a4a8f1b83f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991004/BOPB_19991004_023_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991004/BOPB_19991004_023_023.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

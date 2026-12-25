@@ -4,7 +4,7 @@
   "nom": "Calders",
   "comarca": "Moianès",
   "provincia": "Barcelona",
-  "web": "http://www.calders.cat",
+  "web": "https://www.calders.cat",
   "slug_portal": "calders"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/calders/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 36,
   "amb_text": 27,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 6,
   "pagines": 84,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2026-d9b6f3",

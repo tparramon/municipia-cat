@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 45,
-  "amb_text": 37,
+  "total": 46,
+  "amb_text": 38,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 1,
-  "pagines": 184,
+  "pagines": 206,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-ac1c4f",
@@ -462,6 +462,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13696743"
+  },
+  {
+   "id": "CP-2022-865db9",
+   "titol": "1 plaça de Secretari interventor — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2022-07-18",
+   "url": "http://bop.diba.cat/anunci/3274444",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3274444",
+   "fitxer": "documents/CP-2022-865db9.md",
+   "pagines": 22,
+   "paraules": 5240,
+   "sha256": "461bc35c77905951",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13696743"
   },

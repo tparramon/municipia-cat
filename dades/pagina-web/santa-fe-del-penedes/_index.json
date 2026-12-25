@@ -61,21 +61,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 47,
+  "total": 48,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 47,
-  "documents_text": 40,
+  "documents": 48,
+  "documents_text": 41,
   "sense_text": 7,
   "errors": 0,
-  "paraules": 904377,
+  "paraules": 928860,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2308
+  "pagines_pdf": 2380
  },
  "documents": [
   {
@@ -1089,8 +1089,28 @@
    "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32c506.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--25d182",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+   "ine": "08249",
+   "titol": "Informe ratificació",
+   "url": "https://www.santafepenedes.cat/media/repository/documents_oficials/normativa_urbanistica/Adqusicio_terrenys_de___La_Carrerada_/Adquisicio_terrenys_en_SNU_La_Carrerada/Ratificacio_informe_valoracio_Consell_Comarcal.pdf",
+   "data": null,
+   "pdf": "https://www.santafepenedes.cat/media/repository/documents_oficials/normativa_urbanistica/Adqusicio_terrenys_de___La_Carrerada_/Adquisicio_terrenys_en_SNU_La_Carrerada/Ratificacio_informe_valoracio_Consell_Comarcal.pdf",
+   "dins_de": "https://www.santafepenedes.cat/ajuntament/perfil-de-contractant/adquisicio-terrenys-snu-la-carrerada.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24483,
+   "pagines": 72,
+   "extraccio": "mixt",
+   "sha256": "f2490d8102ba80158ce7ea79c2a12f6f8f233ed90df36cf70032a12bcd57032c",
+   "format": "pdf",
+   "avisos": "25 de 72 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--25d182.md"
   }
  ],
- "pendents": 1,
- "en_curs": true
+ "pendents": 0
 }
