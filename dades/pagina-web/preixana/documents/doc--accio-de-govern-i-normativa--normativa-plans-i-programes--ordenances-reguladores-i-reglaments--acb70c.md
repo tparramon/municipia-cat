@@ -1,0 +1,231 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--acb70c"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "25176"
+titol: "View"
+url: "https://www.preixana.cat/actualitat/noticies/jornades-agraries-preixana-4-a-6-de-marc/preixana_regadius_0403_250166.pdf/view"
+data: "2025-03-04"
+pdf: "https://www.preixana.cat/actualitat/noticies/jornades-agraries-preixana-4-a-6-de-marc/preixana_regadius_0403_250166.pdf/view"
+pagines: 5
+paraules: 402
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>Saltar al contingut Saltar a la navegació Informació de contacte</u> 
+
+- Menú • ○ ○ ○ ○ 
+
+- • ○ ○ ○ ○ ○ ○ ○ 
+
+      - ○ 
+
+   - ○ ○ ○ ○ ○ ○ ○ 
+
+   - • ○ 
+
+   - • ○
+
+<!-- pàgina 2 -->
+
+- ○ 
+
+- • ○ ○ ○ ○ ○ ○ 
+
+- • • ○ ○ 
+
+- • 
+
+- Cerca Cerca • <u>Inici</u> • <u>Contacte</u> 
+
+<u>[image] Ajuntament de Preixana</u> 
+
+- [image] 10º / 2º 
+
+- ○ <u>Inici</u> ○ <u>Contacte</u> 
+
+- Choose language 
+
+- Cerca 
+
+- <u>El Municipi</u> ○ <u>En xifres</u> ○ <u>Història</u> 
+
+   - <u>Turisme</u> 
+
+   - <u>Imatges de Preixana</u>
+
+<!-- pàgina 3 -->
+
+- <u>Portal Electrònic</u> 
+
+   - <u>Seu Electrònica</u> 
+
+   - <u>Tràmits electrònics</u> il Contractant 
+
+   - <u>Perfil Contractant</u> icació Electrònica 
+
+   - <u>Notificació Electrònica</u> 
+
+   - <u>Factura Electrònica</u> 
+
+   - <u>Reserva Parc de Montalbà</u> 
+
+   - <u>Oferta Pública d'Ocupació</u> 
+
+   - <u>Organs col·legiats</u> 
+
+   - <u>Canal de denúncies</u> 
+
+- <u>Ajuntament</u> 
+
+   - <u>Alcaldia</u> 
+
+   - <u>Òrgans de govern</u> 
+
+   - <u>Normativa, plans i programes</u> 
+
+   - <u>Composició Consistori</u> 
+
+   - <u>Atenció ciutadana</u> 
+
+   - <u>Informació Urbanística</u> 
+
+   - <u>Reglaments i normatives</u> 
+
+- <u>Formulari Parc de Montalbà</u> 
+
+   - <u>Omplir formulari</u> 
+
+- <u>FIRA DE PROP</u> 
+
+   - <u>DE PROP, FIRA GASTRONÒMICA, PREIXANA</u> 
+
+- <u>Tastasons</u> 
+
+   - <u>Tastasons</u> 
+
+- <u>Actualitat</u> 
+
+   - <u>Agenda</u> 
+
+   - <u>Notícies</u> 
+
+   - <u>Avisos / Pregons</u> 
+
+   - <u>Altres publicacions</u> 
+
+   - <u>Destacats</u> 
+
+   - <u>Agenda cultural de l’Urgell</u>
+
+<!-- pàgina 4 -->
+
+- <u>CURSA ENTRE CABANES</u> 
+
+- <u>APARTAMENTS TURÍSTICS</u> 
+
+   - <u>Imatges</u> 
+
+   - <u>Allotjaments</u> 
+
+- <u>COMUNICACIÓ OBRES</u> 
+
+[image] 
+
+Sou a: 
+
+1. <u>Inici</u> 
+
+2. <u>Actualitat</u> 
+
+3. <u>Notícies</u> 
+
+4. <u>Jornades Agràries Preixana 4 a 6 de març</u> 
+
+5. pdf 
+
+# **pdf** 
+
+<u>[image] Preixana_regadius_0403_250166.pdf</u> — 430 KB 
+
+### <u>Navegació</u> 
+
+- <u>Agenda</u> 
+
+- <u>Notícies</u> 
+
+   - <u>Jornades Agràries Preixana 4 a 6 de març</u> 
+
+■ <u>[image] pdf</u> 
+
+- <u>Avisos / Pregons</u> 
+
+- <u>Altres publicacions</u> 
+
+- <u>Destacats</u> 
+
+- <u>Agenda cultural de l’Urgell</u>
+
+<!-- pàgina 5 -->
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+### Compartir 
+
+   - <u>facebook</u> 
+
+   - <u>twitter</u> 
+
+   - <u>linkedin</u> 
+
+   - <u>Whatsapp</u> 
+
+- <u>[image]</u> 
+
+### <u>Ajuntament de Preixana</u> 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+- <u>facebook</u> 
+
+- Ajuntament de Preixana 
+
+- Plaça Catalunya, 1, Preixana 
+
+- Tel: <u>973320404</u> 
+
+- Fax: 973322002 
+
+- 25263 
+
+- P2521900G 
+
+- <u>ajuntament@preixana.cat</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar Cerca
+
