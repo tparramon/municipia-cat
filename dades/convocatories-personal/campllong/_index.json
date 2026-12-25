@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 66,
+  "total": 68,
   "amb_text": 38,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 26,
+  "errors": 28,
   "pagines": 70,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-9279a7",
@@ -1281,6 +1281,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7832171"
+  },
+  {
+   "id": "CP-2018-eac180",
+   "titol": "1 plaça d'Administratiu comptable — Bases específiques. Convocatòria. Temari (BOPG 100)",
+   "data": "2018-05-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/100/201810004524.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/100/201810004524.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/100/201810004524.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2018-802d9b",
+   "titol": "1 plaça de Dinamitzador sociocultural",
+   "data": "2018-01-02",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=137002&idens=1703880001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=137002&idens=1703880001",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

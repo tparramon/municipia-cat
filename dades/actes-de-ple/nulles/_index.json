@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 110,
-  "amb_text": 82,
+  "total": 111,
+  "amb_text": 83,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 28,
   "errors": 0,
   "pagines": 2139,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2023-f0bd21",
@@ -2109,6 +2109,25 @@
    "pagines": null,
    "paraules": 1292,
    "sha256": "eddb5318df4c94a5",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-51878e",
+   "titol": "Acta del Ple ordinària del 24 de setembre de 2010",
+   "data": "2010-09-24",
+   "url": "https://media.seu-e.cat/acteca/4309820002/2010/cf7cb935-9dba-49fb-a7ff-6f3c259ac68e/Acta%20sessi%f3%20ordin%e0ria%20vint-i-quatre%20de%20setembre.doc",
+   "pdf": "https://media.seu-e.cat/acteca/4309820002/2010/cf7cb935-9dba-49fb-a7ff-6f3c259ac68e/Acta%20sessi%f3%20ordin%e0ria%20vint-i-quatre%20de%20setembre.doc",
+   "fitxer": "documents/AP-2010-51878e.md",
+   "pagines": null,
+   "paraules": 2983,
+   "sha256": "0a55f4dcf10acaf5",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",

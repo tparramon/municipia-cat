@@ -14,21 +14,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 1348,
+  "total": 1350,
   "pagines": 135,
   "pagines_text": 62,
-  "documents": 1213,
-  "documents_text": 964,
+  "documents": 1215,
+  "documents_text": 966,
   "sense_text": 73,
   "errors": 227,
-  "paraules": 4595960,
+  "paraules": 4604149,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 61,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-08-17",
   "seccions_propies_amb_data": 28,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 9433
+  "pagines_pdf": 9450
  },
  "documents": [
   {
@@ -25836,8 +25836,46 @@
    "avisos": "Document gran (16 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c6f969.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0a7b67",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "Plànols d'ordenació (2 de 2)",
+   "url": "https://seu-e.cat/documents/2264907/19005195/MPOUM_S12_Planols_ordenacio_2_A_inicial_SG.pdf/ea7e67eb-f166-4cc7-9395-8290a717214d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2264907/19005195/MPOUM_S12_Planols_ordenacio_2_A_inicial_SG.pdf/ea7e67eb-f166-4cc7-9395-8290a717214d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic",
+   "paraules": 1347,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "accbaa15ea4ff2189fce579e0ecdb9f626e3099641400593f7c06235883aea81",
+   "format": "pdf",
+   "avisos": "Document gran (10 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0a7b67.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6630f4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "Plànols d'informació",
+   "url": "https://seu-e.cat/documents/2264907/19005195/MPOUM_S12_Planols_informacio_A_inicial_SG.pdf/edfe9603-228f-4d34-9c7d-43c5b48daf51",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2264907/19005195/MPOUM_S12_Planols_informacio_A_inicial_SG.pdf/edfe9603-228f-4d34-9c7d-43c5b48daf51",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic",
+   "paraules": 6842,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "65f3d6dac8d85f4c7e60a9b2e98efd94394b124e315d0ee2955f6ad0016e283e",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 1 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6630f4.md"
   }
  ],
- "pendents": 1354,
+ "pendents": 1352,
  "en_curs": true
 }
