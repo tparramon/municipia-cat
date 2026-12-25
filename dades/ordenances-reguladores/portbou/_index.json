@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/portbou/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 122,
+  "total": 132,
   "amb_text": 46,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 76,
+  "errors": 86,
   "pagines": 209,
   "ocr": 0,
-  "pendents": 58
+  "pendents": 48
  },
- "pendents": 58,
+ "pendents": 48,
  "documents": [
   {
    "id": "OR-2026-fca146",
@@ -1568,6 +1568,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2010-d86439",
+   "titol": "Reglament sobre Normativa d'ús i funcionament intern de l'Hotel d'Entitats — Aprovació definitiva (BOPG 21)",
+   "data": "2010-02-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100202/BOPG_20100202_142_146.pdf&f24ef9938d27e2d2677af7d355026d94179d4599383d05d95b2661c621645172",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100202/BOPG_20100202_142_146.pdf&f24ef9938d27e2d2677af7d355026d94179d4599383d05d95b2661c621645172 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100202/BOPG_20100202_142_146.pdf&f24ef9938",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2010-b2a5f9",
    "titol": "Reglament sobre Normativa d'ús i funcionament intern de l'Hotel d'Entitats — Aprovació definitiva (BOPG 21)",
    "data": "2010-02-02",
@@ -1585,6 +1604,25 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/341173"
+  },
+  {
+   "id": "OR-2010-fa362a",
+   "titol": "Reglament d'ús i funcionament intern de l'Espai Jove de Portbou — Aprovació definitiva (BOPG 21)",
+   "data": "2010-02-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100202/BOPG_20100202_147_155.pdf&9821e87956da4a2af06c82537f241041a1f384d059c59eb420e49112e4809c6e",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100202/BOPG_20100202_147_155.pdf&9821e87956da4a2af06c82537f241041a1f384d059c59eb420e49112e4809c6e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100202/BOPG_20100202_147_155.pdf&9821e8795",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2010-a01df3",
@@ -1606,6 +1644,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326556"
   },
   {
+   "id": "OR-2010-3fe2d3",
+   "titol": "Pla municipal de protecció civil (INFOCAT, SISMICAT, INUNCAT i QUÍMIC)",
+   "data": "2010-01-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/01/20100107/BOPG_20100107_155_155.pdf&54d7e70744d23fcc16867e4e96fab353a3e3deb0df33f526eb78322074a5f07c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/01/20100107/BOPG_20100107_155_155.pdf&54d7e70744d23fcc16867e4e96fab353a3e3deb0df33f526eb78322074a5f07c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/01/20100107/BOPG_20100107_155_155.pdf&54d7e7074",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2010-cd78d6",
    "titol": "Pla municipal de protecció civil (INFOCAT, SISMICAT, INUNCAT i QUÍMIC)",
    "data": "2010-01-07",
@@ -1623,6 +1680,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/300127"
+  },
+  {
+   "id": "OR-2009-91b305",
+   "titol": "Reglament sobre Normativa d'ús i funcionament intern de l'Hotel d'Entitats — Aprovació inicial (BOPG 200)",
+   "data": "2009-10-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/10/20091019/BOPG_20091019_061_061.pdf&eed002cbdf520378d45e81efb70909c713995779d3a658ed462cc3e53739b04f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/10/20091019/BOPG_20091019_061_061.pdf&eed002cbdf520378d45e81efb70909c713995779d3a658ed462cc3e53739b04f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/10/20091019/BOPG_20091019_061_061.pdf&eed002cbd",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2009-ee15eb",
@@ -1682,6 +1758,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2009-317f50",
+   "titol": "Reglament sobre Normativa d'ús i funcionament intern de l'Hotel d'Entitats — Aprovació inicial (DOGC 5484)",
+   "data": "2009-10-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/10/20091015/09280096.pdf&72dc70d850be39f7af16808a66f0f0489e597e756805515f396f8a5cfaa8c6e1",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/10/20091015/09280096.pdf&72dc70d850be39f7af16808a66f0f0489e597e756805515f396f8a5cfaa8c6e1 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/10/20091015/09280096.pdf&72dc70d850be39f7af16808a66f0f0489e5",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2009-fb0d95",
    "titol": "Reglament sobre Normativa d'ús i funcionament intern de l'Hotel d'Entitats — Aprovació inicial (DOGC 5484)",
    "data": "2009-10-15",
@@ -1720,6 +1815,25 @@
    "fitxa": null
   },
   {
+   "id": "OR-2009-dce154",
+   "titol": "Ordenança reguladora de guals i reserves d'aparcament a la via pública — Aprovació inicial de modificació (DOGC 5483)",
+   "data": "2009-10-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/10/20091014/09280097.pdf&3737d6327254f5e92228314b5bae95b46b942e747bc038a6caf6a6a99b803127",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/10/20091014/09280097.pdf&3737d6327254f5e92228314b5bae95b46b942e747bc038a6caf6a6a99b803127 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/10/20091014/09280097.pdf&3737d6327254f5e92228314b5bae95b46b9",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2009-e51bf3",
    "titol": "Reglament de protocol, honors i distincions — Aprovació inicial (BOPG 59)",
    "data": "2009-03-26",
@@ -1737,6 +1851,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/329042"
+  },
+  {
+   "id": "OR-2009-4d6c48",
+   "titol": "Reglament de protocol, honors i distincions — Aprovació inicial (BOPG 59)",
+   "data": "2009-03-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090326/BOPG_20090326_018_018.pdf&d81733349d097ec1965f329bba27feaa8630ec21a1b31ba6e4627251a82eeaad",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090326/BOPG_20090326_018_018.pdf&d81733349d097ec1965f329bba27feaa8630ec21a1b31ba6e4627251a82eeaad (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090326/BOPG_20090326_018_018.pdf&d81733349",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2009-d6f2d9",
@@ -1758,6 +1891,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326556"
   },
   {
+   "id": "OR-2009-4a954a",
+   "titol": "Reglament d'ús i funcionament intern de l'Espai Jove de Portbou — Aprovació inicial (BOPG 23)",
+   "data": "2009-02-04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090204/BOPG_20090204_039_039.pdf&a8534ce05f3fa4336245a8de84aa2185c3dff9915dd9aa4243156dc65f50f77c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090204/BOPG_20090204_039_039.pdf&a8534ce05f3fa4336245a8de84aa2185c3dff9915dd9aa4243156dc65f50f77c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090204/BOPG_20090204_039_039.pdf&a8534ce05",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2008-49a826",
    "titol": "Ordenança municipal de convivència ciutadana",
    "data": "2008-08-05",
@@ -1777,6 +1929,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/161135"
   },
   {
+   "id": "OR-2008-1572b9",
+   "titol": "Ordenança municipal de convivència ciutadana",
+   "data": "2008-08-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211100.pdf&5a4ef3c2230c0c38c8e0c6f53457d7ac633058344383bab913dab57d40d94462",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211100.pdf&5a4ef3c2230c0c38c8e0c6f53457d7ac633058344383bab913dab57d40d94462 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211100.pdf&5a4ef3c2230c0c38c8e0c6f53457d7ac633",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2008-005e59",
    "titol": "Ordenança de protecció de l'arbrat i del mobiliari urbà",
    "data": "2008-08-05",
@@ -1794,6 +1965,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/304652"
+  },
+  {
+   "id": "OR-2008-3f7bcc",
+   "titol": "Ordenança de protecció de l'arbrat i del mobiliari urbà",
+   "data": "2008-08-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211099.pdf&0d28c6ae746b114a04ed419b0807ecbca824e5dda852e739a988ba88f47f8891",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211099.pdf&0d28c6ae746b114a04ed419b0807ecbca824e5dda852e739a988ba88f47f8891 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211099.pdf&0d28c6ae746b114a04ed419b0807ecbca82",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2008-762f7b",
