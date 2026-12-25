@@ -1,0 +1,348 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37a0af"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08902"
+titol: "ACTA DEL PLE 2021-0001 [Acta Ple extraordinari 20.1.2021]"
+url: "https://vilanovadelvalles.eadministracio.cat/preview-document/68cc992c-c148-4cc6-9ae9-9bbf44a57c6b"
+pdf: "https://vilanovadelvalles.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJicrRZ2qgPkpAYuj5wlVKlunRiFFWWz9WrZvsRBJXkZalPn9ARBQVHZTlaveKDnWhmxBcahb6P1Bdm4H3A-xDMwfXCTE-MzUS5XNubaFso0dMzo2ebJpntejadqe7wYt2C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 8
+paraules: 1386
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+|**ACTA**|
+|---|
+
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|PLN/2021/1|El ple|
+||**DADES DE CELEBRACIÓ DE LA SESSIÓ**|
+|**Tipus de**<br>**convocatòria**|Extraordinària urgent<br>Motiu: «SUSPENSIÓ CAUTELAR DECRET AJORNAMENT<br>ELECCIONS»|
+|**Data**|20 / de gener / 2021|
+|**Durada**|Des de les 8:00 fins a les 8:20 hores|
+|**Lloc**|TELEMÀTIC|
+|**Presidida per**|YOLANDA LORENZO GARCIA|
+|**Secretari**|MANUEL RAMAL MATA|
+
+
+||**ASSISTÈNCIA A LA SESSIÓ**||
+|---|---|---|
+|**DNI**|**Nom i Cognoms**|**Assisteix**|
+|35022322S|ABELARDO LÓPEZ HERNÁNDEZ|SÍ|
+|53121115Q|GABRIEL MORENO SALVATIERRA|SÍ|
+|47720259C|IRENE GARCÍA ABELLAN|NO|
+|38146595Z|JORDI VALL-LLOVERA CALMET|SÍ|
+|46734017H|LLUÍS GARCÍA PERA|SÍ|
+|36928640R|LUIS ÁLVARO ALCALDE|SÍ|
+|38530188J|MARIALLUÏSA FERRÉ GARCIA|SÍ|
+|44180846P|MERCEDES BLANCO SOMOZA|SÍ|
+|77318960K|ROSER COLOMÉ SOLER|SÍ|
+|52156908S|SANDRA ALVAREZ TORNÉ|SÍ|
+
+<!-- pàgina 2 -->
+
+**Tipus de votació:** Unanimitat/A ssentiment 
+
+
+# **Ajuntament de Vilanova del Vallès** 
+
+|12756976A|SARA IGLESIAS PAJARES|SÍ|
+|---|---|---|
+|46124545T|SERGI RUIZ VILAR|SÍ|
+|52142490H|YOLANDA LORENZO GARCIA|SÍ|
+|**Excuses d'ass**<br>1. IRENE GAR<br>«Temes person|**istència presentades:**<br>CÍA ABELLAN:<br>als»||
+
+
+Una vegada verificada pel Secretari la constitució vàlida de l’òrgan, la Presidenta obre la sessió, procedint a la deliberació sobre els assumptes inclosos en l’ordre del dia 
+
+**A) PART RESOLUTIVA SORTEIG MEMBRES MESES ELECTORALS ELECCIONS AL PARLAMENT DE CATALUNYA Favorable Tipus de votació:** Unanimitat/A ssentiment Es realitza el sorteig dels membres de les meses electorals per a les properes eleccions al Parlament de Catalunya a celebrar el 14.2.2021. S'informa als regidors que en cas de 
+
+Es realitza el sorteig dels membres de les meses electorals per a les properes eleccions al Parlament de Catalunya a celebrar el 14.2.2021. S'informa als regidors que en cas de presentació d'excuses, es substituirà pel següent en ordre de la llista electoral. SORTEIG DE MEMBRES DE MESA                             *** 
+
+
+MUNICIPI: VILANOVA DEL VALLÈS DISTRICTE: 01  SECCIÓ: 001   MESA: A NOM DEL LOCAL ELECTORAL: PAVELLÓ D'ESPORTS ADREÇA: C M. AURÈLIA CAPMANY (DE) NUM: 2 NUCLI URBÀ 
+
+PRESIDENT - NÚM. ORDRE LLISTA: A0376   NIVELL D'ESTUDIS: 4 Nom: MARIA MERCEDES CRESPO GARCIA 
+
+PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0618   NIVELL D'ESTUDIS: 4 Nom: LAURA GARRIDO REMACHA 
+
+PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: A0625   NIVELL D'ESTUDIS: 4 Nom: CRISTINA GAUSACHS LOPEZ
+
+<!-- pàgina 3 -->
+
+|**Ajuntament de Vilanova del Vallès**|
+|---|
+
+
+|VOCAL PRIMER - NÚM. ORDRE LLISTA: A0191   NIVELL D'ESTUDIS: 2<br>Nom: SUSANA BOHORQUEZ ARTES|
+|---|
+|VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0628   NIVELL D'ESTUDIS: 2<br>Nom: JOSEP ORIOL GELAMBI CALSINA|
+
+
+|VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: A0284   NIVELL D'ESTUDIS: 2<br>Nom: NURIA CASTELLA GALBANY|
+|---|
+|VOCAL SEGON - NÚM. ORDRE LLISTA: A0549   NIVELL D'ESTUDIS: 2<br>Nom: FRANCISCO GALLARDO PERAL|
+|VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0523   NIVELL D'ESTUDIS: 2<br>Nom: ROSA FRIAS MARHUENDAS|
+
+
+|VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: A0453   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: JOSEP MARIA FELIPE GARCIA|
+
+
+|**********************************************************************************<br>MUNICIPI: VILANOVA DEL VALLÈS<br>DISTRICTE: 01  SECCIÓ: 001   MESA: B<br>|
+|---|
+|NOM DEL LOCAL ELECTORAL: PAVELLÓ D'ESPORTS<br>ADREÇA: C M. AURÈLIA CAPMANY (DE) NUM: 2<br>NUCLI URBÀ|
+
+
+|PRESIDENT - NÚM. ORDRE LLISTA: B0394   NIVELL D'ESTUDIS: 4<br>Nom: MONICA PENEDO VEGAS|
+|---|
+|PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0299   NIVELL D'ESTUDIS: 4<br>Nom: MIGUEL ANGEL NOGALES TAMAYO|
+
+
+|PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: B0588   NIVELL D'ESTUDIS: 4<br>Nom: RAUL RODRIGUEZ SANCHEZ|
+|---|
+|VOCAL PRIMER - NÚM. ORDRE LLISTA: B0358   NIVELL D'ESTUDIS: 2<br>Nom: MARC PAREDES LLENAS|
+|VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0378   NIVELL D'ESTUDIS: 2<br>Nom: RICARD PASCUET TRABALON|
+
+<!-- pàgina 4 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+|VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: B0222   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: JUAN MANUEL MOLINA SOTODOSOS|
+
+
+|VOCAL SEGON - NÚM. ORDRE LLISTA: B0409   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: NOELIA PEREZ FERNANDEZ|
+
+
+|VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0913   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: JUANITA VIVO RUBIO|
+
+
+|VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: B0734   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: REMEDIOS SERRANO CARDOSO|
+
+
+|**********************************************************************************|
+|---|
+|MUNICIPI: VILANOVA DEL VALLÈS<br>DISTRICTE: 01  SECCIÓ: 002   MESA: A|
+|NOM DEL LOCAL ELECTORAL: PAVELLÓ D'ESPORTS<br>ADREÇA: C M. AURÈLIA CAPMANY (DE) NUM: 2<br>NUCLI URBÀ|
+
+
+|PRESIDENT - NÚM. ORDRE LLISTA: A0288   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: MARIA LUZ FERNANDEZ MARTINEZ|
+
+
+|PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0212   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: JOAN COLOME SOLER|
+
+
+|PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: A0445   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: MARINA HERRERO BARROS|
+
+
+|VOCAL PRIMER - NÚM. ORDRE LLISTA: A0137   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: RAMON CAMPOS HEREDIA|
+
+
+|VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0298   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: JUAN DIOS FERNANDEZ TORRES|
+
+
+|VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: A0079   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: MARIA ROSARIO BARQUIN ARANDA|
+
+<!-- pàgina 5 -->
+
+|**Ajuntament de Vilanova del Vallès**|
+|---|
+
+
+|VOCAL SEGON - NÚM. ORDRE LLISTA: A0306   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: FRANCISCO FLORES ESPADA|
+
+
+|VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0134   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: ALEJANDRO CAMACHO SOTO|
+
+
+|VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: A0340   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: ANGELES GALERA SANCHEZ|
+
+
+|**********************************************************************************|
+|---|
+|MUNICIPI: VILANOVA DEL VALLÈS<br>DISTRICTE: 01  SECCIÓ: 002   MESA: B<br>NOM DEL LOCAL ELECTORAL: PAVELLÓ D'ESPORTS<br>ADREÇA: C M. AURÈLIA CAPMANY (DE) NUM: 2<br>NUCLI URBÀ|
+|PRESIDENT - NÚM. ORDRE LLISTA: B0107   NIVELL D'ESTUDIS: 4<br>Nom: ELENA MARTINEZ RODES|
+|PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0012   NIVELL D'ESTUDIS: 4<br>Nom: MARIA LLANOS SANCHEZ|
+
+
+|PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: B0177   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: GABRIEL MORENO SALVATIERRA|
+
+
+|VOCAL PRIMER - NÚM. ORDRE LLISTA: B0292   NIVELL D'ESTUDIS: 2<br>Nom: FRANCISCO JAVIER PRIETO CAUBET|
+|---|
+|VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0178   NIVELL D'ESTUDIS: 2<br>Nom: DAVID MORENTE MEDINA|
+
+
+|VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: B0515   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: JOSE LUIS VALENTIN IBAÑEZ|
+
+
+|VOCAL SEGON - NÚM. ORDRE LLISTA: B0238   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: MARIA ISABEL PEINADO HUMANES|
+
+
+|VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0349   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: MARIA ANGELS RIERA GRAU|
+
+<!-- pàgina 6 -->
+
+# **Ajuntament de Vilanova del Vallès** 
+
+|VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: B0094   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: JOSE MARIA MARTINEZ GALLEGO|
+
+
+|**********************************************************************************|
+|---|
+|MUNICIPI: VILANOVA DEL VALLÈS<br>|
+|DISTRICTE: 01  SECCIÓ: 003   MESA: A<br>NOM DEL LOCAL ELECTORAL: PAVELLÓ D'ESPORTS<br>ADREÇA: C M. AURÈLIA CAPMANY (DE) NUM: 2<br>NUCLI URBÀ|
+|PRESIDENT - NÚM. ORDRE LLISTA: A0243   NIVELL D'ESTUDIS: 4<br>Nom: MANUEL CELDRAN GARCIA|
+
+
+|PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0293   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: LLUIS DALMAU ALPISTE|
+
+
+|PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: A0448   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: PURIFICACION GIL EBRA|
+
+
+|VOCAL PRIMER - NÚM. ORDRE LLISTA: A0407   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: CHLOE GARCIA CARRASCO|
+
+
+|VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0497   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: ANTONIO EDMUNDO GRACIA NOGUERAS|
+
+
+|VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: A0479   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: CARMEN GONZALEZ CARMONA|
+
+
+|VOCAL SEGON - NÚM. ORDRE LLISTA: A0266   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: RUBEN COBO CAMPOS|
+
+
+|VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: A0331   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: SEVERINO EXPOSITO CAMBEIRO|
+
+
+|VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: A0282   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: CARIDAD CORTES LARENA|
+
+
+|**********************************************************************************|
+|---|
+
+<!-- pàgina 7 -->
+
+|**Ajuntament de Vilanova del Vallès**|
+|---|
+
+
+|MUNICIPI: VILANOVA DEL VALLÈS|
+|---|
+|DISTRICTE: 01  SECCIÓ: 003   MESA: B|
+|NOM DEL LOCAL ELECTORAL: PAVELLÓ D'ESPORTS<br>ADREÇA: C M. AURÈLIA CAPMANY (DE) NUM: 2<br>NUCLI URBÀ|
+|PRESIDENT - NÚM. ORDRE LLISTA: B0032   NIVELL D'ESTUDIS: 4<br>Nom: CLAUDIO LOPEZ MONGAY|
+
+
+|PRESIDENT SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0012   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: MARIA ISABEL LLOMPART FIGUEROLA|
+
+
+|PRESIDENT SUPLENT SEGON - NÚM. ORDRE LLISTA: B0377   NIVELL D'ESTUDIS: 4|
+|---|
+|Nom: JOSE ORIOL PUJOL GUILLEN|
+
+
+|VOCAL PRIMER - NÚM. ORDRE LLISTA: B0463   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: EMILIO ROMERO MALAGON|
+
+
+|VOCAL 1r SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0064   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: FERNANDO MACARRO MENDEZ|
+
+
+|VOCAL 1r SUPLENT SEGON - NÚM. ORDRE LLISTA: B0658   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: LAIA VELARDE LOPEZ|
+
+
+|VOCAL SEGON - NÚM. ORDRE LLISTA: B0589   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: LUIS SORIANO MARIN|
+
+
+|VOCAL 2n SUPLENT PRIMER - NÚM. ORDRE LLISTA: B0134   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: FERNANDO MEDICO MEDINA|
+
+
+|VOCAL 2n SUPLENT SEGON - NÚM. ORDRE LLISTA: B0616   NIVELL D'ESTUDIS: 2|
+|---|
+|Nom: MANUELA TOLEDANO GARCIA|
+
+
+|**B) ACTIVITAT DE CONTROL**|
+|---|
+
+
+|No hi ha assumptes|
+|---|
+
+<!-- pàgina 8 -->
+
+**Ajuntament de Vilanova del Vallès C) PRECS I PREGUNTES** No hi ha assumptes **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+
