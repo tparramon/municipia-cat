@@ -9,16 +9,12 @@ url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparenci
 data: "2026-02-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 55
+paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En el següent link, podreu trobar tota la informació sobre el Consell de Poble de Sant Miquel de Campmajor, que és l'òrgan consultiu i de participació del municipi on es debaten sobre els temes que afecten al poble.
 
 [Consell de poble](https://santmiqueldecampmajor.cat/pressupostos-participatius/)
 
 [Espais de participació ciutadana de Sant Miquel de Campmajor](https://santmiqueldecampmajor-decidim.ddgi.cat/)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmiqueldecampmajor/indicadors-de-transparencia)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/santmiqueldecampmajor/atencio-ciutadana)

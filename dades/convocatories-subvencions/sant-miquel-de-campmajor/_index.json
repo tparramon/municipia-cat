@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "17174",
+  "nom": "Sant Miquel de Campmajor",
+  "comarca": "Pla de l'Estany",
+  "provincia": "Girona",
+  "web": "http://www.santmiqueldecampmajor.cat",
+  "slug_portal": "santmiqueldecampmajor"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-25",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2025-2a5d4f",
+   "titol": "Subvencions per al manteniment i arranjament de camins privats del municipi",
+   "data": "2025-11-14",
+   "url": "https://cido.diba.cat/subvencions/17303304",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/17303304 (https://ssl4.ddgi.cat/bopV1/pdf/2022/154/202215407394.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2024-bde69b",
+   "titol": "Subvencions per al manteniment i arranjament de camins privats del municipi, any 2022",
+   "data": "2024-04-26",
+   "url": "https://cido.diba.cat/subvencions/13822088",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13822088 (https://ssl4.ddgi.cat/bopV1/pdf/2022/154/202215407394.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2021-3b6c49",
+   "titol": "Ajuts extraordinaris als establiments comercials i autònoms del municipi afectats per la crisi sanitària ocasionada per la COVID-19",
+   "data": "2021-06-30",
+   "url": "https://cido.diba.cat/subvencions/11570852",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11570852 (https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102945.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

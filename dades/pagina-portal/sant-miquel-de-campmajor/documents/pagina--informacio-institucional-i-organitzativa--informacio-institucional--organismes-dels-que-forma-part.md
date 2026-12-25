@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17174"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 68
+paraules: 63
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’Ajuntament de Sant Miquel de Campmajor forma part d’aquest organismes:
 
@@ -28,7 +28,3 @@ L’Ajuntament de Sant Miquel de Campmajor forma part d’aquest organismes:
 - Associació Catalana de municipis
 
 - Consorci Localret
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmiqueldecampmajor/indicadors-de-transparencia)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/santmiqueldecampmajor/atencio-ciutadana)

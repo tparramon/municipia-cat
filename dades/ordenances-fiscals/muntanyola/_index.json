@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 131,
+  "pagines": 41,
   "publicacions": 17,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -44,64 +44,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 5 sobre taxes (BOPB 0)",
    "data": "2024-10-21",
    "url": "http://bop.diba.cat/anunci/3685757",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685757",
-   "fitxer": "documents/OF-2024-ce35ef.md",
-   "pagines": 2,
-   "paraules": 899,
-   "sha256": "bebae18c3dfd3a51",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266463",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI",
-     "TX-URBANISME",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "19"
-     ],
-     "TX-CEMENTIRI": [
-      "18"
-     ],
-     "TX-URBANISME": [
-      "13"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "17"
-     ],
-     "TX-ANIMALS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -117,48 +78,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 5 sobre taxes (BOPB 0)",
    "data": "2024-12-13",
    "url": "http://bop.diba.cat/anunci/3707011",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707011",
-   "fitxer": "documents/OF-2024-9f9516.md",
-   "pagines": 47,
-   "paraules": 37461,
-   "sha256": "429e624699855886",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (47 pàgines). S'ha transcrit el que fa referència a Muntanyola (pàg. 1–47); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–47",
-   "pagines_text": 47,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266463",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "ICIO",
-     "TX-URBANISME",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-URBANISME": [
-      "13"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "17"
-     ],
-     "TX-ANIMALS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -174,32 +112,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 13/12/2024 (BOPB 0)",
    "data": "2024-12-20",
    "url": "http://bop.diba.cat/anunci/3710167",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3710167",
-   "fitxer": "documents/OF-2024-47f202.md",
-   "pagines": 1,
-   "paraules": 283,
-   "sha256": "4e0ba0411c42b05e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266463",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "18"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 13/12/2024",
@@ -214,32 +145,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 13/12/2024 (BOPB 0)",
    "data": "2025-01-10",
    "url": "http://bop.diba.cat/anunci/3717998",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717998",
-   "fitxer": "documents/OF-2025-c519bf.md",
-   "pagines": 1,
-   "paraules": 224,
-   "sha256": "5ef1c07b7d8f4a11",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266463",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IIVTNU"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IIVTNU": [
-      "4"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 13/12/2024",
@@ -254,19 +178,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 13/12/2024 / OF núm. 1, impost sobre béns immobles (BOPB 0)",
    "data": "2025-02-11",
    "url": "http://bop.diba.cat/anunci/3729245",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3729245",
-   "fitxer": "documents/OF-2025-0d1d5c.md",
-   "pagines": 1,
-   "paraules": 364,
-   "sha256": "e8c8cbd1c7fd16ab",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18266463",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -294,52 +218,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
    "data": "2025-10-27",
    "url": "http://bop.diba.cat/anunci/3839971",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3839971",
-   "fitxer": "documents/OF-2025-728fca.md",
-   "pagines": 1,
-   "paraules": 712,
-   "sha256": "ff574c01bd764bc5",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20499303",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "TX-RESIDUS": [
-      "19"
-     ],
-     "TX-DOCUMENTS": [
-      "11"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "17"
-     ],
-     "TX-ESPORTS": [
-      "22"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -355,52 +252,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
    "data": "2025-12-17",
    "url": "http://bop.diba.cat/anunci/3872021",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872021",
-   "fitxer": "documents/OF-2025-d6e47e.md",
-   "pagines": 27,
-   "paraules": 21421,
-   "sha256": "ccd426aa435a53cd",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 27,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20499303",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "TX-RESIDUS": [
-      "19"
-     ],
-     "TX-DOCUMENTS": [
-      "11"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "17"
-     ],
-     "TX-ESPORTS": [
-      "22"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -416,32 +286,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 17/12/2025 (BOPB 0)",
    "data": "2026-01-07",
    "url": "http://bop.diba.cat/anunci/3883043",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3883043",
-   "fitxer": "documents/OF-2026-338d7e.md",
-   "pagines": 1,
-   "paraules": 273,
-   "sha256": "cd63d6a7a96637bb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20499303",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 17/12/2025",
@@ -456,56 +319,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 5 sobre taxes (BOPB 0)",
    "data": "2026-10-27",
    "url": "http://bop.diba.cat/anunci/4006997",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4006997",
-   "fitxer": "documents/OF-2026-40f6a7.md",
-   "pagines": 1,
-   "paraules": 577,
-   "sha256": "764b1294e72b3cfd",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22389656",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-URBANISME",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "TX-RESIDUS": [
-      "19"
-     ],
-     "TX-URBANISME": [
-      "13"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "17"
-     ],
-     "TX-ESPORTS": [
-      "22"
-     ],
-     "TX-ANIMALS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -521,52 +353,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 5 sobre taxes (BOPB 0)",
    "data": "2026-12-16",
    "url": "http://bop.diba.cat/anunci/4028952",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028952",
-   "fitxer": "documents/OF-2026-bb4248.md",
-   "pagines": 8,
-   "paraules": 4139,
-   "sha256": "4acb857785a23131",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 8,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22389656",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-URBANISME",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "TX-RESIDUS": [
-      "19"
-     ],
-     "TX-URBANISME": [
-      "13"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "17"
-     ],
-     "TX-ANIMALS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

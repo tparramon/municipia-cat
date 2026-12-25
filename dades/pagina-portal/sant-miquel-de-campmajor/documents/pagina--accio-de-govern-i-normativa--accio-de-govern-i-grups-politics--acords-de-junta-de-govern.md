@@ -9,16 +9,12 @@ url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparenci
 data: "2025-11-04"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 90
+paraules: 85
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - La Junta de Govern Local (JGL) és un òrgan col·legiat de caràcter resolutori. La seva competència bàsica és la d'assessorament i assistència a l'Alcalde en l'exercici de les seves atribucions.
 
 - La JGL és constitueix obligatòriament a tots els municipis de més de 5.000 habitants. Per als municipis menors, com Sant Miquel de Campmajor, existeix quan ho disposa el seu Reglament Orgànic Municipal -ROM- o ho acorda el Ple Municipal.
 
 - Per a la legislatura 2023-2027 no s'ha creat la Junta de Govern Local
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmiqueldecampmajor/indicadors-de-transparencia)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/santmiqueldecampmajor/atencio-ciutadana)

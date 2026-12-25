@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 480,
+  "pagines": 80,
   "publicacions": 25,
-  "publicacions_text": 21,
-  "amb_text": 21
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
@@ -44,19 +44,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
    "data": "2024-10-31",
    "url": "http://bop.diba.cat/anunci/3691845",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691845",
-   "fitxer": "documents/OF-2024-858237.md",
-   "pagines": 1,
-   "paraules": 281,
-   "sha256": "d2bdb2dd41a5c7e3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -77,70 +77,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació (BOPB 0)",
    "data": "2024-12-31",
    "url": "http://bop.diba.cat/anunci/3716874",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716874",
-   "fitxer": "documents/OF-2024-5d9b2d.md",
-   "pagines": 126,
-   "paraules": 60312,
-   "sha256": "540d7e2e2b0fb7a8",
-   "extraccio": "mixt",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (126 pàgines). S'ha transcrit el que fa referència a Sora (pàg. 1–126); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–126",
-   "pagines_text": 126,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4",
-      "5"
-     ],
-     "CE": [
-      "6"
-     ],
-     "TX-RESIDUS": [
-      "7",
-      "8"
-     ],
-     "TX-AIGUA": [
-      "6",
-      "7"
-     ],
-     "TX-CEMENTIRI": [
-      "8",
-      "9"
-     ],
-     "TX-EQUIPAMENTS": [
-      "9",
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -155,19 +110,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 31/12/2024 / OF núm. 3, impost de vehicles de tracció mecànica (BOPB 0)",
    "data": "2025-01-17",
    "url": "http://bop.diba.cat/anunci/3722001",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3722001",
-   "fitxer": "documents/OF-2025-9fe0c4.md",
-   "pagines": 4,
-   "paraules": 1312,
-   "sha256": "ba8e4f740eb789b0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 4,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -195,19 +150,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 31/12/2024 / OF núm. 10, taxa d'utilització de sales d'equipaments municipals (BOPB 0)",
    "data": "2025-01-17",
    "url": "http://bop.diba.cat/anunci/3722002",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3722002",
-   "fitxer": "documents/OF-2025-d0343d.md",
-   "pagines": 2,
-   "paraules": 669,
-   "sha256": "5bed310344691a32",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -235,19 +190,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 15, taxes pels serveis relacionats amb els animals de companyia (BOPB 0)",
    "data": "2025-03-24",
    "url": "http://bop.diba.cat/anunci/3747047",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3747047",
-   "fitxer": "documents/OF-2025-6cd9b6.md",
-   "pagines": 2,
-   "paraules": 533,
-   "sha256": "f573f64dacec011a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-ANIMALS"
@@ -275,19 +230,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 14, taxa per la tramitació de llicències, comunicacions i serveis urbanístics (BOPB 0)",
    "data": "2025-03-24",
    "url": "http://bop.diba.cat/anunci/3747045",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3747045",
-   "fitxer": "documents/OF-2025-e0ce0e.md",
-   "pagines": 1,
-   "paraules": 409,
-   "sha256": "698062029e8206ef",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -315,19 +270,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 14, taxa per la tramitació de llicències, comunicacions i serveis urbanístics (BOPB 0)",
    "data": "2025-07-31",
    "url": "http://bop.diba.cat/anunci/3802109",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3802109",
-   "fitxer": "documents/OF-2025-8d4482.md",
-   "pagines": 9,
-   "paraules": 3369,
-   "sha256": "48ae4df4ef1fda42",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 9,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -335,7 +290,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-GENERAL": [
       "14"
@@ -355,19 +310,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 15, taxes pels serveis relacionats amb els animals de companyia (BOPB 0)",
    "data": "2025-07-31",
    "url": "http://bop.diba.cat/anunci/3802360",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3802360",
-   "fitxer": "documents/OF-2025-f6323d.md",
-   "pagines": 4,
-   "paraules": 1651,
-   "sha256": "9432db49624af131",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 4,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18343294",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-ANIMALS"
@@ -375,7 +330,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-ANIMALS": [
       "15"
@@ -395,80 +350,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 5 ordenances fiscals sobre impostos, 9 sobre taxes, Ordenança Fiscal General Reguladora de Contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-20",
    "url": "http://bop.diba.cat/anunci/3836637",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3836637",
-   "fitxer": "documents/OF-2025-4ac861.md",
-   "pagines": 2,
-   "paraules": 826,
-   "sha256": "3516f59502a00e1c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-AIGUA": [
-      "7"
-     ],
-     "TX-CEMENTIRI": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
-     "TX-ACTIVITATS": [
-      "13"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "11"
-     ],
-     "TX-ANIMALS": [
-      "15"
-     ],
-     "TX-EQUIPAMENTS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "detall": "5 ordenances fiscals sobre impostos, 9 sobre taxes, Ordenança Fiscal General Reguladora de Contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
@@ -483,82 +383,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 5 ordenances fiscals sobre impostos, 9 sobre taxes, Ordenança Fiscal General Reguladora de Contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-30",
    "url": "http://bop.diba.cat/anunci/3878857",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878857",
-   "fitxer": "documents/OF-2025-eca841.md",
-   "pagines": 177,
-   "paraules": 62720,
-   "sha256": "02d265864e5bade6",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (177 pàgines). S'ha transcrit el que fa referència a Sora (pàg. 1–177); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–177",
-   "pagines_text": 177,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-AIGUA": [
-      "7"
-     ],
-     "TX-CEMENTIRI": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
-     "TX-ACTIVITATS": [
-      "13"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "11"
-     ],
-     "TX-ANIMALS": [
-      "15"
-     ],
-     "TX-EQUIPAMENTS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "5 ordenances fiscals sobre impostos, 9 sobre taxes, Ordenança Fiscal General Reguladora de Contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
@@ -573,19 +416,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 30/12/2025 / OF núm. 2 (BOPB 0)",
    "data": "2026-02-06",
    "url": "http://bop.diba.cat/anunci/3894305",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3894305",
-   "fitxer": "documents/OF-2026-b8b540.md",
-   "pagines": 15,
-   "paraules": 6395,
-   "sha256": "4251dd2f7d8fd1ab",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 15,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IAE"
@@ -593,7 +436,7 @@
     "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "IAE": [
       "2"
@@ -613,19 +456,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 30/12/2025 / OF núm. 1 (BOPB 0)",
    "data": "2026-03-03",
    "url": "http://bop.diba.cat/anunci/3904298",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3904298",
-   "fitxer": "documents/OF-2026-907921.md",
-   "pagines": 21,
-   "paraules": 9379,
-   "sha256": "b302c1d327e2c8ec",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 21,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -633,7 +476,7 @@
     "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "IBI": [
       "1"
@@ -653,19 +496,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 30/12/2025 / OF núm. 1, article 12.6 (BOPB 0)",
    "data": "2026-04-15",
    "url": "http://bop.diba.cat/anunci/3926291",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3926291",
-   "fitxer": "documents/OF-2026-2c7035.md",
-   "pagines": 21,
-   "paraules": 9307,
-   "sha256": "67091bf3c549fc11",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 21,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -673,7 +516,7 @@
     "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "IBI": [
       "1"
@@ -693,32 +536,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, quota per comunicacions prèvies d'activitats d'autoconsum (BOPB 0)",
    "data": "2026-04-30",
    "url": "http://bop.diba.cat/anunci/3935003",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3935003",
-   "fitxer": "documents/OF-2026-00106c.md",
-   "pagines": 1,
-   "paraules": 340,
-   "sha256": "67a0e317f958abe7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ACTIVITATS": [
-      "13"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -734,19 +570,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres (ICIO) (BOPB 0)",
    "data": "2026-07-03",
    "url": "http://bop.diba.cat/anunci/3962840",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3962840",
-   "fitxer": "documents/OF-2026-05ed0b.md",
-   "pagines": 1,
-   "paraules": 482,
-   "sha256": "b7b962fe1bd4d648",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -775,19 +611,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres (ICIO) (BOPB 0)",
    "data": "2026-09-10",
    "url": "http://bop.diba.cat/anunci/3988224",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3988224",
-   "fitxer": "documents/OF-2026-21f7b5.md",
-   "pagines": 11,
-   "paraules": 6434,
-   "sha256": "fbc5ce0bbd12b6ce",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 11,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20458224",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -795,7 +631,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "ICIO": [
       "5"
@@ -816,80 +652,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — 5 ordenances fiscals sobre impostos, 9 sobre taxes, l'Ordenança fiscal general reguladora de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-11-09",
    "url": "http://bop.diba.cat/anunci/4012547",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4012547",
-   "fitxer": "documents/OF-2026-5571f3.md",
-   "pagines": 2,
-   "paraules": 768,
-   "sha256": "79d8a906e38be388",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22461439",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-AIGUA": [
-      "7"
-     ],
-     "TX-CEMENTIRI": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
-     "TX-ACTIVITATS": [
-      "13"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "11"
-     ],
-     "TX-ANIMALS": [
-      "15"
-     ],
-     "TX-EQUIPAMENTS": [
-      "10"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "detall": "5 ordenances fiscals sobre impostos, 9 sobre taxes, l'Ordenança fiscal general reguladora de contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/salesdellierca/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 88,
   "amb_text": 87,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 653,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-815f70",
@@ -464,25 +466,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-17cf10",
-   "titol": "Acta del Ple extraordinària del 8 de juny de 2023",
-   "data": "2023-06-08",
-   "url": "https://media.seu-e.cat/acteca/1715440003/2023/31f42fba-4826-4671-a904-57c8286e83ca/ACTA%20PLE%208-06-2023%202A.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1715440003/2023/31f42fba-4826-4671-a904-57c8286e83ca/ACTA%20PLE%208-06-2023%202A.pdf",
-   "fitxer": "documents/AP-2023-17cf10.md",
-   "pagines": 1,
-   "paraules": 263,
-   "sha256": "3510aa8d74396792",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-9266df",
    "titol": "Acta del Ple extraordinària del 8 de juny de 2023",
    "data": "2023-06-08",
@@ -498,6 +481,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-17cf10",
+   "titol": "Acta del Ple extraordinària del 8 de juny de 2023",
+   "data": "2023-06-08",
+   "url": "https://media.seu-e.cat/acteca/1715440003/2023/31f42fba-4826-4671-a904-57c8286e83ca/ACTA%20PLE%208-06-2023%202A.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1715440003/2023/31f42fba-4826-4671-a904-57c8286e83ca/ACTA%20PLE%208-06-2023%202A.pdf",
+   "fitxer": "documents/AP-2023-17cf10.md",
+   "pagines": 1,
+   "paraules": 263,
+   "sha256": "3510aa8d74396792",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": null
   },
