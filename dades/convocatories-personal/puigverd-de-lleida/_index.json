@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 65,
-  "amb_text": 58,
+  "total": 66,
+  "amb_text": 59,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 1,
   "pagines": 336,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-4b0c0e",
@@ -1260,6 +1260,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10155542"
+  },
+  {
+   "id": "CP-2020-5c7ee9",
+   "titol": "1 plaça de Personal de manteniment i desinfecció de les piscines — Convocatòria (TA 0)",
+   "data": "2020-05-20",
+   "url": "http://puigverdlleida.ddl.net/actualitat/noticies/contractacio-de-personal-per-a-les-piscines-municipals",
+   "pdf": "https://www.puigverdlleida.cat/ajuntament/comunicacio-previa-plaques-solars-2.doc",
+   "fitxer": "documents/CP-2020-5c7ee9.md",
+   "pagines": null,
+   "paraules": 1473,
+   "sha256": "1807c29d9b2bef8b",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/10155542"
   }
