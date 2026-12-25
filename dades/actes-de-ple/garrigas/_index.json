@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 162,
-  "amb_text": 140,
+  "total": 163,
+  "amb_text": 141,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 21,
   "errors": 1,
   "pagines": 1554,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-2b4f3a",
@@ -3097,6 +3097,25 @@
    "pagines": null,
    "paraules": 11721,
    "sha256": "053d71f2b52ee7ac",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-4d9291",
+   "titol": "Acta del Ple ordinària del 9 de setembre de 2010",
+   "data": "2010-09-09",
+   "url": "https://media.seu-e.cat/acteca/1707540003/2010/fd2e3f7a-05a4-4105-b827-9e279db175a0/AP090910.docx",
+   "pdf": "https://media.seu-e.cat/acteca/1707540003/2010/fd2e3f7a-05a4-4105-b827-9e279db175a0/AP090910.docx",
+   "fitxer": "documents/AP-2010-4d9291.md",
+   "pagines": null,
+   "paraules": 888,
+   "sha256": "89095c966230115c",
    "extraccio": "docx",
    "estat": "extret",
    "error": null,

@@ -1,0 +1,35 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b0047e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "25019"
+titol: "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa per parades del mercat setmanal, octubre (BOPL 201)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/201/202320108581.pdf"
+data: "2023-10-18"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/201/202320108581.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/14383680"
+pagines: 1
+paraules: 251
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Edicte d’aprovació del Padró de la Taxa per parades del mercat setmanal corresponent a l’octubre de l’exercici 2023.** 
+
+Expedient número 2023/1191. 
+
+Aprovat per Resolució de la Junta de Govern, de data 3 d’octubre de 2023, el Padró de la Taxa per parades del mercat setmanal corresponent a l’octubre de l’exercici 2023, i a efectes tant de la seva notificació col·lectiva, en els termes que es dedueixen de l’article 102.3 de la Llei 58/2003, de 17 de desembre, general tributària, com per la submissió d’aquests a tràmit d’informació pública, es publica aquest anunci, s’exposen al públic i estan a disposició dels interessats al Departament de Recaptació de l’Ajuntament pel termini d’un mes, a fi que els qui s’estimin interessats puguin formular observacions, al·legacions o reclamacions. 
+
+Contra l’acte d’aprovació de l’esmentat Padró i/o les liquidacions que se’n derivin podrà interposar-se recurs previ de reposició, davant la Junta de Govern Local, en el termini d’un mes, a comptar des de l’endemà de la finalització del termini d’exposició pública, d’acord amb quant estableix l’article 14 del text refós de la Llei reguladora de les hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març. 
+
+Almacelles, 5 d’octubre de 2023. 
+
+L’Alcalde, Joan Bosch Novell 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per JOAN BOSCH NOVELL en data 09/10/2023
+
