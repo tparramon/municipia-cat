@@ -1,0 +1,56 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bde81e"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43012"
+titol: "021a Anunci CVE-DOGC-A-26300046-2026"
+url: "https://altafulla.eadministracio.cat/preview-document/8cfb8b85-2eea-448e-868a-71446bbe8090"
+pdf: "https://altafulla.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoaU3zZJ80OgKgCHY_BLRyU7twCiyygr-OfI9z743aKqUjaroww8ctv0zRGOS0nnsGxBcahb6P1Bdm4H3A-xDMxUFW4CbWGS6uOPMkkAUYZj0yK1GxpNamGdPcFyDJxb4i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 1
+paraules: 419
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9786 - 3.11.2026 
+
+CVE-DOGC-A-26300046-2026 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT D'ALTAFULLA** 
+
+### **Anunci sobre aprovació inicial de l'Ordenança municipal de regulació d'espais lliures i piscines d'ús privatiu** 
+
+Acord del Ple de data 26 d'octubre de 2026 de l'Ajuntament de Altafulla pel qual s'aprova inicialment l'Ordenança Municipal de regulació d'espais lliures i piscines d'ús privatiu 
+
+Aprovat inicialment l'Ordenança Municipal de regulació d'espais lliures i piscines d'ús privatiu per acord del Ple de data 26 d'octubre de 2026 , de conformitat amb els articles 22.2.d) i 49 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, 178 del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril, i 63 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals aprovat per Decret 179/1995, de 13 de juny, es sotmet l'expedient a informació pública pel termini de mínim trenta dies hàbils, a comptar des de l'endemà de la seva publicació mitjançant anunci en el Butlletí Oficial de la Província de Tarragona, al Diari Oficial de la Generalitat de Catalunya, a un dels mitjans de comunicació escrita diària i al tauler d'anuncis de la Corporació, perquè els interessats puguin formular les reclamacions i els suggeriments que estimin pertinents. 
+
+Durant aquest termini, l'expedient podrà ser examinat per qualsevol interessat de forma presencial a les dependències municipals i telemàticament a través del següent enllaç de la seu electrònica: Reglaments, memòries i documents de projectes normatius 
+
+En cas que no es presentin reclamacions ni suggeriments contra l'acord d'aprovació inicial d'aquest Reglament durant el termini d'informació pública i audiència dels interessats, l'acord s'elevarà a definitiu sense necessitat d'acord exprés pel Ple. 
+
+La qual cosa es fa pública per al general coneixement, en compliment del preceptuat a l'article 178 del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril i a l'article 63 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals aprovat per Decret 179/1995, de 13 de juny. 
+
+Altafulla, 27 d'octubre de 2026 
+
+Marta Girona Gaya 
+
+Secretària municipal 
+
+(26.300.046) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
