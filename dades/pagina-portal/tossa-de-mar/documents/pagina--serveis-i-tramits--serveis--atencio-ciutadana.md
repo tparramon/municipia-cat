@@ -1,0 +1,20 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "17202"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/tossademar/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+pagines: 1
+paraules: 408
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Av. del Pelegrí, 25 | Tossa de Mar | 972-340100 | 972-341834 | P1721500E | Selva | 8103470005 | Girona | 8001760009 | N | 2025 | 6347 | 2 | 3.843 |  | Municipis | 17320 |  | N | SV | 5 | H | Tossa de Mar | ajuntament@tossademar.org | ajuntament@tossademar.org | [enllaç](http://www.tossademar.cat) | Blanes | Santa Coloma de Farners | tossencs | Tossa de Mar | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1720230008) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=494246.8372&lat=4618446.6971) | [enllaç](https://goo.gl/maps/5Nuuu4bB1HwUvUNX8) |  | Benvolgut Alcalde President | 2023-08-03 | Ajuntament de Tossa de Mar | Ajuntament de Tossa de Mar | L01172023 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.tossademar.cat) | [enllaç](https://tossademar.sedelectronica.es/dossier.12) | [enllaç](https://tossademar.eadministracio.cat/info.0) | [enllaç](https://tossademar.sedelectronica.es/carpetaciudadana.14) | [enllaç](https://tossademar.eadministracio.cat/info.3) | [enllaç](https://tossademar.eadministracio.cat/board//) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/29105666) | Amb seguretat i publicació d'evidències | [enllaç](http://www.instamaps.cat/geocatweb/visor.html?businessid=7f4636e128dd14116b796868998513c1#14/41.7302/2.9276) | [enllaç](http://www.instamaps.cat/geocatweb/visor.html?businessid=7f4636e128dd14116b796868998513c1#14/41.7302/2.9276) | [enllaç](https://tossademar.eadministracio.cat/carpetaelectronica.7) | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | SÍ | SÍ | SÍ | NO | NO | SÍ |  |  |  |  |
