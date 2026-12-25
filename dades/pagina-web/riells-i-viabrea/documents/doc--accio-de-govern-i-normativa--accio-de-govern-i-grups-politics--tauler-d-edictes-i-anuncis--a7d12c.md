@@ -1,0 +1,87 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--a7d12c"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+municipi: "17146"
+titol: "Convocatòria Ple 17072026"
+url: "https://riellsiviabrea.cat/wp-content/uploads/2026/07/Convocatoria-Ple-17072026.pdf"
+data: "2026-07-13"
+pdf: "https://riellsiviabrea.cat/wp-content/uploads/2026/07/Convocatoria-Ple-17072026.pdf"
+pagines: 2
+paraules: 768
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT DEC Codi Segur de Verificació: b5cd2a74-869f-4c8c-80ae-47e9eb0853dd Origen: Administració Identificador document: ES_L01171463_2026_36169449 Data d'impressió: 13/07/2026 13:23:12 Pàgina 1 de 2 
+
+ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2026001278 SIGNATURES 1.- JOSEP MARIA BAGOT BELFORT  (TCAT) (Alcalde), 13/07/2026 12:47 2.- Ajuntament de Riells i Viabrea. 2026DECR000784 13/07/2026 
+
+EXPEDIENT X2026001278 
+
+
+**Núm. de Decret i Data: 2026DECR000784 13/07/2026** 
+
+# **DECRET D’ALCALDIA** 
+
+De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre, RESOLC: 
+
+**PRIMER.- CONVOCAR** sessió ordinària de Ple de l’ajuntament, el dia **17 de juliol de 2026,** a les **08:30 hores** , a la Sala de Plens  per tractar els assumptes que s'indiquen a continuació, i si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta alcaldia amb l'antelació necessària. 
+
+# **ORDRE DEL DIA:** 
+
+**1.-** LECTURA I APROVACIÓ, SI S'ESCAU,  DE L'ESBORRANY DE L'ACTA  DE LA SESSIÓ ANTERIOR DE DATA 15/05/2026 (ORDINÀRIA). 
+
+**2.-** DONAR COMPTE DEL CANVI DE PORTAVEU DEL GRUP POLÍTIC MUNICIPAL SOM EQUIP-ids. 
+
+**3.-** DONAR COMPTE RESOLUCIONS ALCALDIA DES DEL 11/05/2026 FINS EL 12/07/2026 I JUNTES DE GOVERN LOCAL NÚM. 009/2026 (11/05/2026), 010/2026 (25/05/2026), 011/2026 (08/06/2026) I 012/2026 (22/06/2026). 
+
+**4.-** APROVACIÓ DEL CONVENI DE COL.LABORACIÓ ENTRE EL CONSELL COMARCAL DE LA SELVA I L’AJUNTAMENT DE RIELLS I VIABREA, PER A REALITZAR LES ACCIONS DEL PROGRAMA PLA CORRESPONSABLES DE LA SELVA, EXERCICI 2026. 
+
+**5.-** APROVACIÓ DE LA PRÒRROGA DEL  CONVENI DE COL·LABORACIÓ ENTRE EL SERVEI CATALÀ DE TRÀNSIT I L’AJUNTAMENT DE RIELLS I VIABREA EN MATÈRIA DE SEGURETAT VIÀRIA. 
+
+**6.-** APROVACIÓ DE L'ADDENDA D’ADHESIÓ DE L’AJUNTAMENT DE RIELLS I VIABREA AL CONVENI DE COL·LABORACIÓ PER AL MANTENIMENT DE L’OFICINA D’HABITATGE DEL BAIX MONTSENY PELS ANYS 2025-2028. 
+
+**7.-** APROVACIÓ DE L'ADDENDA DE MODIFICACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE LA DIPUTACIÓ DE GIRONA I L’AJUNTAMENT DE RIELLS I VIABREA PER A LA GESTIÓ DEL PUNT D’INFORMACIÓ DE SANT MARTÍ DE RIELLS I EL DESENVOLUPAMENT DEL PROGRAMA EDUCATIU “EL MONTSENY A L’ESCOLA”. Exp. 2024/4870 - CN/4536. 
+
+**8.-** PROPOSTA D’APROVACIÓ DE LES FESTES LOCALS DEL MUNICIPI DE RIELLS I VIABREA, CORRESPONENTS A L’EXERCICI 2027. 
+
+**9.-** NOMENAMENT DEL CÀRREC DE JUTGESSA DE PAU TITULAR DE RIELLS I VIABREA. 
+
+**10.-** APROVACIÓ INICIAL PROJECTE MUNICIPAL DE SALUT I BENESTAR COMUNITARI DE RIELLS I VIABREA.
+
+<!-- pàgina 2 -->
+
+DOCUMENT DEC Codi Segur de Verificació: b5cd2a74-869f-4c8c-80ae-47e9eb0853dd Origen: Administració Identificador document: ES_L01171463_2026_36169449 Data d'impressió: 13/07/2026 13:23:12 Pàgina 2 de 2 
+
+ÒRGAN EXPEDIENT SECRETARIA GENERAL I INTERVENCIÓ X2026001278 SIGNATURES 1.- JOSEP MARIA BAGOT BELFORT  (TCAT) (Alcalde), 13/07/2026 12:47 
+
+X2026001278 
+
+2.- Ajuntament de Riells i Viabrea. 2026DECR000784 13/07/2026 
+
+
+**11.-** AUTORITZACIÓ DE LA MODIFICACIÓ DEL REGLAMENT DE FUNCIONAMENT DEL SERVEI DE TRANSPORT A LA DEMANDA. 
+
+**12.-** APROVACIÓ DE L’EXPEDIENT DE CONTRACTACIÓ, DELS PLECS I DE LA CONVOCATÒRIA DE LA LICITACIÓ PER A LA SELECCIÓ DEL SOCI PRIVAT I LA CONSTITUCIÓ D’UNA SOCIETAT D’ECONOMIA MIXTA PER A LA GESTIÓ, EN RÈGIM DE CONCESSIÓ, DEL SERVEI MUNICIPAL D’ABASTAMENT D’AIGUA POTABLE DE RIELLS I VIABREA. 
+
+**13.-** APROVACIÓ DELS ESTATS I COMPTES GENERALS CORRESPONENTS A L'EXERCICI 2025. 
+
+**14.-** APROVACIÓ PROVISIONAL DEL TEXT REFÓS DE LA MODIFICACIÓ PUNTUAL NUM. 4 DEL PLA D'ORDENACIÓ URBANÍSTICA MUNICIPAL DE RIELLS I VIABREA. 
+
+**15.-** MOCIÓ QUE PRESENTA EL GRUP POLÍTIC MUNICIPAL DE SOM EQUIP–ids DE PROPOSTA DE RESOLUCIÓ PER A LA MILLORA I ADEQUACIÓ DE L’ESCOLA BRESSOL MUNICIPAL DE RIELLS I VIABREA. 
+
+**16.-** MOCIÓ QUE PRESENTA EL GRUP POLÍTIC MUNICIPAL D'ERC-GIR-AM PER UN PLATER AMB ENCAIX TERRITORIAL I MUNICIPAL. 
+
+**17.-** MOCIÓ QUE PRESENTA EL GRUP POLÍTIC MUNICIPAL D'ERC-GIR-AM PER RECLAMAR MILLORA DE LA FREQÜÈNCIA DE TRENS DE LA LÍNIA R2 NORD I PERLLONGAMENT DE LA LÍNIA R8. 
+
+**18.-** INFORMES REGIDORIES. 
+
+**19.-** PRECS I PREGUNTES. 
+
+**SEGON.- NOTIFICAR** la present resolució als membres regidors del Ple de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. 
+
+Signat electrònicament,
+

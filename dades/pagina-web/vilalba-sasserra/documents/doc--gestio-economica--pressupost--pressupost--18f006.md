@@ -1,0 +1,122 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--18f006"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08306"
+titol: "Pressupost d'ingressos 2027"
+url: "https://www.vilalbasasserra.cat/media/repository/documents_oficials/Pressupost/2027/Pressupost_d_ingressos.pdf"
+data: "2027"
+pdf: "https://www.vilalbasasserra.cat/media/repository/documents_oficials/Pressupost/2027/Pressupost_d_ingressos.pdf"
+pagines: 3
+paraules: 755
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Vilalba Sasserra 
+
+
+# **RESUM PER CLASSIFICACIÓ ECONÒMICA DE L'ESTAT D’INGRESSOS** 
+
+
+|**Capíto**|**Denominació**|**Previsió**|
+|---|---|---|
+|**l**||**ingressos**|
+|1|Impostos directes|235.018,60 €|
+|2|Impostos indirectes|48.866,31 €|
+|3|Taxes i altres ingressos|269.414,58 €|
+|4|Transferències corrents|366.865,24 €|
+|5|Ingressos patrimonials|0,00 €|
+|6|Alienació d’inversions reals|0,00 €|
+|7|Transferències de capital|639.146,79 €|
+|8|Actius Financers|0,00 €|
+|9|Passius Financers|0,00 €|
+||**TOTAL INGRESSOS**|**1.559.311,52 €**|
+
+
+## **ESTAT D’INGRESSOS DEL PRESSUPOST MUNICIPAL PER A L’EXERCICI 2027** 
+
+|**ECO.**<br>**CONCEPTE**<br>**IMPORT**|
+|---|
+
+
+Plaça de la Vila, 1 – 08455 Vilalba Sasserra – Tel.938410383 – Fax. 938411535 – E-mail:vilalba@vilalbasasserra.cat – Nif. P-0830700-A
+
+<!-- pàgina 2 -->
+
+Ajuntament de Vilalba Sasserra 
+
+
+|11200|Impto sobre Béns Immobles. Béns Inmueb de Nat Rústica<br>|1.586,43 €|
+|---|---|---|
+|11300|IMPOST SOBRE BENS DE NATURALESA URBANA<br>|173.384,64 €|
+|11500|IMPOST SOBRE VEHICLES DE TRACCIO MECANICA<br>|52.047,53 €|
+|11600|IMPOST SOBRE INCREMENT DE VALORS TERRENYS NATURALESA URBANA<br>|3.000,00 €|
+|13000|IMPOST SOBRE ACTIVITATS ECONOMIQUES<br>|5.000,00 €|
+|**TOTAL CA**|**PÍTOL 1**<br>|**235.018,60 €**|
+|29000<br>|IMPOST SOBRE CONSTRUCCIONS,INSTAL.LACIONS I OBRES<br> <br>|48.866,31 €|
+|**TOTAL CA**|**PÍTOL 2**<br>|**48.866,31 €**|
+|30000|TAXES/SERVEIS D'ABASTAMENT D'AIGUA<br>|54.595,89 €|
+|30001|TAXA/SERVEIS MAT I CONSERVACIÓ XARXA I COMPTADORS<br>|1.600,00 €|
+|30002|TAXES/SERVEIS ESCOMESES D'AIGUA<br>|1.000,00 €|
+|30004|TAXES/SERVEIS CÀNON AIGUA I ABASTAMENT AIGUA<br>|25.700,00 €|
+|30100|TAXA SERVEIS DE CLAVEGUERAM<br>|4.600,00 €|
+|30200|TAXA RECOLLIDA D'ESCOMBRARIES.<br>|127.686,94 €|
+|30901|TAXES/SERVEIS LLEI DE DEPENDENCIA(prestació serveis bàsics)<br>|4.916,04 €|
+|32100|TAXA SERVEIS LLICENCIES URBANISTIQUES<br>|15.270,71 €|
+|32101|TAXA SERVEIS GRAL. ACTIVITATS ECONÒMIQUES<br>|200,00 €|
+|32600|TAXES/SERVEIS RETIRADA DE VEHICLES<br>|50,00 €|
+|32900|TAXA/SERVEIS GENERALS(EXPEDICIÓ DOC - FOTOCÒPIES)<br>|200,00 €|
+|32901|TAXES/SERVEIS GENERALS(CEMENTIRI)<br>|2.000,00 €|
+|32903|TAXES/SERVEIS GENERALS CANON GUINGUETA<br>|3.492,00 €|
+|32909|TAXES/SERVEIS GUALS<br>|3.453,00 €|
+|32912|TAXES/SERVEIS ELECTRICITAT GUINGUETA<br>|2.500,00 €|
+|33200|TAXA UTILITZ DEMANI ACT ELEC+GAS<br>|4.000,00 €|
+|33300|TAXA UTILITZACIÓ DEMANI ACT TELEFONICA<br>|1.500,00 €|
+|34900|ALTRES PREUS PUBLICS - S. GENERAL(CALÇOTADA,ARROSSADA,...)<br>|15.000,00 €|
+|38900|ALTRES INGRESSOS D'OPERACIONS CORRENTS<br>|100,00 €|
+|39190|ALTRES INGRESSOS MULTES(INFRACCIONS DE BANS I ORD MUNICIP<br>|900,00 €|
+|39211|ALTRES INGRESSOS RECÀRREC D'APREMI<br>|50,00 €|
+|39300|ALTRES INGRESSOS INTERESSOS DE DEMORA.<br>|500,00 €|
+|39900|ALTRES INGRESSOS DIVERSOS(IMPREVISTOS)<br>|100,00 €|
+|**TOTAL CA**|**PÍTOL 3**<br>|**269.414,58 €**|
+|42000|TRANS CORRENTS DE L'AD GEN DEL'ESTAT(FONS NCM)<br>|216.689,33 €|
+|45000|TRANS CORRENTS DE L'AD GEN DE LA COMU AUTÒNOMA<br>|60.000,00 €|
+|45001|SUBVENCIÓ GENERALI RETRIBUCIONS ALTS CÀRRECS<br>|11.488,13 €|
+|45080|SUBVENCIO GENERALITAT JUTJAT DE PAU<br>|860,00 €|
+|45085|AGENCIA RESIDUS - RETORN CÀNON RESIDUS<br>|7.500,00 €|
+|46100|SUBVENCIÓ DIPUTACIO XARXA SERVEIS SOCIALS 27/Y/413417<br>|16.280,96 €|
+|46101|SUBVENCIONS DIPUTACIO CAMINADA POPULAR 27/Y/415083<br>|2.941,77 €|
+|46104|SUBVENCIÓ DIPUTACIÓ ANIMALS DE CIA GOSSOS GATS<br>|1.000,00 €|
+|46120|SUBVENCIÓ DIPUTACIÓ - PROGRAMA FOMENT OCUPACIONAL LOCAL<br>|8.896,26 €|
+|46122|SUBVENCIÓ DIPUTACIÓ BARCELONA-PLA DE PROTECCIÓ CONTRA INCEND<br>26/Y/413884<br>|3.310,00 €|
+|46123|SUBVENCIÓ DIPUTACIÓ SANITA AMBIENTAL CONTROL PLAGUES<br>|4.000,00 €|
+|46500|SUBVENCIÓ CONSELL COMARCAL<br>|10.000,00 €|
+
+
+Plaça de la Vila, 1 – 08455 Vilalba Sasserra – Tel.938410383 – Fax. 938411535 – E-mail:vilalba@vilalbasasserra.cat – Nif. P-0830700-A
+
+<!-- pàgina 3 -->
+
+### Ajuntament de Vilalba Sasserra 
+
+|4|SUBVENCIO PROJECTES TÈCNICSgeneralitat<br>|15.000,00 €|
+|---|---|---|
+|4|gestiona<br>|1.000,00 €|
+||SUBVENCIÓ PROGRAMES EDUCATIUS 27/Y/415400<br>|3.713,53 €|
+||SUBVENCIÓ ADOLESCÈNCIA I JOVENTUT 27/Y/412345<br>|2.685,26 €|
+||SUBVENCIÓ POLÍTIQUES NO DISCRIMINACIÓ 27/Y/411667<br>|1.500,00 €|
+|**TOTAL CAPÍT**|**OL 4**<br>|**366.865,24 €**|
+|76105|SUBVENCIO DIPUTACIO 26/X/407806 EQUIP CULTURALS<br>|23.540,00 €|
+|76120|SUBVENCIO DIPUTACIO - 24/X354550 ARRENJAMENT DE CAMINS<br>|24.217,60 €|
+||Pista coberta(PGI + PUOSC +propi)<br>|1.380,83 €|
+||PGI<br>|167.834,93 €|
+||PUOSC<br>|422.173,43 €|
+|**TOTAL CAPÍT**|**OL 7**<br>|**639.146,79 €**|
+||**TOTAL ESTAT D'INGRESSOS**|**1.559.311,52 €**|
+
+
+Plaça de la Vila, 1 – 08455 Vilalba Sasserra – Tel.938410383 – Fax. 938411535 – E-mail:vilalba@vilalbasasserra.cat – Nif. P-0830700-A
+

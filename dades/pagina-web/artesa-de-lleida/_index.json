@@ -1,0 +1,609 @@
+{
+ "municipi": {
+  "ine": "25033",
+  "nom": "Artesa de Lleida",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://artesalleida.ddl.net",
+  "slug_portal": "artesadelleida"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://artesalleida.ddl.net/ofertes-de-treball/constitucio-d2019una-borsa-de-treball-de-personal-oficial-de-2a-i-de-peons-de-la-brigada-municipal-i-convocatoria-del-proces-selectiu-1"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://artesalleida.ddl.net/ajuntament/reglaments-i-normatives"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://artesalleida.ddl.net/tramits/subvencions-associacions-municipi"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+    "url": "https://artesalleida.ddl.net/govern-i-transparencia/relacio-de-contractes-menors-2025"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://artesalleida.ddl.net/bases-reguladores-del-proces-de-seleccio-mitjancant-concurs-de-merits-per-la-constitucio-d2019una-borsa-de-treball-de-personal-oficial-de-2a-de-la-brigada-del-grup-ap-de-l2019ajuntament-d2019artesa-de-lleida-i-convocatoria-del-proces-selectiu"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://artesalleida.ddl.net/govern-i-transparencia/actes-juntes-de-govern/jgl-2023"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://artesalleida.ddl.net/govern-i-transparencia/actes-juntes-de-govern/jgl-2024"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 14,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 14,
+  "documents_text": 14,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 21727,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 169
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a7799",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "20250107_Publicació_Anunci aprovació Calendari Fiscal 2025 (2)",
+   "url": "https://artesalleida.ddl.net/ajuntament/20250107_publicacio_anunci-aprovacio-calendari-fiscal-2025-2.pdf",
+   "data": "2025",
+   "pdf": "https://artesalleida.ddl.net/ajuntament/20250107_publicacio_anunci-aprovacio-calendari-fiscal-2025-2.pdf",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 367,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "056fd6bdec5f931d22488690b9e0fd87d0d155c9e85ced19b173a0458e8945f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a7799.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "detall": "20250107_Publicació_Anunci aprovació Calendari Fiscal 2025 (2)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c0d5a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 1 (IBI)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-1-ibi-2013.pdf/view",
+   "data": "2013",
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-1-ibi-2013.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1637,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "7d0d03632a94472e17b6bd3a95efb21a9b3ecda3d0878de3b391b32dada4d945",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c0d5a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 1 (IBI)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e6cb8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 2 (IAE)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-2-iae-2013.pdf/view",
+   "data": "2013",
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-2-iae-2013.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1628,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "0a9c4fcdafe3b77e05702e8cb09752e2e078e86447c4b6e2e430c0a8de32d5c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e6cb8.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "TX-RASES",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 2 (IAE)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f202c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm 3 (vehicles de tracció mecànica)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-3-vehicles-2013-2018.pdf/view",
+   "data": "2013",
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-3-vehicles-2013-2018.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1639,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "7910758ee7cba4df1720f790caeb7d931c2f9c005337037b7e32108f048556e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f202c9.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal núm 3 (vehicles de tracció mecànica)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--933810",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm 4 (increment de terrenys de naturalesa urbana)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-4-increment-terrenys-naturalesa-urbana.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-4-increment-terrenys-naturalesa-urbana.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1651,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "9373c4de4d97edcd3c51d59ccb93d2a1ff3cf6705de0c01acb4c141e9576ef66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--933810.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança fiscal núm 4 (increment de terrenys de naturalesa urbana)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ef257",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 5, Impost de construccions, instal·lacions i obres.",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-5-impost-construccions.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-5-impost-construccions.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1649,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "bffcc667fb689479eef9885a1bdee83c489f9aad1c2a019ddb02ba714e229386",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ef257.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 5, Impost de construccions, instal·lacions i obres."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d21e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 6, cementiri municipal",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-6-cementiri.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-6-cementiri.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1639,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "d7afb28fa2253bee932aca3d5b63b51914abd9a89caa4809637c82b5945f38e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d21e9.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-CEMENTIRI",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 6, cementiri municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8f8c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 7, (recollida d'escombreries)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-7-escombreries.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-7-escombreries.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1649,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "9a33c40d8a9db35230a7328e34e857c7d81e839c8580c4b49bda199401c1f691",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8f8c4.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 7, (recollida d'escombreries)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47f9e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 8 (clavegueram)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-8-clavegueram.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-8-clavegueram.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1652,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "a842e3e89e56f4653b6c571174c5ff2b59a34308b5f0c12649336de7fedc2d95",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47f9e6.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 8 (clavegueram)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cba75e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 9 (opertura d'establiments)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-9-llicencia-opertura-establiments.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-9-llicencia-opertura-establiments.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1652,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "010c271ad3bc23c28f003f2f2822668f9c07a18a92c79540d65472e654ff2ae4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cba75e.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RASES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 9 (opertura d'establiments)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44b5f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 10 (expedició de documents administratius)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-10-expedicio-documents-administratius.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-10-expedicio-documents-administratius.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1646,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "53862b60ea673ca0539d84fd9ec58e7c42b51abe405c2777f7bb744767fe6c69",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44b5f7.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-DOCUMENTS",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 10 (expedició de documents administratius)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--36f579",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 11 (veu pública)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-11-us-veu-publica.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-11-us-veu-publica.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1635,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "ed68114649cecc875124a57542878be230d0caf1b5d25aa5adeca9d1b0216b3a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--36f579.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RASES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 11 (veu pública)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9666cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm 13 (subministrament d'aigua potable)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-13-distribucio-aigua.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-13-distribucio-aigua.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1643,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "48b26e97406797b1ee7c3364ecbe41e980ed58afd1ef825c523b545696261b8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9666cb.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-AIGUA",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
+    "detall": "Ordenança fiscal núm 13 (subministrament d'aigua potable)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a45248",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25033",
+   "titol": "Ordenança fiscal núm. 14 (piscines municipals)",
+   "url": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-14-piscines.pdf/view",
+   "data": null,
+   "pdf": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1/ordenanca-fiscal-14-piscines.pdf/view",
+   "dins_de": "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1640,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "0567ad8a891f5a5be5739bba68c8870025cc3b2939edeab1ca85817690ca62b6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a45248.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RASES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 14 (piscines municipals)"
+   }
+  }
+ ],
+ "pendents": 230,
+ "en_curs": true
+}
