@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 271,
-  "amb_text": 58,
+  "total": 277,
+  "amb_text": 64,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 213,
-  "pagines": 69,
+  "pagines": 77,
   "ocr": 0,
-  "pendents": 6
+  "pendents": 0
  },
- "pendents": 6,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-1ed38b",
@@ -5102,6 +5102,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/57494"
   },
   {
+   "id": "PR-2003-cf512e",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial de modificació de crèdit — 1/03 (BOPG 193)",
+   "data": "2003-10-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/10/20031009/BOPG_20031009_039_039.pdf&94bc8023dc376a2e03d481471c05fadd936a700f8b7faf916a9e747a2ebed174",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_10_20031009_BOPG_20031009_039_039.pdf",
+   "fitxer": "documents/PR-2003-cf512e.md",
+   "pagines": 1,
+   "paraules": 730,
+   "sha256": "3615560fa35dcad5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/57494"
+  },
+  {
    "id": "PR-2003-eef5f7",
    "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial de modificació de crèdit — 1/03 (BOPG 193)",
    "data": "2003-10-09",
@@ -5119,6 +5138,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2003-e2489a",
+   "titol": "Pressupost i plantilla per a l'any 2002",
+   "data": "2003-08-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/08/20030822/BOPG_20030822_002_003.pdf&2e992068c172ba32da3073be8f0d5d7f3dba757eb9ba48bb6bd7550e17afb631",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_08_20030822_BOPG_20030822_002_003.pdf",
+   "fitxer": "documents/PR-2003-e2489a.md",
+   "pagines": 2,
+   "paraules": 1474,
+   "sha256": "3fbdc62cfb5e8380",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75105"
   },
   {
    "id": "PR-2003-672840",
@@ -5140,6 +5178,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2003-b4f0fb",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 1/02 (BOPG 25)",
+   "data": "2003-02-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/02/20030206/BOPG_20030206_033_033.pdf&49d1e20a6d7c07896595aaf6f3aebe8bb24349b1911f026edd02677e9bd47094",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_02_20030206_BOPG_20030206_033_033.pdf",
+   "fitxer": "documents/PR-2003-b4f0fb.md",
+   "pagines": 1,
+   "paraules": 755,
+   "sha256": "e8e28c7d65a1eade",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75105"
+  },
+  {
    "id": "PR-2003-b82e15",
    "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 1/02 (BOPG 25)",
    "data": "2003-02-06",
@@ -5159,6 +5216,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2002-e7b829",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPG 248)",
+   "data": "2002-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/12/20021231/BOPG_20021231_209_210.pdf&f212e2427c660b5ee4c9eca819e941ecaf8a08880493289859458ab88ad8cb48",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_12_20021231_BOPG_20021231_209_210.pdf",
+   "fitxer": "documents/PR-2002-e7b829.md",
+   "pagines": 2,
+   "paraules": 1768,
+   "sha256": "c91a30e1ff410faf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/57494"
+  },
+  {
    "id": "PR-2002-a80435",
    "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPG 248)",
    "data": "2002-12-31",
@@ -5176,6 +5252,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2002-1fa823",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 1/02 (BOPG 248)",
+   "data": "2002-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/12/20021231/BOPG_20021231_209_209.pdf&68211d763ee944ef30325817b602ed20b7d2b883e6a9e132fa936a44fe59b335",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_12_20021231_BOPG_20021231_209_209.pdf",
+   "fitxer": "documents/PR-2002-1fa823.md",
+   "pagines": 1,
+   "paraules": 743,
+   "sha256": "3663f36318f85d6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75105"
+  },
+  {
+   "id": "PR-2002-43724d",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva (BOPG 33)",
+   "data": "2002-02-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/02/20020215/BOPG_20020215_021_021.pdf&0f1c5d23343fc5f8b6195d5f4b5545de703fa5a3a0ee9e139a05f42a7540de0a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2002_02_20020215_BOPG_20020215_021_021.pdf",
+   "fitxer": "documents/PR-2002-43724d.md",
+   "pagines": 1,
+   "paraules": 556,
+   "sha256": "09d1f629baf4e956",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/75105"
   }
  ]
 }

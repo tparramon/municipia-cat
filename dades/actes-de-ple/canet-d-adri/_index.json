@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 140,
-  "amb_text": 135,
+  "total": 141,
+  "amb_text": 136,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 1,
-  "pagines": 1652,
+  "pagines": 1695,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-eb5c51",
@@ -2685,6 +2685,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-2a389a",
+   "titol": "Acta del Ple ordinària del 28 de setembre de 2010",
+   "data": "2010-09-28",
+   "url": "https://media.seu-e.cat/acteca/1704050006/2010/5fe9585e-cfd5-4be8-a68d-1973ff5c2232/ACTA%2028092010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704050006/2010/5fe9585e-cfd5-4be8-a68d-1973ff5c2232/ACTA%2028092010.pdf",
+   "fitxer": "documents/AP-2010-2a389a.md",
+   "pagines": 43,
+   "paraules": 19001,
+   "sha256": "07a08b486ee3a695",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 43,
    "motor": "3",
    "fitxa": null
   }
