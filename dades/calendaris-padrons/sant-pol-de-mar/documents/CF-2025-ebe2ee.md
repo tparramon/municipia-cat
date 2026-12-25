@@ -1,0 +1,45 @@
+---
+id: "CF-2025-ebe2ee"
+tipus: "calendaris-padrons"
+municipi: "08235"
+titol: "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per l'estacionament a l'aparcament soterrat municipal situat a la plaça del Tint, juliol (BOPB 0)"
+data: "2025-07-07"
+font:
+  url: "http://bop.diba.cat/anunci/3791150"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3791150"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "af8168d7ae2942df"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/18744053"
+---
+
+<!-- pàgina 1 -->
+
+P-0823500-D 
+
+# **<u>ANUNCI NÚM. 74/2025</u>** 
+
+**L’ajuntament de Sant Pol de Mar sobre l’aprovació del padró de la taxa per l’estacionament a l’aparcament soterrat municipal situat a la Plaça del Tint juliol 2025.** 
+
+**Per Decret d’Alcaldia núm. 2025/390 de data 3 de juliol de 2025 s’ha resolt:** 
+
+**“PRIMER:** Aprovar el padró corresponent a la quota del mes de juliol de 2025 de la taxa d’estacionament vehicles amb un total de 30 rebuts que fan referència als abonaments mensuals de juliol de 2025. Essent la suma total de les liquidacions de les taxes relatives a l’estacionament soterrat de 2.285,00 €. 
+
+**SEGON:** El termini de pagament en període voluntari quedarà comprés entre els dies 22 d’agost de 2025 i 24 d’octubre de 2025 (càrrec en compte per a les domiciliacions bancàries el dia 1 de setembre de 2025). 
+
+**TERCER:** Sotmetre-ho a informació pública de les persones interessades per un termini de 20 dies naturals, a comptar de la seva publicació en el BOPB. 
+
+**QUART:** Notificar la present resolució a l’Organisme de Gestió Tributària. 
+
+La qual cosa es fa pública per a general coneixement. 
+
+L’alcalde, 
+
+Albert Zanca i Brossa 
+
+Sant Pol de Mar, 3 de juliol de 2025 
+
+Plaça de la vila, 1 - 08395 Sant Pol de Mar - Tel. 93 760 04 51 - Fax 93 760 13 52 - www.santpol.cat

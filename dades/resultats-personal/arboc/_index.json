@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 29,
-  "amb_text": 24,
+  "total": 30,
+  "amb_text": 25,
   "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 100,
+  "pagines": 113,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-8a576d",
@@ -578,6 +578,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17255557"
+  },
+  {
+   "id": "RP-2023-e90427",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2023-12-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231219&anyp=2023&num=11086&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231219&anyp=2023&num=11086&v=i",
+   "fitxer": "documents/RP-2023-e90427.md",
+   "pagines": 13,
+   "paraules": 5923,
+   "sha256": "986b4bdcdae065e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16568299"
   }
  ]
 }

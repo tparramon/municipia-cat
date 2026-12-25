@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 29,
-  "amb_text": 28,
+  "total": 30,
+  "amb_text": 29,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 109,
+  "pagines": 113,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-0e61e5",
@@ -576,6 +576,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13912775"
+  },
+  {
+   "id": "RP-2022-f655eb",
+   "titol": "1 plaça de Peó de brigada de neteja — Oferta pública (DOGC 8675)",
+   "data": "2022-05-25",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928900&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=928900&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-f655eb.md",
+   "pagines": 4,
+   "paraules": 1335,
+   "sha256": "9ff38afd48eb56fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13912775"
   }
