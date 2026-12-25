@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 46,
-  "amb_text": 27,
+  "total": 48,
+  "amb_text": 28,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 5,
   "errors": 14,
-  "pagines": 136,
+  "pagines": 145,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-375301",
@@ -899,6 +899,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8641458"
+  },
+  {
+   "id": "RP-2019-6baf4c",
+   "titol": "4 places de Vigilant de piscina per a l'estiu del 2019 (PFO) — Convocatòria (BOPB 0)",
+   "data": "2019-03-18",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019004639.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019004639.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 30,
+   "sha256": "fa77e805b954d383",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8641458"
+  },
+  {
+   "id": "RP-2019-cf3132",
+   "titol": "4 places de Vigilant de piscina per a l'estiu del 2019 (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "data": "2019-03-18",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=196395&idens=814450006",
+   "pdf": "https://tauler.seu-e.cat/api/documents/06ab4639-c475-4a42-9071-33f871c0062d/info?ens=814450006",
+   "fitxer": "documents/RP-2019-cf3132.md",
+   "pagines": 8,
+   "paraules": 3844,
+   "sha256": "3995638f0d0016c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8641458"
   }
