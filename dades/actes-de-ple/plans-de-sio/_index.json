@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/elsplansdesio/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 80,
-  "amb_text": 80,
+  "total": 81,
+  "amb_text": 81,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2024-a7b27e",
@@ -1539,6 +1539,25 @@
    "pagines": null,
    "paraules": 234,
    "sha256": "272219abc7c90861",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-2a25aa",
+   "titol": "Acta del Ple ordinària del 15 de octubre de 2010",
+   "data": "2010-10-15",
+   "url": "https://media.seu-e.cat/acteca/2591180001/2010/a544f53e-fbfb-478b-9048-f02a7df4bf88/15-10-2010.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2591180001/2010/a544f53e-fbfb-478b-9048-f02a7df4bf88/15-10-2010.doc",
+   "fitxer": "documents/AP-2010-2a25aa.md",
+   "pagines": null,
+   "paraules": 10326,
+   "sha256": "b3a0111b41eac560",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",
