@@ -10,44 +10,180 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "url": "https://www.flix.cat/ajuntament/informacio/convocatories-de-seleccio-de-personal/"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
     "url": "https://www.flix.cat/ajuntament/informacio/ajuts-i-subvencions/"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "https://www.flix.cat/ajuntament/informacio/ordenances/"
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/"
    },
    {
     "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "https://www.flix.cat/ajuntament/informacio/perfil-del-contractant/"
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.flix.cat/ple-municipal/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-de-dos-peons-nes/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-tecnic-a-deducacio-ambiental-2/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-tecnic-a-deducacio-ambiental/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-tecnic-a-dinamitzador-a/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-vetllador-a/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/concurs-oposicio-per-la-contractacio-dun-monitor-a-de-menjador-escolar/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.flix.cat/convocatoria-de-les-subvencions-a-les-finques-rustiques-del-terme-de-flix-afectades-per-lincendi-forestal-del-26-de-juny-2019-2/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-peo-na-i-un-a-vetllador-a-2/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-peo-na-i-un-a-vetllador-a/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-peo-na/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-a-professor-a-de-percussio-i-formacio-per-a-lescola-municipal-de-musica/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-tecnic-de-subvencions/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-la-contractacio-temporal-de-dos-peons-es-dono/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-la-contractacio-temporal-dun-tecnic-deducacio-ambiental/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.flix.cat/convocatoria-de-subvencions-a-les-finques-rustiques-del-terme-de-flix-afectades-per-lincendi-forestal-del-26-de-juny-de-2019-2/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.flix.cat/subvencions-per-a-entitats-esportives-2019/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "http://www.flix.cat/contractacio-per-maxima-urgencia-dun-tecnic-superior-per-a-larea-dintervencio-tresoreria/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-de-quatre-jove-tutelats-des-o-extutelats-des/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.flix.cat/contractacio-temporal-mitjancant-concurs-de-merits-de-dos-peons-per-a-la-brigada-municipal/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+    "url": "https://www.flix.cat/plans-i-programes-destacats-sobre-les-politiques-publiques/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+    "url": "https://www.flix.cat/procediment-de-seleccio-per-a-contractar-dos-places-de-personal-de-consergeria-per-la-temporada-de-piscines-2021/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+    "url": "https://www.flix.cat/procediment-de-seleccio-per-a-contractar-dos-places-de-taquiller-a-per-la-temporada-de-piscines-2020/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "http://www.flix.cat/bases-i-convocatoria-per-la-contractacio-temporal-mitjancant-concurs-oposicio-lliure-dun-professor-de-llenguatge-musical-i-piano-i-formacio-de-la-corresponent-borsa-de-treball-per-l/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "http://www.flix.cat/contractacio-de-dos-places-de-taquillera-de-la-piscina-municipal-per-la-temporada-2018/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "http://www.flix.cat/contractacio-duna-placa-de-monitor-de-natacio-de-la-piscina-municipal-per-la-temporada-2018/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.flix.cat/consulta-publica-reglament-dabastament-daigua-en-baixa-de-flix/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.flix.cat/convocatoria-de-les-subvencions-a-les-finques-rustiques-del-terme-de-flix-afectades-per-lincendi-forestal-del-26-de-juny-2019/"
+   },
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://www.flix.cat/inventari-de-patrimoni/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+    "url": "https://www.flix.cat/procediment-de-seleccio-per-a-contractar-una-placa-de-monitor-a-de-natacio-de-la-piscina-municipal-per-a-la-temporada-2021/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+    "url": "https://www.flix.cat/procediment-de-seleccio-per-a-contractar-una-placa-de-monitor-a-de-natacio-de-la-piscina-municipal-per-a-la-temportada-2019/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.flix.cat/ajuntament/informacio/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+    "url": "https://www.flix.cat/?page_id=22690&amp;preview=true"
    }
   ]
  },
- "revisat": "2026-12-15",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 12,
+  "total": 32,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 12,
-  "documents_text": 7,
+  "documents": 32,
+  "documents_text": 27,
   "sense_text": 0,
   "errors": 5,
-  "paraules": 8029,
+  "paraules": 66239,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 21
+  "pagines_pdf": 190
  },
  "documents": [
   {
@@ -270,6 +406,408 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a77dcb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--799ec1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 01-19. Ple sessió extraordinària i urgent de 8 de gener",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_01_19_ple_extraordinari_i_urgent_08_01.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_01_19_ple_extraordinari_i_urgent_08_01.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1143,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8f19fb34c763e21e7e841218e286686f0c5bb699f5c936ffb6d455d4648f30c4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--799ec1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e4d40c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 03-19. Ple de 28 de març",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_03_19_ple_28_03.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_03_19_ple_28_03.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5494,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "efab1fae67416e94faafc532bfd693f980eca36b9e47b68b546d84dd6aae41b4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e4d40c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--99c20c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 04-19. Ple sessió extraordinària de 3 d’abril",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_04_19_ple_extraordinari_03_04.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_04_19_ple_extraordinari_03_04.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2183,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "4719a314835d1c021348b968a3a71bdead465253ad7afba085dabe91813f7f18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--99c20c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c8388",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 05-19. Ple sessió extraordinària de 10 d’abril",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_05_19_ple_extraordinari_10_04.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_05_19_ple_extraordinari_10_04.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 724,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "399b7b4cb586bdb0694661afa5b07b09a550eaa3ede41c64177a379429ae296c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c8388.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--815054",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 02-19. Ple de 31 de gener",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_02_19_ple_31_01.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_02_19_ple_31_01.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2681,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "0c1ccb673b50ed5fc35ba382cd372f4aec9fbc3c053f180312b30f8cc8e71857",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--815054.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc39cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 06-19. Ple sessió extraordinària de 16 d’abril",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_06_19_ple_extraordinari_16_04.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_06_19_ple_extraordinari_16_04.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1261,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a211cb507fee4475a479c9f9d00eaba54ca320041c725aff1bf09e9bf88c976d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc39cc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--007d0d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 08-19. Ple sessió extraordinària de 5 de juny",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_08_19_ple_extraordinari_05_06.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_08_19_ple_extraordinari_05_06.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 686,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c85c0603d976cf4cfe77d0d78459892a8725f929468d21a5f4e233c833ebfb14",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--007d0d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--46fd6d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 07-19. Ple sessió extraordinària de 30 d’abril",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_07_19_ple_extraordinari_30_04.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_07_19_ple_extraordinari_30_04.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 667,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "30f62f5ab47f6724752e6f76d3ba3473fd77e47b30933bb7c42fd618078d7468",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--46fd6d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ada4e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 01-18. Ple de 30 de gener",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_01_18_ple_30_01-1.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_01_18_ple_30_01-1.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1415,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1a85a5ad39e30527b3af423889d2fa5adc5e00a0e257315d94678910d0559696",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ada4e7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--61cf80",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 09-19. Ple sessió extraordinària de 11 de juny",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_09_19_ple_extraordinari_11_06.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_09_19_ple_extraordinari_11_06.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4453,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "4cab3205565b20db4ce3df9fc92596f599e0d79515fb5039667b094f652e31b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--61cf80.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27b7fc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 02-18. Ple sessió extraordinària i urgent de 4 de febrer",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_02_18_ple_extraordinari_i_urgent_04_02.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_02_18_ple_extraordinari_i_urgent_04_02.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3775,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "338c3e2799895cbe7915aee8966b8400f64790b97c55a22f9b424e6527b6b142",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27b7fc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c2abf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 03-18. Ple de 28 de febrer",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_03_18_ple_28_02.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_03_18_ple_28_02.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3476,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "c10692bd7ad17b7c18503c60caaca2ba30221ba228887c255c9aa51348b397aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c2abf.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f7e9da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 04-18. Ple de 28 de març",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_04_18_ple_28_03.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_04_18_ple_28_03.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3023,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "c576c555ee89a6f5c94f2766107fdce31d076485510166b7ea997bebb2564a7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f7e9da.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9bb298",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 05-18. Ple extraordinari de 10 d’abril",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_05_18_ple_extraordinari_10_04.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_05_18_ple_extraordinari_10_04.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1732,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "08d700a02af350a69ce9db83eb0f891c8e12ac86d75c678fdbde638ac57ed085",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9bb298.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7f1217",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 06-18. Ple extraordinari i urgent de 8 de maig",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_06_ple_extraordinari_i_urgent_08_05.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_06_ple_extraordinari_i_urgent_08_05.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2011,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c181357db5ffc4e854624910059ce91c0196f70d2535dcdff17f1c8da599599c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7f1217.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--85fc80",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 07-18. Ple extraordinari de 31 de maig",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_07_ple_extraordinari_31_05.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_07_ple_extraordinari_31_05.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5918,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "88ae930ae9d2f2c33e5b7f8bc87249d7e066bb0786b81b290083209522bf7075",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--85fc80.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--653b6c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 08-18. Ple de 27 de juny",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_08_ple_27_06.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_08_ple_27_06.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6204,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "3b4e41e8ff0c895cd9d5618b801ecab8d9138c18598ce25adf22fd689f178123",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--653b6c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--73ff6a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 10-18. Ple de 28 de setembre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_10_18_ple_28_09.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_10_18_ple_28_09.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3260,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "5665a63868c72c56e4ac265d9433dc2a93389ef1d2de6254218918ba33b05e1a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--73ff6a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--df13f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 11-18. Ple extraordinari de 21 d’octubre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_11_18_ple_extraordinari_21_18.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_11_18_ple_extraordinari_21_18.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2206,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c82237c6613f651fd4e27dbff09a345d19fb405a267db693e784bc04d24dd751",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--df13f8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2cc1ef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 12-18. Ple de 28 de novembre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_12_18_ple_28_11.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_12_18_ple_28_11.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5898,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "68aaa1388de957f627d80a751ef74d3ea771eb22c72f6245b3ff57ca39194f1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2cc1ef.md"
   }
- ]
+ ],
+ "pendents": 972,
+ "en_curs": true
 }

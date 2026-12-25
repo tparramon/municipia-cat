@@ -69,21 +69,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 187,
+  "total": 200,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 187,
-  "documents_text": 135,
+  "documents": 200,
+  "documents_text": 148,
   "sense_text": 51,
   "errors": 0,
-  "paraules": 1366816,
+  "paraules": 1562322,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3977
+  "pagines_pdf": 4174
  },
  "documents": [
   {
@@ -3959,8 +3959,636 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b13984.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--210bd5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25189",
+   "titol": "Quadre 2",
+   "url": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/quadre-2.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/quadre-2.pdf",
+   "dins_de": "https://www.rossello.cat/seu-electronica/gestio-urbanistica/pla-parcial-urbanistic-sud-1/projecte-constructiu-d2019urbanitzacio-sud-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 40955,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "8b02dd756f4441583528350ced2ecc9d0c932dabe961514d4adef342d2528f4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--210bd5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f502f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25189",
+   "titol": "Resum import",
+   "url": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/resum-import.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/resum-import.pdf",
+   "dins_de": "https://www.rossello.cat/seu-electronica/gestio-urbanistica/pla-parcial-urbanistic-sud-1/projecte-constructiu-d2019urbanitzacio-sud-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1909,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "65a438f3a70b790c91d98668b2c3e181a30dd7a4f3d22477ae5c771dc890fdc0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f502f3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9fa7c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25189",
+   "titol": "Justif",
+   "url": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/justif.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/justif.pdf",
+   "dins_de": "https://www.rossello.cat/seu-electronica/gestio-urbanistica/pla-parcial-urbanistic-sud-1/projecte-constructiu-d2019urbanitzacio-sud-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 91918,
+   "pagines": 103,
+   "extraccio": "text-natiu",
+   "sha256": "4268b4d8a56a2b03bd65ce15f4b4449ad84a01e603810f4d18284340a21769e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9fa7c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ee126",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25189",
+   "titol": "Resum percentatges",
+   "url": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/resum-percentatges.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/resum-percentatges.pdf",
+   "dins_de": "https://www.rossello.cat/seu-electronica/gestio-urbanistica/pla-parcial-urbanistic-sud-1/projecte-constructiu-d2019urbanitzacio-sud-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1762,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "30e1928cd2d54ca5df1223d11b107e39a5c656d7b38e34bbfcceac63b98d116b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ee126.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eaa39a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25189",
+   "titol": "Ultful",
+   "url": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/ultful.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/ultful.pdf",
+   "dins_de": "https://www.rossello.cat/seu-electronica/gestio-urbanistica/pla-parcial-urbanistic-sud-1/projecte-constructiu-d2019urbanitzacio-sud-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 135,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0921a0af393125e0881b3785e646e22d3230764a12d6a384eb3b57217ca835c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eaa39a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--12db3f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25189",
+   "titol": "1251p0r0 pe 001",
+   "url": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/1251p0r0-pe-001.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/urbanisme/projecte-sud1/1251p0r0-pe-001.pdf",
+   "dins_de": "https://www.rossello.cat/seu-electronica/gestio-urbanistica/pla-parcial-urbanistic-sud-1/projecte-constructiu-d2019urbanitzacio-sud-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 315,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b77d1dbb4b9b1eb1a83f86c7b4678dfec3762e0cdaa05796cc380eb653ee7220",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--12db3f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--839c01",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop154",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2000-bop154.pdf",
+   "data": "2000",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2000-bop154.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9261,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "3f358a05eb8a7af98dfdfdb426e59000034ee5477ed671b1a63ea31be8830332",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--839c01.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "detall": "Bop154"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f77137",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop152",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2001-bop152.pdf",
+   "data": "2001",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2001-bop152.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8019,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "389540caefba73a5298b159f4390eca65bdfb5b9b81045a736ce0447641a5845",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f77137.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-ACTIVITATS": [
+      "7",
+      "22"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "20",
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "Bop152"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2d159",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop038",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2003-bop038.pdf",
+   "data": "2003",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2003-bop038.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10896,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "18fa7d72d1be312eed0d7f07b5dc783ae622b6bc2918755dea591110125e9951",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2d159.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "20",
+      "21"
+     ]
+    },
+    "detall": "Bop038"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ce9e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop157",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2002-bop157.pdf",
+   "data": "2002",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2002-bop157.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14217,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "89e3f7523ff702098963ba759dcbd90c325bc56deb229cb1d2ceec3ba9d82b2e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ce9e6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "23"
+     ],
+     "CE": [
+      "16"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "20",
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "Bop157"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e213f0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop157",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2003-bop157.pdf",
+   "data": "2003",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2003-bop157.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4176,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "41ad4317b1b31cb69f9abcaac07106508c0bce89af38e4faf744c834bbd5ab39",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e213f0.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "Bop157"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5cf67",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop179",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2005-bop179.pdf",
+   "data": "2005",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2005-bop179.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6681,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e12170a397855e81336760b71b56b1d8460fe63ec5b3168a3edf1f5cecf9d9b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5cf67.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "23"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "28"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop179"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--942427",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop183",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2008-bop183.pdf",
+   "data": "2008",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2008-bop183.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5262,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "74a0099ed19b4df4b8514bf53913fffbeddc774c0d3ffb16fac29befe9173450",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--942427.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "23"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop183"
+   }
   }
  ],
- "pendents": 203,
- "en_curs": true
+ "pendents": 190
 }
