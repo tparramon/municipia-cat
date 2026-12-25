@@ -1,0 +1,123 @@
+{
+ "municipi": {
+  "ine": "25058",
+  "nom": "Borges Blanques",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "http://www.lesborgesblanques.cat",
+  "slug_portal": "lesborgesblanques"
+ },
+ "font": {
+  "plataforma": "espublico",
+  "tipus": "pagina-sede",
+  "nodes": [
+   {
+    "url": "https://lesborgesblanques.eadministracio.cat/transparency/80078df0-ea3a-4ed4-adde-c4769e96612d/",
+    "cami": "4. AJUDES"
+   },
+   {
+    "url": "https://lesborgesblanques.eadministracio.cat/transparency/4c7c40f2-52b3-4c14-a7f3-1cdcad7e670a/",
+    "cami": "2. NORMATIVA / 2.3. ALTRES DISPOSICIONS"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 4,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 37627,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 128
+ },
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dda945",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25058",
+   "titol": "Anunci_aprov_inicial_1449.2026_complert",
+   "url": "https://lesborgesblanques.eadministracio.cat/preview-document/5d2fb62e-8b81-4fb7-bc05-b71d852e6c0c",
+   "data": null,
+   "dins_de": "https://lesborgesblanques.eadministracio.cat/transparency/80078df0-ea3a-4ed4-adde-c4769e96612d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3122,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "da2c9958f960f8d3cf436ac2ec60b66139772305ed807711811d171aa1e06ce4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dda945.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08a872",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25058",
+   "titol": "9_Anunci_aprov_inicial_1346.2026_complert",
+   "url": "https://lesborgesblanques.eadministracio.cat/preview-document/c073ca3a-3491-4eae-9d2c-07e5f0f93ac3",
+   "data": null,
+   "dins_de": "https://lesborgesblanques.eadministracio.cat/transparency/4c7c40f2-52b3-4c14-a7f3-1cdcad7e670a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5263,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "f828b0aa56ec863139c98ecaa560275993978f428a29f7727e37e8e0d6e950d6",
+   "format": "pdf",
+   "avisos": "2 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08a872.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7a628",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25058",
+   "titol": "20260921_Uns altres_Pla municipal d&#039;impuls al català - BORGES BLANQUES (1) (3)",
+   "url": "https://lesborgesblanques.eadministracio.cat/preview-document/cdf9147e-9333-492d-9e33-81f0b9f29400",
+   "data": null,
+   "dins_de": "https://lesborgesblanques.eadministracio.cat/transparency/4c7c40f2-52b3-4c14-a7f3-1cdcad7e670a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3900,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "7f292ecbf78863ba3fdb95771ed502490ec87f0336b7222fb688f98d43fa54da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7a628.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0ecaac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25058",
+   "titol": "Anunci_aprov_inicial_complert",
+   "url": "https://lesborgesblanques.eadministracio.cat/preview-document/46a2ba74-5c53-450f-bede-cd7c0fb508cb",
+   "data": null,
+   "dins_de": "https://lesborgesblanques.eadministracio.cat/transparency/4c7c40f2-52b3-4c14-a7f3-1cdcad7e670a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 25342,
+   "pagines": 82,
+   "extraccio": "text-natiu",
+   "sha256": "1c06778824fd09d4b924ca80a7b7dd1ee172d6aa0d28b5cec1951bd9236e040a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0ecaac.md"
+  }
+ ],
+ "pendents": 0
+}

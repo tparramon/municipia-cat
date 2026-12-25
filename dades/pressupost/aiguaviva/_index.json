@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 241,
+  "total": 251,
   "amb_text": 38,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 203,
+  "errors": 213,
   "pagines": 46,
   "ocr": 0,
-  "pendents": 36
+  "pendents": 26
  },
- "pendents": 36,
+ "pendents": 26,
  "documents": [
   {
    "id": "PR-2026-1ed38b",
@@ -3962,6 +3962,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2008-002866",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPG 88)",
+   "data": "2008-05-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080507/BOPG_20080507_007_007.pdf&b4d619eb22171df2e3cc811f9a4baa45c9d18ad46f538d1c3014656ec285d79d",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080507/BOPG_20080507_007_007.pdf&b4d619eb22171df2e3cc811f9a4baa45c9d18ad46f538d1c3014656ec285d79d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080507/BOPG_20080507_007_007.pdf&b4d619eb2",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2008-b2deac",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPG 88)",
    "data": "2008-05-07",
@@ -3979,6 +3998,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/300015"
+  },
+  {
+   "id": "PR-2008-acd52d",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPG 62)",
+   "data": "2008-03-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080331/BOPG_20080331_015_015.pdf&2a31fbf37c817ccdab34a3ee6163308cc706aa0888c7a061b94414a7cfb34300",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080331/BOPG_20080331_015_015.pdf&2a31fbf37c817ccdab34a3ee6163308cc706aa0888c7a061b94414a7cfb34300 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080331/BOPG_20080331_015_015.pdf&2a31fbf37",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2008-71bd94",
@@ -4000,6 +4038,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300015"
   },
   {
+   "id": "PR-2008-676e10",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva de modificació pressupostària — 1/07 (BOPG 14)",
+   "data": "2008-01-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/01/20080121/BOPG_20080121_083_084.pdf&220f2f481cf31d3638df5fc34562ddd7861de75936d5e583f1da2f5c735c2696",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/01/20080121/BOPG_20080121_083_084.pdf&220f2f481cf31d3638df5fc34562ddd7861de75936d5e583f1da2f5c735c2696 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/01/20080121/BOPG_20080121_083_084.pdf&220f2f481",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2008-73b40c",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva de modificació pressupostària — 1/07 (BOPG 14)",
    "data": "2008-01-21",
@@ -4019,6 +4076,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/253212"
   },
   {
+   "id": "PR-2007-e798ca",
+   "titol": "Pressupost i plantilla per a l'any 2006",
+   "data": "2007-12-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071213/BOPG_20071213_007_007.pdf&d6797c0b220d6368f085f1e8230f377d8098245e74a013fd33d89c926ffc19ff",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071213/BOPG_20071213_007_007.pdf&d6797c0b220d6368f085f1e8230f377d8098245e74a013fd33d89c926ffc19ff (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071213/BOPG_20071213_007_007.pdf&d6797c0b2",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2007-c132ce",
    "titol": "Pressupost i plantilla per a l'any 2006",
    "data": "2007-12-13",
@@ -4036,6 +4112,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/210384"
+  },
+  {
+   "id": "PR-2007-f2aac2",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 1/07 (BOPG 238)",
+   "data": "2007-12-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071210/BOPG_20071210_009_009.pdf&bb4764197656c84b26cef4c37b08e1947ac00488f006345085bfc0d6f58600e4",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071210/BOPG_20071210_009_009.pdf&bb4764197656c84b26cef4c37b08e1947ac00488f006345085bfc0d6f58600e4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/12/20071210/BOPG_20071210_009_009.pdf&bb4764197",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2007-4de9f8",
@@ -4076,6 +4171,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/253212"
   },
   {
+   "id": "PR-2007-1714a8",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de relació de llocs de treball (BOPG 195)",
+   "data": "2007-10-04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071004/BOPG_20071004_021_021.pdf&5f4e5fb6a9b0c5ccb37f34cbccf7e49cb9df7551d8b3e1c3d069a46c56b49ea1",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071004/BOPG_20071004_021_021.pdf&5f4e5fb6a9b0c5ccb37f34cbccf7e49cb9df7551d8b3e1c3d069a46c56b49ea1 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071004/BOPG_20071004_021_021.pdf&5f4e5fb6a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2007-c72271",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPG 107)",
    "data": "2007-05-30",
@@ -4093,6 +4207,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/253212"
+  },
+  {
+   "id": "PR-2007-c9a683",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPG 107)",
+   "data": "2007-05-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070530/BOPG_20070530_039_040.pdf&2f304070608347aa01696c51f66329d65915e7b50fa906fcdd55e9ba8c49dd38",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070530/BOPG_20070530_039_040.pdf&2f304070608347aa01696c51f66329d65915e7b50fa906fcdd55e9ba8c49dd38 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070530/BOPG_20070530_039_040.pdf&2f3040706",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2007-0abffb",
@@ -4114,6 +4247,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/253212"
   },
   {
+   "id": "PR-2007-c20d65",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPG 74)",
+   "data": "2007-04-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070413/BOPG_20070413_009_009.pdf&bf99b599bc2612529814b3111a6d6a76e2a27740f56abb412d3dac9de780a9af",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070413/BOPG_20070413_009_009.pdf&bf99b599bc2612529814b3111a6d6a76e2a27740f56abb412d3dac9de780a9af (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070413/BOPG_20070413_009_009.pdf&bf99b599b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2007-c47091",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de suplement de crèdit — 2/06 (BOPG 49)",
    "data": "2007-03-09",
@@ -4133,6 +4285,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/210384"
   },
   {
+   "id": "PR-2007-80ff90",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de suplement de crèdit — 2/06 (BOPG 49)",
+   "data": "2007-03-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/03/20070309/BOPG_20070309_019_019.pdf&41900843a570d8cda73eda3812600a989f1ccb532cd0134f75ac7bb25862db6a",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/03/20070309/BOPG_20070309_019_019.pdf&41900843a570d8cda73eda3812600a989f1ccb532cd0134f75ac7bb25862db6a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/03/20070309/BOPG_20070309_019_019.pdf&41900843a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2007-0fb484",
    "titol": "Pressupost i plantilla per a l'any 2006 — Correcció d'errades — 2/06 (BOPG 25)",
    "data": "2007-02-05",
@@ -4150,6 +4321,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/210384"
+  },
+  {
+   "id": "PR-2007-bcdd4a",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Correcció d'errades — 2/06 (BOPG 25)",
+   "data": "2007-02-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070205/BOPG_20070205_043_043.pdf&b945bf1c1369f86dccc9d7d34346c5dbb47980f76733ba14d5b3ba296a177a71",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070205/BOPG_20070205_043_043.pdf&b945bf1c1369f86dccc9d7d34346c5dbb47980f76733ba14d5b3ba296a177a71 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070205/BOPG_20070205_043_043.pdf&b945bf1c1",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2007-8e1afa",

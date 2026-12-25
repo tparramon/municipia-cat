@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 26,
+  "total": 27,
   "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 9,
+  "errors": 10,
   "pagines": 34,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-438206",
@@ -516,6 +516,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/91/20199103551.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/91/20199103551.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2019-a7468d",
+   "titol": "1 plaça d'Operari de suport a actes culturals i festius del municipi (Brigada Jove 2019) — Bases específiques. Convocatòria (TA 0)",
+   "data": "2019-05-09",
+   "url": "http://www.llambilles.cat/media/sites/147/BASES-REGULADORES-BRIGADA-JOVE-2019.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.llambilles.cat/media/sites/147/BASES-REGULADORES-BRIGADA-JOVE-2019.pdf (http://www.llambilles.cat/media/sites/147/BASES-REGULADORES-BRIGADA-JOVE-2019.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
