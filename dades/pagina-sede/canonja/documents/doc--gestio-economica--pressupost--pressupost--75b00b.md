@@ -1,0 +1,105 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--75b00b"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43907"
+titol: "Indicadors financers, patrimonials i pressupostaris"
+url: "https://lacanonja.eadministracio.cat/preview-document/f30d6626-d045-4458-8f66-6724267c458e"
+pdf: "https://lacanonja.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiESuhwIAclClKlYWieue-cPBQcFyVRYTknrj--CYYvEXJHC5MuC6_wUlEYeoCigV2xBcahb6P1Bdm4H3A-xDMzqqScmJGyX1F0VYkd4z9SOYH9Z0Zl_DuW5XK6KzGcn24LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pagines: 2
+paraules: 476
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Data obtenció 21/04/2022 Pàg. 1 
+
+# **INDICADORS FINANCERS, PATRIMONIALS I PRESSUPOSTARIS.** 
+
+# 1. INDICADORS FINANCERS I PATRIMONIALS 
+
+## A) LIQUIDITAT IMMEDIATA 
+
+|TAT IMMEDIATA||EXERCICI|2021|
+|---|---|---|---|
+|**FONS LÍQUIDS (1)**|**PASSIU CORRENT (2)**|**LIQUIDITAT IMMEDIATA (1/2)**||
+|22.572.593,32|1.577.939,69|14,31||
+
+
+## B) LIQUIDITAT A CURT TERMINI 
+
+|**DRETS PENDENTS DE COBRAMENT (2)**|**FONS LÍQUIDS (1)**|**PASSIU CORRENT (3)**|**LIQUIDITAT A CURT TERMINI ((1+2**|
+|---|---|---|---|
+|1.386.004,44|22.572.593,32|1.577.939,69|15,18|
+
+
+## C) LIQUIDITAT GENERAL 
+
+
+|**ACTIU CORRENT (1)**|**PASSIU CORRENT (2)**|**LIQUIDITAT GENERAL (1/2)**|
+|---|---|---|
+|23.065.494,38|1.577.939,69|14,62|
+
+
+## D) ENDEUTAMENT PER HABITANT 
+
+|**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**NOMBRE D´HABITANTS (3)**|**ENDEUTAMENT PER HABITANT**<br>**((1+2)/3)**|
+|---|---|---|---|
+|1.577.939,69|767.094,30|5933|395,25|
+|NDEUTAMENT<br>**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**PATRIMONI NET (3)**|**ENDEUTAMENT ((1+2)/(1+2+3))**|
+|ELACIÓ D´ENDEUTAMENT<br>1.577.939,69|767.094,30|44.207.675,96|0,05|
+|**PASSIU CORRENT (1)**|**PASSIU NO CO**|**RRENT (2)**<br>**REL**|**ACIÓ D´ENDEUTAMENT (1/2)**|
+|ASH-FLOW<br>1.577.939,69|767.094,3|0|2,06|
+|**PASSIU NO CORRENT (1)**|**FLUXOS NETS DE GESTIÓ (2)**|**PASSIU CORRENT (3)**|**CASH-FLOW ((1/2) + (3/2))**|
+|767.094,30|7.041.543,86|1.577.939,69|0,33|
+
+
+## E) ENDEUTAMENT 
+
+## F) RELACIÓ D´ENDEUTAMENT 
+
+## G) CASH-FLOW 
+
+## H) PERÍODE MITJÀ DE PAGAMENT A CREDITORS COMERCIALS 
+
+|**SUMATORI DE NOMBRE DE DIES PERÍODE DE**<br>**PAGAMENT X IMPORT DE PAGAMENT (1)**|**SUMATORI de IMPORT DE PAGAMENT**<br>**(2)**|**PERÍODE MITJÀ DE PAGAMENT A**<br>**CREDITORS COMERCIALS (1/2)**|
+|---|---|---|
+|44.562.236,73|4.510.600,74|9,88|
+
+
+## I) PERÍODE MITJÀ DE COBRAMENT 
+
+|**SUMATORI DE NOMBRE DE DIES PERÍODE DE**<br>**COBRAMENT X IMPORT DE COBRAMENT (1)**|**SUMATORI IMPORT DE COBRAMENT (2)**|**PERÍODE MITJÀ DE COBRAMENT (1/2)**|
+|---|---|---|
+|1.157.940.658,72|11.693.495,47|99,02|
+
+<!-- pàgina 2 -->
+
+Data obtenció 21/04/2022 Pàg. 2 
+
+2 
+
+## J) RÀTIOS DEL COMPTE DEL RESULTAT ECONÒMIC PATRIMONIAL 
+
+## 1) ESTRUCTURA DELS INGRESSOS 
+
+|**INGRESSOS DE GESTIÓ**<br>**ORDINÀRIA (1)**|**INGRESSOS TRIBUTARIS I**<br>**URBANÍSTICS / (1)**|**TRANSFERÈNCIES I**<br>**SUBVENCIONS REBUDES**<br>**/ (1)**|**VENDES I PRESTACIÓ**<br>**DE SERVEIS / (1)**|**RESTA D´INGRESSOS DE**<br>**GESTIÓ ORDINÀRIA / (1)**|
+|---|---|---|---|---|
+|14.613.867,42|0,84|<br>0,13|0,00|0,02|
+
+
+## 2) ESTRUCTURA DE LES DESPESES 
+
+|**DESPESES DE GESTIÓ**<br>**ORDINÀRIA (1)**|**DESPESES DE PERSONAL**<br>**/ (1)**|**TRANSFERÈNCIES I**<br>**SUBVENCIONS**<br>**CONCEDIDES / (1)**|**APROVISIONAMENTS /**<br>**(1)**|**RESTA DESPESES DE**<br>**GESTIÓ ORDINÀRIA / (1)**|
+|---|---|---|---|---|
+|8.864.214,52|0,24|0,43|0,00|0,33|
+
+
+## 3) COBERTURA DE LES DESPESES CORRENTS 
+
+|**DESPESES DE GESTIÓ ORDINÀRIA (**|**INGRESSOS DE GESTIÓ ORDINÀRIA (2)**|**COBERTURA DE LES DESPESES CORRENTS (1/2)**|
+|---|---|---|
+|8.864.214,52|14.613.867,42|0,61|
+

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 150,
+  "total": 151,
   "amb_text": 122,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 28,
+  "pendent_ocr": 29,
   "errors": 0,
-  "pagines": 1962,
+  "pagines": 1965,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-b890ef",
@@ -2872,6 +2872,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-e79adb",
+   "titol": "Acta del Ple ordinària del 27 de setembre de 2010",
+   "data": "2010-09-27",
+   "url": "https://media.seu-e.cat/acteca/4313460009/2010/298b87c3-da48-48b5-90c2-6554ff74d162/09-10.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4313460009/2010/298b87c3-da48-48b5-90c2-6554ff74d162/09-10.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "71554e7aa0f5a0ec",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
