@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 81,
-  "amb_text": 48,
+  "total": 83,
+  "amb_text": 50,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 33,
-  "pagines": 357,
+  "pagines": 359,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-246d4a",
@@ -1566,6 +1566,44 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12794274"
+  },
+  {
+   "id": "CP-2022-f619e3",
+   "titol": "1 plaça de Subaltern — Oferta pública (BOPL 12)",
+   "data": "2022-01-19",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_12_342",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_12_342",
+   "fitxer": "documents/CP-2022-f619e3.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "887ea4c1be3c7070",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12787382"
+  },
+  {
+   "id": "CP-2020-9af1ea",
+   "titol": "1 plaça de Socorrista 1",
+   "data": "2020-02-25",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_38_1421",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_38_1421",
+   "fitxer": "documents/CP-2020-9af1ea.md",
+   "pagines": 1,
+   "paraules": 265,
+   "sha256": "97b16e759fbf6dfe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9815002"
   }
  ]
 }
