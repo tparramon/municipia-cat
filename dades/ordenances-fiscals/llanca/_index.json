@@ -1,429 +1,429 @@
 {
- "municipi": {
-  "ine": "17092",
-  "nom": "Llançà",
-  "comarca": "Alt Empordà",
-  "provincia": "Girona",
-  "web": "https://www.llanca.cat",
-  "slug_portal": "llanca"
- },
- "font": {
-  "datasets": [
-   "agn-n-ordenances-fiscals"
-  ],
-  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/llanca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
- },
- "revisat": "2026-12-25",
- "resum": {
-  "total": 3,
+  "municipi": {
+    "ine": "17092",
+    "nom": "Llançà",
+    "comarca": "Alt Empordà",
+    "provincia": "Girona",
+    "web": "https://www.llanca.cat",
+    "slug_portal": "llanca"
+  },
+  "font": {
+    "datasets": [
+      "agn-n-ordenances-fiscals"
+    ],
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "portal": "https://seu-e.cat/ca/web/llanca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  },
+  "revisat": "2026-12-25",
+  "resum": {
+    "total": 3,
+    "exercicis": [
+      2025,
+      2026,
+      2027
+    ],
+    "pagines": 0,
+    "publicacions": 11,
+    "publicacions_text": 0,
+    "amb_text": 0
+  },
   "exercicis": [
-   2025,
-   2026,
-   2027
+    2025,
+    2026,
+    2027
   ],
-  "pagines": 0,
-  "publicacions": 11,
-  "publicacions_text": 0,
-  "amb_text": 0
- },
- "exercicis": [
-  2025,
-  2026,
-  2027
- ],
- "documents": [
-  {
-   "id": "OF-2024-6988c2",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 195)",
-   "data": "2024-10-09",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508785.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508785.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508785.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 195
-    }
-   }
-  },
-  {
-   "id": "OF-2024-8be046",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — 3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 233)",
-   "data": "2024-12-04",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/233/2024233010429.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/233/2024233010429.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/233/2024233010429.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "detall": "3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 233
-    }
-   }
-  },
-  {
-   "id": "OF-2025-2883dd",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'Espai Gastromar (BOPG 131)",
-   "data": "2025-07-10",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106183.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106183.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106183.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "detall": "Preus públics de l'Espai Gastromar",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 131
-    }
-   }
-  },
-  {
-   "id": "OF-2025-83bf06",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 197)",
-   "data": "2025-10-15",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709293.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709293.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709293.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 197
-    }
-   }
-  },
-  {
-   "id": "OF-2025-da5395",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les activitats turístiques i de l'Espai Gastromar (BOPG 211)",
-   "data": "2025-11-05",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109739.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109739.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109739.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "Preus públics per les activitats turístiques i de l'Espai Gastromar",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 211
-    }
-   }
-  },
-  {
-   "id": "OF-2025-598d14",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 235)",
-   "data": "2025-12-10",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011263.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011263.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011263.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
-    "exercici": 2026,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 235
-    }
-   }
-  },
-  {
-   "id": "OF-2026-41a8b1",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les activitats turístiques de l'espai Gastromar i de nous articles de merxandatge municipal (BOPG 152)",
-   "data": "2026-08-10",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615206996.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615206996.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615206996.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "Preus públics per les activitats turístiques de l'espai Gastromar i de nous articles de merxandatge municipal",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 152
-    }
-   }
-  },
-  {
-   "id": "OF-2026-c44525",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPG 193)",
-   "data": "2026-10-07",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308667.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308667.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308667.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
-    "exercici": 2027,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 193
-    }
-   }
-  },
-  {
-   "id": "OF-2026-f0832b",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm 6, taxa per l'expedició de documents administratius i prestació de determinats serveis (BOPG 230)",
-   "data": "2026-11-30",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010216.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010216.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010216.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-DOCUMENTS": [
-      "6"
-     ]
+  "documents": [
+    {
+      "id": "OF-2024-6988c2",
+      "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 195)",
+      "data": "2024-10-09",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508785.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508785.pdf",
+      "fitxer": "documents/OF-2024-6988c2.md",
+      "pagines": 2,
+      "paraules": 534,
+      "sha256": "269b38f6b2c4428c",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 2,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/18197268",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 2,
+        "confianca": 0.0,
+        "contingut": "resum",
+        "exercici": 2025,
+        "fase": "inicial",
+        "modificacio": true,
+        "detall": "3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 195
+        }
+      }
     },
-    "exercici": 2027,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm 6, taxa per l'expedició de documents administratius i prestació de determinats serveis",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 230
-    }
-   }
-  },
-  {
-   "id": "OF-2026-b6a7be",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPG 230)",
-   "data": "2026-11-30",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010231.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010231.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010231.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
-    "exercici": 2027,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 230
-    }
-   }
-  },
-  {
-   "id": "OF-2026-e5145e",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 4.19, taxa per a la prestació de serveis a la Casa de Cultura, altres instal·lacions i espais municipals, article 7 modificació (BOPG 237)",
-   "data": "2026-12-10",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010558.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010558.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010558.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "classificacio": {
-    "codis": [
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-EQUIPAMENTS": [
-      "4.19"
-     ]
+    {
+      "id": "OF-2024-8be046",
+      "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — 3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 233)",
+      "data": "2024-12-04",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/233/2024233010429.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/233/2024233010429.pdf",
+      "fitxer": "documents/OF-2024-8be046.md",
+      "pagines": 129,
+      "paraules": 57807,
+      "sha256": "27bd19125c34428d",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 129,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/18197268",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 2,
+        "confianca": 0.0,
+        "contingut": "resum",
+        "exercici": 2025,
+        "fase": "definitiva",
+        "detall": "3 ordenancesa fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 233
+        }
+      }
     },
-    "exercici": 2027,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "OF núm. 4.19, taxa per a la prestació de serveis a la Casa de Cultura, altres instal·lacions i espais municipals, article 7 modificació",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 237
+    {
+      "id": "OF-2025-2883dd",
+      "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'Espai Gastromar (BOPG 131)",
+      "data": "2025-07-10",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106183.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/131/202513106183.pdf",
+      "fitxer": "documents/OF-2025-2883dd.md",
+      "pagines": 1,
+      "paraules": 152,
+      "sha256": "d57b557d0b34be85",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/18197268",
+      "classificacio": {
+        "codis": [
+          "PP-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 2,
+        "confianca": 0.8,
+        "contingut": "anunci",
+        "exercici": 2025,
+        "fase": "definitiva",
+        "detall": "Preus públics de l'Espai Gastromar",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 131
+        }
+      }
+    },
+    {
+      "id": "OF-2025-83bf06",
+      "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 197)",
+      "data": "2025-10-15",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709293.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709293.pdf",
+      "fitxer": "documents/OF-2025-83bf06.md",
+      "pagines": 1,
+      "paraules": 383,
+      "sha256": "9279e8686433197f",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/20432053",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 2,
+        "confianca": 0.0,
+        "contingut": "resum",
+        "exercici": 2026,
+        "fase": "inicial",
+        "modificacio": true,
+        "detall": "7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 197
+        }
+      }
+    },
+    {
+      "id": "OF-2025-da5395",
+      "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les activitats turístiques i de l'Espai Gastromar (BOPG 211)",
+      "data": "2025-11-05",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109739.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109739.pdf",
+      "fitxer": "documents/OF-2025-da5395.md",
+      "pagines": 1,
+      "paraules": 158,
+      "sha256": "9260e1b69be93be5",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/20432053",
+      "classificacio": {
+        "codis": [
+          "PP-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 2,
+        "confianca": 0.8,
+        "contingut": "anunci",
+        "exercici": 2026,
+        "fase": "inicial",
+        "modificacio": true,
+        "detall": "Preus públics per les activitats turístiques i de l'Espai Gastromar",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 211
+        }
+      }
+    },
+    {
+      "id": "OF-2025-598d14",
+      "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPG 235)",
+      "data": "2025-12-10",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011263.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/235/2025235011263.pdf",
+      "fitxer": "documents/OF-2025-598d14.md",
+      "pagines": 76,
+      "paraules": 30298,
+      "sha256": "3e9a06a1db2090af",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 76,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/20432053",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 2,
+        "confianca": 0.0,
+        "contingut": "resum",
+        "exercici": 2026,
+        "fase": "definitiva",
+        "modificacio": true,
+        "detall": "7 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 235
+        }
+      }
+    },
+    {
+      "id": "OF-2026-41a8b1",
+      "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Preus públics per les activitats turístiques de l'espai Gastromar i de nous articles de merxandatge municipal (BOPG 152)",
+      "data": "2026-08-10",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615206996.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/152/202615206996.pdf",
+      "fitxer": "documents/OF-2026-41a8b1.md",
+      "pagines": 1,
+      "paraules": 304,
+      "sha256": "d19c24525b03565d",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/20432053",
+      "classificacio": {
+        "codis": [
+          "PP-GENERAL"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 2,
+        "confianca": 0.8,
+        "contingut": "anunci",
+        "exercici": 2026,
+        "fase": "inicial",
+        "modificacio": true,
+        "detall": "Preus públics per les activitats turístiques de l'espai Gastromar i de nous articles de merxandatge municipal",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 152
+        }
+      }
+    },
+    {
+      "id": "OF-2026-c44525",
+      "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPG 193)",
+      "data": "2026-10-07",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308667.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308667.pdf",
+      "fitxer": "documents/OF-2026-c44525.md",
+      "pagines": 1,
+      "paraules": 429,
+      "sha256": "f7a9e5ff7940eee4",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/22292472",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 2,
+        "confianca": 0.0,
+        "contingut": "resum",
+        "exercici": 2027,
+        "fase": "inicial",
+        "modificacio": true,
+        "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 193
+        }
+      }
+    },
+    {
+      "id": "OF-2026-f0832b",
+      "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm 6, taxa per l'expedició de documents administratius i prestació de determinats serveis (BOPG 230)",
+      "data": "2026-11-30",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010216.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010216.pdf",
+      "fitxer": "documents/OF-2026-f0832b.md",
+      "pagines": 1,
+      "paraules": 265,
+      "sha256": "a459320e5ece1faa",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/22292472",
+      "classificacio": {
+        "codis": [
+          "TX-DOCUMENTS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 2,
+        "confianca": 1.0,
+        "contingut": "anunci",
+        "numeros": {
+          "TX-DOCUMENTS": [
+            "6"
+          ]
+        },
+        "exercici": 2027,
+        "fase": "inicial",
+        "modificacio": true,
+        "detall": "OF núm 6, taxa per l'expedició de documents administratius i prestació de determinats serveis",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 230
+        }
+      }
+    },
+    {
+      "id": "OF-2026-b6a7be",
+      "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPG 230)",
+      "data": "2026-11-30",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010231.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/230/2026230010231.pdf",
+      "fitxer": "documents/OF-2026-b6a7be.md",
+      "pagines": 82,
+      "paraules": 34088,
+      "sha256": "17967831a75747aa",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 82,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/22292472",
+      "classificacio": {
+        "codis": [],
+        "metode": "cap",
+        "versio_cataleg": 2,
+        "confianca": 0.0,
+        "contingut": "resum",
+        "exercici": 2027,
+        "fase": "definitiva",
+        "modificacio": true,
+        "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 230
+        }
+      }
+    },
+    {
+      "id": "OF-2026-e5145e",
+      "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 4.19, taxa per a la prestació de serveis a la Casa de Cultura, altres instal·lacions i espais municipals, article 7 modificació (BOPG 237)",
+      "data": "2026-12-10",
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010558.pdf",
+      "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/237/2026237010558.pdf",
+      "fitxer": "documents/OF-2026-e5145e.md",
+      "pagines": 7,
+      "paraules": 2229,
+      "sha256": "c263228d583fefed",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 7,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/22292472",
+      "classificacio": {
+        "codis": [
+          "TX-EQUIPAMENTS"
+        ],
+        "metode": "regla-titol",
+        "versio_cataleg": 2,
+        "confianca": 1.0,
+        "contingut": "anunci",
+        "numeros": {
+          "TX-EQUIPAMENTS": [
+            "4.19"
+          ]
+        },
+        "exercici": 2027,
+        "fase": "definitiva",
+        "modificacio": true,
+        "detall": "OF núm. 4.19, taxa per a la prestació de serveis a la Casa de Cultura, altres instal·lacions i espais municipals, article 7 modificació",
+        "butlleti": {
+          "nom": "BOPG",
+          "num": 237
+        }
+      }
     }
-   }
-  }
- ]
+  ]
 }

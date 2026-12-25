@@ -4,7 +4,7 @@
   "nom": "Teià",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "https://teia.cat/",
+  "web": "https://teia.cat",
   "slug_portal": "teia"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/teia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 2,
   "amb_text": 1,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 11,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CV-2023-f66b84",
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

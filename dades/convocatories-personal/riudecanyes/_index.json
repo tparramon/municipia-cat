@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 72,
-  "amb_text": 68,
+  "total": 75,
+  "amb_text": 71,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 545,
+  "pagines": 572,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-4e54d0",
@@ -1395,6 +1395,63 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/11731963"
+  },
+  {
+   "id": "CP-2021-f2716d",
+   "titol": "1 plaça de Guia d'informació de monument",
+   "data": "2021-05-14",
+   "url": "http://www.riudecanyes.com/wp-content/uploads/2014/10/bases-piscina-2016.pdf%22%20target=%22_blank%22%20rel=%22noopener",
+   "pdf": "http://www.riudecanyes.com/wp-content/uploads/2014/10/bases-piscina-2016.pdf%22%20target=%22_blank%22%20rel=%22noopener",
+   "fitxer": "documents/CP-2021-f2716d.md",
+   "pagines": 12,
+   "paraules": 1459,
+   "sha256": "a58b20a3157731fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11731933"
+  },
+  {
+   "id": "CP-2020-3d70de",
+   "titol": "2 places de Cobrador per a la temporada d'estiu 2020 de la piscina municipal",
+   "data": "2020-06-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=250551&idens=4312700000",
+   "pdf": "https://tauler.seu-e.cat/api/documents/2ddb6810-23c5-4b72-b912-e0e2912a72d0/info?ens=4312700000",
+   "fitxer": "documents/CP-2020-3d70de.md",
+   "pagines": 8,
+   "paraules": 2867,
+   "sha256": "181f9a449ec8f071",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10245387"
+  },
+  {
+   "id": "CP-2017-23a506",
+   "titol": "1 plaça d'Operari de manteniment dels serveis de la piscina municipal",
+   "data": "2017-05-15",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170515&anyp=2017&num=03672&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170515&anyp=2017&num=03672&v=i",
+   "fitxer": "documents/CP-2017-23a506.md",
+   "pagines": 7,
+   "paraules": 5259,
+   "sha256": "dd01d26a0b508cd8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7030411"
   }
  ]
 }

@@ -1,70 +1,70 @@
 {
- "municipi": {
-  "ine": "08278",
-  "nom": "Taradell",
-  "comarca": "Osona",
-  "provincia": "Barcelona",
-  "web": "https://www.taradell.cat",
-  "slug_portal": "taradell"
- },
- "font": {
-  "datasets": [
-   "agn-n-estatuts"
-  ],
-  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
-  "portal": "https://seu-e.cat/ca/web/taradell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
- },
- "revisat": "2026-12-25",
- "resum": {
-  "total": 2,
-  "amb_text": 0,
-  "sense_document": 0,
-  "sense_text": 0,
-  "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 0,
-  "ocr": 0,
-  "pendents": 0
- },
- "pendents": 0,
- "documents": [
-  {
-   "id": "ET-2002-1c81f2",
-   "titol": "Estatuts de la Escola Bressol Municipal La Xarranca",
-   "data": "2002-04-19",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/04/20020419/BOPB_20020419_079_079.pdf&c38244d8be9c86c10ca7d963626e2237acb93a742082a3f52f5b69fe1c0b8f43",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/04/20020419/BOPB_20020419_079_079.pdf&c38244d8be9c86c10ca7d963626e2237acb93a742082a3f52f5b69fe1c0b8f43 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/04/20020419/BOPB_20020419_079_079.pdf&c38244d8b",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+  "municipi": {
+    "ine": "08278",
+    "nom": "Taradell",
+    "comarca": "Osona",
+    "provincia": "Barcelona",
+    "web": "https://www.taradell.cat",
+    "slug_portal": "taradell"
   },
-  {
-   "id": "ET-2002-56a9b4",
-   "titol": "Estatuts de la Escola Bressol Municipal La Xarranca — Aprovació inicial (DOGC 3552)",
-   "data": "2002-01-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020114/DOGC_20020114_242_242.pdf&786c1058c90c83c19f6f3726689af3ff149ffd31170c0b790aed8c1a0f0cbea5",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020114/DOGC_20020114_242_242.pdf&786c1058c90c83c19f6f3726689af3ff149ffd31170c0b790aed8c1a0f0cbea5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020114/DOGC_20020114_242_242.pdf&786c1058c",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  }
- ]
+  "font": {
+    "datasets": [
+      "agn-n-estatuts"
+    ],
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+    "portal": "https://seu-e.cat/ca/web/taradell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+  },
+  "revisat": "2026-12-25",
+  "resum": {
+    "total": 2,
+    "amb_text": 0,
+    "sense_document": 0,
+    "sense_text": 0,
+    "pendent_ocr": 0,
+    "errors": 2,
+    "pagines": 0,
+    "ocr": 0,
+    "pendents": 0
+  },
+  "pendents": 0,
+  "documents": [
+    {
+      "id": "ET-2002-1c81f2",
+      "titol": "Estatuts de la Escola Bressol Municipal La Xarranca",
+      "data": "2002-04-19",
+      "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/04/20020419/BOPB_20020419_079_079.pdf&c38244d8be9c86c10ca7d963626e2237acb93a742082a3f52f5b69fe1c0b8f43",
+      "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_04_20020419_BOPB_20020419_079_079.pdf",
+      "fitxer": "documents/ET-2002-1c81f2.md",
+      "pagines": 1,
+      "paraules": 1142,
+      "sha256": "495a9d4edea57339",
+      "extraccio": "ocr",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/25209"
+    },
+    {
+      "id": "ET-2002-56a9b4",
+      "titol": "Estatuts de la Escola Bressol Municipal La Xarranca — Aprovació inicial (DOGC 3552)",
+      "data": "2002-01-14",
+      "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020114/DOGC_20020114_242_242.pdf&786c1058c90c83c19f6f3726689af3ff149ffd31170c0b790aed8c1a0f0cbea5",
+      "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_01_20020114_DOGC_20020114_242_242.pdf",
+      "fitxer": "documents/ET-2002-56a9b4.md",
+      "pagines": 1,
+      "paraules": 1144,
+      "sha256": "958796d6e5ebdf5c",
+      "extraccio": "text-natiu",
+      "estat": "extret",
+      "error": null,
+      "format": "pdf",
+      "finestra": null,
+      "pagines_text": 1,
+      "motor": "3",
+      "fitxa": "https://cido.diba.cat/normativa_local/25209"
+    }
+  ]
 }

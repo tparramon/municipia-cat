@@ -1,0 +1,39 @@
+---
+id: "PR-2015-eee5ba"
+tipus: "pressupost"
+municipi: "08278"
+titol: "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 5/15 (BOPB 0)"
+data: "2015-12-07"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026012.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026012.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "e077ea46a1b56cd3"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/1697994"
+---
+
+<!-- pàgina 1 -->
+
+Dilluns, 7 de desembre de 2015 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Taradell** 
+
+## _EDICTE_ 
+
+El Ple, en sessió extraordinària de data 24 de novembre del 2015, va aprovar inicialment la modificació de crèdit núm. 5/2015 en la modalitat d'habilitació de crèdit i suplements de crèdits, dins del pressupost de l'exercici 2015, expedient núm. 50/2015-I. 
+
+De conformitat amb el que preveu l'article 177.2 del RDL 2/2004, de 5 de marc, pel que s'aprova el Text refós de la Llei reguladora de les hisendes locals, l'expedient es sotmet a informació publica pel termini de quinze dies hàbils comptats des de l'endemà de la publicació del present edicte al Butlletí Oficial de la Província, als efectes d'examen i, si s'escau, presentació de reclamacions i/o al·legacions. L'expedient pot ser consultat a les oficines municipals del Cr. de la Vila, 45, de dilluns a divendres laborals de 9 a 14 hores. 
+
+Transcorregut l'esmentat termini sense que s'hagin presentat cap reclamació i/o al·legació, el present acord s'elevarà a definitiu sense necessitat d'adoptar cap altre acord. 
+
+Taradell, 25 de novembre de 2015 L'alcalde, Lluís Verdaguer Vivet 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002

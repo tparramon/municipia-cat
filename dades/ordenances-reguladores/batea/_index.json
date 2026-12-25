@@ -16,12 +16,12 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 80,
+  "total": 90,
   "amb_text": 80,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 10,
   "pagines": 318,
   "ocr": 0,
   "pendents": 13
@@ -1359,6 +1359,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/419513"
   },
   {
+   "id": "OR-2012-2a20f3",
+   "titol": "Ordenança municipal de policia i bon govern",
+   "data": "2012-03-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120331/BOPT_20120331_008_008.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120331/BOPT_20120331_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120331/BOPT_20120331_008_008.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2012-3203e7",
    "titol": "Ordenança municipal de policia i bon govern",
    "data": "2012-03-31",
@@ -1376,6 +1395,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/70920"
+  },
+  {
+   "id": "OR-2012-c84403",
+   "titol": "Ordenança municipal de policia i bon govern — Aprovació inicial de modificació — Quadre de tarifes (BOPT 37)",
+   "data": "2012-02-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120214/BOPT_20120214_005_005.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120214/BOPT_20120214_005_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120214/BOPT_20120214_005_005.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2012-d51ca8",
@@ -1397,6 +1435,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70920"
   },
   {
+   "id": "OR-2012-f9c411",
+   "titol": "Ordenança municipal de policia i bon govern — Aprovació definitiva de modificació (BOPT 9)",
+   "data": "2012-01-12",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/01/20120112/BOPT_20120112_008_008.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/01/20120112/BOPT_20120112_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/01/20120112/BOPT_20120112_008_008.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2012-459721",
    "titol": "Ordenança municipal de policia i bon govern — Aprovació definitiva de modificació (BOPT 9)",
    "data": "2012-01-12",
@@ -1416,6 +1473,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70920"
   },
   {
+   "id": "OR-2011-666169",
+   "titol": "Ordenança municipal de policia i bon govern — Aprovació inicial de modificació (BOPT 264)",
+   "data": "2011-11-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111116/BOPT_20111116_017_017.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111116/BOPT_20111116_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111116/BOPT_20111116_017_017.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2011-dd2aa3",
    "titol": "Ordenança municipal de policia i bon govern — Aprovació inicial de modificació (BOPT 264)",
    "data": "2011-11-16",
@@ -1433,6 +1509,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/70920"
+  },
+  {
+   "id": "OR-2011-4b4db2",
+   "titol": "Reglament del servei de la Llar d'Infants Municipal Los Carrollets",
+   "data": "2011-10-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111021/11290028.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111021/11290028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111021/11290028.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2011-fa109b",
@@ -1473,6 +1568,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/391062"
   },
   {
+   "id": "OR-2011-fa4c7b",
+   "titol": "Reglament del servei de la Llar d'Infants Municipal Los Carrollets — Aprovació inicial (BOPT 241)",
+   "data": "2011-10-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111019/BOPT_20111019_009_009.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111019/BOPT_20111019_009_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111019/BOPT_20111019_009_009.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2008-afb2b2",
    "titol": "Reglament del servei de la llar d'infants municipal Los Raïmets — Aprovació definitiva (BOPT 261)",
    "data": "2008-11-11",
@@ -1490,6 +1604,25 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/309210"
+  },
+  {
+   "id": "OR-2008-a787ce",
+   "titol": "Reglament del servei de la llar d'infants municipal Los Raïmets — Aprovació definitiva (BOPT 261)",
+   "data": "2008-11-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081111/BOPT_20081111_045_049.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081111/BOPT_20081111_045_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081111/BOPT_20081111_045_049.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2008-c08906",
@@ -1511,6 +1644,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/309210"
   },
   {
+   "id": "OR-2008-d10d2e",
+   "titol": "Reglament del servei de la llar d'infants municipal Los Raïmets — Aprovació inicial (DOGC 5188)",
+   "data": "2008-08-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211102.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080805/08211102.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2008-ed1147",
    "titol": "Reglament del servei de la llar d'infants municipal Los Raïmets — Aprovació inicial (BOPT 180)",
    "data": "2008-08-02",
@@ -1530,6 +1682,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/309210"
   },
   {
+   "id": "OR-2008-9e23bf",
+   "titol": "Reglament del servei de la llar d'infants municipal Los Raïmets — Aprovació inicial (BOPT 180)",
+   "data": "2008-08-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080802/BOPT_20080802_054_054.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080802/BOPT_20080802_054_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080802/BOPT_20080802_054_054.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2007-97eaac",
    "titol": "Reglament de règim intern del pavelló poliesportiu",
    "data": "2007-05-31",
@@ -1547,6 +1718,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/249769"
+  },
+  {
+   "id": "OR-2007-6a0a5f",
+   "titol": "Reglament de règim intern del pavelló poliesportiu",
+   "data": "2007-05-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070531/DOGC_20070531_102_102.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070531/DOGC_20070531_102_102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070531/DOGC_20070531_102_102.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
