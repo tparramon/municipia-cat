@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/cubells/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,15 +22,224 @@
    2026,
    2027
   ],
-  "pagines": 0,
-  "publicacions": 0,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "pagines": 25,
+  "publicacions": 5,
+  "publicacions_text": 5,
+  "amb_text": 5
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2025-9092dd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 15, subministrament d'aigua potable (BOPL 30)",
+   "data": "2025-02-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/30/20253001234.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/30/20253001234.pdf",
+   "fitxer": "documents/OF-2025-9092dd.md",
+   "pagines": 9,
+   "paraules": 3340,
+   "sha256": "f711faa19ae26778",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18917582",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 30
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0b805e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 15, subministrament d'aigua potable (BOPL 74)",
+   "data": "2025-04-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/74/20257403217.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/74/20257403217.pdf",
+   "fitxer": "documents/OF-2025-0b805e.md",
+   "pagines": 8,
+   "paraules": 3111,
+   "sha256": "c5998a7e58a5a559",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18917582",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 15, subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 74
+    }
+   }
+  },
+  {
+   "id": "OF-2025-56fa3b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPL 214)",
+   "data": "2025-11-10",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409238.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/214/202521409238.pdf",
+   "fitxer": "documents/OF-2025-56fa3b.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "1ddda22f932273cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592514",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1f9005",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPL 245)",
+   "data": "2025-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010806.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/245/2025245010806.pdf",
+   "fitxer": "documents/OF-2025-1f9005.md",
+   "pagines": 6,
+   "paraules": 3286,
+   "sha256": "aad2e23f3603633f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592514",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c9ad68",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 22, taxa per la prestació del servei de lloguer i cessió de material i elements municipals (taules i cadires) (BOPL 224)",
+   "data": "2026-11-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/224/202622409862.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/224/202622409862.pdf",
+   "fitxer": "documents/OF-2026-c9ad68.md",
+   "pagines": 1,
+   "paraules": 274,
+   "sha256": "0bf517abd08be1db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22540915",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-EQUIPAMENTS": [
+      "22"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per la prestació del servei de lloguer i cessió de material i elements municipals (taules i cadires)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 224
+    }
+   }
+  }
+ ]
 }

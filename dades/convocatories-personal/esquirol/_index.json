@@ -18,10 +18,10 @@
  "resum": {
   "total": 121,
   "amb_text": 59,
-  "sense_document": 21,
+  "sense_document": 22,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 41,
+  "errors": 40,
   "pagines": 338,
   "ocr": 0,
   "pendents": 0
@@ -2319,8 +2319,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "cido.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "La fitxa del CIDO té 1 publicacions però cap enllaç.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

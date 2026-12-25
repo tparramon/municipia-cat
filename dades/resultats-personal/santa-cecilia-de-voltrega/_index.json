@@ -17,12 +17,12 @@
  "revisat": "2026-12-25",
  "resum": {
   "total": 6,
-  "amb_text": 5,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 16,
+  "errors": 0,
+  "pagines": 17,
   "ocr": 1,
   "pendents": 0
  },
@@ -128,19 +128,19 @@
    "titol": "1 plaça d'Auxiliar Administratiu — Oferta pública (BOPB 0)",
    "data": "2022-05-30",
    "url": "http://bop.diba.cat/anuncio/3244574",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3244574",
+   "fitxer": "documents/RP-2022-b28f04.md",
+   "pagines": 1,
+   "paraules": 429,
+   "sha256": "e6ba51474dea06ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13518329"
   }
  ]
 }
