@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/juia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -22,7 +22,7 @@
    2026
   ],
   "pagines": 0,
-  "publicacions": 0,
+  "publicacions": 7,
   "publicacions_text": 0,
   "amb_text": 0
  },
@@ -30,5 +30,281 @@
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-78dd3a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, impost sobre activitats econòmiques i OF núm. 6, taxa per expedició de documents administratius (BOPG 249)",
+   "data": "2024-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011371.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011371.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011371.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre activitats econòmiques i OF núm. 6, taxa per expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2025-cb6eb3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2, impost sobre activitats econòmiques i OF núm. 6, taxa per expedició de documents administratius (BOPG 43)",
+   "data": "2025-03-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/43/20254301650.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/43/20254301650.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/43/20254301650.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre activitats econòmiques i OF núm. 6, taxa per expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 43
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e25bcf",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 11, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 130)",
+   "data": "2025-07-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/130/202513006247.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/130/202513006247.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/130/202513006247.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 11, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 130
+    }
+   }
+  },
+  {
+   "id": "OF-2025-acbaf6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 11, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 168)",
+   "data": "2025-09-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/168/202516807906.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/168/202516807906.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/168/202516807906.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 11, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 168
+    }
+   }
+  },
+  {
+   "id": "OF-2025-af7b3a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Ordenança reguladora dels preus públics (BOPG 194)",
+   "data": "2025-10-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/194/202519409006.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/194/202519409006.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/194/202519409006.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Ordenança reguladora dels preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 194
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0c0564",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per l'ús de l'edifici polivalent municipal (BOPG 47)",
+   "data": "2026-03-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/47/20264701658.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/47/20264701658.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/47/20264701658.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per l'ús de l'edifici polivalent municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 47
+    }
+   }
+  },
+  {
+   "id": "OF-2026-406949",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per l'ús de l'edifici polivalent municipal (BOPG 173)",
+   "data": "2026-09-08",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/173/202617307743.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/173/202617307743.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/173/202617307743.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics per l'ús de l'edifici polivalent municipal",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 173
+    }
+   }
+  }
+ ]
 }
