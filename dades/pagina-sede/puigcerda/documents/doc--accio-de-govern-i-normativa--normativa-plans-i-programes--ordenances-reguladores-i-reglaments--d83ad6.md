@@ -1,0 +1,727 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d83ad6"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17141"
+titol: "ACTA 30 de Maig de 2016"
+url: "https://puigcerda.eadministracio.cat/preview-document/644c109f-efdc-4d33-9827-b55847249a8f"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvNlaHRaUZsqujqgRz-P1T3laXKaMWONjSrdescaFsJ5zU2xqCR2V74YyzlqhncoaGxBcahb6P1Bdm4H3A-xDMzekWIGB-YRLI4xm_RSNisNswPrCzYfRLgJDWWOLtcTfS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 6
+paraules: 1340
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Puigcerdà** 
+
+|**ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE DE L'AJUNTAMENT DE**<br>|
+|---|
+|**PUIGCERDÀ DE** **DATA 30/05/2016**|
+
+
+|**ASSISTENTS:**|
+|---|
+
+
+|1. Alcalde: Albert Piñeira Brosel|
+|---|
+|**Regidors**|
+|_Grup CiU:_|
+|2. Pere Valiente i Navarro|
+|3. Marta Rufiandis i Daniel|
+|4. Maria Carme Mas i Comas|
+|5. Albert Casas i Nicolau|
+|6.Domingo Mora i Llumà|
+|7. Montserrat Dolcet i Bosch|
+|8.Xavier Piguillem i Sánchez|
+|9.Pere Tor i Benazet|
+|10.Maria del Mar Quera Bofarull|
+|11.Sònia Domingo Rabetllat|
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Puigcerdà** 
+
+_GrupERC_ : 12. Raimon Ribas Barnola 
+
+|_Grup Reagrupament:_|
+|---|
+|13. Antoni Veres Gómez|
+
+
+També hi assistèixen: 
+
+## **Secretaria** 
+
+Claudia Ravetllat Verges 
+
+## **Interventora** 
+
+|Àngels Vilanova Muñoz|
+|---|
+
+
+A Puigcerdà sent les del dia 30 de maig de 2016 , es reuneix a la Sala d’Actes de la Casa Consistorial, el Ple d’aquest Ajuntament en sessió extraordinària, prèviament convocada, sota la Presidència del Sr. Albert Piñeira Brosel, amb assistència dels Srs. regidors que s’enumeren al marge. 
+
+No assisteixen excusant la seva assistència els Srs. regidors enumerats al marge. 
+
+La Corporació és assistida pel Secretaria  Claudia Ravetllat Verges que dóna fe de l’acte, i per la Interventora Àngels Vilanova Muñoz. 
+
+Una vegada verificada pel secretari la vàlida constitució del Ple, donat que es compleix l’assistència mínima d’un terç del número legal de membres, el president obre la sessió, procedint a la deliberació sobre els assumptes inclosos en el següent ordre del dia:
+
+<!-- pàgina 3 -->
+
+NMUNI
+
+PUIGCERDÀ
+
+Ajuntament de Puigcerdà
+
+DIST SECC MESA NLOCAL
+
+1 1U
+1 1U
+1 1U
+1 1U
+1 1U
+1 1U
+1 1U
+1 1U
+1 1U
+1 2A
+1 2A
+1 2A
+1 2A
+1 2A
+1 2A
+1 2A
+1 2A
+1 2A
+1 2B
+
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+
+Plaça de l'Ajuntament , 1 — 17520 Puigcerdà (Girona) Tel: 972 88 06 50 Fax: 972 88 17 79
+
+CARGO IDENT
+
+P 079415237
+PS1 405658502
+PS2 54039667V
+V1 405660/0G
+V151 —40554540C
+V152 267337034
+V2 40558275Y
+V2S1 —40562759M
+V2S2 —41074926P
+P 40559/57Q
+PS1 37645768N
+PS2 40565932G
+V1 40557790G
+V151 —39013378L
+V152 —40563573Z
+V2 409776895
+V2S1 — 405668405
+V2S2. —/40563994X
+P 78080905E
+
+NOMBRE
+
+PALOMA
+DIONICIA
+GRACIELA
+LIMBER YEISON
+FERNANDO
+FERNANDO
+JOSEP
+
+FERRAN
+
+EMILIO
+
+MARIA ANTONIA
+ANTONIO
+EMILIANO MIGUEL
+JOSEP VALENTIN
+ISABEL
+
+JESSICA
+ALBERTO
+BASILIO
+
+RUBEN
+
+JUDIT
+
+vvmv.puigcerda.cat - ajpuigcerdaQpuigcerda.cat
+
+APELLIDO1
+
+MIRAT
+
+PENA
+LEGUIZAMON
+JUANIQUINA
+GUTIERREZ
+SANCHEZ
+COSTA
+GUTIERREZ
+GIMENEZ
+DOMENJO
+BUSTAMANTE
+CANE
+
+DURAN
+DOMINGUEZ
+COMAS
+GONZALEZ
+FLORES
+GOMEZ
+
+SETO
+
+APELLIDO2
+ARELLANO
+GALVIS
+SORA
+AGUILAR
+OSUNA
+BLANCO
+RICART
+PORTA
+GARCIA
+o
+TORRES. —G
+S
+BEBI S
+o
+o
+VVOLF OO —
+o
+TOR Ll ES
+PEREZ Q- 8
+LU 2
+GISPERPY $
+D a
+TUDO LL ::
+Le
+4 o)
+LÓPEZ (J £
+Ls
+FREIJO
+PEDRO
+
+Codi Validació: 98535SZCCZVVGGVVE47QPGDR93M / Verificació: http://puigcerda.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
+
+<!-- pàgina 4 -->
+
+Ajuntament de Puigcerdà
+
+2B
+2B
+2B
+2B
+2B
+2B
+2B
+2B
+3A
+3A
+3A
+3A
+3A
+3A
+3A
+3A
+3A
+3B
+
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+
+ESCOLES NOVES DE L'ESTANY
+
+PS1
+PS2
+v1
+V151
+V152
+V2
+V251
+V252
+
+PS1
+PS2
+V1
+V151
+V152
+v2
+V251
+V252
+
+40558221R
+40555026T
+40557994R
+40556653V
+40559106D
+47167252
+40564311Q
+40563042N
+40560270T
+40566342T
+405670237
+40557848Q
+38034515J
+3332/557M
+34585892X
+05924533D
+40558771L
+40561685N
+
+JAIME
+
+PERE
+MONTSERRAT
+MARGARITA
+CARLOS
+
+DEBORA
+
+LAURA
+
+CHRISTIAN
+
+ROSA MARIA
+PEDRO ANTONIO
+RAREN MARGARITA
+JOSEP
+
+MARIA FERNANDA
+JUAN CARLOS
+CONCEPCION
+FRANCISCO JOSE
+RAMON
+
+MARC
+
+Plaça de l'Ajuntament , 1 — 17520 Puigcerdà (Girona) Tel: 972 88 06 50 Fax: 972 88 17 79
+vmv.puigcerda.cat - ajpuigcerdaQpuigcerda.cat
+
+RIERA
+
+MOYA
+MARTINEZ
+PONS
+MORILLA
+VALLECILLOS
+MOLINA
+SANCHEZ
+DURAN
+DURAN
+GUZMAN
+CERDA
+
+COY
+ALVAREZ
+CASADO
+CARDENOSA
+CERDA
+MAYORAL
+
+PUIG DE
+GRACIA
+BRAGULAT
+CAMPA
+PUBILL
+NILO
+GUARDIA
+EXPOSITO
+SIN
+GARCIA
+lo)
+OROZCÒ
+a
+DELCOÈ
+—
+le)
+VINDET.
+8
+ns La
+sIoNS
+
+o
+
+o
+RdlIèuEz
+
+)
+
+N
+
+À
+0
+
+IZ
+
+Ps)
+AGT.
+Númer
+
+Codi Validació: 98535SZCCZVVGGVVE47QPGDR93M / Verificació: http://puigcerda.eadministracio.cat/
+
+<!-- pàgina 5 -->
+
+Ò
+
+Ajuntament de Puigcerdà
+
+3B
+3B
+3B
+3B
+3B
+3B
+3B
+3B
+4A
+4A
+4A
+4A
+4A
+4A
+4A
+4A
+4A
+4B
+4B
+4B
+4B
+
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+
+PS1
+PS2
+V1
+V151
+V152
+V2
+V251
+V252
+
+PS1
+PS2
+vi
+V151
+V152
+V2
+V251
+V252
+
+PS1
+PS2
+V1
+
+40557742VV
+78148996X
+47957323T
+35045340X
+38502769X
+44418142)
+38807734H
+40557963Q
+34986894F
+40566730C
+42944118)
+40564051D
+26415773C
+40564272T
+40562236B
+40559650R
+40567117Q
+43459282T
+405578697
+77403803V
+40566830M
+
+IGNACIO
+CARMEN
+
+MARIA DEL ROCIO
+ANA DOLORES
+ALBERT
+
+RAMON
+
+RAMON
+FRANCISCO JAVIER
+ROBERTO
+ANGELA VIVIANA
+GABRIEL
+
+DAVID
+
+PEDRO
+
+ANDREA
+
+ANNA
+
+RAQUEL
+
+LUCIÓ
+
+RUT
+
+JORGE
+
+ANA BELEN
+OLERSANDRA
+
+Plaça de l'Ajuntament , 1 — 17520 Puigcerdà (Girona) Tel: 972 88 06 50 Fax: 972 88 17 79
+vmv.puigcerda.cat - ajpuigcerdaQpuigcerda.cat
+
+SERRA
+ROURA
+VILA
+MORILLO
+TUBAU
+PORTELLA
+PUY
+MARTINEZ
+COELLO
+GRACIA
+ABRAHAM
+GOMEZ
+FABREGA
+DIAZ
+FORMENTI
+GARCIA
+FLORES
+VILCHEZ
+LOPEZ
+MAGARINOS
+VERESHCHAR
+
+BELTRAN
+CALVET
+EXPOSITO
+RODRIGUEZ
+ROSIAS
+RICART
+CAZORLA
+VIDAL
+COELLO
+MALAGON
+
+S
+ROTGER
+
+x
+FERNSNDEZ
+
+0
+
+LOPEZ,
+
+EEbbSITO
+
+SP
+803
+
+MaIBENO
+i
+
+CAREN ZA
+CEBDA.
+
+AL
+
+OD
+
+LC
+
+Codi Validació: 98535SZCCZVVGGVVE47QPGDR93M J Verificació: http://puigcerda.eadministracio.cal
+
+<!-- pàgina 6 -->
+
+Ajuntament de Puigcerdà
+
+
+Il no havent més assumptes que tractar i complint l'objecte de l'acte, Albert Pifieira
+Brosel Alcalde aixeca la Sessió sent les 21:00 hores, del qual com Secretaria dono fe.
+
+4B
+4B
+4B
+4B
+4B
+5U
+5U
+5U
+5U
+5U
+5U
+5U
+5U
+5U
+
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+ESCOLES NOVES DE L'ESTANY
+
+V.0 P0
+
+Alcalde,
+
+Signatura.: Alcalde
+
+V151
+V152
+v2
+
+V251
+V252
+
+PS1
+PS2
+Vi
+V151
+V152
+v2
+V251
+V252
+
+40560774X XURXO MANUEL
+
+76/0591/C MARIA PILAR
+
+44448744NN MARIA DEL CARMEN
+
+40556309H JOSE
+4055/052VV. MARIA ANGELS
+37314/29N EMILIO
+405552544 TERESA
+46546202X
+405641596V. ANDREA
+73766612T
+40562409T —PAULA SORAYA
+40560903N OSCAR
+40560793V. COT
+
+12314708VV. MANUELA
+
+Secretaria,
+
+FRANCISCO JAVIER
+
+MARIA INMACULADA
+
+OTERO
+MEDEIROS
+MOREIRAS
+PEINADO
+RIBOT
+LOPEZ
+PEITX
+MUNOZ
+GUIRAO
+MARTINEZ
+VARAS
+ESTEBAN
+ARTIGAS
+GONZALEZ
+
+Signatura.: Secretaria.
+
+Plaça de l'Ajuntament , 1 — 17520 Puigcerdà (Girona) Tel: 972 88 06 50 Fax: 972 88 17 79
+
+vvmv.puigcerda.cat - ajpuigcerdaQpuigcerda.cat
+
+VAZQUEZ
+ESTEVEZ
+ATANES
+MUNIZ
+TALLANT
+ALVAREZ
+MOZO
+MARTINEZ
+CANO
+LOPEZ
+REDONDO
+QUERENCIA
+ESTHER
+CARROMER
+
+Número : 2016-0003 Data : 06/07/2016
+
+LLLEAMEXMALEUAAI CA CESE
+
+Codi Validació: 98535SZCCZVVGGVVE47QPGDR93M / Verificació: http://puigcerda.eadministracio.cat/
+

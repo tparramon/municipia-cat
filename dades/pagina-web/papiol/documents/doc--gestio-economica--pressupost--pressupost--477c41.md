@@ -1,0 +1,289 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--477c41"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08158"
+titol: "Modificació de crèdit 02"
+url: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/infoeconomicapressu/2022/2022_modifica_02.pdf"
+data: "2022"
+pdf: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/infoeconomicapressu/2022/2022_modifica_02.pdf"
+pagines: 5
+paraules: 2156
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+ACORD JUNTA DE GOVERN (TD02-011): **ACORD_JGL _2405J22_16032022** 
+
+SIGNATURES 
+
+ESTAT 
+
+**SIGNAT** 16/03/2022 09:56 
+
+ALTRES DADES 
+
+Codi per a validació: **DXYUU-NMMG8-WY2LE Pàgina 1 de 5** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari, de Ajuntament del Papiol. Signat 16/03/2022 09:56 
+
+
+MD2022 
+
+# <mark>ACORD DE JUNTA DE GOVERN LOCAL</mark> 
+
+L’Ajuntament del Papiol ha adoptat en data **15/03/2022** , l’Acord de la Junta de Govern Local número **2405J22** que es transcriu a continuació: 
+
+**EXP.E:2022_51: MODIFICACIÓ DE CRÈDITS (MC) DEL PRESSUPOST GENERAL D’AQUEST AJUNTAMENT NÚMERO MC/02/2022 DE L’EXERCICI ECONÒMIC 2022.** 
+
+Vista la incoació d’aquestes actuacions administratives de modificació de crèdits (MC) del pressupost del corrent exercici econòmic. 
+
+Vist que el pressupost general de 2022 va ser expressament prorrogat per l’acord de la Junta de Govern Local número 2523J21 de data 28/12/2021 i, que el nou pressupost va ser aprovat inicialment pel Ple municipal de 27/01/2022 (acord núm. 0701P22). 
+
+Vista la necessitat inajornable d’atendre determinades despeses per a les quals no existeix crèdit suficient i/o idoni, tot això, segons els documents incorporats i el detall que s’indica a les actuacions instruïdes. 
+
+Vist que actualment esta en fase de tramitació, el tancament comptable i l’aprovació de la liquidació del pressupost de l'exercici 2021. 
+
+Atesos els imports _positius/negatius_ corresponents al Romanent per a despeses generals ( **RTDG** ) i al del <u>Romanent amb finançament afectat</u> ( **RTFA** ), els quals s’han quantificat estimativament, _en el marc de la base d’execució núm. 12 apartat 5 del pressupost vigent_ , com a suficients per finançar la present **MC** ; a reserva en tot cas, de la liquidació/tancament comptable de l’exercici de 2020 que s’aprovi en el seu dia. 
+
+Atès que en relació a les presents actuacions és essencialment aplicable la regulació continguda a les normes següents: 
+
+- Llei Reguladora de les Bases de Règim Local, 7/1985, de 2 d’abril **(LRBRL)** . 
+
+- Reial Decret Legislatiu 2/2004, de 5 de març pel qual s’aprova el Text refós de la Llei Reguladora de les hisendes locals **(TRLRHL)** . 
+
+- Decret Legislatiu 2/2003, de 28 d’abril pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya **(TRLLMRLC)** . 
+
+- Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic ( **LRJSP)** . 
+
+- Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques **(LPACAP)** . 
+
+- Reial Decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d’Administració local amb habilitació de caràcter nacional **(RD128/18)** . 
+
+- Reial Decret 424/2017, de 28 d’abril, pel qual es regula el règim jurídic del control intern a les entitats del sector públic local **(RD424/17)** . 
+
+- Llei Orgànica 2/2012, de 27 d’abril, d’Estabilitat Pres. i Sostenibilitat Financera **(LOEPSF)** . 
+
+- Llei 47/2003, de 26 de novembre, General Pressupostària **(LGP)** . 
+
+- Reial Decret 500/1990, de 20 d’abril, pel qual es desenvolupa el Capítol primer del Títol VI de la TRLRHL, en matèria de pressupostos **(RD500/90)** . 
+
+- Bases d’execució vigents dels Pressupostos Generals d’aquest Ajuntament **(BEPPGG)** . 
+
+- I que són també d’aplicació, la resta de les disposicions concordants amb les anteriors o que les desenvolupen.
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**SIGNAT** 16/03/2022 09:56 
+
+ALTRES DADES 
+
+Codi per a validació: **DXYUU-NMMG8-WY2LE Pàgina 2 de 5** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari, de Ajuntament del Papiol. Signat 16/03/2022 09:56 
+
+ESTAT 
+
+
+MD2022 
+
+- Atès que en relació a la present modificació de crèdits (MC), aquesta Administració formula les consideracions que s’indiquen a continuació: 
+
+**<u>1.</u>** Que l’òrgan competent per a l’aprovació del present expedient de modificació de crèdits és la Junta de Govern Local per delegació/desconcentració de l’Alcaldia de conformitat amb la TRLRHL, la LRBRL, el RD 500/90 i BEPPGG. 
+
+**<u>2.</u>** Que l’expedient inclou els següents tipus d’operacions MC: a) incorporació de romanents <u>de crèdit (</u> **IC** ), b) transferències de crèdit ( **TC** ). 
+
+**<u>3.</u>** Que pel que fa al finançament i de la seva capacitat de finançament.de la/les citada/es operacions pressupostàries de MC és el que seguidament s’especifica: 
+
+- Els **IC** es financen en part amb al _<u>Romanent per a despeses generals</u>_ (RTDG) i en part també, amb al _<u>Romanent amb finançament afectat</u>_ (RTFA) que resulten quantificats estimativament i a reserva del  tancament comptable de l’exercici de 2021. 
+
+- Les **TC** són neutres i no requereixen finançament addicional perquè no es produeix cap increment de despesa, atès que es compensen amb les variacions (increments i/o decrements) de les aplicacions pressupostàries de despesa afectades. 
+
+**<u>4.</u>** Que els ingressos venen produint-se amb relativa normalitat dintre de l’actual context socioeconòmic caracteritzat per la pandèmia de la Covid-19. 
+
+**<u>5.</u>** Que pel que en relació a les presents actuacions cal ressenyar els indicadors econòmics i/o pressupostaris següents: 
+
+El període mig de pagament global a proveïdors (PMP) corresponent a l’últim trimestre verificat, de conformitat amb els registres de la comptabilitat municipal, no supera els 30 dies. 
+
+L’Ajuntament del Papiol te una ràtio d’endeutament poc significativa i en qualsevol cas, no excedeix el seu volum total de deute del 75%. 
+
+En anteriors modificacions de crèdit (MC) el **<u>RTDG</u>** <u>utilitzat ha estat de</u> **1.120.069,15** €, import que resulta de la MC 01/2022 i pel que fa al **<u>RTFA</u>** <u>incorporat, ha estat de</u> **419.715,53** també resultant de la citada MC. 
+
+El Consell de Ministres al Congrés dels Diputats la suspensió de les regles fiscals i així ha estat acordat, pels exercicis 2020, 2021 i 2022. 
+
+La suspensió de les regles fiscals ha suposat que el superàvit no hagi de destinar-se a amortitzar deute, de manera que la regla continguda en l’article 32 de la LOEPSF pot no aplicar-se, a partir del moment en que s’hagin suspès les regles fiscals, en relació amb el superàvit de 2019, de 2020 i de 2021, i el seu destí a 2020, 2021 i 2022 respectivament. 
+
+**<u>6.</u>** Que en definitiva, existeixen els recursos suficients i/o la capacitat de finançament necessària per atendre les dotacions econòmiques contingudes a la present modificació de crèdits (MC), sense que es produeixi cap  trencament de l’equilibri pressupostari. 
+
+Ateses les consideracions anteriors, així com la informació i/o documentació justificativa del
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** ACORD JUNTA DE GOVERN (TD02-011): **ACORD_JGL _2405J22_16032022** 
+
+SIGNATURES 
+
+**SIGNAT** 16/03/2022 09:56 
+
+ALTRES DADES 
+
+Codi per a validació: **DXYUU-NMMG8-WY2LE Pàgina 3 de 5** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari, de Ajuntament del Papiol. Signat 16/03/2022 09:56 
+
+ESTAT 
+
+
+MD2022 
+
+present procediment d’aprovació de modificació/ns de crèdit/s. 
+
+Atès el que es disposa en matèria de modificacions de crèdit, a la _secció segona_ del _capítol primer_ del títol VI del **TRLRHL** , i a la _secció segona_ del _capítol segon_ del **RD 500/90.** 
+
+Atesa la proposta que ha estat formulada per l’òrgan instructor mitjançant la unitat administrativa (CPA) tramitadora, així com les modificacions adoptades i incorporades a la present resolució. 
+
+## **ES RESOL** 
+
+**Primer.-** Aprovar l’expedient de modificació de crèdits (MC) núm. 02/2022 del pressupost de l’Ajuntament del Papiol corresponent a l’exercici econòmic de 2022, que inclou els següents tipus d’operacions pressupostàries i/o jurídiques: 
+
+### **A. INCORPORACIÓ DE ROMANENTS DE CRÈDIT (IC) B. TRANSFERÈNCIES DE CRÈDIT (TC)** 
+
+**Segon.-** Fer avinent que el detall de les modificacions que s’aproven al present expedient és el que s’especifica en síntesi a continuació: 
+
+### **<mark>A. INCORPORACIÓ DE ROMANENTS DE CRÈDIT (IC)</mark>** 
+
+||**Estat de despes**<br>|**es**<br>||||
+|---|---|---|---|---|---|
+|Aplicació pres.|Descripció de la despesa|Crèdit actual|Variació|Sig.|Crèdit final|
+|36.323.21200|Repar.Mantenim.Edificis construc.Educació<br>(CEIP)|30.000,00|427,48|+|30.427,48|
+|36.326.21200|Repar.Mantenim.Edificis construc.Educació<br>(EMMP)|10.000,00|213,79|+|10.213,79|
+|36.3321.21200|Repar.Mantenim.Edificis construc.Biblioteca|5.827,87|427,57|+|6.255,44|
+|36.920.21200|Repar.Mantenim.Edificis construc.Serveis<br>generals|30.000,00|213,79|+|30.213,79|
+|36.150.61041|Proj.Inversió (PI) Mobilitat<br>(0000XarxaViariaUrbanaMillora)|99.944,89|21.921,33|+|121.866,22|
+|36.1532.21000|Repar.Mantenim.Infrastruc.Xarxa viaria urbana|204.279,10|8.482,10|+|212.761,20|
+|31.151.22706|Estud.Treballs tècnics.Territori(EstudisPlans)|15.150,95|105.921,80|+|121.072,75|
+|36.920.62201|Proj.Inversió (PI) Equipaments<br>(0000AntiguCasesMestres)|0,01|19.083,28|+|19.083,29|
+|36.3321.63211|<sup>Proj.Inversió (PI) Equipaments</sup><br>(0000BibliotecaMillora)|0,01|1.512,50|+|1.512,51|
+|31.942.76404|Transferències (capital) a AMB. Programa<br>PACTE 2020-2023|33.562,05|735.000,00|+|768.562,05|
+|**TOTAL**|||**893.203,64**|||
+||**Estat d’ingress**<br>’|**os**<br>||Sign||
+|Aplicació pres.|Descripció de lingrés|Previ. actual|Variació|.|Previ. final|
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ESTAT 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari, de Ajuntament del Papiol. Signat 16/03/2022 09:56 
+
+**SIGNAT** 16/03/2022 09:56 
+
+ALTRES DADES 
+
+Codi per a validació: **DXYUU-NMMG8-WY2LE Pàgina 4 de 5** 
+
+
+MD2022 
+
+|22.87000|Incorporació de romanents per a despeses<br>generals|1.120.069,16|891.691,14|**+**|2.011.760,30|
+|---|---|---|---|---|---|
+|22.87010|Incorporació de romanents per a despeses<br>amb finançament afectat|419.715,54|1.512,50|**+**|421.228,04|
+|**TOTAL**|||**893.203,64**|||
+
+
+### **<mark>B. TRANFERÈNCIES DE DE CRÈDIT (TC)</mark>** 
+
+### **Estat de despeses** 
+
+|Aplicació pres.|Descripció de la despesa|Crèdit actual|Variació|Sign.|Crèdit final|
+|---|---|---|---|---|---|
+|45.432.46700|Transferències (INST.).Quotes Consorci<br>Turisme|1.600,00|17,00|+|1.617,00|
+|45.430.22706|Estud.Treballs tècnics.Promoció del comerç|12.293,89|17,00|-|12.276,89|
+|**TOTAL**|||**0,00**|||
+
+
+|||**Estat d’ingressos**||||
+|---|---|---|---|---|---|
+|Aplicació pres.|Descripció de l’ingrés|Previ. actual|Variació|Sign.|Previ. final|
+|-|Sense variacions|-|-|+/-|-|
+|**TOTAL**|||**00,00**|||
+
+
+**Tercer.-** Determinar que de conformitat amb la modificació aprovada als punts anteriors, el **resum per capítols** es veurà incrementat globalment en **893.203,64** € ( **IC:** 893.203,64 € + **TC:** 00,00 €). 
+
+**Quart.-** Acordar complementàriament i en relació als punts dispositius anteriors les següents determinacions: 
+
+- **a)** L’executivitat del punts anteriors i el corresponent registre al sistema d’informació comptable de les operacions aprovades. 
+
+- **b)** La correcció del contingut del punt dispositiu segon de l’acord de la JGL núm. 1003J22 de data 15/02/2022, en allò que fa referencia concretament a l’apartat **<u>C.</u>** <u>de de la MC/01/2022,</u> el qual resa substituït pel següent quadre: 
+
+### **<mark>C. INCORPORACIÓ DE ROMANENTS DE CRÈDIT (IC)</mark>** 
+
+||**Estat de despeses**|||||
+|---|---|---|---|---|---|
+|Aplicació pres.|Descripció de la despesa|Crèdit actual|Variació|Sig.|Crèdit final|
+|38.1532.61924|<sup>Proj.Inversió (PI) Reurbanització</sup><br>(2021CarrerFrancescMacià)|0,01|86.792,35|+|86.792,36|
+|**TOTAL**|||**86.792,35**|||
+||**Estat d’ingressos**|||||
+|Aplicació pres.|Descripció de l’ingrés|Previ. actual|Variació|Sign.|Previ. final|
+|22.87000|Romanent tresoreria per despeses<br>generals(RTDG)|1.097.940,35|22.128,81|+|1.120.069,16|
+
+<!-- pàgina 5 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ESTAT 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari, de Ajuntament del Papiol. Signat 16/03/2022 09:56 
+
+**SIGNAT** 16/03/2022 09:56 
+
+ALTRES DADES 
+
+Codi per a validació: **DXYUU-NMMG8-WY2LE Pàgina 5 de 5** 
+
+
+MD2022 
+
+|22.87010|Romanent tresoreria per despeses<br>finançament afectat(RTFA)|355.052,00|64.663,54|+|419.715,54|
+|---|---|---|---|---|---|
+|**TOTAL**|||**86.792,35**|||
+
+
+**Cinquè.-** Informar que contra l’aprovació d’aquesta disposició normativa, que correspon a la competència de l’Alcaldia i que posa fi i exhaureix la via administrativa, es poden interposar els recursos següents: 
+
+- CONTENCIÓS ADMINISTRATIU davant la Sala Contenciosa-Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos. 
+
+- QUALSEVOL ALTRE recurs o acció que considereu oportú i sigui procedent de conformitat amb la normativa vigent. 
+
+Pel que fa als terminis per a la interposició dels recursos anteriors es comptaran a partir del dia següent a la recepció de la notificació o, si és el cas, de la darrera publicació apareguda al diari o butlletí oficial. 
+
+**Sisè.-** Practicar, en relació a l’exteriorització i difusió interna d’aquest acte, els tràmits següents: <u>AVISOS INTERNS: Al Departament d’Intervenció i Tresoreria (CPA, MGS, PAS i EMM ), al</u> de Secretaria General (ADR i SCN) i als caps de Departament. 
+
+**Setè.-** Adoptar les anteriors decisions per unanimitat dels membres presents. 
+
+S’expedeix aquesta còpia autèntica, identificant el número de resolució/acord, per a la seva incorporació a l’expedient/s corresponent/s. 
+
+|**Certificat**(signatura electrònica)|**Òrgan col·legiat**(de govern)|
+|---|---|
+|**Alfons Díaz Rodríguez**|<br>**Junta Govern Local.**|
+|<br>**SECRETARI**|**DATA DE SESSIO 15/03/2022**|
+

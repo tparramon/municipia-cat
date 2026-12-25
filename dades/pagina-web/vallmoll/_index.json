@@ -1,0 +1,301 @@
+{
+ "municipi": {
+  "ine": "43160",
+  "nom": "Vallmoll",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "http://www.vallmoll.cat",
+  "slug_portal": "vallmoll"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-densenyament"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-dagricultura"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "http://www.vallmoll.cat/ajuntament/ordenances-fiscals"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "http://www.vallmoll.cat/subvencions/bases-de-subvencions-en-materia-dhabitatge"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 8,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 8,
+  "documents_text": 8,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 48892,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 123
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c64f27",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43160",
+   "titol": "anunci_exp_838-2026",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/anunci_exp_838-2026.pdf",
+   "data": "2026",
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/anunci_exp_838-2026.pdf",
+   "dins_de": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-densenyament",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 951,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "db3b88dabeefcb82390bc7def49162a641a01538cb8d01901f2d81c35214a6cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c64f27.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e7c819",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43160",
+   "titol": "publicacio_bopt_18-12-2026_bdns-948150",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/publicacio_bopt_18-12-2026_bdns-948150.pdf",
+   "data": null,
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/publicacio_bopt_18-12-2026_bdns-948150.pdf",
+   "dins_de": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-densenyament",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 365,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4285607f0552d05e57152b7a12ecec04d59b2a80bc6f16b655378180a49973f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e7c819.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--828c41",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43160",
+   "titol": "sollicitud_dajuts_a_leducacio_v26_1",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/sollicitud_dajuts_a_leducacio_v26_1.pdf",
+   "data": null,
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/sollicitud_dajuts_a_leducacio_v26_1.pdf",
+   "dins_de": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-densenyament",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 664,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c3e0b318f2a8da63fc89ad1196ef8250ac6d4d7344bcab25154dd069e761f6c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--828c41.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--910036",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43160",
+   "titol": "anunci_bases_ajuts_a_leducacio",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/anunci_bases_ajuts_a_leducacio.pdf",
+   "data": null,
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/anunci_bases_ajuts_a_leducacio.pdf",
+   "dins_de": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-densenyament",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2630,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b7eeff05b859a6ab42c4f9aa11b82c4d0ff3931d820db1dd9e28f6863ec2a7e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--910036.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c3f0f6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43160",
+   "titol": "20251216_anunci_subv_foment_agrari_2025",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/20251216_anunci_subv_foment_agrari_2025.pdf",
+   "data": null,
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/20251216_anunci_subv_foment_agrari_2025.pdf",
+   "dins_de": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-dagricultura",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 466,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "feda804993dc17c930cbe0ea514736feb2869abc4718b7f8d0dc67e534e15e8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c3f0f6.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--57c5c4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43160",
+   "titol": "sollicitud_subvencio_al_foment_agrari_100_ibi",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/sollicitud_subvencio_al_foment_agrari_100_ibi.pdf",
+   "data": null,
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/sollicitud_subvencio_al_foment_agrari_100_ibi.pdf",
+   "dins_de": "http://www.vallmoll.cat/subvencions-ajuts-premis/subvencions-en-materia-dagricultura",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 608,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2a95fe4603e3e4fd0ea4ce5ea4b3996073d8e2c7758319e0f22e529ed35e2465",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--57c5c4.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7f3ec9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43160",
+   "titol": "bases_subvencions_en_materia_dhabitatge",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/bases_subvencions_en_materia_dhabitatge.pdf",
+   "data": null,
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/bases_subvencions_en_materia_dhabitatge.pdf",
+   "dins_de": "http://www.vallmoll.cat/subvencions/bases-de-subvencions-en-materia-dhabitatge",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6306,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "b8e9049889ac24d346b505c5aeed19f4d7f58e8fb0031a44b777517a7ca80940",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7f3ec9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--297d0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43160",
+   "titol": "ordenances_fiscals_2020",
+   "url": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/ordenances_fiscals_2020.pdf",
+   "data": null,
+   "pdf": "http://www.vallmoll.cat/sites/vallmoll/files/recursos/ordenances_fiscals_2020.pdf",
+   "dins_de": "http://www.vallmoll.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 36902,
+   "pagines": 103,
+   "extraccio": "mixt",
+   "sha256": "5fa46db257795b4ced2bf91967b4290beaaf1ec21711645e0535d364044578c8",
+   "format": "pdf",
+   "avisos": "1 de 103 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--297d0b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "6"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "20"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "9"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "16"
+     ],
+     "TX-AUTOTAXI": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ordenances_fiscals_2020"
+   }
+  }
+ ],
+ "pendents": 0
+}

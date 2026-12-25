@@ -1,0 +1,253 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7de6bb"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "25251"
+titol: "View"
+url: "https://www.vilanovasegria.cat/ajuts-atorgats/amb-la-col-laboracio-del-servei-catala-docupacio/joves-en-practiques-2025.pdf/view"
+data: "2026-02-20"
+pdf: "https://www.vilanovasegria.cat/ajuts-atorgats/amb-la-col-laboracio-del-servei-catala-docupacio/joves-en-practiques-2025.pdf/view"
+pagines: 5
+paraules: 637
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>al</u> <u><mark>contingut</mark> a la</u> <u><mark>navegació Informació de contacte</mark></u> 
+
+### Menú 
+
+- <u>Ajuntament</u> 
+
+   - <u>Alcaldia</u> 
+
+   - <u>Corporació municipal</u> 
+
+   - <u>Cartipàs Municipal</u> 
+
+   - <u>Plens</u> 
+
+   - <u>Ordenances - Reglaments -Calendari Fiscal</u> 
+
+   - <u>Tràmits i gestions</u> 
+
+   - <u>Informació Urbanística</u> 
+
+   - <u>Subvencions</u> 
+
+   - ○ <u>Atenció ciutadana</u> ○ <u>Pla intern d'igualtat de l'Ajuntament de Vilanova de Segrià</u> 
+
+   - <u>Pla antifrau Ajuntament de Vilanova de Segrià</u> 
+
+   - <u>Duprocim de Vilanova de Segrià</u> 
+
+   - <u>Pressupostos Participatius 2026</u> 
+
+- 
+
+   - <u>Entitats i associacions</u> 
+
+   - <u>Telèfons d'interès</u> 
+
+   - <u>Empreses i Serveis: "A Vilanova hi ha de tot"</u> 
+
+   - <u>Calendari de recollida de residus</u> 
+
+   - <u>Pista de Padel de Vilanova de Segrià</u> 
+
+   - <u>Parc Interior</u> 
+
+   - ○ <u>Lo Gimnàs</u> 
+
+   - <u>El terme municipal</u> 
+
+   - <u>El poble de Vilanova de Segrià</u> 
+
+   - <u>La població i l'economia</u> 
+
+- 
+
+<u>Serveis d'interès</u>   <u>Telèfons d'interès</u>     <u>Parc Interior</u> ○ <u>Lo Gimnàs El Municipi</u> ○ <u>En xifres</u>  <u>El terme municipal</u>   ○ <u>La història Actualitat</u>
+
+<!-- pàgina 2 -->
+
+- <u>Agenda</u> 
+
+   - <u>Butlletí Municipal</u> 
+
+   - <u>Destacats</u> 
+
+   - ○ <u>Accions Culturals</u> ○ <u>Consulta Pública Modificació del Reglament de l'Espai Gimnàs</u> 
+
+- <u>Tràmits i gestions</u> 
+
+Cerca Cerca 
+
+<u>[image] Ajuntament de Vilanova de Segrià</u> 
+
+- ○ <u>https://www.facebook.com/ajuntamentvilanovasegria</u> 
+
+   - <u>https://www.instagram.com/ajuntamentvilanovadesegria</u> 
+
+- Choose language Sense opcions 
+
+- 
+
+- <u>Alcaldia</u> 
+
+- <u>Corporació municipal</u> 
+
+- <u>Cartipàs Municipal</u> 
+
+- <u>Plens</u> 
+
+- <u>Ordenances - Reglaments -Calendari Fiscal</u> 
+
+- <u>Tràmits i gestions</u> 
+
+- <u>Informació Urbanística</u> 
+
+- <u>Subvencions</u> 
+
+- <u>Atenció ciutadana</u> 
+
+- ○ <u>Pla intern d'igualtat de l'Ajuntament de Vilanova de Segrià</u> 
+
+- <u>Pla antifrau Ajuntament de Vilanova de Segrià</u> 
+
+- <u>Duprocim de Vilanova de Segrià</u> 
+
+- <u>Pressupostos Participatius 2026</u> 
+
+• 
+
+- <u>Entitats i associacions</u> 
+
+- <u>Telèfons d'interès</u> 
+
+- <u>Empreses i Serveis: "A Vilanova hi ha de tot"</u> 
+
+- <u>Calendari de recollida de residus</u>
+
+<!-- pàgina 3 -->
+
+- <u>Pista de Padel de Vilanova de Segrià</u> 
+
+   - <u>Parc Interior</u> 
+
+   - <u>Lo Gimnàs</u> 
+
+- 
+
+   - <u>En xifres</u> 
+
+   - ○ <u>El terme municipal</u> 
+
+   - <u>El poble de Vilanova de Segrià</u> 
+
+   - ○ <u>La població i l'economia</u> 
+
+   - <u>La història</u> 
+
+- 
+
+   - <u>Agenda</u> 
+
+   - <u>Butlletí Municipal</u> 
+
+   - <u>Destacats</u> 
+
+   - <u>Accions Culturals</u> icació del Reglament de l'Espai 
+
+   - <u>Consulta Pública Modificació del Reglament de l'Espai Gimnàs</u> 
+
+- 
+
+## **Cercador** 
+
+Cerca 
+
+[image] 
+
+## **Sou a:** 
+
+1. <u>Inici</u> 
+
+2. <u>Ajuts atorgats</u> 
+
+3. <u>Amb la col·laboració del Servei Català d'Ocupació</u> 
+
+4. Joves en pràctiques 2025 
+
+# **Joves en pràctiques 2025**
+
+<!-- pàgina 4 -->
+
+<u>[image] Joves en pràctiques 2025.pdf</u> — 185 KB 
+
+### <u>Navegació</u> 
+
+- <u>Amb la col·laboració de la Diputació de Lleida</u> 
+
+- <u>Amb la col·laboració de la Generalitat de Catalunya.</u> 
+
+- <u>[image] Amb la col·laboració del Servei Català d'Ocupació</u> 
+
+   - <u>[image] Joves en pràctiques 2025</u> 
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+### Compartir 
+
+- <u>facebook</u> 
+
+- <u>twitter</u> 
+
+- <u>linkedin</u> 
+
+- <u>Whatsapp</u> 
+
+<u>[image]</u> 
+
+### <u>Ajuntament de Vilanova de Segrià</u> 
+
+Ajuntament de Vilanova de Segrià 
+
+Casa Consistorial, Vilanova de Segrià | 25133 | Tel: <u>973777081</u> | Fax: 973777231 
+
+<u>ajuntament@vilanovasegria.cat</u> | P2531300H 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u>
+
+<!-- pàgina 5 -->
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+- <u>https://www.facebook.com/ajuntamentvilanovasegria</u> 
+
+- <u>https://www.instagram.com/ajuntamentvilanovadesegria</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar Cerca
+

@@ -1,0 +1,54 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f3e4f6"
+tipus: "pagina-web"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08166"
+titol: "Anunci contractació"
+url: "https://www.poblalillet.cat/media/repository/documents/ajuntament/oferta_publica_d_ocupacio/informador_turistic_2024/Anunci_aprovacio_contractacio.pdf"
+pdf: "https://www.poblalillet.cat/media/repository/documents/ajuntament/oferta_publica_d_ocupacio/informador_turistic_2024/Anunci_aprovacio_contractacio.pdf"
+pagines: 1
+paraules: 281
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**PROMOCIÓ ECONÒMICA LILLET, S.L.** Pl. de l’Ajuntament, s/n <u>08696 – La Pobla de Lillet</u> Tel. 938236011 – Fax 938236403 CIF. B-63670723 
+
+# **ANUNCI** 
+
+Per resolució de Presidència núm. 2024-0023 de 2 de maig de 2024, en relació al procés de selecció per urgència per a un lloc de treball d’informador/a de suport turístic a l’oficina de turisme-Jardins Artigas de La Pobla de Lillet, com a personal laboral temporal no permanent, s’han adoptat els següents acords: 
+
+=” **Primer.** Aprovar la contractació temporal del Sr. SANTIAGO NOHALES NIETO, el qual ha obtingut la millor puntuació, amb el següent detall: 
+
+
+- Lloc de treball. Informador/a turístic 
+
+- Jornada: Parcial de 20 hores de treball a realitzar durant els caps de setmana, festius i segons necessitats del servei. 
+
+- Categoria: Grup C2 complement destí 17 
+
+- Contracte temporal de duració determinada per circumstancies de la producció. 
+
+- Durada: del 04/05/2024 al 03/11/2024 
+
+- Sou mensual brut (jornada 20h) amb prorrata pagues extres inclòs: 754,48€ 
+
+**Segon.** Constituir borsa de treball amb els següents candidats per possibles noves necessitats de contractació per aquesta temporada turística 2024: 
+
+|Ordre|Candidats|
+|---|---|
+|1|Lluis Rafols Ribas|
+
+
+**Tercer.** Notificar els presents acords als interessats, als serveis administratius per a la tramitació de l’alta en la seguretat social i confecció dels corresponents contractes laborals. 
+
+**Quart.** Publicar la present contractació laboral temporal a la seu electrònica de l’Ajuntament de La Pobla de Lillet (https://lapobladelillet.eadministracio.cat). 
+
+**Cinquè.** Donar compte de la present resolució en el pròxim Consell d’Administració de la Societat municipal que es celebri.“== 
+
+La Pobla de Lillet, 2 de maig de 2024. 
+
+El President, Sr. Enric Pla Aramberri.
+

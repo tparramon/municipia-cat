@@ -1,0 +1,85 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e1f684"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "17233"
+titol: "ANUNCI PLE 28112024"
+url: "http://vilobidonyar.cat/wp-content/uploads/2024/11/ANUNCI-PLE-28112024.pdf"
+data: "2024-11-25"
+pdf: "http://vilobidonyar.cat/wp-content/uploads/2024/11/ANUNCI-PLE-28112024.pdf"
+pagines: 1
+paraules: 429
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de
+Vilobi d'Onyar
+
+D'acord amb el que disposa l'article 229.1 del Reglament d'organització, funcionament i règim
+jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre, es fa
+públic que s'ha convocat Sessió Ordinària del Ple de la Corporació, que es farà a la Sala
+dels Baixos de Can Roscada, el proper dia 28 DE NOVEMBRE DE 2024 a les 20:00
+hores, amb el seguent ORDRE DEL DIA:
+
+ANUNCI
+
+1.- LECTURA Il APROVACIÓ DE L'ACTA ANTERIOR (SESSIÓ ORDINÀRIA DEL 26 DE SETEMBRE
+DE 2024)
+
+2.- SUPERVISIÓ D'ÒRGANS DE GOVERN:
+
+2.1.- DONAR CONEIXEMENT DE LES JUNTES DE GOVERN LOCAL
+
+2.2.- DONAR CONEIXEMENT DELS DECRETS DE L'ALCALDIA
+
+2.3.- DONAR COMPTE DE L'EXECUCIÓ PRESSUPOSTÀRIA I DELS INFORMES DE TRESORERIA,
+LLEI DE LA MOROSITAT I PERÍODE MITJÀ DE PAGAMENT DEL TERCER TRIMESTRE DE
+2024
+
+2.4.- DONAR COMPTE DE LA SENTENCIA 3798/2024 DICTADA PEL TRIBUNAL SUPERIOR DE
+JUSTICIA DE CATALUNYA EN EL RECURS ORDINARI NÚM. 276/2019
+
+2.5.- DONAR COMPTE DE LA SENTÈNCIA 2949/2024 DICTADA PEL TRIBUNAL SUPERIOR DE
+JUSTICIA DE CATALUNYA EN EL RECURS ORDINARI NÚM. 145/2022
+
+83.- PROPOSTES D'ACORD: i
+
+3.1.- APROVACIÓ INICIAL DEL PROJECTE EXECUTIU DE LA MILLORA DE L'EFICIENCIA DE LA
+XARXA D'AIGUA DE VILOBÍ D'ONYAR
+
+3.2.- PROPOSTA DE NOMENAMENT DEL/DE LA JUTGE/SSA DE PAU SUBSTITUT/A DE VILOBÍ
+D'ONYAR
+
+3.3.- APROVACIÓ DEL PRESSUPOST DE L'EXERCICI 2025
+
+3.4.- APROVACIÓ INICIAL DEL REGLAMENT MUNICIPAL REGULADOR DEL SERVEI DE TAX
+
+3.5.- APROVACIÓ CONVENI ENTRE EL MINISTERI DE L'INTERIOR (DIRECCIÓ GENERAL DE LA
+POLICIA) l L'AJUNTAMENT DE VILOBÍ D'ONYAR PER A LA INSTAL:LACIÓ D'UN PUNT
+D'ACTUALITZACIÓ DE DOCUMENTACIÓ (PAD)
+
+3.6.- INFORME RELATIU A L'ACORD DE L'AJUNTAMENT DE SANTA COLOMA DE FARNERS
+D'ALTERACIÓ DELS TERMES MUNICIPALS DE SANTA COLOMA DE FARNERS I VILOBÍ
+D'ONYAR
+
+4.- PROPOSTES I MOCIONS:
+
+4.1.- MOCIÓ DE SUPORT A LA DECLARACIÓ DE PRADA EN DEFENSA DEL CATALÀ
+
+4.2.- MOCIÓ PER A UNS POBLES I CIUTATS SEGURS I COHESIONATS
+
+4.3.- MOCIÓ EN SUPORT DELS CONSELLS COMARCALS PER UN MILLOR FINANÇAMENT
+
+5.- ASSUMPTES URGENTS
+6.- INFORMACIÓ SOBRE TEMES I GESTIONS MUNICIPALS
+7.- TORN DE PRECS I PREGUNTES
+
+De conformitat amb el que estableix l'article 70.1 de la Llei 7/1985, de 2 d'abril, reguladora de
+les bases de règim local, la sessió serà pública.
+
+Vilobí d'Onyar, a data de la signatura electrònica.
+L'alcalde,
+

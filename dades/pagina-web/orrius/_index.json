@@ -1,0 +1,1021 @@
+{
+ "municipi": {
+  "ine": "08153",
+  "nom": "Òrrius",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.orrius.cat",
+  "slug_portal": "orrius"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.orrius.cat/ajuntament/normativa-municipal"
+   },
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://www.orrius.cat/orrius/el-poble/entitats-i-associacions"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 29,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 29,
+  "documents_text": 29,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 109736,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 361
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5af784",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "01. Impost de béns immobles (IBI)",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/01._IBI_definitiva_2024.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/01._IBI_definitiva_2024.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7290,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "6cc44144ab518006ce543dcd3bfc94f8e1d4d123c3bf26116ef3cb64c1bba831",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5af784.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "01. Impost de béns immobles (IBI)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60e088",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "02. Impost sobre vehicles de tracció mecànica (IVTM)",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/02.OF-IVTM.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/02.OF-IVTM.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3778,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "5f59ecdab2500ac99e1ea7728393bb9fbea590925d80f4e613b6b1f386a68b74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60e088.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "02. Impost sobre vehicles de tracció mecànica (IVTM)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--079c50",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "00. Ordenança general de gestió i recaptació",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/00.Ord._Gral._Gestio_i_recaptacio.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/00.Ord._Gral._Gestio_i_recaptacio.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17613,
+   "pagines": 41,
+   "extraccio": "text-natiu",
+   "sha256": "1409ea938fea145ac3d70433b5b657730b51d52cf81477597d8a98d8c1498a88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--079c50.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "00. Ordenança general de gestió i recaptació"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--445df2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "03. Impost sobre construccions, instal·lacions i obres (ICIO)",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/03._ICIO_definitiva_feb_23.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/03._ICIO_definitiva_feb_23.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4746,
+   "pagines": 15,
+   "extraccio": "mixt",
+   "sha256": "58e16e2c09e6a0b88e65cecf88976a4c67912f88272fd35021110ebb805c701f",
+   "format": "pdf",
+   "avisos": "1 de 15 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--445df2.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "detall": "03. Impost sobre construccions, instal·lacions i obres (ICIO)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d840c2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "04. Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/04.IIVTNU.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/04.IIVTNU.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8024,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "9bec45cbc91350079b7bd1b12561db1f3748db15cf174c0b73019901ac758cc2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d840c2.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "04. Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--826b26",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "05. Impost sobre activitats econòmiques",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/05.OF-IAE.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/05.OF-IAE.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3932,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "acc21076fe3cbb74f31e6b5b298d4727dd2ef1507c999879f7645c77b15639fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--826b26.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
+    "detall": "05. Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0042aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "06. Impost Contribucions Especials",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/06-of-contr_especials.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/06-of-contr_especials.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3868,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "cd4467ba3d0681a712997894b8671aa74f9970d8fca7cc7b08fb7bc17eb99225",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0042aa.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "detall": "06. Impost Contribucions Especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8e855",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "07. Taxa per expedició de documents administratius",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/07.OF-Tx_exp._docs.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/07.OF-Tx_exp._docs.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1571,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a75010f1391a298812770e1dcb88ac2170bc5fe4e42494605a7b4640fe58e356",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8e855.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "07. Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bdbd2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "09.Taxa serv. d'interv. administr. en l'activ. dels ciutadans i les empr. a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració resp., així com pels controls post. al'inici de l'activ., controls periòdics i revisions periòd",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/09.OF-Tx_interv_obr._i_activitats-_2022.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/09.OF-Tx_interv_obr._i_activitats-_2022.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2075,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ced61b515fdfbf2d3f57bc5600293602092623adcb0ecd6de0afef10e4b07309",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bdbd2.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "detall": "09.Taxa serv. d'interv. administr. en l'activ. dels ciutadans i les empr. a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració resp., així com pels controls post. al'inici de l'activ., controls periòdics i revisions periòd"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad87d9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "08. Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/08.OF-Llic._comuni_urbanis.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/08.OF-Llic._comuni_urbanis.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2497,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "eed553aa8d53c0859d283854e6159e9551681c99d9280d87fb2fbace0915f4ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad87d9.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
+    "detall": "08. Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cadbdf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "11. Taxa Clavegueram",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/11._of.tx_Clavegueram_2024.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/11._of.tx_Clavegueram_2024.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1378,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "39dc4b4889acd26def37c1772694eec0cc5341c88b86043d70e6591e993a1b34",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cadbdf.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
+    "detall": "11. Taxa Clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d6ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "12. Taxa de Cementiri Municipal",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/12-of-tx_cementiri.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/12-of-tx_cementiri.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1385,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "dd3d4708f43afe69470bd40b420c07123eecd1c6798195466e0b73cffe2bbe62",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d6ce.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ]
+    },
+    "detall": "12. Taxa de Cementiri Municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--176456",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "10. Impost Gestió de Residus",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/10._of-tx_residus_def_24.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/10._of-tx_residus_def_24.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2948,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "ae31eca29d6a88f353d05a0498a96690300431d62ddc52d6d80a6838f1791949",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--176456.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "detall": "10. Impost Gestió de Residus"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b31ddd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "13. Taxa d'ocupació del subsòl",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/13-of-tx__ocup_subsol.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/13-of-tx__ocup_subsol.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2588,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "db191596e3e7314237259552521faa58f4067b694934e33fbcbbd1d71685517e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b31ddd.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "detall": "13. Taxa d'ocupació del subsòl"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a9b89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "14.Taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments de serveis d'interés general.",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/14._of-tx_aprofi_empr_submi_grals.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/14._of-tx_aprofi_empr_submi_grals.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2265,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "68a3000d01163eaa4e77e4355278155ba4e64208f5bf8a832d09739b2070a3c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a9b89.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ]
+    },
+    "detall": "14.Taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments de serveis d'interés general."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff3fb5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "15. Taxa ocupació terrenys d'ús públic",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/15-of-tx-ocup_via_runes_tanq_puntals.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/normativa_fiscal/15-of-tx-ocup_via_runes_tanq_puntals.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1284,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a93120d9b7ef201f073aab5f6ea7fad2c103d5be31de8106b656e9a809415316",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff3fb5.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "15"
+     ]
+    },
+    "detall": "15. Taxa ocupació terrenys d'ús públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5b0ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "17.Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública.",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/17.of-tx_grua_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/17.of-tx_grua_municipal.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 565,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0ecfafef8f646a2e06fb10f8d826e5a190e9486952f409a1ad1345cce57f0c3f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5b0ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "17"
+     ]
+    },
+    "detall": "17.Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b7088",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "16.Taxa per utilització privativa o aprofitament especial de la via pública amb entrades de vehicles a traves de les voreres o de qualsevol altre espai de domini públic local i les reserves de via pública per aparcament, càrrega i descàrrega de merc",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/16.of-tx_guals.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/16.of-tx_guals.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1749,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "67dcd4315409f092794384e1e22d0e2b0f70ad199d3259d9147f021d8fe80863",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b7088.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
+    "detall": "16.Taxa per utilització privativa o aprofitament especial de la via pública amb entrades de vehicles a traves de les voreres o de qualsevol altre espai de domini públic local i les reserves de via pública per aparcament, càrrega i descàrrega de merc"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--628aac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "18.Taxa per l'obertura de sondatges o rases en terrenys d'ús públic i qualsevol remoguda en la via pública del paviment o de les voreres",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/18.of-tx_rases_en_terrenys_d_us_public.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/18.of-tx_rases_en_terrenys_d_us_public.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 956,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "24a5c94be12368a0724213fa53a977347b4849d2f8ecaa7bcbf52d84bc5f7b84",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--628aac.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "18"
+     ]
+    },
+    "detall": "18.Taxa per l'obertura de sondatges o rases en terrenys d'ús públic i qualsevol remoguda en la via pública del paviment o de les voreres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--983ad9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "19. Taxa per a l'ocupació de terrenys públics amb taules i cadires amb finalitat lucrativa",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/19.OF-Tx_ocup_taules_i_cadires_via_publ.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/19.OF-Tx_ocup_taules_i_cadires_via_publ.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1267,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "29b158d9cfba525ae777859a7096d8da17f4f7f01349ffb937f8755af2d2e98a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--983ad9.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "19"
+     ]
+    },
+    "detall": "19. Taxa per a l'ocupació de terrenys públics amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc01d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "21.Taxa per concessió de llicències i control de la publicitat estàtica",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/21.of-public_estatica_no_diba.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/21.of-public_estatica_no_diba.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1260,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f65cbc4d875bb1c643a2111bb5dc6d8e902ea2d40a86baba645c144b4ef98da8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc01d7.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "21"
+     ]
+    },
+    "detall": "21.Taxa per concessió de llicències i control de la publicitat estàtica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9418be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "22. Taxa ús instal·lacions i equipaments municipals",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/22._us_instal.lacions__definitiva_2024.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/22._us_instal.lacions__definitiva_2024.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2258,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "a25129364c97107bf4d3061f0227f252b400cab3ef17927b18e1100e84dc018d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9418be.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "22"
+     ]
+    },
+    "detall": "22. Taxa ús instal·lacions i equipaments municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3af4f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "23.Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/23.of-tx_parades_barraques.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/23.of-tx_parades_barraques.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1606,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3c4c1b82929f53a9e61e90b87f282395bad9f73f2e05697922c3425710180fb8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3af4f.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ]
+    },
+    "detall": "23.Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e2824",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "24.Taxa per la llicència d'autotaxi",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/24.of-tx_llicencia_auto_taxi.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/24.of-tx_llicencia_auto_taxi.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 889,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "239821610feb8fb37205281008523a063440a709f62f7c704f571ea40e18b146",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e2824.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "24"
+     ]
+    },
+    "detall": "24.Taxa per la llicència d'autotaxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37a22a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "25. Taxa per a la prestació de serveis i ús de la piscina municipal",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/25.OF-Tx_piscina.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/25.OF-Tx_piscina.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1034,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "44eb0947fe82daac042fea057a0d29b1903b0b6daa8b5090c7aa46f636a76105",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37a22a.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
+    "detall": "25. Taxa per a la prestació de serveis i ús de la piscina municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fabd7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08153",
+   "titol": "26. Reguladora rodatge de productes audiovisuals",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/26._Rodatge_productes_audiovisuals.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/ordenances_fiscals/26._Rodatge_productes_audiovisuals.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/pressupost-i-ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4604,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "14723aa77f979eb0a457c7ec6c1f022f991f74a9cc4cd0af2baf951de283a754",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fabd7.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "23"
+     ]
+    },
+    "detall": "26. Reguladora rodatge de productes audiovisuals"
+   }
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--a7dd7c",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08153",
+   "titol": "Díptic AFI",
+   "url": "https://www.orrius.cat/media/repository/entitats_i_associacions/diptic-AFI.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/entitats_i_associacions/diptic-AFI.pdf",
+   "dins_de": "https://www.orrius.cat/orrius/el-poble/entitats-i-associacions/afi-escola-orrius.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 700,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "cf05de7448f7e747fcc5fa46483eee0e34f7a5c758c9d16951f9441aecaf2d5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--a7dd7c.md"
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--2a7443",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08153",
+   "titol": "Programació Curs 2026-2027",
+   "url": "https://www.orrius.cat/media/repository/entitats_i_associacions/Escola_de_Musica.pdf",
+   "data": "2026",
+   "pdf": "https://www.orrius.cat/media/repository/entitats_i_associacions/Escola_de_Musica.pdf",
+   "dins_de": "https://www.orrius.cat/orrius/el-poble/entitats-i-associacions/escola-de-musica-dorrius.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cbfffd8a19ff45087302b3952c9df347442afd90318ae1072e2c11cb227682ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--2a7443.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cff35e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08153",
+   "titol": "Reglament municipal de mesures per fomentar i garantir el civisme i la convivència ciutadana a l'espai públic i reguladora de l'ús de la via pública Ajuntament d'Òrrius",
+   "url": "https://www.orrius.cat/media/repository/documents_oficials/reglconvciutad.pdf",
+   "data": null,
+   "pdf": "https://www.orrius.cat/media/repository/documents_oficials/reglconvciutad.pdf",
+   "dins_de": "https://www.orrius.cat/ajuntament/normativa-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 25446,
+   "pagines": 100,
+   "extraccio": "text-natiu",
+   "sha256": "f9a21290407a367c00e2ca9841ac23e31d3d65dfe5aaa1e5abaa9ca59062645f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cff35e.md"
+  }
+ ],
+ "pendents": 0
+}

@@ -1,0 +1,4078 @@
+{
+ "municipi": {
+  "ine": "25254",
+  "nom": "Vilanova de la Barca",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.vilanovadelabarca.cat",
+  "slug_portal": "vilanovadelabarca"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.vilanovadelabarca.cat/ajuntament/convenis"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.vilanovadelabarca.cat/ajuntament/informacio-urbanistica"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 79,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 79,
+  "documents_text": 79,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 51940,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 468
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a698a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 1: Impost sobre béns immobles",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-1-ibi-rustica-urbana-bices.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-1-ibi-rustica-urbana-bices.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 930,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "7f0b37bc4738562b43e3816ac6d389df690c20e762db3ad7092ecb8a6ac54155",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a698a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 1: Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--521267",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 2: Impost sobre vehicles de tracció mecànica",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-2-impost-vehicles-traccio-mecanica.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-2-impost-vehicles-traccio-mecanica.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 929,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "69fd15e98dbd07fcea9defeaa66c614d75b76105862daf76da9cba8ca820de6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--521267.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 2: Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4966bc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 3: Contribucions especials",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-3-contribucions-especials.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-3-contribucions-especials.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 922,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "9b353c15c48f1a502512240e0fe2a76e1573161f1dcb257e7e1afb515de212ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4966bc.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 3: Contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f33216",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 4: Taxa per llicències urbanístiques",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-4-taxa-per-llicencies-urbanistiques.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-4-taxa-per-llicencies-urbanistiques.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 937,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f235b4095c297c5cbf7f4f6105f43a2881d959dcfc0da6ed1d2baed6b492bd7c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f33216.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 4: Taxa per llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a94897",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 5: Taxa per llicència d'obertura d'establiments",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-5-taxa-per-llicencia-dobertura-destabliment.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-5-taxa-per-llicencia-dobertura-destabliment.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 933,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "bdf538efca6100ca89c2d7a56d61b2e24c46c149ec055c5270df650c024b8b53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a94897.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 5: Taxa per llicència d'obertura d'establiments"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67a37a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 6: Taxa de cementiri municipal",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-6-taxa-de-cementiri-municipal.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-6-taxa-de-cementiri-municipal.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 927,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "460cc0d21aaee7263eaf420035048bb5a19f71db43e6a426984e0eabb3c6ea64",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67a37a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 6: Taxa de cementiri municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3591b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 7: Taxa de clavegueram",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-7-taxa-de-clavegueram.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-7-taxa-de-clavegueram.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 926,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "56847e28db05d8f125dc8527ee7e1580fb59dcd186282a04ba93438a239b781d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3591b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 7: Taxa de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c46c30",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 8: Taxa per la prestació del servei de gestió de residus municipals",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-8-taxa-per-recollida-descombraries.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-8-taxa-per-recollida-descombraries.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 944,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "565af6923cb3b1a8608a5c6b47ded87fd04dc6cdd8e408b3e6110a5e7f723f01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c46c30.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 8: Taxa per la prestació del servei de gestió de residus municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e84d8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 9: Taxa per a la conservació de camins municipals",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-9-taxa-per-a-la-conservacio-de-camins-municipals.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-9-taxa-per-a-la-conservacio-de-camins-municipals.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 940,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e6fdf75dca07653e6d32684e95223e9abf06d3f71bd37346dad21a24335dbaa0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e84d8.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 9: Taxa per a la conservació de camins municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67a8fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 10: Taxa per parades del mercat setmanal en terrenys d'ús públic",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-10-taxa-per-parades-del-mercat-setmanal.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-10-taxa-per-parades-del-mercat-setmanal.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 940,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "313d76bc1fad37617f9e88b9c1bd84f180b66f299c4eaea2fb56473ddbb4a30d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67a8fb.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 10: Taxa per parades del mercat setmanal en terrenys d'ús públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a835d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 11: Taxa per aprofitament especial de domini públic local a favor d'empreses o entitats que utilitzen el domini públic per a prestar els serveis de subministraments",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-11-taxa-per-aprofitament-especial-del-domini-public-local.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-11-taxa-per-aprofitament-especial-del-domini-public-local.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 980,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "27e37dee30327004abb26ad1657f6819322cd782ab16e4f98781bae7d8500a9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1a835d.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "26"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "TX-AUTOTAXI": [
+      "25"
+     ],
+     "TX-EQUIPAMENTS": [
+      "27"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 11: Taxa per aprofitament especial de domini públic local a favor d'empreses o entitats que utilitzen el domini públic per a prestar els serveis de subministraments"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eed4ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 12: Taxa per la prestació del servei de veu pública",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-12-taxa-per-al-prestacio-del-servei-de-veu-publica.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-12-taxa-per-al-prestacio-del-servei-de-veu-publica.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 943,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "91e1c6f3bfc63997179ddcd4e3bdb841b452a317dbea1d5d375926491641900b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eed4ab.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 12: Taxa per la prestació del servei de veu pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5efec5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 13: Taxa de distribució d'aigua",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-13-reguladora-de-la-taxa-de-distribucio-daigua.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-13-reguladora-de-la-taxa-de-distribucio-daigua.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 941,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "75b56a2491e5d47b3f9d2e3fe53d5e8d7533dc7c354ae7eb0ca3c5ff38d1c163",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5efec5.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 13: Taxa de distribució d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--48a711",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 14: Taxa per la prestació del servei de bàscula municipal",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-14-taxa-per-la-prestacio-del-servei-de-bascula-municipal.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-14-taxa-per-la-prestacio-del-servei-de-bascula-municipal.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 943,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "2a0b94f2a484d67f03cdf44ed6bcd29d950763f6fa5d18dea8633a8a5eb7df36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--48a711.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 14: Taxa per la prestació del servei de bàscula municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb6d9c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 15: Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal.lacions anàlogues",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-15-preu-public-per-locupacio-de-terrenys-dus-public.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-15-preu-public-per-locupacio-de-terrenys-dus-public.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 978,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e2aa3ed9cfbcbfefaff6700c491057d1b0f87c83a96b094055323fe9afadbe0c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb6d9c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "26"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "TX-AUTOTAXI": [
+      "25"
+     ],
+     "TX-EQUIPAMENTS": [
+      "27"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 15: Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal.lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da9102",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 16: Impost sobre activitats econòmiques",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-16-impost-activitats-economiques.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-16-impost-activitats-economiques.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 927,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "289addc76e36b34a3329ca835e5acd380e650885b43ed285bea3d393a8b3f015",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da9102.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 16: Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad88e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 17: Taxa per la prestació dels serveis de piscines i instal.lacions anàlogues",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-17-taxa-per-la-prestacio-dels-serveis-de-piscines-i-instal-alcions-analogues.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-17-taxa-per-la-prestacio-dels-serveis-de-piscines-i-instal-alcions-analogues.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 947,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "50549703a1583fca2fc0effd7c75661a1d191f1010ec3afc4dd8fc987c617dbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad88e8.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "TX-AUTOTAXI": [
+      "25"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 17: Taxa per la prestació dels serveis de piscines i instal.lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5481e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 18: Taxa per les entrades de vehicles a través de les voreres (guals)",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-18-taxa-per-les-entrades-de-vehicles-a-traves-de-les-voreres-_guals_.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-18-taxa-per-les-entrades-de-vehicles-a-traves-de-les-voreres-_guals_.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 952,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "9e337f5aa12063ab1766659ca301a419f5015e14a88d79e090a12c7d962783fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5481e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 18: Taxa per les entrades de vehicles a través de les voreres (guals)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70e5af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 19: Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-19-taxa-per-la-retirada-de-vehicles-abandonats.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-19-taxa-per-la-retirada-de-vehicles-abandonats.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 950,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "dac80ecef68c80ed797cb87ab7a030a299adf3573342579dff73c9bac03c1a60",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70e5af.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 19: Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c8f1a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 20: Taxa pel servei d'escorxador municipal",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-20-taxa-pel-servei-descorxador-municipal.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-20-taxa-pel-servei-descorxador-municipal.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 932,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "6ee4a14d15d0ecb65321163396bff5c88c421a280829fad94aba76c56cfdfb27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c8f1a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 20: Taxa pel servei d'escorxador municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca2f80",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 21: Taxa per trànsit de bestiar sobre vies públiques i terrenys de domini públic local",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-21-taxa-per-transit-de-bestiar-sobre-vies-publiques-i-terrenys.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-21-taxa-per-transit-de-bestiar-sobre-vies-publiques-i-terrenys.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 951,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "afbeb9c32d9d6fdf619998fefccf94928b6531b8301448986061719cf4630aca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca2f80.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 21: Taxa per trànsit de bestiar sobre vies públiques i terrenys de domini públic local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61a649",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 22: Impost sobre construccions, instal.lacions i obres",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-22-impost-sobre-construccions-instal-lacions-i-obres.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-22-impost-sobre-construccions-instal-lacions-i-obres.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 933,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "afe423cb66ebcc81ed5dabeb57d7b87e546bc94c312605c00d2f3052ac0064af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61a649.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 22: Impost sobre construccions, instal.lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f86d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 23: Taxa per la utilització de l'Àrea privada de caça L-10.284 de Vilanova de la Barca",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-23-impost-sobre-despeses-sumptuaries-de-larea-privada-de-caca.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-23-impost-sobre-despeses-sumptuaries-de-larea-privada-de-caca.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 957,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "1ba2abbf4edf102f537bc5295743d8e4180180ac783f5e03691fd42275540f7c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f86d6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 23: Taxa per la utilització de l'Àrea privada de caça L-10.284 de Vilanova de la Barca"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d0802",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 24: Taxa del servei de llar d'infants municipal de Vilanova de la Barca",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-24-taxa-llar-infants-municipal.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-24-taxa-llar-infants-municipal.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 943,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "7361b2f411c05363711efa80d13c60b9d78b0030f30e47209683053e07a6ca29",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d0802.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "26"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14",
+      "19"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "TX-AUTOTAXI": [
+      "25"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 24: Taxa del servei de llar d'infants municipal de Vilanova de la Barca"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e97ac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 26: Impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-26-iivtnu-plusvalua.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-26-iivtnu-plusvalua.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 922,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "429da4494d90fe80909b4e9b39c6ffb71c98d4370a80dba7cad8651099defc3d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e97ac.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "26"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 26: Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75f8df",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 25: Taxa per a la llicència d'autotaxi a Vilanova de la Barca",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-25-taxa-llicencia-autotaxi.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-25-taxa-llicencia-autotaxi.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 943,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "76a2cce552f2f36c78826133da5b98062a00d7cfafa74674ef5bee607fbac293",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75f8df.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "TX-AUTOTAXI": [
+      "25"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 25: Taxa per a la llicència d'autotaxi a Vilanova de la Barca"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ea77a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "Ordenança fiscal núm. 27: Taxa utilització equipaments i mobiliari municipals",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-27-taxa-utilitzacio-equipaments-i-mobiliari-municipals.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-ff-num-27-taxa-utilitzacio-equipaments-i-mobiliari-municipals.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 930,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "0d6e6e0db8dace0ba5cc92d777a5196fb4569a0de36cd122696c1aee1cdcda13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ea77a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "TX-EQUIPAMENTS": [
+      "27"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 27: Taxa utilització equipaments i mobiliari municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4b7ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "OO. NÚM. 1 Preu públic utilització maquinària agrícola municipal",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-num-1-preu-public-utilitzacio-maquinaria-agricola-municipal.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-num-1-preu-public-utilitzacio-maquinaria-agricola-municipal.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 931,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "6e497f578675b9b6b92e6d690f5fa31b03a48ddbf6fefe2568408d98c3353bd0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4b7ba.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "OO. NÚM. 1 Preu públic utilització maquinària agrícola municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--733a37",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "OO. NÚM. 2 Preu públic per la prestació del servei de piscines",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-num-2-preu-public-per-la-prestacio-del-servei-de-piscines.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-num-2-preu-public-per-la-prestacio-del-servei-de-piscines.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 949,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "fed77c0cadcf1320229658e3bcabcfb8efa68edec898fb3c4ea18d852f9c4341",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--733a37.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ],
+     "PP-ESPORTS": [
+      "4"
+     ]
+    },
+    "detall": "OO. NÚM. 2 Preu públic per la prestació del servei de piscines"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c584d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "OO.RR. NÚM. 1 Prestació patrimonial servei aigua i clavegueram",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-rr-num-1-prestacio-patrimonial-servei-aigua-i-clavegueram.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals/oo-rr-num-1-prestacio-patrimonial-servei-aigua-i-clavegueram.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 930,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f81eb2fbf5463873721ec9e098d426b73f84215174a506f88bce8f07073a1398",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c584d.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "16"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "13"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "11"
+     ],
+     "TX-GRUA": [
+      "9",
+      "12",
+      "14"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "OO.RR. NÚM. 1 Prestació patrimonial servei aigua i clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03fb13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Ordenança terrasses espais ús públic",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/ordennaca-terrasses-espais-us-public.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/ordennaca-terrasses-espais-us-public.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 568,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "e1d301b3c1b2b3deeda2331a6492d15b906e4892fe689f4c49638fa7ebb2e413",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03fb13.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e36ef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Ordenament regulador de les subvencions nominatives i excepcionals",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/ordenament-regulador-de-les-subvencions-nominatives-i-excepcionals.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/ordenament-regulador-de-les-subvencions-nominatives-i-excepcionals.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 566,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "930f0276801195971943686153e4e6878142963130b80ee273be9c2cfd7e64ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e36ef.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4601d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament de la venda ambulant o no sedentària",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-de-la-venda-ambulant-o-no-sedentaria.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-de-la-venda-ambulant-o-no-sedentaria.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 568,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ac21c0e95b55d0d44601be10230b290f4ff194b05487b83ed4bd8270af249da5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4601d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--257c7a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament dels camins municipals",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-dels-camins-municipals.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-dels-camins-municipals.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 562,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a96bf7fb00b473d5e3b3b8f515ffa40812abd32c36bbcb43e81fd524c43e587f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--257c7a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--024e71",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament dels serveis funeraris al municipi",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-dels-serveis-funeraris-al-municipi.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-dels-serveis-funeraris-al-municipi.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 556,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "502b4d0bc59f1977f91616c7da9e5fef776f660bf5743bfba3b14e42cda8aa3c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--024e71.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b457f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament normes d'organització i funcionament llar d'infants municipal",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/normes-organitzacio-i-funcionament-llar-infants.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/normes-organitzacio-i-funcionament-llar-infants.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 566,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0d2ce49d28514d7485c9c0e6cf91f03a21663f76ac506ddd86141cab2c7511e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b457f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ca036",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament per a l'ús de la llengua catalana",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-per-a-lus-de-la-llengua-catalana.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-per-a-lus-de-la-llengua-catalana.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 565,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "cdf3928f142402ef902385b6645f1ecf16c9b71def8c3ea7afd92fb0e2bb6ebb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ca036.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b25787",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament regulador del servei d'auto-taxi",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-regulador-servei-auto-taxi.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-regulador-servei-auto-taxi.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 557,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "4701882b109d48bdab388fa0bf7df6bba54981a96e43e3f02a74c7d577ffbc8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b25787.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2c11f4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament servei abastament aigua potable",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-reglament-servei-aigua-vilanova-de-la-barca.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-reglament-servei-aigua-vilanova-de-la-barca.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 563,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0d56ada9fbabc2d0d22cc84739a9da2cf90349182a2d6302cb4670d560b1d424",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2c11f4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--30419d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament servei clavegueram",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-reglament-clavegueram-vilanova-de-la-barca-_1_.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-reglament-clavegueram-vilanova-de-la-barca-_1_.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 555,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9585bc0e777634af10cdc6417073110063fd7d60590ddcca783985e996d17d90",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--30419d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--034d3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Ordenança gestió residus de la construcció i la demolició",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-ordenanca-gestio-residus-construccio-i-demolicio.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-ordenanca-gestio-residus-construccio-i-demolicio.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 570,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8317b8544b1d1c407b493cd7226f6992894e59331d1d89413c290609fef6f515",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--034d3b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74dd3d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament regulador del registre comptable de factures",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-reglament-registre-comptable-de-factures.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/reglament-reglament-registre-comptable-de-factures.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 563,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0679b5adb105bca06c9618bf7b762af2d79ec1d829afb383ed2c5b250ab89bfe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74dd3d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2621b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Ordenança reguladora de la tinença d'animals",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/ordenanca-reguladora-de-la-tinenca-danimals-2021-text-definitiu.pdf/view",
+   "data": "2021",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/ordenanca-reguladora-de-la-tinenca-danimals-2021-text-definitiu.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 571,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "be84850cedffd555bcd0a8eb91850e940e99daa625b9f71fb28121066fa71a8d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2621b3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--735998",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25254",
+   "titol": "Reglament de funcionament del sistema intern d'informació de l'Ajuntament de Vilanova de la Barca",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/11-reglament-funcionament-sistema-intern-inf-alertes-text-definitiu.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments/11-reglament-funcionament-sistema-intern-inf-alertes-text-definitiu.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/reglaments-i-normatives/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 581,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ee0bda05169a63f2b09a8d6b9be78f82fb5294d30a0f11d1e08ac0649f552c52",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--735998.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e617e3",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25254",
+   "titol": "Conveni de col.laboració entre l'Ajuntament de Vilanova de la Barca i la Residència Sant Roc de Vilanova de la Barca",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-residencia-sant-roc-text-conveni-2020-definitiu.pdf/view",
+   "data": "2020",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-residencia-sant-roc-text-conveni-2020-definitiu.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 610,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ed5d828d464f3d3be9fc8645fd80f3df11a7715ba3c4880dbf9574db137e51b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e617e3.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--32fd8b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25254",
+   "titol": "Conveni de col.laboració entre l'Ajuntament de Vilanova de la Barca i el Club de Futbol Vilanova de la Barca",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-associacions-2023-2027-club-futbol-vilanova-publicitat.pdf/view",
+   "data": "2023",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-associacions-2023-2027-club-futbol-vilanova-publicitat.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 552,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a4a3297076904b56ebf0cd544800d0120eb93450d6bcdcac7ed3a6f46259341c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--32fd8b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c7eadb",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25254",
+   "titol": "Conveni de col.laboració entre l'Ajuntament de Vilanova de la Barca i l'Associació de Joves",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-associacions-2023-2027-assoc-joves-vilanova-publicitat.pdf/view",
+   "data": "2023",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-associacions-2023-2027-assoc-joves-vilanova-publicitat.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 545,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "358a15d722be85861a2b7a52b11ee0dc4008ae85d4ce1088421f790d5fafa8ff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c7eadb.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5e1644",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25254",
+   "titol": "Conveni de col.laboració entre l'Ajuntament de Vilanova de la Barca i la Llar de Jubilats Sant Roc",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-associacions-2023-2027-llar-jubilats-sant-roc-publicitat.pdf/view",
+   "data": "2023",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-de-col-laboracio-associacions-2023-2027-llar-jubilats-sant-roc-publicitat.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 549,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0f68a146bc1324db0d10a008d53a884028f7ab114ee00e4f683b3a36486b219c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5e1644.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0b89",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25254",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vilanova de la Barca i l'Associació protectora d'animals de la Barca",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-protectora-animals-2025-2029-conveni-assoc-a-barca.pdf/view",
+   "data": "2025",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-protectora-animals-2025-2029-conveni-assoc-a-barca.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 550,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "defc3c30c1530fe106cd10c9d138985972fef17f0adae3b97260c1a852c36caa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0b89.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f0f791",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25254",
+   "titol": "Conveni ocupació temporal col.locació cartelleres",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-ocupacio-temporal-col-locacio-cartelleres.pdf/view",
+   "data": null,
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/convenis/conveni-ocupacio-temporal-col-locacio-cartelleres.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 517,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d7d479442f79f12c6575ce182e6ae968ac4bbe810d9048475ebaba7664165dd4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f0f791.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a580b1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "Adequació projecte parcel.lació carrers Carro, Carme, Horta, Ps. del Pont, Bonaire i Escoles per a la seva inscripció al Registre de la Propietat",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/informacio-urbanistica/14-adequacio-projecte-parcel-lacio-per-registre-juny-2026-exp-publica.pdf/view",
+   "data": "2026",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/informacio-urbanistica/14-adequacio-projecte-parcel-lacio-per-registre-juny-2026-exp-publica.pdf/view",
+   "dins_de": "https://www.vilanovadelabarca.cat/ajuntament/informacio-urbanistica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 493,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "28577c7625ea380d9478775100257f86078565f6be4c0dae0eeee2d048ff9c7f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a580b1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ea4f9a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-congres-i-senat-29-11-2026.pdf/view",
+   "data": "2026-11-30",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-congres-i-senat-29-11-2026.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 492,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a078c9f0eb1de46380159ec3353c9405001c8c9e9ff5aedb3fe45f3dd42b1d2d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ea4f9a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--edf5d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/intervencio/informe-sindicatura-compte-general-corp-locals-2024_.pdf/view",
+   "data": "2026-11-26",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/intervencio/informe-sindicatura-compte-general-corp-locals-2024_.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 423,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5587f53ac4bb19b0c8ef7b1f4a673c8f8f0893169ec0e37fd0a9cf5153b3bbe7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--edf5d6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e14363",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/intervencio/periode-mig-de-pagament-3-4-2017-i-1-2-3-2018.pdf/view",
+   "data": "2026-11-09",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/intervencio/periode-mig-de-pagament-3-4-2017-i-1-2-3-2018.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 422,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "cfaaf8b5e3006918d72049cc2f83c85582f6fe6d07053d41f8f9158f9ad52669",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e14363.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--518377",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/el-municipi/historia-i-patrimoni-1/memorial-democratic/nota-premsa-pagina-web-municipal-amb-imatge.pdf/view",
+   "data": "2026-01-28",
+   "pdf": "https://www.vilanovadelabarca.cat/el-municipi/historia-i-patrimoni-1/memorial-democratic/nota-premsa-pagina-web-municipal-amb-imatge.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 441,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c515f4b6da21953ee901fc6f0fc093503f67d88a44dc578d401f4f13a9181337",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--518377.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--49b9a8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/intervencio/informe-sindicatura-compte-general-cl-2023.pdf/view",
+   "data": "2025-10-08",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/intervencio/informe-sindicatura-compte-general-cl-2023.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 422,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "35fde134e2a594e7c4cf99860ea33e233c24cdadabddc33ae4ef6d81e3e4db26",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--49b9a8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a63eba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/colonies-felines/colonies-felines-pla-municipal-gestio-etica-colonies-felines.pdf/view",
+   "data": "2024-07-30",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/colonies-felines/colonies-felines-pla-municipal-gestio-etica-colonies-felines.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 405,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0337113c6fa1b40210559415ad22f1b1b63dafd8bdf2efb40d6341a477afec42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a63eba.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fac2d8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-parlament-europeu-9-06-2024.pdf/view",
+   "data": "2024-06-10",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-parlament-europeu-9-06-2024.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 488,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "445c2a2d3e77c394f6536660072faa815abe0701f469d146e7e759f0dda5cb29",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fac2d8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33886b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/2021-preinscripcio-llar-infants-casal-destiu-2021_editable.pdf/view",
+   "data": "2024-04-25",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/2021-preinscripcio-llar-infants-casal-destiu-2021_editable.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 419,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8190c203e9c988ebc609543c235cd3f5000d9a0cff7b950479f9c27d0a65ad8a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33886b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fae1bd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-eleccions-al-parlament-de-catalunya-12-05-2024.pdf/view",
+   "data": "2024-05-13",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-eleccions-al-parlament-de-catalunya-12-05-2024.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 493,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d7235fa5030d6e47215890428b71e744b2324450b286803985fab0722daf926b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fae1bd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--67a592",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-congres-del-diputats-23-07-2023.pdf/view",
+   "data": "2023-07-24",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-congres-del-diputats-23-07-2023.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 489,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8c0e1e4345059c3c653ba1f73adc36ebce4f81b01dab1c90bb771c003414130d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--67a592.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a58041",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-senat-23-07-2023.pdf/view",
+   "data": "2023-07-24",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-senat-23-07-2023.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 483,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "fcf0555318ad411a039f6f701bae365371ac843016c8f86b97c941db6bb4d816",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a58041.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae583e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-eleccions-locals-28-05-2023.pdf/view",
+   "data": "2023-05-31",
+   "pdf": "https://www.vilanovadelabarca.cat/ajuntament/processos-electorals/acta-escrutini-eleccions-locals-28-05-2023.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 484,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1d44ef887fa7bf552b94f064da805d1e0170834cb7ff93a6cfdbcc72ff101dc4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae583e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--429bc1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/formulari-servei-acollida.pdf/view",
+   "data": "2023-05-19",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/formulari-servei-acollida.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 417,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "174a8b19e4349d6f664955d9be7dc0ced3c3cba41f07c95d738f69b37a2ee8a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--429bc1.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ceca1e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/formulari-us-de-la-carmanyola.pdf/view",
+   "data": "2023-05-19",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/formulari-us-de-la-carmanyola.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 421,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "57db5b6648eb212de235cdd615cdd13e8a90b339107b637532d873e8bea36dbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ceca1e.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f1b01",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/models-diversos/tarifa-preus-21-22-1.pdf/view",
+   "data": "2023-05-19",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/models-diversos/tarifa-preus-21-22-1.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 472,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "41b833bdb5b4442c655d31a6bca633ff22a8a8dab07160c76d0a3e70d13568ff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f1b01.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--365a30",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/actualitat/noticies/cursa-la-barca-memorial-ramon-blanch/reglament-cursa-de-la-barca-2022-2.pdf/view",
+   "data": "2022-11-09",
+   "pdf": "https://www.vilanovadelabarca.cat/actualitat/noticies/cursa-la-barca-memorial-ramon-blanch/reglament-cursa-de-la-barca-2022-2.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 401,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c95b60659a8eb0fbc6aa23b08ad6112d21ab80a6e98c57496259c5e8fbc95c51",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--365a30.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3baa18",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/declaracio-responsable-llars-dinfants-2021.pdf/view",
+   "data": "2022-05-16",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/llar-infants-casalet-destiu-2021/declaracio-responsable-llars-dinfants-2021.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 417,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6eb7122f850bd2a881c66d453730251b97c87ddaabaec11248167322fc92ef06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3baa18.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d0129",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/actualitat/noticies/obertura-periode-preinscripcio-de-lescoleta/sol-licitud-preinscripcio-escoleta-1.pdf/view",
+   "data": "2022-05-06",
+   "pdf": "https://www.vilanovadelabarca.cat/actualitat/noticies/obertura-periode-preinscripcio-de-lescoleta/sol-licitud-preinscripcio-escoleta-1.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 414,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c25408f46d0b0b0c1556051ea5df81d0dae3cfd474967784068977ebbf2ec5a8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d0129.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ac181",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/actualitat/noticies/obertura-periode-preinscripcio-de-lescoleta/ideari-ei1-ei2-escoleta-2-1.pdf/view",
+   "data": "2022-05-06",
+   "pdf": "https://www.vilanovadelabarca.cat/actualitat/noticies/obertura-periode-preinscripcio-de-lescoleta/ideari-ei1-ei2-escoleta-2-1.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 431,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1fe208e2cc171568413fabe9e23556d850db50a19deb30f00a22e37173856d6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ac181.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0231f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/2019-07-26_sol-licitud-equipaments-municipals_formulari-15.pdf/view",
+   "data": "2021-09-06",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/2019-07-26_sol-licitud-equipaments-municipals_formulari-15.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 391,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6e4b8cc6b00276ade6dbe077565eb616378adac41cace82182a5610d961aee38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0231f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5cc1b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/cursalabarca/reglament-cursa-la-barca-2019/reglament-cursa-de-la-barca-2019.pdf/view",
+   "data": "2019-09-26",
+   "pdf": "https://www.vilanovadelabarca.cat/cursalabarca/reglament-cursa-la-barca-2019/reglament-cursa-de-la-barca-2019.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 239,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1c9ba2b3727e3c5192c7806e062781d64d8db6f56569d6c11f940b41cb8e2664",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5cc1b0.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3092a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/models-diversos/acollida-escola-20-21.pdf/view",
+   "data": "2021-09-06",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/models-diversos/acollida-escola-20-21.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 448,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "bd50c79298e0ba985da45bebe6ba760213525a3ff7b614e64ac541913e2d5a30",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3092a0.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9eb301",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/tramits/models-diversos/model-us-de-la-carmanyola.pdf/view",
+   "data": "2019-08-14",
+   "pdf": "https://www.vilanovadelabarca.cat/tramits/models-diversos/model-us-de-la-carmanyola.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 451,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "38c3f81edd028ef625ff31476a012323311b7de2c9095f776b5d9b14bda12730",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9eb301.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5f998",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/actualitat/noticies/model-per-inscriure-a-activitats-extraescolars-curs-2019-2020/2019-07-17_horaris-previstos-extraescolar-19-20-1.pdf/view",
+   "data": "2019-08-09",
+   "pdf": "https://www.vilanovadelabarca.cat/actualitat/noticies/model-per-inscriure-a-activitats-extraescolars-curs-2019-2020/2019-07-17_horaris-previstos-extraescolar-19-20-1.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 419,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e34cf41372048a9be420e411328d515f91637e393a5f44884a1b379c6ef73750",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5f998.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60b40b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/actualitat/noticies/model-per-inscriure-a-activitats-extraescolars-curs-2019-2020/model-inscripcio-extraescolars-curs-2019-2020.pdf/view",
+   "data": "2019-08-09",
+   "pdf": "https://www.vilanovadelabarca.cat/actualitat/noticies/model-per-inscriure-a-activitats-extraescolars-curs-2019-2020/model-inscripcio-extraescolars-curs-2019-2020.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 411,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "24fab71223129dd2152408e5cdcb0002bc620e2ca8f9bb2aea99ff3e28627811",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60b40b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b41927",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/actualitat/noticies/quis-istud-possit-inquit-negare-si-longus-levis/2019-07-18_sol-licitud-equipaments-municipals.pdf/view",
+   "data": "2019-07-30",
+   "pdf": "https://www.vilanovadelabarca.cat/actualitat/noticies/quis-istud-possit-inquit-negare-si-longus-levis/2019-07-18_sol-licitud-equipaments-municipals.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 388,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "53bc4b9964dfde7e18bb5cc08f47df3094a6a407ee472aa8a0e4ec6adbed9ade",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b41927.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6251b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/actualitat/noticies/model-inscripcio-llar/2019-07-18_preinscripcio-llar-infants.pdf/view",
+   "data": "2019-07-30",
+   "pdf": "https://www.vilanovadelabarca.cat/actualitat/noticies/model-inscripcio-llar/2019-07-18_preinscripcio-llar-infants.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 398,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "2f88fbfa3e9299d02f36bf9b50699aee8f5bcad434ae446cd04969fe5b71cede",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6251b0.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d555a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25254",
+   "titol": "View",
+   "url": "https://www.vilanovadelabarca.cat/el-municipi/turisme/esglesia-vella/2017-04-27-ajuntament-vdb-difusio.pdf/view",
+   "data": "2018-11-30",
+   "pdf": "https://www.vilanovadelabarca.cat/el-municipi/turisme/esglesia-vella/2017-04-27-ajuntament-vdb-difusio.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 424,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1d4a714a0c49e9d747c8eb06076f9764cc69ad0d30b54252549fc0154bbfadce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d555a0.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  }
+ ],
+ "pendents": 0
+}
