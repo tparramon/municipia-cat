@@ -1,0 +1,63 @@
+{
+ "municipi": {
+  "ine": "08109",
+  "nom": "Lluçà",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "https://www.lluca.cat",
+  "slug_portal": "lluca"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.lluca.cat/ajuntament/projectes-plans-campanyes-i-programes/ordenanca-de-lus-public-de-riera-de-merles.html"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 13029,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 28
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e19652",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08109",
+   "titol": "ORDENANÇA DE L'ÚS PÚBLIC DE RIERA DE MERLÈS Ajuntament de Lluçà",
+   "url": "https://www.lluca.cat/media/repository/plans_i_campanyes/ORDENANcA_uS_PuBLIC_DE_LA_RIERA_DE_MERLES.pdf",
+   "data": null,
+   "pdf": "https://www.lluca.cat/media/repository/plans_i_campanyes/ORDENANcA_uS_PuBLIC_DE_LA_RIERA_DE_MERLES.pdf",
+   "dins_de": "https://www.lluca.cat/ajuntament/projectes-plans-campanyes-i-programes/ordenanca-de-lus-public-de-riera-de-merles.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 13029,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "68035e073ce18b18c9b65f69c7f34f8c7e669c1e2811d34c8f7b684e36dd7e87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e19652.md"
+  }
+ ],
+ "pendents": 0
+}

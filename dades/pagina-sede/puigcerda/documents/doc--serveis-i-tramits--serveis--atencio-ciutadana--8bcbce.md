@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17141"
 titol: "Resultats enquesta Pla Local de Joventut 2020-2023"
 url: "https://puigcerda.eadministracio.cat/preview-document/d6e63e36-b705-4554-abcf-354972f6a1c5"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrPpHnqXEtFbSN3Q2vMZvToXPrq2QEolPDzISMicxWRXOIujH9a7ueZdlP8kYyqpbmxBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmR2VgAiUv4iXGVXhW1kZht0v2wr1xoHL043w5s8zw05P3hWOiqNWH5-0xMBmGcez2xBcahb6P1Bdm4H3A-xDMzwfreCf3R1QOh7vLWi3-xHuUiq87oTQCje3tvEWYMZRS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 17
 paraules: 1709
 extraccio: "ocr"

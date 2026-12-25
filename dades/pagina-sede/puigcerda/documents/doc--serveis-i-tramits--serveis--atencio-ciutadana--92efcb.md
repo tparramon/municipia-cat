@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17141"
 titol: "Document participatiu Pla Local de Joventut 2020-2023"
 url: "https://puigcerda.eadministracio.cat/preview-document/7b7f2ebe-9fa4-4f6d-a531-607ca0b55389"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgVkBZ7VQu-e2NwzK8MaK0edM6GVAZ_UXL64v_hz6sbGWDBuj-oTP-YZNRsqiP0Y-2xBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvDnNwA2MFEEkjhx_0UC_vwkzLX43EHgkV3g9tV2SZEyXl1tPaKFuewsbnj7uq2c-mxBcahb6P1Bdm4H3A-xDMwo2gMW7zVDNWa530CtKO_VGpFm9pyxBBQW97leWNTaAy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 219
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Inventari - Béns immobles - Edificis i altres construccions"
 url: "https://puigcerda.eadministracio.cat/preview-document/9f526da3-af3f-455e-a837-6504158de21c"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhqahnXgqlWc4MK9I3RS6YvDHeHQCMcNOs-d3HSct-xJfDlzJqkd9lLah07lCBoXR2xBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuKtc0lI5Usz6N8aSHFZxdL-g409k3UyGLkEV7KYSknumKz4zEJOFIds9iguWDBgs2xBcahb6P1Bdm4H3A-xDMwo2gMW7zVDNWa530CtKO_VGpFm9pyxBBQW97leWNTaAy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1145
 extraccio: "text-natiu"

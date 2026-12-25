@@ -1,0 +1,169 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--38b60a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25156"
+titol: "PLANOLS_POUM_URB_GERB_06"
+url: "https://www.osbalaguer.cat/ajuntament/informacio-urbanistica/poum/planols_poum_urb_gerb_06.pdf/@@download/file"
+pdf: "https://www.osbalaguer.cat/ajuntament/informacio-urbanistica/poum/planols_poum_urb_gerb_06.pdf/@@download/file"
+pagines: 1
+paraules: 203
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+SÒL URBANITZABLE DELIMITAT
+
+LÍMIT DE CLASSE DE SÒL
+SÒL URBÀ NO CONSOLIDAT
+SÒL NO URBANITZABLE
+
+SÒL URBÀ CONSOLIDAT
+
+QUALIFICACIÓ URBANÍSTICA
+
+RÈGIM JURÍDIC DEL SÒL
+SUnc
+
+SURd
+
+SNU
+
+SISTEMES
+
+SUc
+
+2
+E
+El
+El
+
+Es
+
+LL I
+
+TEMA D'INFRAESTRUCTURES
+(BZONA DE CASC ANTIC INTENSITAT I
+(BZONA DE CASC ANÍ
+
+(BZONA D1
+
+ISTEMA HIDROGRÀFIC
+
+38
+EC
+
+URBÀ
+
+V8 VIARI BÀSIC
+
+E
+Ll
+
+'ONES EN SÒL
+
+3
+
+XS Q)
+EU)
+di ds
+NN
+
+ACIÓ AILLADA TRADICIONAL
+
+ZONES EN SÒL URBANITZABLE DELIMITAT
+
+URBANITZACIÓ CANTAFERDUS
+
+AS
+
+FQ
+NA
+
+ICS DE GESTIÓ EN SÒL URBÀ
+LIMITACIÓ DE SECTOR DE PLANEJAMENT l/O D'ÀREA DE GESTIÓ
+
+CTOR Di
+
+OE
+
+5 ZONARESIDENCIAL
+si
+
+6 ZONA D'ACTIVITAT
+
+ÀMBITS ESPECÍ
+
+LI
+(I)
+ZXS PP
+SSNPE
+
+3
+3
+z
+El
+El
+5
+
+CTOR DE
+
+s
+
+SSS PMU
+
+L
+
+ECTOR DÍ
+
+Pou
+
+s
+PROTECCIÓ DE CARRETERES
+
+PROTECCIÓ FERROCARRIL
+ELEMENTS CATALOGATS
+
+PROTECCIONS URBANÍSTIQUES
+
+SIN PA
+CAT123
+
+PLA D'ORDENACIÓ URBANÍSTICA MUNICIPAL
+
+E.M.D. GERB URBANITZACIONS
+
+Q
+AJUNTAMENT D' OS DE BALAGUER
+
+NÚMERO
+
+PLÀNOL
+
+P.5
+
+APROVACIÓ PROVISIONAL
+
+RÈGIM JURÍDIC DEL SOL I QUALIFICACIÓ URBANÍSTICA
+
+APROVACIÓ AVANÇ
+
+REFERÈNCIA : 99.11
+
+ARXIU
+
+DATA: 15 MARÇ 2005
+
+Sej
+
+ESCALA: 1/2000
+
+JOSEP MARIA PUIGDEMASA HOSPITAL DAVID PORTOLES MARTÍNEZ
+
+ANNA COSTA ISERN
+
+L
+i
+

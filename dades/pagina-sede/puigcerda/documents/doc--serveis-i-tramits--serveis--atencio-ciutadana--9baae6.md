@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17141"
 titol: "Resultats - Procés participatiu mitjans comunicacio"
 url: "https://puigcerda.eadministracio.cat/preview-document/217c9c39-6562-4ab0-8018-ee988ae183ed"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlx-MrD2ZSu9xqoatvceiydiDbAKvqm4EdpxX-PKyIGR5_yfG_iBV0tJ52ndBjipJGxBcahb6P1Bdm4H3A-xDMxq9msRCKtRzoHRXZ4rtMllQIQUOJkNdK3cSEMoI42wkYySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjpmhCw0NeYpaimlt0Vbt0hM_mmMWQU0JPkw3qF4KOPHW4DRlSolA5u5FfmNH4-0nWxBcahb6P1Bdm4H3A-xDMyz-OaNw39FUdtT_B5NBdNJco4SCxPI6st7WmR7z0CoyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 13
 paraules: 2768
 extraccio: "mixt"

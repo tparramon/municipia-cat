@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "DECRET 2026-0321 [Resolució PR/2026/601 - Actuació genèrica amb fiscalització]"
 url: "https://puigcerda.eadministracio.cat/preview-document/91659656-ed6c-4064-98b2-40a4a3c10c4a"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvFmV7Qx2xz7ybcQKzsqkLCLsRJgz61rrXfiEh8ytaDuoGON4JyV9X0dr9J1Cdy4x2xBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu_v_1692PL5FBJ-ALYPVcJxD4dwV2xPR7pEqf58zEzsNta2oBpzEwG4Ls3TwG9hBGxBcahb6P1Bdm4H3A-xDMwo2gMW7zVDNWa530CtKO_VGpFm9pyxBBQW97leWNTaAy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1179
 extraccio: "text-natiu"

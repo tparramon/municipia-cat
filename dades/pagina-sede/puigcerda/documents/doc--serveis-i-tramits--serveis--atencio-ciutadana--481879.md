@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17141"
 titol: "Memòria d&#039;execució del projecte"
 url: "https://puigcerda.eadministracio.cat/preview-document/e373029c-6131-4359-a20d-e621899ba625"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu3s0ZdqAHSOic5szC72A24KSQU1C3LA593XfPQZ_txbAxXECXZ114JiEqMoZEjn4mxBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkBXSdxWtzpadvcZ3tZFIyxyMYhdzCCOTicrnBLQUh-fr4Bfv5BFsz6KMd4UHIr7QWxBcahb6P1Bdm4H3A-xDMwhnKL6PLfowy06bLHo5GaB_UB4FoEUc90wbgvga3xAdVhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 5
 paraules: 1812
 extraccio: "ocr"

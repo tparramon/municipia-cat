@@ -1,0 +1,152 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1ee42b"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25156"
+titol: "PLANOL_POUM_GERB-06"
+url: "https://www.osbalaguer.cat/ajuntament/informacio-urbanistica/poum/planol_poum_gerb-06.pdf/@@download/file"
+pdf: "https://www.osbalaguer.cat/ajuntament/informacio-urbanistica/poum/planol_poum_gerb-06.pdf/@@download/file"
+pagines: 1
+paraules: 253
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+TAN SIT01804 QUNO
+
+Nl8SOH VSABCONA VAN d5Sor N3SI VISOO VNNY
+
+mers re
+ENES
+VALINI43O QIIVAONAY IVIOINI OI9VADNdV S00Z 3881190 Ol 'VIVO
+mal am i P
+IVNOISIMDSd QIOVADNAV ONVAV QIOVAONAV ML66 i vONquaIaA N
+
+vd
+
+VOLLSINYGAN QLOVDIATYND L1OS TAG DIQENT NOIA
+
+JONYId
+
+OB3MON
+
+8u39 'd'N'1
+
+UINOV IVA 1a SO .d LNANVLNNCV
+
+o
+
+AR
+
+VAN 108 N3 IVIHLSNONI VIONYA3TOL 30 VNOZ 9
+
+IVNOIDIOVAL VOVTIV QIOVOLIQ3O VNOZANS PE
+MIVUISNAINI
+
+LIVLISNAINIVINII NA QIOVOIAIO3O VNOZANS 22
+
+IVdISINNIA VOLLSINVSN QI9VNAQNO.Q VId
+
+1931084 391VLIGVH0 VAU3S 38 30 Va
+
+Si83800 OSSVd I SOXIOd
+MOOVNORN BIM Lee
+MA 3a QIOVANIY —
+SanSiavyo
+
+VAI9Q1039 QIDD3L08d
+SIVOONVIYO SINAN3T3 ez vivo
+MUVOONAISS QIDDILONA ee
+SAUAL3VYVO 30 QIDOALOUA ee
+SANOLSINYSUN SNOI993108d
+
+P yd SS
+VINVBUN VSOTIM 30 VId 3Q HOLD3IS ANdSSS
+Susana Mozasa vis aouoloas CEGTSSS
+
+Ouisiuveua Mouva via 30mo1935 "TT RES
+
+QUS39 30 V34Y0 OM INSMYPANYId 30 801935 30 QIOVLIANSA
+
+V8UN 1QS N3 Q1LS39 30 SO14/03453 SLISINY
+
+INUNLOMOVNOZ 9
+
+MMONSAIS3NYNOZ
+LVLUNIT3Q S18VZLINVBAN 1QS N3 SANOZ
+
+NVIIYAINA VOVTIN QIOVOLICZO VNOZBNS dE
+
+I NA QIOVOIIQ3O VNOZANS —qE
+
+M INLSNAINIOUNY 9SVO 30 VNOZENS di
+
+UVIISNSINIOUNY OSVO 3OVNOZBNS EL
+
+$
+5
+A
+Es)
+0
+z
+G
+o
+El
+z
+6
+RQ
+
+DISVBRNIA BA
+DLNBOOROHYIZISIS H
+SIUMONUSIUNIQVNASS 1
+SiNanYano3avMaISS 3
+Sam SNaS3 A
+
+SnUNOdS3 SOM3A JA
+
+LL LI
+
+SONA A
+
+ú
+El
+Ei
+z
+b
+El
+
+VOLLSINY8SN QIDVOIYNO
+
+MazuNYBNN ON "9S NNS
+Mimm3amNezuNyaan Ps — PHUNS
+LVQNOSNOD ON V8UN 198 Duns
+LVQNOSNOO VU 198 ons
+
+108 30 388V10 30 UI
+QS 130 DiQjENT NIDIY
+
+Si
+
+Lo
+Cl
+LJ
+
+SS
+Do
+
+04
+
+7
+
+SS
+
+DS
+
+EE
+
+PEE:
+
+Dè
+

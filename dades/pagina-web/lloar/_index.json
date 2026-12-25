@@ -1,0 +1,76 @@
+{
+ "municipi": {
+  "ine": "43072",
+  "nom": "Lloar",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://lloar.altanet.org",
+  "slug_portal": "ellloar"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://lloar.altanet.org/organitzacio/ordenances-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://lloar.altanet.org/urbanisme"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://lloar.altanet.org/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://lloar.altanet.org/reglaments-i-ordenances-no-fiscals"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 4581,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 15
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac504e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43072",
+   "titol": "REGLAMENT DEL SERVEI DE CEMENTIRI MUNICIPAL",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/avantprojecte_reglament_cementiri.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/avantprojecte_reglament_cementiri.pdf",
+   "dins_de": "https://lloar.altanet.org/organitzacio/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4581,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "f25af0241e423fb2a89b6c1f9f03df6443287598f9cc0ef484d81f135c19b2bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac504e.md"
+  }
+ ],
+ "pendents": 19,
+ "en_curs": true
+}
