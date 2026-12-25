@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 130,
-  "amb_text": 118,
+  "total": 132,
+  "amb_text": 120,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 12,
   "errors": 0,
-  "pagines": 3159,
+  "pagines": 3177,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-5e9291",
@@ -2495,6 +2495,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-8696e9",
+   "titol": "Acta del Ple ordinària del 30 de novembre de 2010",
+   "data": "2010-11-30",
+   "url": "https://media.seu-e.cat/acteca/4312120002/2010/dd8b599c-be17-419a-af15-da7ea3304453/Ple%20ordinari%2030%20novembre-2010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4312120002/2010/dd8b599c-be17-419a-af15-da7ea3304453/Ple%20ordinari%2030%20novembre-2010.pdf",
+   "fitxer": "documents/AP-2010-8696e9.md",
+   "pagines": 15,
+   "paraules": 6139,
+   "sha256": "62782040dabe8828",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-4b91c7",
+   "titol": "Acta del Ple urgent del 5 de novembre de 2010",
+   "data": "2010-11-05",
+   "url": "https://media.seu-e.cat/acteca/4312120002/2010/f9596fdf-0ef4-44f4-9cd3-2b0a3af6c428/Ple%20extraordinari%205-novembre%202010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4312120002/2010/f9596fdf-0ef4-44f4-9cd3-2b0a3af6c428/Ple%20extraordinari%205-novembre%202010.pdf",
+   "fitxer": "documents/AP-2010-4b91c7.md",
+   "pagines": 3,
+   "paraules": 1078,
+   "sha256": "9c957f804c978457",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": null
   }

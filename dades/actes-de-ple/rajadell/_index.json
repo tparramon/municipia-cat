@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 135,
+  "total": 136,
   "amb_text": 72,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 63,
+  "pendent_ocr": 64,
   "errors": 0,
-  "pagines": 1063,
+  "pagines": 1066,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-52361d",
@@ -2584,6 +2584,25 @@
    "pagines": 3,
    "paraules": 0,
    "sha256": "a5fcda2984b4412b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-c6e7a1",
+   "titol": "Acta del Ple ordinària del 27 de setembre de 2010",
+   "data": "2010-09-27",
+   "url": "https://media.seu-e.cat/acteca/817860009/2010/08d1174f-154f-43c8-8d86-1fb49c64e458/Acta%20Ple%2027_09_10.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/817860009/2010/08d1174f-154f-43c8-8d86-1fb49c64e458/Acta%20Ple%2027_09_10.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "41b66a4819d20f5c",
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",

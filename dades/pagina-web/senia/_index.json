@@ -81,21 +81,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 53,
+  "total": 58,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 53,
-  "documents_text": 52,
+  "documents": 58,
+  "documents_text": 57,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 194797,
+  "paraules": 373970,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 455
+  "pagines_pdf": 932
  },
  "documents": [
   {
@@ -1369,8 +1369,149 @@
     "contingut": "base",
     "detall": "T13. ORDENANÇA FISCAL REGULADORA TAXA PER LLICÈNCIES URBANÍSTIQUES"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--779b26",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43044",
+   "titol": "T14. ORDENANÇA FISCAL REGULADORA TAXA RETIRADA DE VEHICLES",
+   "url": "https://lasenia.cat/web/wp-content/uploads/2024/12/T14-ORDENANCA-FISCAL-REGULADORA-TAXA-RETIRADA-DE-VEHICLES_.pdf",
+   "data": "2024",
+   "pdf": "https://lasenia.cat/web/wp-content/uploads/2024/12/T14-ORDENANCA-FISCAL-REGULADORA-TAXA-RETIRADA-DE-VEHICLES_.pdf",
+   "dins_de": "https://lasenia.cat/web/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 889,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "72a59b853218491f41f36586806411cd43204b660a5559be08d4854c6164c3e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--779b26.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "T14. ORDENANÇA FISCAL REGULADORA TAXA RETIRADA DE VEHICLES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af067a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43044",
+   "titol": "T15. ORDENANÇA FISCAL REGULADORA TAXA LLAR D’INFANTS",
+   "url": "https://www.lasenia.cat/web/wp-content/uploads/ordenances/T15_ORDENANÇA_FISCAL_REGULADORA_TAXA_LLAR_D'INFANTS.pdf",
+   "data": null,
+   "pdf": "https://www.lasenia.cat/web/wp-content/uploads/ordenances/T15_ORDENANÇA_FISCAL_REGULADORA_TAXA_LLAR_D'INFANTS.pdf",
+   "dins_de": "https://lasenia.cat/web/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 728,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a50d1a9dc2f720e90ef13f7e6088a77d04556eb275c6444515ca1cba6e217f68",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af067a.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "T15. ORDENANÇA FISCAL REGULADORA TAXA LLAR D’INFANTS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a525c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43044",
+   "titol": "T16. ORDENANÇA FISCAL REGULADORA TAXA LLICÈNCIA ACTIVITATS",
+   "url": "https://www.lasenia.cat/web/wp-content/uploads/ordenances/T16_TAXA_LLICENCIA_ACTIVITATS.pdf",
+   "data": null,
+   "pdf": "https://www.lasenia.cat/web/wp-content/uploads/ordenances/T16_TAXA_LLICENCIA_ACTIVITATS.pdf",
+   "dins_de": "https://lasenia.cat/web/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1242,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "654e6b52195ab35c9bfe81f8405997aff1242628e456e0c62e07e551126f929c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a525c.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "T16. ORDENANÇA FISCAL REGULADORA TAXA LLICÈNCIA ACTIVITATS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8a808",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43044",
+   "titol": "T17. ORDENANÇA FISCAL REGULADORA TAXES INFORMES ESTRANGERIA",
+   "url": "https://www.lasenia.cat/web/wp-content/uploads/ordenances/T17_TAXES_INFORMES_ESTRANGERIA.pdf",
+   "data": null,
+   "pdf": "https://www.lasenia.cat/web/wp-content/uploads/ordenances/T17_TAXES_INFORMES_ESTRANGERIA.pdf",
+   "dins_de": "https://lasenia.cat/web/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 795,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0f3410e175da8ecb0b7c857f608be8f8155ef14b8c8567a2d7dbd2f74dd334fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8a808.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "T17. ORDENANÇA FISCAL REGULADORA TAXES INFORMES ESTRANGERIA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3d600c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43044",
+   "titol": "«Projecte executiu de renovació urbanistica integral amb criteris de mobilitat sostenible de la sortida nord (Tram Osca-Santander) de la Sénia (Montsià- Tarragona)»",
+   "url": "https://lasenia.cat/web/wp-content/uploads/2026/02/PROJECTE-OBRES-SNORD_.pdf",
+   "data": "2026",
+   "pdf": "https://lasenia.cat/web/wp-content/uploads/2026/02/PROJECTE-OBRES-SNORD_.pdf",
+   "dins_de": "https://lasenia.cat/web/2026/02/13/anunci-aprovacio-inicial-del-projecte-executiu-de-renovacio-urbanistica-integral-amb-criteris-de-mobilitat-sostenible-de-la-sortida-nord-tram-osca-santander-de-la-senia-montsia-tarragona/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 175519,
+   "pagines": 464,
+   "extraccio": "mixt",
+   "sha256": "6ec09beb734ab085d73b2c10b166c2e15555aff5c492844274a70fba5a240aee",
+   "format": "pdf",
+   "avisos": "2 de 464 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3d600c.md"
   }
  ],
- "pendents": 5,
- "en_curs": true
+ "pendents": 0
 }
