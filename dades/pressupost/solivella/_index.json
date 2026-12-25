@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 120,
-  "amb_text": 84,
+  "total": 122,
+  "amb_text": 86,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 36,
-  "pagines": 109,
+  "pagines": 112,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-0b2658",
@@ -2307,6 +2307,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2004-da6742",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (BOPT 147)",
+   "data": "2004-06-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/06/20040626/BOPT_20040626_029_030.pdf&3aadd43cda469134d42e2ffe66f3f9932b9e1071051c1b4dff62fb1cc9d58130",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_06_20040626_BOPT_20040626_029_030.pdf",
+   "fitxer": "documents/PR-2004-da6742.md",
+   "pagines": 2,
+   "paraules": 1734,
+   "sha256": "9183636fd9500473",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/111801"
+  },
+  {
+   "id": "PR-2004-eddbe0",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial (BOPT 108)",
+   "data": "2004-05-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040511/BOPT_20040511_018_018.pdf&670ee1585d0c4e614b27ccb4974b5a4976ce75dfb36bb80e2940ab054d5f3a38",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_05_20040511_BOPT_20040511_018_018.pdf",
+   "fitxer": "documents/PR-2004-eddbe0.md",
+   "pagines": 1,
+   "paraules": 944,
+   "sha256": "c6d684f663e0f704",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/111801"
   }
  ]
 }

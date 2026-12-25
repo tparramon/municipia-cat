@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 151,
-  "amb_text": 53,
+  "total": 152,
+  "amb_text": 54,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 97,
-  "pagines": 307,
+  "pagines": 314,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-e105df",
@@ -2896,6 +2896,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2005-2cbb49",
+   "titol": "Reglament orgànic municipal — Aprovació inicial (BOPG 136)",
+   "data": "2005-07-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050718/BOPG_20050718_027_033.pdf&e51b82ff084aa03510260b949921da7cbd36cd8935f74c4b7c6a808466e32fda",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_07_20050718_BOPG_20050718_027_033.pdf",
+   "fitxer": "documents/OR-2005-2cbb49.md",
+   "pagines": 7,
+   "paraules": 8064,
+   "sha256": "b6f3038008431b39",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/163223"
   }
  ]
 }

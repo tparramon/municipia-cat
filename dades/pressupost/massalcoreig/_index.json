@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 120,
-  "amb_text": 73,
+  "total": 121,
+  "amb_text": 74,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 47,
-  "pagines": 83,
+  "pagines": 84,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-032b57",
@@ -2307,6 +2307,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2002-2d09ee",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPL 89)",
+   "data": "2002-07-25",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020725/BOPL_20020725_020_020.pdf&4a897e019a8f186ad3832fbcf25832f8cd9883de494b6f3f3a4deb992d715801",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2002_07_20020725_BOPL_20020725_020_020.pdf",
+   "fitxer": "documents/PR-2002-2d09ee.md",
+   "pagines": 1,
+   "paraules": 1008,
+   "sha256": "b0a242db24daa663",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/65825"
   }
  ]
 }
