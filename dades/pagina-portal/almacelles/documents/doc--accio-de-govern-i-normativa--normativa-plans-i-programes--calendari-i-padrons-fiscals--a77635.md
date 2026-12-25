@@ -1,0 +1,73 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a77635"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "25019"
+titol: "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró del preu públic dels horts periurbans (BOPL 90)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/90/20269003854.pdf"
+data: "2026-05-14"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/90/20269003854.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/20841992"
+pagines: 2
+paraules: 645
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT D’ALMACELLES** 
+
+# **Edicte d’aprovació, notificació col·lectiva i anunci de cobrament del padró corresponent al preu públic dels horts periurbans de l’exercici 2026.** 
+
+# **Expedient número 583/2026** 
+
+Per resolució de la Junta de Govern de data 11 de maig 2026, s’ha aprovat el següent padró fiscal: Padró corresponent al preu públic dels horts periurbans de l’exercici 2026. 
+
+D’acord amb el que disposen els articles 1012.3 de la Lei 58/2003, de 17 de desembre, general tributària i l’article 14.2.c) del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei reguladora de les Hisendes Locals, es notifiquen col·lectivament els rebuts derivats d’aquest padró. 
+
+El padró s’exposa al públic pel termini d’un mes, des de l’endemà de la publicació d’aquest edicte en el Butlletí Oficial de la Província, i estan a disposició dels interessats al Departament de Recaptació de l’Ajuntament a fi que els qui s’estimin interessats puguin formular observacions, al·legacions o reclamacions. 
+
+# **Període voluntari de pagament:** 
+
+Dos mesos, del 18 de maig 18 de juliol de 2026 
+
+# **Sistema de pagament:** 
+
+El pagament es podrà efectuar mitjançant la presentació del document cobratori que serà expedit per l’Ajuntament, a les oficines municipals o a qualsevol entitat bancària col·laboradora (CaixaBank i Ibercaja) i a través de la web municipal. El document cobratori serà tramès al domicili fiscal dels contribuents o podrà ser recollit en l’oficina de recaptació de l’Ajuntament. La no recepció per correu del document o la seva recepció fora del període en voluntària no eximeix del pagament del rebut dins del període fixat anteriorment. 
+
+Aquells contribuents que amb l’anticipació hagin sol·licitat la domiciliació bancària dels rebuts, rebran el càrrec al compte indicat. 
+
+La data prevista del càrrec serà el 18 de maig de 2026. 
+
+# **Pagament executiu de constrenyiment:** 
+
+Transcorregut el període pagament voluntari, s’iniciarà el període executiu, que determina la meritació del recàrrec de constrenyiment i dels interessos de demora. En aquest sentit es satisfarà el recàrrec executiu del 5% fisn que no hagi estat notificada la previsió de constrenyiment. Un cop notificada la mateixa, s’exigirà el recàrrec de constrenyiment reduît que serà del 10% de l’import del deute pendent d’ingressar, sempre que el pagament es realitzi dins dels terminis establerts en la
+
+<!-- pàgina 2 -->
+
+provisió de constrenyiment. 
+
+Transcorregut el termini de pagament indicat anteriorment, serà exigible el recàrrec de constrenyiment oridinari, que serà del 20% de l’import del deute pendent d’ingressar més els interessos de demora. 
+
+# **Recursos:** 
+
+D’acord amb l’article 24 del Reglament General de Recaptació i l’article 14.2.c) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la llei reguladora de les hisendes locals, es notifica col·lectivament la present resolució, contra la qual es podrà interposar recurs de reposició, previ al contencisón administratiu, davant el mateix òrgan que l’ha dictat pel període d’un mes a comptar des de l’endemà de la finalització del termini d’exposició al públic dels padrons fiscals. 
+
+L’esmentat recurs s’entendrà desestimant si transcorre un mes de la seva interposició sense que es notifiqui la seva resolució. Contra la desestimació dels recurs de resposició es podrà interposar recurs contenciós administratiu davant el jutjat contenciós administratiu de Lleida. 
+
+Tot l’anterior d’acord amb l’establert als articles 8.1 i 46.1 de a Llei 29/98 de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa. 
+
+No obstant, es podrà interposar qualsevol altre recurs si es considera oportú. 
+
+Almacelles, a la data de la signatura electrònica 
+
+L’Alcalde, 
+
+Antonio Arnó Rico 
+
+
+~~Signat per:~~ Diputació de Lleida 
+
+Document signat per ANTONIO ARNO RICO -  (FIRMA) en data 13/05/2026
+
