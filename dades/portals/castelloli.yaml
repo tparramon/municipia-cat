@@ -1,0 +1,562 @@
+# Graf de fonts de Castellolí (Anoia).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08063"
+nom: "Castellolí"
+comarca: "Anoia"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/castelloli/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.castelloli.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/03-ordenanca-fiscal-vehicles.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/17-ordenanca-fiscal-aigua.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/municipi/guia-del-municipi/equipaments/arxiu-municipal-de-castelloli.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/01-ordenanca-fiscal-ibi.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/02-ordenanca-fiscal-iae.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/04-ordenanca-fiscal-increment-valor-terrenys-ibi.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/05-ordenanca-fiscal-construccions.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/06-ordenanca-fiscal-sol-i-volada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/07-ordenanca-fiscal-aprofitament-domini-public.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/08-ordenanca-fiscal-llicencies-en-materia-urbanisme.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/09-ordenanca-fiscal-cont-especials.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/10-ordenanca-fiscal-taxa-especial-per-us-parcmotor.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/13-ordenanca-fiscal-cementiri.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/14-ordenanca-fiscal-taxa-prestacio-servei-cens-gossos.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/15-ordenanca-especial-reguladora-de-la-neteja-i-tancament-de-solars-en-el-terme-de-castelloli.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/16-ordenanca-fiscal-piscina.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/18-ordenanca-tinenca-animals-domestics-de-companyia.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/19-ordenanca-intervencio-integral-activitats-clasificades.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/23-ordenanca-fiscal-taxa-servei-llar-dinfants.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/24-ordenanca-serveis-especials.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/25-ordenanca-primera-ocupacio.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/26-ordenanca-fiscal-taxa-servei-acollida-matinal.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/27-ordenanca-llicencia-taxi.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals/28-ordenanca-fiscal-domini-public-empresa-transport-energia-electrica.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castelloli.cat/ajuntament/normativa/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/serveis-i-tramits/tramits-i-gestions/subvencio-entitats-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-19052022.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-extraordinari-311026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-14072025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-14072026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-16062026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-17122026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-18122025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-19022026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-19032026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-19052026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-20012026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-20052025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-21042026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-22102026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-24042025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-26112026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-27022025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-27032025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-27112025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-29092026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal/ple-ordinari-30102025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.castelloli.cat/ajuntament/normativa"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "23 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal?pag=3"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "23 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castelloli.cat/ajuntament/ple-municipal?pag=2"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/processos-participatius/pressupost-participatiu-2023"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/processos-participatius/reglament-de-participacio"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/processos-participatius/pressupost-participatiu-2021"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/processos-participatius/pressupost-participatiu-2025"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/processos-participatius/pressupost-participatiu-2022"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/processos-participatius/pressupost-participatiu-2024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/perfil-de-contractant"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/processos-participatius/pressupost-participatiu-2020"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelloli.cat/ajuntament/govern/consistori"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

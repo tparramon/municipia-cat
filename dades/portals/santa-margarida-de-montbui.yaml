@@ -1,0 +1,193 @@
+# Graf de fonts de Santa Margarida de Montbui (Anoia).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08250"
+nom: "Santa Margarida de Montbui"
+comarca: "Anoia"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santamargaridademontbui/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.montbui.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-general-de-subvencions-29042005.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-municipal-de-circulacio-26032004.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-municipal-de-convivencia-ciutadana.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-municipal-modificada-reguladora-de-latorgament-de-subvencions-per-a-la-rehabilitacio-dimmobles-inclosos-en-el-projecte-dintervencio-integral-del-barri-de-sant-maure-de-santa-margarida-de-montbui-.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-municipal-reguladora-de-locupacio-de-terrenys-mitjancant-taules-marquesines-tendals-i-altres-elements-similars-al-servei-destabliments-de-restauracio-.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-municipal-reguladora-dels-establiments-de-serveis-de-telecomunicacio-de-tipus-telefonic.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-municipal-sobre-tinenca-danimals-domestics-31-1-2003.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-reguladora-de-la-venda-no-sedentaria-28-10-2010.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/ordenanca-reguladora-de-les-activitats-i-installacions-de-radiocomunicacio-29-11-2002.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals/rom-reglament-organic-municipal.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-generals?pag=2"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa/participacio-en-ordenances-i-reglaments"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/normativa"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/ajuts-i-subvencions"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/govern-municipal/organs-de-govern/organitzacio-municipal-acords-de-cartipas-i-delegacions"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "23 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montbui.cat/lajuntament/informacio-oficial/pagament-a-proveidors"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

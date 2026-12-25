@@ -1,0 +1,418 @@
+# Graf de fonts de Vilalba Sasserra (Vallès Oriental).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08306"
+nom: "Vilalba Sasserra"
+comarca: "Vallès Oriental"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/vilalbasasserra/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.vilalbasasserra.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/mocio-dels-plens/mocions-aprovades-pel-ple-de-lany-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/mocio-dels-plens/mocions-aprovades-pel-ple-de-lany-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/1706-ple-ordinari-14-de-marc-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-extaordinari-15-dabril-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-extraordinari-14-de-maig-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-extraordinari-25-de-juliol-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-extraordinari-7-de-novembre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-ordinari-12-de-desembre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-ordinari-12-de-setembre-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-ordinari-13-de-juny-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/200-ple-municipal/ple-ordinari-13-de-marc-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/185-ple-municipal/mocio-dels-plens/mocions-aprovades-pel-ple-any-2023--legislatura-2023-2027.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2023.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "28 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "27 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "26 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/relacio-decrets-alcaldia/decrets-alcadia-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/relacio-decrets-alcaldia/decrets-alcadia-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/informacio-pressupostaria"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/inventari-de-vehicles-oficials"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/organigrama-de-lens"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.vilalbasasserra.cat/ajuntament/urbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "30 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2018.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2019-legislatura-2019-2023.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2020-legislatura-2019-2023.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2021-legislatura-2019-2023.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2022-legislatura-2019-2023.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2024-legislatura-2023-2027.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2025-legislatura-2023-2027-.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2026-legislatura-2023-2027-.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2023-legislatura-2019-2023.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2023-legislatura-2023-2027-.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/consistori/albert-nogueras-clajer-ara-vilalba-erc-am.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/consistori/anna-ruiz-bito-junts-cm.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/consistori/aroa-marin-burgos-ara-vilalba-erc-am.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/consistori/joan-pons-fiori-junts-cm.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/consistori/josep-pascual-pol-junts-cm.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/consistori/margarita-riera-mas-junts-cm.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/consistori/ruben-alamilla-miguez-junts-cm.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2015.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2016.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.vilalbasasserra.cat/ajuntament/govern/retribucions-carrecs-electes/indemnitzacions-mensuals-2017.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

@@ -1,0 +1,247 @@
+# Graf de fonts de Castellgalí (Bages).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08061"
+nom: "Castellgalí"
+comarca: "Bages"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/castellgali/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.castellgali.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-destabilitzacio-mitjancant-el-sistema-selectiu-excepcional-de-concurs-de-merits-per-a-la-cobertura-definitiva-de-les-places-vacants-de-personal-funcionari-i-de-personal-laboral-de-lajuntament-de-castellgali"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "42 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-destabilitzacio-mitjancant-el-sistema-selectiu-de-concurs-oposicio-i-excepcional-de-concurs-de-merits-per-a-la-cobertura-definitiva-de-dues-places-vacants-de-vigilanta-municipal-de-lajuntament-de-castellgali"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "24 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-destabilitzacio-mitjancant-el-sistema-selectiu-de-concurs-oposicio-per-a-la-cobertura-definitiva-de-les-places-vacants-de-personal-laboral-de-lajuntament-de-castellgali"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/normativa/ordenances-fiscals-vigents/17taxa-per-llicencies-o-la-comprovacio-dactivitat-comunicades-en-materia-durbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/normativa/ordenances-fiscals-vigents/ordenanca-general"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades?pag=2"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "39 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "22 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/normativa/ordenances-fiscals-vigents"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "22 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/889-convocatories-de-personal-en-curs"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "21 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellgali.cat/ajuntament/normativa"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-per-a-la-cobertura-interina-duna-placa-de-vigilanta-municipal-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-per-a-la-cobertura-interina-duna-placa-darquitectea-tecnica-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-per-a-la-creacio-duna-borsa-de-treball-per-a-cobertures-temporals-i-substitucions-de-peona-de-la-brigada-municipal-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "10 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-per-a-la-cobertura-temporal-duna-placa-de-dinamitzadora-juvenil-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/ajudanta-de-peo-de-la-brigada-municipal-de-castellgali-per-a-6-mesos-plans-docupacio-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/suport-a-la-brigada-municipal-programa-treball-i-formacio-acol-tancat.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/3734-ajudanta-de-peo-de-la-brigada-municipal-de-castellgali-per-a-6-mesos-plans-docupacio-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/3741-ajudanta-de-peo-de-la-brigada-municipal-de-castellgali-per-a-6-mesos-plans-docupacio-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/dinamitzadora-juvenil-per-a-6-mesos-plans-docupacio-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-per-a-la-cobertura-definitiva-duna-placa-de-treballadora-familiar-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/dinamitzadora-juvenil-per-a-4-mesos-plans-docupacio-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-ajudanta-de-peona-de-la-brigada-municipal-projecte-rubik-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/proces-selectiu-per-a-la-provisio-temporal-dun-lloc-de-treball-dajudanta-de-peona-de-la-brigada-municipal-rubik-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellgali.cat/ajuntament/convocatories-de-personal/convocatories-de-personal-tancades/provisio-no-definitiva-del-lloc-de-treball-de-secretaria-intervencio-convocatoria-tancada.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.
