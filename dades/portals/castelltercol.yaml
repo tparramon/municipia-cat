@@ -58,11 +58,29 @@ arengades:
   - seccio: "participacio/processos-participatius-en-tramit"
     node: "web"
     metode: "crawl-web"
-    profunditat: 1
-    url: "https://www.castelltersol.cat/ajuntament/231-participacio-ciutadana/31-entitats-i-associacions?pag=2"
+    profunditat: 0
+    url: "https://www.castelltersol.cat/ajuntament/231-participacio-ciutadana/31-entitats-i-associacions/esbart-rosa-dabril.html"
     confianca: "verificat"
     comprovat: "2026-12-25"
-    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castelltersol.cat/ajuntament/231-participacio-ciutadana/31-entitats-i-associacions/fundacio-josep-maria-de-anzizu.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castelltersol.cat/ajuntament/231-participacio-ciutadana/31-entitats-i-associacions?lang=ca&pag=2"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
   - seccio: "participacio/processos-participatius-en-tramit"
     node: "web"

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 119,
+  "total": 120,
   "amb_text": 82,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 37,
+  "pendent_ocr": 38,
   "errors": 0,
-  "pagines": 1747,
+  "pagines": 1759,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-1d46e7",
@@ -2286,6 +2286,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-36f544",
+   "titol": "Acta del Ple extraordinària del 30 de setembre de 2010",
+   "data": "2010-09-30",
+   "url": "https://media.seu-e.cat/acteca/810380001/2010/1b9e7661-66ed-42c1-b916-7733b679fd6d/Acta%2030.09.2010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/810380001/2010/1b9e7661-66ed-42c1-b916-7733b679fd6d/Acta%2030.09.2010.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 1060,
+   "sha256": "4e7d15b32f12e42d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
    "motor": "3",
    "fitxa": null
   }

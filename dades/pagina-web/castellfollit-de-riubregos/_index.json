@@ -1,0 +1,751 @@
+{
+ "municipi": {
+  "ine": "08060",
+  "nom": "Castellfollit de Riubregós",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.riubregos.cat",
+  "slug_portal": "castellfollitderiubregos"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.riubregos.cat/ajuntament/participacio-ciutadana/consulta-publica-de-modificacio-puntual-normes-subsidiaries-de-planejament-urbanistic-municipal-de-castellfollit-de-riubregos-mpnnss.html"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 21,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 21,
+  "documents_text": 21,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 107784,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 298
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c3125",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 1_REGULADORA DE L' IMPOST SOBRE BÉNS IMMOBLES",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_01_IBI.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_01_IBI.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6437,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "93b66f54fa92d962dae0c15a72a1667217dd8f29b33172c4e80249fa4312cc44",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c3125.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OF 1_REGULADORA DE L' IMPOST SOBRE BÉNS IMMOBLES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59d58f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 2_REGULADORA DE L'IMPOST SOBRE ACTIVITATS ECONÒMIQUES.",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_02_IAE_2024.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_02_IAE_2024.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3726,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "98930da51b6f4ac54e0cb1c35dff56a0f19110a3f09bd2daf860aeedd84870e7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59d58f.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "OF 2_REGULADORA DE L'IMPOST SOBRE ACTIVITATS ECONÒMIQUES."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57e6f5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 3_IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_03_IVTM_2024.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_03_IVTM_2024.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3062,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "2288b94a6a1b070cffe4881fc13bfe12d0ddbe3f41950714dc1d531136b5d485",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57e6f5.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "OF 3_IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47d868",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 4_IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_04_IIVTNU_2024.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_04_IIVTNU_2024.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6611,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "bd1b0543a63938e2f3ef0cd668781fb957bb4fb18838aa6c7f7c94093c6efd0b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47d868.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF 4_IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b53547",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 5_IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_5_ICIO_2024.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_5_ICIO_2024.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3802,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "44d61ff05d37c56fe726f923997b484c1ef5dde4a7de8cead303f171d81ea7bb",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b53547.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "OF 5_IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f8432",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 6_TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTERÈS GENERAL",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_6_Taxa_aprofitament_especial_domini_public_local.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_6_Taxa_aprofitament_especial_domini_public_local.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2231,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "174ad138cc6a12b086d8d9d7d2afe77856ed3402ac16edb8e5460967c9bd51fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f8432.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
+    "detall": "OF 6_TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTERÈS GENERAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62afe2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 7_TAXA PER LA UTITLITZACIÓ D'EQUIPAMENTS I EDIFICIS MUNICIPALS",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_7_Taxa_utilitzacio_equipaments_i_edificis_municipals.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_7_Taxa_utilitzacio_equipaments_i_edificis_municipals.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 906,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4195ef859b24a6170e75e52c55e2bfd28a75f40fedd9fd9bf67ca78f350a5ca5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62afe2.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OF 7_TAXA PER LA UTITLITZACIÓ D'EQUIPAMENTS I EDIFICIS MUNICIPALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e41999",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 8_TAXA PEL SERVEI DE CLAVEGUERAM",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_8_Taxa_servei_de_clavegueram.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_8_Taxa_servei_de_clavegueram.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1463,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3fd86939779e9642a23719e317141f25dd19246ea7cb5a7ed3e53b9bfd37df34",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e41999.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
+    "detall": "OF 8_TAXA PEL SERVEI DE CLAVEGUERAM"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f6891",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 9_TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_9_Taxa_per_expedicio_de_documents_administratius.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_9_Taxa_per_expedicio_de_documents_administratius.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1310,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4063b1acbb2d1665173d9a91115a97e82a031606880560dd45a1bcae46c066ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f6891.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "9"
+     ]
+    },
+    "detall": "OF 9_TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e72248",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 10_TAXA PER LA PRESTACIÓ DE SERVEIS EN LA PISCINA MUNICIPAL",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_10_Taxa_per_la_prestacio_de_serveis_en_la_piscina_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_10_Taxa_per_la_prestacio_de_serveis_en_la_piscina_municipal.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 802,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ca666b958206d86462ebceedc70a9db1cbd2e0e5f22ea536e3d4700fcfc10186",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e72248.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "OF 10_TAXA PER LA PRESTACIÓ DE SERVEIS EN LA PISCINA MUNICIPAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54216d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 11_TAXA PER LLICÈNCIES O LA COMPROVACIÓ D'ACTES O ACTUACIONS COMUNICADES EN MATÈRIA D'URBANISME.",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_11_Taxa_per_llicencies_o_comprovacio_activitats_en_materia_durbanisme.2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_11_Taxa_per_llicencies_o_comprovacio_activitats_en_materia_durbanisme.2025.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2008,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "b1f9e9ce54a427550a2622e828ee2c2339e135d43d5b372f755b8d916f55adad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54216d.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
+    "detall": "OF 11_TAXA PER LLICÈNCIES O LA COMPROVACIÓ D'ACTES O ACTUACIONS COMUNICADES EN MATÈRIA D'URBANISME."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb6ee8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 12_TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA EN L'ACTIVITAT DELS CIUTADANS I LES EMPRESES A TRAVÉS DEL SOTMETIMENT A PRÈVIA LLICÈNCIA, COMUNICACIÓ PRÈVIA O DECLARACIÃ",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_12_Taxa_per_la_prestacio_dels_serveis_d_intervencio_administrativa_en_l_activitat_dels_ciutadans.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_12_Taxa_per_la_prestacio_dels_serveis_d_intervencio_administrativa_en_l_activitat_dels_ciutadans.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1405,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f2a585631bbffed057b6624d5eb914f651ee649f07f7812fcbdea1e610a3d7f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb6ee8.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
+    "detall": "OF 12_TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA EN L'ACTIVITAT DELS CIUTADANS I LES EMPRESES A TRAVÉS DEL SOTMETIMENT A PRÈVIA LLICÈNCIA, COMUNICACIÓ PRÈVIA O DECLARACIÃ"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2d917",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 13_TAXA PER PRESTACIÓ DE SERVEIS DE CEMENTIRIS",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_13_Taxa_prestacio_cementiris.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_13_Taxa_prestacio_cementiris.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1238,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6b645c5707ca25737be337e226f20de05f4d08e12c71f0e97863a82660836f0c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2d917.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
+    "detall": "OF 13_TAXA PER PRESTACIÓ DE SERVEIS DE CEMENTIRIS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e053c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 14_REGULADORA DE TAXES PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS.",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_14_taxa_residus_2025.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_14_taxa_residus_2025.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2366,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "574b8fd8cdb02cb344b1b92fb42ba988e72102733a0ca109d762cced897c2575",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e053c9.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "detall": "OF 14_REGULADORA DE TAXES PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa12b8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 15_TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT A LA VIA PÚBLICA",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_15_Taxa_retirada_vehicles_abandonats.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_15_Taxa_retirada_vehicles_abandonats.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 647,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bba93d103779f2c7f24487876d4adc10ac8cfd1ebcc965ae730a60946ba04c7c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa12b8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "15"
+     ]
+    },
+    "detall": "OF 15_TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT A LA VIA PÚBLICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--655127",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 16_PREU PÚBLIC PER LA VISITA AL CASTELL DE SANT ESTEVE",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_16_Preu_public_visita_Castell_de_Sant_Esteve.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_16_Preu_public_visita_Castell_de_Sant_Esteve.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 348,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5d8ae721945fa52f5745753d27a0f4431f23b2018da1a4f315a7e89d12cadfaf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--655127.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "OF 16_PREU PÚBLIC PER LA VISITA AL CASTELL DE SANT ESTEVE"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87daf1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 17_TAXA PER L'APROFITAMENT ESPECIAL DE L'US DE LA SALA POLIVALENT DE L'AJUNTAMENT",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_17_aprofitament_especial_de_l_us_de_la_sala_polivalent_.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_17_aprofitament_especial_de_l_us_de_la_sala_polivalent_.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 419,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a1af4eb9a9e0997941452de15935d8ca258b268096392a1508a2e1dcc01b8e6e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87daf1.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ]
+    },
+    "detall": "OF 17_TAXA PER L'APROFITAMENT ESPECIAL DE L'US DE LA SALA POLIVALENT DE L'AJUNTAMENT"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25bea2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/of._general_ajuntaments_2025__1_.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/of._general_ajuntaments_2025__1_.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17932,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "f40a015c92613a02cc5b467c9a951a2cca277f04784fa2eff10217071f2e3b59",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25bea2.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19b5c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08060",
+   "titol": "OF 18_ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS",
+   "url": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_18_Reguladora_de_contribucions_especials.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/ajuntament/IMATGE/Ordenances_fiscals_2025/OF_18_Reguladora_de_contribucions_especials.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3853,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "7673f7a31b67f483daf0fb415df7323f72d61c0563f4190a76e8106a5f460540",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19b5c8.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "18"
+     ]
+    },
+    "detall": "OF 18_ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--464838",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08060",
+   "titol": "Modificacions puntuals de les Normes Subsidiàries de planejament del municipi de Castellfollit de Riubregós Document per a aprovació inicial",
+   "url": "https://www.riubregos.cat/media/repository/tramits/Planejament_2024/Modificacions_puntuals_de_les_Normes_Subsidiaries_de_planejament_del_municipi_de_Castellfollit_de_Riubregos_Document_per_a_aprovacio_inicial.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/tramits/Planejament_2024/Modificacions_puntuals_de_les_Normes_Subsidiaries_de_planejament_del_municipi_de_Castellfollit_de_Riubregos_Document_per_a_aprovacio_inicial.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/participacio-ciutadana/consulta-publica-de-modificacio-puntual-normes-subsidiaries-de-planejament-urbanistic-municipal-de-castellfollit-de-riubregos-mpnnss.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 34820,
+   "pagines": 114,
+   "extraccio": "text-natiu",
+   "sha256": "279fdd860c05f387d3c41647ffeae55137d4f2ee9828605e98748bef4d47d0ca",
+   "format": "pdf",
+   "avisos": "Document gran (114 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--464838.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--69ce68",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08060",
+   "titol": "Modificacions puntuals de les NormesSubsidiàries de planejament del municipi de Castellfollit de Riubregós INFORME DE LES DETERMINACIONS DEL DOCUMENT D'ABAST I L'INFORME TERRITORIAL I URBA",
+   "url": "https://www.riubregos.cat/media/repository/tramits/Planejament_2024/Modificacions_puntuals_de_les_NormesSubsidiaries_de_planejament_del_municipi_de_Castellfollit_de_Riubregos_INFORME_DE_LES_DETERMINACIONS_DEL_DOCUMENT_DABAST_I_LINFORME_TERRITORIAL_I_URBA.pdf",
+   "data": null,
+   "pdf": "https://www.riubregos.cat/media/repository/tramits/Planejament_2024/Modificacions_puntuals_de_les_NormesSubsidiaries_de_planejament_del_municipi_de_Castellfollit_de_Riubregos_INFORME_DE_LES_DETERMINACIONS_DEL_DOCUMENT_DABAST_I_LINFORME_TERRITORIAL_I_URBA.pdf",
+   "dins_de": "https://www.riubregos.cat/ajuntament/participacio-ciutadana/consulta-publica-de-modificacio-puntual-normes-subsidiaries-de-planejament-urbanistic-municipal-de-castellfollit-de-riubregos-mpnnss.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12398,
+   "pagines": 23,
+   "extraccio": "mixt",
+   "sha256": "2fbf48110f9fa02f31fd99d4466be860b77566e5a0de30efc5ad2b28a987579d",
+   "format": "pdf",
+   "avisos": "1 de 23 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--69ce68.md"
+  }
+ ],
+ "pendents": 1,
+ "en_curs": true
+}

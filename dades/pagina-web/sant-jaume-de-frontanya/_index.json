@@ -1,0 +1,714 @@
+{
+ "municipi": {
+  "ine": "08216",
+  "nom": "Sant Jaume de Frontanyà",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.santjaumedefrontanya.cat",
+  "slug_portal": "santjaumedefrontanya"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of15-ordenanca-general-reguladora-de-contribucions-especials.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of16-taxa-per-llicencies-o-la-comprovacio-activitats-comunicades-en-materia-durbanisme.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 19,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 19,
+  "documents_text": 19,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 60507,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 103
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--500015",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº16",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF16.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF16.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of16-taxa-per-llicencies-o-la-comprovacio-activitats-comunicades-en-materia-durbanisme.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1831,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f782a30e6e409c2b8c7d58b9b3e9d2b95c4bba02c8e5cc15133dd567e3daae77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--500015.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "16"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº16"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b857",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº15",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF15.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF15.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of15-ordenanca-general-reguladora-de-contribucions-especials.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3845,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c35fd4183cfb99ad63ac25345f69eeecb109d425b4b2cd85cf1d52501e839617",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b857.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "37"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº15"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63557e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº1",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF1.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF1.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of1-impost-sobre-bens-immobles.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6031,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "585c6b74c633a5c2830ea1cf8909756da7d601451a97355bcb3d6265c0c9d760",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63557e.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº1"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--effbad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº2",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF2.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF2.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of2-impost-sobre-activitats-economiques.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3834,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ebf84fd360ea48c2185aae140faf53feb70b2c8d8d8e6f649edeab0639369fa2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--effbad.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº2"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8e24",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº3",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF3.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF3.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of3-impost-sobre-vehicles-de-traccio-mecanica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3385,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "fbbc89c20357ea90b8b4d1603f80288aa625e5d7dc32b86e1a3aab627b95ebe3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8e24.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº3"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--952932",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº4",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF4.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF4.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of4-impost-sobre-increment-de-valor-dels-terrenys-de-naturalesa-urbana.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6154,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "0a270ddbce22b259987f1eeb9d7f65f01351c6728422c5d4fb400d5456d221b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--952932.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº4"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--025301",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº5",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF5.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF5.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of5-impost-sobre-construccions-installacions-i-obres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2900,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a9620b6a559b96831cb5fe27b3b044979445472cdc7a0074334b11a290c84ec4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--025301.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº5"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89f01f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº6",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF6.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF6.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of6-taxa-per-la-prestacio-dels-serveis-dintervencio-administrativa-en-lactivitat-dels-ciutadans-i-les-empreses-a-traves-del-sotmetiment-a-previa-llicencia-comunicacio-previa-o-declaracio-responsable-aixi-com-pels-controls-posteriors-a-linici-de-lactivitat.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2254,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d75bb461e415d6f1555f5cebfcfdffae1063f53ea80603efd4210422834be3a9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89f01f.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Ordenança Fiscal nº6"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7513c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº7",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF7.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF7.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of7-taxa-pel-servei-de-clavegueram.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1354,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "63b6dde5a8d701056ce8b298033dd548b8f02cafdd5f649659cfb67624cc1b03",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7513c8.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "27"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº7"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b170cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº8",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF8.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF8.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of8-taxa-pel-subministrament-aigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1104,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0f5a812c1570a6ecc2cf5c11b0c76a6694a5a80a13d1fa9a9d74774c3c401203",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b170cf.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-RASES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-RASES": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº8"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b89160",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº9",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF9.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF9.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of9-taxa-per-expedicio-de-documents-administratius.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1158,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e00e8dbf510d346cb611d8f1d84880473670754c4bf566191db8133a4b89e9b4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b89160.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº9"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d34e00",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº10",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF10.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF10.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of10-taxa-per-la-utilitzacio-de-les-installacions-i-locals-socials-i-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 392,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "74f59c0d47f09dbafa6a0f22e0c1c7f534f9390f8a8bfec5c3a4811a9ed21d8c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d34e00.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº10"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d08f40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº11",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF11.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF11.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of11-taxa-per-lobertura-de-sondatges-o-rases-en-terrenys-dus-public-i-qualsevol-remoguda-en-la-via-publica-del-paviment-o-de-les-voreres-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 978,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1f57b69668e37752659b337831ba459a2421d4185674215be36ca069af5433a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d08f40.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº11"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7514f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº12",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF12.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF12.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of12-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-runes-tanques-puntals-estintols-bastides-i-altres-installacions-analogues-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1239,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "18231100604c0ace56e24c50e2246c04e97d4b5f59ff1ced7297f000656e4b40",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7514f.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº12"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12b613",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº13",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF13.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF13.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of13taxa-per-parades-barraques-casetes-de-venda-espectacles-o-atraccions-situats-en-terrenys-dus-public-i-industries-del-carrer-i-ambulants-i-rodatge-cinematografic-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1254,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f63d002cfcab4067cbe321e642fac9a44d03dfe7802957c8c40cff0ac9d17077",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12b613.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº13"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c62ea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº17",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF17.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF17.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of17-taxa-pel-servei-municipal-de-distribucio-del-senyal-de-tdt.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1307,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "123447c7dfc61b869dcb3a9a2fa540af548ba9bff04a0bcd2096b5cd9104a39a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c62ea.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº17"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--15d265",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº14",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF14.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF14.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of14-taxa-per-la-prestacio-del-servei-de-gestio-de-residus-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2569,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "71b81cbe138f72b4d4289bfed3dd07b998ad3a655a8ee4400960e30cbfae0fe5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--15d265.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº14"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37224f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança Fiscal nº32",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF32.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/OF32.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/of32-taxa-per-aprofitaments-especials-a-favor-dempreses-explotadores-de-subministraments-que-afectin-a-la-generalitat-del-veinat.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1774,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d2a264e60fb2a93ef734194578e9b5ec61e31760acb631e1ce5b4b9c678d0009",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37224f.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "32"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº32"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7dc425",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08216",
+   "titol": "Ordenança general",
+   "url": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/Ordenanca_general.pdf",
+   "data": null,
+   "pdf": "https://www.santjaumedefrontanya.cat/media/repository/documents_oficials/normativa_fiscal/Ordenanca_general.pdf",
+   "dins_de": "https://www.santjaumedefrontanya.cat/ajuntament/normativa/ordenances-fiscals/ordenaca-general.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17144,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "25e71137e5230270d198eddb51e24307cf1fe3e1cbe0b4c3bd605bc546da51d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7dc425.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Ordenança general"
+   }
+  }
+ ],
+ "pendents": 0
+}

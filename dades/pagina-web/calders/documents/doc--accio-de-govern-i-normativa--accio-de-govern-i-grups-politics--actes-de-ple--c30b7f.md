@@ -1,0 +1,277 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c30b7f"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08034"
+titol: "Acta de la Comissió de Govern del dia 13 d'octubre de 2020"
+url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/acta-cg-13-10-2020.pdf"
+data: "2020"
+pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/acta-cg-13-10-2020.pdf"
+pagines: 5
+paraules: 3049
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE CALDERS 
+
+
+|**Acta de la reunió de la comissió de govern.**|
+|---|
+
+
+|Número de la sessió: 9/2020|
+|---|
+|Caràcter: ordinària|
+|Data: 13 d’octubre de 2020|
+|Hora: de les 09:00 a les 09:45 hores.|
+|Lloc: Sala de plens.|
+
+
+|Hi assisteixen:|
+|---|
+
+
+|Eduard Sánchez i Campoy, alcalde|
+|---|
+|Teresa Pagès i Pascual, primera tinent d’alcalde|
+|Mireia Catot i Tort, segona tinent d’alcalde|
+
+
+|No hi assisteix:|
+|---|
+
+
+|Domènec Aguilar i Sala, regidor|
+|---|
+
+
+|Montserrat Bacardit Albets, secretària-interventora accidental|
+|---|
+
+
+|**ORDRE DEL DIA**|
+|---|
+
+
+|1.<br>Proposta d’aprovació de|l’acta de la sessió ordinària celebrada|el dia 8 de|
+|---|---|---|
+|setembre de 2020.|||
+
+
+|2.|Proposta d’acord d’aprovació de la relació de factures F/11/2020.|
+|---|---|
+
+
+|3.|Deliberació d’assumptes de la competència municipal.|
+|---|---|
+
+
+# **DESENVOLUPAMENT DE LA SESSIÓ** 
+
+A la sala de sessions de l’ajuntament de Calders, es reuneix la comissió de govern de l’Ajuntament de Calders en sessió ordinària convocada a les 09:00 hores del dia 13 d’octubre de 2020. Constatada l’existència del quòrum necessari per a la seva vàlida 
+
+
+Plaça Major, 1 · 08275 Calders · Telèfon 93 830 90 00 · calders@calders.cat · www.calders.cat
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DE CALDERS 
+
+
+constitució, l’alcalde obre la sessió i es passen a tractar els assumptes inclosos a l’ordre del dia. 
+
+# **1. Proposta d’aprovació de l’acta de la sessió ordinària celebrada el dia 8 de setembre de 2020** 
+
+S’aprova per unanimitat dels presents. 
+
+# **<u>2. Proposta d’acord d’aprovació de la relació de factures F/11/2020.</u>** 
+
+|En el període comprès entre els dies 1 de setembre de 2020 i 30 de setembre de 2020,|
+|---|
+|ambdós inclosos, i imputables al pressupost de 2020, ha tingut entrada en el registre de|
+|l’Ajuntament, les factures següents imputables al pressupost de 2020 (F/11/2020).|
+
+
+|**N. d'entrada **|**Data doc.**<br>**I**|**mport total **|**Tercer**|**Nom**|**Text Explicatiu**|**Aplic.**|
+|---|---|---|---|---|---|---|
+|F/2020/546|31/8/2020|6.085,76|B64307275|AMPANS MEDI AMBIENT SL|AOC:87000598 SERVEI RECOLLIDA<br>PORTA A PORTA / AGOST 2020|2020       1621<br>22799|
+|F/2020/547|27/8/2020|484,00|B64672744|MAQUINARIA LLIRO, S.L.|AOC:86994410 Aplicacio<br>Pressupostaria 1532 21001 RC<br>220200000946 Lloguer tractor grillo|2020       1532<br>21001|
+|||||CONSORCI DEL BAGES PER<br>|<br>AOC:87210547 Servei comarcal de<br>deixalleries / Recollida selectiva de<br>vidre / Quota ens consorciats / Residu:<br>|2020       1621<br>|
+|F/2020/552|5/9/2020|2.646,13|Q0801200G|LA GESTIO DE RESIDUS|150106130-|22798|
+||||||AOC:87215835 GESTIÓ SERVEI<br>PÚBLIC RECOLLIDA SELECTIVA -<br>SERVEI DE RECOLLIDA DE<br>||
+||||||TRASTOS I VOLUMINOSOS ÀREES<br>|2020       1621|
+|F/2020/553|31/8/2020|1.094,28|B64307275|AMPANS MEDI AMBIENT SL|D'EMERGÈNCIA|22799|
+|F/2020/554|31/8/2020|127,60|B80925977|TELEVIDA SERVICIOS<br>SOCIOSANITARIOS, SLU|AOC:87279249 Servei Teleassistencia<br>Agost 2020 ( Servei Teleassistencia<br>Agost 2020 )|2020       231<br>22799|
+||||||AOC:87401770 SERVICIOS<br>TECNOLOGIA GESTIONA:|2020       926|
+|F/2020/555|10/9/2020|273,62|A50878842|AULOCE, SA|SUSCRIPCION MANTENIMIENTO|22112|
+||||||AOC:87403717 Facturació Consum<br>Període P1 ( RAVAL EDIFICI-S/N<br>E.P.;08275;CALDERS;BARCELONA;E|2020       165|
+|F/2020/556|4/9/2020|75,08|A81948077|ENDESA ENERGIA,SAU|SP ) / Facturació Consum Per|22100|
+||||||AOC:87403814 Facturació Consum<br>Període P1 ( CAMI DE L'OLLER<br>ENLLPUBLIC;08275;CALDERS;BARC|2020       165|
+|F/2020/557|4/9/2020|29,57|A81948077|ENDESA ENERGIA,SAU|ELONA;ESP ) / Facturació Consum|22100|
+||||||AOC:87403812 Facturació Consum<br>Període P1 ( LLOC ZONA LES<br>ESCOMES ZONA-CAMP<br>FUTBOL;08275;CALDERS;BARCELON|2020       165|
+|F/2020/558|4/9/2020|156,59|A81948077|ENDESA ENERGIA,SAU|A;ESP ) / Factu|22114|
+||||||AOC:87403835 Facturació Consum<br>Període P1 ( URB LA GUARDIA-<br>294.ENLL.PUB;08275;CALDERS;BAR<br>|2020       165<br>|
+|F/2020/559|27/8/2020|287,47|A81948077|ENDESA ENERGIA,SAU|CELONA;ESP ) / Facturació Consu|22100|
+||||||AOC:87403852 Facturació Consum<br>Període P1 ( PAÏSOS CATALANS<br>CANTONADA-PLAÇA||
+||||||MAYOR ..;08275;CALDERS;BARCELO|2020       165|
+|F/2020/560|3/9/2020|524,64|A81948077|ENDESA ENERGIA,SAU|NA;ESP ) / Fac|22114|
+||||||AOC:87403864 Facturació Consum<br>Període P1 ( PLACA MAJOR 5 BXS<br>CENTRE<br>CIVIC;08275;CALDERS;BARCELONA;|2020       165|
+|F/2020/561|4/9/2020|94,95|A81948077|ENDESA ENERGIA,SAU|ESP ) / Facturació Co|22114|
+||||||AOC:87403904 Facturació Consum<br>Període P1 ( PLACA MAJOR ZONA-<br>S/N<br>||
+||||||E.P.;08275;CALDERS;BARCELONA;E|2020       165|
+|F/2020/562|4/9/2020|79,27|A81948077|ENDESA ENERGIA,SAU|SP ) / Facturació Consum|22100|
+
+<!-- pàgina 3 -->
+
+|AJUNTAMENT DE CALDERS|
+|---|
+
+
+|||||AOC:87403998 Facturació Consum<br>Període P1 ( PICA D'ESTATS-||
+|---|---|---|---|---|---|
+|F/2020/563|4/9/2020|256,31 A81948077|ENDESA ENERGIA,SAU|S/N;08275;CALDERS;BARCELONA;ES<br>P ) / Facturació Consum Període<br>|2020       165<br>22114|
+|F/2020/564|4/9/2020|19,72 A81948077|ENDESA ENERGIA,SAU|AOC:87404074 Facturació Consum<br>Període P1 ( PLAZA JUNT-Nº 42<br>EP;08275;CALDERS;BARCELONA;ES<br>P ) / Facturació Consum Períod<br>|2020       165<br>22100|
+|F/2020/565|4/9/2020|275,20 A81948077|ENDESA ENERGIA,SAU|AOC:87404050 Facturació del Consum<br>( PLACA MAJOR<br>2;08275;CALDERS;BARCELONA;ESP<br>) / Potència ( PLACA MAJOR<br>2;08275;CALDER<br>|2020       165<br>22100|
+|F/2020/566|3/9/2020|201,56 A81948077|ENDESA ENERGIA,SAU|AOC:87404086 Facturació Consum<br>Període P1 ( MANRESA EDIFICI-22<br>SN;08275;CALDERS;BARCELONA;ES<br>P ) / Facturació Consum Perí|2020       165<br>22100|
+|F/2020/567|3/9/2020|185,21 A81948077|ENDESA ENERGIA,SAU|AOC:87404143 Facturació Consum<br>Període P1 ( MONTSERRAT ZONA-<br>S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Consum P|2020       165<br>22100|
+|||||<br>AOC:87404983 Facturació Consum<br>Període P1 ( COLÒNIA JORBA<br>ENLLPUBLIC||
+|||||E.P.;08275;CALDERS;BARCELONA;E|2020       165|
+|F/2020/568|4/9/2020|187,99 A81948077|ENDESA ENERGIA,SAU|SP ) / Facturació Con<br>|22100|
+|F/2020/569|4/9/2020|246,37 A81948077|ENDESA ENERGIA,SAU|AOC:87405094 Facturació del Consum<br>( PAÏSOS CATALANS EDIFICI-<br>CENTRE.CULTU;08275;CALDERS;BA<br>RCELONA;ESP ) / Potència ( PAÏ|2020       165<br>22114|
+|F/2020/570|27/8/2020|143,69 A81948077|ENDESA ENERGIA,SAU|AOC:87405317 Facturació Consum<br>Període P1 ( SOT DE LA BRUIXA-SN. (<br>CEIP );08275;CALDERS;BARCELONA;<br>ESP ) / Facturació Con|<br>2020       165<br>22114|
+||||ASSOCIACIO CULTURAL<br>|AOC:87479834 IMPORT DE<br>L'ACTUACIÓ REALITZADA PEL GRUP<br>D'HAVANERES "" BARCA DE<br>MITJANA"" EL DIA 13 DE SETEMBRE<br>|<br>2020       338<br>|
+|F/2020/571|14/9/2020|950,00 G17734948|DOS PER QUATRE|DE 2020.|22614|
+|F/2020/572|14/9/2020|4.236,71 B67111807|SWORKS OUTDOOR SL|AOC:87899199 CASAL CALDERS<br>SETEMBRE 2020 / Període comprès<br>del 31 d'Agost al 10 de Setembre /<br>Casal Estàndard (T.2.: Més|2020       337<br>22610|
+|||||AOC:88242718 Servei de neteja<br>ordinària d'edificis i dependències<br>municials Corresonent al mes de|2020       920|
+|F/2020/578|30/9/2020|5.076,35 B61876504|Bages Net, SL|p. p<br>setembre 2020<br>|<br>22703<br>|
+|F/2020/585|2/10/2020|260,15 B60769171|LINBAGES, S.L.<br>FERRETERIA JP / JAUME|SERVEI BAR MIRADOR -<br>DESEMBUSAR TUBERIA GENERAL|2020       150<br>21200<br>2020       1532|
+|F/2020/586|30/9/2020|191,99 39311782K|<br>PLADEVALL ROSSICH<br>|MATERIALS DIVERSOS FERRETERIA|<br>21001<br>|
+|F/2020/587|2/10/2020|1.464,71 39350838T|FARRAS, ANGEL -<br>JARDINERIA|TREBALLS PRESSUPOST 130|2020       1532<br>21001|
+|F/2020/588|1/10/2020|554,87 B64704091|CENTRE INTEGRAL DE<br>COMUNICACIONS I<br>TECNOLOGIES DE<br>CATALUNYA SL|TELEFONIA SETEMBRE|2020       926<br>22200<br>|
+|F/2020/589|1/10/2020|774,40 39315699M|FRANCO MUNTANÉ, MARIÀ|ASSESSORAMENT SETEMBRE|2020       920<br>22706|
+|F/2020/590|30/9/2020|359,84 B87761458|HAFESA ESTACIONES DE<br>SERVICIO SLU|20FOC001219 GASOIL VEHICLES<br>SETEMBRE|2020       920<br>22103|
+|F/2020/591|29/9/2020|199,49 A08588170|CONTROL SISTEMES<br>ORGANITZACIO, SA|FAC 9/662 TONERS|2020       920<br>22000|
+||||ASSOCIACIÓ DE TREBALLS<br>'|||
+||||DATENCIÓ A LES<br>|FAC 2020_056 SERVEI<br>|2020       230<br>|
+|F/2020/592|29/9/2020|619,05 G66351149|PERSONES<br>|RECEPCIONISTA SETEMBRE|22798|
+||||ASSOCIACIÓ DE TREBALLS<br>D'ATENCIÓ A LES|FAC 2020057 SERVEI NETEJA AJUT|2020       231|
+|F/2020/593|29/9/2020|70,00 G66351149|<br>PERSONES|_<br>SOCIAL SETEMBRE|<br>48000<br>|
+|F/2020/594|28/9/2020|1.336,83 B67111807|SWORKS OUTDOOR SL|FAC 000333 ACTIVITATS CASAL|2020       337<br>22610|
+||||CENTRE INTEGRAL DE<br>COMUNICACIONS I<br>TECNOLOGIES DE||2020       926|
+|F/2020/595|1/7/2020|565,53 B64704091|<br>CATALUNYA SL|FAC 20ZZ/893 TELEFONIA JULIOL|<br>22200|
+|F/2020/596|14/9/2020|271,04 36924063R|ISABEL NIEVES CHUECOS<br>VALERO<br>|FAC 30005 MARBRE BLANC<br>CARRARA POLIT|2020       150<br>21200<br>|
+|F/2020/597|21/9/2020|929,24 A62420815|ELECTRA CALDENSE<br>ENERGIA SL|ELECTRICITAT PISCINA SETEMBRE|2020       165<br>22114|
+|F/2020/598|23/9/2020|50,64 B59093211|REINPE BAIX LLOBREGAT<br>SL|FAC 2717 COPIADOR TOSHIBA|2020       920<br>22000|
+
+<!-- pàgina 4 -->
+
+|AJUNTAMENT DE CALDERS|
+|---|
+
+
+|F/2020/599|22/9/2020|121,00|B65635443|CARPES AIXOPLUC SL|FAC 218 MUNTATGE I<br>DESMUNTATGE FOCUS|2020<br>22614|338|
+|---|---|---|---|---|---|---|---|
+|F/2020/600|20/9/2020|1.512,50|39363614B|BERENGUERAS COLELL,<br>MIREIA<br>|FAC 03/20 HONORARIS CALDERS<br>SALUDABLE<br>|2020<br>22615<br>|338<br>|
+|F/2020/601|21/9/2020|10,91|51451143M|DIEGO VIGIL DE QUIÑONES<br>OTERO<br>|<br>FAC 497 NOTA SIMPLE|2020<br>22706<br>|920<br>|
+|F/2020/602|10/9/2020|385,00|39421957A|MARC ANGLARILL<br>PASQUINA<br>|FAC 031/20 CONCERT FESTA MAJOR|2020<br>22614<br>|338<br>|
+|F/2020/603|31/8/2020|47,60|46339930J|CRISTINA RIBAS BRUGUER<br>(FERRETERIA GRAU)|FAC 202000415 MATERIAL DIVERS<br>|2020<br>21200<br>|150<br>|
+|F/2020/604|12/9/2020|1.573,00|39339031S|JORDI DEL RIO TORNE|FAC 25/2020 ESPECTACLE MENUDA<br>COMEDIA|2020<br>22614<br>|338<br>|
+|F/2020/605|16/9/2020|181,50|47155643P|JOAN SOBREVALS PUIG|FAC 005/2020 SERVEIS ARTISTICS|2020<br>22615<br>|338<br>|
+|F/2020/606|10/9/2020|242,00|39354473R|JUDIT MESTRE MARGO|FAC 20/101 EVENT IOGA I MUSICA<br>|2020<br>22615<br>|338<br>|
+|F/2020/607|14/9/2020|3.590,18|78076270X|PEREZ GINES, AMADOR|FAC 1749 MANTENIMENTS PISCINA<br>ESCOLA ENLLUMENAT|2020<br>21001<br>|1532<br>|
+|F/2020/608|14/9/2020|246,88|B67111807|SWORKS OUTDOOR SL|FAC 000325 BUS A PEU SETEMBRE|2020<br>22610|337|
+|F/2020/609|31/8/2020|1.996,50|B17507732|ASSESSORS|FAC 168 SERVEIS COMPTABLES<br>AGOST|2020<br>22706<br>|920<br>|
+|F/2020/610|8/9/2020|272,25|B67338830|ALWAYS DOIDEAS SL|FAC A/334 LANYARD PORTAGOTS<br>|2020<br>22614<br>|338<br>|
+|F/2020/611|29/8/2020|1.927,60|J63540397|ROCAMORA, SCP|FAC 2020/04 IV FESTIVAL DE<br>TITELLES<br>|2020<br>22614<br>|338<br>|
+|F/2020/612|3/9/2020|136,68|39373278S|FERRAN CLOTET RIERA|FAC 20089 MATERIAL OFICINA<br>DIVERS|2020<br>22000<br>|920<br>|
+|F/2020/613|3/9/2020|89,30|39373278S|FERRAN CLOTET RIERA<br>|FAC 20088 MATERIAL NETELA COVID<br>|2020<br>22699<br>|231<br>|
+|F/2020/614|6/9/2020|605,00|52309597F|JONATHAN JIMENEZ<br>ORTEGO|FAC 05/20 ESPECTACLE TUPPERS I<br>TUYOYLAOTRA<br>|2020<br>22614|338|
+|F/2020/615|1/9/2020|907,50|B66514597|TEATRE LA PUNTUAL SL|FAC 113/20 ESPECTACLE TITELLES<br>RUTINES<br>|2020<br>22614<br>|338<br>|
+|F/2020/616|1/9/2020|1.089,00|39903067E|ARNAU COLOM RECASENS|FAC 19/20 ESPECTACLE LA SIRENA<br>HIDRAULICA|2020<br>22614<br>|338<br>|
+|F/2020/617|17/8/2020|163,35|B63361893|CENT PER CENT|FAC H/19426 FULL CASAL|2020<br>22610|337|
+|F/2020/618|17/8/2019|302,62|B63361893|CENT PER CENT<br>|FAC H/19427 PROGRAMA FESTA<br>MAJOR|2020<br>22614<br>|338<br>|
+|F/2020/619|31/8/2020|40,15|B62117783|AQUA DIRECT BLUE<br>PLANET, S.L.|FAC 2020/A47258 AIGUA MINERAL|2020<br>21303|920|
+|F/2020/620|31/8/2020|322,42|B87761458|HAFESA ESTACIONES DE<br>SERVICIO SLU|FAC 20FOC001017 GASOIL<br>VEHICLES<br>|2020<br>22103<br>|920<br>|
+||||||FAC 36/20 LLOOGUER INFLABLES<br>|2020<br>|338|
+|F/2020/621|11/9/2020|907,50|40345184X|RAUL RODRIGUES MARTIN|PISCINA|22614||
+|F/2020/629|30/9/2020|217,80|B62812052|NET I SA TRACTAMENTS<br>DDD, SL<br>|FAC 200583 ANALITIQUES PISCINA<br> <br>|2020<br>21001<br>|1532<br>|
+|F/2020/630|14/9/2020|1.395,92|F61629457|INDUSTRIA GRAFICA I DE L<br>RETOLACIO ARTFIC SCCL|<br>FAC F20/354 CARTELLS I ROLLUPS I<br>SAMARRETES|2020<br>22614|338|
+|F/2020/631|21/9/2020|191,36|B60442613|GARGAMEIL JOGUINES SL|FAC 01/0000179 JOC DE TAULA LA<br>TRIPULACIÓN I ALTRES|2020<br>22614|338|
+|F/2020/632|10/9/2020|23,00|G58452210|CAE, FORMACIÓ I SERVEIS<br>SOCIOCULTURALS|FAC 20200050 LLOGUER MATERIAL<br>BANC RECURSOS|2020<br>22614<br>|338<br>|
+|F/2020/633|8/9/2020|10,85|F08226714|ABACUS, SCCL<br>DOLORS ARMADANS||2020<br>22614<br>2020|338<br>338|
+|F/2020/634|14/9/2020|63,43|39341440D|<br>MONSECH|FESTA MAJOR IMPRESSIONS|<br>22614<br>|<br>|
+|F/2020/635|3/9/2020|19,20|F08226714|ABACUS, SCCL<br>|FESTA MAJOR MATERIAL|2020<br>22614<br>|338<br>|
+|F/2020/636|2/9/2020|335,54|A17371758|MIQUEL ALIMENTACIO<br>GRUP, S.A.<br>|FESTA MAJOR CAMINADA|2020<br>22614<br>|338<br>|
+|||||MIQUEL ALIMENTACIO<br>||2020<br>|338|
+|F/2020/637|10/9/2020|45,48|A17371758|GRUP, S.A.|FESTA MAJOR CAMINADA|22614||
+|F/2020/638|10/9/2020|176,00|39331496R|ESCAYOLA CIO, PERE - ""EL<br>RACÓ DEL POU""|<br>FESTA MAJOR COMISSIO DE<br>FESTES|2020<br>22614|338|
+|F/2020/639|10/9/2020|8520|39331496R|ESCAYOLA CIO, PERE - ""EL<br>RACÓ DEL POU""|<br>FESTA MAJOR COMISSIO DE<br>FESTES|2020<br>22614|338|
+|||,||<br>ESCAYOLA CIO, PERE - ""EL<br>|<br>FESTA MAJOR COMISSIO DE|2020|338|
+|F/2020/640|10/9/2020|33,70|39331496R|RACÓ DEL POU""|FESTES|22614||
+|F/2020/641|8/9/2020|67,99|B66502428|ALIMENTACIÓ DIAGONAL<br>ARTÉS, SL<br>|FESTA MAJOR VOLEI|2020<br>22614<br>|338<br>|
+|||||HAFESA ESTACIONES DE||2020|338|
+|F/2020/642|7/9/2020|23,90|B87761458|SERVICIO SLU|FESTA MAJOR VOLEI|22614||
+|F/2020/643|8/9/2020|3,90|B87761458|HAFESA ESTACIONES DE<br>SERVICIO SLU<br>|FESTA MAJOR VOLEI|2020<br>22614<br>|338<br>|
+|F/2020/644|7/9/2020|6,49|B17702374|FES MES SUBMINISTRES,<br>SL|FESTA MAJOR VOLEI|2020<br>22614<br>|338<br>|
+|F/2020/645|7/9/2020|6512|A79935607|DECATHLON ESPAÑA SAU|FESTA MAJOR VOLEI I PING PONG|2020<br>22614|338|
+|F/2020/646|10/9/2020|, <br>16,98|<br> A79935607|,<br>DECATHLON ESPAÑA, SAU|<br>FESTA MAJOR PING PONG|2020|338|
+
+
+|ACTA DE JUNTA DE GOVERN<br>Número: 2020-0009   Data: 10/11/2020|rs.eadministracio.cat/<br>àgina 4 de 5|
+|---|---|
+||Codi Validació: 5CX3RXD3KPANGYRTPMJPLJPT7 | Verificació: https://calde<br>Document signat electrònicament des de la plataforma esPublico Gestiona | P|
+
+<!-- pàgina 5 -->
+
+|AJUNTAMENT DE CALDERS|
+|---|
+
+
+|||||||22614|
+|---|---|---|---|---|---|---|
+|F/2020/647|10/9/2020|5,85|B66136557|MANBAR DECORA S.L.|FESTA MAJOR GINCAMA|2020       338<br>22614|
+|F/2020/648|18/9/2020|5,00|39389934L|JORDI REIXACH MOLAS|FESTA MAJOR QUINTOS|2020       338<br>22614|
+|F/2020/649|9/8/2020|42,08|39389934L|JORDI REIXACH MOLAS|FESTA MAJOR CAMINADA|2020       338<br>22614|
+|F/2020/650|22/9/2020|21,75|39375466H|IGNASI GIL LLAVERIA|FESTA MAJOR|2020       338<br>22614|
+|||||||2020       338|
+|F/2020/651|12/9/2020|6,00|B61812426|ESTACIO SERVEI ARTES|FESTA MAJOR|22614|
+|||||HAFESA ESTACIONES DE||2020       338|
+|F/2020/652|9/9/2020|6,30|B87761458|SERVICIO SLU|FESTA MAJOR|22614|
+|||||||2020       338|
+|F/2020/653|6/9/2020|7,03|39345268L|SERRA PICAÑOL, JOAN|FESTA MAJOR CAMINADA|22614|
+||||||AOC:87553987 CASTELL DE FOCS|2020       338|
+|F/2020/655|10/9/2020|1.210,00|A43060607|PIROTECNIA CATALANA, SA|D'ARTIFICI DIA 10/9|22614|
+|F/2020/670|5/10/2020|1.821,05|39335592A|CARNE ROCA, JOAN|FAC 13 TREBALLS PRESSUPOST|2020       1532<br>21001|
+|||||||2020       1532|
+|F/2020/671|1/10/2020|193,60|39335592A|CARNE ROCA, JOAN|FAC 12 PRESSUPOST|21001|
+|||||||2020       1532|
+|F/2020/672|5/10/2020|238,98|39335592A|CARNE ROCA, JOAN|FAC 14 PRESSUPOST|21001|
+|||**54.395,79**|||||
+
+
+Consta a l’expedient la conformitat d’aquestes factures, degut a que les prestacions han estat efectivament realitzades degudament i la fiscalització prèvia. 
+
+Segons l’article 53.1 g) del Text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d’abril, correspon a l’Alcalde autoritzar i disposar despeses, reconèixer obligacions i ordenar pagaments. La competència va ser delegada a la Comissió de Govern en virtut del decret núm. 103/2019, del dia 2 de juliol. 
+
+En el propi decret de referència es fa constar que, a l’empara de l’article 10 de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic, l’alcalde pot avocar la competència per a l’acompliment més adequat de les finalitats pròpies del procediment administratiu. 
+
+Per això l’alcalde proposa a la comissió de govern l'adopció dels següents acords: 
+
+**Primer.- Autoritzar, disposar i reconèixer** les obligacions contingudes en la relació de factures que consten en la part expositiva (F/11/2020) amb càrrec al pressupost municipal vigent. 
+
+**Segon.- Ordenar** el pagament de les obligacions reconegudes. 
+
+|S’aprova per unanimitat dels presents.|
+|---|
+
+
+|L’Alcalde aixeca la sessió, de la qual, com a secretari, estenc aquesta acta.|
+|---|
+
+
+|La secretària-interventora accidental,|Vist i plau<br>L’alcalde,|
+|---|---|
+
