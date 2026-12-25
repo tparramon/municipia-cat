@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/santvicencdemontalt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/santvicencdemontalt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "264",
+   "nom": "SANT VICENÇ DE MONTALT",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 112,
-  "publicacions": 20,
-  "publicacions_text": 20,
-  "amb_text": 20
+  "pagines": 298,
+  "publicacions": 44,
+  "publicacions_text": 40,
+  "amb_text": 40
  },
  "exercicis": [
   2025,
@@ -822,6 +828,876 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-614d97",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 21,
+   "paraules": 0,
+   "sha256": "614d9705b0e15c83",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 21 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-4892a8",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-4892a8.md",
+   "pagines": 10,
+   "paraules": 3645,
+   "sha256": "4892a8c70c287d4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-8589cd",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 20,
+   "paraules": 0,
+   "sha256": "8589cd7e1a15cdf7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 20 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-7bf1ed",
+   "titol": "Impost sobre construccions, instal.lacions i obres — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-7bf1ed.md",
+   "pagines": 14,
+   "paraules": 4852,
+   "sha256": "7bf1ed5c7649786d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-fb1d1c",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-fb1d1c.md",
+   "pagines": 15,
+   "paraules": 4681,
+   "sha256": "fb1d1c0baf1d1e75",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-7bed0d",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-7bed0d.md",
+   "pagines": 11,
+   "paraules": 3738,
+   "sha256": "7bed0dc445a63f8b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-ef7dad",
+   "titol": "Taxa per servei de clavegueram — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-ef7dad.md",
+   "pagines": 3,
+   "paraules": 1266,
+   "sha256": "ef7dad0663117e4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-dfe94d",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-dfe94d.md",
+   "pagines": 8,
+   "paraules": 1821,
+   "sha256": "dfe94da9efb5685f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "35"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-83d3ca",
+   "titol": "Taxa per expedició de documents — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-83d3ca.md",
+   "pagines": 5,
+   "paraules": 1786,
+   "sha256": "83d3ca0a02d340c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-ACTIVITATS": [
+      "33"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-cd4071",
+   "titol": "Taxa per llicència d'autotaxis i vehicles de lloguer — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-cd4071.md",
+   "pagines": 4,
+   "paraules": 800,
+   "sha256": "cd4071ea03b46c70",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "16"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-7f0083",
+   "titol": "Taxa per llicències urbanístiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "7f008398b0709499",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-046435",
+   "titol": "Taxa servei intervenció en les activitats i instal.lacions — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-046435.md",
+   "pagines": 6,
+   "paraules": 2212,
+   "sha256": "046435b55bd2ecd2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "33"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-320f7c",
+   "titol": "Preu públic per la connexió a la xarxa d'aigua — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-320f7c.md",
+   "pagines": 2,
+   "paraules": 429,
+   "sha256": "320f7c2b225da250",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-21b2f2",
+   "titol": "Taxa per entrada de vehicles-guals — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-21b2f2.md",
+   "pagines": 6,
+   "paraules": 1974,
+   "sha256": "21b2f2af82385c75",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "13"
+     ],
+     "TX-GUALS": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-ff2038",
+   "titol": "Taxa d'ocupació de sòl, subsòl i volada — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-ff2038.md",
+   "pagines": 8,
+   "paraules": 3069,
+   "sha256": "ff203853acf02ffc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "10"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-0a3d14",
+   "titol": "Preu públic prestació servei escola bressol — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-0a3d14.md",
+   "pagines": 6,
+   "paraules": 1669,
+   "sha256": "0a3d142c1430895e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "22"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-42449b",
+   "titol": "Taxa per vigilància especial — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-42449b.md",
+   "pagines": 4,
+   "paraules": 1210,
+   "sha256": "42449b927e9d9d09",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-51b958",
+   "titol": "Taxa per aprofitaments especials — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-51b958.md",
+   "pagines": 9,
+   "paraules": 3680,
+   "sha256": "51b9581afa3ef0e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-1655dd",
+   "titol": "Preu públic escola de música — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-1655dd.md",
+   "pagines": 7,
+   "paraules": 2020,
+   "sha256": "1655ddccf1b5739a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-35bac9",
+   "titol": "Taxa per tinença de gossos — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-35bac9.md",
+   "pagines": 3,
+   "paraules": 881,
+   "sha256": "35bac9e7dede353e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "18"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-8ef568",
+   "titol": "Llicència de primera ocupació — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-8ef568.md",
+   "pagines": 5,
+   "paraules": 1283,
+   "sha256": "8ef5682169e016c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-78ee9f",
+   "titol": "Taxa per utilització de plaques, patents i distintius — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "78ee9fb1101242a4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-232cac",
+   "titol": "Taxa ocupació via pública. taules i cadires — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-232cac.md",
+   "pagines": 6,
+   "paraules": 1437,
+   "sha256": "232cacbe074a257f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "10"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-d3c8ce",
+   "titol": "Taxa per instal.lació cartells indicadors de llocs d'interès — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-d3c8ce.md",
+   "pagines": 3,
+   "paraules": 870,
+   "sha256": "d3c8ce049d6091f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "264",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "67"
+     ]
+    },
+    "exercici": 2026
    }
   }
  ]

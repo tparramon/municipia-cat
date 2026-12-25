@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 70,
+  "total": 71,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 70,
+  "errors": 71,
   "pagines": 0,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-973229",
@@ -1352,6 +1352,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/01/20040127/BOPG_20040127_030_031.pdf&9db3be1d7be18bf253a150f7ca550cb92ee1b0c5a5e7b559d05ce201021193d2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/01/20040127/BOPG_20040127_030_031.pdf&9db3be1d7",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CF-2003-d00b93",
+   "titol": "Calendari i padrons fiscals per a l'any 2003",
+   "data": "2003-01-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/01/20030122/BOPG_20030122_017_018.pdf&33863fccd8bd2a9edd14c0d574749b811d392c80237b4558c7cd75693b03f096",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/01/20030122/BOPG_20030122_017_018.pdf&33863fccd8bd2a9edd14c0d574749b811d392c80237b4558c7cd75693b03f096 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/01/20030122/BOPG_20030122_017_018.pdf&33863fccd",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

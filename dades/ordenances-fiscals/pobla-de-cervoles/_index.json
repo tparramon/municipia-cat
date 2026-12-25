@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lapobladecervoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,15 +22,366 @@
    2026,
    2027
   ],
-  "pagines": 0,
-  "publicacions": 0,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "pagines": 21,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-ee7696",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPL 214)",
+   "data": "2024-11-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421409011.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/214/202421409011.pdf",
+   "fitxer": "documents/OF-2024-ee7696.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "688ba918526b563d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360531",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7",
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2024-67ebf1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa de recollida d'escombraries (BOPL 247)",
+   "data": "2024-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010821.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010821.pdf",
+   "fitxer": "documents/OF-2024-67ebf1.md",
+   "pagines": 1,
+   "paraules": 483,
+   "sha256": "aa6ef6a8471c46d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360531",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a04405",
+   "titol": "Ordenances fiscals per a l'any 2025 — Exposició al públic — OF núm.9, taxa per el subministrament d'aigua (BOPL 41)",
+   "data": "2025-02-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/41/20254101699.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/41/20254101699.pdf",
+   "fitxer": "documents/OF-2025-a04405.md",
+   "pagines": 1,
+   "paraules": 272,
+   "sha256": "5aa13973d607afde",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18360531",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "exposicio",
+    "detall": "OF núm.9, taxa per el subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 41
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f96230",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per recollida d'escombraries (BOPL 213)",
+   "data": "2025-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309142.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309142.pdf",
+   "fitxer": "documents/OF-2025-f96230.md",
+   "pagines": 1,
+   "paraules": 295,
+   "sha256": "bb8806a47f5e8cc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586001",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6d7407",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per recollida d'escombraries (BOPL 248)",
+   "data": "2025-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010890.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/248/2025248010890.pdf",
+   "fitxer": "documents/OF-2025-6d7407.md",
+   "pagines": 8,
+   "paraules": 2770,
+   "sha256": "e17cfd516dd3c0c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586001",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2026-bb58a0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per la utilització del gimnàs municipal (BOPL 8)",
+   "data": "2026-01-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/8/202680170.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/8/202680170.pdf",
+   "fitxer": "documents/OF-2026-bb58a0.md",
+   "pagines": 1,
+   "paraules": 306,
+   "sha256": "2d02508a95efdf7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586001",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per la utilització del gimnàs municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 8
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a464ea",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la utilització del gimnàs municipal (BOPL 75)",
+   "data": "2026-04-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/75/20267502888.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/75/20267502888.pdf",
+   "fitxer": "documents/OF-2026-a464ea.md",
+   "pagines": 3,
+   "paraules": 803,
+   "sha256": "5b38575727a52a5b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586001",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la utilització del gimnàs municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 75
+    }
+   }
+  },
+  {
+   "id": "OF-2026-11c27a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Taxa per entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (BOPL 200)",
+   "data": "2026-10-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/200/202620008691.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/200/202620008691.pdf",
+   "fitxer": "documents/OF-2026-11c27a.md",
+   "pagines": 1,
+   "paraules": 223,
+   "sha256": "b4597eb82ed88905",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22351136",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "Taxa per entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 200
+    }
+   }
+  },
+  {
+   "id": "OF-2026-963e82",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Taxa per entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011015.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011015.pdf",
+   "fitxer": "documents/OF-2026-963e82.md",
+   "pagines": 4,
+   "paraules": 1623,
+   "sha256": "84f7d1f5ed547494",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22351136",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "25"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Taxa per entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  }
+ ]
 }

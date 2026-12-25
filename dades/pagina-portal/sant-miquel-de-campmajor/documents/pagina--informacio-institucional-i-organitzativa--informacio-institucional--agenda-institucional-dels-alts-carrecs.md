@@ -9,12 +9,8 @@ url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparenci
 data: "2026-08-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 75
+paraules: 70
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els plens es realitzen el segon dijous de cada dos mesos, els imparells (gener, març, maig, juliol, setembre i novembre) a les 19:00 hores. En cas que algun dia en què s'hagi de celebrar sessió sigui inhàbil, aquesta tindrà lloc el següent dijous hàbil, a la mateixa hora. Es faculta al Sr. Alcalde a modificar el dia de la convocatòria, per qüestions organitzatives, dins el marge d'una setmana de diferència
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmiqueldecampmajor/indicadors-de-transparencia)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/santmiqueldecampmajor/atencio-ciutadana)

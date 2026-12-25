@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "17228",
+  "nom": "Vilanant",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.vilanant.cat",
+  "slug_portal": "vilanant"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/vilanant/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-25",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2023-f49d2d",
+   "titol": "Subvencions a la realització d'activitats d'educació en el lleure d'estiu 2023",
+   "data": "2023-10-03",
+   "url": "https://cido.diba.cat/subvencions/16119484",
+   "pdf": "http://www.vilanant.cat/media/sites/230/sollicitud_de_subvencio_en_regim_de_concurrencia_competitiva-1.pdf",
+   "fitxer": "documents/CS-2023-f49d2d.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "206d409463519e77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-f06258",
+   "titol": "Subvencions a la realització d'activitats d'educació en el lleure d'estiu 2022",
+   "data": "2022-11-25",
+   "url": "https://cido.diba.cat/subvencions/13956206",
+   "pdf": "http://www.vilanant.cat/media/sites/230/sollicitud_de_subvencio_en_regim_de_concurrencia_competitiva-1.pdf",
+   "fitxer": "documents/CS-2022-f06258.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "206d409463519e77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-650ad1",
+   "titol": "Concurs \"La Tallafocs\" 2022",
+   "data": "2022-08-01",
+   "url": "https://cido.diba.cat/subvencions/13781854",
+   "pdf": "http://www.vilanant.cat/media/sites/230/BASES-CONCURS-TALLAFOC-INSTAGRAM.pdf",
+   "fitxer": "documents/CS-2022-650ad1.md",
+   "pagines": 4,
+   "paraules": 1445,
+   "sha256": "dea63539b66faa62",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

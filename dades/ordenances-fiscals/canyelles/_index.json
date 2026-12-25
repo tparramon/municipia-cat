@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 166,
-  "publicacions": 19,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "pagines": 183,
+  "publicacions": 20,
+  "publicacions_text": 17,
+  "amb_text": 17
  },
  "exercicis": [
   2025,
@@ -95,8 +95,7 @@
     "codis": [
      "IBI",
      "IVTM",
-     "TX-RESIDUS",
-     "TX-OVP-MATERIALS"
+     "TX-RESIDUS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -111,9 +110,6 @@
      ],
      "TX-RESIDUS": [
       "13"
-     ],
-     "TX-OVP-MATERIALS": [
-      "15"
      ]
     },
     "exercici": 2025,
@@ -228,7 +224,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18374990",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS",
      "TX-PARADES"
     ],
     "metode": "regla-titol",
@@ -236,9 +231,6 @@
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
-     "TX-DOCUMENTS": [
-      "7"
-     ],
      "TX-PARADES": [
       "16"
      ]
@@ -537,6 +529,51 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 13, taxes per la prestació del servei de gestió de residus municipals (TA 0)"
+   }
+  },
+  {
+   "id": "OF-2026-b6613a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 13, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4032324",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032324",
+   "fitxer": "documents/OF-2026-b6613a.md",
+   "pagines": 17,
+   "paraules": 8915,
+   "sha256": "d8fb9c5ddd6c6a91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22442784",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica i OF núm. 13, taxes per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
    }
   },
   {

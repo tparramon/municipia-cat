@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/sauscamalleraillampaies/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 0,
-  "publicacions": 8,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "pagines": 6,
+  "publicacions": 9,
+  "publicacions_text": 1,
+  "amb_text": 1
  },
  "exercicis": [
   2025,
@@ -45,7 +45,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409050.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409050.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409050.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409050.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -79,7 +79,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011331.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011331.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011331.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011331.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -113,7 +113,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309510.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309510.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309510.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309510.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -154,7 +154,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011744.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011744.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011744.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011744.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -195,7 +195,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407122.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407122.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407122.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407122.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -229,19 +229,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres (ICIO) (TA 0)",
    "data": "2026-08-12",
    "url": "https://tauler.seu-e.cat/detall?idEns=1718700000&idEdicte=1718700000_722188",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/0730bd02-6ef6-44a2-915d-3152a458ce72/info?ens=1718700000",
+   "fitxer": "documents/OF-2026-e9b369.md",
+   "pagines": 6,
+   "paraules": 2751,
+   "sha256": "91215b66380c5f9b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20482405",
    "classificacio": {
     "codis": [
      "ICIO"
@@ -249,7 +249,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "ICIO": [
       "3"
@@ -273,7 +273,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508561.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508561.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508561.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/195/202619508561.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -314,7 +314,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409642.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409642.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409642.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409642.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -332,6 +332,39 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d9a0b9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de derogació — OF núm. 22 i 26, sobre l'ús de les instal·lacions municipals (BOPG 244)",
+   "data": "2026-12-21",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/244/2026244010908.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/244/2026244010908.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/244/2026244010908.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "derogacio",
+    "detall": "OF núm. 22 i 26, sobre l'ús de les instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 244
     }
    }
   }

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/riner/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2025,
    2027
   ],
-  "pagines": 18,
-  "publicacions": 7,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "pagines": 26,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2024,
@@ -282,6 +282,42 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f19649",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 244)",
+   "data": "2026-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010829.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010829.pdf",
+   "fitxer": "documents/OF-2026-f19649.md",
+   "pagines": 8,
+   "paraules": 2888,
+   "sha256": "ecbfeb63ac42feaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437644",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de recollida domiciliària d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
     }
    }
   }

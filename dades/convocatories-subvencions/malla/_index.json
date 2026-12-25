@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/malla/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 15,
   "amb_text": 11,
@@ -268,7 +268,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/6594880 (https://www.malla-osona.net/upload/documents/anunci-bases-de-subvencions-2016.pdf: malla-osona.net: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/6594880 (https://www.malla-osona.net/upload/documents/anunci-bases-de-subvencions-2016.pdf: <urlopen error [Errno 61] Connection refused>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

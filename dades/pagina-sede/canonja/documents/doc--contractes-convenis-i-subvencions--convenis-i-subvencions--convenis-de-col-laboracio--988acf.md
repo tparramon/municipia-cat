@@ -1,0 +1,90 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--988acf"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "43907"
+titol: "Llistat subvencions nominatives 2018"
+url: "https://lacanonja.eadministracio.cat/preview-document/c28b96f2-5870-41f4-b571-c92c370d01be"
+pdf: "https://lacanonja.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmdWv8T9ejh6K4l0tbuBJP14xPSH9X_AIpvRT_38MNJgsaWEavKm6JsDRbLUs_IhLGxBcahb6P1Bdm4H3A-xDMytD9RuSLGjpBNaXT9XtXvqKQlyHwTc4d8IkYPdNBNfPy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 1
+paraules: 525
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|La Canonja (1 de 1)<br>nonja<br>/2019<br>e4d192dece393b7ebdbf|
+|---|
+|nt de<br>a Ca<br>12/04<br>80e|
+|me<br>e L<br>a:<br>c6d|
+|Segell Ajunta<br>Ajuntament d<br>Data Signatur<br>HASH: 68cfaf|
+
+
+|tv|
+|---|
+
+
+|**RELACIÓ DE SUBVENCIONS NOMINATIVES PREVISTES EN EL PRESSUPOST**|
+|---|
+|**MUNICIPAL 2018, MODIFICAT EN LA SESSIÓ DEL PLE DE 6 DE JUNY DE 2018.**|
+
+
+|**APLICACIÓ**|**ENTITAT**|**IMPORT 2018**|
+|---|---|---|
+|01,163.48900|AMIGATS|1.000,00 €|
+|01. 1721. 48907|SUBVENCIONS<br>AGENCIA<br>DE<br>SALUT<br>CATALUNYA.<br>ESTUDI<br>CONTAMINANTS ATMOSFÈRICS|4.500,00 €|
+|01. 1721. 48900|LA CANONJA 3-POBLE, PAISATGE I SOSTENIBILITAT|1.000,00 €|
+|01. 231. 48900|FUNDACIÓ TOPROMI|2.000,00 €|
+|01. 231. 48900|CARITES PROVINCIAL|3.000,00 €|
+|01. 231. 48900|FUNDACIÓ PRIVADA BONANIT|1.000,00 €|
+|01. 231. 48900|LA  MURALLA|600,00 €|
+|01. 231. 48900|CANSA ACTIVE<br>|600,00 €|
+|01. 231. 48904|MARATÓ TV3|600,00 €|
+|01.231. 78000|Associació Provincial de Paràlisi Cerebral (APPC)-La Muntanyeta|50.000,00 €|
+|01. 323. 48000|<br>ESCOLA LA CANONJA|2.000,00 €|
+|01. 323. 48000|AMPA ESCOLA LA CANONJA(EXTRAESCOLARS)|9.500,00 €|
+|01. 323. 48000|AMPA ESCOLA LA CANONJA (REVISTA)|700,00 €|
+|01. 323. 48000|ESCOLA BRESSOL VERGE ESPERANÇA<br>|43.800,00 €|
+|01. 323. 48900|ASSOCIACIÓ QUILÒMETRE ZERO|3.250,00 €|
+|01. 324. 48900|AMPA DE L’IES COLLBLANC|700,00 €|
+|01. 324. 48900|IES COLLBLANC|1.000,00 €|
+|01. 334. 48900|ORFEÓ CANONGÍ|3.000,00 €|
+|01. 334. 48900|ORFEÓ CANONGI(ESCOLA MUSICA)<br>|4.000,00 €|
+|01. 334. 48900|CENTRE ESTUDIS P.CASTELLVÍ|4.000,00 €|
+|01. 334. 48900|SOCIETAT LA NOVA AMISTAT|2.900,00 €|
+|01. 334. 48900|DIABLES LA CANONJA|1.600,00 €|
+|01. 334. 48900|GRUP GEGANTER|1.000,00 €|
+|01. 336. 48000|IPHES|30.000,00 €|
+|01. 341. 48900|AMICS HANDBOL LA CANONJA|1.500,00 €|
+|01. 341. 48900|CLUB FUTBOL LA CANONJA|17.000,00 €|
+|01. 341. 48900|CLUB CICLISTA|5.900,00 €|
+|01. 341. 48900|ESCOLA FUTBOL BASE|10.000,00 €|
+|01. 341. 48900|UNION DEPORTIVA ESPAÑA CANONJA|6.000,00 €|
+|01. 341. 48900|ASSOCIACIÓ PAINTBALL“REDBALLS ROMANS”|300,00 €|
+|01. 341. 48900|A.E.E. IES COLLBLANC<br>|300,00 €|
+|01. 341. 48900|ESCUELA ECE (EXPEDICIÓ GOCTA 2010)|500,00 €|
+|01. 341. 48900|CLUB EXCURSIONISTA LA CANONJA|1.000,00 €|
+|01. 925. 48900|MOTOR CLUB LA CANONJA|1.000,00 €|
+|01. 925. 48900|UNIÓ DE COMERCIANTS|2.500,00 €|
+|01. 925. 48900|ASSOC. VEÏNS SECTOR NORD|4.000,00 €|
+|01. 925. 48900|COOPERATIVA AGRÍCOLA|300,00 €|
+|01. 925. 48900|COL.LECTIU DONES|900,00 €|
+|01. 925. 48900|GRUP HÍPIC|850,00 €|
+|01. 925. 48900|ASSOC. VEÏNS CASTELL DE MASRICART|600,00 €|
+|01. 925. 48900|ASSOCIACIÓ GITANA|500,00 €|
+|01. 925. 48900|AMIGOS DEL CABALLO<br>|600,00 €|
+|01. 925. 48900|AGRUPAMENT ESCOLTES BISBE BORRÀS|1.300,00 €|
+|01. 925. 48900|BANDA TAMBORES Y CORNETAS|750,00 €|
+
+
+|C/ Raval, 11|
+|---|
+|43110 LA CANONJA (Tarragona)|
+|Tel. 977 543 489 · Fax 977 540 766|
+|ajuntament@lacanonja.cat|
+
+
+|Codi Validació: 3FLWL2NE7T6JJQPZQXT3SX9NT | Verificació: http://lacanonja.eadministracio.cat/<br>Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 1 de 1|
+|---|
+

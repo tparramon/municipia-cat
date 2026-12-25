@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 366,
   "pagines": 135,
   "pagines_text": 34,
   "documents": 231,
-  "documents_text": 101,
+  "documents_text": 116,
   "sense_text": 101,
-  "errors": 129,
-  "paraules": 391234,
+  "errors": 114,
+  "paraules": 413195,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 26,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-08-13",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 722
+  "pagines_pdf": 785
  },
  "documents": [
   {
@@ -2192,20 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39ce9e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17227",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2025/58d5dd4d-5370-4f78-872f-bfa1dfbff844/35512103_13282828_0_Resum2342517894354096953.pdf",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/58d5dd4d-5370-4f78-872f-bfa1dfbff844/35512103_13282828_0_Resum2342517894354096953.pdf (https://media.seu-e.cat/acteca/1722720002/2025/58d5dd4d-5370-4f78-872f-bfa1dfbff844/35512103_13282828_0_Resum2342517894354096953.pdf: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--765421",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2224,32 +2210,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--765421.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b14c79",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39ce9e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17227",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2025/1e5ecd19-2030-4e68-b240-ebc879fdb540/35511708_5031eac6_5_Resum4411670884265076851.pdf",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2025/58d5dd4d-5370-4f78-872f-bfa1dfbff844/35512103_13282828_0_Resum2342517894354096953.pdf",
    "data": "2025",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/1e5ecd19-2030-4e68-b240-ebc879fdb540/35511708_5031eac6_5_Resum4411670884265076851.pdf (https://media.seu-e.cat/acteca/1722720002/2025/1e5ecd19-2030-4e68-b240-ebc879fdb540/35511708_5031eac6_5_Resum4411670884265076851.pdf: HTTP Error 404: Not Found)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08b387",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17227",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2025/d96092a0-6544-44d1-9efa-8039dcdbd870/35511708_5031eac6_5_Resum4411670884265076851.pdf",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/d96092a0-6544-44d1-9efa-8039dcdbd870/35511708_5031eac6_5_Resum4411670884265076851.pdf (https://media.seu-e.cat/acteca/1722720002/2025/d96092a0-6544-44d1-9efa-8039dcdbd870/35511708_5031eac6_5_Resum4411670884265076851.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/58d5dd4d-5370-4f78-872f-bfa1dfbff844/35512103_13282828_0_Resum2342517894354096953.pdf (https://media.seu-e.cat/acteca/1722720002/2025/58d5dd4d-5370-4f78-872f-bfa1dfbff844/35512103_13282828_0_Resum2342517894354096953.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e5c2f2",
@@ -2266,22 +2238,50 @@
    "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/b76ce0e4-b48a-43b0-b8b2-62d64b865259/35512103_13282828_0_Resum2342517894354096953.pdf (https://media.seu-e.cat/acteca/1722720002/2025/b76ce0e4-b48a-43b0-b8b2-62d64b865259/35512103_13282828_0_Resum2342517894354096953.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27a88b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08b387",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17227",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2025/1df87785-bfc9-4e51-9b99-6203483c9497/36491867_a01a6854_5_Resum5200486764238368120.pdf",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2025/d96092a0-6544-44d1-9efa-8039dcdbd870/35511708_5031eac6_5_Resum4411670884265076851.pdf",
    "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2025/1df87785-bfc9-4e51-9b99-6203483c9497/36491867_a01a6854_5_Resum5200486764238368120.pdf",
+   "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4598,
-   "pagines": 15,
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/d96092a0-6544-44d1-9efa-8039dcdbd870/35511708_5031eac6_5_Resum4411670884265076851.pdf (https://media.seu-e.cat/acteca/1722720002/2025/d96092a0-6544-44d1-9efa-8039dcdbd870/35511708_5031eac6_5_Resum4411670884265076851.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b14c79",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17227",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2025/1e5ecd19-2030-4e68-b240-ebc879fdb540/35511708_5031eac6_5_Resum4411670884265076851.pdf",
+   "data": "2025",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/1e5ecd19-2030-4e68-b240-ebc879fdb540/35511708_5031eac6_5_Resum4411670884265076851.pdf (https://media.seu-e.cat/acteca/1722720002/2025/1e5ecd19-2030-4e68-b240-ebc879fdb540/35511708_5031eac6_5_Resum4411670884265076851.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1cdc74",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17227",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2025/62f490a4-17b1-4ee6-bfcc-210da9d4242c/36491817_f0fe4bf5_d_Resum3572689010277631471.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2025/62f490a4-17b1-4ee6-bfcc-210da9d4242c/36491817_f0fe4bf5_d_Resum3572689010277631471.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 6288,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "b181e2a3b571ac45af0d6235d08dd6e4ccbaaeaf2bcee60dfd48e9c17ba4b38c",
+   "sha256": "f52ea8bc71233641a98535e05682b396dcae0a3397098429a6e8dc5fe2221e7c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27a88b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1cdc74.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8352c7",
@@ -2312,22 +2312,22 @@
    "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/c3f3a948-24a7-4d6b-a731-149a4f382625/35511693_9c64d349_7_Resum522967612350804977.pdf (https://media.seu-e.cat/acteca/1722720002/2025/c3f3a948-24a7-4d6b-a731-149a4f382625/35511693_9c64d349_7_Resum522967612350804977.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1cdc74",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--03679a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17227",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2025/62f490a4-17b1-4ee6-bfcc-210da9d4242c/36491817_f0fe4bf5_d_Resum3572689010277631471.pdf",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2025/d26d018a-a2bb-4669-bf8b-af6de48272f9/36491781_0ce99744_e_Resum4518317284380621660.pdf",
    "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2025/62f490a4-17b1-4ee6-bfcc-210da9d4242c/36491817_f0fe4bf5_d_Resum3572689010277631471.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2025/d26d018a-a2bb-4669-bf8b-af6de48272f9/36491781_0ce99744_e_Resum4518317284380621660.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6288,
-   "pagines": 12,
+   "paraules": 11153,
+   "pagines": 24,
    "extraccio": "text-natiu",
-   "sha256": "f52ea8bc71233641a98535e05682b396dcae0a3397098429a6e8dc5fe2221e7c",
+   "sha256": "78f5ef43e3899cb3444d83b7ff93fa43e65a209afd85652c4890fed6b920a962",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1cdc74.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--03679a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8443bf",
@@ -2358,22 +2358,22 @@
    "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/1722720002/2025/e875e8a0-10d1-46f1-8e61-715881c8a12b/47d3766c-8776-4c8d-b416-9002baf4ec56.pdf (https://media.seu-e.cat/acteca/1722720002/2025/e875e8a0-10d1-46f1-8e61-715881c8a12b/47d3766c-8776-4c8d-b416-9002baf4ec56.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--03679a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27a88b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17227",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2025/d26d018a-a2bb-4669-bf8b-af6de48272f9/36491781_0ce99744_e_Resum4518317284380621660.pdf",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2025/1df87785-bfc9-4e51-9b99-6203483c9497/36491867_a01a6854_5_Resum5200486764238368120.pdf",
    "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2025/d26d018a-a2bb-4669-bf8b-af6de48272f9/36491781_0ce99744_e_Resum4518317284380621660.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2025/1df87785-bfc9-4e51-9b99-6203483c9497/36491867_a01a6854_5_Resum5200486764238368120.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 11153,
-   "pagines": 24,
+   "paraules": 4598,
+   "pagines": 15,
    "extraccio": "text-natiu",
-   "sha256": "78f5ef43e3899cb3444d83b7ff93fa43e65a209afd85652c4890fed6b920a962",
+   "sha256": "b181e2a3b571ac45af0d6235d08dd6e4ccbaaeaf2bcee60dfd48e9c17ba4b38c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--03679a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27a88b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c26fb9",
@@ -2494,6 +2494,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3e5994.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6073c0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17227",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2024/bd98a16f-8ee5-4ac9-b67d-71a48142ae0a/32680896_df46877d_3_Resum9115647857819602.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2024/bd98a16f-8ee5-4ac9-b67d-71a48142ae0a/32680896_df46877d_3_Resum9115647857819602.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2129,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "93e6b4b2ab275f3a00dcadbb85950465a9f18755f72367f200f7569c72d45a83",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6073c0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--de897a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2528,24 +2546,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--31c0a7.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6073c0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17227",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2024/bd98a16f-8ee5-4ac9-b67d-71a48142ae0a/32680896_df46877d_3_Resum9115647857819602.pdf",
-   "data": "2024",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2024/bd98a16f-8ee5-4ac9-b67d-71a48142ae0a/32680896_df46877d_3_Resum9115647857819602.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2129,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "93e6b4b2ab275f3a00dcadbb85950465a9f18755f72367f200f7569c72d45a83",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6073c0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--afc90b",
@@ -3071,6 +3071,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ec447a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--326178",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17227",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2017/59ba4115-d84b-4903-9ca5-2d1c11ad8eb4/ACTA%201-2017.pdf",
+   "data": "2017",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2017/59ba4115-d84b-4903-9ca5-2d1c11ad8eb4/ACTA%201-2017.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2511,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "067da38c9672f1cafaf71a6b2726c480cb6d4d7f51258217651ed18085616363",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--326178.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7ee973",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3107,22 +3125,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f248f4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--326178",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e56f6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17227",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2017/59ba4115-d84b-4903-9ca5-2d1c11ad8eb4/ACTA%201-2017.pdf",
-   "data": "2017",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2017/59ba4115-d84b-4903-9ca5-2d1c11ad8eb4/ACTA%201-2017.pdf",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2016/5714149a-d83d-42de-8459-cc9fb38c8d58/4-2016%20acta.pdf",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2016/5714149a-d83d-42de-8459-cc9fb38c8d58/4-2016%20acta.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2511,
-   "pagines": 8,
+   "paraules": 7968,
+   "pagines": 21,
    "extraccio": "text-natiu",
-   "sha256": "067da38c9672f1cafaf71a6b2726c480cb6d4d7f51258217651ed18085616363",
+   "sha256": "3026b86b45775afe7f92f30edecc4c1593869a052e260b4b79ecf83467083015",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--326178.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e56f6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--caa90a",
@@ -3141,24 +3159,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--caa90a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e56f6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17227",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2016/5714149a-d83d-42de-8459-cc9fb38c8d58/4-2016%20acta.pdf",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2016/5714149a-d83d-42de-8459-cc9fb38c8d58/4-2016%20acta.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7968,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "3026b86b45775afe7f92f30edecc4c1593869a052e260b4b79ecf83467083015",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e56f6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ca73f",
@@ -3197,6 +3197,24 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8a096)."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8a096",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17227",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2016/fae5f6f2-5381-4d5d-954d-26480f93674b/1-2016%20acta.pdf",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2016/fae5f6f2-5381-4d5d-954d-26480f93674b/1-2016%20acta.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 508,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7d6ae6a088f5dd325fdd9dfb20be8b5e8faf08d68aa0f17d87455813f53d8dd1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8a096.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4c47c4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3215,22 +3233,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4c47c4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8a096",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e1e04f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17227",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2016/fae5f6f2-5381-4d5d-954d-26480f93674b/1-2016%20acta.pdf",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2016/fae5f6f2-5381-4d5d-954d-26480f93674b/1-2016%20acta.pdf",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2015/ed70776d-c575-41f5-ba83-73d8e244cced/7-2015.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2015/ed70776d-c575-41f5-ba83-73d8e244cced/7-2015.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 508,
-   "pagines": 2,
+   "paraules": 836,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "7d6ae6a088f5dd325fdd9dfb20be8b5e8faf08d68aa0f17d87455813f53d8dd1",
+   "sha256": "6d76bb685b2df564ed9af17f72ede57b58281d2f289222bdadb64b7384423ce3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8a096.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e1e04f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5767f0",
@@ -3269,24 +3287,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4bc7a5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e1e04f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17227",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2015/ed70776d-c575-41f5-ba83-73d8e244cced/7-2015.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2015/ed70776d-c575-41f5-ba83-73d8e244cced/7-2015.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 836,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "6d76bb685b2df564ed9af17f72ede57b58281d2f289222bdadb64b7384423ce3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e1e04f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c66bcc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3303,6 +3303,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c66bcc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6eed05",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17227",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1722720002/2015/4c9b5318-7ff0-4076-a716-753a2179ac16/3-2015%20constituci%f3%20nou%20ajuntament.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/1722720002/2015/4c9b5318-7ff0-4076-a716-753a2179ac16/3-2015%20constituci%f3%20nou%20ajuntament.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1394,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f35949503d618e78c02dcbfaf1ef85aeaffcedbb11587683a9eb14408a9c96f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6eed05.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7cc279",
@@ -3324,24 +3342,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7cc279.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6eed05",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17227",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1722720002/2015/4c9b5318-7ff0-4076-a716-753a2179ac16/3-2015%20constituci%f3%20nou%20ajuntament.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/1722720002/2015/4c9b5318-7ff0-4076-a716-753a2179ac16/3-2015%20constituci%f3%20nou%20ajuntament.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1394,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f35949503d618e78c02dcbfaf1ef85aeaffcedbb11587683a9eb14408a9c96f3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6eed05.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f6c5f3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3359,6 +3359,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f6c5f3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--304e73",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 71)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267103002.pdf",
+   "data": "2026-04-15",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267103002.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/21095625",
+   "paraules": 2333,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "578682caecc76e51163632db36acd68570149865c32761138d83f81bb0236f84",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--304e73.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f",
@@ -3397,25 +3416,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1dfed.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--304e73",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 71)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267103002.pdf",
-   "data": "2026-04-15",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267103002.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095625",
-   "paraules": 2333,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "578682caecc76e51163632db36acd68570149865c32761138d83f81bb0236f84",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--304e73.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0781ff",
@@ -3570,126 +3570,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0c0ae6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e6c08",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 48)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf",
-   "data": "2022-03-10",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/12870231",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--af28cb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 73)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227303075.pdf",
-   "data": "2022-04-14",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/12870231",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227303075.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227303075.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 162)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf",
-   "data": "2022-08-25",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/12870231",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
-   "data": "2021-02-08",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9c7ea6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 39)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf",
-   "data": "2021-02-26",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a2ff6f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 60)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/60/20216002398.pdf",
-   "data": "2021-03-29",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/60/20216002398.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/60/20216002398.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 164)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf",
-   "data": "2021-08-26",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--80dfec",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
-   "data": "2020-01-31",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/9722072",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3709,6 +3589,150 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e6c08",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 48)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf",
+   "data": "2022-03-10",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/12870231",
+   "paraules": 1634,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e395448dfd1148c2729687169a74a83c976ec5dd971245de9b392f18c4687deb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e6c08.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--af28cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 73)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227303075.pdf",
+   "data": "2022-04-14",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227303075.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/12870231",
+   "paraules": 2345,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "20cbdb5ceb17588c00776bc92f324f5d3edb2be0c646ef9b6fc898a9da2bce4b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--af28cb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 162)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf",
+   "data": "2022-08-25",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/12870231",
+   "paraules": 2463,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "bd4df3b02ae02268fdbd8add86e102f60a326d1eb0fd1e3544e034daf702bedb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
+   "data": "2021-02-08",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
+   "paraules": 6632,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "195205e8f3e0d1062ca341410138fd0b6fa7ebad149d1c03adf53101128d8d46",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a2ff6f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 60)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/60/20216002398.pdf",
+   "data": "2021-03-29",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/60/20216002398.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/60/20216002398.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9c7ea6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 39)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf",
+   "data": "2021-02-26",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
+   "paraules": 849,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f6c0474056716d41868be78138a0e34c178e89eec299f1783b36f9161029fd92",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9c7ea6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--80dfec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
+   "data": "2020-01-31",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/9722072",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 164)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf",
+   "data": "2021-08-26",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11276909",
+   "paraules": 2384,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "13e5fb7c3790ad4ee3a040d21fd44a1f91a8d2138644fba4d6cd9851eaa0be66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3721,7 +3745,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9722072",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84",
@@ -3736,7 +3760,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9722072",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8f38fe",
@@ -3770,7 +3794,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8459672",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/63/20196302386.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/63/20196302386.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/63/20196302386.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/63/20196302386.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bf82b2",
@@ -3785,7 +3809,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8459672",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203219.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203219.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203219.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203219.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34a551",
@@ -3800,7 +3824,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8459672",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1cc3",
@@ -3815,7 +3839,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7544873",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965",
@@ -3830,7 +3854,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7544873",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9938c7",
@@ -3845,7 +3869,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7544873",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/84/20188403763.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/84/20188403763.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/84/20188403763.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/84/20188403763.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc4836",
@@ -3879,7 +3903,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6820619",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/81/20178103426.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/81/20178103426.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/81/20178103426.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/81/20178103426.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--798e0b",
@@ -3913,7 +3937,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6342649",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--130af0",
@@ -3928,7 +3952,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6342649",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/81/20168103448.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/81/20168103448.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/81/20168103448.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/81/20168103448.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69a0b2",
@@ -3981,37 +4005,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1711183",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/83/20158304737.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/83/20158304737.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 169)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf",
-   "data": "2015-09-01",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/1711183",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3fe455",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17227",
-   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (BOPG 82)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/82/20148204609.pdf",
-   "data": "2014-04-30",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/1497136",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/82/20148204609.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/82/20148204609.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/83/20158304737.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/83/20158304737.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cfdde1",
@@ -4031,6 +4025,40 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cfdde1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3fe455",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (BOPG 82)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/82/20148204609.pdf",
+   "data": "2014-04-30",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/1497136",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/82/20148204609.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/82/20148204609.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17227",
+   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 169)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf",
+   "data": "2015-09-01",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/1711183",
+   "paraules": 2255,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "71bd5348a6b24c4a8aa756b6dab6f3fac8f0ac934ee1ae7ee334af25ad4fd834",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f94dd5",
@@ -4315,7 +4343,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22383319",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608969.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608969.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
      "IVTM",
@@ -4356,7 +4384,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21890258",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/129/202612905882.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/129/202612905882.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/129/202612905882.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/129/202612905882.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -4393,7 +4421,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21890258",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908377.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908377.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908377.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908377.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -4430,7 +4458,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19130286",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/55/20255502215.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/55/20255502215.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/55/20255502215.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/55/20255502215.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
      "TX-CLAVEGUERAM",
@@ -4471,7 +4499,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19130286",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/93/20259304176.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/93/20259304176.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/93/20259304176.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/93/20259304176.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
      "TX-CLAVEGUERAM",
@@ -4512,7 +4540,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19130286",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904475.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904475.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904475.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904475.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -4549,7 +4577,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19130286",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010387.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010387.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -4605,7 +4633,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22383805",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608978.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608978.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608978.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/206/202620608978.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f8de2d",
@@ -4620,7 +4648,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16738288",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140258.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140258.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140258.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140258.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3d76a3",
@@ -4635,7 +4663,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16738288",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/170/202617007665.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/170/202617007665.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/170/202617007665.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/170/202617007665.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--830ca4",
@@ -4650,7 +4678,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18194936",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508711.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508711.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508711.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/195/202419508711.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac2b3d",
@@ -4665,7 +4693,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18194936",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/224/2024224010107.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/224/2024224010107.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/224/2024224010107.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/224/2024224010107.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--759b75",
@@ -4699,7 +4727,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6589445",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103008.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103008.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103008.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103008.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2650e",
@@ -4752,7 +4780,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7491599",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011234.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011234.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011234.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011234.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--31d102",
@@ -4786,7 +4814,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1658531",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/228/2014228012850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/228/2014228012850.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/228/2014228012850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/228/2014228012850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6f30c0",
@@ -4806,7 +4834,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20863440",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011897.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011897.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011897.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011897.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--09b49e",
@@ -4826,7 +4854,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20863440",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/68/20266802687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/68/20266802687.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/68/20266802687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/68/20266802687.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--530681",
@@ -4865,7 +4893,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20863440",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109224.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109224.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109224.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/211/202621109224.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--25a249",
@@ -4909,7 +4937,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20863440",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/235/2026235010473.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/235/2026235010473.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/235/2026235010473.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/235/2026235010473.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d79765",
@@ -4929,7 +4957,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18655353",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011427.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011427.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011427.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/247/2024247011427.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8203a9",
@@ -4949,7 +4977,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18655353",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/47/20254701837.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/47/20254701837.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/47/20254701837.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/47/20254701837.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8339ce",
@@ -4969,7 +4997,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18655353",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/96/20269604062.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/96/20269604062.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/96/20269604062.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/96/20269604062.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--33e562",
@@ -4989,7 +5017,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16713060",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110227.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110227.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110227.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110227.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c5ad7",
@@ -5009,7 +5037,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16713060",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/71/20247103028.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/71/20247103028.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/71/20247103028.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/71/20247103028.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6b74e4",
@@ -5029,7 +5057,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16713060",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807001.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807001.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807001.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807001.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0cf4e8",
@@ -5049,7 +5077,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14397910",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010706.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010706.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010706.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010706.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6ec779",
@@ -5069,7 +5097,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14397910",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/62/20236202402.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/62/20236202402.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/62/20236202402.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/62/20236202402.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--be2808",
@@ -5089,7 +5117,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14397910",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/197/202319708528.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/197/202319708528.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/197/202319708528.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/197/202319708528.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--893c53",
@@ -5109,7 +5137,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14397910",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509443.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509443.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509443.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509443.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d431ea",
@@ -5129,7 +5157,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14397910",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010171.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010171.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010171.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010171.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2af5ac",
@@ -5149,7 +5177,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14397910",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150271.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150271.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150271.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150271.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a5e17",
@@ -5169,7 +5197,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14397910",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206339.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206339.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206339.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206339.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4618d4",
@@ -5189,7 +5217,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12730876",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011224.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011224.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011224.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011224.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--36c495",
@@ -5209,7 +5237,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12730876",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/129/202212906024.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/129/202212906024.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/129/202212906024.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/129/202212906024.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e817f8",
@@ -5229,7 +5257,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12730876",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/214/202221409787.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/214/202221409787.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/214/202221409787.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/214/202221409787.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3675d6",
@@ -5249,7 +5277,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12730876",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239010969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239010969.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239010969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239010969.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e4a452",
@@ -5269,7 +5297,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12730876",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706354.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706354.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706354.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706354.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--89602e",
@@ -5289,7 +5317,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11083977",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/247/202024709715.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/247/202024709715.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/247/202024709715.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/247/202024709715.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e3c09",
@@ -5309,7 +5337,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11083977",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/42/20214201514.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/42/20214201514.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/42/20214201514.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/42/20214201514.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--08cbf2",
@@ -5329,7 +5357,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11083977",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130184.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130184.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130184.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130184.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--514676",
@@ -5349,7 +5377,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11083977",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/173/202217307911.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/173/202217307911.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/173/202217307911.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/173/202217307911.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--af7bbc",
@@ -5369,7 +5397,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9609861",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/247/2019247010241.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/247/2019247010241.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/247/2019247010241.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/247/2019247010241.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ce68a0",
@@ -5389,7 +5417,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9609861",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506654.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506654.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506654.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506654.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--542d79",
@@ -5409,7 +5437,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9609861",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/163/202116307347.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/163/202116307347.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/163/202116307347.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/163/202116307347.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--901c0f",
@@ -5429,7 +5457,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8379159",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/1/20191011095.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/1/20191011095.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/1/20191011095.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/1/20191011095.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0e3d4e",
@@ -5449,7 +5477,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8379159",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310943.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310943.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310943.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310943.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0d5367",
@@ -5469,7 +5497,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8379159",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/106/201910604324.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/106/201910604324.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/106/201910604324.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/106/201910604324.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5fc56d",
@@ -5489,7 +5517,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/8379159",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506655.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506655.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506655.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/185/202018506655.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aacdfe",
@@ -5509,7 +5537,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7457102",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/241/2017241010658.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/241/2017241010658.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/241/2017241010658.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/241/2017241010658.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9c23a4",
@@ -5529,7 +5557,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7457102",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/33/20183301187.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/33/20183301187.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/33/20183301187.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/33/20183301187.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0333ae",
@@ -5549,7 +5577,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7457102",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/199/201819908733.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/199/201819908733.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/199/201819908733.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/199/201819908733.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--33ba5e",
@@ -5569,7 +5597,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7457102",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/171/201917106944.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/171/201917106944.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/171/201917106944.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/171/201917106944.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fb7ef6",
@@ -5589,7 +5617,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6764763",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/3/20173011302.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/3/20173011302.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/3/20173011302.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/3/20173011302.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0778f2",
@@ -5609,7 +5637,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6764763",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/206/201720608837.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/206/201720608837.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/206/201720608837.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/206/201720608837.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0dfab4",
@@ -5629,7 +5657,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6764763",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907623.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907623.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907623.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907623.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a86b2d",
@@ -5649,7 +5677,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7491594",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011235.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011235.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011235.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/5/20185011235.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cf4f57",
@@ -5669,7 +5697,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6285162",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/19/2016190546.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/19/2016190546.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/19/2016190546.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/19/2016190546.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c808a8",
@@ -5689,7 +5717,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6285162",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/44/20164401600.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/44/20164401600.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/44/20164401600.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/44/20164401600.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b142c",
@@ -5709,7 +5737,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6285162",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/185/201718507942.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/185/201718507942.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/185/201718507942.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/185/201718507942.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8d88a2",
@@ -5729,7 +5757,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1656730",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/225/2014225012849.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/225/2014225012849.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/225/2014225012849.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/225/2014225012849.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d6473",
@@ -5749,7 +5777,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1656730",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/30/20153001383.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/30/20153001383.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/30/20153001383.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/30/20153001383.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e2ba1b",
@@ -5769,7 +5797,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1656730",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/66/20166602594.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/66/20166602594.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/66/20166602594.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/66/20166602594.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e72312",
@@ -5789,7 +5817,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/443847",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/223/2013223012765.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/223/2013223012765.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/223/2013223012765.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/223/2013223012765.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b43d77",
@@ -5809,7 +5837,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/443847",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/65/20146503362.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/65/20146503362.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/65/20146503362.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/65/20146503362.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--199731",
@@ -5829,7 +5857,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/443847",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/157/201415708928.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/157/201415708928.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/157/201415708928.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/157/201415708928.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ae6bd8",
@@ -5849,7 +5877,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/443847",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508194.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508194.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508194.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508194.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3cd1a8",
@@ -5869,7 +5897,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/422692",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014829.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014829.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014829.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014829.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2bd403",
@@ -5889,7 +5917,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/422692",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/70/20137004074.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/70/20137004074.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/70/20137004074.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/70/20137004074.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8224d3",
@@ -5909,7 +5937,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/422692",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/68/20146803574.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/68/20146803574.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/68/20146803574.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/68/20146803574.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--878090",
@@ -5953,7 +5981,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/402388",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014827.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/247/2012247014827.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--791337",
@@ -5973,7 +6001,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/402388",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804518.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804518.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804518.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804518.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--590aae",
@@ -5993,7 +6021,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374935",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110114/BOPG_20110114_080_080.pdf&7f3bf6fefd49e1a806d8252d52541ca3586a1e50d26c47d9b66f1f4d2ba6598e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110114/BOPG_20110114_080_080.pdf&7f3bf6fefd49e1a806d8252d52541ca3586a1e50d26c47d9b66f1f4d2ba6598e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110114/BOPG_20110114_080_080.pdf&7f3bf6fefd49e1a806d8252d52541ca3586a1e50d26c47d9b66f1f4d2ba6598e: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fa66da",
@@ -6013,7 +6041,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374935",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110406/BOPG_20110406_252_253.pdf&dbba1c682a974a85ebc6ea0e800ba817d2b1f5c62792b37a631013f8922265b3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110406/BOPG_20110406_252_253.pdf&dbba1c682a974a85ebc6ea0e800ba817d2b1f5c62792b37a631013f8922265b3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110406/BOPG_20110406_252_253.pdf&dbba1c682a974a85ebc6ea0e800ba817d2b1f5c62792b37a631013f8922265b3: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f315ae",
@@ -6033,7 +6061,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374935",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/120/201212007287.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/120/201212007287.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/120/201212007287.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/120/201212007287.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--55afd3",
@@ -6053,7 +6081,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351981",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100218/BOPG_20100218_137_137.pdf&43ba25c4933f6d5dd9101ae0f99420703a0dea49ec215cf17489df4a737a37ee (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100218/BOPG_20100218_137_137.pdf&43ba25c4933f6d5dd9101ae0f99420703a0dea49ec215cf17489df4a737a37ee (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100218/BOPG_20100218_137_137.pdf&43ba25c4933f6d5dd9101ae0f99420703a0dea49ec215cf17489df4a737a37ee: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4aa2b5",
@@ -6073,7 +6101,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351981",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/05/20100520/BOPG_20100520_456_456.pdf&37c9bdc244e2cabc310eec7f9362d4b8c78902dc3bf54e1ae147f58f70ca1ac9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/05/20100520/BOPG_20100520_456_456.pdf&37c9bdc244e2cabc310eec7f9362d4b8c78902dc3bf54e1ae147f58f70ca1ac9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/05/20100520/BOPG_20100520_456_456.pdf&37c9bdc244e2cabc310eec7f9362d4b8c78902dc3bf54e1ae147f58f70ca1ac9: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--425bcd",
@@ -6093,7 +6121,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351981",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100604/BOPG_20100604_129_129.pdf&76c029b8ab18d30bd137ef00b469bc0380d4e447b25c4056e7b8a8b818a0732b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100604/BOPG_20100604_129_129.pdf&76c029b8ab18d30bd137ef00b469bc0380d4e447b25c4056e7b8a8b818a0732b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100604/BOPG_20100604_129_129.pdf&76c029b8ab18d30bd137ef00b469bc0380d4e447b25c4056e7b8a8b818a0732b: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--940ced",
@@ -6113,7 +6141,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351981",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110114/BOPG_20110114_081_081.pdf&099ebf1649d97ac13a03e8cea497bc1dca06629018d59403af86c3f0c9d9d808 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110114/BOPG_20110114_081_081.pdf&099ebf1649d97ac13a03e8cea497bc1dca06629018d59403af86c3f0c9d9d808 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110114/BOPG_20110114_081_081.pdf&099ebf1649d97ac13a03e8cea497bc1dca06629018d59403af86c3f0c9d9d808: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--82bdc0",
@@ -6133,7 +6161,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328916",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090324/BOPG_20090324_037_037.pdf&f2bd970b5ff1f937ceba2fb534281063d05860dad4864e394e7feb4d68679ada (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090324/BOPG_20090324_037_037.pdf&f2bd970b5ff1f937ceba2fb534281063d05860dad4864e394e7feb4d68679ada (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090324/BOPG_20090324_037_037.pdf&f2bd970b5ff1f937ceba2fb534281063d05860dad4864e394e7feb4d68679ada: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dfd3c7",
@@ -6153,7 +6181,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328916",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/08/20100830/BOPG_20100830_092_092.pdf&912c557d06d70f82751c1296bc24b750a34a51d3462a1bc6c87c60f07e4e1cd7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/08/20100830/BOPG_20100830_092_092.pdf&912c557d06d70f82751c1296bc24b750a34a51d3462a1bc6c87c60f07e4e1cd7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/08/20100830/BOPG_20100830_092_092.pdf&912c557d06d70f82751c1296bc24b750a34a51d3462a1bc6c87c60f07e4e1cd7: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--89bec0",
@@ -6173,7 +6201,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/312301",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080813/BOPG_20080813_052_052.pdf&2222e33666aadddeb8d2cf857f19c3c7c73bdbf89ffec53f7eca8236581aaecf (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080813/BOPG_20080813_052_052.pdf&2222e33666aadddeb8d2cf857f19c3c7c73bdbf89ffec53f7eca8236581aaecf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080813/BOPG_20080813_052_052.pdf&2222e33666aadddeb8d2cf857f19c3c7c73bdbf89ffec53f7eca8236581aaecf: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ae4cd",
@@ -6193,102 +6221,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/312301",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091218/BOPG_20091218_251_251.pdf&cb9b8de56d0a2e46b037c760c5343414e031ed444c430a97d177348bc870aeac (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e1de43",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Vigilant de la piscina municipal — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://vilamaniscle.cat/oferta-de-feina-a-vilamaniscle-2/",
-   "data": "2026-04-29",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/21514669",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://vilamaniscle.cat/oferta-de-feina-a-vilamaniscle-2/"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f125ba",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Secretari — Bases específiques. Convocatòria. Temari (BOPG 12)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120254.pdf",
-   "data": "2026-01-20",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/20943728",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120254.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120254.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5d1579",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos — Provisional (TA 0)",
-   "url": "https://vilamaniscle.cat/media/sites/198/DECRET-ASPIRANTS.pdf",
-   "data": "2026-02-03",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/20943728",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://vilamaniscle.cat/media/sites/198/DECRET-ASPIRANTS.pdf (https://vilamaniscle.cat/media/sites/198/DECRET-ASPIRANTS.pdf: <urlopen error [Errno 61] Connection refused>)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47c756",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
-   "url": "https://vilamaniscle.cat/data-convocatoria-de-proces-de-seleccio-per-secretaria/",
-   "data": "2026-03-02",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/20943728",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://vilamaniscle.cat/data-convocatoria-de-proces-de-seleccio-per-secretaria/"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--37eed5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Peó agutzil — Oferta pública (BOPG 98)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/98/20229804181.pdf",
-   "data": "2022-05-23",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13391431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/98/20229804181.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/98/20229804181.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091218/BOPG_20091218_251_251.pdf&cb9b8de56d0a2e46b037c760c5343414e031ed444c430a97d177348bc870aeac (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091218/BOPG_20091218_251_251.pdf&cb9b8de56d0a2e46b037c760c5343414e031ed444c430a97d177348bc870aeac: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9b6a14",
@@ -6315,6 +6248,113 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9b6a14.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f125ba",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Secretari — Bases específiques. Convocatòria. Temari (BOPG 12)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120254.pdf",
+   "data": "2026-01-20",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/20943728",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120254.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/12/2026120254.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e1de43",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Vigilant de la piscina municipal — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://vilamaniscle.cat/oferta-de-feina-a-vilamaniscle-2/",
+   "data": "2026-04-29",
+   "pdf": "https://vilamaniscle.cat/media/sites/198/OFERTA-DE-TREBALL-VIGILANT-PISCINA-2026-v.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/21514669",
+   "paraules": 144,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b6e009b61add9865219cc956d66303c6b58a0db4b773fabb56ae32a39ebe88a6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e1de43.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5d1579",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos — Provisional (TA 0)",
+   "url": "https://vilamaniscle.cat/media/sites/198/DECRET-ASPIRANTS.pdf",
+   "data": "2026-02-03",
+   "pdf": "https://vilamaniscle.cat/media/sites/198/DECRET-ASPIRANTS.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/20943728",
+   "paraules": 427,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b726a5bd2aff463d17a2921e57bf9d6007d59d37ac7f166688ce89e08fdc1751",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5d1579.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--37eed5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Peó agutzil — Oferta pública (BOPG 98)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/98/20229804181.pdf",
+   "data": "2022-05-23",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13391431",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/98/20229804181.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/98/20229804181.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47c756",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "url": "https://vilamaniscle.cat/data-convocatoria-de-proces-de-seleccio-per-secretaria/",
+   "data": "2026-03-02",
+   "pdf": "https://vilamaniscle.cat/media/sites/198/DECRET-TRIBUNAL-I-CONVOCATORIA.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/20943728",
+   "paraules": 620,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ac83c44486f16a39881f27ba8a08375a9b34384e2825636ce3a4c22bfb430127",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47c756.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--40fef3",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6331,7 +6371,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/13391431",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011970.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011970.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011970.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011970.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2b59a3",
@@ -6357,63 +6397,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2b59a3.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5f89fe",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Peó agutzil — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://vilamaniscle.cat/media/sites/198/Decret-Edicte-llistat-admesos-i-exclosos-del-proces-de-seleccio-de-les-places-subjectes-a-estabilitzacio-de-lAjuntament-de-Vilamaniscle.pdf",
-   "data": "2024-08-29",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13391431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://vilamaniscle.cat/media/sites/198/Decret-Edicte-llistat-admesos-i-exclosos-del-proces-de-seleccio-de-les-places-subjectes-a-estabilitzacio-de-lAjuntament-de-Vilamaniscle.pdf (https://vilamaniscle.cat/media/sites/198/Decret-Edicte-llistat-admesos-i-exclosos-del-proces-de-seleccio-de-les-places-subjectes-a-estabilitzacio-de-lAjuntament-de-Vilamaniscle.pdf: vilamaniscle.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--11b24c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Peó agutzil — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://vilamaniscle.cat/decret-de-constitucio-del-tribunal/",
-   "data": "2024-09-25",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13391431",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: vilamaniscle.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7c70d0",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Secretari — Bases específiques. Convocatòria. Temari (BOPG 163)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/163/202216307724.pdf",
-   "data": "2022-08-26",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13860570",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/163/202216307724.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/163/202216307724.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4126fb",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6437,13 +6420,36 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4126fb.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ada3d5",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5f89fe",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17227",
-   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos (TA 0)",
-   "url": "http://www.vilamaniscle.cat/media/sites/198/Decret-alcaldia.pdf",
-   "data": "2022-10-18",
+   "titol": "1 plaça de Peó agutzil — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://vilamaniscle.cat/media/sites/198/Decret-Edicte-llistat-admesos-i-exclosos-del-proces-de-seleccio-de-les-places-subjectes-a-estabilitzacio-de-lAjuntament-de-Vilamaniscle.pdf",
+   "data": "2024-08-29",
+   "pdf": "https://vilamaniscle.cat/media/sites/198/Decret-Edicte-llistat-admesos-i-exclosos-del-proces-de-seleccio-de-les-places-subjectes-a-estabilitzacio-de-lAjuntament-de-Vilamaniscle.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13391431",
+   "paraules": 326,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c520cf39b119bb7279f2ff395c020804f4ac59b6fb093c5eb2ee49670cd52310",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5f89fe.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7c70d0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Secretari — Bases específiques. Convocatòria. Temari (BOPG 163)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/163/202216307724.pdf",
+   "data": "2022-08-26",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
@@ -6453,102 +6459,30 @@
    "fitxa": "https://cido.diba.cat/oposicions/13860570",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.vilamaniscle.cat/media/sites/198/Decret-alcaldia.pdf (http://www.vilamaniscle.cat/media/sites/198/Decret-alcaldia.pdf: vilamaniscle.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/163/202216307724.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/163/202216307724.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b4017f",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--11b24c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17227",
-   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "http://www.vilamaniscle.cat/media/sites/198/decret-exclo-i-aspi-vilamaniscle-i-data.pdf",
-   "data": "2022-11-22",
-   "pdf": null,
+   "titol": "1 plaça de Peó agutzil — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://vilamaniscle.cat/decret-de-constitucio-del-tribunal/",
+   "data": "2024-09-25",
+   "pdf": "https://vilamaniscle.cat/media/sites/198/DEC-CONVOCATORIA-TRIBUNAL-2.pdf",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/13860570",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.vilamaniscle.cat/media/sites/198/decret-exclo-i-aspi-vilamaniscle-i-data.pdf (http://www.vilamaniscle.cat/media/sites/198/decret-exclo-i-aspi-vilamaniscle-i-data.pdf: vilamaniscle.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--790b61",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Secretari — Resolució de la convocatòria (TA 0)",
-   "url": "http://www.vilamaniscle.cat/promocio-variable/anunci-resultat-del-proces-selectiu-per-a-la-provisio-interina-del-lloc-de-treball-de-secretaria-de-classes-tercera-subescala-de-secretaria-intervencio-de-vilamaniscle-i-la-vajol-amb-constitucio-de-bo/",
-   "data": "2022-12-13",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13860570",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: vilamaniscle.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--84efb8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17227",
-   "titol": "1 plaça de Vigilant de la piscina municipal — Bases específiques. Convocatòria (TA 0)",
-   "url": "http://www.vilamaniscle.cat/promocio-variable/oferta-de-feina-estiu-vilamaniscle/",
-   "data": "2022-05-06",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13296530",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: vilamaniscle.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5ea946",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "17227",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 152)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206660.pdf",
-   "data": "2023-08-07",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15902874",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206660.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206660.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c85a7b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "17227",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPG 152)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206643.pdf",
-   "data": "2023-08-07",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15902874",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206643.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206643.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/oposicions/13391431",
+   "paraules": 554,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8950ee688e8eb033e1637d3b2c88ee7130714fb01f865815eb997eb23f84cda5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--11b24c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7ff923",
@@ -6574,6 +6508,132 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7ff923.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ada3d5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos (TA 0)",
+   "url": "http://www.vilamaniscle.cat/media/sites/198/Decret-alcaldia.pdf",
+   "data": "2022-10-18",
+   "pdf": "http://www.vilamaniscle.cat/media/sites/198/Decret-alcaldia.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13860570",
+   "paraules": 487,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5d57985d93d003f4bdcbda6ddf7e8275fd6560eaad40274feb4029468af2a5be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ada3d5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b4017f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "http://www.vilamaniscle.cat/media/sites/198/decret-exclo-i-aspi-vilamaniscle-i-data.pdf",
+   "data": "2022-11-22",
+   "pdf": "http://www.vilamaniscle.cat/media/sites/198/decret-exclo-i-aspi-vilamaniscle-i-data.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13860570",
+   "paraules": 555,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3dec97df882d1dc6268327a99e5fff5bed2e7c2c29302052ec0a08341203a1ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b4017f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--84efb8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Vigilant de la piscina municipal — Bases específiques. Convocatòria (TA 0)",
+   "url": "http://www.vilamaniscle.cat/promocio-variable/oferta-de-feina-estiu-vilamaniscle/",
+   "data": "2022-05-06",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13296530",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.vilamaniscle.cat/promocio-variable/oferta-de-feina-estiu-vilamaniscle/"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5ea946",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17227",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPG 152)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206660.pdf",
+   "data": "2023-08-07",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15902874",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206660.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206660.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c85a7b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17227",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPG 152)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206643.pdf",
+   "data": "2023-08-07",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15902874",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206643.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206643.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--790b61",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17227",
+   "titol": "1 plaça de Secretari — Resolució de la convocatòria (TA 0)",
+   "url": "http://www.vilamaniscle.cat/promocio-variable/anunci-resultat-del-proces-selectiu-per-a-la-provisio-interina-del-lloc-de-treball-de-secretaria-de-classes-tercera-subescala-de-secretaria-intervencio-de-vilamaniscle-i-la-vajol-amb-constitucio-de-bo/",
+   "data": "2022-12-13",
+   "pdf": "https://vilamaniscle.cat/media/sites/198/ANUNCI-DE-RESULTATS.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13860570",
+   "paraules": 286,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f000898cfd2f07143d3f880d537d014eb0b44f6419dee3c68cf3f31100b89ce0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--790b61.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--6bdd84",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
@@ -6592,5 +6652,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--6bdd84.md"
   }
  ],
- "pendents": 129
+ "pendents": 114
 }

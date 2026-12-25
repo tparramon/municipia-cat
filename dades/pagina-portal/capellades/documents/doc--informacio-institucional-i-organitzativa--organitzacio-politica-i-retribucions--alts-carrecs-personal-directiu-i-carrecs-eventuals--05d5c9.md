@@ -1,0 +1,36 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--05d5c9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "08044"
+titol: "Retribucions Regidors any 2017"
+url: "https://seu-e.cat/documents/27911/6863219/Retribucions+Regidors+any+2017/0e73967c-c55b-49ae-b58d-a302256dfcf6"
+data: "2017"
+pdf: "https://seu-e.cat/documents/27911/6863219/Retribucions+Regidors+any+2017/0e73967c-c55b-49ae-b58d-a302256dfcf6"
+pagines: 1
+paraules: 358
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# RETRIBUCIONS REGIDORS 
+
+DIETES PER L'ASSISTÈNCIA EFECTIVA A LES SESSIONS DE PLE - SESSIONS DE JGL - COMISSIONS INFORMATIVES - COMISSIONS DE COMPTES 
+
+|2017|GENER|FEBRER|MARÇ|ABRIL|MAIG|JUNY|JULIOL|AGOST|SETEMBRE|OCTUBRE|NOVEMBRE|DESEMBRE|**TOTALS**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|AARON ALCAZAR GUTIÉRREZ|165,11|105,22|90,11||180,77|225,00|105,22||105,22|195,33|195,33||**1.367,31 €**|
+|ÀNGEL SOTERAS LARGO|390,11|405,22|405,22|300,00|525,55|540,11|480,22|150,00|345,33|540,11|495,33|300,00|**4.877,20 €**|
+|CARLES CUERVA CLAVER|165,11|105,22|105,22||90,11|255,22|90,11||90,11|105,22|180,22||**1.186,54 €**|
+|EDUARD IGLESIAS TORRES|150,00|105,22|90,11||135,44|240,11|90,11||75,00|195,33|150,00||**1.231,32 €**|
+|MARCEL·LÍ MARTORELL FONT|165,11|90,11|90,11||75,00|225,00|90,11||90,11|165,11|180,22||**1.170,88 €**|
+|ADELA MORERA RODRÍGUEZ|390,11|390,11|375,00|225,00|480,22|525,00|465,11|150,00|375,00|525,00|510,44|225,00|**4.635,99 €**|
+|SERGI PÉREZ CASTILLO|314,81|375,00|390,11|300,00|450,00|390,11|300,00|150,00|75,00|525,00|375,00|300,00|**3.945,03 €**|
+|ELISABET SERRET SANVICENTE|150,00||90,11||105,22|225,00|75,00||105,22|75,00|75,00||**900,55 €**|
+|JAUME SOLE CAROL|375,00|390,11|390,11|300,00|465,11|540,11|450,00|75,00|375,00|555,22|390,11|225,00|**4.530,77 €**|
+|SUSANA MORENO BLANCO|375,00|405,22|390,11|300,00|525,55|540,11|465,11|150,00|405,22|570,33|375,00|225,00|**4.726,65 €**|
+|SUSANA OLIVARES BARRERA|165,11|90,11|75,00||105,22|225,00|90,11||15,11|150,00|195,33||**1.110,99 €**|
+|SALVADOR VIVES ALARI|390,11|405,22|375,00|300,00|480,22|525,00|465,11|150,00|375,00|555,22|465,11|300,00|**4.785,99 €**|
+

@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "17074",
+  "nom": "Fortià",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.fortia.cat",
+  "slug_portal": "fortia"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/fortia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-25",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2021-455439",
+   "titol": "Ajuts per a la rehabilitació de façanes",
+   "data": "2021-08-19",
+   "url": "https://cido.diba.cat/subvencions/12156788",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/12156788 (https://ssl4.ddgi.cat/bopV1/pdf/2021/159/202115907301.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2015-4ab0a4",
+   "titol": "Ajuts per a material escolar per al curs escolar 2015-2016",
+   "data": "2015-11-11",
+   "url": "https://cido.diba.cat/subvencions/6215135",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/6215135 (https://ssl4.ddgi.cat/bopV1/pdf/2015/217/2015217010368.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

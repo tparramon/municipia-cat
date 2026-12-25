@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 27,
-  "amb_text": 24,
+  "total": 29,
+  "amb_text": 26,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 3,
-  "pagines": 88,
+  "pagines": 90,
   "ocr": 0,
-  "pendents": 5
+  "pendents": 0
  },
- "pendents": 5,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-917a51",
@@ -540,6 +540,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2022-256bf6",
+   "titol": "1 plaça de Dinamitzador de gent gran — Oferta pública (DOGC 8679)",
+   "data": "2022-05-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929894&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929894&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-256bf6.md",
+   "pagines": 1,
+   "paraules": 253,
+   "sha256": "411960c848d2d0b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13629918"
+  },
+  {
+   "id": "RP-2022-2fe3ad",
+   "titol": "1 plaça de Dinamitzador de gent gran — Oferta pública (BOPB 0)",
+   "data": "2022-05-31",
+   "url": "http://bop.diba.cat/anunci/3246798",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3246798",
+   "fitxer": "documents/RP-2022-2fe3ad.md",
+   "pagines": 1,
+   "paraules": 229,
+   "sha256": "fe5a4f2b178e4865",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13629918"
   }
  ]
 }

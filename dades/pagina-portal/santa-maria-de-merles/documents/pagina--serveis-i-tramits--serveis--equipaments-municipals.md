@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariademerles/govern-obert-i-transparencia/s
 data: "2026-06-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 81
+paraules: 79
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Ajuntament
 
@@ -23,7 +23,9 @@ Telèfon: 938 250 400
 
 Fax: 938 250 400
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5f2c2b713271323a2d333a2c1f3b363d3e713c3e2b)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cdbeb9e3a0e3a0a8bfa1a8be8da9a4aface3aeacb9)
+
+Horari:
 
 - Tots el dies de 9:00h a 13:00h menys els dimecres
 
@@ -39,6 +41,4 @@ Telèfon: 938 250 400
 
 Fax: 938 250 400
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7102055f1c5f1c14031d140231151813105f121005)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariademerles/indicadors-de-transparencia)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#84f7f0aae9aae9e1f6e8e1f7c4e0ede6e5aae7e5f0)

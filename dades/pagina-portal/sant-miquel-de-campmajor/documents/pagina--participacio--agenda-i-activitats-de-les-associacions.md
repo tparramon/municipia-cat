@@ -9,14 +9,10 @@ url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparenci
 data: "2025-11-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podran consultar l'agenda de les activitats de les entitats i associacions del municipi a la pàgina d'actualitat de l'ajuntament de Sant Miquel de Campmajor
 
 [Agenda](https://santmiqueldecampmajor.cat/actualitat/)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmiqueldecampmajor/indicadors-de-transparencia)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/santmiqueldecampmajor/atencio-ciutadana)

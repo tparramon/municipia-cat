@@ -1,0 +1,49 @@
+---
+id: "CP-2024-cb3bfb"
+tipus: "convocatories-personal"
+municipi: "43135"
+titol: "1 plaça d'Agutzil"
+data: "2024-04-02"
+font:
+  url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240402&anyp=2024&num=02912&v=i"
+  pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240402&anyp=2024&num=02912&v=i"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "ed71cf4881e2441b"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/12703405"
+---
+
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+# **NOMENAMENT DE PERSONAL FUNCIONARI EN EL MARC DEL PROCÉS D’ESTABILITZACIÓ D’OCUPACIÓ TEMPORAL** 
+
+Per Resolució de l’Alcaldia de data 26/03/2024 es va resoldre: 
+
+“ **Primer.-** Nomenar la Sra. Rosario Expósito Sánchez per a cobrir en propietat la plaça d’agutzil classificada a l’escala d’administració especial, subescala subaltern, grup AP de la plantilla de funcionaris d’aquest Ajuntament. 
+
+**Segon.-** Adscriure definitivament la senyora Rosario Expósito Sánchez al lloc de treball amb codi 03.01.02 
+
+**Tercer.-** Pels seus serveis la Sra. Rosario Expósito Sánchez percebrà la retribució corresponent a l’esmentat lloc de treball, grup AP, complement de destí 13 i complement específic de 611,93€/mes. 
+
+Atès que l’ens no disposa d’una Relació de llocs de treball (RLT) aprovada, seguidament es fa la descripció de funcions que integraran el complement específic (CE) amb indicació de l’import que s’atribueix a cada una d’elles: 
+
+Especial rendiment, responsabilitat, interès i iniciativa: 400€ Disponibilitat: 211,93€ 
+
+**Quart.-** Publicar el nomenament en el BOPT als efectes que la persona nomenada efectuï el jurament o promesa i prengui possessió del seu càrrec en el termini d’un mes establert en l’art. 84 del D 214/1990. 
+
+**Cinquè.-** Publicar aquesta Resolució a la seu electrònica i al Portal de transparència 
+
+**Sisè.-** Comunicar aquesta Resolució a la Gestoria als efectes de què efectuï els tràmits oportuns.” 
+
+Salomó, a data de la signatura electrònica 
+
+L’Alcalde 
+
+Firmado digitalmente por XAVIER FERRANDO BORONAT - DNI 39684515Q (TCAT) XAVIER FERRANDO Nombre de reconocimiento (DN): c=ES, o=Ajuntament de Salomó, 2.5.4.97=VATESBORONAT - DNI P4313700I, ou=Treballador públic de nivell mig, title=Alcalde, sn=FERRANDO BORONAT - DNI 39684515Q, givenName=XAVIER, 39684515Q (TCAT) serialNumber=IDCES-39684515Q, cn=XAVIER FERRANDO BORONAT - DNI 39684515Q (TCAT) Fecha: 2024.03.26 10:52:42 +01'00' 
+
+F. Xavier Ferrando Boronat

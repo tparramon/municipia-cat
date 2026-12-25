@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santmiqueldecampmajor/govern-obert-i-transparenci
 data: "2026-08-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 42
+paraules: 37
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A continuació es podran consultar el llistat de resolucions d'alcaldia de l'ajuntament de Sant Miquel de Campmajor.
 
@@ -22,7 +22,3 @@ A continuació es podran consultar el llistat de resolucions d'alcaldia de l'aju
 - [Descarrega Decrets Juliol 2026](https://seu-e.cat/documents/1211849/0/Decrets+Juliol+2026/38179926-7089-42b0-bfdb-bd4c88eef916)
 
 - [Descarrega Decrets Agost 2026](https://seu-e.cat/documents/1211849/0/Decrets+Agost+2026/f403e508-475f-41b5-aeba-e618f5a9fc8b)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmiqueldecampmajor/indicadors-de-transparencia)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/santmiqueldecampmajor/atencio-ciutadana)

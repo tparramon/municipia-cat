@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castelletilagornal/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 35,
-  "amb_text": 23,
+  "total": 37,
+  "amb_text": 25,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 11,
-  "pagines": 64,
+  "pagines": 68,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2025-244dc1",
@@ -692,6 +692,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2022-c67cd4",
+   "titol": "4 places d'Educador infantil — Correcció d'errades — Anunci 23/05/2022 (BOPB 0)",
+   "data": "2022-06-21",
+   "url": "http://bop.diba.cat/anunci/3258740",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3258740",
+   "fitxer": "documents/RP-2022-c67cd4.md",
+   "pagines": 2,
+   "paraules": 463,
+   "sha256": "8fb7c8353bff89dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13417982"
+  },
+  {
+   "id": "RP-2022-210fec",
+   "titol": "4 places d'Educador infantil — Oferta pública (BOPB 0)",
+   "data": "2022-05-23",
+   "url": "http://bop.diba.cat/anunci/3239582",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3239582",
+   "fitxer": "documents/RP-2022-210fec.md",
+   "pagines": 2,
+   "paraules": 268,
+   "sha256": "fa54f076cd9b670e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13417982"
   }
  ]
 }

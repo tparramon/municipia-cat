@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/agramunt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 96,
-  "publicacions": 27,
-  "publicacions_text": 27,
-  "amb_text": 27
+  "pagines": 126,
+  "publicacions": 29,
+  "publicacions_text": 29,
+  "amb_text": 29
  },
  "exercicis": [
   2025,
@@ -1125,12 +1125,12 @@
    }
   },
   {
-   "id": "OF-2026-e6630a",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPL 210)",
+   "id": "OF-2026-7b1c9c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 15 sobre taxes i 1 sobre preus publics (BOPL 210)",
    "data": "2026-11-03",
    "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/210/202621009134.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/210/202621009134.pdf",
-   "fitxer": "documents/OF-2026-e6630a.md",
+   "fitxer": "documents/OF-2026-7b1c9c.md",
    "pagines": 1,
    "paraules": 245,
    "sha256": "4b1987f18304c212",
@@ -1151,6 +1151,7 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 15 sobre taxes i 1 sobre preus publics",
     "butlleti": {
      "nom": "BOPL",
      "num": 210
@@ -1195,6 +1196,141 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 210
+    }
+   }
+  },
+  {
+   "id": "OF-2026-20aa55",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 3, taxa pel servei de recollida, transport i tractament de residus domèstics (BOPL 243)",
+   "data": "2026-12-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/243/2026243010792.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/243/2026243010792.pdf",
+   "fitxer": "documents/OF-2026-20aa55.md",
+   "pagines": 7,
+   "paraules": 3620,
+   "sha256": "3da173ea897662f3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428175",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, taxa pel servei de recollida, transport i tractament de residus domèstics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2026-26bbfc",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 15 sobre taxes i 1 sobre preus publics (BOPL 243)",
+   "data": "2026-12-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/243/2026243010809.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/243/2026243010809.pdf",
+   "fitxer": "documents/OF-2026-26bbfc.md",
+   "pagines": 23,
+   "paraules": 6630,
+   "sha256": "8d25e3426febd3d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428175",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "28"
+     ],
+     "TX-RESIDUS": [
+      "27",
+      "29"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "2"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "17"
+     ],
+     "TX-RASES": [
+      "15"
+     ],
+     "TX-GRUA": [
+      "7"
+     ],
+     "TX-ENSENYAMENT": [
+      "30"
+     ],
+     "TX-AUTOTAXI": [
+      "1"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 15 sobre taxes i 1 sobre preus publics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 243
     }
    }
   }

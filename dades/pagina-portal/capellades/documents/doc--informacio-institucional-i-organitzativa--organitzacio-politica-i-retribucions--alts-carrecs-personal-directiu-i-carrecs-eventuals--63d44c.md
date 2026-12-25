@@ -1,0 +1,47 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--63d44c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "08044"
+titol: "Retribucions Regidors any 2023"
+url: "https://seu-e.cat/documents/27911/6863219/Retribucions+Regidors+any+2023/050ff305-e43e-41b6-be28-8ca4a71c9c4a"
+data: "2023"
+pdf: "https://seu-e.cat/documents/27911/6863219/Retribucions+Regidors+any+2023/050ff305-e43e-41b6-be28-8ca4a71c9c4a"
+pagines: 1
+paraules: 483
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# RETRIBUCIONS REGIDORS 
+
+DIETES PER L'ASSISTÈNCIA EFECTIVA A LES SESSIONS DE PLE - SESSIONS DE JGL - COMISSIONS INFORMATIVES - COMISSIONS DE COMPTES 
+
+|2023|GENER|FEBRER|MARÇ|ABRIL|MAIG|JUNY|JULIOL|AGOST|SETEMBRE|OCTUBRE|NOVEMBRE|DESEMBRE|**TOTALS**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|SALVADOR VIVES ALARI|660,00|705,00|810,00|500,00|870,00|645,00|290,00|375,00|455,00|625,00|935,00|435,00|**7.305,00 €**|
+|ÀNGEL SOTERAS LARGO|540,00|520,00|770,00|500,00|770,00|625,00|270,00|375,00|415,00|625,00|895,00|395,00|**6.700,00 €**|
+|MARTA RODRÍGUEZ POLONIO||||||125,00|250,00|375,00|395,00|625,00|895,00|375,00|**3.040,00 €**|
+|SÒNIA BUADES VIDAL||||||250,00|250,00|375,00|375,00|500,00|750,00|395,00|**2.895,00 €**|
+|SUSANA MORENO BLANCO|580,00|665,00|790,00|125,00|310,00|145,00|||||||**2.615,00 €**|
+|JAUME SOLÉ CAROL|540,00|500,00|770,00|500,00|750,00|395,00|||||||**3.455,00 €**|
+|ANNA XAUS FLÓ||||500,00|770,00|375,00|||||||**1.645,00 €**|
+|MARTA ALARCÓN CHILLÓN|165,00|165,00|250,00|500,00|810,00|375,00|||||||**2.265,00 €**|
+|ADELA MORERA RODRÍGUEZ|145,00|145,00|250,00|125,00|290,00|125,00|||||||**1.080,00 €**|
+|MIQUEL SABATÉ SOLÀ|560,00|645,00|770,00|125,00|270,00|375,00|145,00|125,00|185,00|125,00|165,00|20,00|**3.510,00 €**|
+|CONCEPCIÓ VENTURA ALEMANY||||||250,00|125,00|125,00|125,00|125,00|125,00|20,00|**895,00 €**|
+|ALEXANDRE MANEL TALAN FRANCO||||||250,00|145,00|125,00|125,00|125,00|270,00|20,00|**1.060,00 €**|
+|MARCEL·LÍ MARTORELL FONT|165,00|125,00|165,00|125,00|290,00|270,00|165,00|125,00|165,00|125,00|250,00|60,00|**2.030,00 €**|
+|BARBARA PONS BARTROLÍ||||||250,00|125,00|125,00|165,00|125,00|310,00||**1.100,00 €**|
+|JOSÉ FERNÁNDEZ AGUADO||||||125,00|125,00|125,00|145,00|125,00|145,00|20,00|**810,00 €**|
+|AARON ALCAZAR GUTIÉRREZ|285,00|205,00|310,00|125,00|370,00|395,00|165,00|125,00|165,00|125,00|290,00|40,00|**2.600,00 €**|
+|NAIMA EL ORFA EL KODSI||||||250,00||125,00|145,00|125,00|250,00||**895,00 €**|
+|JORDI XAUBET PUJADO|245,00|205,00|270,00|125,00|205,00|125,00|||||||**1.175,00 €**|
+|NÚRIA BONFILL ROCABERT|125,00|125,00|250,00|125,00|250,00|125,00|||||||**1.000,00 €**|
+|VALENTIN GUERRA BURGOS|285,00|205,00|310,00|125,00|370,00|395,00|165,00|125,00|80,00|125,00|310,00|60,00|**2.555,00 €**|
+
+
+Aquests imports són bruts, abans d'aplicar la retenció del IRPF corresponent.
+

@@ -1,0 +1,45 @@
+---
+id: "OR-2016-cda7ec"
+tipus: "ordenances-reguladores"
+municipi: "43011"
+titol: "Reglament del servei públic municipal d'escola bressol — Aprovació inicial de modificació (BOPT 192)"
+data: "2016-10-07"
+font:
+  url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161007&anyp=2016&num=07761&v=i"
+  pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161007&anyp=2016&num=07761&v=i"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "e0ef082b003d1428"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/162985"
+---
+
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Divendres, 7 d'octubre de 2016 - Número 192 
+
+# **Administració Local** 
+
+# **2016-07761 Ajuntament d’Almoster** 
+
+# EDICTE 
+
+El Ple de l’Ajuntament d’Almoster, en sessió de data 26 de setembre de 2016 va acordar: 
+
+1. Aprovar inicialment la modifi cació del Reglament regulador del servei municipal d’escola bressol. 
+
+2. Sotmetre l’acord d’aprovació inicial i el projecte de modifi cació del Reglament regulador del servei públic municipal de l’escola bressol a exposició pública mitjançant anunci al BOPT, al DOGC, a uns dels mitjans de comunicació escrita diària i en el tauler d’anuncis de la corporació pel termini mínim de trenta dies, per a la formulació de reclamacions i al·legacions. En el cas de no presentar-se cap reclamació o al·legació si no es presenta cap l’acord d’aprovació inicial esdevindrà defi nitiu. 
+
+La qual cosa es fa pública als efectes que estableix l’article 63 i ss del Reglament d’obres, activitats i serveis dels ens locals. 
+
+Almoster, 28 de setembre de 2016 L’alcalde, Àngel Xifré Arroyo 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+1

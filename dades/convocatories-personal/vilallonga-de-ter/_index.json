@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-24",
  "resum": {
-  "total": 25,
-  "amb_text": 17,
+  "total": 27,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 8,
-  "pagines": 27,
+  "pagines": 44,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2024-ba829b",
@@ -502,6 +502,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12649192"
+  },
+  {
+   "id": "CP-2020-bbc749",
+   "titol": "2 places de Bidell",
+   "data": "2020-06-18",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1722400000_72862&idens=1722400000",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e87ea942-cd5f-4a35-a274-6924becadae3/info?ens=1722400000",
+   "fitxer": "documents/CP-2020-bbc749.md",
+   "pagines": 2,
+   "paraules": 114,
+   "sha256": "c7bab84f2284aef3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10231530"
+  },
+  {
+   "id": "CP-2020-53cbbd",
+   "titol": "2 places de Bidell — Bases específiques. Convocatòria (TA 0)",
+   "data": "2020-06-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1722400000_68842&idens=1722400000",
+   "pdf": "https://tauler.seu-e.cat/api/documents/1fc7de84-38f8-4762-8680-6bb19ef21ae3/info?ens=1722400000",
+   "fitxer": "documents/CP-2020-53cbbd.md",
+   "pagines": 15,
+   "paraules": 505,
+   "sha256": "6a45481de1af289c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10231530"
   }
  ]
 }

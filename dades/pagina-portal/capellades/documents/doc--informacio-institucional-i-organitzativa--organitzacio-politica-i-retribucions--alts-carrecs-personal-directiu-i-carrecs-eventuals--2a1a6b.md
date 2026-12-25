@@ -1,0 +1,40 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--2a1a6b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "08044"
+titol: "Retribucions Regidors any 2022"
+url: "https://seu-e.cat/documents/27911/6863219/Retribucions+Regidors+any+2022/d917f61b-2f35-4f24-a0e9-d0802302a99b"
+data: "2022"
+pdf: "https://seu-e.cat/documents/27911/6863219/Retribucions+Regidors+any+2022/d917f61b-2f35-4f24-a0e9-d0802302a99b"
+pagines: 1
+paraules: 439
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# RETRIBUCIONS REGIDORS 
+
+DIETES PER L'ASSISTÈNCIA EFECTIVA A LES SESSIONS DE PLE - SESSIONS DE JGL - COMISSIONS INFORMATIVES - COMISSIONS DE COMPTES 
+
+|2022|GENER|FEBRER|MARÇ|ABRIL|MAIG|JUNY|JULIOL|AGOST|SETEMBRE|OCTUBRE|NOVEMBRE|DESEMBRE|**TOTALS**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|SALVADOR VIVES ALARI|560,00|620,00|935,00|725,00|705,00|685,00|935,00|250,00|725,00|580,00|790,00|375,00|**7.885,00 €**|
+|ÀNGEL SOTERAS LARGO|500,00|520,00|895,00|645,00|645,00|625,00|895,00|250,00|645,00|520,00|770,00|375,00|**7.285,00 €**|
+|SUSANA MORENO BLANCO|520,00|560,00|915,00|580,00|665,00|665,00|915,00|250,00|560,00|560,00|1540,00|375,00|**8.105,00 €**|
+|JAUME SOLÉ CAROL|520,00|520,00|875,00|645,00|645,00|645,00|895,00|250,00|645,00|520,00|125,00|375,00|**6.660,00 €**|
+|ANNA XAUS FLÓ|125,00|20,00|270,00|145,00|145,00|0,00|375,00|0,00|0,00|0,00|375,00|0,00|**1.455,00 €**|
+|MARTA ALARCÓN CHILLÓN|145,00|40,00|250,00|145,00|125,00|20,00|375,00|0,00|165,00|145,00|125,00|0,00|**1.535,00 €**|
+|ADELA MORERA RODRÍGUEZ|145,00|20,00|500,00|145,00|125,00|0,00|375,00|0,00|0,00|125,00|125,00|0,00|**1.560,00 €**|
+|MIQUEL SABATÉ SOLÀ|520,00|540,00|895,00|125,00|540,00|645,00|895,00|250,00|540,00|270,00|770,00|375,00|**6.365,00 €**|
+|MARCEL·LÍ MARTORELL FONT|125,00|40,00|290,00|165,00|165,00|20,00|415,00|125,00|165,00|165,00|165,00|0,00|**1.840,00 €**|
+|JORDI XAUBET PUJADO|185,00|80,00|270,00|185,00|165,00|40,00|790,00|125,00|185,00|330,00|125,00|0,00|**2.480,00 €**|
+|AARON ALCAZAR GUTIÉRREZ|185,00|120,00|310,00|225,00|205,00|60,00|870,00|125,00|225,00|205,00|165,00|0,00|**2.695,00 €**|
+|NÚRIA BONFILL ROCABERT|125,00|0,00|250,00|125,00|125,00|0,00|375,00|125,00|0,00|0,00|125,00|0,00|**1.250,00 €**|
+|VALENTIN GUERRA BURGOS|185,00|120,00|310,00|225,00|205,00|60,00|435,00|125,00|225,00|205,00|165,00|0,00|**2.260,00 €**|
+
+
+Aquests imports són bruts, abans d'aplicar la retenció del IRPF corresponent.
+
