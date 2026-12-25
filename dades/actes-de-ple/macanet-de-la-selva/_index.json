@@ -4,7 +4,7 @@
   "nom": "Maçanet de la Selva",
   "comarca": "Selva",
   "provincia": "Girona",
-  "web": "http://www.massanetdelaselva.cat",
+  "web": "https://www.massanetdelaselva.cat",
   "slug_portal": "macanetdelaselva"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/macanetdelaselva/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 230,
   "amb_text": 229,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3314,
-  "ocr": 17
+  "ocr": 17,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-4dc8a6",
@@ -1091,12 +1093,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-38bb7f",
+   "id": "AP-2023-a9f6b8",
    "titol": "Acta del Ple ordinària del 3 de abril de 2023",
    "data": "2023-04-03",
-   "url": "https://media.seu-e.cat/acteca/1710300000/2023/34e00dd6-27ba-446c-b2ca-809a77dd7248/ACTA_PLE_042023_03042023_ORDINARI.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1710300000/2023/34e00dd6-27ba-446c-b2ca-809a77dd7248/ACTA_PLE_042023_03042023_ORDINARI.pdf",
-   "fitxer": "documents/AP-2023-38bb7f.md",
+   "url": "https://media.seu-e.cat/acteca/1710300000/2023/92e85661-d191-433b-b64b-0355e402b75c/ACTA_PLE_04_03042023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1710300000/2023/92e85661-d191-433b-b64b-0355e402b75c/ACTA_PLE_04_03042023.pdf",
+   "fitxer": "documents/AP-2023-a9f6b8.md",
    "pagines": 76,
    "paraules": 25527,
    "sha256": "fff01977e46accd7",
@@ -1110,12 +1112,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-a9f6b8",
+   "id": "AP-2023-38bb7f",
    "titol": "Acta del Ple ordinària del 3 de abril de 2023",
    "data": "2023-04-03",
-   "url": "https://media.seu-e.cat/acteca/1710300000/2023/92e85661-d191-433b-b64b-0355e402b75c/ACTA_PLE_04_03042023.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1710300000/2023/92e85661-d191-433b-b64b-0355e402b75c/ACTA_PLE_04_03042023.pdf",
-   "fitxer": "documents/AP-2023-a9f6b8.md",
+   "url": "https://media.seu-e.cat/acteca/1710300000/2023/34e00dd6-27ba-446c-b2ca-809a77dd7248/ACTA_PLE_042023_03042023_ORDINARI.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1710300000/2023/34e00dd6-27ba-446c-b2ca-809a77dd7248/ACTA_PLE_042023_03042023_ORDINARI.pdf",
+   "fitxer": "documents/AP-2023-38bb7f.md",
    "pagines": 76,
    "paraules": 25527,
    "sha256": "fff01977e46accd7",
@@ -2174,25 +2176,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2019-978a30",
-   "titol": "Acta del Ple extraordinària del 20 de maig de 2019",
-   "data": "2019-05-20",
-   "url": "https://media.seu-e.cat/acteca/1710300000/2019/ba448674-4287-436d-8ddb-43fdc6e0fde9/6%20acta%20Ple%2020052019%201.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1710300000/2019/ba448674-4287-436d-8ddb-43fdc6e0fde9/6%20acta%20Ple%2020052019%201.pdf",
-   "fitxer": "documents/AP-2019-978a30.md",
-   "pagines": 4,
-   "paraules": 287,
-   "sha256": "a516b5cc817d0d5e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2019-38d7c1",
    "titol": "Acta del Ple extraordinària del 20 de maig de 2019",
    "data": "2019-05-20",
@@ -2208,6 +2191,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-978a30",
+   "titol": "Acta del Ple extraordinària del 20 de maig de 2019",
+   "data": "2019-05-20",
+   "url": "https://media.seu-e.cat/acteca/1710300000/2019/ba448674-4287-436d-8ddb-43fdc6e0fde9/6%20acta%20Ple%2020052019%201.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1710300000/2019/ba448674-4287-436d-8ddb-43fdc6e0fde9/6%20acta%20Ple%2020052019%201.pdf",
+   "fitxer": "documents/AP-2019-978a30.md",
+   "pagines": 4,
+   "paraules": 287,
+   "sha256": "a516b5cc817d0d5e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   },
@@ -3561,15 +3563,15 @@
    "fitxa": null
   },
   {
-   "id": "AP-2013-8e5534",
+   "id": "AP-2013-32ec19",
    "titol": "Acta del Ple ordinària del 2 de desembre de 2013",
    "data": "2013-12-02",
-   "url": "https://media.seu-e.cat/acteca/1710300000/2013/b0c92cf2-a44b-4026-bdb3-872009a51178/Microsoft%20Word%20-%20363_02.12.13_.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1710300000/2013/b0c92cf2-a44b-4026-bdb3-872009a51178/Microsoft%20Word%20-%20363_02.12.13_.pdf",
-   "fitxer": "documents/AP-2013-8e5534.md",
+   "url": "https://media.seu-e.cat/acteca/1710300000/2013/9a2862f5-59de-40dc-b5a7-01df30b1ad78/Microsoft%20Word%20-%20363_02.12.13_.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1710300000/2013/9a2862f5-59de-40dc-b5a7-01df30b1ad78/Microsoft%20Word%20-%20363_02.12.13_.pdf",
+   "fitxer": "documents/AP-2013-32ec19.md",
    "pagines": 19,
-   "paraules": 9934,
-   "sha256": "aaaa02fe36428e08",
+   "paraules": 10148,
+   "sha256": "f58e123e681f1934",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -3580,15 +3582,15 @@
    "fitxa": null
   },
   {
-   "id": "AP-2013-32ec19",
+   "id": "AP-2013-8e5534",
    "titol": "Acta del Ple ordinària del 2 de desembre de 2013",
    "data": "2013-12-02",
-   "url": "https://media.seu-e.cat/acteca/1710300000/2013/9a2862f5-59de-40dc-b5a7-01df30b1ad78/Microsoft%20Word%20-%20363_02.12.13_.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1710300000/2013/9a2862f5-59de-40dc-b5a7-01df30b1ad78/Microsoft%20Word%20-%20363_02.12.13_.pdf",
-   "fitxer": "documents/AP-2013-32ec19.md",
+   "url": "https://media.seu-e.cat/acteca/1710300000/2013/b0c92cf2-a44b-4026-bdb3-872009a51178/Microsoft%20Word%20-%20363_02.12.13_.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1710300000/2013/b0c92cf2-a44b-4026-bdb3-872009a51178/Microsoft%20Word%20-%20363_02.12.13_.pdf",
+   "fitxer": "documents/AP-2013-8e5534.md",
    "pagines": 19,
-   "paraules": 10148,
-   "sha256": "f58e123e681f1934",
+   "paraules": 9934,
+   "sha256": "aaaa02fe36428e08",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -3846,12 +3848,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2012-b6d5d9",
+   "id": "AP-2012-207275",
    "titol": "Acta del Ple extraordinària del 23 de octubre de 2012",
    "data": "2012-10-23",
-   "url": "https://media.seu-e.cat/acteca/1710300000/2012/ea1a7194-42f3-4a28-ae45-54ab31269e52/349(23.10.12).doc",
-   "pdf": "https://media.seu-e.cat/acteca/1710300000/2012/ea1a7194-42f3-4a28-ae45-54ab31269e52/349(23.10.12).doc",
-   "fitxer": "documents/AP-2012-b6d5d9.md",
+   "url": "https://media.seu-e.cat/acteca/1710300000/2012/5469abf7-86f3-4707-b5f6-4eae5c94119f/349(23.10.12).doc",
+   "pdf": "https://media.seu-e.cat/acteca/1710300000/2012/5469abf7-86f3-4707-b5f6-4eae5c94119f/349(23.10.12).doc",
+   "fitxer": "documents/AP-2012-207275.md",
    "pagines": null,
    "paraules": 2405,
    "sha256": "c6b09dd3e431f837",
@@ -3865,12 +3867,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2012-207275",
+   "id": "AP-2012-b6d5d9",
    "titol": "Acta del Ple extraordinària del 23 de octubre de 2012",
    "data": "2012-10-23",
-   "url": "https://media.seu-e.cat/acteca/1710300000/2012/5469abf7-86f3-4707-b5f6-4eae5c94119f/349(23.10.12).doc",
-   "pdf": "https://media.seu-e.cat/acteca/1710300000/2012/5469abf7-86f3-4707-b5f6-4eae5c94119f/349(23.10.12).doc",
-   "fitxer": "documents/AP-2012-207275.md",
+   "url": "https://media.seu-e.cat/acteca/1710300000/2012/ea1a7194-42f3-4a28-ae45-54ab31269e52/349(23.10.12).doc",
+   "pdf": "https://media.seu-e.cat/acteca/1710300000/2012/ea1a7194-42f3-4a28-ae45-54ab31269e52/349(23.10.12).doc",
+   "fitxer": "documents/AP-2012-b6d5d9.md",
    "pagines": null,
    "paraules": 2405,
    "sha256": "c6b09dd3e431f837",

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 130,
-  "amb_text": 117,
+  "total": 133,
+  "amb_text": 120,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 13,
-  "pagines": 140,
+  "pagines": 143,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-79f964",
@@ -2497,6 +2497,63 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/180424"
+  },
+  {
+   "id": "PR-2004-2e3254",
+   "titol": "Pressupost i plantilla per a l'any 2003",
+   "data": "2004-10-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/10/20041002/BOPT_20041002_030_030.pdf&43910c822f3f02b533f69603bfd6e98de1720bc284455c3c63f5165d5365e5b0",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_10_20041002_BOPT_20041002_030_030.pdf",
+   "fitxer": "documents/PR-2004-2e3254.md",
+   "pagines": 1,
+   "paraules": 1032,
+   "sha256": "97307c5a38dd6edb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71384"
+  },
+  {
+   "id": "PR-2003-758ddd",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPT 123)",
+   "data": "2003-05-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030529/BOPT_20030529_047_047.pdf&bb8c39dffedf7f7d7a4e1e51f2c5bf74c89d5f27db8477af07afd4ebc7f0f994",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_05_20030529_BOPT_20030529_047_047.pdf",
+   "fitxer": "documents/PR-2003-758ddd.md",
+   "pagines": 1,
+   "paraules": 968,
+   "sha256": "82563636aebb93b9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71384"
+  },
+  {
+   "id": "PR-2003-4da311",
+   "titol": "Pressupost i plantilla per a l'any 2002",
+   "data": "2003-03-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030318/BOPT_20030318_021_021.pdf&1a2e1c580770f8ae14d9f44cb8b999b05da2e6477e57b3544764c41433ec6036",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2003_03_20030318_BOPT_20030318_021_021.pdf",
+   "fitxer": "documents/PR-2003-4da311.md",
+   "pagines": 1,
+   "paraules": 859,
+   "sha256": "2b744b5836e08b5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/71384"
   }
  ]
 }

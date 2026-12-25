@@ -4,7 +4,7 @@
   "nom": "Maçanet de la Selva",
   "comarca": "Selva",
   "provincia": "Girona",
-  "web": "http://www.massanetdelaselva.cat",
+  "web": "https://www.massanetdelaselva.cat",
   "slug_portal": "macanetdelaselva"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/macanetdelaselva/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 1,
   "amb_text": 0,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CV-2025-0c1c78",
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/6002561 (https://ssl4.ddgi.cat/bopV1/pdf/2015/42/20154202119.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/6002561 (https://ssl4.ddgi.cat/bopV1/pdf/2015/42/20154202119.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
