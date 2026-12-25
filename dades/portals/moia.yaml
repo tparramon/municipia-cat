@@ -1,5 +1,4 @@
 # Graf de fonts de Moià (Moianès).
-# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
 # Contracte: dades/portals/README.md · Model: docs/graf-portals.md
 ---
 esquema: 1
@@ -17,16 +16,65 @@ nodes:
     nota: "Portal de transparència de l'AOC."
   - id: "web"
     tipus: "web-municipal"
-    url: "https://www.moia.cat"
-    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+    url: "https://www.moia.cat/web"
+    nota: "Web municipal (WordPress). La portada de www.moia.cat fa un meta refresh a /web; el crawler no el segueix, per això les arengades apunten directament a les pàgines de /web."
   - id: "aoc-dades"
     tipus: "dataset-aoc"
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
 
-arengades: []
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.moia.cat/web/ple-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "168 PDFs enllaçats a la pàgina (actes i convocatòries del ple), HTTP 200 el 2026-12-25."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.moia.cat/web/ple2/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "146 PDFs enllaçats a la pàgina (ple anterior), HTTP 200 el 2026-12-25."
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.moia.cat/web/pressupost/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "90 PDFs enllaçats a la pàgina (pressupostos, liquidacions i modificacions), HTTP 200 el 2026-12-25."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.moia.cat/web/ordenances-moia/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "37 PDFs enllaçats a la pàgina (ordenances fiscals), HTTP 200 el 2026-12-25."
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.moia.cat/web/ordenances-i-reglaments-generals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "28 PDFs enllaçats a la pàgina (ordenances i reglaments generals), HTTP 200 el 2026-12-25."
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.moia.cat/web/bom/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 PDFs del Butlletí Oficial Municipal enllaçats a la pàgina, HTTP 200 el 2026-12-25."
 
 notes: >
-  Generat automàticament simulant el rastreig del web municipal amb el crawler de
-  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
-  el web canvia d'estructura; `revisat` força una nova passada web.
+  La web municipal és un WordPress a https://www.moia.cat/web/. La portada de
+  www.moia.cat fa un meta refresh cap a /web i el crawler no el segueix: les
+  arengades apunten a les pàgines reals. Els documents pengen de
+  /web/wp-content/uploads/.
