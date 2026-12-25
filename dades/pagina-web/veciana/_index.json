@@ -1,0 +1,181 @@
+{
+ "municipi": {
+  "ine": "08297",
+  "nom": "Veciana",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.veciana.cat",
+  "slug_portal": "veciana"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.veciana.cat/ajuntament/ple-municipal/ple-11-doctubre-de-2017-extraordinari.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.veciana.cat/ajuntament/ple-municipal/ple-26-de-juliol-de-2017-extraordinari.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.veciana.cat/ajuntament/ple-municipal/ple-30-dagost-de-2017-ordinari.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.veciana.cat/ajuntament/ple-municipal/ple-del-dia-25-dabril-de-2018-extraordinari.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.veciana.cat/ajuntament/ple-municipal/ple-del-dia-25-doctubre-de-2017-extraordinari.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.veciana.cat/ajuntament/ple-municipal/ple-dia-4-de-juliol-de-2018-extraordinari.html"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 6,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 6,
+  "documents_text": 5,
+  "sense_text": 0,
+  "errors": 1,
+  "paraules": 8319,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 18
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--76ff75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08297",
+   "titol": "Acta del ple 26 07 17",
+   "url": "https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/acta_del_ple_26_07_2017.pdf",
+   "data": null,
+   "pdf": "https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/acta_del_ple_26_07_2017.pdf",
+   "dins_de": "https://www.veciana.cat/ajuntament/ple-municipal/ple-26-de-juliol-de-2017-extraordinari.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1780,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "098adbdd37e1ee3cc47018ab07513ec52a45f345499cc42739c889c6cd9201c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--76ff75.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--714256",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08297",
+   "titol": "Acta del Ple 30 08 2017",
+   "url": "https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/acta_del_ple_30_08_2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/acta_del_ple_30_08_2017.pdf",
+   "dins_de": "https://www.veciana.cat/ajuntament/ple-municipal/ple-30-dagost-de-2017-ordinari.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4350,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "3d0e5f3e50fd7c41cf9cf7784dc11962cb68b8dd057b0d781eb140c3a9cb6211",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--714256.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--200d12",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08297",
+   "titol": "Acta del Ple 11 10 2017",
+   "url": "https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/acta_del_ple_11_10_2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/acta_del_ple_11_10_2017.pdf",
+   "dins_de": "https://www.veciana.cat/ajuntament/ple-municipal/ple-11-doctubre-de-2017-extraordinari.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1750,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e5812ea9547f3591533d52d614ada535bb2f18a867bd01ca6bbe603a79dce0c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--200d12.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--12a7b1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08297",
+   "titol": "Fitxer PDF Convocatòria del Ple extraordinari del dia 25 d'octubre de 2017",
+   "url": "https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/ple_dia_25_10_17/edificis/convocatoria.pdf",
+   "data": "2017",
+   "pdf": null,
+   "dins_de": "https://www.veciana.cat/ajuntament/ple-municipal/ple-del-dia-25-doctubre-de-2017-extraordinari.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/ple_dia_25_10_17/edificis/convocatoria.pdf (https://www.veciana.cat/media/repository/ajuntament/sessions_plenaries_2017/ple_dia_25_10_17/edificis/convocatoria.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9f322d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08297",
+   "titol": "Convocatòria del Ple extraordiari del dia 25 d'abril de 2018 Propi ens",
+   "url": "https://www.veciana.cat/media/repository/noticies/convocatoria_del_ple_extraordinari_del_dia_25_d_abril_de_2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.veciana.cat/media/repository/noticies/convocatoria_del_ple_extraordinari_del_dia_25_d_abril_de_2018.pdf",
+   "dins_de": "https://www.veciana.cat/ajuntament/ple-municipal/ple-del-dia-25-dabril-de-2018-extraordinari.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 229,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "1b0b25fb94097e991ce56ed63b9bcc63fe2bd1334d6c424dfd657faa514191d2",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9f322d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1121f2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08297",
+   "titol": "convocatòria propi ens",
+   "url": "https://www.veciana.cat/media/repository/noticies/convocatoria-1.pdf",
+   "data": null,
+   "pdf": "https://www.veciana.cat/media/repository/noticies/convocatoria-1.pdf",
+   "dins_de": "https://www.veciana.cat/ajuntament/ple-municipal/ple-dia-4-de-juliol-de-2018-extraordinari.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 210,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "26e81bebc8df916c79524d123aa44b68a75e5e8ef593f2174331c10a2bfb8740",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1121f2.md"
+  }
+ ],
+ "pendents": 0
+}
