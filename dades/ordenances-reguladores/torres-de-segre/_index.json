@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 66,
-  "amb_text": 37,
+  "total": 69,
+  "amb_text": 40,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 27,
-  "pagines": 259,
+  "pagines": 262,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-c540ad",
@@ -1281,6 +1281,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2001-f363bc",
+   "titol": "Ordenança reguladora de la tinença i conducció de gossos a la via pública — Aprovació inicial (DOGC 3504)",
+   "data": "2001-10-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011031/DOGC_20011031_058_058.pdf&5e057dbafea2dc42b0e151a4a67c96433a8509c9318bf260186bf2f8c9e2b049",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_10_20011031_DOGC_20011031_058_058.pdf",
+   "fitxer": "documents/OR-2001-f363bc.md",
+   "pagines": 1,
+   "paraules": 1304,
+   "sha256": "a9c8bb1c6fa0aad4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/25979"
+  },
+  {
+   "id": "OR-2001-494299",
+   "titol": "Ordenança reguladora de la tinença i conducció de gossos a la via pública — Aprovació inicial (BOPL 127)",
+   "data": "2001-10-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/10/20011023/L900_20011023_013_013.pdf&61a7ad8194b285a16c1af4d78beee9baa9636adafaa6f66b0884162ba61be827",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2001_10_20011023_L900_20011023_013_013.pdf",
+   "fitxer": "documents/OR-2001-494299.md",
+   "pagines": 1,
+   "paraules": 1020,
+   "sha256": "b3d4032b77db7860",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/25979"
+  },
+  {
+   "id": "OR-2001-94a039",
+   "titol": "Reglament per a l'ús de la llengua catalana",
+   "data": "2001-05-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/05/20010522/BOPL_20010522_045_045.pdf&c08ceb562f4c8829628a1c733b1e44640c53fd9244be12478e0cdea407d85e4d",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2001_05_20010522_BOPL_20010522_045_045.pdf",
+   "fitxer": "documents/OR-2001-94a039.md",
+   "pagines": 1,
+   "paraules": 1115,
+   "sha256": "62f218b3454221a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/3182"
   }
  ]
 }

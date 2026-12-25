@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 41,
+  "total": 42,
   "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 36,
+  "pendent_ocr": 37,
   "errors": 0,
-  "pagines": 252,
+  "pagines": 255,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-24bfc9",
@@ -801,6 +801,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-68f4c0",
+   "titol": "Conveni entre l'Ajuntament de Bell-lloc d'Urgell i l'Athletic Club Bell-lloc de cessió d'equipaments públics.",
+   "data": "2017-03-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1195/2017_11_1195_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1195/2017_11_1195_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "f319bad2d855d949",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

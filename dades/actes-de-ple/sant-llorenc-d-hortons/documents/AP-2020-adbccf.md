@@ -1,0 +1,175 @@
+---
+id: "AP-2020-adbccf"
+tipus: "actes-de-ple"
+municipi: "08222"
+titol: "Acta del Ple ordinària del 31 de juliol de 2020"
+data: "2020-07-31"
+font:
+  url: "https://media.seu-e.cat/acteca/822270005/2020/fa36855a-1d23-40ad-bc84-b6b93e01c78a/ACTA%20PLE%2005%2031072020.pdf"
+  pdf: "https://media.seu-e.cat/acteca/822270005/2020/fa36855a-1d23-40ad-bc84-b6b93e01c78a/ACTA%20PLE%2005%2031072020.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 25
+  pagines: 25
+  sha256: "95393531b753566c"
+  extraccio: "text-natiu"
+  fitxa: null
+---
+
+<!-- pàgina 1 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 1 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 2 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 3 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 4 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 5 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 6 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 6 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 7 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 8 -->
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
+
+REFERÈNCIA 1032-000005-2020 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 8 de 25 
+
+SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 9 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 10 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 11 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 12 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 13 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 14 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 14 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 15 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 16 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 17 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 18 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 19 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 20 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 21 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 21 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 22 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 22 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 23 -->
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA 
+
+REFERÈNCIA 1032-000005-2020 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 23 de 25 
+
+SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 24 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 24 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
+
+<!-- pàgina 25 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: 82b8813b-df79-4e57-b738-0db2ee92ae4e Origen: Administració Identificador document original: ES_L01081000_2020_7846358 Data d'impressió: 02/12/2020 13:17:43 Pàgina 25 de 25 
+
+ÒRGAN REFERÈNCIA SERVEIS DE SUPORT A SECRETARIA 1032-000005-2020 SIGNATURES 1.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020 2.- PABLO FERNANDEZ FERNANDEZ - DNI 38143956C (TCAT) (Secretari - Interventor), 02/12/2020 10:50 3.- JORDI FERRER DURICH - DNI 36503777V (SIG) (Alcalde), 02/12/2020 11:00 4.- Software Servidor. ACTA APROVADA EN SESSIÓ DEL 27/11/2020
