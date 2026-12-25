@@ -1,0 +1,64 @@
+{
+ "municipi": {
+  "ine": "43083",
+  "nom": "Milà",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://mila.altanet.org",
+  "slug_portal": "elmila"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://mila.altanet.org/subvencions-diputacio-de-tarragona-impulsdipta"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 0,
+  "sense_text": 1,
+  "errors": 0,
+  "paraules": 0,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4cb56e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43083",
+   "titol": "Cartells 2025 milapdf",
+   "url": "https://mila.altanet.org/sites/pilot/files/recursos/Diputacio_de_Tarragona/cartells_2025_milapdf.pdf",
+   "data": null,
+   "pdf": "https://mila.altanet.org/sites/pilot/files/recursos/Diputacio_de_Tarragona/cartells_2025_milapdf.pdf",
+   "dins_de": "https://mila.altanet.org/subvencions-diputacio-de-tarragona-impulsdipta",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "651f0f7246f437cb8997d22d26a8cbf99828c97398773051b10c8f3b50a69913",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  }
+ ],
+ "pendents": 0
+}

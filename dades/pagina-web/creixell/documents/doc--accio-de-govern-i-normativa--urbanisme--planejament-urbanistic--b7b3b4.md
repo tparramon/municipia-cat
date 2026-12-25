@@ -1,0 +1,734 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b7b3b4"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43050"
+titol: "CRPOUM_I.11.03_Refos Nucli"
+url: "https://www.creixell.cat/arees/urbanisme/crpoum_i-11-03_refos-nucli.pdf"
+pdf: "https://www.creixell.cat/arees/urbanisme/crpoum_i-11-03_refos-nucli.pdf"
+pagines: 1
+paraules: 1307
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+50
+50
+9a
+5
+13
+13
+5
+9a
+9a
+14b-10
+14b-10
+4
+4
+14b-10
+10c
+1
+9a
+9a
+16-12
+16-12
+5
+16-8
+16-8
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+8
+8
+8
+8
+8
+8
+8
+8
+2
+2
+8
+8
+8
+8
+8
+2
+8
+8
+8
+8
+2
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+2
+2
+8
+8
+8
+2
+2
+2
+2
+2
+2
+8
+8
+2
+8
+2
+8
+8
+8
+8
+8
+8
+20,0
+14,0
+15,0
+12,0
+21c
+M-III
+M-IIb
+M-IIa
+SNU
+SNU
+SNU
+PF
+6
+22c
+22c
+PB
+PB
+PB
+PB
+PB
+PB
+PB
+NE
+NE
+10,0
+10,0
+14,0
+14,0
+14,0
+PB
+10,0
+10,0
+PB
+PB
+13
+15,0
+15,0
+12,0
+58,2
+58,4
+57,8
+51,0
+62,4
+57,7
+47,5
+49,3
+57,6
+52,3
+55,2
+58,0
+61,1
+61,8
+56,3
+64,1
+58,1
+44,1
+41,8
+44,7
+40,3
+41,6
+42,2
+37,8
+41,9
+37,7
+51,7
+35,4
+52,4
+53,0
+51,5
+46,3
+47,0
+47,8
+44,2
+71,4
+70,1
+66,5
+63,0
+72,3
+64,3
+70,2
+66,6
+66,2
+69,2
+67,4
+73,0
+82,3
+62,6
+73,3
+58,8
+62,0
+60,5
+70,4
+73,1
+73,1
+71,7
+56,8
+70,2
+68,5
+66,4
+69,1
+67,2
+61,3
+64,1
+65,9
+54,0
+65,9
+55,9
+62,8
+62,1
+56,9
+59,0
+58,4
+56,5
+54,7
+52,2
+49,4
+50,5
+63,3
+55,7
+70,2
+71,8
+36,9
+37,1
+37,5
+33,9
+34,0
+32,4
+30,8
+32,9
+42,5
+48,9
+52,0
+55,4
+55,7
+56,5
+59,0
+59,3
+58,4
+57,2
+52,7
+51,5
+50,1
+49,0
+51,2
+51,8
+51,7
+43,5
+46,1
+44,0
+51,2
+49,2
+49,2
+53,3
+46,4
+58,0
+52,4
+52,5
+52,0
+54,2
+57,2
+52,5
+55,3
+55,8
+55,7
+53,8
+57,8
+57,3
+58,7
+56,3
+57,2
+58,4
+47,8
+53,1
+46,9
+51,7
+47,6
+44,1
+47,6
+42,8
+49,9
+43,5
+49,0
+37,0
+38,5
+36,0
+41,5
+40,4
+36,9
+46,8
+45,4
+43,3
+38,6
+43,1
+41,1
+43,3
+37,8
+36,0
+34,2
+33,4
+32,4
+36,5
+38,1
+41,1
+38,6
+31,0
+30,3
+34,2
+47,4
+48,8
+45,1
+45,7
+48,1
+23,2
+26,0
+22,9
+23,5
+31,6
+25,2
+31,3
+25,6
+34,0
+27,3
+33,1
+30,0
+45,2
+43,2
+47,8
+49,8
+49,8
+49,8
+47,4
+50,7
+52,6
+47,4
+55,8
+57,6
+67,8
+68,1 68,4
+73,5
+65,4
+66,9
+72,7
+70,5
+70,6
+68,8
+78,8
+81,7
+86,9
+56,0
+60,5
+57,0
+55,6
+54,3
+49,5
+51,1
+45,8
+41,8
+48,5
+40,5
+38,0
+47,8
+78,9
+78,1
+79,1
+76,8
+71,3
+78,0
+70,4
+67,8
+72,0
+70,7
+65,8
+70,7
+68,6
+63,8
+72,7
+67,2
+68,8
+59,6
+62,0
+62,1
+57,1
+66,5
+61,9
+62,9
+72,9
+53,2
+57,0
+58,4
+55,5
+54,6
+51,9
+49,4
+78,7
+71,7
+80,9
+68,4
+76,7
+59,5
+60,8
+61,1
+62,2
+62,6
+62,2
+67,8
+66,2
+67,3
+68,9
+67,3
+66,8
+71,6
+65,7
+61,8
+35,6
+32,6
+26,4
+36,6
+42,6
+39,6
+28,0
+39,4
+32,7
+29,0
+41,6
+36,9
+34,0
+45,5
+47,4
+45,6
+47,7
+31,4
+29,5
+44,5
+32,3
+41,1
+48,8
+29,4
+38,3
+34,2
+47,2
+51,7
+38,7
+45,1
+37,4
+32,5
+34,7
+29,1
+38,5
+7,4
+33,8
+26,4
+29,4
+7,0
+53,2
+51,9
+59,7
+68,5
+57,2
+58,9
+64,4
+61,9
+66,7
+71,5
+72,4
+68,5
+66,1
+61,9
+71,8
+61,6
+57,6
+73,8
+70,9
+2
+63,0
+62,9
+66,2
+73,0
+74,2
+68,8
+74,3
+67,4
+72,0
+71,2
+64,7
+77,0
+67,3
+80,3
+78,9
+67,0
+70,5
+73,4
+81,5
+75,6
+72,9
+38,9
+54,3
+32,7
+51,1
+41,0
+34,9
+43,0
+56,3
+35,9
+34,1
+61,4
+45,5
+43,0
+53,8
+55,6
+37,0
+37,1
+58,7
+47,4
+38,6
+48,8
+46,6
+42,3
+44,0
+40,8
+57,6
+41,0
+42,5
+41,8
+60,6
+61,8
+57,8
+54,2
+58,1
+48,7
+60,7
+61,1
+42,5
+40,7
+38,3
+76,9
+68,4
+88,5
+83,3
+80,6
+79,0
+88,1
+84,9
+73,9
+78,1
+75,6
+71,2
+29,4
+28 5
+30,9
+32,0
+34,6
+32 8
+38,4
+45,9
+47,7
+48,6
+36,4
+,9
+44,5
+41,2
+45,5
+49,2
+42,2
+42,8
+62,2
+51,9
+51,5
+58,8
+50,1
+52,9
+52,5
+48,3
+44,4
+48,5
+41,4
+47,9
+68,2
+58,4
+55,4
+57,2
+60,3
+67,3
+66,9
+km 229
+km 229
+SUND PAU 10
+PDUSNS > modificar
+SUND PAU 9
+PDUSNS > modificar
+/tPLW'307
+/tPLW=RQDGH6HUYLWXGL3URWHFFLy
+6zOXUEj
+6zOXUEDQLW]DEOHSURJUDPDW338
+8QLWDWG
+DFWXDFLy8$R3$8
+/tPLWHGLILFDFLy
+6zOXUEDQLW]DEOHQRSURJUDPDW681'3$8
+¬PELW3(,1L;1
+LLEGENDA
+5qJLPLjPELWVGHSODQHMDPHQW
+/tPLWPXQLFLSDO
+=RQHVHQVzOQRXUEDQLW]DEOH
+Equipaments comunitaris
+clau 4
+,QIUDHVWUXFWXUHVGHVHUYHLVWqFQLFV
+clau 6
+Costaner
+clau 7
+6LVWHPHVHQVzOQRXUEDQLW]DEOH
+Viari
+clau 2
+Ferroviari
+clau 3
+¬PELWGHSURWHFFLyG
+HGLILFLV
+KLVWzULFVDUWtVWLFV
+clau Ed
+6zOQRXUEDQLW]DEOH
+clau SNU
+¬PELWVHOLPLQDWVSHO3'8616
+- - -
+3URWHFFLyVHFWRULDO
+Espai PEIN
+PEIN
+Espais lliures
+clau 5
+3URWHFFLyIRUHVWDO
+clau PF
+6LVWHPHVHQVzOXUEjXUEDQLW]DEOHRQRXUEDQLW]DEOH
++LGURJUjILF
+clau 1
+=RQHVHQVzOXUEj
+&DVFDQWLF&HQWUHKLVWzULF
+clau 11
+&LXWDWMDUGtSOXULIDPLOLDU
+clau 17
+Hoteler
+clau 18
+2UGHQDFLyYROXPHWULDHVSHFtILFD
+clau 14
+&LXWDWMDUGtXQLIDPLOLDU
+clau 16
+&RQVHUYDFLyGHO
+HVWUXFWXUDXUEDQD
+LHGLILFDWzULD
+clau 12
+Zona comercial
+clau COM
+=RQHVHQVzOXUEDQLW]DEOHGHOLPLWDW
+Equipaments comunitaris
+clau 4
+2UGHQDFLyVHJRQVSODQVSDUFLDOV
+aprovats definitivament
+clau 20
+Residencial oberta
+clau 15
+(L[DPSOHDOLQHDFLyYLDO
+clau 13
+Ferroviari
+clau 3
+Viari
+clau 2
+Sistemes Generals
+Viari. Aparcament
+clau 2a
+Espais lliures
+clau 5
+,QIUDHVWUXFWXUHVGHVHUYHLVWqFQLFV
+clau 6
+Costaner
+clau 7
+Sistemes Locals
+Viari
+clau 8
+Parcs i jardins projectats
+clau 9b
+Parcs i jardins existents
+clau 9a
+Viari. Aparcament
+clau 8a
+Equipaments existents
+clau 10a
+Equipaments privats
+clau 10b
+Equipaments projectats
+clau 10c
+Viari. Vianants
+clau 8b
+=RQDGHGHVHQYROXSDPHQWXUEj
+Intensitat I
+clau 21a
+Intensitat II
+clau 21b
+Intensitat III
+clau 21c
+Intensitat IV
+clau 21d
+=RQHVHQVzOXUEDQLW]DEOHQRGHOLPLWDW
+=RQDGHGHVHQYROXSDPHQWXUEj
+Intensitat I
+clau 22b
+Intensitat II
+clau 22c
+Intensitat III
+clau 22d
+Equip redactor
+7tWROSOjQRO
+Data
+Escala
+1~PHURSOjQRO
+0
+3/$'
+25'(1$&,Ð
+3OjQROVG
+LQIRUPDFLy
+85%$1Ì67,&$081,&,3$/
+Ajuntament de Creixell
+5()Ï63/$1(-$0(179,*(17
+6Ñ/85%¬
+1:2.500
+12,5
+25
+50m
+I.11.03
+Desembre 2024
+

@@ -24,7 +24,168 @@ nodes:
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
 
-arengades: []
+arengades:
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=01.+POUM%2F01+Planols%2FOrdenaci%C3%B3"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "35 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FPla+Parcial+3+Cales+Segona+Fase%2FPL%C3%80NOLS+3C2f_entrega+Octubre_pdfs%2Fpdf+planols+ordenacio"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "33 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=04.+Modificacions+Puntuals+POUM"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "24 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FPla+Parcial+3+Cales+Segona+Fase%2FPL%C3%80NOLS+3C2f_entrega+Octubre_pdfs%2Fpdf+planols+informacio"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=01.+POUM%2F01+Planols%2FInformaci%C3%B3"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=01.+POUM%2F00+Docs"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FPla+Parcial+3+Cales+Segona+Fase"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FSector+PPU+22b1%2FTOM+I+Mem%C3%B2ries+i+pl%C3%A0nols"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FPEU+C%C3%83%C2%A0mping+Ametlla+Village"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FPla+Parcial+3+Cales+Segona+Fase%2FANNEXOS+MEM%C3%92RIA"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=02.+Trama+urbana+consolidada"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FSector+K1"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FSector+O"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=01.+POUM"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FPEU+C%C3%83%C2%A0mping+Casa+Valerosa"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FPMU+Sant+Jordi+Bosc"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=03.+Planejament+derivat%2FSector+PPU+21"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.ametllamar.cat/ajuntament/backoffice/seccions/urbanisme/?dir=05.+Mapa+de+Capacitat+Acustica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
 notes: >
   Generat automàticament simulant el rastreig del web municipal amb el crawler de
