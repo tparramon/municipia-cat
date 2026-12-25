@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 457,
+  "pagines": 461,
   "publicacions": 24,
-  "publicacions_text": 23,
-  "amb_text": 23
+  "publicacions_text": 24,
+  "amb_text": 24
  },
  "exercicis": [
   2025,
@@ -786,19 +786,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 23, taxa per la prestació del servei d'escola bressol (BOPB 0)",
    "data": "2026-07-27",
    "url": "http://bop.diba.cat/anunci/3974318",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3974318",
+   "fitxer": "documents/OF-2026-2fbb58.md",
+   "pagines": 4,
+   "paraules": 1387,
+   "sha256": "d39893b4babb8426",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20592416",
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL"
@@ -806,7 +806,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-ESCOLA-BRESSOL": [
       "23"
