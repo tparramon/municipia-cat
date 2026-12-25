@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "17202",
+  "nom": "Tossa de Mar",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "https://www.tossademar.cat/ca",
+  "slug_portal": "tossademar"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/tossademar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-25",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2005-a7e8fc",
+   "titol": "Estatuts de Tossa Turisme",
+   "data": "2005-08-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/08/20050808/BOPG_20050808_041_043.pdf&af7197a68c418ebdfca0c162108f65e02a5a748d2536b2251610b51eaf9d8192",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_08_20050808_BOPG_20050808_041_043.pdf",
+   "fitxer": "documents/ET-2005-a7e8fc.md",
+   "pagines": 3,
+   "paraules": 2883,
+   "sha256": "f4ffa889438f195f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/160086"
+  },
+  {
+   "id": "ET-2005-6af634",
+   "titol": "Estatuts de Tossa Turisme — Aprovació inicial (BOPG 109)",
+   "data": "2005-06-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050608/BOPG_20050608_048_048.pdf&4f82ff61fd3a9b3076536f091583911619f613e3dd7c48e256eb2412c0f598cc",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_06_20050608_BOPG_20050608_048_048.pdf",
+   "fitxer": "documents/ET-2005-6af634.md",
+   "pagines": 1,
+   "paraules": 853,
+   "sha256": "57c625e7dc358651",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/160086"
+  }
+ ]
+}

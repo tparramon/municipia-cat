@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 58,
-  "amb_text": 39,
+  "total": 61,
+  "amb_text": 40,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 16,
-  "pagines": 141,
+  "errors": 18,
+  "pagines": 144,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-3196e0",
@@ -1129,6 +1129,63 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9137297"
+  },
+  {
+   "id": "RP-2019-a31fc6",
+   "titol": "1 plaça de Peó operari polivalent",
+   "data": "2019-06-11",
+   "url": "https://tauler.seu.cat/descarrega?idEdicte=209395&idens=803640003",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://tauler.seu.cat/descarrega?idEdicte=209395&idens=803640003 (https://tauler.seu.cat/descarrega?idEdicte=209395&idens=803640003: Format desconegut a https://tauler.seu.cat/descarrega?idEdicte=209395&idens=803640003)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2019-5f8d23",
+   "titol": "1 plaça de Peó operari polivalent — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2019-05-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=205861&idens=803640003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c4da45dd-e4d4-4235-bbc3-c5f2ef86c1f6/info?ens=803640003",
+   "fitxer": "documents/RP-2019-5f8d23.md",
+   "pagines": 3,
+   "paraules": 812,
+   "sha256": "47817679be1c9095",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8738668"
+  },
+  {
+   "id": "RP-2019-8575a4",
+   "titol": "1 plaça de Peó operari polivalent — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2019-04-12",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006636.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006636.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006636.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d5822",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
