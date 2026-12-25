@@ -1,0 +1,75 @@
+{
+ "municipi": {
+  "ine": "17142",
+  "nom": "Quart",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "https://www.quart.cat",
+  "slug_portal": "quart"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.quart.cat/ca/urbanisme-i-medi-ambient/ordenances.html"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.quart.cat/ca/activitat-economica-i-hisenda/subvencions.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.quart.cat/ca/ordenancesireglaments.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "http://www.quart.cat/ca/decrets-alcaldia-2024.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.quart.cat/ca/decrets-alcaldia-2025.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.quart.cat/ca/decrets-alcaldia-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.quart.cat/ca/urbanisme/medi-ambient/salut-ambiental/mosquit-tigre.html"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 0,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 0,
+  "documents_text": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 0,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [],
+ "pendents": 0,
+ "avisos": [
+  "https://www.quart.cat/ca/urbanisme-i-medi-ambient/ordenances.html: ValueError: https://www.quart.cat/ca/urbanisme-i-medi-ambient/ordenances.html: els 8 documents que enllaca són fora de la seva carpeta (/ca/urbanisme-i-medi-ambient/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
+  "https://www.quart.cat/ca/activitat-economica-i-hisenda/subvencions.html: ValueError: https://www.quart.cat/ca/activitat-economica-i-hisenda/subvencions.html: els 6 documents que enllaca són fora de la seva carpeta (/ca/activitat-economica-i-hisenda/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
+  "https://www.quart.cat/ca/ordenancesireglaments.html: ValueError: https://www.quart.cat/ca/ordenancesireglaments.html: els 63 documents que enllaca són fora de la seva carpeta (/ca/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
+  "http://www.quart.cat/ca/decrets-alcaldia-2024.html: ValueError: http://www.quart.cat/ca/decrets-alcaldia-2024.html: els 13 documents que enllaca són fora de la seva carpeta (/ca/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
+  "https://www.quart.cat/ca/decrets-alcaldia-2025.html: ValueError: https://www.quart.cat/ca/decrets-alcaldia-2025.html: els 13 documents que enllaca són fora de la seva carpeta (/ca/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
+  "https://www.quart.cat/ca/decrets-alcaldia-2026.html: ValueError: https://www.quart.cat/ca/decrets-alcaldia-2026.html: els 12 documents que enllaca són fora de la seva carpeta (/ca/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
+  "https://www.quart.cat/ca/urbanisme/medi-ambient/salut-ambiental/mosquit-tigre.html: ValueError: https://www.quart.cat/ca/urbanisme/medi-ambient/salut-ambiental/mosquit-tigre.html: els 4 documents que enllaca són fora de la seva carpeta (/ca/urbanisme/medi-ambient/salut-ambiental/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica."
+ ]
+}

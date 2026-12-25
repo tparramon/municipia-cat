@@ -1,0 +1,270 @@
+{
+ "municipi": {
+  "ine": "17217",
+  "nom": "Viladamat",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://viladamat.cat",
+  "slug_portal": "viladamat"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://viladamat.cat/ordenances/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://viladamat.cat/contractacio/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://viladamat.cat/convenis/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://viladamat.cat/normativa-municipal-2/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://viladamat.cat/ordenances-fiscals/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://viladamat.cat/promocio-fixe/poum/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://viladamat.cat/lajuntament/presupost/"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://viladamat.cat/participacio/"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 8,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 8,
+  "documents_text": 7,
+  "sense_text": 0,
+  "errors": 1,
+  "paraules": 119766,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 313
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--403d18",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17217",
+   "titol": "Ordenança de convivència de Viladamat",
+   "url": "https://viladamat.cat/wp-content/uploads/2023/09/ORDENANCA-DE-CONVIVENCIA.pdf",
+   "data": "2023",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2023/09/ORDENANCA-DE-CONVIVENCIA.pdf",
+   "dins_de": "https://viladamat.cat/ordenances/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1131,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "65aa2caa47b1b77bfd0f35855ed1db4026304510bcffda17c7ab5b410453256b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--403d18.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--50587b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17217",
+   "titol": "Reglament d’usos i funcionament dels espais i dels recursos materials de l’Ajuntament de Viladamat",
+   "url": "https://viladamat.cat/wp-content/uploads/2025/10/263fc8aa-cdec-41ee-b1ce-72a65117dad2.pdf",
+   "data": "2025",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2025/10/263fc8aa-cdec-41ee-b1ce-72a65117dad2.pdf",
+   "dins_de": "https://viladamat.cat/ordenances/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3017,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "e36d8792eeea4952ee5b4c67f1f83972506d09359748a3e2b1ae3937ed9e545c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--50587b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--77d81c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17217",
+   "titol": "Llista convenis",
+   "url": "https://viladamat.cat/wp-content/uploads/2026/07/Llista-convenis-1.pdf",
+   "data": "2026",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2026/07/Llista-convenis-1.pdf",
+   "dins_de": "https://viladamat.cat/convenis/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 237,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "039ca00150a1530ed4af252fd998bc9715bc4b4af0c25b218f69baab58ea7f57",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--77d81c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a75e81",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17217",
+   "titol": "Ordenança obra menor",
+   "url": "https://viladamat.cat/wp-content/uploads/2014/04/Ordenança-obra-menor.pdf",
+   "data": "2014",
+   "pdf": null,
+   "dins_de": "https://viladamat.cat/normativa-municipal-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://viladamat.cat/wp-content/uploads/2014/04/Ordenança-obra-menor.pdf (https://viladamat.cat/wp-content/uploads/2014/04/Ordenança-obra-menor.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--a95d66",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17217",
+   "titol": "Llista de contractacio",
+   "url": "https://viladamat.cat/wp-content/uploads/2026/07/Llista-de-contractacio.pdf",
+   "data": "2026",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2026/07/Llista-de-contractacio.pdf",
+   "dins_de": "https://viladamat.cat/contractacio/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1794,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "640f057e202144ad45573b816ccb25ed173831150f453635e2eee69aea3b1c40",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--a95d66.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f2859d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17217",
+   "titol": "ANUNCI APROVACI DEFINITIVA ORDENANCES FISCALS 2026",
+   "url": "https://viladamat.cat/wp-content/uploads/2026/01/ANUNCI_APROVACI__DEFINITIVA_ORDENANCES_FISCALS_2026.pdf",
+   "data": "2026",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2026/01/ANUNCI_APROVACI__DEFINITIVA_ORDENANCES_FISCALS_2026.pdf",
+   "dins_de": "https://viladamat.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5602,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "408ac23c7f5ac2c6ede5e684fffe656dd00555ffd5e8c4eeb316cd9d656a9878",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f2859d.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "15"
+     ],
+     "TX-EQUIPAMENTS": [
+      "13",
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "ANUNCI APROVACI DEFINITIVA ORDENANCES FISCALS 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1a4da9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17217",
+   "titol": "Descarregar document",
+   "url": "https://viladamat.cat/wp-content/uploads/2023/11/Memoria_social.pdf",
+   "data": "2023",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2023/11/Memoria_social.pdf",
+   "dins_de": "https://viladamat.cat/promocio-fixe/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11724,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "eb0a3e2221a7a0c5795c002ecda94823ef93cebee7d4961b050224c7a68cbadd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1a4da9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7eb091",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17217",
+   "titol": "Descarregar el document",
+   "url": "https://viladamat.cat/wp-content/uploads/2023/11/Memoria.pdf",
+   "data": "2023",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2023/11/Memoria.pdf",
+   "dins_de": "https://viladamat.cat/promocio-fixe/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 96261,
+   "pagines": 244,
+   "extraccio": "text-natiu",
+   "sha256": "62134dd02a94d823923526b2e17adb162fe3baa06624b8001a2a201a3bfb7153",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7eb091.md"
+  }
+ ],
+ "pendents": 603,
+ "en_curs": true
+}
