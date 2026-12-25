@@ -1,0 +1,160 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bf8cd8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43043"
+titol: "Anunci modificació resultats prova pràctica"
+url: "https://seu-e.cat/documents/1121585/20882768/Anunci+modificaci%C3%B3+resultats+prova+pr%C3%A0ctica/999a33ac-0ee6-497a-b4e2-6217d807bfcc"
+pdf: "https://seu-e.cat/documents/1121585/20882768/Anunci+modificaci%C3%B3+resultats+prova+pr%C3%A0ctica/999a33ac-0ee6-497a-b4e2-6217d807bfcc"
+pagines: 4
+paraules: 1057
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Dels resultats de la **<u>prova pràctica</u>** amb algunes modificacions del procés de selecció de tres places d’auxiliar administratiu, mitjançant concurs oposició, torn lliure, com a funcionari/ària de carrera, vacants a aquest ajuntament i formació de borsa de treball, d’acord amb la revisió realitzada el dia 19 de juny de 2026: 
+
+
+|1|**NOM**<br>ABDELMAJID|**COGNOMS**<br>AIT IDIR EL HAI|**DNI**<br>***8852**|**RESULTAT**<br>6,830|
+|---|---|---|---|---|
+|2|LAURA|ARBUCIAS JUANCOMARTI|***6294**|No supera|
+|3|OBDULIA|BARRERA SANCHEZ|***3855**|8,000|
+|4|SANTIAGO|CARRASCON ESMERALDA|***0567**|7,625|
+|5|ANNA|CATALÀ REÑE|***1255**|9,100|
+|6|MARINA|CLIMENT GARCIA|***0985**|10,150|
+|7|LEILA|COSTA LÓPEZ|***5826**|No supera|
+|8|ALBA|DOMÍNGUEZ GÓMEZ|***5668**|No supera|
+|9|M. DEL CARMEN|EDO GÓMEZ|***8362**|No supera|
+|10|MONICA|EGUILAR LLORENS|***7038**|6,650|
+|11|TERESA|ESPIN TRAVER|***2461**|No supera|
+|12|ANNA M.|ESPLUGAS COMAS|***3508**|9,025|
+|13|ESTER|FERRER RAMOS|***0119**|No presentada|
+|14|ROXANA EDITH|FISCHER GIMÉNEZ|***0884**|No supera|
+|15|JUDIT|GARRETA GARCIA|***6649**|7,725|
+|16|JOSEFA|GOMARIZ GUERRA|***7317**|No presentada|
+|17|JUDITH|GRACIANO YEPES|***019**|9,300|
+|18|M. GLORIA|HERNÁNDEZ GONZALEZ|***6266**|No supera|
+|19|ALÍCIA|IZQUIERDO VILLENA|***0760**|No supera|
+|20|SANDRA|JIMÉNEZ MARÍN|***0865**|7,350|
+|21|ANNA|KRIVOSHEINA MATVEEVA|***0451**|8,225|
+|22|SANDRA|LÓPEZ MOYA|***3462**|8,325|
+|23|ARES|MACARULLA OSUNA|***9760**|No supera|
+|24|BEATRIZ|MADARIAGA ROIG|***9871**|7,275|
+|25|ZULLY ALEJANDRA|MARIN METAUTE-PEÑA|***7779**|No presentada|
+|26|SORAYA|MARTÍN GARCÍA|***0909**|7,275|
+|27|MARTÍ|MATEO MONTERO|***9435**|No supera|
+|28|EVA|MAZO TERRÉ|***9494**|No supera|
+|29|JOSÉ ÁNGEL|MERA GALLARDO|***2646**|8,325|
+|30|MAGDALENA|MOLINS SANCHO|***1874**|No supera|
+|31|SERGI|MULET ENGUIX|***2095**|No supera|
+|32|M. TERESA|MUÑOZ RIVAS|***1894**|No supera|
+|33|DAVID|MUÑOZ SANTAMARIA|***4167**|8,075|
+
+<!-- pàgina 2 -->
+
+|34|SONIA|NAVARRO NOVÉS|***1195**|6,975|
+|---|---|---|---|---|
+|35|LAURA|NIETO ALGAR|***0718**|No presentada|
+|36|JUDIT|PÉREZ RUIZ|***4022**|No supera|
+|37|GEMMA|POBLET SOLÉ|***0296**|8,475|
+|38|ÀGATA|RAMÍREZ RIBAS|***7069**|No supera|
+|39|ALBERT|ROIG ROVIRA|***8488**|6,850|
+|40|INDIRA|ROVIRA SABATÉ|***4393**|8,325|
+|41|ANA M.|SANTIBAÑEZ VERANO|***3815**|No supera|
+|42|MARTA|SARDÀ CIVIL|***0735**|No supera|
+|43|M. DE MAR|SENDRA GAVALDÀ|***5973**|7,975|
+|44|ANA|SERRANO NOVÉS|***6321**|6,525|
+|45|M. ESTELA|SILVA CARRASCO|***1513**|8,325|
+|46|MARTA|SIRVENT MARQUET|***4146**|No presentada|
+|47|NOEMI|SORRIUS SANTACRUZ|***6140**|No supera|
+|48|M. ISABEL|TABUEÑA ASIN|***6834**|6,775|
+|49|ELENA|TRABAZO MARTÍNEZ|***0680**|No supera|
+|50|CLÀUDIA|VENTURA MIRALLES|***9955**|7,275|
+|51|MONTSERRAT|VERDUGO RDORÍGUEZ|***2333**|No presentada|
+|52|LOURDES|VERGÉS MARTÍNEZ|***2866**|9,775|
+|53|MARIA|WEISS SALINAS|***6768**|No supera|
+
+
+# Resultats de la **fase d’oposició** : 
+
+|**NOM**|**COGNOMS**|**DNI**|**PROVA**<br>**TEÒRICA**|**PROVA**<br>**PRÀCTICA**|**TOTAL FASE**<br>**OPOSICIÓ**|
+|---|---|---|---|---|---|
+|ESTER|FERRER RAMOS|***0119**|9,50|NO<br>PRESENTADA|EXCLOSA|
+|JOSEFA|GOMARIZ GUERRA|***7317**|9,80|NO<br>PRESENTADA|EXCLOSA|
+|ZULLY<br>ALEJANDRA|MARIN METAUTE-<br>PEÑA|***7779**|6,10|NO<br>PRESENTADA|EXCLOSA|
+|LAURA|NIETO ALGAR|***0718**|6,10|NO<br>PRESENTADA|EXCLOSA|
+|MARTA|SIRVENT MARQUET|***4146**|6,50|NO<br>PRESENTADA|EXCLOSA|
+||VERDUGO|||NO||
+|MONTSERRAT|RDORÍGUEZ|***2333**|8,10|PRESENTADA|EXCLOSA|
+|MARINA|CLIMENT GARCIA|***0985**|11,50|10,150|21,650|
+|INDIRA|ROVIRA SABATÉ|***4393**|12,00|8,325|20,325|
+|ANNA|KRIVOSHEINA<br>MATVEEVA|***0451**|12,00|8,225|20,225|
+
+<!-- pàgina 3 -->
+
+|JUDITH|GRACIANO YEPES<br>|***0195**|10,50|9,300|19,800|
+|---|---|---|---|---|---|
+|ANNA|CATALÀ REÑE|***1255**|10,50|9,100|19,600|
+||MUÑOZ|||||
+|DAVID|SANTAMARIA|***4167**|11,50|8,075|19,575|
+|JOSÉ ÁNGEL|MERA GALLARDO|***2646**|11,00|8,325|19,325|
+|GEMMA|POBLET SOLÉ|***0296**|10,60|8,475|19,075|
+|ANNA M.|ESPLUGAS COMAS|***3508**|10,00|9,025|19,025|
+|SANDRA|JIMÉNEZ MARÍN|***0865**|11,50|7,350|18,850|
+|SANDRA|LÓPEZ MOYA|***3462**|10,50|8,325|18,825|
+|SORAYA|MARTÍN GARCÍA|***0909**|11,50|7,275|18,775|
+|LOURDES|VERGÉS MARTÍNEZ|***2866**|9,60|9,775|19,375|
+|SONIA|NAVARRO NOVÉS|***1195**|11,50|6,975|18,475|
+||CARRASCON|||||
+|SANTIAGO|ESMERALDA|***0567**|10,50|7,625|18,125|
+|M. ESTELA|SILVA CARRASCO|***1513**|9,70|8,325|18,025|
+|JUDIT|GARRETA GARCIA|***6649**|10,10|7,725|17,825|
+|OBDULIA|BARRERA SANCHEZ|***3855**|9,60|8,000|17,600|
+|M. DE MAR|SENDRA GAVALDÀ|***5973**|9,50|7,975|17,475|
+|ALBERT|ROIG ROVIRA|***8488**|10,50|6,850|17,350|
+||VENTURA|||||
+|CLÀUDIA|MIRALLES|***9955**|9,70|7,275|16,975|
+|BEATRIZ|MADARIAGA ROIG|***9871**|9,60|7,275|16,875|
+|ABDELMAJID|AIT IDIR EL HAI|***8852**|10,00|6,830|16,830|
+|M. ISABEL|TABUEÑA ASIN|***6834**|9,60|6,775|16,375|
+|MARTA|SARDÀ CIVIL|***0735**|10,60|NO SUPERA|EXCLOSA|
+|EVA|MAZO TERRÉ|***9494**|9,40|NO SUPERA|EXCLOSA|
+|ARES|MACARULLA<br>OSUNA|***9760**|9,80|NO SUPERA|EXCLOSA|
+|ALBA|DOMÍNGUEZ<br>GÓMEZ|***5668**|9,50|NO SUPERA|EXCLOSA|
+|ROXANA EDITH|FISCHER GIMÉNEZ|***0884**|8,80|NO SUPERA|EXCLOSA|
+|MONICA|EGUILAR LLORENS|***7038**|8,00|6,650|14,650|
+|SERGI|MULET ENGUIX|***2095**|9,00|NO SUPERA|EXCLÓS|
+|ALÍCIA|IZQUIERDO<br>VILLENA|***0760**|10,00|NO SUPERA|EXCLOSA|
+|M. DEL||||||
+|CARMEN|EDO GÓMEZ|***8362**|9,10|NO SUPERA|EXCLOSA|
+|ANA|SERRANO NOVÉS|***6321**|7,60|6,525|14,125|
+|ÀGATA|RAMÍREZ RIBAS|***7069**|8,60|NO SUPERA|EXCLOSA|
+|JUDIT|PÉREZ RUIZ|***4022**|8,60|NO SUPERA|EXCLOSA|
+||TRABAZO|||||
+|ELENA|MARTÍNEZ|***0680**|7,40|NO SUPERA|EXCLOSA|
+
+<!-- pàgina 4 -->
+
+|ANA M.|SANTIBAÑEZ<br>VERANO|***3815**|8,80|NO SUPERA|EXCLOSA|
+|---|---|---|---|---|---|
+|M. GLORIA|HERNÁNDEZ<br>GONZALEZ|***6266**|7,10|NO SUPERA|EXCLOSA|
+|MARTÍ|MATEO MONTERO|***9435**|8,50|NO SUPERA|EXCLÓS|
+|LEILA|COSTA LÓPEZ|***5826**|8,70|NO SUPERA|EXCLOSA|
+|NOEMI|SORRIUS<br>SANTACRUZ|***6140**|7,00|NO SUPERA|EXCLOSA|
+|TERESA|ESPIN TRAVER|***2461**|8,60|NO SUPERA|EXCLOSA|
+|LAURA|ARBUCIAS<br>JUANCOMARTI|***6294**|6,30|NO SUPERA|EXCLOSA|
+|M. TERESA|MUÑOZ RIVAS|***1894**|6,60|NO SUPERA|EXCLOSA|
+|MAGDALENA|MOLINS SANCHO|***1874**|6,00|NO SUPERA|EXCLOSA|
+|MARIA|WEISS SALINAS|***6768**|7,50|NO SUPERA|EXCLOSA|
+
+
+Pel que fa a la fase de l’entrevista competencial, aquesta tindrà lloc els dies 25 i 26 de juny de 2026, d’acord amb l’anunci publicat a la seu electrònica amb les hores detallades. 
+
+El Catllar, signat electrònicament. 
+
+La secretària del Tribunal
+
