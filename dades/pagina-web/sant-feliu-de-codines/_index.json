@@ -10,41 +10,63 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "https://www.santfeliudecodines.cat/ajuntament/perfil-de-contractant"
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfeliudecodines.cat/ajuntament/govern/regidories-organitzacio-municipal"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "https://www.santfeliudecodines.cat/serveis-i-tramits/impostos-i-rebuts"
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.santfeliudecodines.cat/ajuntament/grups-municipals/partit-socialista-de-catalunya-candidatura-de-progres-psc-cp.html"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-    "url": "https://www.santfeliudecodines.cat/temes/urbanisme-i-mobilitat"
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.santfeliudecodines.cat/ajuntament/grups-municipals/primaries-codines-pc.html"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 0,
+  "total": 1,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 0,
-  "documents_text": 0,
+  "documents": 1,
+  "documents_text": 1,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 0,
+  "paraules": 2494,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 0
+  "pagines_pdf": 14
  },
- "documents": [],
- "pendents": 0
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--e5c340",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08210",
+   "titol": "2024-11-08 Decret d'Alcaldia Delegacions i Avocaciones de Competències",
+   "url": "https://www.santfeliudecodines.cat/media/repository/ajuntament/organitzacio_ajuntament/2024-11-08_Decret_Alcaldia_delegacio.pdf",
+   "data": "2024-11-08",
+   "pdf": "https://www.santfeliudecodines.cat/media/repository/ajuntament/organitzacio_ajuntament/2024-11-08_Decret_Alcaldia_delegacio.pdf",
+   "dins_de": "https://www.santfeliudecodines.cat/ajuntament/govern/regidories-organitzacio-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2494,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "c02838ae914855996cb9245e4de6f8221697e81a6f514f11eea0ced38029b052",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--e5c340.md"
+  }
+ ],
+ "pendents": 4,
+ "en_curs": true
 }
