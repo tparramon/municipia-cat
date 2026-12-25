@@ -1,0 +1,249 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7be840"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "25210"
+titol: "Acta JGL 07-2019"
+url: "https://www.soses.cat/wp-content/uploads/2025/02/Acta_JGL_07_2019_O_28_10_2019.pdf"
+data: "2019"
+pdf: "https://www.soses.cat/wp-content/uploads/2025/02/Acta_JGL_07_2019_O_28_10_2019.pdf"
+pagines: 13
+paraules: 3466
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE SOSES (Lleida) 
+
+### **ACTA SESSIÓ JUNTA DE GOVERN LOCAL DE L’AJUNTAMENT 2019-2022** 
+
+### **Identificació de la sessió:** 
+
+**Núm.:** 7/2019 **Caràcter:** Ordinària **Data:** Dimarts 28 d’octubre **Horari:** 13h a 15.30h **Lloc:** Sala de Reunions de l’Ajuntament 
+
+### **Hi assisteixen:** 
+
+1. Sandra Marco Casals (ERC-AM) 
+
+2. Genís Viladegut Pelegrí (ERC-AM) 
+
+3. Jordi Sirisi Santamaria (ERC-AM) 
+
+4. Xavier Garrós Jové (ERC-AM) 
+
+### **Secretaria-Interventora-Tresorera:** 
+
+Eva Forcat Escolà 
+
+**_I.- PART RESOLUTIVA_** 
+
+## **ORDRE DEL DIA** 
+
+**PRIMER.** APROVACIÓ, SI ESCAU, DE L'ACTA DE LA SESSIO ANTERIOR 6/2019 CORRESPONENT A LA SESSIÓ DE  15 D’OCTUBRE. 
+
+**SEGON.** APROVACIÓ, SI S’ESCAU DE LES FACTURES OCTUBRE (2) _._ 
+
+## **DESENVOLUPAMENT DE LA SESSIÓ** 
+
+**PRIMER.** APROVACIÓ, SI ESCAU, DE L'ACTA DE LA SESSIO ANTERIOR 6/2019 CORRESPONENT A LA SESSIÓ DE  15 D’OCTUBRE. 
+
+Llegida l’acta de la sessió anterior tots es mostren conformes i aquesta s’aprova per unanimitat de tots els membres presents. 
+
+**SEGON.** APROVACIÓ, SI S’ESCAU DE LES FACTURES OCTUBRE (2) _._ 
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 2 -->
+
+Vista la relació confeccionada per secretaria-intervenció que inclou les factures presentades des de l’inici del mes d’octubre (des del dia 14 d’octubre al 24 d’octubre) corresponents a obres, subministraments i serveis efectuats durant el mes esmentat. 
+
+Atès que l’esmentada relació figuren els documents corresponents a les diferents fases de la gestió del Pressupost que s’indiquen, així com les despeses, que d’acord amb les bases d’execució del pressupost, estan carregades directament al compte corrent. 
+
+Atès l’informe emès per secretaria-intervenció en relació al compliment dels requisits exigits per les Bases d’execució del Pressupost i a l’existència de consignació pressupostària en el que es fa constar la necessitat,  amb la finalitat d’ordenar la gestió i constrènyer-la a les disponibilitats pressupostàries, de seguir els procediments establerts a les bases d’execució del pressupost de l’any 2019. 
+
+I de conformitat amb el que disposen els articles 21. 1 f) de la llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim local, modificada per la llei 11/1999, de 21 d’abril, 185 del RDL 2/2004 de 5 de març pel qual s’aprova el text refós de la Llei reguladora de les Hisendes Locals, i 60 del RD 500 / 1990, de 20 d’abril, i en concordança amb les Bases d’execució del Pressupost. 
+
+Vist quan antecedeix la Junta aprova per UNANIMITAT dels quatre membres presents els següents acords: 
+
+**PRIMER.-** Aprovar l’autorització, disposició i reconeixement de les obligacions,  incloses en la relació núm. 11/2019, corresponents a obres, subministraments i serveis efectuats a l'Ajuntament que inclou les factures presentades durant mes d’agost, que es detallen a continuació, per un import total de 36.892,59 €. 
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 3 -->
+
+## **<u>RELACIO FACTURES</u>** 
+
+|**Expedient:**||**11/2019-R.OBLIGACIONS OCTUBRE**|
+|---|---|---|
+|**Relació:**||**11/2019**|
+|**Tipus operació**|||
+|**Autoritzacions-Disposicions-Obligacions (ADO)**|22.757,16||
+|**Obligacions (O)**|571,07||
+|**TOTAL ADO + O**||**23.328,23**|
+|**Autoritzacions-Disposicions-Obligacions**<br>**-Pagaments**<br>**(ADOP)**<br>**Càrrecs en compte, efectiu**|13.561,26||
+|**TOTAL ADOP**||**13.561,26**|
+|**Autoritzacions-Disposicions-Obligacions  -Pagaments (ADOP-PMP)**|3,10|**3,10**|
+|**JGL:**||**7/2019**|
+|**Data JGL**||**28 d’octubre**|
+|**Factures:**||**Registrades des del 14/10 al 24/10**|
+|**Import total**||**36.892,59**|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 4 -->
+
+# AJUNTAMENT DE SOSES (Lleida) 
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+|CÀRREC EN COMPTE|14/10/2019|COM-FOUR VERTRIEBS<br>GMBH|11/10/2019|SIM-INV-ES-<br>120050791-2019-<br>41922|COMPRA TERMO BEGUDES FIDEUA<br>POPULAR I ALTRES|36,99||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+|CÀRREC EN COMPTE|14/10/2019|COM-FOUR VERTRIEBS<br>GMBH|11/10/2019|SIM-INV-ES-<br>120050791-2019-<br>41925|COMPRA TERMO BEGUDES FIDEUA<br>POPULAR I ALTRES|36,99||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+|CÀRREC EN COMPTE|14/10/2019|COM-FOUR VERTRIEBS<br>GMBH|11/10/2019|SIM-INV-ES-<br>120050791-2019-<br>41926|COMPRA TERMO BEGUDES FIDEUA<br>POPULAR I ALTRES|36,99||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+|CÀRREC EN COMPTE|14/10/2019|AMAZON EU S.A.R.L.|11/10/2019|AEU-SIM-INV-ES-2019-<br>55031492|COMPRA 3 CAFETERES FIDEUA POPULAR I<br>ALTRES|62,94||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+||14/10/2019|COMUNITAT DE REGANTS<br>DEL CANAL D'ARAGÓ I<br>CATALUNYA, ZONA SOSES|30/09/2019|0942|C.REGANTS REG HECTÀREES 3R TRIMESTRE<br>2019|8.962,21||AGRICULTURA, RAMADERIA<br>I MEDI AMBIENT|
+|CÀRREC EN COMPTE|14/10/2019|CONSELL COMARCAL DEL<br>SEGRIÀ|14/10/2019|791|CONSELL COMARCAL SERVEI RECOLLIDA I<br>TRACTAMENT RSU, TRACTAMENT FORM I<br>CÀNON DEPOSICIÓ MES DE SETEMBRE|6.760,24||ALCALDIA|
+||14/10/2019|USER FEEDBACK PROGRAM,<br>SL|08/10/2019|19029|USER FEEDBACK PROGR REDACCIÓ<br>PROJECTE BIOVALOR I AODL<br>CONVOCATÒRIASOC|1.280,18||ALCALDIA|
+||15/10/2019|HIDROMATIC PONENT, SL|14/10/2019|1820/19|HIDROMATIC TREBALL I MATERIAL,<br>MANTENIMENT I CANVI DESAIGÜE PVC<br>PER POLIETILÈ -CASETA POTABLE|606,91||AGRICULTURA, RAMADERIA<br>I MEDI AMBIENT|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 5 -->
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+||15/10/2019|ELECTROLLAR BELLVIS, SLU|25/09/2019|445|ELECTROLLAR BELLVIS DIVERSOS<br>TERMINALS TELEFONICS MOVILS I<br>MATERIALS - 2 BRIGADA 1 LLAR INFANTS|440,90||ALCALDIA|
+||15/10/2019|NORDVERT, SL|02/07/2019|19065614|NORDVERT CONTENIDORS EXTRA GRANS<br>120LTS 240LTS 360LTS|412,50||ALCALDIA|
+|CÀRREC EN COMPTE|16/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|25/09/2019|PNR901N0265616|ENDESA ENERGIA, S.A.U. LLUM SANT<br>LLORENÇ-10 BAILE 31-07 a 31-08-19|754,50||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|16/10/2019|ENERGIA XXI, SLU|04/10/2019|SPR901N0325363|ENDESA ENERGIA XXI, S.L.U. LLUM AVDA.<br>CATALUNYA S/N 31-08 A 01-10-19|200,24||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|16/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|25/09/2019|PNR901N0265749|ENDESA ENERGIA, S.A.U.  LLUM CAMP<br>D'ESPORTS  27-08 a 18-09-19|474,57||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|16/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|25/09/2019|PNR901N0265748|ENDESA ENERGIA, S.A.U.  LLUM CENTRE<br>CIVIC  27-08 a 18-09-19|425,74||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|16/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|25/09/2019|PNR901N0265751|ENDESA ENERGIA, S.A.U.  LLUM PISCINES<br>27-08 a 18-09-19|330,10||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|16/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|25/09/2019|PNR901N0265750|ENDESA ENERGIA, S.A.U.  LLUM EDIFICI<br>AJUNTAMENT  27-08 a 18-09-19|688,90||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 6 -->
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+|CÀRREC EN COMPTE|16/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|25/09/2019|PNR901N0265752|ENDESA ENERGIA, S.A.U.  LLUM ESCOLA<br>27-08 a 18-09-19|319,69||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|16/10/2019|ENERGIA XXI, SLU|03/10/2019|SPR901N0323287|ENDESA ENERGIA XXI, S.L.U. LLUM<br>PARTIDA ERALS JUNT S/N 31-08 A 01-10-<br>19|203,33||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||16/10/2019|URSEL DOMINGO PALAU|02/10/2019|680|RODA BOX REPARACIÓ FURGONETA<br>DACIA DOKKER|228,74||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||16/10/2019|URSEL DOMINGO PALAU|02/10/2019|681|RODA BOX REPARACIÓ MAQUINA NETEJA|26,85||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||16/10/2019|ISABEL BONET PORQUERAS|16/10/2019|381/1|OFICINA DE FARMÀCIA - MATERIAL<br>FARMACÈUTIC - LLAR INFANTS, PISCINA I<br>BRIGADA|37,04||ALCALDIA|
+|CÀRREC EN COMPTE|16/10/2019|ISABEL IRANZO GUTIERREZ|16/10/2019|000466|ROIDE - 3 PANCARTES AMB IMPRESSIÓ<br>DIGITAL, REFORÇOS I ULLAOS - FIRA|300,08||ESPORTS, SALUT I<br>RELACIONS<br>INSTITUCIONALS|
+||16/10/2019|FRANCESC PORCAR RIBES|10/10/2019|50|REPARACIÓ FORATS VIA INTERURBANA -<br>CAMI VIA|87,12||AGRICULTURA, RAMADERIA<br>I MEDI AMBIENT|
+||16/10/2019|GESTIONA ACTIVIDADES<br>LUDICO DEPORTIVAS, SL|01/10/2019|20.617|PRESTACIÓ SERVEI SALVAMENT I<br>SOCORRISME SETEMBRE|571,07||ESPORTS, SALUT I<br>RELACIONS<br>INSTITUCIONALS|
+||16/10/2019|FORN DE PÀ GÒDIA|16/10/2019|0135|60 BAGUETTES - FESTA MAJOR I<br>PEDALADA POPULAR|66,00||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 7 -->
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+||16/10/2019|MAGATZEM BOSOM, SL|15/10/2019|24/001356|GRUP RAMON TOMAS OBRA CAMP DE<br>FUTBOL - SAC GUIX|2,72||ESPORTS, SALUT I<br>RELACIONS<br>INSTITUCIONALS|
+||16/10/2019|MAGATZEM BOSOM, SL|15/10/2019|24/001355|GRUP RAMON TOMAS OBRA ESCOLA<br>SOSES - ARENA LAVADA - PALET<br>I.C.A./ARIDS/SORIGUE -GRUA|426,49||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+||18/10/2019|HIDRO-CARRERA, SL|15/10/2019|191854|HIDROCAR - SERVEIS MUNICIPALS -<br>INSPECCIÓ I NETEJA COLECTOR GENERAL|602,25||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||18/10/2019|HOLDER SOLUTIONS, SL|15/10/2019|PCC / 191161|LA MANYANA - EDICTE PROJECTE<br>URBANITZACIÓ PAU 12, 13, 14 I 15|454,96||SECRETARIA-INTERVENCIÓ|
+||18/10/2019|MARTI GRAU VITICULTORS,<br>SL|16/10/2019|A01084|MARTI-GRAU AMPOLLES VI NEGRE I CAVA<br>BRUT FIDEUÀ POPULAR I ALTRES FESTES|1.572,66||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+||21/10/2019|ARUM CONSULTORIA<br>AMBIENTAL, SLU|21/10/2019|19223|ARUM CONSULTORIA IMPLANTACIÓ<br>DOCUMENT ÚNIC DE PROTECCIÓ CIVIL<br>MUNICIPAL DE SOSES (DUPROCIM)|417,45||ALCALDIA|
+|CÀRREC EN COMPTE|21/10/2019|TELEFONICA DE ESPAÑA,<br>SAU|19/10/2019|TA6BC0017348|TELEFONICA DE ESPAÑA, S.A.U.797315<br>OCTUBRE Escola Jaume Miret|99,73||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|21/10/2019|TELEFONICA DE ESPAÑA,<br>SAU|19/10/2019|TA6BC0007950|TELEFONICA DE ESPAÑA, S.A.U.797504<br>OCTUBRE CONSULTORI MÈDIC|51,59||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 8 -->
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+|CÀRREC EN COMPTE|21/10/2019|TELEFONICA DE ESPAÑA,<br>SAU|19/10/2019|TA6BC0004465|TELEFONICA DE ESPAÑA, S.A.U. 797809<br>OCTUBRE LINIA ADSL/FAX AJUNTAMENT|17,40||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|21/10/2019|TELEFONICA DE ESPAÑA,<br>SAU|19/10/2019|TA6BC0004688|TELEFONICA DE ESPAÑA, S.A. 797039<br>OCTUBRE ADSL BIBLIOTECA|92,79||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|21/10/2019|TELEFONICA DE ESPAÑA,<br>SAU|19/10/2019|TA6BC0007352|TELEFONICA DE ESPAÑA, S.A.U.797232<br>OCTUBRE LINIA ASCENSOR EDIFICI<br>AJUNTAMENT|17,61||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|21/10/2019|TELEFONICA DE ESPAÑA,<br>SAU|19/10/2019|TA6BC0007974|TELEFONICA DE ESPAÑA, S.A.U.797217<br>OCTUBRE  Ascensor C.Civic|38,76||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||21/10/2019|MIGUEL FDO. BLANCA<br>GONZÁLEZ|21/10/2019|00034|AGENT CIVIC VIGILÀNCIA MOTOS - SALA<br>BALL (FIDEUÀ)|239,58||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+||22/10/2019|MARQUEZSEGARRA, SL|21/10/2019|168|ACTUACIÓ XARANGA EL PINCHO - PARC<br>INFANTIL TERRESTRE - FIDEUÀ|1.936,00||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+||23/10/2019|JOAN BAQUÉ AGUSTÍ|30/09/2019|E66|ELÈCTRICA BAQUÉ REFORMA QUADRE PER<br>AMPLIAR POTENCIA - ED. PÚBLIC|270,54||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||23/10/2019|JOAN BAQUÉ AGUSTÍ|30/09/2019|E67|ELÈCTRICA BAQUÉ INSTAL. LÍNIES I LLUMS<br>PISTA I QUADRES - FESTA MAJOR|1.491,91||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 9 -->
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+||23/10/2019|JOAN BAQUÉ AGUSTÍ|30/09/2019|E68|ELÈCTRICA BAQUÉ CANVI BOMBETA I<br>REPAR. CONEXIONS CREMADES - CAMP<br>FUTBOL|403,29||ESPORTS, SALUT I<br>RELACIONS<br>INSTITUCIONALS|
+||23/10/2019|JOAN BAQUÉ AGUSTÍ|30/09/2019|E69|ELÈCTRICA BAQUÉ INSTAL. I TREURE LÍNIES<br>- FESTA PAGÈS|101,64||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+||23/10/2019|JOAN BAQUÉ AGUSTÍ|30/09/2019|E70|ELÈCTRICA BAQUÉ CANVI FLUORESCENTS<br>- SALA BALL|148,47||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||23/10/2019|JOAN BAQUÉ AGUSTÍ|30/09/2019|E71|ELÈCTRICA BAQUÉ REPARAR LLUMS - LLAR<br>JUBILATS|83,93||BENESTAR I GENT GRAN|
+||23/10/2019|JOAN BAQUÉ AGUSTÍ|30/09/2019|E72|ELÈCTRICA BAQUÉ REPARAR INTERRUPTOR<br>SALA CICLING - CASA VILA|12,27||ALCALDIA|
+|EFECTIU|23/10/2019|INTERPARKING LLEIDATANA,<br>SA|23/10/2019|087907|FACT. SIMPL. PARQUING - FORMACIÓ<br>REPRES. ADMINISTRACIÓ|3,10||ALCALDIA|
+||23/10/2019|INSTITUT MUNICIPAL<br>SALVADOR SEGUÍ|22/10/2019|0143/19|IMO LLEIDA CURS FORMATIU RESOL.<br>CONFLICTES 30H|664,20||ALCALDIA|
+||23/10/2019|JORGE BARRI HERNÁNDEZ|23/10/2019|001181|CLAUS BARRI - 5/u COPIA CLAU SERRETA<br>B + 7/u COPIA CLAU SERRETA A -<br>OFICINES|22,61||ALCALDIA|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 10 -->
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+|CÀRREC EN COMPTE|23/10/2019|COL·LEGI D'ARQUITECTES DE<br>CATALUNYA|22/10/2019|3/UE/19000544|CURS ARQUITECTES MUNICIPALS PER A<br>PETITS MUNICIPIS - JAVI|224,00||ALCALDIA|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SPR901N0355684|ENDESA ENERGIA XXI, S.L.U LLUM LA CREU<br>AP-ROTONDA ESPAX 20-09 a 19-10-<br>2019|268,95||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|22/10/2019|PPR901N0144858|ENDESA ENERGIA, S.A.U.  LLUM Cn LA VIA,<br>551.ELL.PCO  18-08 a 19-10-19|906,27||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENDESA ENERGIA, SA<br>UNIPERS|22/10/2019|PPR901N0144881|ENDESA ENERGIA, S.A.U.  LLUM PAU<br>CASALS, ENLLUMENAT ROTONDA  21-08<br>a 20-10-19|850,63||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SPR901N0355415|ENDESA ENERGIA XXI, S.L.U LLUM SANT<br>LLORENÇ, S/N, AUX.E.G.B. 21-09 a 19-<br>10-2019|30,17||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SPR901N0355659|ENDESA ENERGIA XXI, S.L.U LLUM PD SANT<br>MIQUEL, EDI SNESCORXADOR, BJO 20-09<br>a 19-10-2019|9,63||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SNR901N0160180|ENDESA ENERGIA XXI, S.L.U LLUM PZ<br>AJUNTAMENT 1, ESGLESIA 21-09 a 19-<br>10-2019|43,15||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SNR901N0160510|ENDESA ENERGIA XXI, S.L.U LLUM PZ<br>AJUNTAMENT 3, CASA RECTORAL 21-09 a<br>19-10-2019|40,85||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 11 -->
+
+|**Càrrecs en**<br>**compte/Pendent**<br>**Aplicació**|**D.**<br>**Registre**<br>**entrada**|**PROVEÏDOR**|**DATA**<br>**FACTURA**|**NÚM. FACTURA**|**DESCRIPCIÓ**|**IMPORT**|**IRPF**|**REGIDORIA**|
+|---|---|---|---|---|---|---|---|---|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SNR901N0160632|ENDESA ENERGIA XXI, S.L.U LLUM SANT<br>SEBASTIA 6, ED. MAGATZEM 22-09 a 20-<br>10-2019|31,08||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SNR901N0160511|ENDESA ENERGIA XXI, S.L.U LLUM PENYA<br>BARÇA 21-09 a 19-10-2019|56,37||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+|CÀRREC EN COMPTE|23/10/2019|ENERGIA XXI, SLU|22/10/2019|SPR901N0355641|ENDESA ENERGIA XXI, S.L.U LLUM LLAR<br>INFANTS 21-09 a 19-10-2019|70,99||URBANISME,  ECONOMIA,<br>INFRAESTRUCTURES I<br>SERVEIS|
+||23/10/2019|LAURA SOLSONA PELEGRÍ|23/10/2019|16/19|MERCERÍA LAURA - 1 CINTA, 5 AGULLES, 1<br>PLANTA FICUS, 1 TRONC - FIRA COMERÇ|69,55||ESPORTS, SALUT I<br>RELACIONS<br>INSTITUCIONALS|
+||23/10/2019|FLORMON SERVEIS, SL|23/10/2019|04-000753/2019|OFITRÓPOLIS - CALENDARI PARED 2020 -<br>LLAR INFANTS|6,00||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+|CÀRREC EN COMPTE|24/10/2019|JIAGONGYOUXIANGONGSI|10/10/2019|405-8457512-5826709|PROJECTOR QKK, PROJECTOR MINI AMB<br>PANTALLA, PROJECTOR LUMEN|79,99||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+||24/10/2019|JORDI DAURA RAMÓN|10/06/2019|0014061|JORDI DAURA RAMÓN - PROCURADURIA -<br>JUDICI VERBAL, DESNONAMENT I<br>EXECUCIÓ|526,64|-65,29|<br>ALCALDIA|
+||24/10/2019|MIREIA POMAR I NATAL|10/09/2019|1     000033|NATAL COMUNICACIÓ - DISENY<br>PROGRAMA I QUADRÍPTIC FESTA MAJOR<br>2019 + IMPRESSIÓ QUADRÍPTICS I<br>PROGRAMES|1.155,55||ENSENYAMENT, CULTURA,<br>FESTES I JUVENTUT|
+
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 12 -->
+
+**SEGON.-** Donar conformitat al pagament de les obligacions carregades directament al compte corrent d’acord amb l’establert a les bases d’execució del pressupost. 
+
+**TERCER.-** Aprovar els pagaments de les factures que s’hagin de satisfer a través de transferència bancària, procedint-se, a l’efecte a la confecció de les corresponents propostes de pagament de les obligacions reconegudes i liquidades que han estat aprovades. 
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
+<!-- pàgina 13 -->
+
+Sense altres assumptes a tractar l’Alcalde aixeca la sessió a l’hora que consta a l’inici d’aquesta acta de la qual s’estén la present acta que com a Secretària en dono fe. 
+
+**L’ALCALDESSA                                              LA SECRETÀRIA** 
+
+47931327V EVA Firmado digitalmente por 47931327V EVA FORCAT (R: Sandra Marco Firmado digitalmente por FORCAT (R: P2526200G) Casals - DNI Sandra Marco Casals - DNI 43726877J (SIG) P2526200G) Fecha: 2020.02.17 13:11:30 +01'00' Fecha: 2020.02.17 13:11:45 43726877J (SIG) +01'00' 
+
+
+**DILIGENCIA:** 
+
+Acta aprovada la Junta de Govern local en sessió ordinària celebrada el dia 28 d’octubre de 2019. Soses, 28 d’octubre de 2019 La Secretaria Eva Forcat Escolà 
+
+Plaça de l’Ajuntament, 1 25181 SOSES ( Lleida) Tel. 973 79 78 06 Fax 973 79 78 09 Email: ajuntament@soses.ddl.net Internet: http//soses.ddl.net
+
