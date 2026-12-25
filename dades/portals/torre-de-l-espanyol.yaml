@@ -24,7 +24,24 @@ nodes:
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
 
-arengades: []
+arengades:
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torredelespanyol.cat/2016/05/03/sol%c2%b7licitud-dels-ajuts-per-a-transport-destudiants-del-municipi-que-cursin-estudis-fora-de-la-comarca/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torredelespanyol.cat/2016/06/03/ajuts-per-ladquiscio-de-material-i-transport-durant-el-curs-escolar-format-katjudo/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
 notes: >
   Generat automàticament simulant el rastreig del web municipal amb el crawler de

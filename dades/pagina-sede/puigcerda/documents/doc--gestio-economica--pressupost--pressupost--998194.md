@@ -1,0 +1,64 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--998194"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17141"
+titol: "Estat execució pressupostària Ajuntament de Puigcerdà 4t Trim 2018"
+url: "https://puigcerda.eadministracio.cat/preview-document/5b8d0848-826d-4378-8c2e-bf441ad4c9ac"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgc0Q8Q6cz08w43z1kGGJGa54sbEY-fothjL722XI5ILTnEFNzG_pnPZ3q5OyPp4QGxBcahb6P1Bdm4H3A-xDMxPBWimK6QLKE55AL_XSMclTadyRNbtjedfkmbY0oVRAR2sOiJZWnJbQwU5479MFC4.pdf"
+pagines: 1
+paraules: 627
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció29/03/2019_ 
+
+_14:43:01_ 
+
+_1_ 
+
+PRESSUPOST D´INGRESSOS 
+
+2018 
+
+# **AJUNTAMENT DE PUIGCERDÀ** 
+
+_Pàg._ 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES.|4.116.255,95||4.116.255,95|3.981.005,35|3.637.863,13|8.640,85|3.629.222,28|351.783,07|-135.250,60|
+|2|IMPOSTOS INDIRECTES.|115.000,00||115.000,00|124.809,12|124.884,34|423,92|124.460,42|348,70|9.809,12|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS.|3.834.611,96||3.834.611,96|3.864.429,85|3.002.297,52|26.979,29|2.975.318,23|889.111,62|29.817,89|
+|4|TRANSFERÈNCIA CORRENTS.|2.553.546,03|75.899,20|2.629.445,23|2.534.735,16|2.326.936,11|4.459,25|2.322.476,86|212.258,30|-94.710,07|
+|5|INGRESSOS PATRIMONIALS.|216.097,81||216.097,81|97.708,25|31.164,75||31.164,75|66.543,50|-118.389,56|
+|7|TRANSFERÈNCIES DE CAPITAL.|714.702,00|39.967,51|754.669,51|508.002,00|458.624,00||458.624,00|49.378,00|-246.667,51|
+|8|ACTIUS FINANCERS.||2.839.604,60|2.839.604,60||||||-2.839.604,60|
+|9|PASSIUS FINANCERS.|2.328.433,61||2.328.433,61|2.328.433,61|2.328.433,61||2.328.433,61|||
+||Suma total ingressos|13.878.647,36|2.955.471,31|16.834.118,67|13.439.123,34|11.910.203,46|40.503,31|11.869.700,15|1.569.423,19|-3.394.995,33|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2018 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL.|3.722.126,38|198.457,30|3.920.583,68|3.499.798,97|3.437.426,16||3.437.426,16|62.372,81|420.784,71|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS.|5.406.200,24|1.871.863,01|7.278.063,25|6.672.713,17|6.421.134,45|54.627,49|6.366.506,96|306.206,21|605.350,08|
+|3|DESPESES FINANCERES.|60.122,94|52,28|60.175,22|55.597,22|52.179,90|699,96|51.479,94|4.117,28|4.578,00|
+|4|TRANSFERÈNCIES CORRENTS.|593.843,94|72.440,71|666.284,65|545.411,30|298.228,82||298.228,82|247.182,48|120.873,35|
+|5|FONDO DE CONTINGENCIA Y OTROS<br>IMPREVISTOS|71.322,79|-71.322,79||||||||
+|6|INVERSIONS REALS.|2.336.474,61|881.847,57|3.218.322,18|840.419,07|463.987,22||463.987,22|376.431,85|2.377.903,11|
+|7|TRANSFERÈNCIES DE CAPITAL.|710.661,00|2.133,23|712.794,23|644.672,76|630.000,00||630.000,00|14.672,76|68.121,47|
+|9|PASSIUS FINANCERS.|977.895,46||977.895,46|964.777,95|883.687,24||883.687,24|81.090,71|13.117,51|
+||**Suma total despeses**|13.878.647,36|2.955.471,31|16.834.118,67|13.223.390,44|12.186.643,79|55.327,45|12.131.316,34|1.092.074,10|3.610.728,23|
+||**Diferència. . .**||||215.732,90|-276.440,33|-14.824,14|-261.616,19|477.349,09|215.732,90|
+
