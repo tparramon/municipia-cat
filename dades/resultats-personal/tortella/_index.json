@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 42,
-  "amb_text": 31,
+  "total": 43,
+  "amb_text": 32,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 10,
-  "pagines": 112,
+  "pagines": 139,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-d2ba08",
@@ -823,6 +823,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10266303"
+  },
+  {
+   "id": "RP-2020-455c3f",
+   "titol": "1 plaça de Peó de brigada — Bases específiques. Convocatòria (TA 0)",
+   "data": "2020-06-11",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1720010007_70762&idens=1720010007",
+   "pdf": "https://tauler.seu-e.cat/api/documents/9de692d8-fae2-4913-928b-0bc8505555d2/info?ens=1720010007",
+   "fitxer": "documents/RP-2020-455c3f.md",
+   "pagines": 27,
+   "paraules": 6678,
+   "sha256": "d2e0dd0e5a310b11",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/10266303"
   }
