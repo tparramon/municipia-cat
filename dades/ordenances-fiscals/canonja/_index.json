@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 55,
+  "pagines": 54,
   "publicacions": 39,
-  "publicacions_text": 38,
-  "amb_text": 38
+  "publicacions_text": 37,
+  "amb_text": 37
  },
  "exercicis": [
   2025,
@@ -1208,19 +1208,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Anunci de referència — OF núm. 12, preus públics (DOGC 9761)",
    "data": "2026-09-30",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055464&type=01&language=ca_ES",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055464&type=01&language=ca_ES",
-   "fitxer": "documents/OF-2026-5f5d0a.md",
-   "pagines": 1,
-   "paraules": 142,
-   "sha256": "a68a2e6764225bc5",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055464&type=01&language=ca_ES (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055464&type=01&language=ca_ES: The read operation timed out)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20409815",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"

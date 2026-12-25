@@ -1,0 +1,66 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--ef51c5"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08138"
+titol: "2020-02-13-1. ELARESUMENGI- RESUM ESTAT PER CAPITOLS DESPESES I INGRESSOS V2"
+url: "http://www.moia.cat/web/wp-content/uploads/2020/02/2020-02-13-1.-ELARESUMENGI-RESUM-ESTAT-PER-CAPITOLS-DESPESES-I-INGRESSOS-V2-1.pdf"
+data: "2020-02-13"
+pdf: "http://www.moia.cat/web/wp-content/uploads/2020/02/2020-02-13-1.-ELARESUMENGI-RESUM-ESTAT-PER-CAPITOLS-DESPESES-I-INGRESSOS-V2-1.pdf"
+pagines: 1
+paraules: 173
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Moià** 
+
+_Data obtenció_ 
+
+13/02/2020 
+
+2020 
+
+# EXERCICI ECONÒMIC DE 
+
+# **<u>RESUM</u>** 
+
+# (AVANTPROJECTE) ESTAT DE DESPESES 
+
+|CAPÍTOLS|DENOMINACIÓ|Import|
+|---|---|---|
+||**1. OPERACIONS NO FINANCERES**||
+||**1.1 OPERACIONES CORRIENTES**||
+|**1**|DESPESES DE PERSONAL|**2.574.110,39**|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS|**2.530.354,14**|
+|**3**|DESPESES FINANCERES|**83.033,39**|
+|**4**|TRANSFERÈNCIES CORRENTS|**303.159,52**|
+|**5**|FONS DE CONTINGÈNCIA I ALTRES IMPREVISTOS<br>**1.2 OPERACIONES DE CAPITAL**|**37.412,12**|
+|**6**|INVERSIONS REALS|**631.201,17**|
+|**7**|TRANSFERÈNCIES DE CAPITAL|**1.000,00**|
+||**2. OPERACIONS FINANCERES**||
+|**9**|PASSIUS FINANCERS|**462.618,24**|
+||TOTAL PRESSUPOST DESPESES|**6.622.888,97**|
+
+
+# **<u>RESUM</u>** 
+
+# (AVANTPROJECTE) 
+
+|ESTAT D´INGRESSOS|
+|---|
+
+
+|CAPÍTOLS|DENOMINACIÓ|Import|
+|---|---|---|
+||**1. OPERACIONS NO FINANCERES**||
+||**1.1 OPERACIONES CORRIENTES**||
+|**1**|IMPOSTOS DIRECTES|**3.615.500,00**|
+|**2**|IMPOSTOS INDIRECTES<br>|**36.000,00**|
+|**3**|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS<br>|**1.335.355,28**|
+|**4**|TRANSFERÈNCIES CORRENTS|**1.534.030,69**|
+|**5**|INGRESSOS PATRIMONIALS|**102.003,00**|
+||TOTAL PRESSUPOST D´INGRESSOS|**6.622.888,97**|
+
