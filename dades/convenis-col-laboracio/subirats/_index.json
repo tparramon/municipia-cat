@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 37,
-  "amb_text": 33,
+  "total": 38,
+  "amb_text": 34,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 228,
+  "pagines": 249,
   "ocr": 4,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-278f3d",
@@ -728,6 +728,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2018-24aad1",
+   "titol": "Conveni de cooperació interadministrativa per a la prestació conjunta del servei del taxi a la comarca de l'Alt Penedès.",
+   "data": "2018-01-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "fitxer": "documents/CVL-2018-24aad1.md",
+   "pagines": 21,
+   "paraules": 16125,
+   "sha256": "9906bb5c693d7832",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
    "motor": "3",
    "fitxa": null
   }
