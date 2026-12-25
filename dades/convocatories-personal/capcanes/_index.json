@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 37,
-  "amb_text": 34,
+  "total": 38,
+  "amb_text": 35,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 2,
-  "pagines": 240,
+  "pagines": 245,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-60f319",
@@ -728,6 +728,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6332861"
+  },
+  {
+   "id": "CP-2016-a260f4",
+   "titol": "1 plaça de Secretari interventor — Bases específiques. Convocatòria (BOPT 53)",
+   "data": "2016-03-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160317&anyp=2016&num=01960&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20160317&anyp=2016&num=01960&v=i",
+   "fitxer": "documents/CP-2016-a260f4.md",
+   "pagines": 5,
+   "paraules": 3815,
+   "sha256": "ff3e53ebe58870cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6332861"
   }
