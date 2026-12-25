@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/carme/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 90,
-  "amb_text": 86,
+  "total": 92,
+  "amb_text": 87,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 1371,
+  "pagines": 1383,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-4b1bf6",
@@ -1735,6 +1735,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2015-f1166b",
+   "titol": "Acta del Ple extraordinària del 13 de juny de 2015",
+   "data": "2015-06-13",
+   "url": "https://media.seu-e.cat/acteca/804840003/2015/01b66d3f-305e-4f87-abba-9804f3c5afe0/acta%20sessio%20extraordinaria%20constitucio%20ajuntament%20CARME.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/804840003/2015/01b66d3f-305e-4f87-abba-9804f3c5afe0/acta%20sessio%20extraordinaria%20constitucio%20ajuntament%20CARME.pdf",
+   "fitxer": "documents/AP-2015-f1166b.md",
+   "pagines": 7,
+   "paraules": 1690,
+   "sha256": "97b1d84074475968",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2011-ddd0ae",
+   "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+   "data": "2011-06-11",
+   "url": "https://media.seu-e.cat/acteca/804840003/2011/7bbd54c2-caae-43cc-83a9-a94562ae0de7/SKMBT_C35311062311050.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/804840003/2011/7bbd54c2-caae-43cc-83a9-a94562ae0de7/SKMBT_C35311062311050.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "99c9b3cfc6b15bbb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }

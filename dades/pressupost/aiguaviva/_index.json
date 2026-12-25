@@ -14,19 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/aiguaviva/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 231,
+  "total": 241,
   "amb_text": 38,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 193,
+  "errors": 203,
   "pagines": 46,
   "ocr": 0,
-  "pendents": 46
+  "pendents": 36
  },
- "pendents": 46,
+ "pendents": 36,
  "documents": [
   {
    "id": "PR-2026-1ed38b",
@@ -3582,6 +3582,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2009-ecb448",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació pressupostària — 4/09 (BOPG 181)",
+   "data": "2009-09-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090921/BOPG_20090921_171_172.pdf&012686e23d75025642be44792be0c4d5198f369c122e3c0d30d8589aced0d1ce",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090921/BOPG_20090921_171_172.pdf&012686e23d75025642be44792be0c4d5198f369c122e3c0d30d8589aced0d1ce (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090921/BOPG_20090921_171_172.pdf&012686e23",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2009-48de0c",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació pressupostària — 4/09 (BOPG 181)",
    "data": "2009-09-21",
@@ -3599,6 +3618,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/334477"
+  },
+  {
+   "id": "PR-2009-8806ce",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació pressupostària — 3/09 (BOPG 181)",
+   "data": "2009-09-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090921/BOPG_20090921_172_172.pdf&4ad1afc6249e65136b1199d93d51fa4cfac4b3fa89a55d190f39bf9d3daa39ef",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090921/BOPG_20090921_172_172.pdf&4ad1afc6249e65136b1199d93d51fa4cfac4b3fa89a55d190f39bf9d3daa39ef (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090921/BOPG_20090921_172_172.pdf&4ad1afc62",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2009-a9db0e",
@@ -3620,6 +3658,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/334477"
   },
   {
+   "id": "PR-2009-11fb1d",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 3/09 (BOPG 158)",
+   "data": "2009-08-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090818/BOPG_20090818_014_014.pdf&d55a7608da7b8661cae892b55eb4a06f90fe0460c3226b177384fbc5f4dfd545",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090818/BOPG_20090818_014_014.pdf&d55a7608da7b8661cae892b55eb4a06f90fe0460c3226b177384fbc5f4dfd545 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090818/BOPG_20090818_014_014.pdf&d55a7608d",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2009-a1a788",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 3/09 (BOPG 158)",
    "data": "2009-08-18",
@@ -3639,6 +3696,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/334477"
   },
   {
+   "id": "PR-2009-790dce",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPG 135)",
+   "data": "2009-07-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090716/BOPG_20090716_021_022.pdf&1bd12ab7a425ea281797efe94435b19c50dfba6bf3c659ee21810364a3e5fc40",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090716/BOPG_20090716_021_022.pdf&1bd12ab7a425ea281797efe94435b19c50dfba6bf3c659ee21810364a3e5fc40 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090716/BOPG_20090716_021_022.pdf&1bd12ab7a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2009-6bc352",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPG 135)",
    "data": "2009-07-16",
@@ -3656,6 +3732,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/334477"
+  },
+  {
+   "id": "PR-2009-144991",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPG 113)",
+   "data": "2009-06-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/06/20090615/BOPG_20090615_017_017.pdf&358309a2c1a940c30c7c5cfff520795ec570113de6b4ad95851fdd324270575a",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/06/20090615/BOPG_20090615_017_017.pdf&358309a2c1a940c30c7c5cfff520795ec570113de6b4ad95851fdd324270575a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/06/20090615/BOPG_20090615_017_017.pdf&358309a2c",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2009-59a6d9",
@@ -3696,6 +3791,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300015"
   },
   {
+   "id": "PR-2009-4bddc6",
+   "titol": "Pressupost i plantilla per a l'any 2008",
+   "data": "2009-06-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/06/20090615/BOPG_20090615_017_018.pdf&0d8e8862f1bf3f6a000d7f03c91d0f1378ca930c1e6b4dcf8d9f74946d9aa628",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/06/20090615/BOPG_20090615_017_018.pdf&0d8e8862f1bf3f6a000d7f03c91d0f1378ca930c1e6b4dcf8d9f74946d9aa628 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/06/20090615/BOPG_20090615_017_018.pdf&0d8e8862f",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2008-c7c45a",
    "titol": "Pressupost i plantilla per a l'any 2008 — Correcció d'errades (BOPG 199)",
    "data": "2008-10-15",
@@ -3713,6 +3827,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/300015"
+  },
+  {
+   "id": "PR-2008-ef6b5e",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Correcció d'errades (BOPG 199)",
+   "data": "2008-10-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/10/20081015/BOPG_20081015_016_016.pdf&c378e298e100c29845cad9a911475ccdfea6e50ade07b6ee39983cf6150bf345",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/10/20081015/BOPG_20081015_016_016.pdf&c378e298e100c29845cad9a911475ccdfea6e50ade07b6ee39983cf6150bf345 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/10/20081015/BOPG_20081015_016_016.pdf&c378e298e",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2008-a2f2fb",
@@ -3734,6 +3867,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300015"
   },
   {
+   "id": "PR-2008-0047aa",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva de modificació de crèdit — 2/08 (BOPG 183)",
+   "data": "2008-09-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080923/BOPG_20080923_019_019.pdf&afbc90604b6c6c1c20cda14625f8f552de9989be1cde86221745b7607fb719f8",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080923/BOPG_20080923_019_019.pdf&afbc90604b6c6c1c20cda14625f8f552de9989be1cde86221745b7607fb719f8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080923/BOPG_20080923_019_019.pdf&afbc90604",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2008-3203a7",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de modificació de crèdit — 2/08 (BOPG 155)",
    "data": "2008-08-12",
@@ -3753,6 +3905,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300015"
   },
   {
+   "id": "PR-2008-9805d7",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de modificació de crèdit — 2/08 (BOPG 155)",
+   "data": "2008-08-12",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080812/BOPG_20080812_019_019.pdf&2eb310499219dd386dbe2bf879b48b4eb02bea06fddc01876ef160f836f0fc90",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080812/BOPG_20080812_019_019.pdf&2eb310499219dd386dbe2bf879b48b4eb02bea06fddc01876ef160f836f0fc90 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/08/20080812/BOPG_20080812_019_019.pdf&2eb310499",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2008-066b29",
    "titol": "Pressupost i plantilla per a l'any 2007",
    "data": "2008-07-07",
@@ -3770,6 +3941,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/253212"
+  },
+  {
+   "id": "PR-2008-0bc842",
+   "titol": "Pressupost i plantilla per a l'any 2007",
+   "data": "2008-07-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/07/20080707/BOPG_20080707_122_122.pdf&f5afcf33a73693c8993ebe155e32fb57113862370021f42d6b4890e218bed37f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/07/20080707/BOPG_20080707_122_122.pdf&f5afcf33a73693c8993ebe155e32fb57113862370021f42d6b4890e218bed37f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/07/20080707/BOPG_20080707_122_122.pdf&f5afcf33a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2008-b2deac",

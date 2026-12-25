@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/lesvallsdevalira/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 37,
-  "amb_text": 30,
+  "total": 39,
+  "amb_text": 32,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 7,
-  "pagines": 91,
+  "pagines": 99,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-ced378",
@@ -728,6 +728,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6300819"
+  },
+  {
+   "id": "CP-2016-2a8f63",
+   "titol": "1 plaça d'Auxiliar administratiu — Correcció d'errades — Anunci 16/02/2016 (BOPL 32)",
+   "data": "2016-02-17",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_32_1256",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_32_1256",
+   "fitxer": "documents/CP-2016-2a8f63.md",
+   "pagines": 1,
+   "paraules": 130,
+   "sha256": "6fe272cf83121b91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6300819"
+  },
+  {
+   "id": "CP-2016-9550c6",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPL 31)",
+   "data": "2016-02-16",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_31_1211",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_31_1211",
+   "fitxer": "documents/CP-2016-9550c6.md",
+   "pagines": 7,
+   "paraules": 2906,
+   "sha256": "f6dc7c38dee5e213",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6300819"
   }
