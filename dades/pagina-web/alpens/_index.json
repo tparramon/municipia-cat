@@ -165,21 +165,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 23,
+  "total": 85,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 23,
-  "documents_text": 23,
+  "documents": 85,
+  "documents_text": 84,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 163970,
+  "paraules": 653627,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 280
+  "pagines_pdf": 1248
  },
  "documents": [
   {
@@ -1064,8 +1064,1809 @@
     "contingut": "base",
     "detall": "OF General"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88a074",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "6.- Anunci aprovació definitiva",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/ANUNCI_APROVACIO_DEFINITIVA_MODIFICACIO_ORDENANCES_FISCALS_2024_21122023.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/ANUNCI_APROVACIO_DEFINITIVA_MODIFICACIO_ORDENANCES_FISCALS_2024_21122023.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2024.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 42397,
+   "pagines": 76,
+   "extraccio": "text-natiu",
+   "sha256": "cae619ce464e76e9eec380336d91d7eedb20705a3e1648bb6f7b2d52ecccb5a9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88a074.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "6.- Anunci aprovació definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33368d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "7.- Anunci aprovació definitiva BOPB",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/ANUNCI_BOP_APROVACIO_DEFINITIVA_ORDENANCES_FISCALS_2024_27122023.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/ANUNCI_BOP_APROVACIO_DEFINITIVA_ORDENANCES_FISCALS_2024_27122023.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2024.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 45850,
+   "pagines": 76,
+   "extraccio": "text-natiu",
+   "sha256": "4ad3c7c3c813e221a52227692cd39faf1474a0cfb68a8305d2cb40cd9d2f76e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33368d.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "7.- Anunci aprovació definitiva BOPB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--defdab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "02_Anunci_informacio_publica",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/02_Anunci_informacio_publica.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/02_Anunci_informacio_publica.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 508,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dbc8e3effb006ce3f363359da6bb1d8beff3390d575f02e6206d73ada5da27f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--defdab.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28a"
+     ],
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "detall": "02_Anunci_informacio_publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90bee5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "03_BOP_Anunci_informacio_publica_OOFF_2027",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/03_BOP_Anunci_informacio_publica_OOFF_2027.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/03_BOP_Anunci_informacio_publica_OOFF_2027.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 619,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3f26514ca668825254444db89b97cdc5f3c9366ce6b3f59b16b7717a5e45faa5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90bee5.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28a"
+     ],
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "03_BOP_Anunci_informacio_publica_OOFF_2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f30f51",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "06_Certificat_no_al·legacions",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/06_Certificat_no_al.legacions.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/06_Certificat_no_al.legacions.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 286,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ef5c0cc2424596d34b01047942770913d1e346e77c0f44f27e4f562b6bfbbcc0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f30f51.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "06_Certificat_no_al·legacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95169c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "07_Elevació_definitiva",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/07_Elevacio_definitiva.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/07_Elevacio_definitiva.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 458,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7e671cf0400947be26f1d4fd2a72d4b14f68859e8cace88a768d9b6c4c8fa1f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95169c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28a"
+     ],
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "07_Elevació_definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--396d20",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "01_Certificat_aprovacio_provisional",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/01_Certificat_aprovacio_provisional.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/01_Certificat_aprovacio_provisional.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 37981,
+   "pagines": 68,
+   "extraccio": "text-natiu",
+   "sha256": "d3c88c7b9ac271deba41e468fa0769716edbc115384fb601aa167ed1f129a03d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--396d20.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28",
+      "28a"
+     ],
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "fase": "inicial",
+    "detall": "01_Certificat_aprovacio_provisional"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--125329",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "09_BOP_Anunci_aprovacio_definitiva",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/09_BOP_Anunci_aprovacio_definitiva.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/09_BOP_Anunci_aprovacio_definitiva.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 40022,
+   "pagines": 67,
+   "extraccio": "text-natiu",
+   "sha256": "587655e63e597fc1d4850333cb84e7c9ff0788b7f311cd6535d95fa490037114",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (67 pàgines). S'ha transcrit el que fa referència a Alpens (pàg. 1–67); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--125329.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "09_BOP_Anunci_aprovacio_definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1bca1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "08_Anunci_aprovacio_definitiva",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/08_Anunci_aprovacio_definitiva.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/08_Anunci_aprovacio_definitiva.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 36244,
+   "pagines": 67,
+   "extraccio": "text-natiu",
+   "sha256": "bc267539c2532cac13a27dd553cbad546d497286ecb265673347f7846dcbebc2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1bca1.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "28",
+      "28a"
+     ],
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "08_Anunci_aprovacio_definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d56aad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "OF_1_impost_bens_immobles_2027",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_1_impost_bens_immobles_2027.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_1_impost_bens_immobles_2027.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6289,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "9bda0ff1fb5e65aa3b862917458aa01b19b80e7f4537851e4ae8d30fac0656fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d56aad.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "OF_1_impost_bens_immobles_2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af12ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "OF_3_impost_vehicles_traccio_mecanica_2027",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_3_impost_vehicles_traccio_mecanica_2027.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_3_impost_vehicles_traccio_mecanica_2027.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3332,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "1852c7a89621e455951a3005ed524eba67d44c180f72c3f34770518000eb132b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af12ce.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "OF_3_impost_vehicles_traccio_mecanica_2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa3e63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "OF_26_taxa_serveis_cementiris_2027",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_26_taxa_serveis_cementiris_2027_AD.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_26_taxa_serveis_cementiris_2027_AD.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1039,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ad7ccce9558e80266709984f0c32d68e16dc314947c1e0450d568fe8b99c3049",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa3e63.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "OF_26_taxa_serveis_cementiris_2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60b61c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "OF_28a_taxa_gestio_residus_municipals_2027",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_28a_taxa_gestio_residus_municipals_2027_AD.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/OF_28a_taxa_gestio_residus_municipals_2027_AD.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3286,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "df293c14a0671d350113c5f23ccff775590d6b745cb44c7281252d0ea3371dcc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60b61c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28",
+      "28a"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "OF_28a_taxa_gestio_residus_municipals_2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4e4462",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "01_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/01_PEU_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/01_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9889,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "260cdcd8830df9280a33b9fb26bb5eef814956c5f180b5728684dbdeb7c17f90",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4e4462.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--eeedc4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "02_CERT_PLE_AI_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/02_CERT_PLE_AI_PEU_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/02_CERT_PLE_AI_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 757,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "19a8c304a71a8bb45517d2eb54baa176e3a2b31898be81be532b10729c842f23",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--eeedc4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--2d3393",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "03_ANUNCI_AI_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/03_ANUNCI_AI_PEU_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/03_ANUNCI_AI_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 285,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "89249029239b3dcc843b347955cabcdf56358a8982ef604959998569a71bd4c4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--2d3393.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c82665",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "04_BOP_ANUNCI_AI_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/04_BOP_ANUNCI_AI_PEU_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/04_BOP_ANUNCI_AI_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 294,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "712b7e6a9d6d88f910475e24f359c625f44159b70f4c287edd38366ff084abbb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c82665.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--963057",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "05_9NOU_ANUNCI_AI_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/05_9NOU_ANUNCI_AI_PEU_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/05_9NOU_ANUNCI_AI_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1255,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "edb79f8ace3aeed6ece70c41db461e5f9354b2f66c0316cc049a5be2961ff392",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--963057.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--5e8317",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "06_PEU_LA_TORRE_APROVACIO_PROVISIONAL",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/06_PEU_LA_TORRE_APROVACIO_PROVISIONAL.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/06_PEU_LA_TORRE_APROVACIO_PROVISIONAL.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10392,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "9c5ec41cf3c2cbdc7f07ef4fd5da718e811694a9180bdbf3afcc782e2a524418",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--5e8317.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4d8793",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "07_CERT_PLE_APROVACIO_PROVISIONAL_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/07_CERT_PLE_APROVACIO_PROVISIONAL_PEU_LA_TORRE.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/07_CERT_PLE_APROVACIO_PROVISIONAL_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1517,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "cf085ac731b575a6c722d767bfb7909569600ead32df32b5c6798ef6d222d9aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4d8793.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--1589c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "08_ANUNCI_AP_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/08_ANUNCI_AP_PEU_LA_TORRE.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/08_ANUNCI_AP_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 248,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f47693d0aeb4e589a37dc0678f7488e391584fde77e78a795045d654eda43f4a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--1589c8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--5bc911",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "09_BOP_ANUNCI_AP_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/09_BOP_ANUNCI_AP_PEU_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/09_BOP_ANUNCI_AP_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ebcde7d3decd37b023b8bc85bba099053488a316a77fc76d847814454e23dd0f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--5bc911.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4a8d01",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "10_EL 9 NOU_ANUNCI_AP_PEU_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/10_EL_9_NOU_ANUNCI_AP_PEU_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/PEU_LA_TORRE/10_EL_9_NOU_ANUNCI_AP_PEU_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/2303-pla-especial-urbanistic-la-torre-dalpens.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1318,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8afc8108f5c5247c07cdd9e0bf02dd45e13c921c3611d8f80b61fa8f8ae3687a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4a8d01.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59827a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "Ordenanca_general_gestio_inspeccio_recaptacio_2027",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/Ordenanca_general_gestio_inspeccio_recaptacio_2027.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2027/Ordenanca_general_gestio_inspeccio_recaptacio_2027.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18021,
+   "pagines": 36,
+   "extraccio": "text-natiu",
+   "sha256": "fe26f5cd14bbdff6bee9f9c740172bf89618870fc9f480fd01b0f581eb33f0d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59827a.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2027,
+    "detall": "Ordenanca_general_gestio_inspeccio_recaptacio_2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91bcbd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "02_ANUNCI_AI_OOFF_2026",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/02_ANUNCI_AI_OOFF_2026.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/02_ANUNCI_AI_OOFF_2026.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 469,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "57005342bf8faabd8abfb29cd74cefb1e3c6f4303d0ff88dd787179718648cff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91bcbd.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "02_ANUNCI_AI_OOFF_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b11b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "01_CERT_PLE_AI_OOFF_2026",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/01_CERT_PLE_AI_OOFF_2026.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/01_CERT_PLE_AI_OOFF_2026.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 25503,
+   "pagines": 46,
+   "extraccio": "text-natiu",
+   "sha256": "6774f551b01b8f6c6dc3badf270fceb4d5149592bc8a8d8c4dd3b7cd149d5fdd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b11b4.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "01_CERT_PLE_AI_OOFF_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23bfdf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "03_ORDENANÇA_GENERAL_ALPENS_2026",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/03_ORDENANcA_GENERAL_ALPENS_2026.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/03_ORDENANcA_GENERAL_ALPENS_2026.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18055,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "ce924d53309d93e76f3cf0e731851eff207c33814329e7268ac9bee66497bf9a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23bfdf.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2026,
+    "detall": "03_ORDENANÇA_GENERAL_ALPENS_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--667135",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "05_ANUNCI_BOP_AI_OOFF_2026",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/05_ANUNCI_BOP_AI_OOFF_2026.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/05_ANUNCI_BOP_AI_OOFF_2026.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 531,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e8b2cbcc9cf073c1bb81475de6a4451df29f348facae396af5d3ebd0f7caa1c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--667135.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "05_ANUNCI_BOP_AI_OOFF_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1aaa53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "06_CERT_NO_AL·LEGACIONS",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/06_CERT_NO_AL.LEGACIONS.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/06_CERT_NO_AL.LEGACIONS.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 288,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "688c3c57e71072a888fa22edc85d7564a1a4d53d00754269696e23e3c6442e79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1aaa53.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "06_CERT_NO_AL·LEGACIONS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f21fea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "07_ELEVACIO_ACORD_DEFINITIU",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/07_ELEVACIO_ACORD_DEFINITIU.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/07_ELEVACIO_ACORD_DEFINITIU.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 421,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8e283df72fb841c6dab92c539f610c4234adac3b4bd916b9247b870828a4f87b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f21fea.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "07_ELEVACIO_ACORD_DEFINITIU"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1eb78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "04_OF_28_TAXAR_RESIDUS_MUNICIPALS_2026",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/04_OF_28_TAXAR_RESIDUS_MUNICIPALS_2026.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/04_OF_28_TAXAR_RESIDUS_MUNICIPALS_2026.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3131,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "4d59e720c9a3404cf1a3bfec0f38e38153b18957cd5e32624f505aa2e550533c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1eb78.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "04_OF_28_TAXAR_RESIDUS_MUNICIPALS_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5b7db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "09_BOP_ANUNCI_AD_OOFF_2026",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/09_BOP_ANUNCI_AD_OOFF_2026.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/09_BOP_ANUNCI_AD_OOFF_2026.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 27161,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "d9cdc681fcbfa3ad5806f73d28ae2e526a778e0ab5e954cc6c2455665ce1cf5e",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (45 pàgines). S'ha transcrit el que fa referència a Alpens (pàg. 1–45); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5b7db.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2026,
+    "detall": "09_BOP_ANUNCI_AD_OOFF_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d06bc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "10_OF_28_TAXA RESIDUS MUNICIPALS",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/OF_28_Taxa_residus_municipals_2026_ad.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/OF_28_Taxa_residus_municipals_2026_ad.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3136,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "a9ce4b46b81903c1a08d218a52504e5581162fd88379c2e8ae7d857811f4aa99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d06bc.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "detall": "10_OF_28_TAXA RESIDUS MUNICIPALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efc672",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "08_ANUNCI_AD_OOFF_2026",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/08_ANUNCI_AD_OOFF_2026.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2026/08_ANUNCI_AD_OOFF_2026.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24163,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "5911f7a3ff6944da57608c9d4ba03f15c24523a0e220035094c4fcc302b7546f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efc672.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "08_ANUNCI_AD_OOFF_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4df37e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "02_CERT_PLE_AI_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/02_CERT_PLE_AI_MP_NNSS_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/02_CERT_PLE_AI_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 999,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "413b7c0db8ae505b573c731497c207a8f3c8f3ec50ec943df95cbb7d7e7eb860",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4df37e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3d0f96",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "03_ANUNCI_AI_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/03_ANUNCI_AI_MP_NNSS_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/03_ANUNCI_AI_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 358,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "502d0f5c21442cd251ad2a0552cfffcf9a26c22276686139c56360cfe1eead5f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3d0f96.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--83011e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "04_BOP_ANUNCI_AI_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/04_BOP_ANUNCI_AI_MP_NNSS_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/04_BOP_ANUNCI_AI_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 376,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dc530cb1a74852ed68a844ee057d7c786cf0d032963c609d689c12a04acb44cb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--83011e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--8a0a61",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "05_9NOU_ANUNCI_AI_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/05_9NOU_ANUNCI_AI_MP_NNSS_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/05_9NOU_ANUNCI_AI_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--963057",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1255,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "edb79f8ace3aeed6ece70c41db461e5f9354b2f66c0316cc049a5be2961ff392",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--963057)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--89b456",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "01_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/01_MP_NNSS_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/01_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8849,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "01ba0e93115216d170ac858f7e47e0201120bb9a89e475d072799916ed3d01dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--89b456.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--1ac966",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "07_CERT_PLE_APROVACIO_PROVISIONAL_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/07_CERT_PLE_APROVACIO_PROVISIONAL_MP_NNSS_LA_TORRE.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/07_CERT_PLE_APROVACIO_PROVISIONAL_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1565,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "056917903548ea8db65f3ac33028ea8ef641cf38e2389b98e528d44128c279b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--1ac966.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f052bd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "08_ANUNCI_AP_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/08_ANUNCI_AP_MP_NNSS_LA_TORRE.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/08_ANUNCI_AP_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 294,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9fb12589d0526edacea33aec29bdff6ced9516aa9459db9ca8e4ad7fd37a9795",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f052bd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--54ff69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "09_BOP_ANUNCI_AP_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/09_BOP_ANUNCI_AP_MP_NNSS_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/09_BOP_ANUNCI_AP_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 332,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "83020af7225fc4f9b24ef223a6f3d52411e0b18de5d4331a918ed60f335ab65c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--54ff69.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0a06f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "10_EL 9 NOU_ANUNCI_AP_MP_NNSS_LA_TORRE",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/10_EL_9_NOU_ANUNCI_AP_MP_NNSS_LA_TORRE.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/MP_NNSS_LA_TORRE/10_EL_9_NOU_ANUNCI_AP_MP_NNSS_LA_TORRE.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1110,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e5fb1d4a7299f7684f5ea5107a17724acf6205aacf248bb41e8b0445ef1fa09f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0a06f3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88844d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "01_Certificat_aprovacio_provisional",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/01_Certificat_aprovacio_provisional.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/01_Certificat_aprovacio_provisional.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1250,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2c365c448a96b925a954a3b12d2341e56515ea1dffd65d780d6224aad61037d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88844d.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "fase": "inicial",
+    "detall": "01_Certificat_aprovacio_provisional"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9915bb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "02_Anunci_informacio_publica",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/02_Anunci_informacio_publica.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/02_Anunci_informacio_publica.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 465,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "da6413e7677fee81152434637e25528cad3a069639896cb6986b9d10eaf4cee1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9915bb.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "02_Anunci_informacio_publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1303f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "03_of_general_2025_Alpens",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/03_of_general_2025_Alpens.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/03_of_general_2025_Alpens.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17902,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "4719f8da795fb693d3f3e1ce027953c60bd68ea68e977bda94812a2f8c4b06c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1303f.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2025,
+    "detall": "03_of_general_2025_Alpens"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b2255",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "04_of_1_impost_sobre_bens_immobles_2025_Alpens",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/04_of_1_impost_sobre_bens_immobles_2025_Alpens.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/04_of_1_impost_sobre_bens_immobles_2025_Alpens.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6672,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "37f3879687a6e1c0a805c7d4e9c42d2e1232884a41daacfb2468a4c052faac80",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b2255.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "04_of_1_impost_sobre_bens_immobles_2025_Alpens"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d96bbf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "05_BOP_Anunci_informacio_publica",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/05_BOP_Anunci_informacio_publica.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/05_BOP_Anunci_informacio_publica.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 573,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d41aa4044979862287b5ef9dccbdeae7da5ce36320af6c85126ea441ac38710d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d96bbf.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "05_BOP_Anunci_informacio_publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--407cc1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "06_Certificat_no_al·legacions",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/06_Certificat_no_al.legacions.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/06_Certificat_no_al.legacions.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 285,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dff62c9f2b9775d5448e1c1f71948a60c5ee516f8c0a60f0759ce0d3b8f16a2d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--407cc1.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "06_Certificat_no_al·legacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5586d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "07_Elevació_definitiva",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/07_Elevacio_definitiva.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/07_Elevacio_definitiva.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 412,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f4588c687e4fb5f2b7c9b6ebc0a7240c44946b1774daa8ce61fea07d03f3f0b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5586d7.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "07_Elevació_definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--705da9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "06_MP_NNSS_LA_TORRE_APROVACIO_PROVISIONAL",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/06_MP_NNSS_LA_TORRE_APROVACIO_PROVISIONAL.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/normativa_urbanistica/06_MP_NNSS_LA_TORRE_APROVACIO_PROVISIONAL.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-puntual-normes-subsidiaries-planejament-sector-la-torre.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9238,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "188e1ae041a8094c7c4e09c7e54e95df2b1da6d8073761973a50ff82155d0164",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--705da9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6d038",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "08_Anunci_aprovacio_definitiva",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/08_Anunci_aprovacio_definitiva.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/08_Anunci_aprovacio_definitiva.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 28942,
+   "pagines": 52,
+   "extraccio": "text-natiu",
+   "sha256": "c2c131244a7c4f3f1cee27a5c8dd790f19b2308b88959fc638bdcd029d791240",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6d038.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "08_Anunci_aprovacio_definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa8038",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "01_OF_41_Ordenanca_reguladora_PPNT_2025_Aigua_Alpens",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/01_OF_41_Ordenanca_reguladora_PPNT_2025_Aigua_Alpens.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/01_OF_41_Ordenanca_reguladora_PPNT_2025_Aigua_Alpens.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1202,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "92bc9caa18b65b094d81061c189c91042be86a6064a7e25aac25bd6cb7f3fcad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa8038.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--619320",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08004",
+   "titol": "09_BOP_Anunci_definitiu_OOFF_2025",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/09_BOP_Anunci_definitiu_OOFF_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2025/MODIF_OF_2025/09_BOP_Anunci_definitiu_OOFF_2025.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/modificacio-ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 30128,
+   "pagines": 52,
+   "extraccio": "text-natiu",
+   "sha256": "3cb6f4598ae12a23e4e0b7e534f62e698b570830e615ac61c39b34b5976ff757",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--619320.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "09_BOP_Anunci_definitiu_OOFF_2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3d8ddc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "03_Anunci_AI_O_PPNT Aigua",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/03_ANUNCI_AI_O_PPNT_AIGUA.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/03_ANUNCI_AI_O_PPNT_AIGUA.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 360,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d30a52ed11018e2025c2be30a89894888adc37e90a02fe527cfc061b7d7f05a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3d8ddc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c3c06d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "04_BOP-ANUNCI_AI_O_PPNT AIGUA",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/04_BOP-ANUNCI_AI_O_PPNT_AIGUA.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/04_BOP-ANUNCI_AI_O_PPNT_AIGUA.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 423,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "afed2eeb46d784ad464de416c39f1b5a9e307dc329a98086ce7c63d11f3ef1a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c3c06d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--bab1aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "05_DOGC-ANUNCI_AI_O_PPNT AIGUA",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/05_DOGC-ANUNCI_AI_O_PPNT_AIGUA.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/05_DOGC-ANUNCI_AI_O_PPNT_AIGUA.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 298,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ee3bbaa9fb9528a8684605f0f8918252e708b53f59c68ccdb0ac7d46b549f329",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--bab1aa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f33477",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "06_CERT NO AL·LEGACIONS I APROV DEF",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/07_CERT_EP_I_APROVACIO_DEF.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/07_CERT_EP_I_APROVACIO_DEF.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 324,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a78d8665e414fb7bdef46d3ee9b77d1a006b8d1a4764a514ba683990b4383f44",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f33477.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aed53e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "02_Certificat_Ple_AI_PPNT_Aigua",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/2024/02_CERT_PLE_AI_PPNT_AIGUA.pdf",
+   "data": "2024",
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/2024/02_CERT_PLE_AI_PPNT_AIGUA.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2192,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b3d9a5919f39303d1f9fb0b05b08556962856e73eb77e32bb59829f367856937",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aed53e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--13207c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "08_ANUNCI DOGC APROV DEF",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/10_DOGC_ANUNCI_AD_O_PPNT_AIGUA.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/10_DOGC_ANUNCI_AD_O_PPNT_AIGUA.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 206,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "53a1156b18c766757ed21e9cfd72a8a7274a9318b881cd60a2408f4ca5f8cdee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--13207c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2ab89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08004",
+   "titol": "1.- Reglament",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/Altres/REGLAMENT_SAM_20220721.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/Altres/REGLAMENT_SAM_20220721.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/reglaments/servei-darxiu-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6355,
+   "pagines": 20,
+   "extraccio": "ocr",
+   "sha256": "aa22e43e836488a36dfff5f78708951b22dbbe2c069260d59df6186006623b6e",
+   "format": "pdf",
+   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2ab89.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b8d9fc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "08004",
+   "titol": "07_ANUNCI BOPB APROV DEFINITIVA",
+   "url": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/09_BOP_ANUNCI_AD_O_PPNT_AIGUA.pdf",
+   "data": null,
+   "pdf": "https://www.alpens.cat/media/repository/documents_oficials/mod_OF_2024/09_BOP_ANUNCI_AD_O_PPNT_AIGUA.pdf",
+   "dins_de": "https://www.alpens.cat/ajuntament/normativa/urbanisme/ordenanca-numero-41-reguladora-de-la-prestacio-patrimonial-de-caracter-public-no-tributari-relativa-al-servei-municipal-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1887,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "09f57d9013775b8d59d717818ca548d2d031c12122db2290a2da95c07cf4a873",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b8d9fc.md"
   }
  ],
- "pendents": 261,
+ "pendents": 199,
  "en_curs": true
 }
