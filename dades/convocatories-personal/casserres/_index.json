@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 77,
-  "amb_text": 59,
+  "total": 78,
+  "amb_text": 60,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 18,
-  "pagines": 267,
+  "pagines": 274,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-7f87bf",
@@ -1490,6 +1490,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2016-3f73de",
+   "titol": "2 places de Tècnic d'educació infantil",
+   "data": "2016-06-06",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009032.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009032.pdf&1",
+   "fitxer": "documents/CP-2016-3f73de.md",
+   "pagines": 7,
+   "paraules": 3638,
+   "sha256": "a9eb8ba9356fcd2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6422166"
   }
  ]
 }
