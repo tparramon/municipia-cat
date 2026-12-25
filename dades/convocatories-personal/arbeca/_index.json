@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 20,
-  "amb_text": 20,
+  "total": 22,
+  "amb_text": 22,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 197,
+  "pagines": 202,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2023-dafddc",
@@ -407,6 +407,44 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13668736"
+  },
+  {
+   "id": "CP-2022-111ce1",
+   "titol": "1 plaça d'Oficial 1a Coordinador de Brigada — Oferta pública (BOPL 104)",
+   "data": "2022-05-31",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_104_4494",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_104_4494",
+   "fitxer": "documents/CP-2022-111ce1.md",
+   "pagines": 2,
+   "paraules": 666,
+   "sha256": "3645caffe2346553",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13668736"
+  },
+  {
+   "id": "CP-2021-bdcc11",
+   "titol": "1 plaça de Personal per al departament de manteniment i serveis municipals, Programa de Garantia Juvenil",
+   "data": "2021-08-26",
+   "url": "http://www.arbeca.cat/ca/administracio/ajuntamentarbeca/noticies/111297/oferta-de-feina/460.html",
+   "pdf": "http://www.arbeca.cat/ca/administracio/ajuntamentarbeca/noticies/111297/oferta-de-feina/460.pdf",
+   "fitxer": "documents/CP-2021-bdcc11.md",
+   "pagines": 3,
+   "paraules": 261,
+   "sha256": "482197fcefd03afc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12183893"
   }
  ]
 }

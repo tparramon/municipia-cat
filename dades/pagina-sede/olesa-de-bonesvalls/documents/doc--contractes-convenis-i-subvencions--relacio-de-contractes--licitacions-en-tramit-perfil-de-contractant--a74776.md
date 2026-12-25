@@ -1,0 +1,111 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--a74776"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+municipi: "08146"
+titol: "CERTIFICAT ADJUDICACIÓ CONTRACTE MENOR OBRES ASFALTAT CARRERS"
+url: "https://olesadebonesvalls.eadministracio.cat/preview-document/5990db40-6513-47fa-a8bd-b70e8958e697"
+pdf: "https://olesadebonesvalls.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr6xcykp0IN_8rR_XGJkbc-N_GZgWr7Taa2bcVDiT8n55K_sPYRhtaXGj3jPeAWt82xBcahb6P1Bdm4H3A-xDMxzMQ6A3jtojbjalKHtUwJU5L6KIIaM1or4_lbn9wMOKS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 4
+paraules: 1473
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament d' Olesa de Bonesvalls** 
+
+BENJAMÍN VÁZQUEZ CERDÁ,  Secretari interventor  del M.I. Ajuntament d’Olesa de Bonesvalls, Alt Penedès, Barcelona. 
+
+## CERTIFICO: 
+
+Que, la Junta de Govern Local , en sessió ordinària celebrada el dia **16 de juny de 2022,** va adoptar, entre d’altres, el següent acord: 
+
+**<u>18.- Expedient 443/2021. ADJUDICACIÓ CONTRACTE MENOR OBRES DE REASFALTAT DE DIVERSOS CARRERS.</u>** 
+
+## **ANTECEDENTS** 
+
+Durant el mes de setembre de 2021, a petició del Sr. Carlos Vico Sánchez, regidor d’urbanisme, l’arquitecta tècnica assessora realitza inspecció ocular de diversos carrers municipals per tal de detectar els punts que presenten problemes en la continuïtat de l’asfalt de la calçada. 
+
+En data 22 d’octubre de 2021, amb registre d’entrada núm. 2021-E-RG-1920, CONSTRUCCIONS I EXPLANACIONS GRAS, S.A  presenta pressupost per la reparació de l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra, per quantia de 33.288,41€ (IVA exclòs). 
+
+En data 22 d’octubre de 2021, amb registre d’entrada núm. 2021-E-RG-1921, VEGA CONSTRUCCIONES Y OBRAS, S.L presenta pressupost per la reparació de l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra, per quantia de 55.699,20€ (IVA exclòs). 
+
+En data 25 d’octubre de 2021, amb registre d’entrada núm. 2021-E-RG-1942, VECOSA, S.L presenta pressupost per la reparació de l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra, per quantia de 55.699,20€ (IVA exclòs). 
+
+En data 3 de novembre de 2021, amb registre d’entrada núm. 2021-E-RG-1977, ASFALTOS Y CONSTRUCCIONES ELSAN, S.A presenta pressupost per la reparació de l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra, per quantia de 31.953,25€ (IVA exclòs). 
+
+En data 28 de desembre de 2021, la Junta de Govern Local, en sessió ordinària, va adoptar l’acord d’autoritzar i disposar una despesa de **19.999,97€** (IVA inclòs), a nom d’ASFALTOS Y CONSTRUCCIONES ELSAN, S.A, per la reparació de l’asfalt dels carrers Puig Bernat, Solei i Corrals. Es condiciona l’adjudicació de la resta de l’import <u>restant al següent exercici pressupostari, per falta de crèdit disponible en l’exercici 2021.</u> 
+
+En data 4 de febrer de 2022 (signat en data 9 de juny de 2022), l’arquitecta tècnica assessora emet valoració tècnica dels punts a reasfaltar.
+
+<!-- pàgina 2 -->
+
+# **Ajuntament d' Olesa de Bonesvalls** 
+
+En data 4 de maig de 2022, amb registre d’entrada núm. 2022-E-RG-589, ASFALTOS Y CONSTRUCCIONES ELSAN, S.A presenta pressupost actualitzat per la reparació de l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra, per quantia de 37.031,05€ (IVA exclòs). 
+
+En data 10 de juny de 2022, el Secretari Interventor de l’Ajuntament d’Olesa de Bonesvalls ordena la retenció de crèdit corresponent a l’import total del contracte menor d’obres, per la quantia de **44.807,57€** (IVA inclòs), i a càrrec de l’aplicació pressupostària núm. 153261902. 
+
+En data 10 de juny de 2022, la Tècnica d’Administració General emet informe tècnic relatiu al contracte menor d’obres per la reparació de l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra del municipi d’Olesa de Bonesvalls. 
+
+En data 15 de juny de 2022, el Secretari Interventor de la corporació emet informe de secretaria relatiu al contracte menor d’obres per la reparació de l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra del municipi d’Olesa de Bonesvalls. 
+
+## **CARACTERÍSTIQUES DEL CONTRACTE** 
+
+|**1**|**Expedient:**443/2021|**Tipus de contracte:**Menor<br>d’obres|**Classicficació CPV:**<br>45233142-6    Teaballs de<br>reparació de carreteres|
+|---|---|---|---|
+|**2**|**Accepta renovació:**<br>No|**Revisió de preus / fòrmula:**<br>No|**Accepta variants:**No|
+|**3**|**Valor**<br>**estimat**<br>**màxim:**39.999€|**Valor estimat Proposta 1**<br>**(3.11.2021):**31.953,25€|**Valor estimat Proposta 2**<br>**(4.5.2022,**<br>**actualitzat):**<br>37.031,05€|
+|**4**|**Adjudicació:**<br>16.528,90€<br>(IVA<br>exclòs)|**Impostos:**21% IVA|**Total adjudicat (acord JGL**<br>**28.12.2021):**19.999,97€.Es<br>condiciona l’adjudicació de la<br>resta de l’import restant al<br>següent<br>exercici<br>pressupostari, per falta de<br>crèdit disponible en l’exercici<br>2021.|
+|**5**|**Import restant,**<br>**pendent d’abonar:**<br>21.231,07€ (IVA<br>exclòs)|**Impostos:**21% IVA|**Total**<br>**a**<br>**adjudicar:**<br>25.689,60€|
+|**6**|**Garantia**<br>**provisional:**No|**Garantia definitiva:**No|**Garantia complementària:**<br>No|
+
+
+## **IMPORT A SATISFER**
+
+<!-- pàgina 3 -->
+
+# **Ajuntament d' Olesa de Bonesvalls** 
+
+Vist el pressupost actualitzat aportat per l’empresa ASFALTOS Y CONSTRUCCIONES ELSAN, S.A en data 4 de maig de 2022, d’un total de **44.807,57€** (IVA inclòs), i vist l’acord de la Junta de Govern Local de data 28 de desembre de 2021, on es van adjudicar **19.999,97€** (IVA inclòs), i sota la condició d’adjudicar la resta de l’import restant del pressupost al següent exercici pressupostari, per falta de crèdit disponible en l’exercici 2021, es conclou que resta per abonar a l’empresa ASFALTOS Y <u>CONSTRUCCIONES ELSAN, S.A la quantia de</u> **<u>25.689,60€</u>** <u>(IVA inclòs).</u> 
+
+El valor estimat de la quantia total adjudicada a aquesta empresa és de 37.031,05€. D’acord amb l’article 118 de la LCSP, es consideren contractes menors inferiors d’obres aquells que tinguin un valor estimat inferior a 40.000€. 
+
+## ******* 
+
+Examinada la documentació que l'acompanya, vist l'informe de Secretaria, i de conformitat amb allò que s'ha fixat en la Disposició Addicional Segona de la Llei 9/2017 de 8 de novembre, de Contractes del Sector Públic, per la qual es traslladen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, 
+
+## **ACORD** 
+
+**PRIMER.-** Justificar la celebració del contracte donada la necessitat de reparar l’asfalt dels carrers Puig Bernat, Solei, Corrals, Serral Llarg, Gardet, Sant Sever, i Maria de Segarra per millorar la continuïtat de la capa d’asfaltat i la seguretat viària de circulació, quedant acreditat que la contractació d’ASFALTOS Y CONSTRUCCIONES ELSAN, S.A, mitjaçant un contracte menor és la forma més idònia i eficient de dur a terme les finalitats de l'Ajuntament. 
+
+**SEGON.-** **<u>JUSTIFICAR</u>** l'absència de fraccionament de l'objecte del contracte pels següents motius: 
+
+I.- En concordança amb el que es recull a l’apartat I, punt 3.3 de l’Instrucció 1/2019, no existirà fraccionament en el cas de prestacions contractades separadament que <u>serveixen un mateix objectiu o necessitat,</u> però que de manera individualitzada no pateix menyscabament en la seva execució, conservant-ne el sentit tècnic o econòmic, podent-se executar separadament, la qual cosa és el cas que ens ocupa. 
+
+II.- En data 28 de desembre de 2021, la Junta de Govern Local, en sessió ordinària, va adoptar l’acord d’autoritzar i disposar una despesa de **19.999,97€** (IVA inclòs), a nom d’ASFALTOS Y CONSTRUCCIONES ELSAN, S.A, per la reparació de l’asfalt dels carrers Puig Bernat, Solei i Corrals, tot i que el pressupost proposat per l’empresa era de 31.953,25€ (IVA exclòs). <u>Es va condicionar l’adjudicació de la resta de l’import restant al següent exercici pressupostari, per falta de crèdit disponible en l’exercici 2021.</u> 
+
+**TERCER.-** **<u>CONTRACTAR</u>** amb ASFALTOS Y CONSTRUCCIONES ELSAN, S.A la prestació descrita en els antecedents.
+
+<!-- pàgina 4 -->
+
+# **Ajuntament d' Olesa de Bonesvalls** 
+
+**QUART.-** Una vegada realitzada la prestació, **<u>INCORPORI’S</u>** la factura i **<u>TRAMITI’S</u>** el pagament a la vista de l'informe d'intervenció prèvia. 
+
+**CINQUÈ.-NOTIFICAR** la resolució a l'adjudicatari en el termini de **deu dies** a partir de la data de la signatura de la Resolució. 
+
+**SISÈ.-** **<u>COMUNICAR</u>** al Registre de Contractes del Sector Públic les dades bàsiques del contracte incloent la identitat de l'adjudicatari, l'import d'adjudicació, juntament amb el desglossament corresponent de l'Impost sobre el Valor Afegit. 
+
+## **Votació: unanimitat** 
+
+I per deixar-ne constància i assorteixi els seus efectes, i amb l'advertiment i excepció prevista a l’article 206 del Reial Decret 2568/1986, de 8 de novembre, pel qual s'aprova el Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals, expedeixo el present certificat. 
+
+Vist-i-plau L’Alcalde Pedro Juan Juan 
+
+El Secretari interventor 
+
+( document signat electrònicament )
+

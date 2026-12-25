@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 59,
+  "total": 60,
   "amb_text": 38,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 21,
+  "errors": 22,
   "pagines": 156,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-b02e0f",
@@ -1105,6 +1105,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/106/201810604831.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/106/201810604831.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2018-e6d347",
+   "titol": "1 plaça d'Administratiu per a l'Àrea de Recaptació — Oferta pública (TA 0)",
+   "data": "2018-04-24",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=152053&idens=1712080001",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=152053&idens=1712080001",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
