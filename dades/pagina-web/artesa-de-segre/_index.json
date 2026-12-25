@@ -57,21 +57,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 74,
+  "total": 76,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 74,
-  "documents_text": 51,
-  "sense_text": 19,
+  "documents": 76,
+  "documents_text": 52,
+  "sense_text": 20,
   "errors": 0,
-  "paraules": 364208,
+  "paraules": 368111,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1108
+  "pagines_pdf": 1145
  },
  "documents": [
   {
@@ -1577,8 +1577,49 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b3ac15.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7ce75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25034",
+   "titol": "11 MONTMAGASTRE PLÀNOL",
+   "url": "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/documentacio/cataleg-masies/11-montmagastre-planol.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/documentacio/cataleg-masies/11-montmagastre-planol.pdf/@@download/file",
+   "dins_de": "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/documentacio/cataleg-masies",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a5e9b75fbb4ea078049cc3f35d6f716b57335ae8fd7fc1aa53cd3653973b6b65",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--be62eb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25034",
+   "titol": "12 Montargull fitxes",
+   "url": "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/documentacio/cataleg-masies/12-montargull-fitxes.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/documentacio/cataleg-masies/12-montargull-fitxes.pdf/@@download/file",
+   "dins_de": "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/documentacio/cataleg-masies",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3903,
+   "pagines": 37,
+   "extraccio": "text-natiu",
+   "sha256": "9ec4f1d2c8b765a9539224d6200ddb2534747aebd74f12c129004350a33c919c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--be62eb.md"
   }
  ],
- "pendents": 745,
+ "pendents": 743,
  "en_curs": true
 }

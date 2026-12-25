@@ -177,21 +177,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 12,
+  "total": 13,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 12,
-  "documents_text": 11,
+  "documents": 13,
+  "documents_text": 12,
   "sense_text": 1,
   "errors": 0,
-  "paraules": 179594,
+  "paraules": 180043,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 497
+  "pagines_pdf": 502
  },
  "documents": [
   {
@@ -435,8 +435,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9f4ce3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6c5798",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08029",
+   "titol": "1_2_1 Mod POUM Can Serra 2_2",
+   "url": "https://www.cabrerademar.cat/media/repository/documents_oficials/normativa_urbanistica/1_2_1_Mod_POUM_Can_Serra_2_2.pdf",
+   "data": null,
+   "pdf": "https://www.cabrerademar.cat/media/repository/documents_oficials/normativa_urbanistica/1_2_1_Mod_POUM_Can_Serra_2_2.pdf",
+   "dins_de": "https://www.cabrerademar.cat/ajuntament/normativa/179-urbanisme/planejament-vigent/modificacions-poum/modificacio-puntual-del-poum-per-corregir-un-error-en-refondre-lantic-peri-de-can-serra",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 449,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "09aeb824e9be281737402fc8c3e6c8ef40780b7b67f6f439d13b7f9d30e970ba",
+   "format": "pdf",
+   "avisos": "4 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6c5798.md"
   }
  ],
- "pendents": 84,
+ "pendents": 83,
  "en_curs": true
 }
