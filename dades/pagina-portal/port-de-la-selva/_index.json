@@ -2242,38 +2242,22 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
    "ine": "17140",
-   "titol": "OF núm 1 IBI urbana i rústica 2017",
-   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 7050,
-   "pagines": 16,
+   "titol": "Ordenança reguladora del servei de taxi",
+   "url": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 9676,
+   "pagines": 18,
    "extraccio": "text-natiu",
-   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
+   "sha256": "845e7e2771e5fe94a46faf565a7d6c4116b0aaece1fa550ab6217cc582b53f7d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "exercici": 2017,
-    "detall": "OF núm 1 IBI urbana i rústica 2017"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1658d",
@@ -2309,54 +2293,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "17140",
-   "titol": "Ordenança reguladora del servei de taxi",
-   "url": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 9676,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "845e7e2771e5fe94a46faf565a7d6c4116b0aaece1fa550ab6217cc582b53f7d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF núm 3 Vehicles tracció mecànica",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
+   "titol": "OF núm 1 IBI urbana i rústica 2017",
+   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 3246,
-   "pagines": 8,
+   "paraules": 7050,
+   "pagines": 16,
    "extraccio": "text-natiu",
-   "sha256": "dea7fdfc0aaf3495b26bf5c6a298ed4cfd76293538221f5a05f1b82a179235f8",
+   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IBI"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IVTM": [
-      "3"
+     "IBI": [
+      "1"
      ]
     },
-    "detall": "OF núm 3 Vehicles tracció mecànica"
+    "exercici": 2017,
+    "detall": "OF núm 1 IBI urbana i rústica 2017"
    }
   },
   {
@@ -2393,36 +2360,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF num 5 Construccions, instal·lacions i obres",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
+   "titol": "OF núm 3 Vehicles tracció mecànica",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 3937,
+   "paraules": 3246,
    "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "bcc0f28bde060fbddf20f6ac2c25fe7d94b9ab766769793d1669dffb2b18da83",
+   "sha256": "dea7fdfc0aaf3495b26bf5c6a298ed4cfd76293538221f5a05f1b82a179235f8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "IVTM"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 1.0,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
-     "ICIO": [
-      "5"
+     "IVTM": [
+      "3"
      ]
     },
-    "detall": "OF num 5 Construccions, instal·lacions i obres"
+    "detall": "OF núm 3 Vehicles tracció mecànica"
    }
   },
   {
@@ -2456,6 +2423,39 @@
      ]
     },
     "detall": "OF núm 6 Ocupacions subsòl, sòl i volada"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF num 5 Construccions, instal·lacions i obres",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3937,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "bcc0f28bde060fbddf20f6ac2c25fe7d94b9ab766769793d1669dffb2b18da83",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "OF num 5 Construccions, instal·lacions i obres"
    }
   },
   {
