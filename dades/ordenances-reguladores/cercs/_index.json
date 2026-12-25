@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 89,
+  "total": 90,
   "amb_text": 26,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 60,
+  "errors": 61,
   "pagines": 370,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-675e4a",
@@ -1713,6 +1713,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/01/19990114/BOPB_19990114_022_022.pdf&e2cc7d44a98e79197a46bf6b4260ba49b404cfed76aba5fae182504a9f707d36 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/01/19990114/BOPB_19990114_022_022.pdf&e2cc7d44a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "OR-1997-7b2e16",
+   "titol": "Reglament d'honors i distincions — Aprovació definitiva (BOPB 274)",
+   "data": "1997-11-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971115/BOPB_19971115_039_039.pdf&535936d62280734771a20171461cdec79351fb63f6a01fdb5bf01edb29663325",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971115/BOPB_19971115_039_039.pdf&535936d62280734771a20171461cdec79351fb63f6a01fdb5bf01edb29663325 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971115/BOPB_19971115_039_039.pdf&535936d62",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -2242,6 +2242,24 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "17140",
+   "titol": "Ordenança reguladora del servei de taxi",
+   "url": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 9676,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "845e7e2771e5fe94a46faf565a7d6c4116b0aaece1fa550ab6217cc582b53f7d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2274,24 +2292,6 @@
     "exercici": 2017,
     "detall": "OF núm 1 IBI urbana i rústica 2017"
    }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "17140",
-   "titol": "Ordenança reguladora del servei de taxi",
-   "url": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 9676,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "845e7e2771e5fe94a46faf565a7d6c4116b0aaece1fa550ab6217cc582b53f7d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1658d",
@@ -2755,6 +2755,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 16 Taxa serveis especials vigilància",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1057,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b4edaaef0d7b2c1a6c446ee859afb10ce0000c4492852466f6bb6ca86ad847ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "16"
+     ]
+    },
+    "detall": "OF núm 16 Taxa serveis especials vigilància"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7a826",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2818,39 +2851,6 @@
      ]
     },
     "detall": "OF núm 18 Taxa serveis cementiri"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 16 Taxa serveis especials vigilància",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1057,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "b4edaaef0d7b2c1a6c446ee859afb10ce0000c4492852466f6bb6ca86ad847ca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESPECTACLES": [
-      "16"
-     ]
-    },
-    "detall": "OF núm 16 Taxa serveis especials vigilància"
    }
   },
   {
@@ -3501,24 +3501,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--52771f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8ba63",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17140",
-   "titol": "Bases BOP Girona 210, de 3 de novembre",
-   "url": "https://seu-e.cat/documents/2091992/6075078/Bases+BOP+Girona+210%2C+de+3+de+novembre.pdf/fb544dc1-c7d7-47a6-9453-5c175d179ec6",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/6075078/Bases+BOP+Girona+210%2C+de+3+de+novembre.pdf/fb544dc1-c7d7-47a6-9453-5c175d179ec6",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 2749,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "c45454523b7f0f2344e48917b3a0c3f2086f1262b1bcdd8494f783cead0433d5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8ba63.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--6bf903",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3535,6 +3517,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--6bf903.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8ba63",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17140",
+   "titol": "Bases BOP Girona 210, de 3 de novembre",
+   "url": "https://seu-e.cat/documents/2091992/6075078/Bases+BOP+Girona+210%2C+de+3+de+novembre.pdf/fb544dc1-c7d7-47a6-9453-5c175d179ec6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/6075078/Bases+BOP+Girona+210%2C+de+3+de+novembre.pdf/fb544dc1-c7d7-47a6-9453-5c175d179ec6",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 2749,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c45454523b7f0f2344e48917b3a0c3f2086f1262b1bcdd8494f783cead0433d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8ba63.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8cb812",
