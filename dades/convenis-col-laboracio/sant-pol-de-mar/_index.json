@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 50,
+  "total": 51,
   "amb_text": 40,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 407,
+  "pagines": 413,
   "ocr": 7,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-103a5a",
@@ -975,6 +975,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2015-c120b6",
+   "titol": "Conveni de col·laboració entre el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya i l'Ajuntament de Sant Pol de Mar per a la cessió d'un equip portàtil de mesura del nivell de camp electromagnètic, en el marc de la política de la Governança Radioelèctrica.",
+   "data": "2015-04-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_027/2015_5_027_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_027/2015_5_027_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "38fcfd48b0254f42",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null
   }
