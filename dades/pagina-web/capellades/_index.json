@@ -1,0 +1,127 @@
+{
+ "municipi": {
+  "ine": "08044",
+  "nom": "Capellades",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.capellades.cat",
+  "slug_portal": "capellades"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.capellades.cat/ajuntament/el-consistori/regidors-i-regidories-"
+   },
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://www.capellades.cat/el-municipi/entitats-i-associacions"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 3,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 8734,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 20
+ },
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--925a19",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08044",
+   "titol": "Decret nomenament tinents alcalde, composició de la junta de govern local, dates de celebració de la junta i delegacions a la junta de govern lcoal",
+   "url": "https://www.capellades.cat/media/repository/ajuntament/regidors/Decret_2023-475_nomenament__tinents_d_alcalde_i_composicio_JGL.pdf",
+   "data": null,
+   "pdf": "https://www.capellades.cat/media/repository/ajuntament/regidors/Decret_2023-475_nomenament__tinents_d_alcalde_i_composicio_JGL.pdf",
+   "dins_de": "https://www.capellades.cat/ajuntament/el-consistori/regidors-i-regidories-",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2506,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "658b58b208e66b15bbb589cfd3b4273e4dee38dccd76b52d98adfefcab9a257a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--925a19.md"
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--dfb345",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08044",
+   "titol": "Bases del xxxe concurs de pintura rapida joan campoy definitiu",
+   "url": "http://www.capellades.cat/media/repository/noticies/pdf/bases_del__xxxe_concurs_de_pintura_rapida_joan_campoy__definitiu_.pdf",
+   "data": null,
+   "pdf": "http://www.capellades.cat/media/repository/noticies/pdf/bases_del__xxxe_concurs_de_pintura_rapida_joan_campoy__definitiu_.pdf",
+   "dins_de": "https://www.capellades.cat/el-municipi/entitats-i-associacions/concurs-de-pintura-rapida-joan-campoy.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 579,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7110735d193ad7efef08566db4654a59ca7e587f6faa0f1de70ee0b159d0a7d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--dfb345.md"
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--6d8bb7",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08044",
+   "titol": "Bases del Concurs",
+   "url": "https://www.capellades.cat/media/repository/noticies/pdf/bases_del__xxxe_concurs_de_pintura_rapida_joan_campoy__definitiu_.pdf",
+   "data": null,
+   "pdf": "https://www.capellades.cat/media/repository/noticies/pdf/bases_del__xxxe_concurs_de_pintura_rapida_joan_campoy__definitiu_.pdf",
+   "dins_de": "doc--participacio--directori-d-associacions-i-entitats--dfb345",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 579,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7110735d193ad7efef08566db4654a59ca7e587f6faa0f1de70ee0b159d0a7d7",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--participacio--directori-d-associacions-i-entitats--dfb345)."
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--10b025",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08044",
+   "titol": "Informació Capgrossos de Capellades",
+   "url": "https://www.capellades.cat/media/repository/noticies/Octubre_2023/TEXT_WEB_CAPGROSSOS_CENTENARIS_DE_CAPELLADES.pdf",
+   "data": null,
+   "pdf": "https://www.capellades.cat/media/repository/noticies/Octubre_2023/TEXT_WEB_CAPGROSSOS_CENTENARIS_DE_CAPELLADES.pdf",
+   "dins_de": "https://www.capellades.cat/el-municipi/entitats-i-associacions/capgrossos-decapellades.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5070,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "c3146a2369607fbb9f7869dbd58e9077a4b2ede247e42046da3a5f919c0042b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--10b025.md"
+  }
+ ],
+ "pendents": 0
+}

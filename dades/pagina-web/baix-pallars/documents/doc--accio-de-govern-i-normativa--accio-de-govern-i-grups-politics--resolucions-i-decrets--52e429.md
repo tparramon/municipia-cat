@@ -1,0 +1,230 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--52e429"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "25039"
+titol: "Descarrega 96_2015"
+url: "https://baixpallars.ddl.net/documents/1578882/8975540/96_2015.pdf/98d14a83-679d-432d-866b-c915407525fa"
+pdf: "https://baixpallars.ddl.net/documents/1578882/8975540/96_2015.pdf/98d14a83-679d-432d-866b-c915407525fa"
+pagines: 5
+paraules: 1470
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Baix Pallars
+
+DECRET 96/2014
+Davant meu, la Secretària, l'Alcalde ha dictat, en el dia d'avui, el seguent:
+
+Identificació de l'expedient:
+Aprovació de factures d'agost.
+
+Antecedents:
+Vista la relació de factures de despeses del mes d'agost, per import total de
+6.448,31 €, annexa.
+
+Atès que existeix consignació pressupostària suficient i adequada en el pressupost
+vigent per donar cobertura al reconeixement d'obligació que l'aprovació de factures
+comporta.
+
+Fonaments de Dret:
+
+Atès el que preveu l'article 53.1.g del Decret Legislatiu 2/2003, de 28 d'abril, pel
+qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya.
+
+Atès el que preveu l'article 185 del Reial Decret Legislatiu 2/2004, de 5 de març,
+pel qual s'aprova el Text refós de la Llei reguladora de les Hisendes Locals.
+
+DECRETO:
+
+Primer.- Aprovar i donar conformitat a la relació de factures de despeses del mes
+d'agost, per import total de 6.448,31 €, que s'adjunta com annex a la present.
+
+Segon.- Ordenar el pagament de les factures abans esmentades.
+Aquest decret s'ha d'inscriure al llibre registre obert a tal efecte i se n'ha de donar
+compte al Plenari de la Corporació en propera sessió que faci pel seu coneixement.
+
+Així ho mano i signo.
+
+Gerri de la Sal, 17 de setembre de 2014.
+
+Davant meu
+La Secretària
+
+Núria Agulló i Salvà
+
+C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
+ajuntamentQbaixpallars.ddi.net
+
+Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
+Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
+
+<!-- pàgina 2 -->
+
+BL'E£ Vvl0Z/60/0€ SciLeC68LV RAVAL VLOZ/80/L0 E66000p102 6€£000
+408 VLOCI60/0€ uvisimox —9GV0C68L1V DIN AL LNENVLLS INT VLOZ/80/L0 COG0DOPLi OC 8EE000
+LO'LS VLOC/OL/8SC PLOCIRO/SO vO9p8 svuiuva ext 3LVSELOGOM VSOGVIEODO LOS ONIiNSU VLO0C/890/6€ L66000bL0Z LESO00
+ec'L61 VLOGJOL/LC vi 0C/80/6€ 66L Saravo ZESvgLCLE SNOrovuvdau Y inmiNsinyR VLOC/80/82 066000bL0€ 9EE000
+Sc 0€ VLOC/OL/9C PLOCILONE g80€ i VALEVUSGOCI — GESCOOSZA SROIDVUNQ3U £ INMINSLNR PLOCJSO/LC 860006102 SEC000
+84'6£ VLOG/OL/OC VLOCISOISt L99C0V . 05 HO S'IVISSENR 59. 09EP9SSc a SROLMavdaa T LNmiNuuR PVLOCISO/LZ 8860006 L02 vEeo00
+Z4l'vpl PLOC/OL/LL biOCI80/61 Zc0p LS SELECSSLV DIN VvLOZ/80/8L 486000102 ELSco00
+SES VLOC/OL/LL pLOCI80/6L Sc0r PUMSIA SC LCZOSLV JINQA is PLOCI80/8L 986000102 CEL 000
+60'EZ VLOG/OL/EL PLO0C/80/6L vzor ML SG LEZ6SLV VLOC/SO/VL 886000102 LEC000
+60'€EZ VLOC/OL/EL vLOCI8SO/6L ecor SCLECGSLV VLOZ/80/V) vSG000vL0C GEEO0O
+vv'Op VLOZ/OL/El viOC/90/6L 9c0v ScLECSSLV VvLOZ/SO/vL ESGO0OLLOC 8cE000
+ETA TA VLOC/OL/EL vLOC/80/20 OccO Seg9Pecga VOOIV VUXOU DIGLONIS LNGNVUESINI VLOCISO/VL CSG000PLOC 8CE000
+SL'69L VÍOG/OL/AL v 10/90/90 Z0SS 8 Scg9yv8c28 VODIE RUROS DIGLDAIS INDARLS TA LES vi0C/80/8L 186000410 LCE0QO
+OS'PSLt VLOZ/OL/OL PLOC/8O/LL 144 's 069SSSSZ8 SNOJOVuVdga t INEMINGINYN VlOC/8O/Li 086000b1L02 9cE000
+9C'OPL PLOC/OL/OL VLOC/SO/LL t UD aDSve vada nor 186628084 Ad VULa UNVLS sssadsau VLOC/80/L) 646000bL0€ ScE000
+SE'Zv PLOG/OL/LO vLOCISO/pO 498 PMOLDVA i dUHTV ViyOSSaSSv —6L986PSC8S viOCI8O/RO 8L6000410€ vEE 000
+Or 6EL VLOCIOL/ LO vLOC/80/80 9L42LSOP4 got C96vc198 vLOC/80/80 LL6000V10€ ECE0QO
+S8'vLL PLOGC/OL/vO vLOCISONAO —6SEcpL SUOSSHSSV V LGT CSS IRQUY VLOC/80/S0 926000p102 ZCE000
+OS'Z0€ VLOGILL/CO vL0C/80/80 0Z8 LSVDIVO 99EZLpSCS UHO VELA) LVLIDITana sussasua pLOZ/80/S0 SZ60007L0Z LCE000
+poduij JUDAJC O—9EjElEQ 2€j TUDN BIMISEJ SRQUL jessaiiuil epieicos deu OO JOp UN oidiosoú beu Eled edO unN Dou unN
+SUVTIVd
+XIVS 1G INAMVENNTV. 1 AG NON V SINAND3S SLXIOdiNi l'ALdAONOS THd S3HNLOVA 1Q QIDV 138 LN193S V 1 OINYOdNOS
+eu2q0 Jeys3
+Pl0Z LSODV SANUNLOVA - 01000 :0192/94
+:jgesuodsosx
+VIC VOTV IPCQ9413 GP Jegiun,
+jeu UuuojUu095 op suo019ejoy
+bLOZ AIGLIdUUOS I019J8X3
+PiOC/60/€0 'ReG
+É eulbed
+
+SSVTIVd XIVS 4Q LNAINVLNNCV
+
+<!-- pàgina 3 -->
+
+INVLAGSOSS 14
+
+Ri pus te cep U5 Au/e5" aasaeenes led
+JEAOJdE 32359 Ey JUOLINDOD ju9S9xd
+
+IP onb Ie3su02 19j £ Jod PI0ULZIIQ
+
+gvv l 4Y 1VLOL
+mes vn SRULTV VOUVA VI QIDVIDOSSV STOZ-VIOZ 'dNAL — TSE'OT-I VOVO Vauv PVLOC/80/62 POG000VLOZ 0V€000
+SL'80Z'€ VLOC/OL/8c
+
+JEJlU103U09 9p SU0198J93
+
+ploZ :elgeiduuoo 1919J8X3
+
+vl0c/60/€0.— :23eQ
+
+z eubed S8V T1Vd XIVA 4Q LNAINVLNNCV
+
+<!-- pàgina 4 -->
+
+VICIVDAN BG'EE s0'ES i 946 9 E/BO0/61 ce0y EO PLOE/BU/GL OO VTOC/80/V1 PBGOCUVEOZ OELOQO
+Puus
+AHOLMOSNOD D'ENOAS
+VIGINSUN  pb'Of Eu 'Qr ió UE EL pes 6 VIOZ MiOE/ 40/61 9EUp ANANVALSINIRUNS —OtO0 VIOE/80/ 41 BIOE/8O/ VI ESGOOQUIOZ GEECOO
+"i0end
+VODIV VGNOU DIULORIA
+i ES G PIOE VIC /80/ LO us:0 GNARVdLSINIRAOS — LOB VIOE/80/Vi SIC / 80/91 EBGOQQUUIOE BZCQOG
+TOlOd
+i VAROU DIHLOATA
+si'em Si'e9t iu OLI: 0 10€/80/99 4055 NU LS INIMUNS — 00 vioE/80/81 VI0E/80/9€ E86000VTOE LEEDOG
+SNCIIVIVI IU
+QUGLE El C/ 80/11 gEZ SVEVL TO JNSRINGINYA OB VIOZ/80/ TL VIOE/80/ TI O86000VI02 BEEGOL
+VOS VARVU HE
+SE OpL ig 6U94€ BEE vige/ 80/41 t DSVd VIA XUld CNVLS SAl AC 100 ViOE/80/ Li VIOE/8O/ TE 6LGOOQUIOE SECQOC
+VIIOLSRO
+10 vO9E: ge6 L - 109 VTOE/80/80 — VIUZ/80/80 8L6009VIOZ PEEQOO
+VROCVI GODOLOA
+Quí6ei 10 0 vt05/30/80 SLELSO UI su si dNSRINSLNERN (DO PQ C/80/80 V1DE/80/80 LLSOQQVIOE ECEDQG
+RIOBV
+ig vOOEE D) VE /80/ LO 6Stgtr SuOSs LNSRAVGOSSASSV — 100 VIGE/80/50 VL02/80/50 9L6G00VL0E ESEQCO
+(VU Sa VdIa)
+06 20€ S09EZ REE OD VIGE VI0E/8O/B0 gLè INLIS Tiana SASHdSAL — 100 VI02/60/£0 —/ Pt0€/80/50 SLGOQOVIOZ LZEO00O
+quareguedag pinòi podun podun 'V'AySDQ-D0U s399(014'dS "0939 "'UA4'5 'DIO'5 '18X3 "54 LJEQ "DPJ tUNN JESSoUNULE JRIDOS QH 3x9£ 5 "adOQ Mega 'Boy'a ado 'umy SON N
+
+seny
+
+:p1052,p sndiyj,
+
+eu540
+
+3e3s3
+
+SV T1Vd XIVS 1Q LNIANVLNNTV. 1 3Q NON V SLNI3NO3S SLXHOdINI l'4 Ld3ONOD Ad S4UNL9VA 1Q QIDVI3N LIN3NDAS VI OZLUNOLNY
+
+Vl0€ LSO5OV S3HUNLOVd -
+
+o
+
+92j04
+
+OIOVAOSdV, 1 V SNOI59V 1338
+
+VLOZ/60/LL
+L
+
+:'s8jeq
+:'(uifed
+
+VI0c
+
+:0Jqe)du109 1919J8X3
+
+S8VTIVd XIVa 3Q LNANVLNNCY
+
+<!-- pàgina 5 -->
+
+INVLANDAS Ti
+RIU ETCi Pep Lo Rsprsse od
+JPAOIdE 32359 Pey JUDUINIOp ju9891d
+IP 2nb me35u09 19j £ 19d eI0URGIM IG
+
+lE'8pv9 LE'8pv9 'QID9V 138 1VLOL
+:'OQV 1VLOL
+LE'8Pv'9 LE'8yv'9
+
+GTOZ-VI0Z 'dNSL
+
+VIQIVOTV SL'8OZ'E GL'8OZ'€ to — 00084 626 0 vI0Z — 00:00:00 VONVA VI QIDVIDOSSV — TSE'OT-T VÒVO VEUV 100 pl0Z/80/62 — V102/80/62 P66000VTOZ OVE000
+DINOH3T3L
+
+VIQ'IVOTV 61T'Z£ 6T'ZE T0 00222 0Z6 0 vI0Z — 00:00:00 HVLSIAON SZIEZ6BLY INSNVULSININENS Ò—T00 PT0Z/80/T0 — V102/80/T0 E66000VT0Z 6€€000
+DINOJ313L
+
+VIG'IVDTV L0'8 L0'8 T0 00ZZ2 0Z6 0 vI0Z — 00:00:00 UVLSIAON S2TE268LV INSNVULSININENS Ò—T00 PT0Z/80/T0 — V102/80/T0 266000VT0Z 8£E000
+VIOCVIdODOL0A
+
+VIGIVDTV TO'TS T0'IS TO 00€0Z 026 0 vIOZ VI0Z/80/50 v09V8 SVHIUVd dNH HLVSETO0OM ONIINSA —T00 p10Z/80/62 — V102/80/6Z (66000VT0Z LEE000
+SNOIOVIVdRU
+
+VIG'IVOTV EZ'L6T EZ'L6T TO 000TZ 026 0 VIOZ Pp10Z/80/6Z 661 Zadnd SANIA SSTHVD NVOC —ZEBVBLZLE T INSRINALNYN —T00 p10€2/80/82 —V102/80/8€ 066000VT0Z 9€€000
+mos 3a SNOIOVIVd IU
+
+VIC'IVOTV SZ'0£ S2'0€ To 000TZ 026 O VIOZ PIOZ/LO/TE 880€ — SUVITVd TAQ VALLVUSdOOD —zZ6E005Z4 T INSRINALNYA —T00 V10Z/80/LZ —VT02Z/80/LZ 686000VT02 SEEO0O
+"TS " QIDONYLSNOD SNOIOVIVd IU
+
+VIC'IVOTV 8L'6€ 8L'6€ 0) 000TZ 026 0 VIOZ V10Z/80/S1T L9920Y 3 S'IVIUALVAN SQAUSD —Q9€y9656ZE T INSRINALNYA —T00 PI0Z/80/TZ —VI02Z/80/T2 886000VT0Z PEEODO
+INSRVINOCY OINOASTAL
+
+VIG'IVOTV Ll'VVI Ll'vPI To 00222 0Z6 O VIOZ v102/80/6T LCOv UVLSIAORN SZTEZ6SLV INANVULSININANS ÒT00 pT0Z/80/8T pT0Z/80/8T L86000VT0Z EEEO0O
+INSAVINOCV OINOASTAL
+
+VIQIVDTV 8£'ZS BE 'ZS T0 00222 026 0 PIOZ VI0Z/80/61T S207 HVLSIMON SZTEZ68LV INSAVALSINIRANS ÒT00 PT02/80/8T —VT02/80/8T 986000VT0Z ZEEO0O
+VIRVUSd
+IHOLTOSNOO DINOAATSL
+
+VIQIVDTV 60'€Z 60'EZ T0 00222 026 0 PIOZ V10Z/80/61T vZOP AVLSIAON SZTEZ68LV INANVULSINIRANS Ò—T00 PT0Z/80/PT —pT02/80/VT S86000VT0Z TEEO00
+
+Sony :p1092,p Sndi 4
+
+vl02 LSOOV S3AUNLOIVA - :019€j93
+
+OISVAOYdV. 1 V SNOI9V 138
+vl0Z elgegduuoo 1919J8X3
+VL0Z/60/LL ejeg
+Z :euiBed
+
+S8V TIVd XIVA 14Q LNANVLNNCVY
+
